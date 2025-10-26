@@ -1,0 +1,714 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Analityka w GA4 z wykorzystaniem AI (Nieobowiązkowa)",
+    "video_name": "Gemini przewodnikiem po GA4.txt",
+    "chunks_number": 9,
+    "segments_source_count": 119
+  },
+  "chunking_config": {
+    "initial_segments": 119,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Jak już wiesz ze wstępu, chcę Ci pokazać, jak sztuczna inteligencja, w tym przypadku Gemini, może być twoim osobistym nauczycielem. Albo takim twoim osobistym doradcą w korzystaniu z interfejsu Google Analitycs 4 i znajdowaniu informacji, jakich możesz potrzebować. Załóżmy więc, że nasza wiedza z zakresu analityki internetowej i Google Analytics 4 jest zupełnie podstawowa i sprawdźmy, jak AI może nas wesprzeć w różnych, także prawdziwych sytuacjach. To co jedynie muszę przygotować, to otworzyć Gemini, oczywiście w wersji Pro Advanced oraz konto Google Analytics 4. To co, jesteśmy gotowi? To zaczynajmy. Na początek wyobraźmy sobie sytuację, że zajmujemy się copywritingiem. Piszemy treści na stronę. Chcielibyśmy w końcu, może po raz pierwszy, zobaczyć, jak nasze treści są odbierane przez użytkowników i jaki mają efekt na działanie w ogóle całego biznesu. Ale logując się do Google Analytics, mogę nie wiedzieć, czy w ogóle znajdują się tam takie informacje, a jeżeli są, to jak je znaleźć. Zobaczmy czy Gemini albo jakakolwiek inna sztuczna inteligencja, może nam w tym pomóc. Wchodzę więc bezpośrednio do Gemini i zaczynam od wpisania mojego promptu. W tym przypadku niezbyt długiego, bo wcale tutaj długiego promptu nie potrzebuję. Pracuję jako copywriter w sklepie internetowym, - daję taki kontekst, to zawsze jest istotne – i zajmuję się tworzeniem treści na blogu. Dalej mówię jaki jest mój cel.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "Jak już wiesz ze wstępu, chcę Ci pokazać, jak sztuczna inteligencja, w tym przypadku Gemini, może być twoim osobistym nauczycielem."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 22.0,
+          "text": "Albo takim twoim osobistym doradcą w korzystaniu z interfejsu Google Analitycs 4 i znajdowaniu informacji, jakich możesz potrzebować."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 34.0,
+          "text": "Załóżmy więc, że nasza wiedza z zakresu analityki internetowej i Google Analytics 4 jest zupełnie podstawowa i sprawdźmy, jak AI może nas wesprzeć w różnych, także prawdziwych sytuacjach."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 42.0,
+          "text": "To co jedynie muszę przygotować, to otworzyć Gemini, oczywiście w wersji Pro Advanced oraz konto Google Analytics 4."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 45.0,
+          "text": "To co, jesteśmy gotowi? To zaczynajmy."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 50.0,
+          "text": "Na początek wyobraźmy sobie sytuację, że zajmujemy się copywritingiem."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 52.0,
+          "text": "Piszemy treści na stronę."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 64.0,
+          "text": "Chcielibyśmy w końcu, może po raz pierwszy, zobaczyć, jak nasze treści są odbierane przez użytkowników i jaki mają efekt na działanie w ogóle całego biznesu."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 70.0,
+          "text": "Ale logując się do Google Analytics, mogę nie wiedzieć, czy w ogóle znajdują się tam takie informacje, a jeżeli są, to jak je znaleźć."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 76.0,
+          "text": "Zobaczmy czy Gemini albo jakakolwiek inna sztuczna inteligencja, może nam w tym pomóc."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 82.0,
+          "text": "Wchodzę więc bezpośrednio do Gemini i zaczynam od wpisania mojego promptu."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 87.0,
+          "text": "W tym przypadku niezbyt długiego, bo wcale tutaj długiego promptu nie potrzebuję."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 94.0,
+          "text": "Pracuję jako copywriter w sklepie internetowym, - daję taki kontekst, to zawsze jest istotne – i zajmuję się tworzeniem treści na blogu."
+        },
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 96.0,
+          "text": "Dalej mówię jaki jest mój cel."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 184.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:04",
+      "text": "Potrzebuję zidentyfikować strony bloga z największą liczbą odwiedzi w Google Analytics. Proszę o instrukcję krok po kroku, to jest to, czego oczekuję na końcu, jak znaleźć te dane. No i zobaczmy, jaką teraz odpowiedź dostanę od Gemini i czy dzięki temu uda mi się samodzielnie znaleźć te dane bezpośrednio w Google Analytics 4. Zobaczmy, co otrzymaliśmy. Oczywiście, oto szczegółowa instrukcja krok po kroku, która pomoże Ci zidentyfikować najpopularniejsze wpisy na blogu. Na początek tutaj AI prosi mnie o zalogowanie się do Google Analytics 4. To już mam tutaj zrobione. To teraz mówi mi o tym, gdzie mam przejść, do jakiego raportu. Przejdź do raportu strony i ekrany. Kliknij w sekcję raporty, następnie rozwiń kategorię zaangażowanie i z listy, która się pojawi wybierz strony i ekrany. Raporty, zaangażowanie, strony i ekrany. Taka mała uwaga. Ja korzystam z interfejsu Google Analytics 4 po angielsku. Mógłbym oczywiście to zasugerować tutaj w tym moim promptcie, że mój interfejs po angielsku. Wtedy dostanę instrukcję po angielsku, gdzie co kliknąć. W swoim przypadku, jeżeli zadałeś pytanie po polsku i masz interfejs po polsku, to te nazwy będą akurat tutaj pasować. Ja wolę korzystać z interfejsu angielskiego, dlatego już zostanę przy tym angielskim nazewnictwie. I jestem, udało mi się. Znalazłem ten raport, o którym tutaj mówił Gemini. No i teraz tutaj mam kolejny krok.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 100.0,
+          "text": "Potrzebuję zidentyfikować strony bloga z największą liczbą odwiedzi w Google Analytics."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 105.0,
+          "text": "Proszę o instrukcję krok po kroku, to jest to, czego oczekuję na końcu, jak znaleźć te dane."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 114.0,
+          "text": "No i zobaczmy, jaką teraz odpowiedź dostanę od Gemini i czy dzięki temu uda mi się samodzielnie znaleźć te dane bezpośrednio w Google Analytics 4."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 115.0,
+          "text": "Zobaczmy, co otrzymaliśmy."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 123.0,
+          "text": "Oczywiście, oto szczegółowa instrukcja krok po kroku, która pomoże Ci zidentyfikować najpopularniejsze wpisy na blogu."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 126.0,
+          "text": "Na początek tutaj AI prosi mnie o zalogowanie się do Google Analytics 4."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 128.0,
+          "text": "To już mam tutaj zrobione."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 131.0,
+          "text": "To teraz mówi mi o tym, gdzie mam przejść, do jakiego raportu."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 133.0,
+          "text": "Przejdź do raportu strony i ekrany."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 141.0,
+          "text": "Kliknij w sekcję raporty, następnie rozwiń kategorię zaangażowanie i z listy, która się pojawi wybierz strony i ekrany."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 150.0,
+          "text": "Raporty, zaangażowanie, strony i ekrany."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 152.0,
+          "text": "Taka mała uwaga."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 155.0,
+          "text": "Ja korzystam z interfejsu Google Analytics 4 po angielsku."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 161.0,
+          "text": "Mógłbym oczywiście to zasugerować tutaj w tym moim promptcie, że mój interfejs po angielsku."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 163.0,
+          "text": "Wtedy dostanę instrukcję po angielsku, gdzie co kliknąć."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 169.0,
+          "text": "W swoim przypadku, jeżeli zadałeś pytanie po polsku i masz interfejs po polsku, to te nazwy będą akurat tutaj pasować."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 176.0,
+          "text": "Ja wolę korzystać z interfejsu angielskiego, dlatego już zostanę przy tym angielskim nazewnictwie."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 177.0,
+          "text": "I jestem, udało mi się."
+        },
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 181.0,
+          "text": "Znalazłem ten raport, o którym tutaj mówił Gemini."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 184.0,
+          "text": "No i teraz tutaj mam kolejny krok."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 184.0,
+      "end_seconds": 274.0,
+      "start_time": "00:03:04",
+      "end_time": "00:04:34",
+      "text": "Filtruj wyniki, aby wyświetlić tylko strony bloga. No i tutaj dostaję całą instrukcję, jak dodać filtr i zweryfikować właśnie konkretne tutaj właśnie moje wpisy blogowe. Czyli nad tabelą z danymi kliknij przycisk dodaj filtr, wybierz wymiar, ścieżka strony i klasa ekranu, typ dopasowania zawiera i blok. Czyli tutaj jak mogę to mam możliwość dodania filtru. Kolejnym krokiem będzie tutaj ustawienie tego filtru, czyli wybranie wymiaru, ścieżka strony i klasa ekranu. Tutaj wybieram odpowiedni filtr. Mogę wpisać właśnie sobie tutaj page. Page path and screen class. Tak to będzie po angielsku. Tutaj typ dopasowania zawiera. Typ dopasowania zawiera i wpisuję blog. Bo faktycznie u mnie te strony zawierają blog. I robię uwzględnij i voila. Dostałem raport stron bloga, tego jaka jest ich skuteczność na mojej stronie internetowej. Ale to nie wszystko. Dalej dostałem informacje, jak przeanalizować te moje najpopularniejsze wpisy i na co zwrócić uwagę i jakie są kluczowe metryki. Czyli dzięki temu nie muszę nawet rozumieć i wiedzieć, co tutaj zostało wypisane, bo zostało mi to przedstawione bezpośrednio przez Gemini'a, jako wynik mojego promptu. I tak nie wiedząc, gdzie znajdę jakieś dane, mogę poprosić właśnie Gemini'a o to, żeby mnie nakierował. Powiedział właśnie, gdzie co znaleźć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 187.0,
+          "text": "Filtruj wyniki, aby wyświetlić tylko strony bloga."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 196.0,
+          "text": "No i tutaj dostaję całą instrukcję, jak dodać filtr i zweryfikować właśnie konkretne tutaj właśnie moje wpisy blogowe."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 205.0,
+          "text": "Czyli nad tabelą z danymi kliknij przycisk dodaj filtr, wybierz wymiar, ścieżka strony i klasa ekranu, typ dopasowania zawiera i blok."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 211.0,
+          "text": "Czyli tutaj jak mogę to mam możliwość dodania filtru."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 218.0,
+          "text": "Kolejnym krokiem będzie tutaj ustawienie tego filtru, czyli wybranie wymiaru, ścieżka strony i klasa ekranu."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 221.0,
+          "text": "Tutaj wybieram odpowiedni filtr."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 224.0,
+          "text": "Mogę wpisać właśnie sobie tutaj page."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 226.0,
+          "text": "Page path and screen class."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 227.0,
+          "text": "Tak to będzie po angielsku."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 230.0,
+          "text": "Tutaj typ dopasowania zawiera."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 233.0,
+          "text": "Typ dopasowania zawiera i wpisuję blog."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 236.0,
+          "text": "Bo faktycznie u mnie te strony zawierają blog."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 238.0,
+          "text": "I robię uwzględnij i voila."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 245.0,
+          "text": "Dostałem raport stron bloga, tego jaka jest ich skuteczność na mojej stronie internetowej."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 246.0,
+          "text": "Ale to nie wszystko."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 254.0,
+          "text": "Dalej dostałem informacje, jak przeanalizować te moje najpopularniejsze wpisy i na co zwrócić uwagę i jakie są kluczowe metryki."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 265.0,
+          "text": "Czyli dzięki temu nie muszę nawet rozumieć i wiedzieć, co tutaj zostało wypisane, bo zostało mi to przedstawione bezpośrednio przez Gemini'a, jako wynik mojego promptu."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 272.0,
+          "text": "I tak nie wiedząc, gdzie znajdę jakieś dane, mogę poprosić właśnie Gemini'a o to, żeby mnie nakierował."
+        },
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 274.0,
+          "text": "Powiedział właśnie, gdzie co znaleźć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 274.0,
+      "end_seconds": 356.0,
+      "start_time": "00:04:34",
+      "end_time": "00:05:56",
+      "text": "To był właśnie pierwszy przykład tego, jak mogę wykorzystać Google Analytics 4 jako takiego przewodnika po interfejsie Google Analytics 4, ale to nie wszystko. Google Analytics 4 wie dokładnie, co się znajduje na koncie Google Analytics i w sensie, jak to konto jest zbudowane i jakie są różnice pomiędzy różnymi raportami. I do tego też również możemy to wykorzystać. Wyobraźmy sobie sytuację, że wchodzimy na konto Google Analytics i chcemy sprawdzić informacje o pozyskaniu naszych użytkowników. Przechodząc w sekcję pozyskanie, widzimy, że mamy dwa raporty. Mamy raport pozyskania użytkowników i pozyskania ruchu. Właściwie, którym raportem powinniśmy się zająć? Jakie są różnice pomiędzy tymi raportami? Spytajmy Gemini o pomoc. Mam taki prosty prompt, ale wystarczający. Jaka jest dokładna różnica między raportem pozyskania użytkowników a raportem pozyskania ruchu w Google Analytics 4? Daj instrukcję, co chcę osiągnąć i jaki jest kontekst. I na końcu jeszcze takie dodatkowe wyjaśnienie. Proszę o wyjaśnienie, jakie metryki są prezentowane w każdym z tych raportów i co one oznaczają. Wysyłam taki prompt i zaraz zobaczymy, co Gemini nam odpowie. Na początek dostaliśmy wyjaśnienie, jaka jest ta kluczowa różnica, gdzie pierwszy raport pokazuje nam informację o pierwszym kontakcie użytkownika z naszą stroną, a drugi mówi nam o każdej wizycie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 282.0,
+          "text": "To był właśnie pierwszy przykład tego, jak mogę wykorzystać Google Analytics 4 jako takiego przewodnika po interfejsie Google Analytics 4, ale to nie wszystko."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 291.0,
+          "text": "Google Analytics 4 wie dokładnie, co się znajduje na koncie Google Analytics i w sensie, jak to konto jest zbudowane i jakie są różnice pomiędzy różnymi raportami."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 294.0,
+          "text": "I do tego też również możemy to wykorzystać."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 301.0,
+          "text": "Wyobraźmy sobie sytuację, że wchodzimy na konto Google Analytics i chcemy sprawdzić informacje o pozyskaniu naszych użytkowników."
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 305.0,
+          "text": "Przechodząc w sekcję pozyskanie, widzimy, że mamy dwa raporty."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 309.0,
+          "text": "Mamy raport pozyskania użytkowników i pozyskania ruchu."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 312.0,
+          "text": "Właściwie, którym raportem powinniśmy się zająć?"
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 316.0,
+          "text": "Jakie są różnice pomiędzy tymi raportami?"
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 318.0,
+          "text": "Spytajmy Gemini o pomoc."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 321.0,
+          "text": "Mam taki prosty prompt, ale wystarczający."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 326.0,
+          "text": "Jaka jest dokładna różnica między raportem pozyskania użytkowników a raportem pozyskania ruchu w Google Analytics 4?"
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 330.0,
+          "text": "Daj instrukcję, co chcę osiągnąć i jaki jest kontekst."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 332.0,
+          "text": "I na końcu jeszcze takie dodatkowe wyjaśnienie."
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 337.0,
+          "text": "Proszę o wyjaśnienie, jakie metryki są prezentowane w każdym z tych raportów i co one oznaczają."
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 344.0,
+          "text": "Wysyłam taki prompt i zaraz zobaczymy, co Gemini nam odpowie."
+        },
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 356.0,
+          "text": "Na początek dostaliśmy wyjaśnienie, jaka jest ta kluczowa różnica, gdzie pierwszy raport pokazuje nam informację o pierwszym kontakcie użytkownika z naszą stroną, a drugi mówi nam o każdej wizycie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 356.0,
+      "end_seconds": 445.0,
+      "start_time": "00:05:56",
+      "end_time": "00:07:25",
+      "text": "Dalej widzimy porównanie metryk, dalej właśnie mam opisane metryki w raporcie pozyskania użytkowników, opisane metryki w raporcie pozyskania ruchu, praktyczne przykłady na koniec wykorzystania właśnie tych dwóch raportów, do czego mogę każdy raport wykorzystać. Super, nie muszę iść na kurs z analityki internetowej, nie muszę szukać tych informacji gdzieś na YouTube, przeczesywać skomplikowanej dokumentacji, dokładną instrukcję dostałem tutaj bezpośrednio po wpisaniu zwykłego prompta w Gemini, czyli tutaj właśnie sztuczna inteligencja zadziałała jako taki mój prywatny nauczyciel korzystania z Google Analytics 4. To jednak nie ostatni przykład, jaki przygotowałem. Pracując w sklepie, na przykład w sklepie internetowym, zajmując się, nie wiem, social mediami czy marketingiem, jakieś pojęcie o tej analityce i co możemy w Google Analytics 4 znaleźć, mniej więcej możemy wiedzieć. Czy to za jakiś rozmów nawet przy kawie, czy za jakieś spotkań, szkoleń, konferencji itd. Ale może się okazać, że zajmujemy stanowisko, które jest niezwiązane bezpośrednio z działalnością taką internetową. Chodzi mi o to, że być może zajmujemy się na przykład zatowarowaniem sklepu internetowego. No i teraz pytanie, czy w Google Analytics 4 znajdę jakieś informacje, które mogą mi się przydać do lepszego podejmowania decyzji? Może zamiast pójść na kurs i zamiast przeszukiwać Internet, spytajmy Gemini o pomoc. Słuchajcie, wklejam taki prompt, gdzie daję kontekst i cel, jaki chcę osiągnąć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 372.0,
+          "text": "Dalej widzimy porównanie metryk, dalej właśnie mam opisane metryki w raporcie pozyskania użytkowników, opisane metryki w raporcie pozyskania ruchu, praktyczne przykłady na koniec wykorzystania właśnie tych dwóch raportów, do czego mogę każdy raport wykorzystać."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 394.0,
+          "text": "Super, nie muszę iść na kurs z analityki internetowej, nie muszę szukać tych informacji gdzieś na YouTube, przeczesywać skomplikowanej dokumentacji, dokładną instrukcję dostałem tutaj bezpośrednio po wpisaniu zwykłego prompta w Gemini, czyli tutaj właśnie sztuczna inteligencja zadziałała jako taki mój prywatny nauczyciel korzystania z Google Analytics 4."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 397.0,
+          "text": "To jednak nie ostatni przykład, jaki przygotowałem."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 409.0,
+          "text": "Pracując w sklepie, na przykład w sklepie internetowym, zajmując się, nie wiem, social mediami czy marketingiem, jakieś pojęcie o tej analityce i co możemy w Google Analytics 4 znaleźć, mniej więcej możemy wiedzieć."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 413.0,
+          "text": "Czy to za jakiś rozmów nawet przy kawie, czy za jakieś spotkań, szkoleń, konferencji itd."
+        },
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 421.0,
+          "text": "Ale może się okazać, że zajmujemy stanowisko, które jest niezwiązane bezpośrednio z działalnością taką internetową."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 426.0,
+          "text": "Chodzi mi o to, że być może zajmujemy się na przykład zatowarowaniem sklepu internetowego."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 433.0,
+          "text": "No i teraz pytanie, czy w Google Analytics 4 znajdę jakieś informacje, które mogą mi się przydać do lepszego podejmowania decyzji?"
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 438.0,
+          "text": "Może zamiast pójść na kurs i zamiast przeszukiwać Internet, spytajmy Gemini o pomoc."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 445.0,
+          "text": "Słuchajcie, wklejam taki prompt, gdzie daję kontekst i cel, jaki chcę osiągnąć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 445.0,
+      "end_seconds": 532.0,
+      "start_time": "00:07:25",
+      "end_time": "00:08:52",
+      "text": "Pracuję jako specjalista do spraw planowania i zatowarowania w sklepie internetowym. Pytanie, czy istnieją w Google Analytics 4 raporty lub metryki, które mogą pomóc mi w efektywniejszym planowaniu stanów magazynowych i przewidywaniu popytu na produkty. Ja czytam, przedstawiam te prompty, żebyście je dobrze zrozumieli i zwracam uwagę, co jest istotnego w tych promptach, bo one są niedługie, ale jednak ich budowa jest dość charakterystyczna. Kontekst i cel zawsze tutaj musi się znaleźć. No i na końcu interesują mnie w szczególności dane dotyczące popularności produktów. Proszę o wskazanie konkretnych raportów i metryk. No i zobaczymy, czy w ogóle dla takich osób, które nie robią niczego w samym sklepie internetowym, nie ustawiają banerów, nie ustawiają kampanii, coś w Google Analytics 4 może ciekawego się znaleźć. I dostaliśmy odpowiedź. Oczywiście, Google Analytics 4 jest potężnym narzędziem, które przy odpowiedniej konfiguracji dostarcza niezwykle cennych danych do planowania zatowarowania. No i dostałem konkretne analizy, które mogę wykonać. Na przykład analiza popularności produktu. Mam informacje, gdzie szukać tych danych na moim koncie Google Analytics 4. Mam opisane, jakie są kluczowe metryki, z których powinienem skorzystać. Mam kolejny raport, kolejną analizę, zrozumienie zachowań zakupowych. Też mam informacje, gdzie szukać tych danych. Jakie są przydatne raporty i techniki, i też opis tego, jak z tego skorzystać. Kolejne raporty, tak, sezonowości i jeszcze metryki prognostyczne, które pojawiają się w Google Analytics 4.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 449.0,
+          "text": "Pracuję jako specjalista do spraw planowania i zatowarowania w sklepie internetowym."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 459.0,
+          "text": "Pytanie, czy istnieją w Google Analytics 4 raporty lub metryki, które mogą pomóc mi w efektywniejszym planowaniu stanów magazynowych i przewidywaniu popytu na produkty."
+        },
+        {
+          "start_seconds": 459.0,
+          "end_seconds": 470.0,
+          "text": "Ja czytam, przedstawiam te prompty, żebyście je dobrze zrozumieli i zwracam uwagę, co jest istotnego w tych promptach, bo one są niedługie, ale jednak ich budowa jest dość charakterystyczna."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 473.0,
+          "text": "Kontekst i cel zawsze tutaj musi się znaleźć."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 477.0,
+          "text": "No i na końcu interesują mnie w szczególności dane dotyczące popularności produktów."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 480.0,
+          "text": "Proszę o wskazanie konkretnych raportów i metryk."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 492.0,
+          "text": "No i zobaczymy, czy w ogóle dla takich osób, które nie robią niczego w samym sklepie internetowym, nie ustawiają banerów, nie ustawiają kampanii, coś w Google Analytics 4 może ciekawego się znaleźć."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 493.0,
+          "text": "I dostaliśmy odpowiedź."
+        },
+        {
+          "start_seconds": 493.0,
+          "end_seconds": 502.0,
+          "text": "Oczywiście, Google Analytics 4 jest potężnym narzędziem, które przy odpowiedniej konfiguracji dostarcza niezwykle cennych danych do planowania zatowarowania."
+        },
+        {
+          "start_seconds": 502.0,
+          "end_seconds": 506.0,
+          "text": "No i dostałem konkretne analizy, które mogę wykonać."
+        },
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 508.0,
+          "text": "Na przykład analiza popularności produktu."
+        },
+        {
+          "start_seconds": 508.0,
+          "end_seconds": 511.0,
+          "text": "Mam informacje, gdzie szukać tych danych na moim koncie Google Analytics 4."
+        },
+        {
+          "start_seconds": 511.0,
+          "end_seconds": 515.0,
+          "text": "Mam opisane, jakie są kluczowe metryki, z których powinienem skorzystać."
+        },
+        {
+          "start_seconds": 515.0,
+          "end_seconds": 519.0,
+          "text": "Mam kolejny raport, kolejną analizę, zrozumienie zachowań zakupowych."
+        },
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 521.0,
+          "text": "Też mam informacje, gdzie szukać tych danych."
+        },
+        {
+          "start_seconds": 521.0,
+          "end_seconds": 525.0,
+          "text": "Jakie są przydatne raporty i techniki, i też opis tego, jak z tego skorzystać."
+        },
+        {
+          "start_seconds": 525.0,
+          "end_seconds": 532.0,
+          "text": "Kolejne raporty, tak, sezonowości i jeszcze metryki prognostyczne, które pojawiają się w Google Analytics 4."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 532.0,
+      "end_seconds": 619.0,
+      "start_time": "00:08:52",
+      "end_time": "00:10:19",
+      "text": "Czyli dostałem od razu taką instrukcję, gdzie i jakie dane mogą mi się przydać w mojej codziennej pracy. Oczywiście teraz mógłbym wejść głębiej i poprosić tutaj AI o wytłumaczenie, gdzie te raporty dokładnie się znajdują i jakie są tam metryki, co one oznaczają, czyli wracając do tego pierwszego przykładu, poprosić tu o wyjaśnienie tych wszystkich rzeczy i eksplorować tą analitykę po to, żeby otrzymać te najważniejsze informacje, które mi są potrzebne do codziennej pracy. Ale to jeszcze nie koniec. Spójrzmy jeszcze na ostatni przykład, który przygotowałem. Wyobraźmy sobie taką sytuację, że siedzimy w biurze przy komputerze i nagle wpada szef i pilnie prosi nas o jakieś dane, o jakiś raport. Jeżeli nie mamy biegłości w korzystaniu z Google Analytics, nie wiemy, gdzie co kliknąć i gdzie faktycznie są jakieś dane, to możemy trochę spanikować, bo za 15 minut szef ma calla i bardzo pilnie potrzebuje tych informacji, żeby szybko je otrzymać. No to tak naprawdę nie wiedząc, gdzie te dane się znajdują, no możemy szybko starać się znaleźć odpowiedź w Internecie, ale wiecie, w Internecie nie zawsze łatwo jest coś znaleźć, ale na szczęście znowu w tym przypadku przychodzi nam z pomocą AI i możemy na przykład napisać taki prompt, tutaj mam przygotowany. Mój szef poprosił mnie o przygotowanie raportów Google Analytics 4, który pokazywałby dzienną liczbę wejść na naszą stronę internetową z Facebooka. Jak mogę skonfigurować taki raport, aby wyświetlał dane dzień po dniu dla określonego zakresu dat. Zobaczcie, krótki prompt, ale bardzo konkretnie podałem czego potrzebuję, jakich danych, jak one powinny wyglądać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 532.0,
+          "end_seconds": 538.0,
+          "text": "Czyli dostałem od razu taką instrukcję, gdzie i jakie dane mogą mi się przydać w mojej codziennej pracy."
+        },
+        {
+          "start_seconds": 538.0,
+          "end_seconds": 558.0,
+          "text": "Oczywiście teraz mógłbym wejść głębiej i poprosić tutaj AI o wytłumaczenie, gdzie te raporty dokładnie się znajdują i jakie są tam metryki, co one oznaczają, czyli wracając do tego pierwszego przykładu, poprosić tu o wyjaśnienie tych wszystkich rzeczy i eksplorować tą analitykę po to, żeby otrzymać te najważniejsze informacje, które mi są potrzebne do codziennej pracy."
+        },
+        {
+          "start_seconds": 558.0,
+          "end_seconds": 559.0,
+          "text": "Ale to jeszcze nie koniec."
+        },
+        {
+          "start_seconds": 559.0,
+          "end_seconds": 562.0,
+          "text": "Spójrzmy jeszcze na ostatni przykład, który przygotowałem."
+        },
+        {
+          "start_seconds": 562.0,
+          "end_seconds": 570.0,
+          "text": "Wyobraźmy sobie taką sytuację, że siedzimy w biurze przy komputerze i nagle wpada szef i pilnie prosi nas o jakieś dane, o jakiś raport."
+        },
+        {
+          "start_seconds": 570.0,
+          "end_seconds": 583.0,
+          "text": "Jeżeli nie mamy biegłości w korzystaniu z Google Analytics, nie wiemy, gdzie co kliknąć i gdzie faktycznie są jakieś dane, to możemy trochę spanikować, bo za 15 minut szef ma calla i bardzo pilnie potrzebuje tych informacji, żeby szybko je otrzymać."
+        },
+        {
+          "start_seconds": 583.0,
+          "end_seconds": 600.0,
+          "text": "No to tak naprawdę nie wiedząc, gdzie te dane się znajdują, no możemy szybko starać się znaleźć odpowiedź w Internecie, ale wiecie, w Internecie nie zawsze łatwo jest coś znaleźć, ale na szczęście znowu w tym przypadku przychodzi nam z pomocą AI i możemy na przykład napisać taki prompt, tutaj mam przygotowany."
+        },
+        {
+          "start_seconds": 600.0,
+          "end_seconds": 608.0,
+          "text": "Mój szef poprosił mnie o przygotowanie raportów Google Analytics 4, który pokazywałby dzienną liczbę wejść na naszą stronę internetową z Facebooka."
+        },
+        {
+          "start_seconds": 608.0,
+          "end_seconds": 613.0,
+          "text": "Jak mogę skonfigurować taki raport, aby wyświetlał dane dzień po dniu dla określonego zakresu dat."
+        },
+        {
+          "start_seconds": 613.0,
+          "end_seconds": 619.0,
+          "text": "Zobaczcie, krótki prompt, ale bardzo konkretnie podałem czego potrzebuję, jakich danych, jak one powinny wyglądać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 619.0,
+      "end_seconds": 703.0,
+      "start_time": "00:10:19",
+      "end_time": "00:11:43",
+      "text": "Chciałbym również wiedzieć, jak mogę wyeksportować ten raport do formatu, który można łatwo udostępnić. No i oczywiście zaraz powinienem otrzymać instrukcję, jak taki raport przygotować i jak go szybko wyklikać tutaj w Google Analytics. Oczywiście dostałem tu krok po kroku instrukcję takiego przygotowania raportu, czyli mam informację, do jakiej sekcji powinienem przejść, mam informację, jakie zmienne, jak skonfigurować taki raport. Mam możliwość ustawienia układu tego raportu, jeszcze wyfiltrowania odpowiednich danych, i wybrania odpowiedniego zakresu dat, a następnie informację, jak dany raport wyeksportować. Czyli właśnie nie muszę teraz jakby być ekspertem w tym interfejsie Analyticsa. Wystarczy mi jedynie wiedzieć, jakie dane się tam znajdują, że są poprawne i że mogę z nich skorzystać i wtedy jak potrzebuję jakiś konkretny raport, to proszę Gemini czy jakikolwiek inny model o pomoc i on daje mi wtedy konkretną instrukcję krok po kroku, jak tutaj zrealizować cel, który mamy. No i oczywiście znowu tutaj przypominam, że jeżeli czegoś byśmy nie wiedzieli, jakiś krok byłby niejasny, to dalej w promptcie możemy o to dopytać. Podsumowując, to były przykłady, jak możemy wykorzystać sztuczną inteligencję, w tym przypadku Gemini, jako naszego takiego asystenta w korzystaniu z Google Analytics 4. Mam nadzieję, że te przykłady były inspirujące. Jeżeli do tej pory nie korzystałeś/korzystałaś z Google Analytics 4 w swojej codziennej pracy, to zachęcam Cię do tego, żeby poeksperymentować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 619.0,
+          "end_seconds": 624.0,
+          "text": "Chciałbym również wiedzieć, jak mogę wyeksportować ten raport do formatu, który można łatwo udostępnić."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 631.0,
+          "text": "No i oczywiście zaraz powinienem otrzymać instrukcję, jak taki raport przygotować i jak go szybko wyklikać tutaj w Google Analytics."
+        },
+        {
+          "start_seconds": 631.0,
+          "end_seconds": 642.0,
+          "text": "Oczywiście dostałem tu krok po kroku instrukcję takiego przygotowania raportu, czyli mam informację, do jakiej sekcji powinienem przejść, mam informację, jakie zmienne, jak skonfigurować taki raport."
+        },
+        {
+          "start_seconds": 642.0,
+          "end_seconds": 655.0,
+          "text": "Mam możliwość ustawienia układu tego raportu, jeszcze wyfiltrowania odpowiednich danych, i wybrania odpowiedniego zakresu dat, a następnie informację, jak dany raport wyeksportować."
+        },
+        {
+          "start_seconds": 655.0,
+          "end_seconds": 661.0,
+          "text": "Czyli właśnie nie muszę teraz jakby być ekspertem w tym interfejsie Analyticsa."
+        },
+        {
+          "start_seconds": 661.0,
+          "end_seconds": 678.0,
+          "text": "Wystarczy mi jedynie wiedzieć, jakie dane się tam znajdują, że są poprawne i że mogę z nich skorzystać i wtedy jak potrzebuję jakiś konkretny raport, to proszę Gemini czy jakikolwiek inny model o pomoc i on daje mi wtedy konkretną instrukcję krok po kroku, jak tutaj zrealizować cel, który mamy."
+        },
+        {
+          "start_seconds": 678.0,
+          "end_seconds": 686.0,
+          "text": "No i oczywiście znowu tutaj przypominam, że jeżeli czegoś byśmy nie wiedzieli, jakiś krok byłby niejasny, to dalej w promptcie możemy o to dopytać."
+        },
+        {
+          "start_seconds": 686.0,
+          "end_seconds": 695.0,
+          "text": "Podsumowując, to były przykłady, jak możemy wykorzystać sztuczną inteligencję, w tym przypadku Gemini, jako naszego takiego asystenta w korzystaniu z Google Analytics 4."
+        },
+        {
+          "start_seconds": 695.0,
+          "end_seconds": 697.0,
+          "text": "Mam nadzieję, że te przykłady były inspirujące."
+        },
+        {
+          "start_seconds": 697.0,
+          "end_seconds": 703.0,
+          "text": "Jeżeli do tej pory nie korzystałeś/korzystałaś z Google Analytics 4 w swojej codziennej pracy, to zachęcam Cię do tego, żeby poeksperymentować."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 703.0,
+      "end_seconds": 733.0,
+      "start_time": "00:11:43",
+      "end_time": "00:12:13",
+      "text": "Na początek zapytać się Gemini o to, jakie dane mogą być przydatne w Twojej pracy, do jakich raportów pozaglądać, a później, jeżeli nie wiesz, gdzie to znaleźć, to właśnie zapytać się o te ścieżki, a na końcu zapytać o to, jakie dane są dla Ciebie najistotniejsze, co z nich wynika i co one oznaczają. Zdecydowanie wszystko czego potrzebujesz, otrzymasz właśnie w odpowiedzi od tutaj naszego modelu AI. Mam nadzieję, że ta lekcja była dla Ciebie inspirująca, więc teraz przejdźmy do kolejnej lekcji, w której pokażę Ci już w konkretnych analizach, jak wykorzystać właśnie tutaj AI do tego, żeby pogłębić i lepiej zrozumieć nasze dane.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 703.0,
+          "end_seconds": 721.0,
+          "text": "Na początek zapytać się Gemini o to, jakie dane mogą być przydatne w Twojej pracy, do jakich raportów pozaglądać, a później, jeżeli nie wiesz, gdzie to znaleźć, to właśnie zapytać się o te ścieżki, a na końcu zapytać o to, jakie dane są dla Ciebie najistotniejsze, co z nich wynika i co one oznaczają."
+        },
+        {
+          "start_seconds": 721.0,
+          "end_seconds": 728.0,
+          "text": "Zdecydowanie wszystko czego potrzebujesz, otrzymasz właśnie w odpowiedzi od tutaj naszego modelu AI."
+        },
+        {
+          "start_seconds": 728.0,
+          "end_seconds": 733.0,
+          "text": "Mam nadzieję, że ta lekcja była dla Ciebie inspirująca, więc teraz przejdźmy do kolejnej lekcji, w której pokażę Ci już w konkretnych analizach, jak wykorzystać właśnie tutaj AI do tego, żeby pogłębić i lepiej zrozumieć nasze dane."
+        }
+      ]
+    }
+  ]
+}

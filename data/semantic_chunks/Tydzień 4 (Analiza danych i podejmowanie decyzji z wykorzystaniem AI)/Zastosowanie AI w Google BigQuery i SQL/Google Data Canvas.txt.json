@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Zastosowanie AI w Google BigQuery i SQL",
+    "video_name": "Google Data Canvas.txt",
+    "chunks_number": 5,
+    "segments_source_count": 46
+  },
+  "chunking_config": {
+    "initial_segments": 46,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 83.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:23",
+      "text": "W tej lekcji chciałem Ci pokazać kolejne rozwiązanie AI, które jest dostępne na Twoim koncie Google BigQuery, a konkretnie BigQuery data canvas. Jest to takie narzędzie, które ułatwi i pozwoli Ci włączyć dane, które masz w poszczególnych tabelach i na podstawie właśnie połączonych danych wyciągnąć informacje, których szukasz, a wszystko z pomocą AI. To przejdźmy w takim razie do praktyki. Jestem na moim koncie Google BigQuery i tutaj chciałbym teraz stworzyć właśnie nowy data canvas. W tym celu wybieram tutaj taką strzałeczkę na górze w tej mojej liście elementów i mogę wybrać opcję Data Canvas. Data Canvas to jest właśnie taki specjalny nowy panel graficzny, który w łatwy sposób z pomocą AI pomoże mi połączyć dane, które mam na przykład w różnych tabelach. Jeżeli po kliknięciu tego data canvas nie masz możliwości, nie widzisz takiego widoku, to prawdopodobnie trzeba kliknąć uruchom data canvas, czyli enable data canvas i po kliknięciu tego przycisku pojawi się taki panel, gdzie trzeba kilka razy kliknąć po prostu włącz, czyli enable i wtedy już będziemy do tego data canvas również mieli dostęp. Jestem w tym panelu – jak z niego korzystać?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "W tej lekcji chciałem Ci pokazać kolejne rozwiązanie AI, które jest dostępne na Twoim koncie Google BigQuery, a konkretnie BigQuery data canvas."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 29.0,
+          "text": "Jest to takie narzędzie, które ułatwi i pozwoli Ci włączyć dane, które masz w poszczególnych tabelach i na podstawie właśnie połączonych danych wyciągnąć informacje, których szukasz, a wszystko z pomocą AI."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 31.0,
+          "text": "To przejdźmy w takim razie do praktyki."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 38.0,
+          "text": "Jestem na moim koncie Google BigQuery i tutaj chciałbym teraz stworzyć właśnie nowy data canvas."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 47.0,
+          "text": "W tym celu wybieram tutaj taką strzałeczkę na górze w tej mojej liście elementów i mogę wybrać opcję Data Canvas."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 57.0,
+          "text": "Data Canvas to jest właśnie taki specjalny nowy panel graficzny, który w łatwy sposób z pomocą AI pomoże mi połączyć dane, które mam na przykład w różnych tabelach."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 80.0,
+          "text": "Jeżeli po kliknięciu tego data canvas nie masz możliwości, nie widzisz takiego widoku, to prawdopodobnie trzeba kliknąć uruchom data canvas, czyli enable data canvas i po kliknięciu tego przycisku pojawi się taki panel, gdzie trzeba kilka razy kliknąć po prostu włącz, czyli enable i wtedy już będziemy do tego data canvas również mieli dostęp."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 83.0,
+          "text": "Jestem w tym panelu – jak z niego korzystać?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 83.0,
+      "end_seconds": 168.0,
+      "start_time": "00:01:23",
+      "end_time": "00:02:48",
+      "text": "Na samym początku powinniśmy dodać tabele danych, z których chcemy skorzystać i wymyśliłem sobie taki przykład na podstawie tutaj właśnie moich tabel przykładowych e-commerce, że chciałbym wyciągnąć informację o tym, adresy e-mail użytkowników, którzy w historii mojego sklepu zrobili tylko jedno zamówienie. I chciałem np. później zrobić do nich jakąś kampanię e-mail marketingową. Jak mogę zobaczyć, mam tabelę orders. Tutaj ją sobie zobaczymy. Jak widzicie, mam tabelę orders, w której mam informacje o ID zamówienia, ID użytkownika, który wykonał to zamówienie, więc dzięki temu mogę wyciągnąć listę klientów, którzy wykonali tylko jedno zamówienie. Ale nie mam tu informacji o adresie e-mail. Adres e-mail mam w tabeli users, tylko tutaj z kolei nie mam pola user ID, ale mam pole ID, które jest tym samym, ale nazywa się inaczej. Właśnie dzięki data canvas będziemy mogli te dwie tabele ze sobą połączyć i wyciągnąć informacje, których potrzebujemy. Wracam więc do mojego Data Canvas. No i tutaj na samym początku muszę dodać te dwie tabele, czyli orders i users, z których będę chciał skorzystać. Na początek klikam DODAJ TABELĘ.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 106.0,
+          "text": "Na samym początku powinniśmy dodać tabele danych, z których chcemy skorzystać i wymyśliłem sobie taki przykład na podstawie tutaj właśnie moich tabel przykładowych e-commerce, że chciałbym wyciągnąć informację o tym, adresy e-mail użytkowników, którzy w historii mojego sklepu zrobili tylko jedno zamówienie."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 110.0,
+          "text": "I chciałem np. później zrobić do nich jakąś kampanię e-mail marketingową."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 113.0,
+          "text": "Jak mogę zobaczyć, mam tabelę orders."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 122.0,
+          "text": "Tutaj ją sobie zobaczymy."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 136.0,
+          "text": "Jak widzicie, mam tabelę orders, w której mam informacje o ID zamówienia, ID użytkownika, który wykonał to zamówienie, więc dzięki temu mogę wyciągnąć listę klientów, którzy wykonali tylko jedno zamówienie."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 139.0,
+          "text": "Ale nie mam tu informacji o adresie e-mail."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 147.0,
+          "text": "Adres e-mail mam w tabeli users, tylko tutaj z kolei nie mam pola user ID, ale mam pole ID, które jest tym samym, ale nazywa się inaczej."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 153.0,
+          "text": "Właśnie dzięki data canvas będziemy mogli te dwie tabele ze sobą połączyć i wyciągnąć informacje, których potrzebujemy."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 155.0,
+          "text": "Wracam więc do mojego Data Canvas."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 165.0,
+          "text": "No i tutaj na samym początku muszę dodać te dwie tabele, czyli orders i users, z których będę chciał skorzystać."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 168.0,
+          "text": "Na początek klikam DODAJ TABELĘ."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 168.0,
+      "end_seconds": 250.0,
+      "start_time": "00:02:48",
+      "end_time": "00:04:10",
+      "text": "Wyszukuję tutaj tabele, których potrzebuję albo mam również tutaj spis tabel, z których ostatnio korzystałem. Wybieram więc tabelę ORDERS i dostaję podgląd tej tabeli, tak jakbym ją sobie wyświetlał tutaj w Google BigQuery. I tutaj na samym dole, poniżej tej tabeli, mam kilka opcji, co mogę z tą tabelą zrobić. Mogę napisać query SQL, żeby jakieś dane tutaj wyciągnąć. Mogę tutaj poprosić AI o wykonywanie zaawansowanej analizy na podstawie tych danych, albo mogę połączyć tę tabelę właśnie z inną tabelą, co właśnie sobie teraz zrobimy. Klikam więc Join i wybieram tabelę, z którą chcę to połączyć. Nie ma tutaj tabeli USERS, bo nie jest ona jedną z tabel, które ostatnio wykorzystywałem, więc klikam Search for Tables i tutaj właśnie mogę wpisać moją tabelę USERS. Ważne jest to, że musiałem przełączyć się na publiczny zbiór danych i widzę, że tutaj mam właśnie tę opcję theLook eCommerce users, to jest ta tabela, zaznaczam ją, klikam OK. Jak widzicie, teraz mam te dwie tabele i mogę je tutaj połączyć. I teraz jak chciałbym je połączyć? Muszę to opisać właśnie tutaj językiem naturalnym i na podstawie tego AI napisze mi SQL łączącego te dwie tabele. Przejdźmy w takim razie do napisania odpowiedniego promptu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 174.0,
+          "text": "Wyszukuję tutaj tabele, których potrzebuję albo mam również tutaj spis tabel, z których ostatnio korzystałem."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 182.0,
+          "text": "Wybieram więc tabelę ORDERS i dostaję podgląd tej tabeli, tak jakbym ją sobie wyświetlał tutaj w Google BigQuery."
+        },
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 187.0,
+          "text": "I tutaj na samym dole, poniżej tej tabeli, mam kilka opcji, co mogę z tą tabelą zrobić."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 190.0,
+          "text": "Mogę napisać query SQL, żeby jakieś dane tutaj wyciągnąć."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 200.0,
+          "text": "Mogę tutaj poprosić AI o wykonywanie zaawansowanej analizy na podstawie tych danych, albo mogę połączyć tę tabelę właśnie z inną tabelą, co właśnie sobie teraz zrobimy."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 204.0,
+          "text": "Klikam więc Join i wybieram tabelę, z którą chcę to połączyć."
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 218.0,
+          "text": "Nie ma tutaj tabeli USERS, bo nie jest ona jedną z tabel, które ostatnio wykorzystywałem, więc klikam Search for Tables i tutaj właśnie mogę wpisać moją tabelę USERS."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 229.0,
+          "text": "Ważne jest to, że musiałem przełączyć się na publiczny zbiór danych i widzę, że tutaj mam właśnie tę opcję theLook eCommerce users, to jest ta tabela, zaznaczam ją, klikam OK."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 236.0,
+          "text": "Jak widzicie, teraz mam te dwie tabele i mogę je tutaj połączyć."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 238.0,
+          "text": "I teraz jak chciałbym je połączyć?"
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 246.0,
+          "text": "Muszę to opisać właśnie tutaj językiem naturalnym i na podstawie tego AI napisze mi SQL łączącego te dwie tabele."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 250.0,
+          "text": "Przejdźmy w takim razie do napisania odpowiedniego promptu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 250.0,
+      "end_seconds": 339.0,
+      "start_time": "00:04:10",
+      "end_time": "00:05:39",
+      "text": "Napisałem prompt, który tutaj ma mi pomóc w otrzymaniu tego co potrzebuję, a mianowicie poprosiłem tutaj AI po to, żeby połączył tabelę orders dodając do niej informację o adresie e-mail użytkowników, łącząc użytkowników poprzez pole user ID oraz ID. I tutaj proszę go o wygenerowania odpowiedniego SQL. Dostałem informację tutaj, którą potrzebuję. No i teraz właśnie mogę uruchomić takie zapytanie SQL. W rezultacie dostaję tabelę właśnie zamówień wraz z adresem e-mail użytkowników i teraz na podstawie już takiej połączonej tabeli mogę zrobić kolejne zapytanie SQL po to, żeby wyciągnął mi informację o klientach, którzy zrobili tylko jedno zamówienie, wraz z adresem e-mail. Napisałem taki prompt. Potrzebuję adresów e-mail użytkowników, user ID, którzy zrobili tylko jedno zamówienie. Order ID. Usuwam to, co jest tutaj, po to, żeby wygenerował mi odpowiedni skrypt SQL-a i nie wstawiał go w to, co jest, tylko po prostu uzupełnił całą treść.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 268.0,
+          "text": "Napisałem prompt, który tutaj ma mi pomóc w otrzymaniu tego co potrzebuję, a mianowicie poprosiłem tutaj AI po to, żeby połączył tabelę orders dodając do niej informację o adresie e-mail użytkowników, łącząc użytkowników poprzez pole user ID oraz ID."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 277.0,
+          "text": "I tutaj proszę go o wygenerowania odpowiedniego SQL."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 281.0,
+          "text": "Dostałem informację tutaj, którą potrzebuję."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 291.0,
+          "text": "No i teraz właśnie mogę uruchomić takie zapytanie SQL."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 312.0,
+          "text": "W rezultacie dostaję tabelę właśnie zamówień wraz z adresem e-mail użytkowników i teraz na podstawie już takiej połączonej tabeli mogę zrobić kolejne zapytanie SQL po to, żeby wyciągnął mi informację o klientach, którzy zrobili tylko jedno zamówienie, wraz z adresem e-mail."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 316.0,
+          "text": "Napisałem taki prompt."
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 323.0,
+          "text": "Potrzebuję adresów e-mail użytkowników, user ID, którzy zrobili tylko jedno zamówienie. Order ID."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 339.0,
+          "text": "Usuwam to, co jest tutaj, po to, żeby wygenerował mi odpowiedni skrypt SQL-a i nie wstawiał go w to, co jest, tylko po prostu uzupełnił całą treść."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 339.0,
+      "end_seconds": 403.0,
+      "start_time": "00:05:39",
+      "end_time": "00:06:43",
+      "text": "I w rezultacie dostałem adresy e-mail użytkowników, właśnie, którzy zrobili tylko jedno zamówienie i teraz mogę te adresy e-mail wykorzystać np. w moich działaniach e-mail marketingowych, czy marketing automation, żeby zachęcić ich do powrotu do mojego sklepu. Oprócz tego, w data canvas, oprócz łączenia danych, mogę również go poprosić o odpowiednią wizualizację danych, o zaawansowane analizy, o również wygenerowanie takich wniosków na podstawie danych. Oczywiście na podstawie tych danych, samych adresów e-mail, dużo wniosków nie otrzymam, ale na podstawie innych połączonych danych mógłbym poprosić o dodatkowe raporty, o wizualizacje, żeby dowiedzieć się, po prostu wyciągnąć z tych danych jak najwięcej. To czego ja głównie korzystam z data canvas, co jest tutaj najfajniejsze, to jest właśnie to łączenie poszczególnych tabel, po prostu wykonując zwykłe zapytanie SQL. Ale oczywiście pamiętajcie, że tabele najpierw musimy mieć tutaj już bezpośrednio dostępne w Google BigQuery. No dobra, tak właśnie wyglądało data canvas. Mam nadzieję, że to narzędzie Cię zainspirowało, podobało Ci się i że zachęciłem Cię do przetestowania go u siebie, na Twoich danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 354.0,
+          "text": "I w rezultacie dostałem adresy e-mail użytkowników, właśnie, którzy zrobili tylko jedno zamówienie i teraz mogę te adresy e-mail wykorzystać np. w moich działaniach e-mail marketingowych, czy marketing automation, żeby zachęcić ich do powrotu do mojego sklepu."
+        },
+        {
+          "start_seconds": 354.0,
+          "end_seconds": 367.0,
+          "text": "Oprócz tego, w data canvas, oprócz łączenia danych, mogę również go poprosić o odpowiednią wizualizację danych, o zaawansowane analizy, o również wygenerowanie takich wniosków na podstawie danych."
+        },
+        {
+          "start_seconds": 367.0,
+          "end_seconds": 381.0,
+          "text": "Oczywiście na podstawie tych danych, samych adresów e-mail, dużo wniosków nie otrzymam, ale na podstawie innych połączonych danych mógłbym poprosić o dodatkowe raporty, o wizualizacje, żeby dowiedzieć się, po prostu wyciągnąć z tych danych jak najwięcej."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 389.0,
+          "text": "To czego ja głównie korzystam z data canvas, co jest tutaj najfajniejsze, to jest właśnie to łączenie poszczególnych tabel, po prostu wykonując zwykłe zapytanie SQL."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 396.0,
+          "text": "Ale oczywiście pamiętajcie, że tabele najpierw musimy mieć tutaj już bezpośrednio dostępne w Google BigQuery."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 398.0,
+          "text": "No dobra, tak właśnie wyglądało data canvas."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 403.0,
+          "text": "Mam nadzieję, że to narzędzie Cię zainspirowało, podobało Ci się i że zachęciłem Cię do przetestowania go u siebie, na Twoich danych."
+        }
+      ]
+    }
+  ]
+}

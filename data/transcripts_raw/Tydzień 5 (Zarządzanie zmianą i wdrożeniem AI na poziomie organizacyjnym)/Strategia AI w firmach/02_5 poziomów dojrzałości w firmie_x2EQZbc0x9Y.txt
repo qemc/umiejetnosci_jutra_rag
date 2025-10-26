@@ -1,0 +1,1682 @@
+00:06 Po tym jak przyjrzeliśmy się
+przyczynom wdrożenia AI,
+00:09 naturalne pytanie brzmi,
+jak właściwie wygląda ta droga?
+00:13 Jak firmy przechodzą od pierwszych eksperymentów
+do zaawansowanych wdrożeń?
+00:18 Eksperci z Gartnera
+stworzyli model dojrzałości AI,
+00:22 który świetnie pokazuje tę drogę.
+00:24 Wyobraźcie sobie to jako mapę rozwoju,
+gdzie mamy pięć wyraźnych poziomów.
+00:29 Przyjrzyjmy się każdemu z nich.
+00:31 Poziom pierwszy to pierwsze kroki.
+00:34 To jak nauka jazdy na rowerze z bocznymi kółkami.
+00:37 Firma zaczyna dostrzegać
+potencjał AI w kontekście biznesowym.
+00:41 Pojawiają się pierwsze weekendowe projekty.
+00:43 Dokładnie jak ten sklep meblowy z Poznania,
+o którym mówiliśmy wcześniej.
+00:48 Jeden prompt,
+jedna automatyzacja, pierwszy sukces.
+00:52 Poziom drugi, podstawowa automatyzacja.
+00:56 Tutaj firma zaczyna świadomie wykorzystywać AI
+do konkretnych, pojedynczych procesów.
+01:01 To już nie są eksperymenty weekendowe,
+ale przemyślane projekty.
+01:04 Przykład?
+01:06 Bank automatyzujący kategoryzację przelewów
+01:08 albo e-commerce
+wykorzystujący AI do tagowania produktów.
+01:12 Proste, ale efektywne zastosowania.
+01:16 Poziom trzeci to integracja AI.
+01:19 Tu zaczyna się prawdziwa zabawa.
+01:21 Firmy nie tylko automatyzują pojedyncze procesy,
+01:24 ale zaczynają wbudowywać AI
+w istniejące produkty i narzędzia.
+01:28 Pojawiają się pierwsze
+end-to-end zautomatyzowane procesy.
+01:32 To jak przejście od automatycznych świateł w domu
+01:35 do prawdziwego smart home'u,
+gdzie wszystkie systemy ze sobą współpracują.
+01:40 Poziom czwarty, zaawansowane wdrożenia.
+01:43 AI staje się
+kluczowym elementem wielu procesów w firmie.
+01:47 To nie tylko automatyzacja czy usprawnienia.
+01:50 To obudowanie całych produktów
+opartych o sztuczną inteligencję.
+01:54 Pomyślcie o Allegro
+i ich systemie rekomendacji,
+01:58 który łączy dane o zachowaniach użytkowników,
+historie zakupów oraz trendy rynkowe.
+02:03 I wreszcie poziom piąty – AI First.
+02:07 To najwyższy poziom dojrzałości,
+02:09 gdzie cały model biznesowy
+jest zbudowany wokół AI.
+02:12 Przykład? Netflix, o którym mówiliśmy,
+02:15 gdzie każdy aspekt doświadczenia użytkownika
+jest personalizowany przez AI,
+02:19 od doboru treści po miniaturki filmów.
+02:22 Co ciekawe, te poziomy nie są jak schody,
+po których musicie wspinać się krok po kroku.
+02:27 Możecie mieć
+różne części organizacji na różnych poziomach.
+02:31 Wasz dział obsługi klienta
+może być na poziomie drugim z prostym chatbotem,
+02:36 podczas gdy dział produktowy już eksperymentuje
+02:39 z zaawansowanymi rozwiązaniami
+z poziomu czwartego.
+02:42 Kluczowe jest zrozumienie,
+gdzie jesteście teraz
+02:46 i jaki powinien być Wasz następny krok.
+02:49 Bo wiecie, co jest najgorsze w AI?
+02:52 Próba przeskoczenia zbyt wielu poziomów naraz.
+02:55 To jak próba nauczenia się
+jazdy przez wejście na tor wyścigowy –
+02:59 może skończyć się boleśnie.
+03:03 Na potrzeby naszego kursu skupimy się
+szczególnie na poziomach pierwszym i drugim.
+03:08 Dlaczego?
+03:09 Bo to właśnie te poziomy
+mają najbardziej praktyczne zastosowanie
+03:12 dla większości organizacji.
+03:15 Nie każda firma musi,
+czy nawet powinna dążyć do bycia drugim Netflixem.
+03:19 Dla wielu z Was największą wartość biznesową
+03:23 przyniosą właśnie
+te pierwsze poziomy dojrzałości AI.
+03:26 Pomyślcie o tym tak.
+03:28 Te pierwsze dwa poziomy
+to jak złote żniwa efektywności.
+03:31 To tutaj często znajdziecie
+najszybszy zwrot z inwestycji
+03:34 i najmniej skomplikowane wdrożenia.
+03:36 To właśnie na tych poziomach pojedynczy prompt
+może zaoszczędzić 60% czasu pracy,
+03:42 a prosty model AI
+może zautomatyzować żmudne zadania,
+03:45 które dotychczas zajmowały godzinę.
+03:48 Dlatego w kolejnych częściach naszego kursu
+03:51 zgłębimy się
+szczególnie w te dwa pierwsze poziomy.
+03:54 Pokażę Wam konkretne przykłady,
+narzędzia i strategie,
+03:58 które możecie zastosować
+już teraz w swoich organizacjach,
+04:01 bez potrzeby wielomilionowych inwestycji
+czy zespołu data scientistów.
+04:07 Przejdźmy teraz do bardzo konkretnego przykładu,
+04:10 który świetnie pokazuje
+jak wygląda poziom pierwszy w praktyce.
+04:14 Weźmy mały sklep odzieżowy online.
+04:16 Biznes, który prawdopodobnie
+jest bliski wielu z Was.
+04:20 Jakie jest wdrożenie?
+Proste.
+04:22 Wykorzystanie AI
+do szybkiej odpowiedzi na typowe pytania klientów.
+04:26 Technologia?
+04:27 Gotowe narzędzie takie jak Gemini.
+04:29 Inwestycja?
+Sama subskrypcja Gemini.
+04:33 A rezultat?
+04:34 Redukcja czasu pracy
+działu obsługi klienta o 30-50%.
+04:39 Imponujące, prawda?
+04:40 Ale najważniejsze pytanie - jak to zrobić?
+04:44 Przeprowadzę Was przez to krok po kroku.
+04:47 Krok pierwszy.
+04:48 Stwórzcie plik z najczęstszymi pytaniami klientów.
+04:51 Co warto tam umieścić?
+04:53 Czas i opcje dostawy.
+04:55 Politykę zwrotów,
+informacje o rozmiarówce,
+04:57 wszystko, o co klienci pytają regularnie.
+05:00 I tutaj mała wskazówka.
+05:02 Możecie użyć Google Docs,
+Worda albo nawet zwykłego notatnika.
+05:06 AI jest na tyle sprytne,
+że poradzi sobie z dowolnym formatem.
+05:10 Krok drugi.
+Stwórzcie prompt dla AI.
+05:13 To kluczowy element.
+05:15 Musicie opisać,
+czym zajmuje się Wasz biznes,
+05:18 jaką rolę ma odgrywać AI
+i w jakim formacie ma zwracać odpowiedzi.
+05:23 Do tego wklejacie plik z najczęstszymi pytaniami
+jako element kontekstu prompta.
+05:30 Struktura dobrego prompta jest prosta.
+05:33 Cel, format odpowiedzi od AI,
+ostrzeżenia i kontekst.
+05:39 Krok trzeci.
+Przetestujcie odpowiedzi AI na kilku przypadkach.
+05:43 To ważne,
+bo czasem AI może źle zrozumieć kontekst
+05:46 albo, jak to mówimy w branży, halucynować.
+05:50 W takich sytuacjach warto doprecyzować prompt,
+żeby uniknąć takich sytuacji w przyszłości.
+05:55 I wreszcie krok czwarty.
+05:57 Po prostu wklejajcie
+maile od klientów bezpośrednio do AI
+06:00 i kopiujcie jego odpowiedzi.
+06:02 A po tygodniu?
+06:03 Policzcie,
+ile czasu zaoszczędziliście.
+06:05 Gwarantuję,
+że będziecie pozytywnie zaskoczeni.
+06:08 To właśnie jest piękno poziomu pierwszego.
+06:10 Jego prostota.
+06:12 Nie potrzebujecie tu zespołu programistów,
+06:14 miesięcy przygotowań
+czy skomplikowanych integracji.
+06:17 Potrzebujecie tylko systematycznego podejścia
+i chęci do eksperymentowania.
+06:22 I pamiętajcie, te 30-50% oszczędności czasu
+to nie jest magia.
+06:27 To rezultat
+przemyślanego krok po kroku procesu wdrożenia AI
+06:32 do konkretnego, powtarzalnego zadania w firmie.
+06:36 Teraz zobaczmy, jak to działa w praktyce.
+06:40 Więc otwieram Gemini.
+06:42 To jest podstawowy widok,
+w którym komunikuję się z LLM-em.
+06:48 Mam już przygotowany prompt
+naszego sklepu odzieżowego,
+06:51 o którym wspominałem wcześniej.
+06:52 Wklejam ten prompt.
+06:54 Możemy sobie przez niego przejść w szczegółach.
+06:56 Jak widzicie,
+jest on w specyficzny sposób sformatowany.
+06:59 Zaczynamy od nagłówka.
+07:01 To będzie asystent obsługi klienta Urban Vibes.
+07:03 To jest nazwa naszej firmy.
+07:06 Opisuje rolę asystenta.
+07:08 W tym wypadku jesteś asystentem
+obsługi klienta Urban Vibes,
+07:12 modnego sklepu odzieżowego w Warszawie.
+07:14 Odpowiadasz na maile klientów
+w sposób pomocny i przyjazny,
+07:17 zgodny z głosem marki.
+07:18 Czyli widzicie,
+jakby tutaj zwracamy uwagę na to,
+07:21 w jaki sposób mają te odpowiedzi wyglądać
+w kierunku klienta.
+07:25 Następnie opisujemy w prompcie zachowanie.
+07:27 Odpowiadaj w swobodnym,
+ale profesjonalnym tonie.
+07:30 Bądź pomocny i szukaj rozwiązań.
+07:31 Trzymaj się ścisłej polityki sklepu.
+07:33 Okazuj zrozumienie dla sytuacji klienta.
+07:36 Czyli chcemy, żeby ten asystent
+empatyzował z naszymi klientami.
+07:40 Podajemy dane naszego sklepu.
+Oczywiście są to zmyślone dane.
+07:43 Ten sklep nie istnieje.
+07:45 No i wklejamy zasady naszego sklepu.
+07:47 Czyli jaka jest polityka zwrotów, dostawa,
+07:51 czy jest możliwa wymiana rozmiaru,
+07:53 jakie płatności obsługujemy itd.
+07:56 No i teraz tak, to co jest super tutaj kluczowe,
+07:59 zobaczcie, aktualne promocje.
+08:00 Dajemy mu informacje –
+nie wymyślaj, czekaj na informacje.
+08:04 Jest to super ważne,
+żeby uniknąć tego, o czym wspominałem,
+08:07 czyli właśnie tego halucynowania.
+08:08 Nie chcemy,
+żeby asystent sam wymyślał promocje,
+08:12 które później przekaże klientom.
+08:14 Był taki przypadek linii lotniczej,
+która jakby wykorzystała chatbota AI
+08:19 do tego, żeby komunikować się ze swoimi klientami
+i on wymyślał różnego rodzaju promocje,
+08:24 które później sąd w Stanach Zjednoczonych uznał,
+08:27 że skoro tak przedstawiciel firmy zwrócił się
+do klienta i taką przekazał informacje,
+08:33 to firma musi tę promocję uhonorować
+i tę zniżkę temu klientowi dać.
+08:39 Więc pilnujemy, żeby te aktualne promocje
+czy inne informacje kluczowe, takie wrażliwe,
+08:45 żeby asystent dopytał nas
+czy agenta obsługi klienta,
+08:49 z którym będzie współpracował.
+08:51 Następnie pokazujemy mu format odpowiedzi,
+jaki chcemy, żeby był.
+08:54 Przywitanie z imieniem klienta,
+08:56 jasna odpowiedź na główne pytanie,
+informacje o zasadach itd.
+08:59 Styl i ton – przyjazny i przystępny,
+młodzieżowy i na czasie.
+09:03 Sklep nazywa się Urban Vibes.
+09:04 Profesjonalny, ale nie formalny,
+empatyczny i wyrozumiały.
+09:07 I właśnie, te ostrzeżenia, o których wspominałem.
+09:10 Czego nie robić?
+09:11 Nie wymyślać promocji ani zniżek,
+nie obiecywać konkretnych dat dostawy,
+09:14 nie zmieniać zasad sklepu,
+nie podawać informacji spoza tej listy.
+09:18 I można dać również przykład dobrych odpowiedzi,
+09:21 jakieś takie szczególne frazy,
+które chcemy, żeby ten sklep wykorzystywał.
+09:25 Dać przykłady odpowiedzi z przeszłości,
+które nasi pracownicy udzielili,
+09:30 które uznajemy, że są wyjątkowo dobre.
+09:32 No i dodatkowy kontekst,
+wszystko, co może być dla niego ważne.
+09:36 Więc tak skonstruowany prompt,
+jak widzicie, jest on dość długi,
+09:40 ale dzięki temu daje pełen
+kontekst sytuacji naszemu asystentowi.
+09:44 Wysyłamy do Gemini, on go przetwarza.
+09:48 No i właśnie, super.
+09:49 Jestem gotowy, aby wcielić się
+w rolę asystenta obsługi klienta Urban Vibes
+09:52 i odpowiadać na maile klientów
+zgodnie z swoimi wytycznymi.
+09:55 Postaram się być pomocny, przyjazny
+i postępować zgodnie z zasadami sklepu.
+09:59 Mam tu przygotowany mail od klienta,
+10:02 który przekleję właśnie teraz do asystenta
+10:06 i zobaczymy, w jaki sposób udzieli on odpowiedzi.
+10:11 Mamy tutaj, proszę bardzo,
+mail od pani Anny Kowalskiej.
+10:17 Dzień dobry, kupiłam wczoraj u Was bluzę
+Street Vibes w rozmiarze M,
+10:20 ale chyba będzie za mała.
+10:21 Nie oderwałam jeszcze metki.
+10:23 Czy mogę ją wymienić na rozmiar L?
+10:25 Albo najlepiej,
+czy mogę najpierw zamówić L,
+10:27 przymierzyć obie
+i tę niedopasowaną zwrócić?
+10:30 Wolałabym nie zostać bez bluzy, bo jest super.
+10:32 Dodam, że mieszkam w Warszawie,
+więc mogę podjechać do sklepu,
+10:34 jak będzie taka możliwość.
+10:35 Jak widzimy, jest to dość złożony request,
+złożona prośba od klienta.
+10:39 Ona chce wymienić tę bluzę na jakąś inną,
+ale tak naprawdę najpierw chce zamówić,
+10:46 przymierzyć obie i jedną zwrócić.
+10:47 Czyli jest to request od klienta,
+10:51 wymagający kilku różnych akcji
+od agenta obsługi klienta.
+10:56 Zobaczymy, czy Gemini sobie z nim poradzi.
+10:58 Przesyłamy tego maila.
+11:01 Proszę.
+I od razu odpowiada.
+11:03 Cześć, Anno.
+11:04 Dzięki za wiadomość
+i super, że bluza Street Vibes Ci się spodobała.
+11:07 Jasne, że możesz ją wymienić na rozmiar L.
+11:09 W naszym sklepie stacjonarnym
+wymiana rozmiaru to bułka z masłem.
+11:12 Możesz śmiało wpaść do nas na Złotą 59
+11:15 z bluzą i paragonem,
+a pomożemy Ci dobrać idealny rozmiar.
+11:17 Wymiana w sklepie jest najszybszą opcją,
+więc od razu wyjdziesz z odpowiednią bluzą.
+11:21 Jeśli wolisz najpierw zamówić rozmiar L
+i porównać obie bluzy w domu,
+11:25 to też nie ma problemu.
+11:26 Pamiętaj tylko,
+że na zwrot masz 30 dni od daty zakupu.
+11:29 Jak widzimy, ton jest nieformalny,
+11:31 przyjazny, tak jak poprosiliśmy asystenta.
+11:35 Jeżeli sprawdzimy sobie
+z oryginalnym promptem właśnie jego zachowanie,
+11:38 on odpowiedział faktycznie w swobodnym,
+ale profesjonalnym tonie.
+11:41 Jest pomocny i szuka rozwiązań.
+11:43 I teraz pytanie najważniejsze.
+11:45 Czy ściśle trzyma się polityki sklepu?
+11:47 Zasady sklepu były takie.
+11:49 Zwroty, 30 dni z paragonem,
+wymiana rozmiaru możliwa w sklepie.
+11:55 Zobaczmy,
+co on tutaj odpowiedział.
+11:56 Faktycznie – jasne, że możesz ją wymienić,
+czyli zgadza się z polityką sklepu.
+12:00 W naszym sklepie stacjonarnym
+wymiana rozmiaru to bułka z masłem.
+12:03 Faktycznie wspomina o tym,
+że musi się to odbyć w sklepie stacjonarnym.
+12:06 Wspomina adres, adres jest prawidłowy,
+że też wymiana następuje z paragonem.
+12:12 No i ogólnie jakby ton jest dość pomocny.
+12:15 Wymiana w sklepie jest najszybszą opcją itd.
+12:17 Tak że widzicie, jest to,
+zamiast napisania takiego maila,
+12:20 prawdopodobnie jakiemuś agentowi obsługi klienta
+zajęłoby chwilkę czasu,
+12:25 żeby się zastanowić, ją skomponować.
+12:28 Też kwestia jest taka, czy odpowiadając
+na 10, 20, 50 tego typu maili dziennie,
+12:35 jaka jest pojemność tego agenta
+obsługi klienta do tego,
+12:39 żeby za każdym razem odpowiadać
+w tak angażujący i przyjazny sposób.
+12:44 AI się nie męczy, tak?
+12:45 Za każdym razem robi to w ułamek sekundy,
+za każdym razem będzie tak samo przyjazny.
+12:49 Oczywiście poziom jego stylu
+i tonu możemy sobie konfigurować,
+12:53 zadając mu dodatkowe prompty
+na zasadzie odpowiedź bardziej formalnie,
+12:57 mniej formalnie,
+w bullet pointach czy w paragrafach.
+13:01 Wszystko tutaj to się da zrobić.
+13:03 Najważniejsze tak naprawdę
+w tym wszystkim jest to,
+13:05 że zajmuje to tak naprawdę ułamek sekundy,
+żeby wygenerować takiego maila.
+13:09 No i dosłownie 30 sekund na to,
+żeby przekleić go do maila i wysłać do klienta.
+13:13 Jest to gigantyczna oszczędność czasu,
+która dla takiej firmy jak właśnie Street Vibes,
+13:20 czyli jakiś mały butik sklepowy,
+13:21 zwalnia tak naprawdę prawdopodobnie
+dużą część ich etatu na robienie innej,
+13:27 bardziej kreatywnej, bardziej twórczej,
+bardziej przychodowej pracy.
+13:37 Jest jeszcze drugi sposób
+wykorzystania AI w firmie,
+13:41 który nazywam tak naprawdę asystentem CEO,
+czyli asystentem prezesa firmy.
+13:47 Jest to sposób,
+z którego ja osobiście najczęściej korzystam z AI.
+13:51 Ja osobiście jestem
+head of product w firmie GOG.com.
+13:56 Jest to sklep,
+w którym sprzedajemy gry komputerowe
+13:59 i wykorzystuję AI
+14:04 jako asystenta
+do mojej pracy jako head of product.
+14:09 I w tym celu wykorzystuję na przykład Gemini,
+który ma coś takiego jak manager gemów.
+14:15 Kiedy wejdziecie sobie w gema,
+możecie skonfigurować sobie swój własny gem,
+14:19 czyli taki rodzaj asystenta,
+14:21 który pozwoli Wam odbijać pomysły z nim
+na bardzo konkretny, zadany temat.
+14:28 Jak to działa?
+14:30 Jeżeli otworzycie sobie takiego gema,
+tak jak tutaj w moim wypadku head of product,
+14:34 nadajecie mu nazwę oczywiście,
+w tym wypadku head of product,
+14:36 no i dajecie mu instrukcję,
+czyli co konkretnie chcecie,
+14:39 żeby ten gem dla Was robił.
+14:41 W tym wypadku ja tutaj
+wpisałem mu kontekst tak naprawdę tego,
+14:45 w jaki sposób ja pracuję jako head of product,
+14:48 co jest dla mnie ważne,
+jakie wyznaję wartości w pracy,
+14:51 kontekst mojej firmy
+i jakby moich zadań codziennych,
+14:57 pracuję nad strategią,
+pracuję z zespołem,
+14:59 muszę ich motywować,
+muszę wymyślać nowe projekty,
+15:02 no i ostatecznie kontekst całej firmy, tak,
+czyli jaką firmą jest GOG.com,
+15:08 ile mamy przychodów,
+jaką mamy konkurencję i tak dalej.
+15:11 Jakby tutaj opisujemy sobie tak naprawdę,
+co my od tego gema chcemy, tak?
+15:15 Czyli ja właśnie konkretne instrukcje.
+15:18 Przykładowo tutaj:
+Help me operate as a product leader
+15:21 by challenging conventional thinking,
+suggesting ways to get deeper customer insights,
+15:26 helping craft clear product vision and strategy,
+i tak dalej, i tak dalej.
+15:30 Jak widać jakby daje mu
+konkretne instrukcje do tego,
+15:32 w jaki sposób chcę,
+żeby on mnie challenge'ował,
+15:34 w jaki sposób chcę,
+żeby on ze mną wchodził w interakcję,
+15:37 żeby pomóc mi w mojej pracy.
+15:39 Więc wejdźmy sobie tutaj na ten nasz gem
+head of product, który sobie przygotowałem.
+15:42 No i wcześniej miałem z nim taką rozmowę,
+15:44 w którym zapytałem go
+o ocenę umiejętności product managera.
+15:47 Możemy odklikać i zobaczyć.
+15:49 W tej dyskusji tutaj zadałem mu pytanie.
+15:51 Przygotuj listę
+kluczowych umiejętności dla product managera.
+15:55 Są to pracownicy,
+którzy do mnie raportują.
+15:58 Oni zajmują się pracą z zespołami deweloperskimi
+nad wdrażaniem nowych produktów digitalowych.
+16:02 Na poziomie mid,
+którą wykorzystam w ewaluacji moich pracowników.
+16:06 Więc zadałem mu takie pytanie.
+16:07 No i on jakby tutaj na podstawie tych wartości,
+które są dla mnie ważne,
+16:11 zaprezentował listę umiejętności
+i wartości takich product managerów,
+16:17 które oni powinni posiadać,
+żeby spełniać moje oczekiwania.
+16:22 Więc obsesja na punkcie klienta,
+głębokie zrozumienie klienta,
+16:25 empatia, adwokatura klienta,
+prototypowanie i walidacja,
+16:29 tworzenie prototypów o wysokiej wierności,
+myślenie strategiczne i wizja produktu,
+16:33 zarządzanie produktem i zespołem itd. itd.
+16:35 Więc on tutaj mi wygenerował
+takie powiedzmy małe wypracowanie odnośnie tego,
+16:41 jakie są te cechy,
+które ja cenię w product managerach.
+16:45 Natomiast jakby ok, to jest dobre jako dokument,
+w którym ja się mogę z nimi podzielić teraz
+16:51 i powiedzieć im – słuchajcie,
+takie są moje wymagania względem was.
+16:54 Ale chciałem tutaj
+troszeczkę refine’ować tę odpowiedź
+16:57 i poprosiłem go,
+żeby opracował ją w formie tabeli,
+17:00 gdzie PM musi sam siebie ocenić
+w każdym z tych wymiarów.
+17:04 Czyli chcę wykorzystać to
+do samooceny moich pracowników,
+17:07 przekazując im jakby tę tabelę z tymi wartościami,
+umiejętnościami, które od nich wymagam
+17:12 i proszę ich o to,
+żeby sami się ocenili w jakiejś skali.
+17:16 Zostawiłem to Gemini do zaprezentowania,
+jakby do wymyślenia, w jaki sposób ma to wyglądać.
+17:21 Jak widzicie,
+on zaprezentował tutaj taką tabelę.
+17:23 Mamy obszar – obsesja na punkcie klienta,
+17:26 lista umiejętności,
+głębokie zrozumienie klienta, empatia.
+17:29 No i konkretny opis, jakby taki
+z perspektywy pierwszej osoby tego PM-a.
+17:33 Potrafię przeprowadzać badania użytkowników,
+17:36 analizować dane behawioralne
+i wyciągać wnioski z feedbacku,
+17:39 aby identyfikować potrzeby i problemy klientów.
+17:41 Skala oceny, samoocena pracownika,
+ocena przełożonego, czyli moja, uwagi.
+17:46 No i on to zrobił dla całej tej listy
+tych wszystkich umiejętności.
+17:50 Oraz dodał tutaj kilka różnych sugestii.
+17:54 Jak widzicie tutaj,
+to w czym mi to najbardziej pomaga tak naprawdę,
+17:58 to, jeżeli się nad tym głębiej zastanowić,
+przygotowanie takiej tabelki tutaj od zera,
+18:02 to jest prawdopodobnie godzina mojej pracy,
+18:05 o ile nie więcej,
+być może nawet pół dnia mojej pracy.
+18:08 Muszę usiąść,
+zastanowić się jakie są te konkretne umiejętności,
+18:11 które ja chciałbym w nich widzieć,
+18:13 w jaki sposób one powinny być opisane
+z perspektywy pierwszej osoby,
+18:16 żeby oni mogli dokonać tej samooceny,
+przyznać temu jakąś skalę,
+18:20 no i oczywiście to wszystko zedytować,
+18:23 upewnić się,
+że stylistyka jest odpowiednia itd.
+18:27 Dzięki AI jestem w stanie
+tak naprawdę ten pierwszy etap,
+18:30 czyli stworzenie
+tej pierwszej wersji tego dokumentu,
+18:33 zrobić tak naprawdę w ułamek sekund.
+18:35 On to przygotował dosłownie w mniej niż sekundę.
+18:37 I już mam jakiś materiał,
+nad którym mogę pracować.
+18:40 Już mogę to odbić ze swoimi współpracownikami,
+18:42 już mogę sobie to czytać,
+zacząć sobie edytować.
+18:44 To jest właśnie ten zero-shot prompting,
+18:47 czyli jakby to przejście od poziomu zero
+tak naprawdę do już jakiegoś poziomu
+18:52 pierwszego contentu wygenerowanego przez AI.
+18:57 W takiej pracy jak moja,
+właśnie menedżera dużego zespołu ludzi,
+19:01 którzy pracują nad produktem digitalowym,
+jest to niesamowite ułatwienie w mojej pracy
+19:06 i sprawia, że jestem w stanie tak naprawdę
+zrobić 10 razy więcej tego typu pracy,
+19:10 w ciągu tego samego dni.
+19:14 Więc jakby dla Was moim zdaniem
+tutaj taki główny take away jest,
+19:19 że jesteście w stanie takiego asystenta
+19:22 przygotować tak naprawdę
+do kontekstu każdej Waszej osobnej firmy.
+19:24 I nie ma znaczenia,
+czy jesteście freelancerem,
+19:28 który zajmuje się graphic design,
+19:31 czy jesteście właścicielem butiku odzieżowego,
+19:37 czy prezesem jakiejś małej, średniej firmy.
+19:39 Jeżeli dacie temu AI-owi odpowiedni kontekst
+do tego, czym się zajmujecie,
+19:43 jakie są Wasze cele
+i co chcecie osiągnąć,
+19:46 on może być dla Was takim właśnie
+lustrem czy soundboardem do tego,
+19:50 żeby odbijać od niego Wasze myśli
+19:54 i generować dla Was pomysły
+w sytuacjach i w momentach,
+19:57 w których nie wiem,
+czujecie blokadę albo macie bardzo mało czasu,
+20:00 albo po prostu nie macie pomysłu co dalej.
+20:03 Tak że bardzo polecam,
+to jest najbardziej jakby chyba prosty
+20:06 i najbardziej efektywny sposób
+współpracy takiej jeden na jeden z AI-em,
+20:11 jeżeli chcecie pracować nad sobą
+jako menedżerem czy właścicielem firmy,
+20:15 czy właścicielem
+swojej jednoosobowej działalności.
+20:17 Kiedy już oswoicie się z pierwszym poziomem
+20:20 i zaczniecie dostrzegać
+realne korzyści z AI w codziennej pracy,
+20:24 naturalnie pojawi się pytanie o kolejny krok.
+20:27 I tu dochodzimy
+do ważnego rozróżnienia w świecie AI,
+20:30 narzędzi konsumenckich i firmowych.
+20:33 Wyobraźmy sobie to jako dwie ścieżki rozwoju.
+20:36 Na jednej mamy popularne narzędzia
+jak ChatGPT+, Gemini Advance czy Cloud Pro,
+20:41 każde za około 20 dolarów miesięcznie.
+20:43 To właśnie te rozwiązania,
+które świetnie sprawdzają się
+20:46 na poziomie pierwszym przy pojedynczych
+eksperymentach i osobistych projektach.
+20:50 Ale jest też druga ścieżka,
+profesjonalne rozwiązania biznesowe.
+20:55 Spójrzmy na to z trzech kluczowych perspektyw.
+20:58 Pierwsza perspektywa,
+absolutnie kluczowa dla firm – bezpieczeństwo.
+21:02 W wersjach konsumenckich
+wszystkie prompty są widoczne dla dostawcy.
+21:06 Macie tylko standardowe warunki użycia
+i ograniczoną kontrolę nad swoimi danymi.
+21:11 W wersjach firmowych pełna integracja
+z polityką bezpieczeństwa Waszej firmy,
+21:15 możliwość podpisania NDA,
+a przede wszystkim kontrola nad danymi firmowymi.
+21:20 To nie jest tylko wygoda,
+to kwestia compliance i bezpieczeństwa danych.
+21:24 Druga różnica to integracja.
+21:27 W wersjach konsumenckich musicie korzystać
+z osobnej strony czy aplikacji,
+21:31 ręcznie kopiować treści,
+nie macie dostępu do dokumentów firmowych.
+21:35 Wersje biznesowe działają
+bezpośrednio w Waszych dokumentach firmowych,
+21:39 są zintegrowane z mailem służbowym,
+mają dostęp do firmowych danych.
+21:44 To ogromna różnica w codziennej pracy.
+21:46 I wreszcie trzecia różnica – zastosowanie.
+21:50 Wersje konsumenckie są świetne do testów,
+osobistych projektów, nauki możliwości AI.
+21:55 Ale wersje firmowe
+są stworzone do pracy zespołowej
+21:58 i pracy z dokumentami firmowymi.
+22:00 Kiedy więc warto przejść na rozwiązania firmowe?
+22:04 Gdy spełniacie choć jeden z tych warunków.
+22:06 Po pierwsze pracujecie
+z wrażliwymi daniami firmowymi.
+22:11 Po drugie potrzebujecie integracji
+z istniejącymi narzędziami.
+22:15 Po trzecie wasza praca
+wymaga współpracy zespołowej nad dokumentami.
+22:20 Po czwarte chcecie mieć kontrolę
+nad tym jak AI jest używane w organizacji.
+22:26 To trochę jak przejście
+z osobistego konta e-mail na firmowe.
+22:29 Tak, Gmail za darmo działa,
+ale czy chcielibyście prowadzić
+22:33 całą komunikację biznesową
+przez prywatne skrzynki?
+22:37 Pamiętajcie jednak, nie ma tu złych wyborów.
+22:39 Wersje konsumenckie są świetne na początek –
+do testów i pierwszych wdrożeń.
+22:44 To naturalny pierwszy krok.
+22:46 Ale gdy AI staje się
+istotnym elementem Waszych procesów biznesowych,
+22:51 warto rozważyć przejście na rozwiązanie firmowe
+takie jak Google Workspace AI.
+22:56 To inwestycja w bezpieczeństwo,
+efektywność i profesjonalizm Waszej organizacji.
+23:04 Po opanowaniu pierwszego poziomu i zobaczeniu,
+jak AI może wspierać pojedyncze zadania,
+23:09 naturalnie pojawia się pytanie co dalej?
+23:12 I tu wkraczamy na poziom drugi.
+23:14 Podstawową automatyzację.
+23:16 To poziom, gdzie
+przechodzimy od manualnych eksperymentów,
+23:19 do systematycznych, zautomatyzowanych procesów.
+23:24 Najlepiej zobrazuję to na konkretnym przykładzie,
+23:27 który prawdopodobnie będzie bliski wielu z Was.
+23:29 Weźmy średniej wielkości
+sklep internetowy z różnorodnym asortymentem.
+23:34 Na poziomie pierwszym moglibyście używać
+Chata GPT do opisywania produktów.
+23:39 Kopiować, wklejać, poprawiać.
+23:42 Działało, ale było czasochłonne.
+23:45 Szczególnie gdy liczba produktów rosła.
+23:47 Przy 10 produktach to nie problem,
+ale co, gdy mamy ich 1000 albo 10 000?
+23:55 Na poziomie drugim
+przechodzimy do prawdziwej automatyzacji.
+23:59 Co to oznacza w praktyce?
+24:01 Automatyczne tagowanie
+i kategoryzację produktów za pomocą AI.
+24:06 System samodzielnie analizuje zdjęcia produktów,
+ich nazwy i opisy,
+24:11 a następnie przypisuje je
+do odpowiednich kategorii.
+24:14 Wykorzystujemy do tego API dostępnych modeli,
+takich jak Vision API czy Gemini.
+24:20 Zatrzymamy się na moment
+przy kosztach i rezultatach.
+24:23 Inwestycja ta to zazwyczaj
+od 500 do 1000 zł miesięcznie na same API
+24:28 plus minimalne koszty infrastruktury.
+24:30 Może się to wydawać sporo
+w porównaniu z 20 dolarami za Chat GPT,
+24:36 ale spójrzmy na rezultaty.
+24:38 Redukcja czasu kategoryzacji o 70-80%
+i znacząca poprawa jakości wyszukiwania w sklepie.
+24:46 Przy setkach czy tysiącach produktów
+ROI staje się oczywiste.
+24:52 Ale czym właściwie jest to API?
+24:55 Wyobraźcie sobie kelnera w restauracji.
+24:58 Wy, czyli Wasza aplikacja, składacie zamówienie.
+25:02 Jaki jest kolor i krój tego produktu?
+25:05 Kelner, czyli API,
+przekazuje je do kuchni,
+25:08 czyli do modelu AI w odpowiednim formacie.
+25:12 Kuchnia przetwarza zamówienie
+i przygotowuje odpowiedź,
+25:15 a kelner przynosi Wam gotowe danie.
+25:17 W tym wypadku informacje –
+czerwony, koktajlowy.
+25:21 To jest właśnie API, zbiór reguł,
+w jakich aplikacje komunikują się ze sobą.
+25:28 Proces wdrożenia takiej automatyzacji
+zazwyczaj wygląda tak.
+25:31 Krok pierwszy to dokumentacja techniczna.
+25:34 Co to właściwie znaczy?
+25:35 Weźmy przykład.
+25:36 Macie sklep na Shopify
+i chcecie użyć Vertex AI od Google Cloud.
+25:41 Musicie znaleźć dwa dokumenty.
+25:42 Jeden opisujący jak Shopify
+pozwala na komunikację z zewnętrznymi systemami.
+25:47 Drugi mówiący jak używać AI od Google.
+25:50 To jak zbieranie instrukcji obsługi
+25:53 dla dwóch urządzeń,
+które chcemy ze sobą połączyć.
+25:56 Krok drugi jest fascynujący.
+25:58 Wykorzystujemy AI do wdrażania AI.
+26:01 Bierzecie te dokumentacje techniczne
+26:03 i wklejacie je
+do swojego ulubionego modelu językowego,
+26:06 na przykład Chata GPT czy Claude.
+26:09 Prosicie go o przygotowanie instrukcji,
+jak połączyć te systemy.
+26:13 To jakby poprosić eksperta
+o przetłumaczenie dwóch instrukcji obsługi
+26:18 na jeden spójny przewodnik działania.
+26:20 Krok trzeci
+to rozbicie problemu na mikroskopijne części.
+26:24 Dlaczego to takie ważne?
+26:26 Bo przy każdym API płacicie za użycie,
+za tokeny, za zapytania.
+26:30 Im bardziej precyzyjnie określicie każdy krok,
+26:32 tym mniej będziecie płacić
+i tym mniejsze ryzyko błędu.
+26:36 Na przykład zamiast prosić AI
+o analizę całego produktu na raz,
+26:39 możecie osobno pytać o kolor,
+osobno o kategorię, osobno o styl.
+26:42 I wreszcie krok czwarty, czyli testowanie.
+26:45 Tu złota zasada brzmi –
+testujcie na każdym możliwym etapie.
+26:49 Wysłaliście zapytanie do API?
+26:51 Sprawdźcie, czy odpowiedź przyszła.
+26:54 Dostaliście dane?
+26:55 Sprawdźcie, czy są w odpowiednim formacie.
+26:58 Zapisaliście w bazie?
+26:59 Sprawdźcie, czy można je odczytać.
+27:02 To nie jest oczywiście już tak proste,
+jak skopiowanie tekstu z Chata GPT,
+27:06 ale wciąż jest
+w zasięgu możliwości większości firm.
+27:10 Potrzebujecie
+albo podstawowej znajomości programowania,
+27:13 albo, i to dobra wiadomość,
+możecie użyć narzędzi no-code, jak Replit,
+27:17 które znacząco upraszczają ten proces.
+27:19 Co ważne, nie musicie robić wszystkiego na raz.
+27:22 Zacznijcie od jednej prostej automatyzacji.
+27:25 Może to być na przykład
+automatyczne tagowanie nowych produktów.
+27:28 Kiedy to zadziała,
+możecie dodać automatyczne generowanie opisów.
+27:32 Potem może system rekomendacji.
+27:35 Krok po kroku budujecie
+coraz bardziej zaawansowany system.
+27:39 Pokażę Wam,
+jak to wygląda w praktyce.
+27:43 Tak jak wspominałem,
+dla sklepu internetowego opartego o Shopify
+27:47 spróbujemy wykorzystać Gemini do tego,
+27:51 żeby zintegrować jakby AI Google
+do tagowania produktów razem z naszym sklepem.
+27:58 Czyli tak naprawdę
+próbujemy wykorzystać AI do wdrożenia AI.
+28:01 Zobaczymy, jak nam pójdzie.
+28:03 To, co potrzebujemy, to dwa dokumenty.
+28:05 Pierwszy to jest dokumentacja platformy sklepowej,
+na której się znajdujemy.
+28:10 W tym wypadku jest to Shopify.
+28:12 Jeżeli macie swoją własną platformę sklepową
+lub swoją własną aplikację,
+28:15 poproście Waszego
+programistę czy twórcę tej platformy,
+28:18 żeby Wam taką dokumentację przedstawił.
+28:20 A druga dokumentacja to jest dokumentacja
+28:23 tej konkretnej usługi cloudowej,
+z którą w tym wypadku chcecie się połączyć.
+28:27 Ja tutaj wybrałem sobie Vertex AI od Google,
+28:32 który pozwala tagować
+i opisywać obrazki na podstawie tekstu.
+28:36 Jak spojrzycie tutaj w dokumentacji,
+nawet oni pokazują przykłady, jak to działa,
+28:40 że wysyłamy mu na przykład zdjęcie łódki na rzece
+28:44 i on jakby oddaje opis,
+tak naprawdę, tego zdjęcia.
+28:47 No oczywiście jest to funkcjonalność,
+28:50 którą większość modeli językowych
+jest w stanie zrobić,
+28:52 jeżeli wkleimy ten obraz
+i on nam zwróci tą odpowiedź,
+28:55 ale właśnie na poziomie drugim próbujemy
+zbudować te pierwsze podstawowe automatyzacje.
+29:00 Chcemy, żeby to wszystko się działo
+bez naszego udziału.
+29:03 Więc co robimy?
+29:04 Opisujemy tak naprawdę
+do Gemini, jaki mamy problem.
+29:08 Chcę zintegrować swój sklep na Shopify
+29:17 z Vertex AI do tagowania produktów.
+29:28 Przedstawię ci dokumentację obu platform
+29:43 i na tej podstawie przygotuj instrukcję dla mnie.
+29:50 I to, co teraz robimy
+może się wydawać dość prymitywne,
+29:54 ale zapewniam Was, że tak to się robi.
+29:56 Czyli to, co robimy, to tak naprawdę
+kopiujemy tą całą stronę internetową,
+30:00 czyli dokumentację Shopify,
+która nas interesuje, od początku do końca.
+30:07 Jest to ważne,
+ponieważ musimy zadać kontekst temu LLM-owi,
+30:12 czyli on musi jakby wiedzieć, z czym pracuje.
+30:14 Oczywiście można go zapytać, żeby on się
+połączył z Internetem i sprawdził to sam,
+30:19 ale najlepszy efekt oczywiście przynosi
+skopiowanie całości tej strony z dokumentacją
+30:24 i wklejenie bezpośrednio jako prompt do czata.
+30:28 Więc jak widzimy,
+bierzemy tutaj sobie tę stronę Shopify
+30:32 i wklejamy ją po prostu tutaj do naszego Gemini.
+30:38 Jest wklejona i to, co robimy,
+30:41 to wrzucamy od razu
+bezpośrednio dokumentację też Vertex AI,
+30:46 czyli po prostu
+też ją sobie możemy całą skopiować.
+30:51 W zasadzie mogę to zrobić Ctrl+A
+30:54 i też ją sobie wklejam tutaj do Gemini.
+30:59 Więc jak widzicie,
+wyszedł z tego mega długi prompt,
+31:02 który jakby opisuje,
+w jaki sposób działają obie te aplikacje
+31:07 i w jaki sposób pozwala im się ze sobą łączyć.
+31:10 Wysyłamy tak zadany prompt do Gemini
+i patrzymy, co się dzieje.
+31:15 On to oczywiście chwilę przetwarza
+i pyk, zwraca nam instrukcję.
+31:19 Czyli on mówi nam teraz konkretnie,
+31:21 co musi się wydarzyć po naszej stronie,
+żeby ta integracja zadziałała.
+31:25 Czyli daje nam konkretną informację.
+31:27 Prosi nas,
+żebyśmy stworzyli subskrypcję na webhooki Shopify.
+31:33 Wchodzimy, jakby on konkretnie też mówi,
+gdzie, w jaki sposób to zrobić.
+31:37 Po stronie Google'a
+jakby uruchomienie tego modelu Vertex,
+31:42 wysyłanie konkretnych product data to Vertex
+i tak dalej, i tak dalej.
+31:47 Jakieś additional tips.
+31:48 Więc jest jakby zaczyna,
+to jest pierwsza instrukcja,
+31:51 którą bardzo wysokopoziomowo on nam daje,
+odnośnie tego, co zrobić.
+31:54 Więc możemy go zapytać dokładnie.
+32:12 Czyli teraz prosimy go, żeby on nam podał
+bardziej dokładne instrukcje na każdym kroku
+32:16 i dał przykłady właśnie w kodzie,
+jak to zrobić konkretnie.
+32:20 Więc jak widzicie tutaj on rozbudowuje
+tak naprawdę tą instrukcję o dodatkowe informacje,
+32:26 czyli właśnie jakie eventy wykorzystać do tego,
+32:29 żeby te dwie platformy porozumiewały się ze sobą,
+32:32 jaki format powinien tego być.
+32:35 Jakby co to,
+jaki URL powinien być dla tych produktów itd.,
+32:39 podając nawet fragmenty kodu dla konkretnego etapu
+tak naprawdę wdrażania tej integracji.
+32:46 Jak widzicie on to dzieli
+na takie mniejsze zadania.
+32:49 Czyli pierwsze to jest
+create a webhook subscription in Shopify,
+32:52 czyli stworzenie tego webhooka.
+32:54 Drugi to jest
+jakby włączenie tego modelu Vertex AI
+32:57  i dla każdego tutaj daje przykłady kodu.
+33:00 I teraz jakby w jaki sposób z tym pracować?
+33:02 No w taki,
+że faktycznie idziemy po tych jego instrukcjach
+33:05 i zadajemy mu konkretne pytania,
+dobra jestem na tym etapie, co dalej, tak?
+33:09 Jakby tutaj Shopify mi zwraca taką informację,
+co mam z tym zrobić?
+33:13 Tutaj Vertex jakby daje mi taki komunikat,
+co mam z tym zrobić?
+33:17 W ten sposób możemy tak naprawdę
+wejść w dialog z Gemini czy z Chatem GPT
+33:22 i zacząć zadawać mu pytanie odnośnie tego
+w jaki sposób te dwie platformy ze sobą połączyć.
+33:27 Wspominałem też o tym narzędziu właśnie Replit,
+33:30 Ono jest jakby stworzone
+specyficznie jakby pod ten use case.
+33:35 Czyli Replit jest jakby narzędziem do generowania
+kodu na podstawie promptów w języku naturalnym
+33:42 i jest dość skutecznym narzędziem.
+33:45 Ma nawet oficjalną integrację z Google Cloudem,
+33:47 więc jeżeli chcecie spróbować sobie sami
+w ten sposób dokonać takiej integracji,
+33:51 to możecie to zrobić w ten sposób.
+33:53 Jeśli chodzi o samo wdrożenie,
+macie przed sobą dwie ścieżki.
+33:57 Pierwsza to współpraca z programistą,
+34:00 który stworzy bezpośrednią integrację
+między waszym systemem a API.
+34:04 Oznacza to pełną kontrolę nad rozwiązaniem,
+34:07 możliwość dostosowania każdego elementu
+i lepsze zabezpieczenie,
+34:11 ale też wyższy koszt początkowy
+i dłuższy czas wdrożenia.
+34:15 Druga to właśnie wykorzystanie narzędzi no-code,
+tak jak wspomniany Replit w połączeniu z Gemini.
+34:20 To rozwiązanie działa trochę jak klocki Lego.
+34:23 Łączycie ze sobą gotowe elementy bez pisania kodu.
+34:26 Daje to znacznie niższy próg wejścia,
+34:28 szybsze wdrożenie i niższy koszt początkowy,
+34:31 choć kosztem mniejszej kontroli
+i ograniczonych możliwości customizacji.
+34:35 Wybór między tymi ścieżkami
+zależy głównie od waszego budżetu,
+34:39 skali działania
+i dostępnych kompetencji technicznych w zespole.
+34:43 Co ciekawe,
+możecie też zacząć od rozwiązania no-code,
+34:46 przetestować koncept, a gdy się sprawdzi,
+przejść do własnego rozwiązania.
+34:51 Ale pamiętajcie o kilku kluczowych zasadach
+34:54 przy przechodzeniu
+na poziom drugi z poziomu pierwszego.
+34:57 Po pierwsze, zacznijcie od jednego,
+dobrze zdefiniowanego procesu.
+35:01 Nie próbujcie zautomatyzować wszystkiego naraz.
+35:04 Wybierzcie proces,
+który jest powtarzalny, czasochłonny,
+35:07 a jednocześnie ma duży wpływ na waszą organizację.
+35:10 To może być obsługa klienta,
+kategoryzacja produktów
+35:13 czy analiza danych sprzedażowych.
+35:16 Kluczem jest precyzyjne określenie
+zakresu projektu i kryteriów sukcesu.
+35:20 Po drugie, upewnijcie się,
+że macie dostęp do odpowiedniej jakości danych.
+35:24 Automatyzacja oparta na AI jest tak dobra
+jak dane, na których jest trenowana.
+35:29 Zanim zaczniecie integrować AI
+z waszymi procesami,
+35:32 zweryfikujcie jakość,
+kompletność i spójność waszych danych.
+35:35 Jeśli to konieczne, poświęćcie czas
+na oczyszczenie i ustrukturyzowanie danych.
+35:40 To fundament,
+na którym zbudujecie wasze rozwiązanie AI.
+35:44 Po trzecie,
+zainwestujcie w monitoring i system alertów.
+35:47 Wraz z automatyzacją procesów
+musicie mieć pewność,
+35:50 że wszystko zadziała, jak należy.
+35:52 Wdróżcie system monitoringu,
+który będzie śledzić kluczowe metryki
+35:55 i alarmować was w przypadku anomalii.
+Może to być np. nagły spadek accuracy modelu AI,
+36:01 wzrost liczby błędów
+czy wydłużony czas odpowiedzi.
+36:04 Wczesne wykrywanie problemów pozwoli wam
+szybko reagować i minimalizować ryzyka.
+36:10 Po czwarte,
+zachowajcie możliwość ludzkiej interwencji.
+36:14 Nawet najlepsze systemy AI nie są doskonałe.
+36:17 Zawsze będą przypadki, których AI
+nie będzie w stanie obsłużyć
+36:21 lub decyzje, które wymagają ludzkiej weryfikacji.
+36:24 Projektując proces,
+uwzględnijcie możliwość eskalacji do człowieka.
+36:28 Może to być opcja
+„porozmawiaj z konsultantem” w chatbocie
+36:32 czy ścieżka akceptacji dla automatycznie
+wygenerowanych opisów produktów.
+36:36 Balans między automatyzacją a kontrolą człowieka
+to klucz do efektywnego wdrożenia AI.
+36:42 Po piąte, systematycznie mierzcie ROI.
+36:45 Wdrożenie AI na poziomie drugim
+to inwestycja czasu i zasobów.
+36:49 Aby ocenić jej sensowność,
+musicie mierzyć zwrot z inwestycji.
+36:53 Zdefiniujcie kluczowe metryki,
+takie jak oszczędność czasu,
+36:56 poprawa obsługi klienta, wzrost konwersji
+36:59 i monitorujcie je regularnie.
+37:02 Porównujcie wyniki przed i po wdrożeniu AI.
+37:05 To pomoże Wam uzasadnić dalsze inwestycje
+i zidentyfikować obszary do optymalizacji.
+37:11 Poziom drugi to nie rewolucja, to ewolucja.
+37:15 To naturalne rozwinięcie
+Waszych pierwszych eksperymentów z AI
+37:19 w kierunku systematycznych,
+skalowalnych rozwiązań.
+37:23 To krok, który pozwala Wam
+przejść od pojedynczych sukcesów
+37:26 do systematycznej transformacji
+procesów w Waszej organizacji.
+37:30 Wymaga to strategicznego podejścia,
+inwestycji w dane, infrastrukturę
+37:35 oraz ciągłego monitorowania i dostrajania.
+37:38 Ale korzyści w postaci oszczędności czasu,
+37:41 poprawy jakości i skalowalności,
+są warte tego wysiłku.
+37:45 Poziom drugi to moment,
+w którym AI przestaje być ciekawostką,
+37:49 a staje się integralną częścią Waszego biznesu.
+37:51 Poziom trzeci to moment,
+kiedy AI przestaje być dodatkiem,
+37:55 a staje się nieodłączną częścią
+naszych produktów i procesów.
+37:58 Na tym etapie wdrażamy AI
+do istniejących systemów,
+38:02 automatyzujemy całe ścieżki obsługi klienta,
+38:04 personalizujemy komunikację
+na niespotykaną dotąd skalę.
+38:09 Wyobraźmy sobie dużą sieć hoteli,
+38:11 która postanowiła zintegrować AI
+ze swoim systemem obsługi klienta.
+38:15 AI stało się
+niezmordowanym wsparciem dla pracowników,
+38:19 przyjmując część konwersacji i dając im
+więcej czasu na bardziej złożone zadania.
+38:24 Modele predykcyjne zaczęły wspierać decyzje,
+38:27 np. o zwrotach, optymalizując
+zarówno czas, jak i satysfakcję gości.
+38:31 A wszystko to dzięki zaawansowanym
+modelom przetwarzania języka naturalnego
+38:35 i uczenia maszynowego,
+38:37 które potrafią zrozumieć potrzeby gości
+lepiej niż niejeden recepcjonista.
+38:42 Oczywiście taka zmiana wymaga inwestycji.
+38:45 Od tworzenia własnych modeli AI
+dopasowanych do specyfiki firmy,
+38:50 przez budowę zespołu data science,
+aż po zapewnienie odpowiedniej infrastruktury IT.
+38:56 Łączny koszt takiego projektu może sięgać
+dziesiątek tysięcy złotych miesięcznie.
+39:01 Ale korzyści są tego warte.
+39:03 Dzięki AI można poprawić
+wydajność obsługi klienta nawet o 15-20%.
+39:08 Jeden pracownik ze wsparciem AI
+jest w stanie obsłużyć kilku gości jednocześnie,
+39:13 bez obniżania jakości.
+39:15 Procesy decyzyjne
+np. przy zwrotach, stają się szybsze,
+39:19 a typowe zapytania gości
+mogą być załatwiane automatycznie,
+39:22 bez angażowania człowieka.
+39:24 To są realne korzyści,
+które usprawniają działanie firmy
+39:28 i przekładają się na zadowolenie klienta.
+39:30 Poziom trzeci to duży krok naprzód,
+wymagający pewnych nakładów i dobrego planowania.
+39:36 Ale dla firm,
+które się na to zdecydują,
+39:38 korzyści mogą być znaczące.
+39:40 AI zaczyna odgrywać
+kluczową rolę w działaniu firmy,
+39:43 optymalizując procesy
+i poprawiając obsługę klienta na nowym poziomie.
+39:48 To etap, na którym firma może
+zyskać przewagę konkurencyjną w swojej branży.
+39:52 Przenieśmy się teraz na poziom,
+gdzie AI przestaje być tylko dodatkiem,
+39:56 a staje się
+fundamentem kluczowych procesów w firmie.
+39:59 Poziom czwarty, czyli zaawansowane wdrożenia,
+40:02 to etap, w którym sztuczna inteligencja
+przestaje być narzędziem używanym w jednym dziale,
+40:07 czy dla innego procesu.
+40:09 Tutaj AI jest wplecione w strategię organizacji,
+wspierając jej kluczowe działania.
+40:14 Co to właściwie oznacza?
+40:16 To moment, w którym sztuczna inteligencja
+nie tylko usprawnia istniejące procesy,
+40:20 ale wręcz je przeprojektowuje.
+40:22 Firmy na tym poziomie używają AI
+do tworzenia przewagi rynkowej.
+40:26 Przewagi, którą trudno skopiować.
+40:28 To nie tylko optymalizacja kosztów,
+ale także zupełnie nowe możliwości personalizacji,
+40:34 skalowalności i automatyzacji.
+40:37 W praktyce oznacza to,
+że każdy element działalności firmy,
+40:41 od obsługi klienta,
+przez zarządzanie produktami,
+40:44 aż po podejmowanie decyzji strategicznych,
+40:46 może być wspierany lub napędzany przez AI.
+40:49 Spójrzmy na przykład Allegro,
+największej platformy e-commerce w Polsce.
+40:53 Na pierwszy rzut oka wygląda to,
+że to jest zwykła strona zakupowa,
+40:57 ale kryje się za nią
+zaawansowany ekosystem oparty na AI.
+41:01 Zacznijmy od wyników wyszukiwania.
+41:03 Wydaje się proste.
+41:05 Wpisujesz frazę i otrzymujesz wynik.
+41:07 Jednak AI sprawia, że te wyniki są
+po pierwsze dopasowane do Twoich preferencji.
+41:12 Algorytmy analizują
+historię Twoich wyszukiwań i zakupów,
+41:15 aby przewidzieć,
+co może Cię zainteresować.
+41:18 Po drugie jest w nich korekta błędów.
+41:21 Gdy wpisujesz nazwę produktu z literówką,
+AI automatycznie rozpozna intencje
+41:26 i wyświetli właściwe wyniki.
+41:28 I po trzecie zawiera
+dynamiczne sortowanie po trafności.
+41:31 Na przykład, jeśli wcześniej
+oglądałeś konkretną kategorię produktów,
+41:35 algorytmy sortują oferty w taki sposób,
+by były one bardziej widoczne.
+41:39 To jednak nie wszystko.
+41:40 Kolejnym elementem są grupowanie ofert
+i moderacja treści.
+41:44 Wyobraźmy sobie, że użytkownik wstawia
+zdjęcie produktu, który nie spełnia regulaminu.
+41:48 AI automatycznie wychwytuje te niezgodności,
+oszczędzając pracę ludzi i przyspieszając proces.
+41:54 Podobnie działa grupowanie.
+41:55 Podobne produkty są automatycznie łączone,
+co ułatwia porównywanie i wybór klientom.
+42:00 I wreszcie reklamy.
+42:02 Na Allegro system reklamowy
+jest napędzany przez AI,
+42:05 która na podstawie przewidywanych wyników
+decyduje, które reklamy są najbardziej efektywne.
+42:10 To AI w czasie rzeczywistym ocenia,
+42:12 które oferty powinny znaleźć się
+na górze wyników wyszukiwania.
+42:17 Oczywiście Allegro to tylko jeden przykład.
+42:19 Na poziomie czwartym
+firmy mogą wdrażać AI na wiele sposobów,
+42:23 a możliwości są niemal nieograniczone.
+42:26 Pierwszym przykładem są systemy rekomendacyjne.
+42:29 Wyobraźmy sobie, że wchodzisz
+na stronę główną sklepu internetowego,
+42:33 a każda rekomendacja
+jest idealnie dopasowana do Twoich potrzeb.
+42:36 To efekt pracy zaawansowanych algorytmów.
+42:39 Takie systemy są odpowiedzialne za rekomendacje
+42:42 typu klienci,
+którzy kupili ten produkt, wybrali też…
+42:46 Ale to nie wszystko.
+42:48 AI może przewidywać Twoje zainteresowania,
+42:50 a nawet na podstawie niewielkiej ilości danych
+42:52 sugerując produkty,
+o których nawet nie pomyślałeś.
+42:56 Drugim zastosowaniem jest analityka sprzedażowa.
+42:59 Dzięki AI firmy mogą
+przewidywać popyt na konkretne produkty,
+43:03 co pozwala lepiej zarządzać zapasami.
+43:05 Algorytmy analizują dane historyczne,
+trendy sezonowe i zachowania klientów,
+43:11 pomagając podejmować decyzje,
+43:13 które wcześniej
+wymagałyby wielu godzin pracy analityków.
+43:16 Przykład?
+43:17 Supermarkety, które mogą zoptymalizować ceny
+43:20 na podstawie przewidywalnego popytu
+w weekendy czy święta.
+43:24 Ale na tym się nie kończy.
+43:25 AI na poziomie czwartym
+wspiera także moderację treści.
+43:30 Dzięki AI firmy mogą
+automatycznie sprawdzać tysiące nowych ofert,
+43:34 zdjęć czy opisów dziennie.
+43:35 Systemy wychwytują niezgodności z regulaminem,
+co oszczędza czas i minimalizuje ryzyko.
+43:41 Również obsługę klienta.
+43:42 Wyobraźcie sobie,
+że AI analizuje ton wiadomości klienta,
+43:46 wychwytując frustracje
+i proponując rozwiązanie,
+43:48 zanim klient zdąży poprosić o pomoc.
+43:51 To nie tylko zwiększa zadowolenie klientów,
+43:53 ale także znacząco zmniejsza
+obciążenie działu obsługi.
+43:57 Oczywiście takie zaawansowane wdrożenia
+wymagają większych inwestycji.
+44:02 I to zarówno w technologię, jak i ludzi.
+44:04 Przyjrzyjmy się kosztom.
+44:06 Zespół badawczy.
+44:08 Potrzebujecie od 10 do 15 osób,
+które będą tworzyć i optymalizować modele AI.
+44:12 Koszt od 250 do 500 tys. zł miesięcznie.
+44:17 Data science – kolejne 15-20 osób,
+44:20 które zajmują się analizą danych
+i ich przygotowaniem.
+44:23 Koszt od 300 do 600 tys. miesięcznie.
+44:26 Infrastruktura.
+44:27 Wdrożenie AI wymaga potężnej mocy obliczeniowej,
+44:30 co oznacza koszty rzędu 100-300 tys.
+miesięcznie na infrastrukturę chmurową.
+44:34 Razem z licencjami i szkoleniami
+całkowity koszt wdrożenia może wynosić
+44:39 od 900 tys. do 2 mln zł miesięcznie.
+44:43 Pamiętajmy,
+te inwestycje zwracają się wielokrotnie.
+44:46 Firmy, które wdrażają AI na takim poziomie,
+44:49 uzyskują przewagę rynkową,
+której trudno dorównać.
+44:52 Podsumowując,
+poziom 4 to nie tylko kolejne usprawnienia.
+44:56 To transformacja, która zmienia
+sposób działania firmy na fundamentalnym poziomie.
+45:02 Takie wdrożenia
+wymagają zasobów, wiedzy i strategii,
+45:05 ale jednocześnie otwierają drzwi
+do niespotykanych możliwości.
+45:09 Dla firm, które są gotowe na ten krok,
+AI staje się prawdziwym game changerem,
+45:14 umożliwiającym skalowanie działań,
+tworzenie personalizowanych
+45:18 doświadczeń dla klientów
+i budowanie przewagi konkurencyjnej.
+45:21 Przechodzimy teraz do ostatniego
+poziomu dojrzałości AI w firmach – AI First.
+45:26 Co oznacza bycie firmą AI First?
+45:29 Są to organizacje,
+które oparły cały swój model biznesowy
+45:33 na wykorzystaniu sztucznej inteligencji.
+45:35 W przypadku tych firm AI nie jest już
+narzędziem wspomagającym procesy,
+45:38 ani nawet kluczowym elementem niektórych działań.
+45:41 Jest to fundament,
+na którym opiera się cała ich działalność.
+45:45 Te firmy posiadają gigantyczne zbiory danych,
+które są przetwarzane w czasie rzeczywistym,
+45:50 aby spersonalizować, zoptymalizować
+45:52 i zautomatyzować
+każdy aspekt interakcji z klientem.
+45:57 Możemy powiedzieć, że gdyby nie AI,
+45:59 te firmy nie mogłyby istnieć
+w swojej obecnej formie.
+46:03 Przykłady?
+Netflix, TikTok, Cleo AI.
+46:07 Każda z tych firm działa na innym rynku,
+46:10 ale wszystkie łączy to,
+że AI jest ich mózgiem,
+46:13 napędza ich produkty, usługi i sposób,
+w jaki wchodzą w interakcje z użytkownikami.
+46:18 Omówmy to na konkretnych przypadkach,
+zaczynając od Netflixa.
+46:24 Netflix to doskonały przykład firmy AI First,
+46:26 ponieważ każdy aspekt tej platformy,
+który widzimy jako użytkownicy,
+46:30 jest sterowany przez zaawansowane
+algorytmy sztucznej inteligencji.
+46:34 Weźmy chociażby miniaturki filmów i seriali,
+które widzimy na stronie głównej.
+46:39 Wydaje się,
+że są one wybrane losowo lub przez człowieka.
+46:42 W rzeczywistości za wyborem każdego obrazka
+stoi skomplikowany proces.
+46:46 Netflix analizuje dane o użytkownikach, o filmach
+46:50 i o tym, jak użytkownicy
+reagują na określone treści.
+46:54 Na tej podstawie dobiera miniaturki,
+46:56 które mają największą szansę
+przyciągnąć Waszą uwagę.
+47:00 Spójrzmy na konkretny przykład.
+47:02 Serial Stranger Things.
+47:04 Różni użytkownicy zobaczą różne wersje miniaturki.
+47:07 Na jednej znajdzie się kadr mroczny,
+z krwią i tajemniczym klimatem,
+47:12 a na innej wesoła scena z bohaterami.
+47:15 Dlaczego?
+47:16 Bo Netflix wie,
+że użytkownicy mają różne preferencje.
+47:19 Jeśli preferujesz horrory,
+zobaczysz mroczny kadr.
+47:23 Jeśli interesują Cię relacje między postaciami,
+47:25 dostaniesz obrazek
+przedstawiający interakcję bohaterów.
+47:28 Wszystko to
+jest zoptymalizowane w czasie rzeczywistym.
+47:31 Kolejny przykład, film Good Will Hunting.
+47:33 Tutaj Netflix stosuje podejście
+jeszcze bardziej precyzyjne.
+47:37 Film może być pokazany
+jako romantyczny lub komediowy,
+47:42 w zależności od preferencji użytkownika.
+47:44 Jeśli ktoś ogląda głównie filmy romantyczne,
+47:47 zobaczy miniaturkę z Mattem Damonem
+i jego partnerką w scenie miłosnej.
+47:52 Jeśli natomiast preferuje komedię,
+zobaczy Robina Williamsa,
+47:55 który odgrywa kluczową rolę komediową w filmie.
+47:58 Te decyzje nie są przypadkowe.
+48:00 Netflix analizuje setki
+atrybutów filmów i preferencji użytkownika,
+48:05 aby wybrać najlepszy obrazek.
+48:07 Ale miniaturki
+to tylko jedna część personalizacji.
+48:11 Netflix poszedł jeszcze dalej,
+automatyzując proces wyboru najlepszych kadrów.
+48:15 Za pomocą AI platforma
+analizuje każdy film i serial,
+48:19 wybiera najciekawsze sceny,
+a następnie przypisuje im atrybuty,
+48:23 takie jak emocje bohaterów,
+atmosfera czy tematyka.
+48:26 Na przykład scena z Willem Smithem
+48:29 może zostać opisana
+jako emocjonalna, dynamiczna lub mroczna.
+48:33 Algorytmy automatycznie przetwarzają cały content,
+48:36 przypisując te atrybuty,
+które później są używane do personalizacji.
+48:41 To wszystko dzieje się na ogromną skalę.
+48:43 Wyobraźcie sobie.
+48:44 Każda scena każdego filmu i serialu
+musi być przetworzona i opisana.
+48:49 AI robi to w sposób ciągły,
+48:51 co pozwala Netflixowi
+dynamicznie dostosowywać swoją ofertę
+48:55 do zmieniających się preferencji użytkowników.
+48:58 Jak duża jest ta skala?
+49:00 Netflix obsługuje ponad
+280 milionów użytkowników na całym świecie.
+49:05 Każdego dnia przetwarza miliardy interakcji,
+od kliknięć w miniaturki, przez wybory filmów,
+49:11 aż po informacje o tym,
+kiedy użytkownik przestał oglądać dany odcinek.
+49:15 Te dane są stale analizowane
+i wykorzystywane do udoskonalenia rekomendacji,
+49:21 personalizowania treści
+i optymalizacji doświadczenia użytkownika.
+49:25 I to wszystko dzieje się w czasie rzeczywistym.
+49:29 Algorytmy uczą się na bieżąco,
+co oznacza, że każdy wybór użytkownika,
+49:34 każdy klik,
+każda sekunda spędzona na oglądaniu wpływa na to,
+49:38 co zobaczysz następnym razem.
+49:40 Bez AI taki poziom personalizacji
+i efektywności byłby niemożliwy do osiągnięcia.
+49:45 Przenieśmy się teraz do innego przykładu.
+49:48 Cleo AI,
+czyli inteligentnego asystenta finansowego,
+49:52 który również należy do firm AI First.
+49:54 Cleo AI to aplikacja, która pomaga użytkownikom
+zarządzać ich finansami w nowoczesny sposób.
+50:00 Jest to usługa oparta o AI,
+która działa jak konwersacyjny doradca finansowy.
+50:04 Użytkownicy mogą w naturalnym języku
+pytać Cleo o swój stan konta,
+50:09 analizę wydatków czy prognozy finansowe.
+50:12 Np. ile wydałem w tym miesiącu na jedzenie?
+50:15 Czy mogę zaoszczędzić na wakacje,
+jeśli będę odkładać 200 zł miesięcznie?
+50:21  Ale Cleo nie ogranicza się
+tylko do odpowiadania na pytania.
+50:24 Na podstawie analizy wzorców wydatków użytkownika
+50:28 potrafi stworzyć prognozy i sugestie.
+50:30 Na przykład, jeśli Cleo zauważy,
+że wydajesz zbyt dużo na jedzenie na mieście,
+50:33 zasugeruje, żebyś spróbował gotować w domu.
+50:36 Jeśli zbyt dużo pieniędzy
+idzie na niepotrzebne zakupy,
+50:39 Cleo może pomóc stworzyć plan oszczędnościowy.
+50:43 Cleo wyróżnia się także swoim nietypowym
+podejściem do interakcji z użytkownikiem.
+50:47 Jedną z najbardziej unikalnych funkcji
+jest tzw. roast mode,
+50:51 w którym Cleo żartobliwie komentuje Twoje wydatki.
+50:54 Na przykład, czy naprawdę potrzebujesz
+kupować codziennie kawę na mieście?
+50:58 Twoja karta kredytowa płacze.
+51:00 McDonald's znowu?
+51:01 Może warto spróbować czegoś innego?
+51:03 To podejście jest szczególnie atrakcyjne
+dla młodszych użytkowników,
+51:06 którzy doceniają luz i humor w komunikacji.
+51:08 Dzięki temu Cleo stało się
+bardzo popularne wśród generacji Z,
+51:12 która szuka prostych, ale interaktywnych
+narzędzi do zarządzania finansami.
+51:17 W przypadku Cleo AI kluczowym
+elementem sukcesu była nie tylko sama technologia,
+51:21 ale również ogromne inwestycje,
+które firma poczyniła,
+51:24 aby osiągnąć obecny poziom zaawansowania.
+51:26 Cleo musiał zbudować swój model AI od podstaw,
+51:29 wykorzystując m.in. zaawansowane technologie
+oparte na przetwarzaniu języka naturalnego
+51:34 oraz modele uczenia maszynowego,
+takie jak te rozwijane w oparciu o GPT.
+51:39 Ale to nie wszystko.
+51:40 Budowa aplikacji Cleo
+wymagała powołania całego zespołu data science,
+51:44 który stał się centralnym punktem firmy.
+51:46 To właśnie ci specjaliści
+zajmują się analizą danych użytkowników,
+51:50 rozwijaniem modeli predykcyjnych
+51:52 i optymalizacją systemu
+pod kątem doświadczeń użytkowników.
+51:55 W praktyce w takich firmach jak Cleo
+zespół data science pełni rolę silnika,
+52:00 który napędza całą organizację.
+52:02 Żeby obsłużyć miliony
+zapytań użytkowników w czasie rzeczywistym,
+52:06 Cleo musiało zainwestować również
+w odpowiednią infrastrukturę obliczeniową.
+52:10 To obejmuje serwery chmurowe,
+52:12 które umożliwiają przetwarzanie
+dużej ilości danych na bieżąco,
+52:16 narzędzia analityczne i programistyczne,
+które wspierają rozwój i wdrażanie modeli AI,
+52:20 mechanizmy zabezpieczające dane,
+52:22 co jest szczególnie istotne
+w kontekście finansów osobistych użytkowników.
+52:26 Dzięki tym inwestycjom Cleo jest w stanie
+52:29 nie tylko
+odpowiadać na pytania w czasie rzeczywistym,
+52:31 ale również dostarczać użytkownikom
+analizę ich wydatków i prognozy finansowe.
+52:37 Cleo wiedziało, że aby konkurować
+z tradycyjnymi bankami i fintechami,
+52:40 potrzebuje stworzyć coś więcej
+niż tylko narzędzie do zarządzania finansami.
+52:44 Dlatego ogromna część inwestycji
+52:46 została skierowana
+na stworzenie unikalnego interfejsu użytkownika,
+52:49 który jest w pełni napędzany przez AI.
+52:51 Kluczowym aspektem było tutaj
+wdrożenie personalizacji na poziomie,
+52:55 który sprawia,
+że każdy użytkownik ma wrażenie,
+52:58 że aplikacja jest dostosowana
+wyłącznie do jego potrzeb.
+53:01 Np. funkcja roast mode,
+o której wspominałem wcześniej,
+53:03 została stworzona po to,
+aby wyróżnić Cleo na tle konkurencji.
+53:07 Takie elementy nie powstałyby
+bez odpowiednich nakładów na badania,
+53:10 testów z użytkownikami
+i rozwój modeli językowych.
+53:14 Przeszliśmy właśnie przez
+wszystkie poziomy dojrzałości
+53:17 w wykorzystaniu sztucznej inteligencji.
+53:19 Od prostych eksperymentów,
+przez systematyczne automatyzacje,
+53:22 aż po firmy,
+które oparły cały swój model biznesowy na AI.
+53:26 I teraz pytanie do Was.
+53:27 Na jakim etapie znajduje się Wasza organizacja?
+53:30 Czy bliżej Wam do sklepu meblowego z Poznania,
+53:33 który w weekend
+wdrożył prostą automatyzację dzięki Gemini?
+53:37 Czy może widzicie w swoim podejściu
+elementy bardziej zaawansowane,
+53:41 np. integrację AI w kluczowych procesach,
+jak w przypadku Allegro?
+53:45 A może aspirujecie do poziomu Cleo,
+53:47 AI First, gdzie każda decyzja
+opiera się na analizie danych i personalizacji?
+53:52 W następnej lekcji omówimy sobie,
+jak praktycznie określić,
+53:55 na którym jesteście poziomie wdrożenia AI
+i jakie powinny być Wasze następne kroki.
+54:00 Przejdźmy teraz do bardzo konkretnej części.
+54:02 Jak zaplanować konkretny krok
+w rozwoju AI w Waszej organizacji?
+54:06 Przygotowałem checklistę,
+która pomoże Wam określić,
+54:09 gdzie jesteście
+i co powinno być Waszym następnym krokiem.
+54:13 Spójrzmy najpierw na typowe cechy firm,
+54:16 dla których poziom pierwszy
+będzie idealnym startem.
+54:18 Mniej niż 50 zapytań dziennie.
+54:20 To może być mały sklep internetowy,
+54:23 gdzie większość komunikacji z klientami
+54:25 to proste pytania
+o dostępność produktów czy czas dostawy.
+54:29 Odpowiedzi nie muszą być natychmiastowe.
+54:31 Klient może poczekać kilka minut,
+54:32 co daje Wam przestrzeń
+na weryfikację odpowiedzi AI.
+54:35 Mały zespół,
+brak programisty na pokładzie.
+54:38 Dokładnie jak ten sklep meblowy z Poznania,
+o którym mówiliśmy wcześniej.
+54:42 Co szczególnie ważne na tym poziomie,
+treść zapytań często się zmienia
+54:46 i wymaga ludzkiej weryfikacji.
+54:48 To może być branża modowa,
+gdzie klienci pytają o detale produktów
+54:51 albo firma szkoleniowa,
+gdzie każde zapytanie jest nieco inne.
+54:55 Budżet poniżej 1000 zł miesięcznie
+pozwala na eksperymentowanie
+54:59 z narzędziami takimi jak Gemini czy Claude
+bez dużego ryzyka finansowego.
+55:03 Jeśli większość z powyższych punktów
+dotyczy Twojej firmy,
+55:06 poziom 1 będzie dla Ciebie odpowiedni.
+55:10 Z drugiej strony,
+kiedy warto pomyśleć o poziomie 2?
+55:14 Wyobraźcie sobie firmę logistyczną,
+55:16 obsługującą ponad 50 zapytań dziennie
+o status przesyłek.
+55:19 Tu odpowiedzi muszą być natychmiastowe.
+55:22 Klient czeka na informacje o swojej paczce.
+55:24 Macie dostęp do programistów,
+którzy mogą zintegrować AI
+55:27 z Waszym systemem CRM czy platformą e-commerce.
+55:30 Pytania i odpowiedzi mają stały format –
+55:32 gdzie jest moja paczka,
+kiedy będzie dostawa, czy mogę zmienić adres.
+55:37 Na tym poziomie
+kluczowa staje się skalowalność rozwiązania
+55:40 i możliwość monitorowania wyników.
+55:42 Jeśli prowadzicie sklep internetowy
+z tysiącami produktów,
+55:46 potrzebujecie systemu,
+który automatycznie kategoryzuje nowe produkty
+55:50 i aktualizuje opisy.
+55:52 Ale jeśli macie call center,
+55:54 gdzie te same pytania
+pojawiają się setki razy dziennie,
+55:57 automatyzacja staje się nie tylko opcją,
+ale też koniecznością.
+56:00 Jeśli większość
+z powyższych punktów dotyczy Twojej firmy,
+56:03 powinieneś rozważyć poziom drugi.
+56:08 Ale uwaga!
+Są też wyraźne czerwone flagi, które mówią stop.
+56:12 Pierwsza czerwona flaga
+to brak konkretnego problemu do rozwiązania.
+56:16 Nie wystarczy powiedzieć,
+chcemy wdrożyć chatbota.
+56:19 Kluczowe pytanie brzmi,
+co konkretnie ten chatbot ma rozwiązać?
+56:23 Ile czasu obecnie zajmuje ten proces?
+56:25 Ilu pracowników jest w niego zaangażowanych?
+56:28 Jeśli nie potraficie odpowiedzieć na te pytania,
+zatrzymajcie się.
+56:32 Druga kwestia,
+brak zdefiniowanych procesów w firmie.
+56:35 Zanim pomyślicie o AI,
+musicie dokładnie wiedzieć,
+56:39 jak działają Wasze procesy biznesowe.
+56:41 Jaką ścieżkę przechodzi zapytanie od klienta?
+56:44 Kto podejmuje jakie decyzje?
+56:47 Gdzie są wąskie gardła?
+56:48 AI nie naprawi chaotycznej organizacji.
+56:51 Wręcz przeciwnie,
+może tylko pogłębić problemy.
+56:54 W przypadku małej firmy albo jednoosobowej
+działalności nie będzie z tym problemu.
+56:58 Jednak schody zaczynają się
+przy większych organizacjach.
+57:02 Trzecia sprawa,
+odpowiedzialność za projekt.
+57:04 AI to nie jest narzędzie,
+które można po prostu włączyć i zapomnieć.
+57:08 Potrzebujecie konkretnej osoby,
+57:10 która będzie odpowiedzialna
+za monitorowanie jakości odpowiedzi,
+57:13 aktualizację wiedzy systemu,
+zbieranie feedbacku od użytkowników.
+57:17 Bez tego nawet najlepsze rozwiązanie
+zacznie z czasem działać coraz gorzej.
+57:21 Dzięki naszemu kursowi to właśnie ty
+możesz być taką osobą w swojej firmie.
+57:26 I wreszcie kwestia danych.
+57:28 Jeśli pracujecie z danymi medycznymi,
+57:30 informacjami o transakcjach finansowych
+czy danymi osobowymi,
+57:33 standardowe, publiczne,
+dostępne wersje AI nie wystarczą.
+57:38 Potrzebujecie specjalistycznych rozwiązań
+z odpowiednimi certyfikatami bezpieczeństwa
+57:42 i zgodnością z regulacjami.
+57:44 To nie jest obszar
+na eksperymenty czy oszczędności.
+57:47 A kiedy właściwie wiemy, że czas przejść
+z poziomu pierwszego na poziom drugi?
+57:51 Pozwólcie, że podam Wam
+kilka bardzo konkretnych sygnałów.
+57:54 Pierwszy - zaczynacie tracić
+za dużo czasu na ręczną pracę.
+57:57 Przykład z życia.
+57:58 Jeśli Wasz zespół spędza kilka godzin dziennie
+na kopiowaniu tych samych odpowiedzi do klientów
+58:03 albo ręcznie kategoryzuje setki produktów,
+58:05 to wyraźny sygnał,
+że pora na automatyzację.
+58:08 Drugi -
+klienci zaczynają narzekać na czas odpowiedzi.
+58:12 Jeśli słyszycie coraz częściej –
+czekałem za długo na odpowiedź
+58:16 albo konkurencja odpowiada szybciej,
+58:19 to moment, żeby pomyśleć
+o bardziej zaawansowanych rozwiązaniach.
+58:23 Trzeci sygnał – zauważacie,
+że te same procesy powtarzają się każdego dnia.
+58:28 To może być analiza dokumentów,
+odpowiadanie na maile, kategoryzacja zgłoszeń.
+58:33 Jeśli widzicie wzorce,
+które się regularnie powtarzają,
+58:36 to świetny kandydat do automatyzacji.
+58:39 I wreszcie Wasza skala działania rośnie.
+58:42 Jeśli z 50 zapytań dziennie robią się setki,
+58:44 jeśli z dziesiątek produktów robią się tysiące,
+58:48 ręczne zarządzanie przestaje być opcją.
+58:51 Ale jest coś,
+o czym koniecznie muszę wspomnieć.
+58:54 Nie musicie przechodzić
+na poziom drugi ze wszystkim naraz.
+58:57 Możecie zacząć od jednego działu czy procesu,
+59:00 podczas gdy reszta organizacji
+działa nadal na poziomie pierwszym.
+59:03 To nie jest wyścig.
+59:05 To raczej stopniowa ewolucja tam,
+gdzie przyniesie najwięcej korzyści.
+59:09 Mając już jasność, co do poziomu
+Waszej organizacji porozmawiajmy o tym,
+59:13 jak konkretnie zaplanować kolejne kroki.
+59:16 To proces, który zawsze zaczyna się
+od solidnego audytu tego, co już macie.
+59:21 Najpierw musicie znaleźć
+wszystkie powtarzalne procesy w firmie.
+59:25 Te codzienne, rutynowe zadania,
+które pochłaniają czas Waszego zespołu.
+59:29 Równolegle trzeba przeanalizować
+dane, które już zbieracie.
+59:33 Może macie skarb
+w postaci historii interakcji z klientami
+59:36 czy logów systemowych,
+których jeszcze nie wykorzystujecie.
+59:39 Przy wyborze pierwszego projektu
+kierujcie się zasadą minimalnego ryzyka
+59:44 i maksymalnego zwrotu.
+59:46 Zacznijcie od czegoś prostego i niskobudżetowego.
+59:49 Świetnym przykładem jest właśnie Gemini,
+59:51 który za 20 dolarów miesięczny może
+zautomatyzować podstawową komunikację z klientami.
+59:56 Kluczowy element to budowa kompetencji w zespole.
+59:59 I tu mam dla Was dobrą wiadomość.
+60:02 Po ukończeniu tego kursu to właśnie Wy
+60:04 możecie stać się
+pierwszymi ekspertami od AI w Waszej organizacji.
+60:07 Możecie przeprowadzić
+podobne szkolenia dla swoich zespołów,
+60:11 przekazując wiedzę o tym,
+jak praktycznie wykorzystać AI w codziennej pracy.
+60:14 To często lepsze rozwiązanie
+niż szukanie zewnętrznych ekspertów,
+60:18 bo znacie specyfikę swojej firmy
+i jej realne potrzeby.
+60:22 Wdrożenie powinno być stopniowe.
+60:24 Zacznijcie od małego projektu pilotażowego,
+dokładnie mierzcie rezultaty,
+60:28 wprowadzajcie poprawki.
+60:30 To podejście iteracyjne, gdzie każdy
+kolejny krok bazuje na wnioskach z poprzedniego.
+60:35 I wreszcie myślcie długoterminowo.
+60:38 Określcie, dokąd zmierzacie
+z AI w swojej organizacji.
+60:41 Stwórzcie mapę drogową kolejnych projektów.
+60:44 Technologia rozwija się błyskawicznie.
+60:47 To, co dziś wydaje się zaawansowane,
+za rok może być standardem rynkowym.

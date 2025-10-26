@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Krok F - Formulate_ Planowanie aplikacji z AI.txt",
+    "chunks_number": 2,
+    "segments_source_count": 17
+  },
+  "chunking_config": {
+    "initial_segments": 17,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 76.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:16",
+      "text": "Rozgrzewka za nami. Zobaczyliśmy, jak łatwo można tworzyć i modyfikować proste elementy na stronie, ale czas na nasz główny projekt. Wielu z was myśli o stworzeniu własnej aplikacji, startupu, rozpoczęciu przedsiębiorczej przygody. Przez to mamy swój pomysł, który najpierw chcielibyśmy zwalidować lub sprawdzić, czy jest na niego popyt, być może pozyskać tzw. beta-userów. Przyjmijmy na potrzeby naszego dzisiejszego spotkania, że chcielibyśmy stworzyć aplikację AI Career Coach, czyli aplikację, która jest AI doradcą zawodowym. Zaczynamy tutaj metodycznie, czyli od naszego pierwszego kroku w frameworku, czyli F jak formulate. Formułowanie pomysłu to kluczowy etap. Zamiast spędzać godziny na burzy mózgów, możemy wykorzystać do tego inne narzędzia AI, które pomoże nam stworzyć solidny plan. Poproszę teraz model językowy Gemini o przygotowanie szczegółowej specyfikacji dla naszej strony. Pomyślcie o tym jako rozmowie z doświadczonym konsultantem produktowym, który może nam wylistować wszystkie potrzebne elementy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 7.0,
+          "text": "Rozgrzewka za nami."
+        },
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 13.0,
+          "text": "Zobaczyliśmy, jak łatwo można tworzyć i modyfikować proste elementy na stronie, ale czas na nasz główny projekt."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 20.0,
+          "text": "Wielu z was myśli o stworzeniu własnej aplikacji, startupu, rozpoczęciu przedsiębiorczej przygody."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 31.0,
+          "text": "Przez to mamy swój pomysł, który najpierw chcielibyśmy zwalidować lub sprawdzić, czy jest na niego popyt, być może pozyskać tzw. beta-userów."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 45.0,
+          "text": "Przyjmijmy na potrzeby naszego dzisiejszego spotkania, że chcielibyśmy stworzyć aplikację AI Career Coach, czyli aplikację, która jest AI doradcą zawodowym."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 53.0,
+          "text": "Zaczynamy tutaj metodycznie, czyli od naszego pierwszego kroku w frameworku, czyli F jak formulate."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 55.0,
+          "text": "Formułowanie pomysłu to kluczowy etap."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 63.0,
+          "text": "Zamiast spędzać godziny na burzy mózgów, możemy wykorzystać do tego inne narzędzia AI, które pomoże nam stworzyć solidny plan."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 69.0,
+          "text": "Poproszę teraz model językowy Gemini o przygotowanie szczegółowej specyfikacji dla naszej strony."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 76.0,
+          "text": "Pomyślcie o tym jako rozmowie z doświadczonym konsultantem produktowym, który może nam wylistować wszystkie potrzebne elementy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 76.0,
+      "end_seconds": 166.0,
+      "start_time": "00:01:16",
+      "end_time": "00:02:46",
+      "text": "W tym celu wpisuję prosty prompt, w którym proszę o przygotowanie specyfikacji landing page'a dla narzędzia nazwanego AI Career Coach, w którym ma uwzględnić grupę docelową, najważniejszą funkcjonalność, propozycje wartości i sugerowane sekcje. Zobaczcie, w kilka sekund otrzymaliśmy bardzo dokładny opis tego, co nasza strona powinna zawierać. To jest nasz plan działania, nasza strategia, ale możemy pójść o krok dalej. Żeby maksymalnie ułatwić sobie pracę, poproszę teraz Gemini, żeby na podstawie tej specyfikacji, którą właśnie stworzył, napisał dla mnie jeden kompleksowy prompt, który będzie idealnie zrozumiały dla Lovable pod kątem wygenerowania landing page'a. Proszę teraz model, żeby na podstawie powyższej specyfikacji napisał jeden paragraf po angielsku. Mamy gotowy, profesjonalny prompt, który dokładnie opisuje naszą wizję. Więc krok F jak formulate mamy zakończony i teraz z tym planem w ręku możemy przejść do kolejnego etapu i zacząć budować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 113.0,
+          "text": "W tym celu wpisuję prosty prompt, w którym proszę o przygotowanie specyfikacji landing page'a dla narzędzia nazwanego AI Career Coach, w którym ma uwzględnić grupę docelową, najważniejszą funkcjonalność, propozycje wartości i sugerowane sekcje."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 119.0,
+          "text": "Zobaczcie, w kilka sekund otrzymaliśmy bardzo dokładny opis tego, co nasza strona powinna zawierać."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 124.0,
+          "text": "To jest nasz plan działania, nasza strategia, ale możemy pójść o krok dalej."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 142.0,
+          "text": "Żeby maksymalnie ułatwić sobie pracę, poproszę teraz Gemini, żeby na podstawie tej specyfikacji, którą właśnie stworzył, napisał dla mnie jeden kompleksowy prompt, który będzie idealnie zrozumiały dla Lovable pod kątem wygenerowania landing page'a."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 157.0,
+          "text": "Proszę teraz model, żeby na podstawie powyższej specyfikacji napisał jeden paragraf po angielsku."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 161.0,
+          "text": "Mamy gotowy, profesjonalny prompt, który dokładnie opisuje naszą wizję."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 166.0,
+          "text": "Więc krok F jak formulate mamy zakończony i teraz z tym planem w ręku możemy przejść do kolejnego etapu i zacząć budować."
+        }
+      ]
+    }
+  ]
+}

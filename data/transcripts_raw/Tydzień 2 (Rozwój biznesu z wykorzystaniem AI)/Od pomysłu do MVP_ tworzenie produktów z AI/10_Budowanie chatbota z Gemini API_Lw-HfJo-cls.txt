@@ -1,0 +1,171 @@
+00:06 Do tej pory stworzyliśmy
+profesjonalny landing page
+00:09 i interaktywny kalkulator.
+00:11 To już jest świetny prototyp,
+który waliduje nasz pomysł i zbiera leady.
+00:16 Ale co jeśli chcielibyśmy pójść krok dalej?
+00:18 Co jeśli zamiast
+tylko obiecywać AI Career Coacha,
+00:22 chcielibyśmy zbudować
+jego pierwszą działającą wersję.
+00:27 I w tym module pokażę Wam,
+jak przekształcić nasz prototyp,
+00:31 w proste, ale w pełni funkcjonalne MVP,
+czyli tak zwany Minimum Viable Product.
+00:36 Zbudujemy prawdziwego chatbota,
+00:38 który będzie rozmawiał z użytkownikami,
+00:41 wykorzystując do tego
+jeden z modeli językowych od Google, czyli Gemini.
+00:47 Stworzymy dla naszego chatbota
+dedykowaną podstronę
+00:49 i nazwiemy ją na przykład bot-beta.
+00:52 To tutaj nasi pierwszy użytkownicy
+będą mogli przetestować rdzeń naszej aplikacji,
+00:58 czyli chatbota.
+00:59 Zacznijmy od stworzenia interfejsu.
+01:01 W tym celu podaję przygotowany wcześniej prompt,
+w którym proszę go o stworzenie podstrony bot-beta
+01:09 i interfejsu chatbota,
+01:11 który rozpocznie rozmowę od
+„Cześć, jestem AI Career Coach,
+01:16 jak mogę Ci dzisiaj pomóc?”.
+01:25 Chcę teraz sprawdzić,
+jak wygląda nasza strona.
+01:29 Klikam bot-beta i gotowe.
+01:34 Mamy interfejs.
+01:35 Wygląda jak chatbot,
+ale jeszcze nim nie jest.
+01:39 Brakuje mu bowiem mózgu.
+01:41 Jak widzicie, dowolna wiadomość,
+którą wpiszę, jest zamockowana.
+01:49 Informuje nas,
+dziękuję za wiadomość, to jest wersja beta.
+01:53 Jak wpiszemy ponownie,
+zawsze będzie nam zwracał tą samą wiadomość.
+02:00 Oznacza to,
+że model jeszcze nie jest tutaj podpięty
+02:04 i wchodzimy tym samym
+w świat prawdziwego back-endu.
+02:07 Back-end to ta część aplikacji, której nie widać.
+02:11 Ten silnik, zaplecze,
+który wykonuje całą logikę.
+02:14 W naszym przypadku będzie on łączył się
+z zewnętrznym serwisem, czyli Google API.
+02:20 Aby nasz chatbot mógł myśleć,
+musimy go połączyć z modelem Gemini.
+02:25 I do tego potrzebujemy czegoś takiego,
+co nazywa się klucz API.
+02:30 Czym jest ten mityczny klucz API?
+02:32 Jest to po prostu kod,
+który uzyskuje aplikacja
+02:36 i używając jej dostaje się do serwera, mówiąc –
+02:41 hej, to ja, jestem autoryzowanym użytkownikiem
+i chciałbym dostęp do danych.
+02:46 Serwer, mając ten klucz, udostępnia dane.
+02:52 W naszym przypadku
+jest to po prostu dostęp do modelu językowego.
+02:56 No ale jak pozyskać taki klucz?
+02:58 Najprostszy sposób to wejść na Google AI Studio
+i kliknąć Get API Key.
+03:03 Czym jest Google AI Studio?
+03:05 To jest po prostu
+trochę bardziej rozbudowany czat,
+03:08 który ma więcej konfiguracji.
+03:10 Możemy wybrać model,
+z którym chcemy rozmawiać,
+03:12 możemy zmieniać jego temperaturę,
+która warunkuje kreatywność modelu
+03:17 i szereg innych rzeczy.
+03:18 W tym momencie skupiłbym się tylko na tym,
+jak pozyskać klucz API.
+03:26 W tym celu klikamy Get API Key,
+03:30 a następnie przycisk Create API Key.
+03:35 Tu mamy możliwość wybrania projektu,
+03:38 ale najczęściej
+tworzymy nowy klucz dla nowego projektu.
+03:49 Gotowe.
+03:50 I teraz posłuchajcie, bardzo ważna uwaga.
+03:53 Ja teraz na ekranie wyświetlam ten klucz,
+03:55 ale po skończonym nagraniu usunę go.
+04:00 Myślcie o kluczu API
+jak numerze karty kredytowej.
+04:05 Dlatego też zalecam,
+żeby najpierw do testów skorzystać z Gemini,
+04:10 gdzie nie musicie podpinać swojej karty kredytowej
+i macie darmowy plan.
+04:15 Idealny do testów,
+04:17 z pewną ilością darmowych odpytań do modelu.
+04:21 No dobrze,
+ale jak bezpiecznie go użyć?
+04:24 I tu znów z pomocą przychodzi Lovable.
+04:26 On sam zajmie się całym skomplikowanym procesem.
+04:31 Nie wklejamy nigdy klucza
+bezpośrednio do czatu.
+04:34 Zamiast tego wydajemy mu polecenie.
+04:37 Prosimy w tym celu,
+aby podłączył naszego chatbota do API Gemini.
+04:44 Zaznaczamy, że chcemy w tym celu
+skorzystać z konkretnego modelu,
+04:48 który jest bardzo szybki,
+idealny do prototypowania,
+04:51 to jest 2.5 Flash Lite.
+04:55 Zaznaczamy też, że persona chatbota
+05:00 powinna być pomocnym
+i zachęcającym do rozmowy career coachem.
+05:10 I zobaczcie to.
+05:12 Loveable jest na tyle inteligentny,
+05:14 że wie, iż nie powinienem podawać klucza
+w otwartym tekście w polu czatu.
+05:20 Sam stworzył bezpieczne pole do jego wprowadzenia.
+05:23 Mamy tutaj przycisk Add API Key.
+05:29 Klikam przycisk
+i wpisuję nasz klucz API,
+05:34 a następnie akceptuję.
+05:39 Co się teraz dzieje?
+05:40 Ten klucz będzie przechowywany w Supabase,
+w bezpiecznej bazie danych na zewnątrz.
+05:48 Podaliśmy lovable nasz kod API,
+który przekazał do Supabase.
+05:55 Sprawdźmy w takim razie,
+czy nasz chatbot faktycznie działa.
+06:00 Zadaje nam pytanie,
+więc odpowiedzmy.
+06:04 Jak może nam dziś pomóc?
+06:06 Załóżmy, że jestem UX designerem
+i chciałbym zmienić moją ścieżkę kariery
+06:12 i zostać Android developerem.
+06:29 Klikamy wyślij
+06:37 i stało się.
+06:38 Lovable właśnie stworzył dla nas w tle
+06:41 pełnoprawny backend,
+połączył się z Gemini,
+06:44 zapisał nasz tajny klucz API w Supabase
+i nasz czat działa.
+06:49 Na pytanie zwraca nam odpowiedź.
+06:52 Nasza aplikacja działa,
+ale wszystko rozbija się o szczegóły.
+06:56 Jak widzicie, zwraca nam odpowiedź
+w niezbyt przychylnym formacie.
+07:01 Co możemy w związku z tym zrobić?
+07:04 Idźmy na skróty.
+07:07 Ja postanawiam zrobić print screen tej odpowiedzi,
+07:13 wkleić do pola czatu w Lovable
+07:16 i poprosić go o zmianę formatu.
+07:41 Poprosiłem go teraz w prostym, przyjaznym języku,
+07:46 że nie podoba mi się ten sposób prezentacji
+07:49 i czy mógłby poprawić formatowanie,
+żeby nie było ono tak surowe.
+07:55 Model zrozumiał moją prośbę i zauważcie,
+08:00 że wspomniał, że chcielibyśmy rozbić to
+na poszczególne bullet pointy,
+08:06 dodać style i wskazać na paragrafy.
+08:16 I gotowe.
+08:17 Jak widzicie, poprawił naszą odpowiedź.
+08:19 Wciąż są tu pewnie drobne niedociągnięcia,
+08:24 które możemy cały czas
+poprawiać czy pracować nad nimi,
+08:29 ale najważniejsze,
+że mamy działającą aplikację,
+08:32 którą mamy podpiętą pod domenę,
+możemy wysłać znajomym lub inwestorom,
+08:37 którym chcemy zaprezentować naszą aplikację.

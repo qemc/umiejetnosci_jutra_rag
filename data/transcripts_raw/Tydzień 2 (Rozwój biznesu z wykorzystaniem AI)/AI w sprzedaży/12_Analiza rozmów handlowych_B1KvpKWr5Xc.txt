@@ -1,0 +1,125 @@
+00:06 Rozmowa z potencjalnym klientem
+to bardzo ważny punkt styku pomiędzy Tobą a firmą,
+00:11 osobą, z którą być może
+niedługo zaczniesz współpracować.
+00:16 Podczas tej rozmowy masz okazję
+poznać sytuację klienta, jego oczekiwania,
+00:22 możesz też wyczuć
+jakie ten klient ma nastawienie,
+00:26 jak będzie podejmował decyzje,
+00:27 o potencjalnej współpracy z tobą.
+00:30 Możesz też w odpowiedni albo nieodpowiedni sposób,
+00:33 przedstawić to,
+w jaki sposób będzie się z twoją firmą pracowało.
+00:38 Więc delikatnie mówiąc to dosyć ważne,
+00:41 żeby tego typu rozmowy
+były prowadzone maksymalnie dobrze.
+00:46 Przy czym analizowanie
+takich rozmów zajmuje czas.
+00:52 Dodam jeszcze, że jak pracuję z moimi klientami,
+00:56 no to ja zawsze polecam szefom sprzedaży,
+01:00 żeby jeżeli coś złego się w sprzedaży dzieje,
+01:03 żeby przysłuchiwali się temu,
+01:07 jak handlowcy
+rozmawiają z potencjalnymi klientami,
+01:11 dlatego że
+gdy jest się blisko potencjalnego klienta,
+01:13 gdy słyszy się,
+jakie ten klient ma oczekiwania,
+01:16 jak mówi o tych oczekiwaniach,
+01:18 to bardzo dużo we własnej pracy
+na bazie tego można dostosować.
+01:24 No ale z jednej strony
+nie da się odsłuchać wszystkich rozmów,
+01:29 może się da,
+ale byłoby to bardzo czasochłonne.
+01:33 A czasami też jest tak,
+że nie tyle my chcielibyśmy usłyszeć wszystko to,
+01:39 co się zadziało
+we wszystkich rozmowach handlowych,
+01:41 tylko na przykład chcielibyśmy sprawdzić,
+01:44 czy dane punkty się wydarzyły,
+czy dane sytuacje miały miejsce.
+01:50 Albo jak handlowcy podeszli
+do badania sytuacji klienta, jak bronili ceny.
+01:55 W ten sposób, w takich sytuacjach
+AI jest w stanie ułatwić życie.
+02:00 Da się stworzyć Gema,
+który będzie za nas transkrypcję
+02:06 takich rozmów handlowych analizował
+i to jest kolejne miejsce w procesie sprzedaży,
+02:12 w którym jeżeli masz
+transkrypcję spotkań handlowych,
+02:16 to daje to dużo większe pole do popisu dla AI.
+02:22 I najpierw pokażę Ci,
+jak taki Gem działa w praktyce,
+02:26 a potem pokażę Ci, jak go możesz stworzyć.
+02:30 I to jest, tutaj jest załączona transkrypcja
+rozmowy pomiędzy mną a firmą SEO Przyszłości.
+02:39 To jest agencja marketingowa,
+która nie istnieje,
+02:41 którą wymyśliliśmy
+na potrzeby przykładów w tym kursie.
+02:47 I transkrypcja została dołączona do Gema
+02:51 i ten Gem jest ustawiony tak,
+żeby zwracał uwagę na kilka rzeczy.
+02:56 No i jest opisane w jaki sposób handlowiec,
+03:02 czyli w tym przypadku ja,
+jak handlowiec pod tym kątem wypadł.
+03:07 Ten Gem jest ustawiony tak,
+żeby zwracał uwagę na to,
+03:10 jakie pytania zadaje klient,
+03:12 o co pyta, jakie pytania zadawał Casbeg,
+03:15 na czym skupiają się wypowiedzi firmy Casbeg,
+03:18 jak Casbeg bada problem klienta,
+czy w ogóle to robi,
+03:22 czy Casbeg bada proces decyzyjny,
+jak wygląda kwestia budżetu
+03:26 i czy klient zgłaszał jakieś obiekcje.
+03:30 Oczywiście te kryteria
+możesz dostosować pod siebie.
+03:34 Bardzo ważne jest to,
+żeby tworząc tego konkretnego Gema,
+03:38 żeby w miarę możliwości
+starać się podawać na przykład przykłady,
+03:44 czyli jak jest pytanie,
+czy Casbeg pyta o proces decyzyjny klienta,
+03:50 to można podać
+w instrukcjach do tego Gema kilka przykładów,
+03:54 jak takie pytania mogą brzmieć,
+żeby Gem mógł dokładniej szukać tego,
+04:00 na czym nam zależy.
+04:04 Wejdźmy jeszcze sobie w instrukcję tego Gema,
+04:08 żebyś mógł zobaczyć,
+jak stworzyć go samodzielnie.
+04:17 Już wchodzimy w instrukcję.
+04:22 I tutaj znowu.
+04:24 Taki Gem musi mieć źródło kontekstu,
+04:27 czyli w tym przypadku
+tym kontekstem była strona internetowa firmy,
+04:31 w imieniu której
+te rozmowy handlowe miałyby być wykonywane.
+04:36 Jest napisane,
+do czego ten Gem będzie służył,
+04:40 czyli że będą tu dodawane transkrypcje rozmów,
+04:43 jest podane w jaki sposób,
+04:45 Gem ma przedstawiać efekty swojej pracy,
+04:49 czyli w tym przypadku
+to jest tabela z konkretnymi punktami,
+04:52 no i to są te kryteria,
+na których w tym przykładzie mi zależało.
+04:58 I w ten sposób, mając takiego Gema
+05:02 i mając w swojej firmie
+standard pracy polegający na tym,
+05:06 że wasze rozmowy handlowe,
+05:09 że macie pod to wpięte
+narzędzie do transkrypcji spotkań,
+05:12 w ten sposób możesz analizować
+bardzo dużą ilość rozmów handlowych,
+05:17 wyciągać z tego wnioski,
+czyli mieć jednocześnie dużo lepszy wgląd w to,
+05:24 jak wygląda rozmowa z potencjalnym klientem,
+05:29 z drugiej strony poświęcać na to
+nieproporcjonalnie mniej czasu.
+05:34 To są właśnie możliwości,
+które tworzy technologia AI.

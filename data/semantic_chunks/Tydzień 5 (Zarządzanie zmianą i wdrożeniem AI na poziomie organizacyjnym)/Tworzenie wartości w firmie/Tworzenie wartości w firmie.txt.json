@@ -1,0 +1,425 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Tworzenie wartości w firmie",
+    "video_name": "Tworzenie wartości w firmie.txt",
+    "chunks_number": 15,
+    "segments_source_count": 48
+  },
+  "chunking_config": {
+    "initial_segments": 48,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 79.0,
+      "start_time": "00:00:00",
+      "end_time": "00:01:19",
+      "text": "[Muzyka] W tej lekcji chcę poszerzyć wasz sposób myślenia o wykorzystaniu sztucznej inteligencji w organizacji. Jako wykładowca SGH w swojej pracy uczę nie tylko studentów, ale i praktyków biznesu. Myśleć strategicznie i systemowo. Przez lata praktyki zauważyłem, że zarówno przedsiębiorcy jak i specjaliści mają tendencję do koncentracji na zadaniach ze swojego obszaru domenowego. Dominuje podejście, że mam skupić się przede wszystkim na wykonaniu dobrze pracy, którą mam na swoim biurku. Sprawy spoza domeny stanowią wyzwania, które najczęściej spychane są na nie określone kiedyś. Tymczasem biznes jest systemem, w którym na wartość dostarczaną klientowi składa się wiele działań realizowanych przez zespoły, ludzi wewnątrz i spoza organizacji. Kluczową sprawą w każdej dobrej strategii jest zdefiniowanie, którymi etapami tworzenia wartości należy się zająć bezpośrednio, a które działania można przekazać innym. gdzie tworzona jest wartość, na której najlepiej można osiągnąć zysk.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 32.0,
+          "text": "[Muzyka] W tej lekcji chcę poszerzyć wasz sposób myślenia o wykorzystaniu sztucznej inteligencji w organizacji. Jako wykładowca SGH w swojej pracy uczę nie tylko studentów, ale i praktyków biznesu. Myśleć strategicznie i systemowo. Przez lata praktyki zauważyłem, że zarówno przedsiębiorcy jak i specjaliści mają tendencję do koncentracji na zadaniach ze swojego obszaru domenowego."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 46.0,
+          "text": "Dominuje podejście, że mam skupić się przede wszystkim na wykonaniu dobrze pracy, którą mam na swoim biurku. Sprawy spoza domeny stanowią wyzwania, które najczęściej spychane są na nie określone kiedyś."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 73.0,
+          "text": "Tymczasem biznes jest systemem, w którym na wartość dostarczaną klientowi składa się wiele działań realizowanych przez zespoły, ludzi wewnątrz i spoza organizacji. Kluczową sprawą w każdej dobrej strategii jest zdefiniowanie, którymi etapami tworzenia wartości należy się zająć bezpośrednio, a które działania można przekazać innym."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 79.0,
+          "text": "gdzie tworzona jest wartość, na której najlepiej można osiągnąć zysk."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 79.0,
+      "end_seconds": 157.0,
+      "start_time": "00:01:19",
+      "end_time": "00:02:37",
+      "text": "To dlatego w trakcie tej lekcji nie tylko będziemy zastanawiać się nad tym, co dzięki sztucznej inteligencji możesz usprawnić w działalności swojego biznesu. Zastanowimy się przede wszystkim nad tym, co wykorzystując AI nowego możesz robić, aby twój biznes był strategicznie bardziej konkurencyjny. Aby to zrozumieć, musimy przestawić się na myślenie systemowe. To może zabrzmi banalnie, ale tworzenie wartości w przedsiębiorstwie to gra zespołowa, czyli system, w którym każdy człowiek i każdy dział ma swoje zadanie do wykonania po to, aby klient dostał to, za co chce nam zapłacić. Już wiesz, że AI może pomóc w tym, aby każdy zawodnik twojej drużyny wykonywał swoje zadania lepiej. Ale żeby przejść z firmą na wyższy poziom rozwoju i wejść do wyższej ligi, nie wystarczy, aby wszyscy z twojego zespołu działali sprawniej. Skok oznacza zmiany systemowe, czyli przebudowę organizacji, a w szczególności uruchomienie działań, na które do tej pory nie mieliście zasobów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 107.0,
+          "text": "To dlatego w trakcie tej lekcji nie tylko będziemy zastanawiać się nad tym, co dzięki sztucznej inteligencji możesz usprawnić w działalności swojego biznesu. Zastanowimy się przede wszystkim nad tym, co wykorzystując AI nowego możesz robić, aby twój biznes był strategicznie bardziej konkurencyjny. Aby to zrozumieć, musimy przestawić się na myślenie systemowe."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 125.0,
+          "text": "To może zabrzmi banalnie, ale tworzenie wartości w przedsiębiorstwie to gra zespołowa, czyli system, w którym każdy człowiek i każdy dział ma swoje zadanie do wykonania po to, aby klient dostał to, za co chce nam zapłacić."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 157.0,
+          "text": "Już wiesz, że AI może pomóc w tym, aby każdy zawodnik twojej drużyny wykonywał swoje zadania lepiej. Ale żeby przejść z firmą na wyższy poziom rozwoju i wejść do wyższej ligi, nie wystarczy, aby wszyscy z twojego zespołu działali sprawniej. Skok oznacza zmiany systemowe, czyli przebudowę organizacji, a w szczególności uruchomienie działań, na które do tej pory nie mieliście zasobów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 157.0,
+      "end_seconds": 223.0,
+      "start_time": "00:02:37",
+      "end_time": "00:03:43",
+      "text": "Jak ważna to umiejętność, możecie przekonać się na przykładzie firmy Sport Plus, która zajmuje się sprzedażą specjalistycznej odzieży sportowej przez internet. Obroty firmy urosły w ciągu trzech lat do poziomu 15 milionów złotych dzięki sprzedaży produktów, które sprowadza z zagranicy od zewnętrznych producentów. Ten wzrost był możliwy dzięki kluczowym kompetencjom doskonalonym w Sport Plus, umiejętności efektywnego dotarcia do grupy docelowej przez internet, budowie angażujących treści w mediach społecznościowych oraz sprawnych logistyce i obsłudze klienta. Sprawne działanie w tych obszarach zapewnia im efekt kuli śnieżnej. Każdego roku coraz łatwiej im docierać do nowych klientów, bo mają dobrą opinię. co skutecznie komunikują w swoich mediach społecznościowych. Sztuczna inteligencja z pewnością ułatwi im pracę nad wzmocnieniem tego efektu. To jest niepodważalna korzyść w obszarze domenowym tej organizacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 211.0,
+          "text": "Jak ważna to umiejętność, możecie przekonać się na przykładzie firmy Sport Plus, która zajmuje się sprzedażą specjalistycznej odzieży sportowej przez internet. Obroty firmy urosły w ciągu trzech lat do poziomu 15 milionów złotych dzięki sprzedaży produktów, które sprowadza z zagranicy od zewnętrznych producentów. Ten wzrost był możliwy dzięki kluczowym kompetencjom doskonalonym w Sport Plus, umiejętności efektywnego dotarcia do grupy docelowej przez internet, budowie angażujących treści w mediach społecznościowych oraz sprawnych logistyce i obsłudze klienta. Sprawne działanie w tych obszarach zapewnia im efekt kuli śnieżnej. Każdego roku coraz łatwiej im docierać do nowych klientów, bo mają dobrą opinię. co skutecznie komunikują w swoich mediach społecznościowych."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 217.0,
+          "text": "Sztuczna inteligencja z pewnością ułatwi im pracę nad wzmocnieniem tego efektu."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 223.0,
+          "text": "To jest niepodważalna korzyść w obszarze domenowym tej organizacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 223.0,
+      "end_seconds": 277.0,
+      "start_time": "00:03:43",
+      "end_time": "00:04:37",
+      "text": "Ale czy to wystarczy, aby bronić się skutecznie przed konkurencją, która już zauważyła sukces sport plus? Ich dobre praktyki są łatwe do skopiowania, a inne podmioty również zdają sobie sprawę z korzyści, które może przynieść wdrożenie AI. Jak długofalowo przedsiębiorstwo może wyróżniać się w tej sytuacji? Dziś Sport Plus specjalizuje się w sprzedaży przez internet. Strategiczną słabością ich modelu działania jest to, że w niewielkim stopniu kontrolują to, co sprzedają. Produkty w ich ofercie pochodzą od zewnętrznych dostawców, których na rynku jest wielu i do których konkurenci mają swobodny dostęp. Do tej pory Sport Plus nie podejmował żadnych aktywności na polu projektowania odzieży ani kontraktowania dostawców na wyłączność.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 258.0,
+          "text": "Ale czy to wystarczy, aby bronić się skutecznie przed konkurencją, która już zauważyła sukces sport plus? Ich dobre praktyki są łatwe do skopiowania, a inne podmioty również zdają sobie sprawę z korzyści, które może przynieść wdrożenie AI. Jak długofalowo przedsiębiorstwo może wyróżniać się w tej sytuacji? Dziś Sport Plus specjalizuje się w sprzedaży przez internet. Strategiczną słabością ich modelu działania jest to, że w niewielkim stopniu kontrolują to, co sprzedają."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 268.0,
+          "text": "Produkty w ich ofercie pochodzą od zewnętrznych dostawców, których na rynku jest wielu i do których konkurenci mają swobodny dostęp."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 277.0,
+          "text": "Do tej pory Sport Plus nie podejmował żadnych aktywności na polu projektowania odzieży ani kontraktowania dostawców na wyłączność."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 277.0,
+      "end_seconds": 352.0,
+      "start_time": "00:04:37",
+      "end_time": "00:05:52",
+      "text": "Dotychczasowy rozwój opierał się wyłącznie na doskonaleniu kompetencji domenowych, czyli widoczności w mediach społecznościowych i sprzedaży w internecie. Z doświadczenia pracy z biznesem wiem, że rozwój przedsiębiorstwa w nowych obszarach kompetencyjnych jest wyzwaniem. Sport Plus jest ekspertem od sprzedaży w internecie. to tu inwestowali swój czas, energię i pieniądze i to tu osiągali bardzo dobre rezultaty. W tej sytuacji rozwój w nowych obszarach może wydawać się ryzykowny, ale przy rosnącej pracy, presji konkurencji i braku kontroli nad produktem będzie koniecznym posunięciem. Przejście do obszaru spoza domeny kompetencyjnej może być ułatwione przez sztuczną inteligencję. Ułatwia ona ułożenie nowych procesów, ale żeby to zrobić najpierw trzeba zidentyfikować luki, które chcemy wypełnić. Na przykładzie sport plus możemy zobaczyć jak proces tworzenia wartości dla klienta końcowego przebiega przez wiele etapów, które w większości znajdują się poza kontrolą organizacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 321.0,
+          "text": "Dotychczasowy rozwój opierał się wyłącznie na doskonaleniu kompetencji domenowych, czyli widoczności w mediach społecznościowych i sprzedaży w internecie. Z doświadczenia pracy z biznesem wiem, że rozwój przedsiębiorstwa w nowych obszarach kompetencyjnych jest wyzwaniem. Sport Plus jest ekspertem od sprzedaży w internecie. to tu inwestowali swój czas, energię i pieniądze i to tu osiągali bardzo dobre rezultaty. W tej sytuacji rozwój w nowych obszarach może wydawać się ryzykowny, ale przy rosnącej pracy, presji konkurencji i braku kontroli nad produktem będzie koniecznym posunięciem."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 352.0,
+          "text": "Przejście do obszaru spoza domeny kompetencyjnej może być ułatwione przez sztuczną inteligencję. Ułatwia ona ułożenie nowych procesów, ale żeby to zrobić najpierw trzeba zidentyfikować luki, które chcemy wypełnić. Na przykładzie sport plus możemy zobaczyć jak proces tworzenia wartości dla klienta końcowego przebiega przez wiele etapów, które w większości znajdują się poza kontrolą organizacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 352.0,
+      "end_seconds": 377.0,
+      "start_time": "00:05:52",
+      "end_time": "00:06:17",
+      "text": "Na ekranie widzicie ten schemat. Przebiega on od projektu przez produkcję, zaopatrzenie, marketing, sprzedaż i obsługę klienta do podtrzymywania relacji. Firma działa efektywnie w obszarach marketingu, sprzedaży, obsługi klienta i podtrzymywania relacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 352.0,
+          "end_seconds": 377.0,
+          "text": "Na ekranie widzicie ten schemat. Przebiega on od projektu przez produkcję, zaopatrzenie, marketing, sprzedaż i obsługę klienta do podtrzymywania relacji. Firma działa efektywnie w obszarach marketingu, sprzedaży, obsługi klienta i podtrzymywania relacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 377.0,
+      "end_seconds": 473.0,
+      "start_time": "00:06:17",
+      "end_time": "00:07:53",
+      "text": "Naopatrzenie jest procesem realizowanym przez Sport Plus, bo towary pochodzą od producentów z zagranicy, ale tutaj firma nie ma żadnych przewag. Kupuje od ogólnodostępnych producentów. Sport Plus nie zajmuje się z kolei ani produkcją, ani projektowaniem. To zadanie wykonywane przez partnerów zewnętrznych. Właściciel firmy do tej pory w ogóle nie brał pod uwagę tego, że mógłby zlecać producentom wytwarzanie odzieży według własnego projektu. Ani on, ani nikt w firmie nie ma kompetencji w tym zakresie. To strategicznie stanowi ograniczenie w budowie przewagi konkurencyjnej, bo własne unikalne projekty połączone z własnym brandingiem są przepustką do zupełnie innej pozycji rynkowej. Niestety firma Sport Plus nie patrzy na biznes w sposób systemowy i skupia się wyłącznie na doskonaleniu tego, co robi dobrze. Problem podobnej natury, choć o zupełnie innych źródłach, ma Code for all. Założyciele tego software houseu postawili na zupełnie inny model rozwoju niż Sport Plus. Mocną stroną Code for all jest to, że tworzy solidne oprogramowanie. Założyciele są świetnymi programistami i zatrudniają najlepszych dostępnych koderów, z którymi budują długotrwałe relacje. Ich sprzedaż bazuje wyłącznie na rekomendacjach i dobrej opinii. Code for all nie startuje w przetargach i nie prowadzi żadnych działań reklamowych. Nie ma działu sprzedaży.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 473.0,
+          "text": "Naopatrzenie jest procesem realizowanym przez Sport Plus, bo towary pochodzą od producentów z zagranicy, ale tutaj firma nie ma żadnych przewag. Kupuje od ogólnodostępnych producentów. Sport Plus nie zajmuje się z kolei ani produkcją, ani projektowaniem. To zadanie wykonywane przez partnerów zewnętrznych. Właściciel firmy do tej pory w ogóle nie brał pod uwagę tego, że mógłby zlecać producentom wytwarzanie odzieży według własnego projektu. Ani on, ani nikt w firmie nie ma kompetencji w tym zakresie. To strategicznie stanowi ograniczenie w budowie przewagi konkurencyjnej, bo własne unikalne projekty połączone z własnym brandingiem są przepustką do zupełnie innej pozycji rynkowej. Niestety firma Sport Plus nie patrzy na biznes w sposób systemowy i skupia się wyłącznie na doskonaleniu tego, co robi dobrze. Problem podobnej natury, choć o zupełnie innych źródłach, ma Code for all. Założyciele tego software houseu postawili na zupełnie inny model rozwoju niż Sport Plus. Mocną stroną Code for all jest to, że tworzy solidne oprogramowanie. Założyciele są świetnymi programistami i zatrudniają najlepszych dostępnych koderów, z którymi budują długotrwałe relacje. Ich sprzedaż bazuje wyłącznie na rekomendacjach i dobrej opinii. Code for all nie startuje w przetargach i nie prowadzi żadnych działań reklamowych. Nie ma działu sprzedaży."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 473.0,
+      "end_seconds": 541.0,
+      "start_time": "00:07:53",
+      "end_time": "00:09:01",
+      "text": "Nie był im potrzebny, bo do tej pory mogli sami wybierać klientów. Ich proces tworzenia wartości wygląda więc tak, jak teraz widzicie na ekranie. Code for all skupieni są na dwóch pierwszych etapach. Pierwszym z nich jest projektowanie oprogramowania, a drugim jest jego produkcja, czyli programowanie, a także w mniejszym zakresie na obsłudze klienta. Sami zaopatrują się w to, co potrzeba, na przykład licencje w miarę potrzeb, ale w ich przypadku ten etap nie ma znaczenia dla końcowej wartości. Z premedytacją nie zajmują się marketingiem i sprzedażą. Nic nie robią również w temacie aktywnego podtrzymywania relacji z klientami. Nie trzeba być wielkim strategiem, aby zrozumieć, że takie ustawienie biznesu ma oczywiste wady. Na przykład polecenia od klientów mogą się kiedyś skończyć. Trudno też planować rozwój, jeśli nie ma się wypracowanego, przewidywalnego modelu aktywnej sprzedaży.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 479.0,
+          "text": "Nie był im potrzebny, bo do tej pory mogli sami wybierać klientów."
+        },
+        {
+          "start_seconds": 479.0,
+          "end_seconds": 485.0,
+          "text": "Ich proces tworzenia wartości wygląda więc tak, jak teraz widzicie na ekranie."
+        },
+        {
+          "start_seconds": 485.0,
+          "end_seconds": 511.0,
+          "text": "Code for all skupieni są na dwóch pierwszych etapach. Pierwszym z nich jest projektowanie oprogramowania, a drugim jest jego produkcja, czyli programowanie, a także w mniejszym zakresie na obsłudze klienta. Sami zaopatrują się w to, co potrzeba, na przykład licencje w miarę potrzeb, ale w ich przypadku ten etap nie ma znaczenia dla końcowej wartości."
+        },
+        {
+          "start_seconds": 511.0,
+          "end_seconds": 516.0,
+          "text": "Z premedytacją nie zajmują się marketingiem i sprzedażą."
+        },
+        {
+          "start_seconds": 516.0,
+          "end_seconds": 541.0,
+          "text": "Nic nie robią również w temacie aktywnego podtrzymywania relacji z klientami. Nie trzeba być wielkim strategiem, aby zrozumieć, że takie ustawienie biznesu ma oczywiste wady. Na przykład polecenia od klientów mogą się kiedyś skończyć. Trudno też planować rozwój, jeśli nie ma się wypracowanego, przewidywalnego modelu aktywnej sprzedaży."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 541.0,
+      "end_seconds": 625.0,
+      "start_time": "00:09:01",
+      "end_time": "00:10:25",
+      "text": "Kolejne ryzyko to zmiana technologiczna wynikająca z wykorzystania AI. Sztuczna inteligencja może doprowadzić do obniżenia kosztów przygotowania oprogramowania. Czy w takim scenariuszu klienci nadal będą sięgali po usługi Code for all, jeśli konkurenci będą oferowali podobne usługi? kilkanaście razy taniej. W podobne kłopoty mogą wpaść wszystkie firmy, które koncentrują się na produkcji, niezależnie od tego, co jest ich produktem. Istotą myślenia strategicznego jest szersze spojrzenie na proces tworzenia wartości, tak aby zidentyfikować pola, które decydują o pozycji konkurencyjnej. W tej lekcji chcemy jednak popatrzeć na to przez prymat wykorzystania sztucznej inteligencji. Najprostszym efektem, który będziesz mógł uzyskać dzięki AI będzie to, że wykonanie jakiejś części dotychczasowych zadań będzie tańsze. Ten efekt uzyskacie najprawdopodobniej w obszarach ze swojej domeny. Odwołując się do naszych przykładów, Sport Plus będzie mógł przy znacznie niższych zasobach ludzkich wykonać więcej pracy związanej z obróbką materiałów do publikacji w mediach społecznościowych, przygotowywaniem zdjęć, redagowaniem tekstu, tworzeniem grafik i tym podobnych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 625.0,
+          "text": "Kolejne ryzyko to zmiana technologiczna wynikająca z wykorzystania AI. Sztuczna inteligencja może doprowadzić do obniżenia kosztów przygotowania oprogramowania. Czy w takim scenariuszu klienci nadal będą sięgali po usługi Code for all, jeśli konkurenci będą oferowali podobne usługi? kilkanaście razy taniej. W podobne kłopoty mogą wpaść wszystkie firmy, które koncentrują się na produkcji, niezależnie od tego, co jest ich produktem. Istotą myślenia strategicznego jest szersze spojrzenie na proces tworzenia wartości, tak aby zidentyfikować pola, które decydują o pozycji konkurencyjnej. W tej lekcji chcemy jednak popatrzeć na to przez prymat wykorzystania sztucznej inteligencji. Najprostszym efektem, który będziesz mógł uzyskać dzięki AI będzie to, że wykonanie jakiejś części dotychczasowych zadań będzie tańsze. Ten efekt uzyskacie najprawdopodobniej w obszarach ze swojej domeny. Odwołując się do naszych przykładów, Sport Plus będzie mógł przy znacznie niższych zasobach ludzkich wykonać więcej pracy związanej z obróbką materiałów do publikacji w mediach społecznościowych, przygotowywaniem zdjęć, redagowaniem tekstu, tworzeniem grafik i tym podobnych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 625.0,
+      "end_seconds": 712.0,
+      "start_time": "00:10:25",
+      "end_time": "00:11:52",
+      "text": "Koszt obsługi tego procesu znacznie spadnie. W Code for all proste zadania programistyczne będą wykonywane przez sztuczną inteligencję. To również obniży koszt. Zatrzymajmy się w tym miejscu na chwilę. Obniżka kosztów jest wymierną korzyścią, ale tkwi w niej pułapka. Jeśli wasze firmy są w stanie obniżyć koszty danego procesu, oznacza to, że mogą to zrobić również wasi konkurenci. Więc jeśli sposób, którym się posłużycie do obniżki kosztów będzie łatwy do skopiowania, to nie stworzy on żadnej trwałej przewagi konkurencyjnej. Szanse na przewagę pojawią się dopiero, gdy zmienicie optykę. Przejdziecie od haseł taniej i szybciej, które są łatwe do osiągnięcia, do celu wyższej jakości, czyli tego, że będziecie wykonywać zadania lepiej dzięki AI. Ten efekt jest trudniejszy do osiągnięcia, bo wymaga od was przedefiniowania oczekiwań w stosunku do zadań w waszych domenach. Aby organizacja tworzyła dzięki AI coś lepszego, musicie na nowo określić jakich rezultatów oczekujecie i przygotować ludzi w organizacji do osiągnięcia ich dzięki nowej technologii.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 625.0,
+          "end_seconds": 636.0,
+          "text": "Koszt obsługi tego procesu znacznie spadnie. W Code for all proste zadania programistyczne będą wykonywane przez sztuczną inteligencję."
+        },
+        {
+          "start_seconds": 636.0,
+          "end_seconds": 641.0,
+          "text": "To również obniży koszt."
+        },
+        {
+          "start_seconds": 641.0,
+          "end_seconds": 672.0,
+          "text": "Zatrzymajmy się w tym miejscu na chwilę. Obniżka kosztów jest wymierną korzyścią, ale tkwi w niej pułapka. Jeśli wasze firmy są w stanie obniżyć koszty danego procesu, oznacza to, że mogą to zrobić również wasi konkurenci. Więc jeśli sposób, którym się posłużycie do obniżki kosztów będzie łatwy do skopiowania, to nie stworzy on żadnej trwałej przewagi konkurencyjnej."
+        },
+        {
+          "start_seconds": 672.0,
+          "end_seconds": 689.0,
+          "text": "Szanse na przewagę pojawią się dopiero, gdy zmienicie optykę. Przejdziecie od haseł taniej i szybciej, które są łatwe do osiągnięcia, do celu wyższej jakości, czyli tego, że będziecie wykonywać zadania lepiej dzięki AI."
+        },
+        {
+          "start_seconds": 689.0,
+          "end_seconds": 699.0,
+          "text": "Ten efekt jest trudniejszy do osiągnięcia, bo wymaga od was przedefiniowania oczekiwań w stosunku do zadań w waszych domenach."
+        },
+        {
+          "start_seconds": 699.0,
+          "end_seconds": 712.0,
+          "text": "Aby organizacja tworzyła dzięki AI coś lepszego, musicie na nowo określić jakich rezultatów oczekujecie i przygotować ludzi w organizacji do osiągnięcia ich dzięki nowej technologii."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 712.0,
+      "end_seconds": 794.0,
+      "start_time": "00:11:52",
+      "end_time": "00:13:14",
+      "text": "To dlatego tak ważny jest temat wdrożenia, któremu poświęcone są kolejne lekcje. Najwyższy potencjał korzyści tkwi jednak w wykorzystaniu sztucznej inteligencji do kompleksowego rozwoju organizacji. Jak widzieliście na przykładach Sport Plus i Code for all, wyjście na nowy poziom rozwoju często oznacza konieczność wykroczenia poza swoją domenę kompetencyjną. Dlatego tak ważne jest to, abyście zmapowali proces tworzenia wartości w swoim biznesie. Popatrzcie na schemat, który wam wyświetlamy. Widzicie tabelę, w której zebraliśmy trzy możliwości osiągania korzyści i w tych trzech obszarach pojawiają się kluczowe informacje o tym, jakich korzyści możecie się spodziewać, jakie wyzwania wiążą się z tymi ścieżkami rozwoju. Pierwszy obszar to jest obniżenie kosztów. Tutaj osiągacie natychmiastowe korzyści, ale są one krótkotrwałe. Przecież konkurencja zrobi to samo. Drugi obszar to jest poprawa jakości.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 712.0,
+          "end_seconds": 729.0,
+          "text": "To dlatego tak ważny jest temat wdrożenia, któremu poświęcone są kolejne lekcje. Najwyższy potencjał korzyści tkwi jednak w wykorzystaniu sztucznej inteligencji do kompleksowego rozwoju organizacji."
+        },
+        {
+          "start_seconds": 729.0,
+          "end_seconds": 750.0,
+          "text": "Jak widzieliście na przykładach Sport Plus i Code for all, wyjście na nowy poziom rozwoju często oznacza konieczność wykroczenia poza swoją domenę kompetencyjną. Dlatego tak ważne jest to, abyście zmapowali proces tworzenia wartości w swoim biznesie."
+        },
+        {
+          "start_seconds": 750.0,
+          "end_seconds": 756.0,
+          "text": "Popatrzcie na schemat, który wam wyświetlamy."
+        },
+        {
+          "start_seconds": 756.0,
+          "end_seconds": 781.0,
+          "text": "Widzicie tabelę, w której zebraliśmy trzy możliwości osiągania korzyści i w tych trzech obszarach pojawiają się kluczowe informacje o tym, jakich korzyści możecie się spodziewać, jakie wyzwania wiążą się z tymi ścieżkami rozwoju. Pierwszy obszar to jest obniżenie kosztów."
+        },
+        {
+          "start_seconds": 781.0,
+          "end_seconds": 787.0,
+          "text": "Tutaj osiągacie natychmiastowe korzyści, ale są one krótkotrwałe."
+        },
+        {
+          "start_seconds": 787.0,
+          "end_seconds": 794.0,
+          "text": "Przecież konkurencja zrobi to samo. Drugi obszar to jest poprawa jakości."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 794.0,
+      "end_seconds": 883.0,
+      "start_time": "00:13:14",
+      "end_time": "00:14:43",
+      "text": "Na przykład poprzez wyższy poziom niezawodności tego, co dostarczacie klientowi, poprzez wyższą jakość usługi, poprzez unikalny wizerunek. To wymaga przedefiniowania celów organizacji. To wymaga wypracowania nowych metod pracy z wykorzystaniem technologii AI. Trzeci obszar korzyści to tworzenie wartości w nowych obszarach kompetencyjnych. To jest strategiczna długotrwała przewaga. Wymaga ona przedefiniowania biznesu z perspektywy procesu tworzenia wartości. Ta zmiana będzie wymagała od was nowych kompetencji. Istotą strategicznego wprowadzania zmian w organizacji jest nastawienie na korzyści długofalowe. Wprowadzenie technologii AI tylko z myślą o obniżeniu kosztów będzie błędem. Tu poprzeczka jest zawieszona zbyt nisko. Każdy z waszych konkurentów zrobi to samo i w efekcie nikt nie uzyska żadnej przewagi. Musicie iść w kierunku myślenia o tym, jak jak być lepszym, czyli jak poprawić jakość w swojej domenie kompetencyjnej, jak opanować kompetencje poza tym obszarem, po to, aby lepiej tworzyć wartość dla klienta i osiągnąć trwałą przewagę konkurencyjną.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 794.0,
+          "end_seconds": 805.0,
+          "text": "Na przykład poprzez wyższy poziom niezawodności tego, co dostarczacie klientowi, poprzez wyższą jakość usługi, poprzez unikalny wizerunek."
+        },
+        {
+          "start_seconds": 805.0,
+          "end_seconds": 809.0,
+          "text": "To wymaga przedefiniowania celów organizacji."
+        },
+        {
+          "start_seconds": 809.0,
+          "end_seconds": 815.0,
+          "text": "To wymaga wypracowania nowych metod pracy z wykorzystaniem technologii AI."
+        },
+        {
+          "start_seconds": 815.0,
+          "end_seconds": 840.0,
+          "text": "Trzeci obszar korzyści to tworzenie wartości w nowych obszarach kompetencyjnych. To jest strategiczna długotrwała przewaga. Wymaga ona przedefiniowania biznesu z perspektywy procesu tworzenia wartości. Ta zmiana będzie wymagała od was nowych kompetencji."
+        },
+        {
+          "start_seconds": 840.0,
+          "end_seconds": 883.0,
+          "text": "Istotą strategicznego wprowadzania zmian w organizacji jest nastawienie na korzyści długofalowe. Wprowadzenie technologii AI tylko z myślą o obniżeniu kosztów będzie błędem. Tu poprzeczka jest zawieszona zbyt nisko. Każdy z waszych konkurentów zrobi to samo i w efekcie nikt nie uzyska żadnej przewagi. Musicie iść w kierunku myślenia o tym, jak jak być lepszym, czyli jak poprawić jakość w swojej domenie kompetencyjnej, jak opanować kompetencje poza tym obszarem, po to, aby lepiej tworzyć wartość dla klienta i osiągnąć trwałą przewagę konkurencyjną."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 883.0,
+      "end_seconds": 944.0,
+      "start_time": "00:14:43",
+      "end_time": "00:15:44",
+      "text": "Pierwszym krokiem w tym działaniu jest określenie waszych celów strategicznych w odniesieniu do całego procesu. Popatrzcie na uniwersalny schemat procesu tworzenia wartości. Przebiega on od projektowania poprzez zaopatrzenie, produkcję, sprzedaż, logistykę, marketing, obsługę klienta po podtrzymywanie relacji. Teraz zanotujcie sobie pytania i przygotujcie na nie odpowiedzi. Jak zorganizowany jest proces tworzenia wartości w kluczowych produktach waszych przedsiębiorstw? Które etapy mają istotne znaczenie, bo w dużym stopniu przyczyniają się do tworzenia wartości? W których etapach uczestniczy wasza firma? Przygotujcie własny schemat tworzenia wartości odpowiadający waszym biznesom. Zaznaczcie wyraźnie obszary, które stanowią waszą domenę kompetencyjną.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 883.0,
+          "end_seconds": 920.0,
+          "text": "Pierwszym krokiem w tym działaniu jest określenie waszych celów strategicznych w odniesieniu do całego procesu. Popatrzcie na uniwersalny schemat procesu tworzenia wartości. Przebiega on od projektowania poprzez zaopatrzenie, produkcję, sprzedaż, logistykę, marketing, obsługę klienta po podtrzymywanie relacji. Teraz zanotujcie sobie pytania i przygotujcie na nie odpowiedzi. Jak zorganizowany jest proces tworzenia wartości w kluczowych produktach waszych przedsiębiorstw?"
+        },
+        {
+          "start_seconds": 920.0,
+          "end_seconds": 933.0,
+          "text": "Które etapy mają istotne znaczenie, bo w dużym stopniu przyczyniają się do tworzenia wartości? W których etapach uczestniczy wasza firma?"
+        },
+        {
+          "start_seconds": 933.0,
+          "end_seconds": 938.0,
+          "text": "Przygotujcie własny schemat tworzenia wartości odpowiadający waszym biznesom."
+        },
+        {
+          "start_seconds": 938.0,
+          "end_seconds": 944.0,
+          "text": "Zaznaczcie wyraźnie obszary, które stanowią waszą domenę kompetencyjną."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 944.0,
+      "end_seconds": 1041.0,
+      "start_time": "00:15:44",
+      "end_time": "00:17:21",
+      "text": "Teraz skupmy się na obszarach, w których AI może przynieść waszym firmom korzyści. Wynotujcie te etapy, które po pierwsze wykonujecie i prowadzą do wysokich kosztów. Po drugie tworzą wartość w waszej firmie, czyli dziś decydują o tym, że klient kieruje się właśnie do was. Po trzecie, mają potencjał do tworzenia wartości, ale dziś nimi się nie zajmujecie, bo na przykład nie posiadacie odpowiednich kompetencji lub nie mieliście na nie zasobów. Po wynotowaniu etapów w kolejnej komórce dopiszcie cele, które organizacja powinna sobie postawić w tych obszarach w związku z wdrożeniem AI. Mówimy o celach takich jak obniżenie kosztów, wyższa jakość i nowe kompetencje. Pamiętajcie, że obniżenie kosztów jest stosunkowo mało ambitnym celem. Zastanówcie się nad tym, jak możecie osiągnąć wyższą jakość i co konkretnie chcielibyście osiągnąć. W nowych etapach również konkretnie zapiszcie, co chcecie robić i dlaczego. Zachowajcie schemat i notatkę do dalszej pracy w kursie. Po zapoznaniu się z możliwościami stosowania AI w firmie powrócimy do tematu, omawiając to, jak przygotować się do wdrożenia. Wtedy poprosimy was o zastanowienie się, gdzie będziecie mogli wykorzystać nowe narzędzia, tak aby wprowadzić swój cały system na nowy, wyższy poziom rozwoju.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 944.0,
+          "end_seconds": 1041.0,
+          "text": "Teraz skupmy się na obszarach, w których AI może przynieść waszym firmom korzyści. Wynotujcie te etapy, które po pierwsze wykonujecie i prowadzą do wysokich kosztów. Po drugie tworzą wartość w waszej firmie, czyli dziś decydują o tym, że klient kieruje się właśnie do was. Po trzecie, mają potencjał do tworzenia wartości, ale dziś nimi się nie zajmujecie, bo na przykład nie posiadacie odpowiednich kompetencji lub nie mieliście na nie zasobów. Po wynotowaniu etapów w kolejnej komórce dopiszcie cele, które organizacja powinna sobie postawić w tych obszarach w związku z wdrożeniem AI. Mówimy o celach takich jak obniżenie kosztów, wyższa jakość i nowe kompetencje. Pamiętajcie, że obniżenie kosztów jest stosunkowo mało ambitnym celem. Zastanówcie się nad tym, jak możecie osiągnąć wyższą jakość i co konkretnie chcielibyście osiągnąć. W nowych etapach również konkretnie zapiszcie, co chcecie robić i dlaczego. Zachowajcie schemat i notatkę do dalszej pracy w kursie. Po zapoznaniu się z możliwościami stosowania AI w firmie powrócimy do tematu, omawiając to, jak przygotować się do wdrożenia. Wtedy poprosimy was o zastanowienie się, gdzie będziecie mogli wykorzystać nowe narzędzia, tak aby wprowadzić swój cały system na nowy, wyższy poziom rozwoju."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1041.0,
+      "end_seconds": 1061.0,
+      "start_time": "00:17:21",
+      "end_time": "00:17:41",
+      "text": "Właśnie dowiedzieliście się, co oznacza myśleć systemowo o waszych biznesach. To otwiera wam szansę do wprowadzenia zmian o charakterze strategicznym, czyli takich, które dotyczą całości organizacji, a nie tylko jej wycinków. Każdy trener piłkarski wie, że skupienie na doskonaleniu pojedynczych piłkarzy nie wystarczy do tego, żeby drużyna osiągała lepsze wyniki. Dlatego tak bardzo ważne jest to, abyście potrafili zidentyfikować nie tylko korzyści wynikające ze stosowania AI na poszczególnych stanowiskach, ale także zastanowili się jak ono zmienia cały system tworzenia wartości w waszej firmie. [Muzyka] Yeah.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1041.0,
+          "end_seconds": 1046.0,
+          "text": "Właśnie dowiedzieliście się, co oznacza myśleć systemowo o waszych biznesach."
+        },
+        {
+          "start_seconds": 1046.0,
+          "end_seconds": 1056.0,
+          "text": "To otwiera wam szansę do wprowadzenia zmian o charakterze strategicznym, czyli takich, które dotyczą całości organizacji, a nie tylko jej wycinków."
+        },
+        {
+          "start_seconds": 1056.0,
+          "end_seconds": 1061.0,
+          "text": "Każdy trener piłkarski wie, że skupienie na doskonaleniu pojedynczych piłkarzy nie wystarczy do tego, żeby drużyna osiągała lepsze wyniki. Dlatego tak bardzo ważne jest to, abyście potrafili zidentyfikować nie tylko korzyści wynikające ze stosowania AI na poszczególnych stanowiskach, ale także zastanowili się jak ono zmienia cały system tworzenia wartości w waszej firmie. [Muzyka] Yeah."
+        }
+      ]
+    }
+  ]
+}

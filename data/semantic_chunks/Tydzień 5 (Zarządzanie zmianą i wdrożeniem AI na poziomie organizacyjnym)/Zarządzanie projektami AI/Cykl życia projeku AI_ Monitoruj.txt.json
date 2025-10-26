@@ -1,0 +1,399 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Zarządzanie projektami AI",
+    "video_name": "Cykl życia projeku AI_ Monitoruj.txt",
+    "chunks_number": 4,
+    "segments_source_count": 67
+  },
+  "chunking_config": {
+    "initial_segments": 67,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Trenujemy model, wdrażamy go do systemu i co dalej? Czy może już uznać, że AI działa poprawnie? Oczywiście, że nie. Samo wdrożenie to dopiero początek. Teraz kluczowe jest monitorowanie, sprawdzanie, czy model działa zgodnie z oczekiwaniami i czy faktycznie generuje wartość biznesową. Załóżmy, że dla firmy e-commerce wytrenowaliśmy model, który ma przewidywać prawdopodobieństwo zwrotu zamówionego produktu. Średnia stopa zwrotu wynosi 10%. Naszym celem jest stworzenie modelu, który podpowie nam, które zamówienia są zagrożone zwrotem, zanim to się stanie, co pozwoli firmie lepiej zarządzać logistyką i obniżyć koszty. Po wdrożeniu modelu sprawdzamy jego skuteczność i okazuje się, że ma 90% accuracy. Brzmi świetnie, prawda? Problem w tym, że po wdrożeniu nie widzimy żadnej poprawy wskaźnika zwrotów. Co poszło nie tak? Nasz model przewiduje brak zwrotu w 100% przypadków, co oznacza, że myli się w 10%, czyli dokładnie tyle, ile wynosi średnia stopa zwrotów. Czyli tak naprawdę nie robi nic poza powielaniem statystyki. Nie wyłapuje ryzykownych zamówień, tylko zakłada, że każdy klient zatrzyma swój produkt. To świetny przykład tego, dlaczego accuracy nie jest zawsze dobrą metryką oceny skuteczności modelu. Accuracy mierzy, ile procent wszystkich przewidywań było poprawnych, ale nie mówi nam nic o tym, czy model dobrze identyfikuje istotne przypadki. Dlatego w praktyce często ważniejsze są precision i recall.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Trenujemy model, wdrażamy go do systemu i co dalej?"
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 13.0,
+          "text": "Czy może już uznać, że AI działa poprawnie?"
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 14.0,
+          "text": "Oczywiście, że nie."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 17.0,
+          "text": "Samo wdrożenie to dopiero początek."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 25.0,
+          "text": "Teraz kluczowe jest monitorowanie, sprawdzanie, czy model działa zgodnie z oczekiwaniami i czy faktycznie generuje wartość biznesową."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 31.0,
+          "text": "Załóżmy, że dla firmy e-commerce wytrenowaliśmy model, który ma przewidywać prawdopodobieństwo zwrotu zamówionego produktu."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 34.0,
+          "text": "Średnia stopa zwrotu wynosi 10%."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 45.0,
+          "text": "Naszym celem jest stworzenie modelu, który podpowie nam, które zamówienia są zagrożone zwrotem, zanim to się stanie, co pozwoli firmie lepiej zarządzać logistyką i obniżyć koszty."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 50.0,
+          "text": "Po wdrożeniu modelu sprawdzamy jego skuteczność i okazuje się, że ma 90% accuracy."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 52.0,
+          "text": "Brzmi świetnie, prawda?"
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 56.0,
+          "text": "Problem w tym, że po wdrożeniu nie widzimy żadnej poprawy wskaźnika zwrotów."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 59.0,
+          "text": "Co poszło nie tak?"
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 68.0,
+          "text": "Nasz model przewiduje brak zwrotu w 100% przypadków, co oznacza, że myli się w 10%, czyli dokładnie tyle, ile wynosi średnia stopa zwrotów."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 71.0,
+          "text": "Czyli tak naprawdę nie robi nic poza powielaniem statystyki."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 76.0,
+          "text": "Nie wyłapuje ryzykownych zamówień, tylko zakłada, że każdy klient zatrzyma swój produkt."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 82.0,
+          "text": "To świetny przykład tego, dlaczego accuracy nie jest zawsze dobrą metryką oceny skuteczności modelu."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 91.0,
+          "text": "Accuracy mierzy, ile procent wszystkich przewidywań było poprawnych, ale nie mówi nam nic o tym, czy model dobrze identyfikuje istotne przypadki."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 95.0,
+          "text": "Dlatego w praktyce często ważniejsze są precision i recall."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:01",
+      "text": "Precyzja, precision, mówi nam, jak bardzo możemy ufać pozytywnym predykcjom modelu. Jeśli model przewidział, że dany klient zwróci produkt, to jak często miał rację? Czułość, czyli recall, mówi, ile rzeczywistych zwrotów model był w stanie poprawnie przewidzieć. Czy rzeczywiście wykrywa większość problematycznych zamówień? W naszym przypadku dużo bardziej istotna jest czułość. Chcemy, aby model rzeczywiście wykrywał zagrożone zamówienia. Jeśli czułość jest niska, to model ignoruje zwroty, a my nie jesteśmy w stanie podjąć żadnych działań zapobiegawczych. To która metryka ma większe znaczenie, zależy od zastosowania. W modelach antyfraudowych dla banków precyzja jest kluczowa. Lepiej oznaczyć mniej transakcji jako podejrzane, ale mieć pewność, że są to faktycznie próby oszustwa. Natomiast w diagnostyce medycznej liczy się czułość. Lepiej wysłać kilka zdrowych osób na dodatkowe badania niż przeoczyć pacjenta z poważną chorobą. Podsumowując, accuracy to jedna z najczęściej nadużywanych metryk przez dostawców AI. Może brzmieć dobrze w prezentacjach, ale w rzeczywistości nie zawsze mówi nam, czy model spełnia swoje zadanie. Dlatego warto patrzeć szerzej i analizować, czy model naprawdę przynosi wartość biznesową, czy tylko wygląda dobrze w statystykach. Precision i recall mogą wydawać się nieintuicyjne na pierwszy rzut oka, ale są niezwykle istotne w ocenie skuteczności modeli AI. Zachęcam do samodzielnego zgłębienia tych metryk, ponieważ ich zrozumienie pozwala lepiej interpretować wyniki modeli i podejmować świadome decyzje o ich optymalizacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 100.0,
+          "text": "Precyzja, precision, mówi nam, jak bardzo możemy ufać pozytywnym predykcjom modelu."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 106.0,
+          "text": "Jeśli model przewidział, że dany klient zwróci produkt, to jak często miał rację?"
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 111.0,
+          "text": "Czułość, czyli recall, mówi, ile rzeczywistych zwrotów model był w stanie poprawnie przewidzieć."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 114.0,
+          "text": "Czy rzeczywiście wykrywa większość problematycznych zamówień?"
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 117.0,
+          "text": "W naszym przypadku dużo bardziej istotna jest czułość."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 120.0,
+          "text": "Chcemy, aby model rzeczywiście wykrywał zagrożone zamówienia."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 127.0,
+          "text": "Jeśli czułość jest niska, to model ignoruje zwroty, a my nie jesteśmy w stanie podjąć żadnych działań zapobiegawczych."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 130.0,
+          "text": "To która metryka ma większe znaczenie, zależy od zastosowania."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 134.0,
+          "text": "W modelach antyfraudowych dla banków precyzja jest kluczowa."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 140.0,
+          "text": "Lepiej oznaczyć mniej transakcji jako podejrzane, ale mieć pewność, że są to faktycznie próby oszustwa."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 143.0,
+          "text": "Natomiast w diagnostyce medycznej liczy się czułość."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 149.0,
+          "text": "Lepiej wysłać kilka zdrowych osób na dodatkowe badania niż przeoczyć pacjenta z poważną chorobą."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 153.0,
+          "text": "Podsumowując, accuracy to jedna z najczęściej nadużywanych metryk przez dostawców AI."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 158.0,
+          "text": "Może brzmieć dobrze w prezentacjach, ale w rzeczywistości nie zawsze mówi nam, czy model spełnia swoje zadanie."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 165.0,
+          "text": "Dlatego warto patrzeć szerzej i analizować, czy model naprawdę przynosi wartość biznesową, czy tylko wygląda dobrze w statystykach."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 171.0,
+          "text": "Precision i recall mogą wydawać się nieintuicyjne na pierwszy rzut oka, ale są niezwykle istotne w ocenie skuteczności modeli AI."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 181.0,
+          "text": "Zachęcam do samodzielnego zgłębienia tych metryk, ponieważ ich zrozumienie pozwala lepiej interpretować wyniki modeli i podejmować świadome decyzje o ich optymalizacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 271.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:31",
+      "text": "Warto pytać o precision i recall, ale to nie one decydują o sukcesie modelu. Czy system rekomendacji faktycznie zwiększa sprzedaż? Czy model oceny ryzyka kredytowego rzeczywiście pozwala podejmować lepsze decyzje? Czy chatbot obsługi klienta oszczędza czas i poprawia jakość obsługi? Czy może sprawia, że klienci częściej dzwonią na infolinie? Monitorowanie AI to ciągły proces. Dane się zmieniają, zachowania użytkowników się zmieniają, więc jeśli nie będziemy stale analizować wyników, możemy skończyć z systemem, który działa poprawnie pod względem technicznym, ale jest całkowicie bezużyteczny z biznesowego punktu widzenia. Monitorowanie modelu to nie koniec. To dopiero początek kolejnej iteracji, ale AI nie jest systemem, który budujemy raz i zapominamy. Dane się zmieniają, użytkownicy się zmieniają, a nasz model musi się do tego dostosowywać. Po analizie wyników na produkcji wracamy do definicji problemu. Czy model faktycznie rozwiązuje pierwotnie założony problem? Czy może zmieniły się potrzeby biznesowe? Może odkryliśmy nowe wzorce w danych albo zauważyliśmy, że użytkownicy inaczej korzystają z systemu niż zakładaliśmy. To moment, w którym uczymy się na błędach i udoskonalamy nasz model. Możemy poprawić dane wejściowe, dostroić hiper parametry, zmodyfikować funkcje kosztu lub nawet zmienić całe podejście do problemu. Cykl życia projektu AI to proces iteracyjny, niekończąca się pętla testowania, poprawiania i dostosowywania do rzeczywistości.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 186.0,
+          "text": "Warto pytać o precision i recall, ale to nie one decydują o sukcesie modelu."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 189.0,
+          "text": "Czy system rekomendacji faktycznie zwiększa sprzedaż?"
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 194.0,
+          "text": "Czy model oceny ryzyka kredytowego rzeczywiście pozwala podejmować lepsze decyzje?"
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 198.0,
+          "text": "Czy chatbot obsługi klienta oszczędza czas i poprawia jakość obsługi?"
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 201.0,
+          "text": "Czy może sprawia, że klienci częściej dzwonią na infolinie?"
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 203.0,
+          "text": "Monitorowanie AI to ciągły proces."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 218.0,
+          "text": "Dane się zmieniają, zachowania użytkowników się zmieniają, więc jeśli nie będziemy stale analizować wyników, możemy skończyć z systemem, który działa poprawnie pod względem technicznym, ale jest całkowicie bezużyteczny z biznesowego punktu widzenia."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 220.0,
+          "text": "Monitorowanie modelu to nie koniec."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 226.0,
+          "text": "To dopiero początek kolejnej iteracji, ale AI nie jest systemem, który budujemy raz i zapominamy."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 232.0,
+          "text": "Dane się zmieniają, użytkownicy się zmieniają, a nasz model musi się do tego dostosowywać."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 236.0,
+          "text": "Po analizie wyników na produkcji wracamy do definicji problemu."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 239.0,
+          "text": "Czy model faktycznie rozwiązuje pierwotnie założony problem?"
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 242.0,
+          "text": "Czy może zmieniły się potrzeby biznesowe?"
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 249.0,
+          "text": "Może odkryliśmy nowe wzorce w danych albo zauważyliśmy, że użytkownicy inaczej korzystają z systemu niż zakładaliśmy."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 254.0,
+          "text": "To moment, w którym uczymy się na błędach i udoskonalamy nasz model."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 262.0,
+          "text": "Możemy poprawić dane wejściowe, dostroić hiper parametry, zmodyfikować funkcje kosztu lub nawet zmienić całe podejście do problemu."
+        },
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 271.0,
+          "text": "Cykl życia projektu AI to proces iteracyjny, niekończąca się pętla testowania, poprawiania i dostosowywania do rzeczywistości."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 271.0,
+      "end_seconds": 348.0,
+      "start_time": "00:04:31",
+      "end_time": "00:05:48",
+      "text": "Im szybciej przechodzimy przez ten cykl, tym lepiej. AI działa najlepiej wtedy, gdy nie traktujemy go jako statycznego rozwiązania, ale jako dynamiczny system uczący się wraz z nami. Bo na końcu dnia nie chodzi o to, by mieć dobry model, ale o to, by dostarczać realną wartość biznesową i podejmować coraz lepsze decyzje. Na koniec chciałbym zostawić Was z jedną kluczową myślą. Sztuczna inteligencja to nie tylko matematyka, modele i kod. AI to przede wszystkim narzędzie do rozwiązywania problemów – w biznesie, w nauce, w codziennym życiu. Nie trzeba znać się na matematyce, by pracować z AI. Trzeba rozumieć, jakie pytania zadawać i jakie problemy warto rozwiązywać. Najlepsze projekty AI powstają nie tam, gdzie ludzie perfekcyjnie znają algorytmy, ale tam, gdzie potrafią połączyć wiedzę techniczną z biznesową intuicją i kreatywnym myśleniem. Eksperymentujcie, uczcie się, kwestionujcie wyniki, iterujcie. AI to nie magia. To narzędzie, które działa najlepiej, kiedy dobrze rozumiemy jego możliwości i ograniczenia. To, co naprawdę ma znaczenie, to umiejętność mądrego korzystania z tej technologii. Dzięki za wspólną podróż. Teraz czas wykorzystać to w praktyce.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 274.0,
+          "text": "Im szybciej przechodzimy przez ten cykl, tym lepiej."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 281.0,
+          "text": "AI działa najlepiej wtedy, gdy nie traktujemy go jako statycznego rozwiązania, ale jako dynamiczny system uczący się wraz z nami."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 292.0,
+          "text": "Bo na końcu dnia nie chodzi o to, by mieć dobry model, ale o to, by dostarczać realną wartość biznesową i podejmować coraz lepsze decyzje."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 296.0,
+          "text": "Na koniec chciałbym zostawić Was z jedną kluczową myślą."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 299.0,
+          "text": "Sztuczna inteligencja to nie tylko matematyka, modele i kod."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 306.0,
+          "text": "AI to przede wszystkim narzędzie do rozwiązywania problemów – w biznesie, w nauce, w codziennym życiu."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 309.0,
+          "text": "Nie trzeba znać się na matematyce, by pracować z AI."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 313.0,
+          "text": "Trzeba rozumieć, jakie pytania zadawać i jakie problemy warto rozwiązywać."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 324.0,
+          "text": "Najlepsze projekty AI powstają nie tam, gdzie ludzie perfekcyjnie znają algorytmy, ale tam, gdzie potrafią połączyć wiedzę techniczną z biznesową intuicją i kreatywnym myśleniem."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 328.0,
+          "text": "Eksperymentujcie, uczcie się, kwestionujcie wyniki, iterujcie."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 330.0,
+          "text": "AI to nie magia."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 336.0,
+          "text": "To narzędzie, które działa najlepiej, kiedy dobrze rozumiemy jego możliwości i ograniczenia."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 341.0,
+          "text": "To, co naprawdę ma znaczenie, to umiejętność mądrego korzystania z tej technologii."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 343.0,
+          "text": "Dzięki za wspólną podróż."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 348.0,
+          "text": "Teraz czas wykorzystać to w praktyce."
+        }
+      ]
+    }
+  ]
+}

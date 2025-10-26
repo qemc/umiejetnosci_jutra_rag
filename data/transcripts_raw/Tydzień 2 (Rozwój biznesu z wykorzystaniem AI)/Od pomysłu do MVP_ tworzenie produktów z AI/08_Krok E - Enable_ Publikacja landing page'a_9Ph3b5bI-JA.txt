@@ -1,0 +1,166 @@
+00:06 Przeszliśmy przez planowanie,
+budowanie, integrację i testowanie.
+00:10 Czas na ostatni,
+najbardziej ekscytujący krok naszego frameworka.
+00:13 Pokażemy nasze dzieło światu.
+00:16 Opublikowanie naszej strony w Loveable
+jest niezwykle proste.
+00:19 Najpierw możemy ją udostępnić
+na darmowej subdomenie Loveable App
+00:23 za pomocą jednego kliknięcia.
+00:25 I jest to świetne rozwiązanie do szybkich testów
+00:28 i wewnętrznych prezentacji
+dla znajomych czy współpracowników.
+00:32 W tym celu klikamy
+przycisk w prawym górnym rogu Publish.
+00:36 Rozwijamy i klikamy Publish.
+00:44 Lovable informuje nas,
+że nasza aplikacja jest gotowa.
+00:50 Przygotował nam adres,
+który też możemy zmodyfikować później.
+00:55 Klikamy copy link i gotowe.
+01:06 Mockup naszej strony jest gotowy.
+01:09 Możemy go udostępnić znajomym.
+01:11 Każdy może teraz wejść i przetestować,
+zostawić maila na stronie.
+01:16 Widzimy też od razu,
+że strona cały czas wymaga kilku poprawek,
+01:22 które możemy później zaimplementować.
+01:25 Widzimy na przykład,
+że tutaj przycisk jest na biało.
+01:28 Prawdopodobnie chcielibyśmy zmienić tło przycisku,
+aby był lepiej widoczny.
+01:32 Nasza aplikacja jest już online
+i dostępna dla każdego, kto ma link.
+01:37 Ale prawdziwa siła
+tkwi w możliwości użycia własnej domeny.
+01:41 I mamy tutaj dwie opcje.
+01:43 Pokażę Wam pierwszą z nich,
+która jest prawdopodobnie najprostsza,
+01:47 czyli zakup nowej domeny
+bezpośrednio przez Lovable.
+01:51 W tym celu klikamy Publish,
+wybieramy Custom Domains.
+02:00 Lovable oferuje nam kupienie domeny.
+02:04 Klikamy Buy Domain.
+02:09 Wybieramy domenę.
+02:17 Sprawdzamy jej dostępność.
+02:23 Niestety,
+domena aicariercoach.com jest zajęta,
+02:28 ale mamy opcję zakupu innych domen.
+02:33 Cały proces jest banalnie prosty,
+wygląda jak w klasycznym e-commerce.
+02:39 Klikamy dodanie do koszyka,
+02:43 wybieramy tylko domenę,
+02:48 wybieramy na ile chcemy ją przedłużyć
+02:54 i wybieramy sposób płatności –
+kartą kredytową lub PayPal.
+02:59 Po zakupie domena
+zostanie automatycznie skonfigurowana,
+03:02 o nic nie musicie się martwić.
+03:04 Nawet jeśli są jakieś problemy,
+03:07 napiszecie do supportu
+i na pewno rozwiążą Wam ten problem.
+03:11 Druga opcja to automatycznie
+podpięcie istniejącej domeny.
+03:14 Jeśli macie domenę
+u popularnego dostawcy jak GoDaddy,
+03:18 Loveable sam wykryje,
+gdzie jest zarejestrowana domena
+03:22 i przeprowadzi Was
+przez prosty proces autoryzacji,
+03:24 który automatycznie
+skonfiguruje wszystko za Was.
+03:27 W tym celu zamiast kupowania domeny
+03:30 klikam Connect Domain
+03:39 i wpisuję moją domenę.
+03:44 Na potrzeby tego kursu
+kupiłem domenę aicareercoach.net
+03:50 i zarejestrowałem ją w GoDaddy.
+03:53 Klikam Continue.
+03:57 Lovable, używając Entry,
+03:59 automatycznie rozpoznał,
+gdzie zarejestrowana jest domena
+04:03 i wystarczy, że tylko kliknę autoryzację.
+04:06 Klikając autoryzację daję przyzwolenie na to,
+żeby GoDaddy sam podpiął moją domenę.
+04:15 Ostatni krok to GoDaddy i Entry,
+04:19 czyli rozwiązanie,
+które pośredniczy w łączeniu domeny.
+04:24 Pyta się, czy podłączyć naszą domenę
+i czy zmodyfikować tzw. rekordy DNS.
+04:30 Klikam Connect
+04:36 i gotowe.
+04:37 Nasza domena została skonfigurowana.
+04:40 Propagacja domeny może zająć do kilku godzin,
+04:43 więc nie przejmujcie się,
+jeśli domena nie jest od razu dostępna,
+04:48 nawet czasem do 48 godzin,
+04:51 ale zazwyczaj nie powinno to trwać tak długo.
+04:54 Możecie śledzić status Waszej domeny
+04:59 w Lovable i w oknie domeny.
+05:01 Tu wyświetla się
+taka mała kropeczka
+05:05 informująca nas,
+że domena jest konfigurowana.
+05:09 Kiedy kropeczka zapali się na zielono,
+05:11 oznacza to, że domena jest podpięta
+05:14 i nasza aplikacja jest dostępna już pod tą domeną.
+05:18 Sprawdźmy w takim razie,
+czy nasza nowa domena działa
+05:22 i czy faktycznie przekierowuje na naszą stronę.
+05:25 W tym celu wpisujemy aicareercoach.net i gotowe.
+05:31 Strona działa,
+wyświetla nam się cała jej zawartość.
+05:36 Możemy sprawdzić,
+czy faktycznie zapisują się maile.
+05:51 Tak, wszystko działa.
+05:53 Do Supabase spływają maile.
+05:56 Możemy uznać, że mamy gotowe.
+05:59 Ale co jeśli Wasz dostawca domeny
+nie jest wspierany automatycznie?
+06:04 Na przykład używacie jakiegoś lokalnego dostawcy?
+06:08 Wtedy wybieramy opcję ręcznej konfiguracji
+06:10 i nie martwcie się,
+to tylko z pozoru wygląda na skomplikowane.
+06:14 Lovable daje nam dokładną instrukcję.
+06:16 Musimy dodać tylko dwa rekordy
+do ustawień DNS naszej domeny.
+06:21 Wystarczy się zalogować
+do panelu waszego dostawcy,
+06:24 znaleźć sekcję zarządzania DNS
+i dodać dokładnie dwa wpisy,
+06:29 które podał nam Lovable.
+06:31 Jeden typu A
+i jeden typu CNAME.
+06:34 Wiem, że to wydaje się skomplikowane.
+06:37 Kopiujemy te zawartości i wklejamy.
+06:40 Ale chcę zostawić was z bardzo ważną uwagą.
+06:43 Interfejsy takich narzędzi
+jak dostawcy domenę czy Lovable,
+06:50 lubią się zmieniać.
+06:51 Więc jeśli za pół roku
+ten proces będzie wyglądał trochę inaczej,
+06:56 nie panikujcie –
+wystarczy, że otworzycie Perplexity
+06:59 lub inny model językowy z dostępem do Internetu
+07:02 i zapytacie – jak podpiąć domenę z –
+i tu nazwa naszego dostawcy domen,
+07:08 do aplikacji w Loveable.
+07:10 Z pewnością otrzymacie najnowszą,
+aktualną instrukcję krok po kroku
+07:14 i nie ma co panikować.
+07:16 Po dodaniu rekordów DNS
+lub automatycznym spięciu domeny
+07:21 i odczekaniu kilku minut do kilku godzin
+na ich propagację w Internecie,
+07:26 nasza strona będzie działać pod nowym adresem.
+07:28 Mamy nowy profesjonalny adres
+07:31 i tym samym na tym kończymy
+pracę z frameworkiem FRAME.
+07:35 Przeszliśmy całą drogę od pomysłu, przez budowę,
+07:38 integrację, aż po testy i publikację.
+07:41 Macie teraz kompletny, działający
+i gotowy do pokazania światu landing page.
+07:45 Ale to oczywiście nie koniec możliwości,
+jakie dają nam te narzędzia.

@@ -1,0 +1,254 @@
+00:06 Cześć, witam Cię w kolejnej lekcji,
+w której chciałbym Ci pokazać,
+00:10 jak możesz skorzystać z pomocy AI,
+w tym przypadku Gemini,
+00:14 do pisania zapytań SQL i wyciągania danych
+z Twojej bazy danych w BigQuery.
+00:18 Przejdźmy w takim razie od razu
+do konkretów i pierwszego przykładu.
+00:22 Mamy tabelę zamówień
+w naszym sklepie internetowym, tabela orders.
+00:26 Mamy tu informację oczywiście o ID zamówienia
+i również statusie tego zamówienia
+00:31 i wiemy, że część naszych zamówień
+może być na przykład anulowana,
+00:36 część może być może nieopłacona,
+a część jest faktycznie zrealizowana.
+00:40 Chciałbym w takim razie zobaczyć,
+jaki procent moich wszystkich zamówień,
+00:45 jak dużo moich zamówień
+jest zamówieniami anulowanymi,
+00:48 a ile mam zamówień takich, które zostały
+faktycznie dostarczone do moich klientów.
+00:53 Wchodząc w tabelę BigQuery,
+tak jak w tym przypadku,
+00:56 widzę, jaki jest schemat tej tabeli.
+00:59 Jestem w tabeli orders,
+widzę schemat tej tabeli,
+01:02 no i w podglądzie danych widzę,
+że właśnie status
+01:05 może zawierać na przykład informację,
+że zamówienie zostało anulowane.
+01:09 Ale jakie inne statusy w tej tabeli się znajdują?
+01:12 Ta tabela ma bardzo dużo wierszy,
+01:14 ponieważ ma 125 tysięcy,
+ponad 125 tysięcy wierszy.
+01:19 Nie będę przeglądał wszystkich wierszy
+i wypisywał sobie na kartce,
+01:23 żeby sprawdzić, jakie poszczególne
+statusy zamówień tutaj mogą się znaleźć,
+01:27 jakie mam tutaj takie unikalne wartości.
+01:29 No a w schemacie danych
+nie mam tego opisanego, bo mam tylko pokazane,
+01:33 jakie są nagłówki w tej całej mojej tabeli.
+01:36 Wykorzystam więc teraz AI po to,
+01:39 żeby otrzymać tutaj zapytanie,
+01:41 które wskaże mi właśnie,
+01:43 jakie są unikalne wartości
+bezpośrednio w tej tabeli,
+01:46 po to, żeby później móc wykonać kolejne zapytanie,
+01:49 które pokaże mi,
+ile mam konkretnie jakich zamówień.
+01:52 Przejdźmy więc w takim razie do Gemini'a
+01:55 i na początek zapytajmy go
+o właśnie zapytanie SQL,
+01:59 które pokaże mi
+te unikalne wartości z pola status.
+02:02 W tym przypadku
+dobrze jest zasilić mój prompt danymi,
+02:08 żeby pokazać mu jaki jest schemat tych danych.
+02:12 Napisałem taki prompt – to jest
+schemat danych mojej tabeli w Google BigQuery.
+02:17 Pomóż mi napisać zapytanie SQL,
+które wskaże mi jakie unikalne wartości
+02:21 mogą znajdować się w polu status.
+02:23 Dodatkowo piszę tutaj coś takiego –
+nazwa mojej tabeli to…
+02:27 i teraz chciałbym podać,
+jaka jest tutaj nazwa mojej tabeli.
+02:32 A konkretnie będę miał te informacje
+tutaj ze szczegółów mojej tabeli.
+02:37 A dlaczego jest to istotne?
+02:38 Ponieważ będzie to wykorzystane
+właśnie do tutaj query.
+02:43 Bo jak widzisz,
+właśnie tutaj jak będę robił query,
+02:46 to będę odnosił się do tej konkretnej tabeli.
+02:49 Czyli wklejam to po to, żeby zostało to
+od razu uwzględnione w zapytaniu SQL.
+03:00 OK, mam zapytanie SQL.
+03:02 Jak widzisz,
+nie jest zbyt skomplikowane.
+03:05 Select distinct z konkretnej kolumny
+i z konkretnej tabeli.
+03:10 Przechodzę więc do mojego konta BigQuery.
+03:16 Robię nowe zapytanie.
+03:19 I wklejam to co dostałem jako odpowiedź w Gemini.
+03:23 Na samym dole widzę taką zieloną strzałkę,
+że wszystko jest OK
+03:27 i ile danych przeprocesuje mi to zapytanie.
+03:30 Dlaczego jest to istotne?
+03:32 Ponieważ procesowanie danych powyżej pewnej ilości
+będzie wiązało się z pewnymi kosztami.
+03:38 Ale spokojnie, przez to mamy te 300 dolarów
+na samym początku po to,
+03:41 żeby móc bezproblemowo na tych danych się bawić,
+03:44 a w ogóle pierwszy terabajt przepracowanych danych
+jest chyba, z tego co pamiętam, za darmo,
+03:48 więc myślę, że przy takiej tabeli,
+03:50 takiej wielkości danych,
+nie musimy się tym przejmować.
+03:52 Jak wszystko jest ok, na zielono,
+klikam tu przycisk RUN
+03:55 i za chwilę otrzymam rezultat,
+o tutaj właśnie, poniżej w mojej tabeli.
+04:03 I widzę, że mam produkty,
+które mogą być anulowane,
+04:06 mogą być tutaj dostarczone,
+zwrócone albo w czasie procesowania,
+04:12 albo zamówienie jest już skompletowane
+i jest gotowe do wysyłki.
+04:16 To teraz chciałbym dowiedzieć się,
+ile mam tych poszczególnych zamówień.
+04:19 Mogę więc teraz przekazać te dane
+do bezpośrednio tu Gemini,
+04:24 dalej w naszej konwersacji prosząc go o to,
+żeby teraz pomógł mi napisać zapytanie SQL,
+04:29 które wskaże mi, ile mam konkretnych zamówień
+właśnie w konkretnym statusie.
+04:35 Napisałem taki prompt,
+oto wynik, który otrzymałem.
+04:37 Wkleiłem to,
+co skopiowałem sobie z tej tabeli
+04:40 i teraz proszę go o to,
+aby pomógł mi napisać SQL do tej samej bazy,
+04:44 abym mógł dowiedzieć się,
+ile jest zamówień dla każdego statusu.
+04:48 Dostałem wynik SQL-a, kopiuję go,
+04:51 przechodzę do mojego BigQuery,
+04:54 zaznaczam wszystko, co tu jest,
+kasuję, wklejam to, co otrzymałem,
+04:57 widzę, że wszystko jest OK,
+przeprocesuje 2 MB, nie ma problemu,
+05:02 klikam RUN
+i od razu dostałem tutaj wynik.
+05:05 Mam listę, mam status zamówienia
+05:09 i liczbę zamówień w konkretnym statusie.
+05:13 I tak właśnie mogę w ten sposób,
+05:15 przekazując dane o mojej tabeli w BigQuery,
+05:20 prosić AI o pomoc
+w pisaniu konkretnego zapytania SQL.
+05:24 Ale być może chciałbym jednak
+wejść w ten świat SQL-a trochę głębiej
+05:29 i dowiedzieć się,
+jak właściwie tworzyć takie zapytania
+05:32 i co one oznaczają.
+05:34 Nie ma z tym problemu.
+05:36 Zobaczcie, jak dostałem wynik danego zapytania,
+05:39 to od razu Gemini wytłumaczył mi,
+jak działa to zapytanie.
+05:43 Czyli wytłumaczył mi
+poszczególne elementy tego zapytania,
+05:47 co one oznaczają
+i dlaczego zostały w ten sposób tutaj wstawione.
+05:52 Więc dzięki temu
+nie tylko mogę od razu otrzymać wynik,
+05:56 ale również mogę uczyć się tego,
+jak ten SQL działa,
+05:59 po to, żeby później mieć większą wiedzę
+w tworzeniu takich zapytań,
+06:03 być może nawet samodzielnie pisać takie zapytania.
+06:06 Albo tutaj razem z pomocą AI
+budować już większe zapytania,
+06:10 które wymagają też wiedzy,
+trochę tego jak te dane są poukładane
+06:14 i jak te dane możemy wyciągać,
+06:16 ale do tego tę podstawę trzeba mieć,
+czyli właśnie korzystamy z tego wyjaśnienia,
+06:23 jak działają konkretne zapytania.
+06:24 Ale możemy też poprosić AI
+o przygotowanie nam takiego planu edukacyjnego,
+06:31 który pokaże nam, jak te poszczególne
+elementy takich zapytań SQL działają.
+06:36 W tym celu otwieram sobie
+nowy czat tutaj z Gemini'em
+06:41 i powiedzmy właśnie wybieram tabelę,
+na której chciałbym pracować.
+06:46 Wyobraźmy sobie, że wezmę właśnie tabelę zamówień
+06:51 i mam moją tabelę klientów, tak?
+06:55 I teraz skopiuję tę tabelę,
+schemat tej tabeli i przekażę ją do Gemini'a
+07:03 i poproszę, żeby na podstawie tej tabeli
+przygotował mi plan działania,
+07:06 który pomoże nauczyć mi podstaw SQL.
+07:12 Jak wygląda przygotowany prompt?
+07:13 To jest schemat mojej tabeli w Google BigQuery.
+07:16 Nie mam doświadczenia w SQL,
+ale chciałem się go nauczyć.
+07:18 Przygotuj mi proszę
+plan nauki na podstawie tych danych,
+07:20 abym mógł zrozumieć i nauczyć się korzystać
+z poszczególnych elementów zapytania SQL.
+07:24 I co ważne, plan przygotuj tak,
+abym mógł poszczególne etapy kopiować
+07:28 i zaczynać od nich nowe konwersacje,
+kiedy będę miał czas na naukę.
+07:32 Chodzi o to, żebym nie miał nauki
+cały czas w jednej konwersacji,
+07:36 ale po prostu miał plan,
+gdzie ja sobie przekopiuję konkretne elementy,
+07:39 etapy tej nauki i później po prostu
+mogę kontynuować to w innych konwersacjach.
+07:46 Zobaczmy, jaki plan nauki otrzymam od Gemini'a.
+07:50 Okej, dostałem tu właśnie
+plan nauki krok po kroku.
+07:52 Najpierw mam etap pierwszy,
+podstawy, jak rozmawiać z bazą danych
+07:56 i tutaj właśnie dostałem od razu
+skopiuj i wklej ten tekst,
+07:59 aby rozpocząć etap pierwszy.
+08:01 Później mam sortowanie
+i zaawansowane filtrowanie.
+08:04 Później mam agregacje danych,
+pracę z różnymi typami danych
+08:08 i magia danych geograficznych.
+08:10 No to zobaczmy sobie ten pierwszy etap.
+08:12 To mogę sobie skopiować
+i zapisać do na przykład jakichś dokumentów,
+08:16 no i później właśnie mam to napisane,
+08:18 co mam skopiować i wkleić do nowej konwersacji,
+aby zacząć taką naukę.
+08:23 Czyli wklejam to, co otrzymałem i zobaczmy,
+08:29 jaka byłaby
+ta pierwsza lekcja nauki SQL-a razem z AI.
+08:33 No i mam właśnie tutaj na początek
+08:35 informacje o wybieraniu
+wszystkich danych z tabeli.
+08:37 Jest wyjaśnione,
+o co chodzi w takim zapytaniu.
+08:39 Później wybieranie określonych kolumn.
+08:41 Później filtrowanie danych
+za pomocą takiej funkcji WHERE.
+08:44 No i ograniczenie liczby wyników za pomocą LIMIT,
+08:48 łączenie wszystkiego w jedno zapytanie.
+08:49 Czyli dostałem dokładną instrukcję,
+wyjaśniającą krok po kroku,
+08:52 jak mogę poznawać te konkretne zapytania,
+08:55 po to, żeby później lepiej rozumieć kod,
+który wygeneruje mi AI
+08:59 albo nawet samodzielnie takie zapytanie SQL pisać.
+09:03 I tak właśnie możemy wykorzystać AI w Gemini
+czy jakikolwiek inny model,
+09:09 do pomocy w tworzeniu zapytań SQL
+czy w ogóle w nauce SQL.
+09:13 Mam nadzieję,
+że to było dla Ciebie inspirujące.
+09:15 Mam nadzieję,
+że Cię to nie przestraszyło i pokazało,
+09:18 że tak naprawdę nie jest to nic skomplikowanego,
+09:20 zwłaszcza kiedy mamy tutaj
+dostępnego takiego asystenta do pomocy.
+09:25 Ale trzeba pamiętać,
+że w samym BigQuery również mamy rozwiązania AI,
+09:29 z których możemy skorzystać.
+09:31 Poznajemy je w takim razie w następnej lekcji.

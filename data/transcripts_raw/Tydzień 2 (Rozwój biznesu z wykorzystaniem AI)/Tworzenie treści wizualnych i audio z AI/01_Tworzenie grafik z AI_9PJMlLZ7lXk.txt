@@ -1,0 +1,424 @@
+00:06 Cześć.
+00:07 W dzisiejszej lekcji popracujemy nad grafiką
+i jej tworzeniem w AI.
+00:12 Obraz szybciej niż słowa,
+potrafi wywołać pewne skojarzenia.
+00:16 I w przypadku sztucznej inteligencji ważne jest,
+00:19 aby to robić dobrze, bo w przeciwnym wypadku
+możemy mieć efekt odwrotny od zamierzonego.
+00:25 Jak powiedział Thomas Watson,
+„Good design is good business”.
+00:30 Na najbardziej podstawowym poziomie oznacza to,
+00:34 że dobre projektowanie i kreatywność
+00:37 przekłada się na konkretne korzyści biznesowe.
+00:39 Nie jest to tylko kwestia
+estetyki czy ładnego wyglądu.
+00:43 To strategiczne narzędzie biznesowe.
+00:46 Wyobraź sobie dwa sklepy internetowe.
+00:48 Jeden z chaotycznym,
+nieczytelnym interfejsem,
+00:51 a drugi z przejrzystym, intuicyjnym designem.
+00:55 To co?
+00:56 W którym chętniej i szybciej zrobisz zakupy?
+00:59 Głębiej wchodząc w to zagadnienie,
+01:02 dobry design buduje zaufanie,
+01:05 profesjonalnie wyglądające materiały sprawiają,
+01:09 że firma jest postrzegana
+jako bardziej wiarygodna.
+01:12 To jak garnitur na ważnym spotkaniu biznesowym.
+01:16 Pierwsze wrażenie ma znaczenie.
+01:18 Oszczędza czas i pieniądze.
+01:20 Dobrze zaprojektowane procesy
+i materiały są efektywniejsze.
+01:25 Przykładowo czytelna faktura
+zmniejsza liczbę pytań od klientów,
+01:29 a intuicyjna aplikacja
+redukuje koszty obsługi klienta.
+01:34 Zwiększa sprzedaż.
+01:35 Atrakcyjnie wizualne
+produkty i materiały marketingowe,
+01:39 przyciągają uwagę
+i zachęcają do zakupu.
+01:43 To jak wystawa sklepowa,
+która zatrzymuje przechodniów.
+01:46 Wyróżnia na tle konkurencji.
+01:49 W świecie, gdzie większość
+produktów ma podobne cechy,
+01:53 design może być tym, co przekonuje klienta
+do wyboru właśnie Twojej oferty.
+01:59 W dzisiejszych czasach znaczenie tych słów
+02:01 jest jeszcze większe
+niż gdy Watson je wypowiedział.
+02:05 W epocie cyfrowej, gdzie mamy milisekundy
+na przykucie uwagi potencjalnego klienta,
+02:11 dobry design nie jest już luksusem.
+02:14 Jest koniecznością biznesową.
+02:15 To szczególnie ważne dla małych firm.
+02:18 Kiedyś profesjonalny design był zarezerwowany
+dla dużych korporacji z ogromnymi budżetami.
+02:25 Dziś dzięki narzędziom AI każda firma
+może tworzyć materiały na profesjonalnym poziomie.
+02:32 To wyrównuje szanse
+w konkurowaniu o uwagę klientów.
+02:35 Dobra grafika
+to nie jest po prostu ładny obrazek.
+02:39 To sposób opowiadania historii waszej marki.
+02:42 Każdy kolor, każda kompozycja, każdy detal
+02:45 może wzmocnić wasz przekaz
+lub go po prostu osłabić.
+02:50 Miałem okazję pracować
+przy kilku tego typu projektach.
+02:54 Na przykład firma
+wprowadzała walizki podróżne na rynek.
+02:58 Gdy zaczynasz biznes,
+to koszty takiej sesji produktowej
+03:02 na całym świecie
+mogłyby zagarnąć budżet z innych obszarów,
+03:07 na przykład reklamy.
+03:08 Więc albo by nie powstały,
+albo byłyby z użyciem zdjęć stokowych,
+03:15 gdzie mogłoby się okazać,
+że ktoś też korzysta z takiego samego zdjęcia.
+03:19 Pokażę Wam dzisiaj,
+jak wykorzystać AI do tworzenia spójnych,
+03:23 profesjonalnych materiałów wizualnych
+03:26 dla Waszego biznesu.
+03:28 Zobaczymy, jak tworzyć grafiki do social mediów,
+03:31 prezentacji biznesowych czy sesji produktowych.
+03:34 Ale co najważniejsze, nauczycie się
+robić to w sposób przemyślany i celowy.
+03:39 Najnowsza generacja narzędzi do tworzenia grafiki
+03:43 opiera się na modelach dyfuzyjnych.
+03:45 Bazują one na zjawisku
+występującym w naturze, czyli dyfuzji.
+03:50 Procesie, w którym cząsteczki przemieszczają się
+z obszaru o wyższym stężeniu do obszaru o niższym.
+03:57 W kontekście modeli generatywnych dyfuzja
+oznacza stopniowe dodawanie szumu do danych.
+04:01 Podobnie jak cząsteczki dyfundują,
+aż pozostaje tylko szum.
+04:06 Następnie model
+uczy się odwracać ten proces dodawania szumu,
+04:10 aby odtworzyć oryginalne dane.
+04:13 Stąd nazwa modele dyfuzji.
+04:15 Mogą one służyć do generowania
+obrazu, wideo czy dźwięku.
+04:20 Modele do generowania grafiki
+możemy podzielić na kilka głównych kategorii.
+04:24 Po pierwsze mamy dedykowane aplikacje,
+gdzie mamy jeden konkretny model
+04:30 i takim przykładem jest
+na przykład Midjourney, Recraft czy Ideogram,
+04:36 gdzie użytkownicy
+za pomocą promptów tworzą grafiki
+04:39 przy pomocy określonych pojedynczych tekstów.
+04:44 Drugą grupą są agregatory modeli,
+na przykład Pimento czy Freepik,
+04:49 które integrują w sobie jeden lub kilka silników
+generujących grafikę lub wideo,
+04:54 dając do dyspozycji szereg możliwości.
+04:57 Mamy też modele open source,
+takie jak Flux czy Stable Diffusion,
+05:01 które można uruchomić na własnym,
+05:04 odpowiednio mocnym komputerze,
+05:06 w narzędziu,
+które nazywa się ComfyUI,
+05:09 którego wygląd widzicie właśnie na ekranie.
+05:12 Istnieją także narzędzia specjalistyczne
+do poprawy jakości gotowych grafik czy zdjęć,
+05:17 np. Topaz albo Magnific,
+05:20 które potrafią powiększać obrazy
+i wyostrzać detale.
+05:24 A na koniec warto wspomnieć
+o modelach wbudowanych w popularne czaty LLM,
+05:29 którego przykładem jest Imagen 4.
+05:32 Imagen to najnowszy model Google
+zintegrowany z Gemini,
+05:37 który generuje
+realistyczne obrazy w wysokiej rozdzielczości
+05:40 poprzez naturalną konwersację.
+05:43 Kluczową zaletą tego rozwiązania jest możliwość
+modyfikowania wygenerowanych obrazów
+05:48 przez odniesienia się do konkretnego rezultatu
+05:52 i opisanie żądanych zmian w naturalnym języku,
+05:55 eliminując tym samym
+potrzebę przepisywania całego prompta,
+06:00 jak ma to miejsce w standardowych narzędziach.
+06:03 To chodźmy,
+spróbujmy stworzyć pierwsze przykładowe grafiki.
+06:09 Obrazy, które dostaliśmy,
+wyglądają w większości dobrze,
+06:13 ale czy one są dokładnie tym,
+co chcieliśmy osiągnąć?
+06:18 Zacznijmy od zrozumienia jak patrzeć na grafikę.
+06:22 Znacie powiedzenie obraz jest wart tysiąca słów?
+06:26 To zróbmy to w drugą stronę.
+06:28 Może jednak nie wpisujmy tysiąca słów jako prompt,
+ale tak około 20-30 wystarczy.
+06:36 Weźmy prosty przykład.
+06:37 Zdjęcie filiżanki kawy.
+06:40 Co widzicie?
+06:41 Kawa, espresso, filiżanka,
+06:44 biały kolor, spodek, łyżeczka, drewno, stół.
+06:48 I możemy tak wymieniać wiele różnych elementów,
+które widać na obrazie.
+06:54 Spróbujcie wziąć teraz własne zdjęcie
+i poszukać takich opisów.
+06:59 Ewentualnie możecie skorzystać z moich przykładów.
+07:03 Dla niewprawnego oka,
+to po prostu kawa na stole.
+07:07 Ale profesjonalista dostrzega znacznie więcej.
+07:11 Dostrzega w nim kompozycję,
+oświetlenie, kolor,
+07:15 jaki jest nastrój i jakieś detale tła.
+07:19 To właśnie te elementy decydują o tym,
+07:22 czy AI prawidłowo i w sposób taki jak chcemy,
+wygeneruje nasze zdjęcie.
+07:28 Jeśli nie dostanie tych elementów,
+to je po prostu sam wymyśla.
+07:33 Przejdźmy teraz do praktyki.
+07:35 Jednym z kluczowych elementów pracy z AI
+jest umiejętność precyzyjnego opisywania tego,
+07:41 co chcemy uzyskać.
+07:43 To jak rozmowa z bardzo zdolnym,
+ale dosłownie myślącym grafikiem.
+07:48 Schemat tworzenia dobrych promptów graficznych
+składa się z kilku elementów.
+07:53 Na przykład historia obrazu,
+jaki jest temat, klimat, tło i szczegóły.
+07:58 Oraz parametry techniczne,
+08:01 takie jak technika,
+w jakiej ma być wygenerowany obraz,
+08:05 sprzęt, jakim obraz miałby być namalowany,
+08:10 światło i kompozycja.
+08:12 Pokażę Wam to na przykładzie.
+08:14 Zamiast napisać po prostu zrób zdjęcie lodów,
+08:17 tworzymy bardziej szczegółowy opis.
+08:20 Temat lody w wafelku trzymane w dłoni.
+08:24 Dwie gałki w wafelku rożek,
+08:26 jedna gałka pomarańczowa,
+druga czekoladowa,
+08:29 widoczna dłoń trzymająca lody, biała serwetka.
+08:33 Tło – miejska ulica z kawiarnianym parasolem,
+08:37 budynkiem i samochodami.
+08:40 Rozmyte tło, to zawsze pomaga.
+08:43 Klimat letni, radosny, swobodny.
+08:46 Technika to niech będzie fotografia.
+08:49 Sprzęt – aparat z obiektywem
+o płytkiej głębi ostrości, np. smartfon.
+08:53 Światło naturalne, dzienne, jasne, słoneczne.
+08:59 Kompozycja, point of view, czyli oczami bohatera.
+09:03 To teraz porównajmy te dwa typy promptowania.
+09:20 Jak widzicie,
+dostaliśmy dowolne zdjęcie lodów.
+09:26 Są różne smaki, ale my mamy konkretne zamówienie
+na konkretne zdjęcie,
+09:33 ponieważ mamy nowe smaki –
+czekoladowy i pomarańczowy,
+09:38 więc stosujemy nasz rozbudowany prompt.
+10:00 I jak, widzicie różnicę?
+10:02 Pierwszy prompt jest ogólnym zarysem,
+10:05 drugi jest
+jak precyzyjna instrukcja dla fotografa.
+10:09 Dobre zdjęcie,
+poza historią, którą opowiada,
+10:12 to połączenie trzech elementów –
+10:14 typu zdjęcia, kompozycji i oświetlenia.
+10:18 Odpowiednio dobrane tworzą przekaz,
+10:21 który buduje wizerunek
+i realizuje cele biznesowe.
+10:25 Świadome wykorzystanie tych elementów
+zwiększa skuteczność komunikacji wizualnej.
+10:31 Obiekt – przedmiot fotografii,
+czyli to co fotografujemy.
+10:35 Czy to będzie portret,
+czy to będzie zdjęcie lifestyle'owe,
+10:39 czy jakieś kulinarne, może makro.
+10:42 Kompozycja,
+czyli to jak układamy elementy na kadrze.
+10:46 Może być centralna, asymetryczna.
+10:49 Możemy zrobić zdjęcie od dołu
+lub dać szeroki plan.
+10:53 Światło.
+10:55 No to standardowo mamy dzienne,
+ale bardzo fajny efekt uzyskujemy,
+11:00 gdy użyjemy złotej godziny.
+11:02 Mamy też do dyspozycji światło studyjne lub UV.
+11:07 To teraz przetestuj,
+jak to działa w praktyce.
+11:11 Stwórz własne zdjęcie
+lub skorzystaj z mojego przykładu promptu.
+11:16 Zdjęcie makro zegarka na metalicznym tle.
+11:19 Asymetryczna kompozycja,
+metalowa obudowa,
+11:22 wyraziste szczegóły wyświetlacza,
+biała tarcza, ciepłe światło,
+11:27 złota godzina i miękkie refleksy.
+11:30 W drugim przykładzie
+zmieniłem część elementów z promptu,
+11:34 czyli dałem zdjęcie podwodne zegarka
+na ręku, podczas nurkowania w morzu.
+11:39 Asymetryczna kompozycja, metalowa obudowa,
+11:43 wyraziste szczegóły wyświetlacza,
+11:45 biała tarcza
+i podwodne refleksy światła.
+11:50 W tle rafa koralowa i ryby.
+11:52 W trzecim znów wprowadziłem
+drobne zmiany w prompcie,
+11:57 pozostawiając nasz opis produktu
+taki jak pierwotnie.
+12:01 Mamy zdjęcie portretowe zegarka,
+leży na stercie starych książek,
+12:06 asymetryczna kompozycja,
+metalowa obudowa,
+12:09 wyraziste szczegóły wyświetlacza,
+biała tarcza,
+12:13 no i jest to zdjęcie nocne
+12:15 z lekkim światłem księżyca
+wpadającym przez okno.
+12:18 Więc teraz Ty wygeneruj
+serię zdjęć produktowych zmieniając typ zdjęcia,
+12:23 na przykład makro, portret albo podwodne.
+12:27 Możecie też wybrać swoje propozycje.
+12:30 Kompozycję, asymetryczna, od dołu, od góry.
+12:36 Światło – złota godzina,
+przetestujcie koniecznie, UV czy zdjęcie nocne.
+12:42 AI daje nam dostęp
+do ogromnej biblioteki stylów wizualnych.
+12:47 Od realistycznych fotografii
+po abstrakcyjne ilustracje.
+12:51 Od vintage po ultranowoczesne.
+12:53 Ale kluczem jest wybór stylu,
+12:56 który pasuje tak naprawdę
+do Waszej marki i Waszego przekazu.
+13:00 Na przykład dla marki kosmetycznej,
+takiej naturalnej,
+13:05 raczej to będą delikatne, świetliste style
+13:08 z organicznymi elementami.
+13:11 Dla firmy technologicznej raczej minimalistyczne,
+13:14 chłodne, precyzyjne kompozycje.
+13:16 Dla rodzinnej restauracji ciepłe,
+przytulne ujęcia z elementami lifestyle'owymi.
+13:22 Ważne jest też
+dostosowanie stylu do samej platformy.
+13:27 Instagram wymaga innych proporcji i stylu
+13:31 niż na przykład zdjęcia na LinkedIn.
+13:33 Facebook preferuje inne formaty niż TikTok.
+13:37 Prezentacje biznesowe rządzą się swoimi prawami.
+13:40 Przygotuj grafikę do kampanii sezonowej,
+korzystając z przykładowych połączeń.
+13:47 Na przykład grafika świąteczna,
+żeby była w stylu vintage albo w jakimś retro.
+13:53 Letnia kampania,
+tu zastosujmy akwarele, kolory pastelowe.
+13:59 A może wiosenną kolekcję
+potraktujmy w stylu impresjonistycznym.
+14:05 Natomiast jesienne szkolenia –
+dajmy jakiś flat design albo infografikę.
+14:12 Modele do generowania obrazów
+są świetne w tworzeniu nowych obrazów,
+14:16 ale odwzorowanie czegoś jeden do jednego
+bywa dla nich nie lada wyzwaniem.
+14:22 Tutaj z pomocą przychodzą nam narzędzia,
+14:25 które wykorzystują
+nasze obrazy czy zdjęcia produktów
+14:30 i dodają do niego elementy wygenerowane w AI.
+14:34 Jednym z takich narzędzi jest Background Replace
+w aplikacji Freepik,
+14:38 gdzie wystarczy wgrać własne zdjęcie,
+14:41 najlepiej na jakimś jednolitym,
+jasnym czy kontrastowym tle.
+14:45 W tym wypadku nasz produkt
+będzie zawsze taki sam jak na zdjęciu.
+14:50 Wchodząc do narzędzia Freepik
+14:54 mamy w AI Suite coś takiego jak edytor obrazów.
+15:00 W tym miejscu możemy wgrać nasze zdjęcie.
+15:08 Na przykład zdjęcie sukienki.
+15:11 I teraz chcąc zmienić tło,
+możemy albo je zrobić przezroczyste,
+15:18 albo zmienić kolor,
+ale my chcielibyśmy je zastąpić
+15:22 i możemy wpisać prompt.
+15:24 Dajmy na to jakąś kwiecistą łąkę.
+15:51 Teraz wybieramy,
+ile chcemy mieć propozycji obrazów,
+15:55 zachowujemy szczegóły i zmieniamy tło.
+16:01 W tym momencie Freepik generuje nam nowy obraz,
+16:08 wykorzystując nasze produktowe zdjęcie.
+16:11 I już zupełnie inaczej to wygląda.
+16:15 Drugim sposobem na użycie
+własnego produktu czy twarzy,
+16:19 jest wytrenowanie własnego modelu.
+16:21 Jest to bardziej zaawansowana funkcja,
+16:24 która uczy model graficzny tego,
+jak wygląda nasz produkt lub czyjaś twarz.
+16:30 Tutaj pokażę Wam inne narzędzie,
+które nazywa się Pimento.
+16:36 Po zalogowaniu się do Pimento mamy możliwość
+stworzenia stylu postaci albo przedmiotów.
+16:45 Aby wytrenować postać
+potrzebujemy wgrać przynajmniej 4 zdjęcia.
+16:54 Dużo lepiej to działa jeżeli wgramy
+więcej niż 10-15 zdjęć.
+17:00 Mam tu przykładowe zdjęcia, które wgrywam.
+17:04 Po wgraniu model będzie trenował
+17:12 na tych danych naszą postać.
+17:17 Wybieramy jej nazwę, opis.
+17:43 No i gdy już mamy stworzoną naszą postać,
+wybieramy do stworzenia projekt
+17:52 i teraz możemy sobie wybierać postacie
+z dostępnych albo z naszych stworzonych.
+18:04 Wybieram.
+18:06 I jeżeli bym wpisał postać,
+18:19 gdy wygeneruje zdjęcie.
+18:39 To jest już ze mną.
+18:44 Na koniec zostawiam Was z zadaniem praktycznym.
+18:48 Może masz zaplanowany jakiś post do opublikowania,
+18:51 więc teraz przygotuj zestaw grafik,
+18:55 wykorzystując AI do tego.
+18:58 Przeanalizuj swój post i pomyśl,
+do jakich kanałów potrzebujesz grafiki.
+19:02 Dla grafiki określ temat zdjęcia,
+co ma się na nim znaleźć,
+19:07 jakie chcesz parametry,
+w jakim stylu, żeby był.
+19:10 Wygeneruj 3-4 podobne ujęcia
+tego samego zdjęcia.
+19:14 Przetestuj różne parametry techniczne,
+przetestuj też różne style.
+19:19 Zobacz, co dla Ciebie będzie najlepsze.
+19:21 Na każdym etapie zapisuj użyte prompty.
+19:25 Zobacz, co zadziałało, a co wymaga poprawy.
+19:28 Podsumowując, tworzenie profesjonalnych materiałów
+19:32 dzięki AI nawet małe firmy
+mogą tworzyć materiały wizualne
+19:37 na profesjonalnym poziomie,
+19:39 co wcześniej było tylko dostępne
+19:41 głównie dla dużych firm
+ze znaczącymi budżetami marketingowymi.
+19:45 Drugi element to efektywna komunikacja wizualna.
+19:49 AI pomaga nie tylko tworzyć atrakcyjne materiały,
+19:52 ale przede wszystkim
+skutecznie komunikować przekaz.
+19:55 Narzędzia AI potrafią analizować
+trendy i preferencje odbiorców,
+19:59 co pozwala na tworzenie treści,
+które rzeczywiście rezonują z docelową grupą.
+20:04 Trzecim aspektem
+jest budowanie spójnego wizerunku marki.
+20:08 To kluczowy element
+w dzisiejszym wielokanałowym świecie marketingu.
+20:13 AI pomaga utrzymać spójność wizualną
+we wszystkich punktach styku z klientem,
+20:18 od mediów społecznościowych
+po materiały drukowane,
+20:22 budując tym samym rozpoznawalny
+i profesjonalny wizerunek marki.
+20:26 Ostatnim, ale niemniej ważnym elementem
+20:29 jest oszczędność czasu i budżetu na grafikę.
+20:32 To praktyczny wymiar wykorzystania AI,
+20:34 który pokazuje, że dobre projektowanie
+nie musi być drogie ani czasochłonne.
+20:39 AI automatyzuje wiele powtarzalnych zadań,
+20:42 pozwalając skupić się
+na strategicznych aspektach komunikacji.

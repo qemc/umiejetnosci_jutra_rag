@@ -1,0 +1,480 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Strategia AI w firmach",
+    "video_name": "Gdzie szukać okazji na AI w firmie.txt",
+    "chunks_number": 5,
+    "segments_source_count": 81
+  },
+  "chunking_config": {
+    "initial_segments": 81,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Skoro już wiemy, jak podejść do wdrożenia AI, skupmy się na tym, gdzie szukać największych okazji w naszych organizacjach. To kluczowy moment. Musimy znaleźć te miejsca, gdzie AI da nam największą wartość przy najmniejszym ryzyku. Jest kilka obszarów, które powinniśmy przeanalizować i zadać sobie kilka podstawowych pytań. Po pierwsze, gdzie w naszej organizacji powtarzają się te same zadania? Po drugie, gdzie personalizacja może przynieść największą wartość? Gdzie potrzebujemy lepszej jakości treści? I wreszcie, gdzie lepsza analiza danych pomoże nam podejmować lepsze decyzje? Przyjrzyjmy się dokładniej tym obszarom. Pierwszy obszar, w którym warto szukać okazji do AI, to zadania powtarzalne. Wyobraźmy sobie dwie sytuacje z życia wzięte. Z jednej strony mamy małą księgarnię, gdzie właściciel każdego dnia odpowiada na te same pytania o dostępność książek i czas dostawy. Wdrożył proste rozwiązanie z Gemini. Stworzył bazę odpowiedzi i pozwolił AI na ich obsługę. Całkowity koszt – miesięczna subskrypcja, a odzyskał 2-3 godziny dziennie. Z drugiej strony duży sklep internetowy poszedł krok dalej. Zintegrowali AI z całym systemem obsługi klienta. Ich rozwiązanie nie tylko odpowiada na pytania, ale łączy się z magazynem, samo sprawdza dostępność produktów i aktywnie informuje o statusie zamówień.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "Skoro już wiemy, jak podejść do wdrożenia AI, skupmy się na tym, gdzie szukać największych okazji w naszych organizacjach."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 15.0,
+          "text": "To kluczowy moment."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 21.0,
+          "text": "Musimy znaleźć te miejsca, gdzie AI da nam największą wartość przy najmniejszym ryzyku."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 27.0,
+          "text": "Jest kilka obszarów, które powinniśmy przeanalizować i zadać sobie kilka podstawowych pytań."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 32.0,
+          "text": "Po pierwsze, gdzie w naszej organizacji powtarzają się te same zadania?"
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 36.0,
+          "text": "Po drugie, gdzie personalizacja może przynieść największą wartość?"
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 39.0,
+          "text": "Gdzie potrzebujemy lepszej jakości treści?"
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 44.0,
+          "text": "I wreszcie, gdzie lepsza analiza danych pomoże nam podejmować lepsze decyzje?"
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 48.0,
+          "text": "Przyjrzyjmy się dokładniej tym obszarom."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 52.0,
+          "text": "Pierwszy obszar, w którym warto szukać okazji do AI, to zadania powtarzalne."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 55.0,
+          "text": "Wyobraźmy sobie dwie sytuacje z życia wzięte."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 62.0,
+          "text": "Z jednej strony mamy małą księgarnię, gdzie właściciel każdego dnia odpowiada na te same pytania o dostępność książek i czas dostawy."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 65.0,
+          "text": "Wdrożył proste rozwiązanie z Gemini."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 68.0,
+          "text": "Stworzył bazę odpowiedzi i pozwolił AI na ich obsługę."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 74.0,
+          "text": "Całkowity koszt – miesięczna subskrypcja, a odzyskał 2-3 godziny dziennie."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 78.0,
+          "text": "Z drugiej strony duży sklep internetowy poszedł krok dalej."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 81.0,
+          "text": "Zintegrowali AI z całym systemem obsługi klienta."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 91.0,
+          "text": "Ich rozwiązanie nie tylko odpowiada na pytania, ale łączy się z magazynem, samo sprawdza dostępność produktów i aktywnie informuje o statusie zamówień."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:31",
+      "end_time": "00:02:57",
+      "text": "Jasne, potrzebowali do tego programistów i sporo pracy nad integracją, ale teraz 90% komunikacji dzieje się bez udziału człowieka. Jeśli łapiesz się na tym, że Ty lub Twój zespół spędzacie więcej niż kilka godzin dziennie na powtarzaniu tych samych czynności, to pierwszy sygnał, że warto pomyśleć o AI. Drugi obszar to personalizacja. Znów zobaczmy to na dwóch przykładach. Mały sklep z kawą zaczął od prostego rozwiązania. Używają AI do tworzenia spersonalizowanych newsletterów. Patrzą, kto co kupuje. Dzielą klientów na kilka grup. Miłośników espresso, fanów kaw bezkofeinowych i wysyłają im różne wersje maili. Ich maile otwiera o 25% więcej osób. Tymczasem duża sieć spożywcza online poszła dalej. Ich system analizuje nie tylko co kupujesz, ale kiedy to robisz, jak poruszasz się po stronie, jakie produkty przeglądasz. Na tej podstawie AI układa stronę główną pod każdego użytkownika osobno. Rano pokazują Ci inne produkty niż wieczorem, latem inne niż zimą. Więc jeśli Twoi klienci często mówią – szkoda, że wcześniej nie wiedziałem o tym produkcie albo gdybym wiedział, że to macie, to na pewno bym kupił – to znak, że personalizacja mogłaby Wam pomóc. Kolejny obszar to generowanie i optymalizacja treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 102.0,
+          "text": "Jasne, potrzebowali do tego programistów i sporo pracy nad integracją, ale teraz 90% komunikacji dzieje się bez udziału człowieka."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 113.0,
+          "text": "Jeśli łapiesz się na tym, że Ty lub Twój zespół spędzacie więcej niż kilka godzin dziennie na powtarzaniu tych samych czynności, to pierwszy sygnał, że warto pomyśleć o AI."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 116.0,
+          "text": "Drugi obszar to personalizacja."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 118.0,
+          "text": "Znów zobaczmy to na dwóch przykładach."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 121.0,
+          "text": "Mały sklep z kawą zaczął od prostego rozwiązania."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 125.0,
+          "text": "Używają AI do tworzenia spersonalizowanych newsletterów."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 127.0,
+          "text": "Patrzą, kto co kupuje."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 129.0,
+          "text": "Dzielą klientów na kilka grup."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 137.0,
+          "text": "Miłośników espresso, fanów kaw bezkofeinowych i wysyłają im różne wersje maili."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 141.0,
+          "text": "Ich maile otwiera o 25% więcej osób."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 144.0,
+          "text": "Tymczasem duża sieć spożywcza online poszła dalej."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 152.0,
+          "text": "Ich system analizuje nie tylko co kupujesz, ale kiedy to robisz, jak poruszasz się po stronie, jakie produkty przeglądasz."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 157.0,
+          "text": "Na tej podstawie AI układa stronę główną pod każdego użytkownika osobno."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 162.0,
+          "text": "Rano pokazują Ci inne produkty niż wieczorem, latem inne niż zimą."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 173.0,
+          "text": "Więc jeśli Twoi klienci często mówią – szkoda, że wcześniej nie wiedziałem o tym produkcie albo gdybym wiedział, że to macie, to na pewno bym kupił – to znak, że personalizacja mogłaby Wam pomóc."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 177.0,
+          "text": "Kolejny obszar to generowanie i optymalizacja treści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 257.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:17",
+      "text": "Na poziomie podstawowym mamy np. właściciela salonu, który używa AI do tworzenia postów w mediach społecznościowych. Zamiast spędzać godziny na wymyślaniu treści, opisuje AI swoje usługi i pozwala jej generować różne warianty postów. Każdy post zajmuje mu teraz 5 minut zamiast 30, a co więcej, może szybko przetestować różne wersje i sprawdzić, co działa najlepiej. Na drugim końcu spektrum mamy platformę e-commerce, która używa AI do kompleksowej optymalizacji wszystkich treści. System nie tylko tworzy opisy produktów, ale też analizuje, które sformułowania prowadzą do większej sprzedaży. Automatycznie testuje różne warianty tytułów, opisów i wezwań do działania, ucząc się na bieżąco wyników. Zatem jeśli tworzenie treści zajmuje więcej niż 20% czasu Twojego zespołu albo nie masz czasu na testowanie różnych wariantów, to znak, że AI mogłoby tu pomóc. Ostatni obszar to analiza danych. Na poziomie podstawowym spotykam firmy, które używają AI do automatycznego raportowania. Zamiast ręcznie analizować arkusze i tworzyć wykresy, pozwalają AI wyciągnąć kluczowe wnioski z danych sprzedażowych czy marketingowych. To oszczędza kilka godzin tygodniowo i pomaga zauważyć trendy, które łatwo przeoczyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 185.0,
+          "text": "Na poziomie podstawowym mamy np. właściciela salonu, który używa AI do tworzenia postów w mediach społecznościowych."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 193.0,
+          "text": "Zamiast spędzać godziny na wymyślaniu treści, opisuje AI swoje usługi i pozwala jej generować różne warianty postów."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 203.0,
+          "text": "Każdy post zajmuje mu teraz 5 minut zamiast 30, a co więcej, może szybko przetestować różne wersje i sprawdzić, co działa najlepiej."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 210.0,
+          "text": "Na drugim końcu spektrum mamy platformę e-commerce, która używa AI do kompleksowej optymalizacji wszystkich treści."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 217.0,
+          "text": "System nie tylko tworzy opisy produktów, ale też analizuje, które sformułowania prowadzą do większej sprzedaży."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 224.0,
+          "text": "Automatycznie testuje różne warianty tytułów, opisów i wezwań do działania, ucząc się na bieżąco wyników."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 235.0,
+          "text": "Zatem jeśli tworzenie treści zajmuje więcej niż 20% czasu Twojego zespołu albo nie masz czasu na testowanie różnych wariantów, to znak, że AI mogłoby tu pomóc."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 238.0,
+          "text": "Ostatni obszar to analiza danych."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 243.0,
+          "text": "Na poziomie podstawowym spotykam firmy, które używają AI do automatycznego raportowania."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 251.0,
+          "text": "Zamiast ręcznie analizować arkusze i tworzyć wykresy, pozwalają AI wyciągnąć kluczowe wnioski z danych sprzedażowych czy marketingowych."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 257.0,
+          "text": "To oszczędza kilka godzin tygodniowo i pomaga zauważyć trendy, które łatwo przeoczyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 257.0,
+      "end_seconds": 344.0,
+      "start_time": "00:04:17",
+      "end_time": "00:05:44",
+      "text": "Na poziomie zaawansowanym widzimy systemy, które łączą dane z różnych źródeł – sprzedaży, marketingu, obsługi klienta, mediów społecznościowych i tworzą kompleksowy obraz sytuacji. AI nie tylko analizuje, co się stało, ale przewiduje trendy i proponuje konkretne działania. Jeśli Twój zespół spędza więcej czasu na przygotowywaniu raportów niż na wyciąganiu z nich wniosków albo często odkrywacie ważne trendy zbyt późno, to sygnał, że warto rozważyć AI w analizie danych. Jak więc praktycznie podejść do szukania okazji AI w swojej organizacji? Proponuję pięć konkretnych kroków. Po pierwsze, zacznij od produktu, który najlepiej znasz. To nie przypadek, że to pierwszy krok. Kiedy znasz produkt na wylot, natychmiast widzisz, które problemy są realne, a które wydumane. Wiesz, co faktycznie przeszkadza użytkownikom, a co jest tylko małą niedogodnością. Ta wiedza jest bezcenna przy ocenie potencjału AI. Drugi to zmapowanie głównych procesów. Weź kartkę papieru i narysuj, jak wygląda typowa ścieżka użytkownika albo proces obsługi zamówienia. Gdzie są punkty styku z klientem? Jakie decyzje podejmujemy po drodze? Ile czasu zajmuje każdy etap? To da Ci szerszy obraz sytuacji. Trzeci krok to znalezienie punktów bólu. I tu ważna uwaga. Szukaj miejsc, gdzie coś ewidentnie nie działa, jak powinno.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 269.0,
+          "text": "Na poziomie zaawansowanym widzimy systemy, które łączą dane z różnych źródeł – sprzedaży, marketingu, obsługi klienta, mediów społecznościowych i tworzą kompleksowy obraz sytuacji."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 275.0,
+          "text": "AI nie tylko analizuje, co się stało, ale przewiduje trendy i proponuje konkretne działania."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 289.0,
+          "text": "Jeśli Twój zespół spędza więcej czasu na przygotowywaniu raportów niż na wyciąganiu z nich wniosków albo często odkrywacie ważne trendy zbyt późno, to sygnał, że warto rozważyć AI w analizie danych."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 294.0,
+          "text": "Jak więc praktycznie podejść do szukania okazji AI w swojej organizacji?"
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 296.0,
+          "text": "Proponuję pięć konkretnych kroków."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 300.0,
+          "text": "Po pierwsze, zacznij od produktu, który najlepiej znasz."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 302.0,
+          "text": "To nie przypadek, że to pierwszy krok."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 308.0,
+          "text": "Kiedy znasz produkt na wylot, natychmiast widzisz, które problemy są realne, a które wydumane."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 312.0,
+          "text": "Wiesz, co faktycznie przeszkadza użytkownikom, a co jest tylko małą niedogodnością."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 316.0,
+          "text": "Ta wiedza jest bezcenna przy ocenie potencjału AI."
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 319.0,
+          "text": "Drugi to zmapowanie głównych procesów."
+        },
+        {
+          "start_seconds": 319.0,
+          "end_seconds": 326.0,
+          "text": "Weź kartkę papieru i narysuj, jak wygląda typowa ścieżka użytkownika albo proces obsługi zamówienia."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 328.0,
+          "text": "Gdzie są punkty styku z klientem?"
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 330.0,
+          "text": "Jakie decyzje podejmujemy po drodze?"
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 333.0,
+          "text": "Ile czasu zajmuje każdy etap?"
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 336.0,
+          "text": "To da Ci szerszy obraz sytuacji."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 339.0,
+          "text": "Trzeci krok to znalezienie punktów bólu."
+        },
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 340.0,
+          "text": "I tu ważna uwaga."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 344.0,
+          "text": "Szukaj miejsc, gdzie coś ewidentnie nie działa, jak powinno."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 344.0,
+      "end_seconds": 413.0,
+      "start_time": "00:05:44",
+      "end_time": "00:06:53",
+      "text": "Nie chodzi o teoretyczne usprawnienia, tylko o realne problemy. Gdzie tracisz najwięcej czasu? Gdzie popełniacie najwięcej błędów? Gdzie klienci najczęściej się frustrują? Te miejsca to Twoje złote szanse na usprawnienia. Czwarty krok to dopasowanie możliwości AI do tych problemów. I tu ciekawa rzecz. Często okazuje się, że najprostsze rozwiązanie AI może przynieść największe korzyści. Nie zawsze potrzebujesz zaawansowanego systemu. Czasem prosty chatbot albo automatyczne kategoryzowanie maili rozwiąże większość problemów. I wreszcie piąty, kluczowy krok. Zacznij od małego testu. Wybierz jeden konkretny problem i rozwiąż go najprostszym możliwym sposobem. Może to być nawet wykorzystanie gotowego narzędzia jak Gemini czy Cloud do automatyzacji odpowiedzi na maile. Ważne, żeby szybko zobaczyć realne rezultaty. Co ciekawe, często podczas takiego procesu odkrywasz, że największe możliwości AI leżą nie tam, gdzie początkowo myślałeś. Dlatego tak ważne jest, żeby zacząć od małych kroków i uczyć się po drodze, zamiast od razu planować wielką transformację.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 348.0,
+          "text": "Nie chodzi o teoretyczne usprawnienia, tylko o realne problemy."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 350.0,
+          "text": "Gdzie tracisz najwięcej czasu?"
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 353.0,
+          "text": "Gdzie popełniacie najwięcej błędów?"
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 356.0,
+          "text": "Gdzie klienci najczęściej się frustrują?"
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 361.0,
+          "text": "Te miejsca to Twoje złote szanse na usprawnienia."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 365.0,
+          "text": "Czwarty krok to dopasowanie możliwości AI do tych problemów."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 367.0,
+          "text": "I tu ciekawa rzecz."
+        },
+        {
+          "start_seconds": 367.0,
+          "end_seconds": 372.0,
+          "text": "Często okazuje się, że najprostsze rozwiązanie AI może przynieść największe korzyści."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 375.0,
+          "text": "Nie zawsze potrzebujesz zaawansowanego systemu."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 381.0,
+          "text": "Czasem prosty chatbot albo automatyczne kategoryzowanie maili rozwiąże większość problemów."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 384.0,
+          "text": "I wreszcie piąty, kluczowy krok."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 386.0,
+          "text": "Zacznij od małego testu."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 390.0,
+          "text": "Wybierz jeden konkretny problem i rozwiąż go najprostszym możliwym sposobem."
+        },
+        {
+          "start_seconds": 390.0,
+          "end_seconds": 397.0,
+          "text": "Może to być nawet wykorzystanie gotowego narzędzia jak Gemini czy Cloud do automatyzacji odpowiedzi na maile."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 400.0,
+          "text": "Ważne, żeby szybko zobaczyć realne rezultaty."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 408.0,
+          "text": "Co ciekawe, często podczas takiego procesu odkrywasz, że największe możliwości AI leżą nie tam, gdzie początkowo myślałeś."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 413.0,
+          "text": "Dlatego tak ważne jest, żeby zacząć od małych kroków i uczyć się po drodze, zamiast od razu planować wielką transformację."
+        }
+      ]
+    }
+  ]
+}

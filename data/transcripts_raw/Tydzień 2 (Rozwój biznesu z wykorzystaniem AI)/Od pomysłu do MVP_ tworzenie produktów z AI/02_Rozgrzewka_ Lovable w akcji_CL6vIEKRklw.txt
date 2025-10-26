@@ -1,0 +1,65 @@
+00:06 Poznajcie Lovable.
+00:07 To jest wasz nowy CTO,
+00:09 tylko że mówi po angielsku
+i nie chce udziałów w waszej firmie.
+00:12 Interfejs jest niezwykle prosty,
+00:14 przypomina ChatGPT,
+00:16 bo cała magia dzieje się w oknie czatu.
+00:17 To tutaj będziemy prowadzić rozmowę z AI,
+00:20 która będzie
+naszym deweloperem lub deweloperką.
+00:23 Zacznijmy od prostej rozgrzewki,
+żebyście poczuli moc tego narzędzia.
+00:27 Zbudujemy stronę dla fikcyjnej kawiarni.
+00:30 Wystarczy, że wpiszemy tu
+naszą pierwszą instrukcję,
+00:33 czyli stwórz prosty, elegancki landing page
+00:37 dla naszego sklepu z kawą o nazwie Aroma.
+00:40 Specjalnie podaję ten prompt w języku angielskim,
+00:43 ponieważ modele językowe
+najlepiej rozumieją angielski,
+00:46 ale możecie też spróbować po polsku.
+01:03 I proszę, AI w czasie rzeczywistym
+przeanalizowało nasze polecenie
+01:07 i zbudowało kompletną strukturę strony.
+01:10 Mamy tutaj sekcję główną,
+tak zwane hero, z pięknym zdjęciem w tle,
+01:15 nagłówkiem, a nawet przyciskami.
+01:18 Poniżej mamy już przygotowane też sekcje
+na historię, polecane produkty i lokalizację.
+01:24 Pamiętajcie, że to jest nasz fundament.
+01:27 I teraz najlepsze.
+01:28 Iteracja, czyli zmiany,
+które chcemy wprowadzić.
+01:32 Załóżmy, że chcę zmienić to zdjęcie w tle
+01:36 i chciałbym tutaj wkleić zdjęcie baristy.
+01:39 Podaję prompt z prośbą o zmianę,
+podmianę zdjęcia hero na baristę.
+01:55 Dobrze, jak widzicie obraz został podmieniony.
+01:58 Mamy tutaj latte art
+i baristę robiącego kawę.
+02:02 Prawie to o co prosiłem.
+02:03 W każdej chwili możemy to zmienić,
+możemy poprosić o dodatkową zmianę.
+02:08 Ale to nie wszystko.
+02:10 Możemy dodawać zupełnie nowe elementy.
+02:12 Na przykład w naszej stronie
+brakuje nam godzin otwarcia.
+02:15 W związku z tym proszę model,
+02:18 aby dodał kolejną sekcję
+z godzinami otwarcia według naszego uznania.
+02:33 I gotowe.
+02:34 Zobaczcie, model dodał nasze godziny.
+02:37 Możemy je też w każdej chwili zmienić,
+podmienić za pomocą jednego prompta.
+02:42 I zobaczcie też, że w niecałe dwie minuty
+02:45 mamy w pełni funkcjonalny,
+całkiem dobrze wyglądający szkielet strony,
+02:49 który powstał wyłącznie
+na bazie kilku prostych zdań po angielsku.
+02:53 To jest właśnie ta rozmowa,
+która zamienia słowa w kod.
+02:56 Mam nadzieję,
+że czujecie już potęgę tego narzędzia
+03:00 i teraz, gdy znamy podstawy,
+przejdziemy do naszego głównego projektu.

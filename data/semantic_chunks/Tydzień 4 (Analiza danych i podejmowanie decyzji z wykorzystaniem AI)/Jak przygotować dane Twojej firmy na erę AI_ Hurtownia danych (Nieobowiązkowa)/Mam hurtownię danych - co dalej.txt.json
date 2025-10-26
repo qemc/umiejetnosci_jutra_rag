@@ -1,0 +1,389 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Jak przygotować dane Twojej firmy na erę AI_ Hurtownia danych (Nieobowiązkowa)",
+    "video_name": "Mam hurtownię danych - co dalej.txt",
+    "chunks_number": 4,
+    "segments_source_count": 65
+  },
+  "chunking_config": {
+    "initial_segments": 65,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 8.0,
+      "end_seconds": 97.0,
+      "start_time": "00:00:08",
+      "end_time": "00:01:37",
+      "text": "Przeszedłeś/przeszłaś przez cały proces. Od zrozumienia chaosu, przez projektowanie, aż po budowę fundamentów twoich zjednoczonych, połączonych danych. Twoja hurtownia danych istnieje. Zwłaszcza jeżeli przeszedłeś, przeszłaś dwie poprzednie lekcje. Zautomatyzowane dane są dostarczane do Twojej bazy danych ze wszystkich źródeł, jakie Twoja firma posiada. To ogromne osiągnięcie. Ale tak naprawdę prawdziwa przygoda i największe korzyści zaczynają się właśnie teraz. W tej lekcji opowiem Ci, co dalej. Co tak naprawdę zyskałeś, zyskałaś i jakie supermoce są teraz na wyciągnięcie Twojej ręki. Zacznijmy od nowej rzeczywistości, którą cechuje spokój i porządek. Pierwsza i być może najważniejsza zmiana, jaką odczujesz, to właśnie spokój. Z Twoich barków spada ogromny ciężar technicznych i operacyjnych zadań. Nie musisz już też martwić się codziennym ręcznym pobieraniem i łączeniem danych. Twoja infrastruktura działa automatycznie w tle, zapewniając Ci stały dopływ świeżych informacji. Co więcej, dane w Twojej hurtowni są już wstępnie uporządkowane. Dzięki procesom, które poznałeś/poznałaś, masz już przygotowane specjalne tabele, tak zwane data marty. Takie mniejsze tabele. To tak jakbyś w swojej bibliotece miał nie tylko wszystkie książki, ale także mądrego bibliotekarza, który przygotował dla ciebie gotowe streszczenie na najważniejsze tematy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 10.0,
+          "text": "Przeszedłeś/przeszłaś przez cały proces."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 18.0,
+          "text": "Od zrozumienia chaosu, przez projektowanie, aż po budowę fundamentów twoich zjednoczonych, połączonych danych."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 20.0,
+          "text": "Twoja hurtownia danych istnieje."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 25.0,
+          "text": "Zwłaszcza jeżeli przeszedłeś, przeszłaś dwie poprzednie lekcje."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 33.0,
+          "text": "Zautomatyzowane dane są dostarczane do Twojej bazy danych ze wszystkich źródeł, jakie Twoja firma posiada."
+        },
+        {
+          "start_seconds": 33.0,
+          "end_seconds": 35.0,
+          "text": "To ogromne osiągnięcie."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 40.0,
+          "text": "Ale tak naprawdę prawdziwa przygoda i największe korzyści zaczynają się właśnie teraz."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 43.0,
+          "text": "W tej lekcji opowiem Ci, co dalej."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 48.0,
+          "text": "Co tak naprawdę zyskałeś, zyskałaś i jakie supermoce są teraz na wyciągnięcie Twojej ręki."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 54.0,
+          "text": "Zacznijmy od nowej rzeczywistości, którą cechuje spokój i porządek."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 59.0,
+          "text": "Pierwsza i być może najważniejsza zmiana, jaką odczujesz, to właśnie spokój."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 64.0,
+          "text": "Z Twoich barków spada ogromny ciężar technicznych i operacyjnych zadań."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 70.0,
+          "text": "Nie musisz już też martwić się codziennym ręcznym pobieraniem i łączeniem danych."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 76.0,
+          "text": "Twoja infrastruktura działa automatycznie w tle, zapewniając Ci stały dopływ świeżych informacji."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 80.0,
+          "text": "Co więcej, dane w Twojej hurtowni są już wstępnie uporządkowane."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 88.0,
+          "text": "Dzięki procesom, które poznałeś/poznałaś, masz już przygotowane specjalne tabele, tak zwane data marty. Takie mniejsze tabele."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 97.0,
+          "text": "To tak jakbyś w swojej bibliotece miał nie tylko wszystkie książki, ale także mądrego bibliotekarza, który przygotował dla ciebie gotowe streszczenie na najważniejsze tematy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 97.0,
+      "end_seconds": 186.0,
+      "start_time": "00:01:37",
+      "end_time": "00:03:06",
+      "text": "Wszystko po to, abyś mógł/mogła jeszcze szybciej i prościej dotrzeć do potrzebnych odpowiedzi. Zamiast być, jak się mówi, strażnikiem chaosu, stajesz się strategiem, który ma czas na myślenie i analizę. Do tej pory byłeś czy byłaś prawdopodobnie, skazany/skazana na raporty wbudowane w poszczególne narzędzia. Google Ads, Google Analytics, systemy CRM. Każdy z nich pokazywał taki tylko swój mały fragment rzeczywistości i narzucał Ci z góry zaprogramowany wygląd i ograniczone możliwości. To była era szablonów. I ta era właśnie się skończyła. Twoja hurtownia danych to Twoje centrum dowodzenia. Możesz teraz podłączyć te przygotowane, czyste, uporządkowane dane, do narzędzi wizualizacyjnych, takich jak np. już wspomniane kilka razy Google Looker Studio i stworzyć raporty idealnie dopasowane do Twojej organizacji. To Ty decydujesz, jakie metryki są dla Ciebie ważne, jak chcesz je zestawić razem i jak finalnie ma to wszystko wyglądać. Chcesz połączyć dane o zwrotach z magazynu z kosztami kampanii na Facebooku, która promowała te produkty? Proszę bardzo. Chcesz zobaczyć jacy klienci pozyskani przez Google Ads mają najwyższą wartość życiową, czyli lifetime value? Nie ma problemu. Odzyskujesz pełną kontrolę i elastyczność. Tworzysz własną mapę swojego biznesu zamiast korzystać z gotowych, nie zawsze pasujących do twojego terenu planów. Jeszcze jedna rzecz. To tutaj zaczyna się prawdziwa magia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 101.0,
+          "text": "Wszystko po to, abyś mógł/mogła jeszcze szybciej i prościej dotrzeć do potrzebnych odpowiedzi."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 107.0,
+          "text": "Zamiast być, jak się mówi, strażnikiem chaosu, stajesz się strategiem, który ma czas na myślenie i analizę."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 115.0,
+          "text": "Do tej pory byłeś czy byłaś prawdopodobnie, skazany/skazana na raporty wbudowane w poszczególne narzędzia."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 117.0,
+          "text": "Google Ads, Google Analytics, systemy CRM."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 127.0,
+          "text": "Każdy z nich pokazywał taki tylko swój mały fragment rzeczywistości i narzucał Ci z góry zaprogramowany wygląd i ograniczone możliwości."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 129.0,
+          "text": "To była era szablonów."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 132.0,
+          "text": "I ta era właśnie się skończyła."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 136.0,
+          "text": "Twoja hurtownia danych to Twoje centrum dowodzenia."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 151.0,
+          "text": "Możesz teraz podłączyć te przygotowane, czyste, uporządkowane dane, do narzędzi wizualizacyjnych, takich jak np. już wspomniane kilka razy Google Looker Studio i stworzyć raporty idealnie dopasowane do Twojej organizacji."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 160.0,
+          "text": "To Ty decydujesz, jakie metryki są dla Ciebie ważne, jak chcesz je zestawić razem i jak finalnie ma to wszystko wyglądać."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 166.0,
+          "text": "Chcesz połączyć dane o zwrotach z magazynu z kosztami kampanii na Facebooku, która promowała te produkty? Proszę bardzo."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 172.0,
+          "text": "Chcesz zobaczyć jacy klienci pozyskani przez Google Ads mają najwyższą wartość życiową, czyli lifetime value? Nie ma problemu."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 175.0,
+          "text": "Odzyskujesz pełną kontrolę i elastyczność."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 183.0,
+          "text": "Tworzysz własną mapę swojego biznesu zamiast korzystać z gotowych, nie zawsze pasujących do twojego terenu planów."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 183.0,
+          "text": "Jeszcze jedna rzecz."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 186.0,
+          "text": "To tutaj zaczyna się prawdziwa magia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 186.0,
+      "end_seconds": 271.0,
+      "start_time": "00:03:06",
+      "end_time": "00:04:31",
+      "text": "Twoja hurtownia danych w Google BigQuery to nie tylko magazyn. To inteligentne środowisko, które daje Ci dostęp do mocy sztucznej inteligencji. Możesz używać modeli AI bezpośrednio w miejscu, gdzie są Twoje dane, aby tworzyć prognozy ze sprzedaży, segmentować klientów na podstawie ich zachowań zakupowych, czy przewidywać, którzy z nich są najbardziej narażeni na odejście. To jak mieć w swoim zespole niezwykle bystrego analityka, który pracuje dla ciebie 24 godziny na 7. A to dopiero początek. Mając dane w jednym miejscu, uporządkowane, otwierasz sobie drzwi do najbardziej zaawansowanych rozwiązań, takich jak np. BigQuery Canvas, agentów analitycznych, czy analityki konwersacyjnej. Wyobraź sobie, że zamiast budować raport, po prostu zadajesz pytanie w języku naturalnym. Na przykład, pokaż mi kampanie, które przyniosły nam w zeszłym kwartale najbardziej dochodowych klientów w Niemczech. A system sam generuje dla Ciebie odpowiedź. To jest przyszłość, a Ty właśnie zbudowałeś/zbudowałaś pod nią fundament. O tych zaawansowanych możliwościach uczymy się w naszym osobnym, dedykowanym kursie o AI w SQLu i BigQuery. Jeszcze jedna rzecz. Twoja firma się rozwija. Pojawiają się nowe kanały marketingowe, nowe rynki, nowe narzędzia. Co to oznacza dla Twojej hurtowni danych? Absolutnie żaden problem. Zbudowana przez Ciebie infrastruktura jest elastyczna. Dodanie nowego źródła danych nie jest już budowaniem kolejnego, odizolowanego budynku. To po prostu dobudowanie jednej takiej nowej drogi do takiego twojego centralnego placu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 188.0,
+          "text": "Twoja hurtownia danych w Google BigQuery to nie tylko magazyn."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 193.0,
+          "text": "To inteligentne środowisko, które daje Ci dostęp do mocy sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 205.0,
+          "text": "Możesz używać modeli AI bezpośrednio w miejscu, gdzie są Twoje dane, aby tworzyć prognozy ze sprzedaży, segmentować klientów na podstawie ich zachowań zakupowych, czy przewidywać, którzy z nich są najbardziej narażeni na odejście."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 211.0,
+          "text": "To jak mieć w swoim zespole niezwykle bystrego analityka, który pracuje dla ciebie 24 godziny na 7."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 213.0,
+          "text": "A to dopiero początek."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 224.0,
+          "text": "Mając dane w jednym miejscu, uporządkowane, otwierasz sobie drzwi do najbardziej zaawansowanych rozwiązań, takich jak np. BigQuery Canvas, agentów analitycznych, czy analityki konwersacyjnej."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 229.0,
+          "text": "Wyobraź sobie, że zamiast budować raport, po prostu zadajesz pytanie w języku naturalnym."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 235.0,
+          "text": "Na przykład, pokaż mi kampanie, które przyniosły nam w zeszłym kwartale najbardziej dochodowych klientów w Niemczech."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 238.0,
+          "text": "A system sam generuje dla Ciebie odpowiedź."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 242.0,
+          "text": "To jest przyszłość, a Ty właśnie zbudowałeś/zbudowałaś pod nią fundament."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 248.0,
+          "text": "O tych zaawansowanych możliwościach uczymy się w naszym osobnym, dedykowanym kursie o AI w SQLu i BigQuery."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 249.0,
+          "text": "Jeszcze jedna rzecz."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 250.0,
+          "text": "Twoja firma się rozwija."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 254.0,
+          "text": "Pojawiają się nowe kanały marketingowe, nowe rynki, nowe narzędzia."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 256.0,
+          "text": "Co to oznacza dla Twojej hurtowni danych?"
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 258.0,
+          "text": "Absolutnie żaden problem."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 260.0,
+          "text": "Zbudowana przez Ciebie infrastruktura jest elastyczna."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 264.0,
+          "text": "Dodanie nowego źródła danych nie jest już budowaniem kolejnego, odizolowanego budynku."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 271.0,
+          "text": "To po prostu dobudowanie jednej takiej nowej drogi do takiego twojego centralnego placu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 271.0,
+      "end_seconds": 326.0,
+      "start_time": "00:04:31",
+      "end_time": "00:05:26",
+      "text": "System jest zaprojektowany z myślą o wzroście, dzięki czemu twoje centrum analityczne będzie rozwijać się razem z twoją firmą i razem z tobą. Spójrzmy na drogę, którą przebyliśmy. Nasz marketing manager z pierwszej lekcji nie jest już sfrustrowanym posłańcem biegającym z raportami między różnymi działami. Jest strategiem, który ze swojego centrum dowodzenia patrzy na pełną, zjednoczoną mapę, swojego królestwa, tego swojego biznesu. Dzięki hurtowni danych ty również zyskałeś coś więcej niż tylko narzędzie. Zyskałeś/zyskałaś spokój dzięki automatyzacji. Przejrzystość danych dzięki raportom właśnie szytym na miarę. Wiedzę dzięki możliwościom AI. Czy skalowalność dzięki elastycznej architekturze. To jest Twoja nagroda. Twoje nowe, potężne możliwości. Teraz czas zacząć z nich korzystać. Gratuluję ukończenia tego kursu i zapraszam do odkrywania potęgi Twoich danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 279.0,
+          "text": "System jest zaprojektowany z myślą o wzroście, dzięki czemu twoje centrum analityczne będzie rozwijać się razem z twoją firmą i razem z tobą."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 281.0,
+          "text": "Spójrzmy na drogę, którą przebyliśmy."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 288.0,
+          "text": "Nasz marketing manager z pierwszej lekcji nie jest już sfrustrowanym posłańcem biegającym z raportami między różnymi działami."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 297.0,
+          "text": "Jest strategiem, który ze swojego centrum dowodzenia patrzy na pełną, zjednoczoną mapę, swojego królestwa, tego swojego biznesu."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 301.0,
+          "text": "Dzięki hurtowni danych ty również zyskałeś coś więcej niż tylko narzędzie."
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 304.0,
+          "text": "Zyskałeś/zyskałaś spokój dzięki automatyzacji."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 308.0,
+          "text": "Przejrzystość danych dzięki raportom właśnie szytym na miarę."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 310.0,
+          "text": "Wiedzę dzięki możliwościom AI."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 313.0,
+          "text": "Czy skalowalność dzięki elastycznej architekturze."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 315.0,
+          "text": "To jest Twoja nagroda."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 317.0,
+          "text": "Twoje nowe, potężne możliwości."
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 321.0,
+          "text": "Teraz czas zacząć z nich korzystać."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 326.0,
+          "text": "Gratuluję ukończenia tego kursu i zapraszam do odkrywania potęgi Twoich danych."
+        }
+      ]
+    }
+  ]
+}

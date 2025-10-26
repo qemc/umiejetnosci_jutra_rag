@@ -1,0 +1,753 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Od informacji po prototypowanie.txt",
+    "chunks_number": 13,
+    "segments_source_count": 118
+  },
+  "chunking_config": {
+    "initial_segments": 118,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "W tej lekcji, bardzo praktycznej, przejdziemy sobie od hipotez produktowych wygenerowanych nam przez Miro AI do konkretnych prototypów aplikacji, które będziemy w stanie modyfikować i pokazać np. naszym klientom, użytkownikom czy interesariuszom biznesowym. Tak jak pokazywałem w poprzedniej lekcji, Miro na podstawie transkryptów rozmów z użytkownikami wygenerował nam kilka pomysłów na userflow, czyli w jaki sposób ta ścieżka użytkownika ma wyglądać w aplikacji. Mamy pięć różnych pomysłów, więc wybieramy naszą pierwszą hipotezę produktową, którą wygenerowało nam Miro i która nam najbardziej odpowiada. Wybieramy w lewym górnym rogu przybornik – stwórz z AI. No i tutaj mamy funkcję prototypuj. Ona jest jeszcze w wersji beta, ale jak na wersję beta działa całkiem dobrze. I możemy w tej opcji prototypowania stworzyć prototyp albo z promptu tekstowego, co zaraz uczynimy, albo zrzutu ekranu, co pokażę Wam za chwilę. Więc wybieramy, że chcemy to zrobić za pomocą promptu tekstowego. No i później on nas pyta, jaki rodzaj aplikacji to ma być. Czy na telefon, desktop, czyli na laptopa, komputer, czy na tablet. Wybieramy oczywiście telefon.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 27.0,
+          "text": "W tej lekcji, bardzo praktycznej, przejdziemy sobie od hipotez produktowych wygenerowanych nam przez Miro AI do konkretnych prototypów aplikacji, które będziemy w stanie modyfikować i pokazać np. naszym klientom, użytkownikom czy interesariuszom biznesowym."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 42.0,
+          "text": "Tak jak pokazywałem w poprzedniej lekcji, Miro na podstawie transkryptów rozmów z użytkownikami wygenerował nam kilka pomysłów na userflow, czyli w jaki sposób ta ścieżka użytkownika ma wyglądać w aplikacji."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 53.0,
+          "text": "Mamy pięć różnych pomysłów, więc wybieramy naszą pierwszą hipotezę produktową, którą wygenerowało nam Miro i która nam najbardziej odpowiada."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 59.0,
+          "text": "Wybieramy w lewym górnym rogu przybornik – stwórz z AI."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 62.0,
+          "text": "No i tutaj mamy funkcję prototypuj."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 65.0,
+          "text": "Ona jest jeszcze w wersji beta, ale jak na wersję beta działa całkiem dobrze."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 77.0,
+          "text": "I możemy w tej opcji prototypowania stworzyć prototyp albo z promptu tekstowego, co zaraz uczynimy, albo zrzutu ekranu, co pokażę Wam za chwilę."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 82.0,
+          "text": "Więc wybieramy, że chcemy to zrobić za pomocą promptu tekstowego."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 86.0,
+          "text": "No i później on nas pyta, jaki rodzaj aplikacji to ma być."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 92.0,
+          "text": "Czy na telefon, desktop, czyli na laptopa, komputer, czy na tablet."
+        },
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 94.0,
+          "text": "Wybieramy oczywiście telefon."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:01",
+      "text": "No i pyta nas, czy to ma być prototyp pojedynczego ekranu, czy kilku ekranów. Ponieważ ta hipoteza produktowa, którą sobie tutaj stworzyliśmy, ona opiera się na userflow, czyli na przypływie użytkownika, na ścieżce użytkownika, mamy tutaj kilka pomysłów na kilka ekranów, to zrobimy sobie aplikację wieloekranową, czyli zaznaczam tutaj multiscreen flow. No i oprócz tego on oczywiście potrzebuje tego promptu tekstowego, czyli napiszemy mu tak – na podstawie hipotezy, na podstawie user flow, przygotuj prototyp aplikacji fitness. No i wklejamy tą naszą hipotezę produktową tutaj, klikamy enter i w międzyczasie on generuje. Wygenerowanie takiego prototypu może potrwać chwilę, ponieważ on nie generuje tekstu jak w poprzednich przykładach, tylko faktycznie ekrany aplikacji razem też z przepływami pomiędzy nimi, więc to może chwilę potrwać, ale proponuję, żebyśmy zobaczyli, co przygotowałem przed naszą lekcją. Czyli on tutaj generuje, a w międzyczasie spojrzymy sobie na aplikację, którą wygenerowałem dla Was przed dzisiejszą lekcją. Wygenerowałem ją na podstawie trochę innej hipotezy produktowej, podobnej bardzo, ale również wynikającej z tych transkryptów z rozmów z użytkownikami. Dlaczego innej, a nie tej samej?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 98.0,
+          "text": "No i pyta nas, czy to ma być prototyp pojedynczego ekranu, czy kilku ekranów."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 116.0,
+          "text": "Ponieważ ta hipoteza produktowa, którą sobie tutaj stworzyliśmy, ona opiera się na userflow, czyli na przypływie użytkownika, na ścieżce użytkownika, mamy tutaj kilka pomysłów na kilka ekranów, to zrobimy sobie aplikację wieloekranową, czyli zaznaczam tutaj multiscreen flow."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 135.0,
+          "text": "No i oprócz tego on oczywiście potrzebuje tego promptu tekstowego, czyli napiszemy mu tak – na podstawie hipotezy, na podstawie user flow, przygotuj prototyp aplikacji fitness."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 143.0,
+          "text": "No i wklejamy tą naszą hipotezę produktową tutaj, klikamy enter i w międzyczasie on generuje."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 161.0,
+          "text": "Wygenerowanie takiego prototypu może potrwać chwilę, ponieważ on nie generuje tekstu jak w poprzednich przykładach, tylko faktycznie ekrany aplikacji razem też z przepływami pomiędzy nimi, więc to może chwilę potrwać, ale proponuję, żebyśmy zobaczyli, co przygotowałem przed naszą lekcją."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 170.0,
+          "text": "Czyli on tutaj generuje, a w międzyczasie spojrzymy sobie na aplikację, którą wygenerowałem dla Was przed dzisiejszą lekcją."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 179.0,
+          "text": "Wygenerowałem ją na podstawie trochę innej hipotezy produktowej, podobnej bardzo, ale również wynikającej z tych transkryptów z rozmów z użytkownikami."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 181.0,
+          "text": "Dlaczego innej, a nie tej samej?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 269.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:29",
+      "text": "I tutaj warto wspomnieć o tym, że AI jest narzędziem probabilistycznym, czyli on tak naprawdę nie ma gwarancji, że on wygeneruje nam za każdym razem te same wyniki, ponieważ on operuje na skali prawdopodobieństwa. Czyli on próbuje tak naprawdę odgadnąć na podstawie naszej instrukcji dla niego, co jest poprawną odpowiedzią. I czasem on może zgadnąć trochę bardziej w lewo, trochę bardziej w prawo. Te odpowiedzi mogą się różnić o 5%, czasem o 10%. Wszystko zależy od tego, jak precyzyjny jest prompt. Jak widzieliście dzisiaj, mój prompt generujący hipotezy produktowe był dość precyzyjny, dlatego ta powtarzalność między tym, co przygotowałem dla Was wcześniej a dzisiaj, jest dość wysoka. Natomiast zobaczmy sobie tą aplikację, którą wygenerowałem dla Was wczoraj. Jak widzicie, jest ekran logowania, jest ekran mapy z podglądem zajęć i trenerów, jest ekran szczegółów zajęć, ekran płatności i wreszcie ekran potwierdzenia umówienia zajęć. No i teraz to jest szczególnie interesujące w Miro, jeżeli chodzi o prototypowanie, to to, że każdy element tego interfejsu, który tutaj widzicie, jest modyfikowalny. Co to oznacza? Spójrzmy tutaj na ten konkretny ekran naszej aplikacji fitness. Widzimy tutaj ekran podglądu zajęć Zenit Yoga Studio z trenerką Sarą Mitchell.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 197.0,
+          "text": "I tutaj warto wspomnieć o tym, że AI jest narzędziem probabilistycznym, czyli on tak naprawdę nie ma gwarancji, że on wygeneruje nam za każdym razem te same wyniki, ponieważ on operuje na skali prawdopodobieństwa."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 204.0,
+          "text": "Czyli on próbuje tak naprawdę odgadnąć na podstawie naszej instrukcji dla niego, co jest poprawną odpowiedzią."
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 208.0,
+          "text": "I czasem on może zgadnąć trochę bardziej w lewo, trochę bardziej w prawo."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 212.0,
+          "text": "Te odpowiedzi mogą się różnić o 5%, czasem o 10%."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 214.0,
+          "text": "Wszystko zależy od tego, jak precyzyjny jest prompt."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 225.0,
+          "text": "Jak widzieliście dzisiaj, mój prompt generujący hipotezy produktowe był dość precyzyjny, dlatego ta powtarzalność między tym, co przygotowałem dla Was wcześniej a dzisiaj, jest dość wysoka."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 229.0,
+          "text": "Natomiast zobaczmy sobie tą aplikację, którą wygenerowałem dla Was wczoraj."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 247.0,
+          "text": "Jak widzicie, jest ekran logowania, jest ekran mapy z podglądem zajęć i trenerów, jest ekran szczegółów zajęć, ekran płatności i wreszcie ekran potwierdzenia umówienia zajęć."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 257.0,
+          "text": "No i teraz to jest szczególnie interesujące w Miro, jeżeli chodzi o prototypowanie, to to, że każdy element tego interfejsu, który tutaj widzicie, jest modyfikowalny."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 259.0,
+          "text": "Co to oznacza?"
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 262.0,
+          "text": "Spójrzmy tutaj na ten konkretny ekran naszej aplikacji fitness."
+        },
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 269.0,
+          "text": "Widzimy tutaj ekran podglądu zajęć Zenit Yoga Studio z trenerką Sarą Mitchell."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 269.0,
+      "end_seconds": 359.0,
+      "start_time": "00:04:29",
+      "end_time": "00:05:59",
+      "text": "I to, co jest tutaj szczególnie interesujące, to poza tym, że mamy tutaj kompletny interfejs użytkownika, czyli widzimy tutaj szczegóły dotyczące zajęć, takie jak godzina, czas trwania, jaki poziom trudności jest tych zajęć, ile zostało pozostałych miejsc i oczywiście guzik do umówienia wizyty. To, co jest szczególnie interesujące i praktyczne w kontekście prototypowania, czy to aplikacji czy stron internetowych, jest to, że każdy element tego interfejsu tutaj jest klikalny. Czyli możemy sobie przesunąć imię i nazwisko Sary Mitchell, razem z jej ocenami tutaj na prawą stronę. Możemy przesunąć tutaj zdjęcie, możemy w inny sposób ułożyć tutaj interfejs, na przykład przesunąć czas trwania w ten sposób, spłaszczyć go w ogóle, żeby on zajmował trochę mniej miejsca. Generalnie rzecz biorąc jesteśmy w stanie bawić się tym interfejsem i dokonywać w nim zmian z poziomu Miro, co oznacza, że nie potrzebujecie tak naprawdę ani znajomości narzędzi dla designerów, projektantów, ani umiejętności budowania aplikacji czy jakichś zaawansowanych prototypów. Czyli tak jak widzicie, to co tutaj teraz robię na ekranie, mogę całkowicie zmienić tutaj tą sekcję Hero, gdzie zwiększymy sobie po prostu informację o naszym trenerze, bo uznajemy, że dla naszych użytkowników jest ważne, żeby dobrze widzieć kto tym trenerem będzie. I widzicie jakby mamy zupełnie inny układ informacji na tej stronie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 287.0,
+          "text": "I to, co jest tutaj szczególnie interesujące, to poza tym, że mamy tutaj kompletny interfejs użytkownika, czyli widzimy tutaj szczegóły dotyczące zajęć, takie jak godzina, czas trwania, jaki poziom trudności jest tych zajęć, ile zostało pozostałych miejsc i oczywiście guzik do umówienia wizyty."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 298.0,
+          "text": "To, co jest szczególnie interesujące i praktyczne w kontekście prototypowania, czy to aplikacji czy stron internetowych, jest to, że każdy element tego interfejsu tutaj jest klikalny."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 304.0,
+          "text": "Czyli możemy sobie przesunąć imię i nazwisko Sary Mitchell, razem z jej ocenami tutaj na prawą stronę."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 318.0,
+          "text": "Możemy przesunąć tutaj zdjęcie, możemy w inny sposób ułożyć tutaj interfejs, na przykład przesunąć czas trwania w ten sposób, spłaszczyć go w ogóle, żeby on zajmował trochę mniej miejsca."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 339.0,
+          "text": "Generalnie rzecz biorąc jesteśmy w stanie bawić się tym interfejsem i dokonywać w nim zmian z poziomu Miro, co oznacza, że nie potrzebujecie tak naprawdę ani znajomości narzędzi dla designerów, projektantów, ani umiejętności budowania aplikacji czy jakichś zaawansowanych prototypów."
+        },
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 356.0,
+          "text": "Czyli tak jak widzicie, to co tutaj teraz robię na ekranie, mogę całkowicie zmienić tutaj tą sekcję Hero, gdzie zwiększymy sobie po prostu informację o naszym trenerze, bo uznajemy, że dla naszych użytkowników jest ważne, żeby dobrze widzieć kto tym trenerem będzie."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 359.0,
+          "text": "I widzicie jakby mamy zupełnie inny układ informacji na tej stronie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 359.0,
+      "end_seconds": 444.0,
+      "start_time": "00:05:59",
+      "end_time": "00:07:24",
+      "text": "To co Miro robi również w takim wypadku, kiedy tworzymy userflow, to tworzy również przepływy pomiędzy poszczególnymi ekranami. Czyli tutaj jeżeli mamy przycisk Get Started, czyli zacznijmy pracę z naszą aplikacją, on pokazuje do jakiego ekranu ten guzik powinien prowadzić. W tym wypadku do ekranu mapy z różnymi zajęciami. Przycisk Book Now powinien kierować, tak jak widzicie tutaj, do ekranu płatności. I ponownie, na ekranie płatności każdy element tego interfejsu jest modyfikowany, więc możemy sobie zamienić miejscami tutaj metody płatności i na przykład uznać, że karta jest pośrodku. Te prototypy nie są idealne oczywiście, one mają jakieś tam artefakty, nie wszędzie wszystko będzie zawsze równe. Tutaj jak widać na przykład to nie jest idealne kółeczko, czasem będą jakieś rozjazdy, jeżeli chodzi o czcionki, ale co do zasady one są w stanie przekazać w jaki sposób aplikacja powinna wyglądać i jakie funkcje powinna posiadać. Więc to tyle, jeżeli chodzi o prototyp, który przygotowałem dla Was przed naszą dzisiejszą lekcją, ale wróćmy do tego, co generowaliśmy razem z Miro na samym jej początku. Czyli na podstawie ścieżki użytkownika, którą wygenerowaliśmy z transkryptów rozów z użytkownikami, Miro przygotował nam taki prototyp aplikacji. Więc widzimy, mamy pierwszy ekran, jest to ekran mapy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 359.0,
+          "end_seconds": 369.0,
+          "text": "To co Miro robi również w takim wypadku, kiedy tworzymy userflow, to tworzy również przepływy pomiędzy poszczególnymi ekranami."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 378.0,
+          "text": "Czyli tutaj jeżeli mamy przycisk Get Started, czyli zacznijmy pracę z naszą aplikacją, on pokazuje do jakiego ekranu ten guzik powinien prowadzić."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 381.0,
+          "text": "W tym wypadku do ekranu mapy z różnymi zajęciami."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 386.0,
+          "text": "Przycisk Book Now powinien kierować, tak jak widzicie tutaj, do ekranu płatności."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 397.0,
+          "text": "I ponownie, na ekranie płatności każdy element tego interfejsu jest modyfikowany, więc możemy sobie zamienić miejscami tutaj metody płatności i na przykład uznać, że karta jest pośrodku."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 405.0,
+          "text": "Te prototypy nie są idealne oczywiście, one mają jakieś tam artefakty, nie wszędzie wszystko będzie zawsze równe."
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 420.0,
+          "text": "Tutaj jak widać na przykład to nie jest idealne kółeczko, czasem będą jakieś rozjazdy, jeżeli chodzi o czcionki, ale co do zasady one są w stanie przekazać w jaki sposób aplikacja powinna wyglądać i jakie funkcje powinna posiadać."
+        },
+        {
+          "start_seconds": 420.0,
+          "end_seconds": 431.0,
+          "text": "Więc to tyle, jeżeli chodzi o prototyp, który przygotowałem dla Was przed naszą dzisiejszą lekcją, ale wróćmy do tego, co generowaliśmy razem z Miro na samym jej początku."
+        },
+        {
+          "start_seconds": 431.0,
+          "end_seconds": 440.0,
+          "text": "Czyli na podstawie ścieżki użytkownika, którą wygenerowaliśmy z transkryptów rozów z użytkownikami, Miro przygotował nam taki prototyp aplikacji."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 444.0,
+          "text": "Więc widzimy, mamy pierwszy ekran, jest to ekran mapy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 444.0,
+      "end_seconds": 533.0,
+      "start_time": "00:07:24",
+      "end_time": "00:08:53",
+      "text": "Zgadza się to z naszym pierwszym ekranem z listy pomysłów, ekran mapy listy i na tej mapie mamy zaznaczone zajęcia różnymi kolorami, yoga, pilates, crossfit, taniec, różne filtry, można przełączać się między mapą a listą, poniżej od mapy mamy listę, jak widzicie, tak jak wiele aplikacji, mamy tutaj na dole taki przybornik, menu z głównymi opcjami. Po kliknięciu np. w zajęcia jogi, tak jak widzicie tutaj, strzałeczka nas prowadzi do ekranu ze szczegółami z podglądem tych zajęć, czyli zajęcia jak dla początkujących. Tutaj wygenerował jakiś guzik, ale prawdopodobnie powinno być tutaj po prostu jakieś zdjęcie poglądowe. I z tego ekranu, jak klikniemy „więcej informacji”, wysyła nas na profil trenera, gdzie mamy informacje o naszym trenerze personalnym, który będzie prowadził te zajęcia – o mnie, certyfikaty, styl prowadzenia zajęć, opinie od konkretnych osób i dostępne zajęcia u tego trenera. No i wreszcie ekran płatności. Czyli Miro wygenerowało nam hipotezę, w której pomysł brzmiał tak, że mały być cztery ekrany. Ekran mapy listy, ekran szczegółów zajęć, profil trenera i ekran rezerwacji. No i wywiązał się z tego zadania, wygenerował nam te ekrany. One nie są idealne, bo ta funkcja jest w wersji beta nadal, ale im bardziej precyzyjny prompt, im więcej mu zadamy tego kontekstu, tym bardziej precyzyjne on będzie generował te prototypy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 444.0,
+          "end_seconds": 466.0,
+          "text": "Zgadza się to z naszym pierwszym ekranem z listy pomysłów, ekran mapy listy i na tej mapie mamy zaznaczone zajęcia różnymi kolorami, yoga, pilates, crossfit, taniec, różne filtry, można przełączać się między mapą a listą, poniżej od mapy mamy listę, jak widzicie, tak jak wiele aplikacji, mamy tutaj na dole taki przybornik, menu z głównymi opcjami."
+        },
+        {
+          "start_seconds": 466.0,
+          "end_seconds": 480.0,
+          "text": "Po kliknięciu np. w zajęcia jogi, tak jak widzicie tutaj, strzałeczka nas prowadzi do ekranu ze szczegółami z podglądem tych zajęć, czyli zajęcia jak dla początkujących."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 486.0,
+          "text": "Tutaj wygenerował jakiś guzik, ale prawdopodobnie powinno być tutaj po prostu jakieś zdjęcie poglądowe."
+        },
+        {
+          "start_seconds": 486.0,
+          "end_seconds": 503.0,
+          "text": "I z tego ekranu, jak klikniemy „więcej informacji”, wysyła nas na profil trenera, gdzie mamy informacje o naszym trenerze personalnym, który będzie prowadził te zajęcia – o mnie, certyfikaty, styl prowadzenia zajęć, opinie od konkretnych osób i dostępne zajęcia u tego trenera."
+        },
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 507.0,
+          "text": "No i wreszcie ekran płatności."
+        },
+        {
+          "start_seconds": 507.0,
+          "end_seconds": 515.0,
+          "text": "Czyli Miro wygenerowało nam hipotezę, w której pomysł brzmiał tak, że mały być cztery ekrany."
+        },
+        {
+          "start_seconds": 515.0,
+          "end_seconds": 519.0,
+          "text": "Ekran mapy listy, ekran szczegółów zajęć, profil trenera i ekran rezerwacji."
+        },
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 522.0,
+          "text": "No i wywiązał się z tego zadania, wygenerował nam te ekrany."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 533.0,
+          "text": "One nie są idealne, bo ta funkcja jest w wersji beta nadal, ale im bardziej precyzyjny prompt, im więcej mu zadamy tego kontekstu, tym bardziej precyzyjne on będzie generował te prototypy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 533.0,
+      "end_seconds": 619.0,
+      "start_time": "00:08:53",
+      "end_time": "00:10:19",
+      "text": "Natomiast tak jak w przypadku tego poprzedniego prototypu, wszystko tutaj jest modyfikowalne, więc jesteśmy w stanie tak naprawdę ten prototyp zmienić i dostosować do naszych potrzeb, dodać jakieś zdjęcia, zmienić obrazki, poprzekładać jego różne elementy. Słowem, zmodyfikować go w taki sposób, żeby on spełniał nasze oczekiwania, żebyśmy byli w stanie go pokazać naszym klientom czy użytkownikom. Jest to bardzo wygodne dla osób, które nie mają doświadczenia technicznego czy designowego, a chcą zacząć szybko tworzyć prototypy, które są w stanie modyfikować z poziomu tablicy na Miro. Stworzyliśmy sobie prototyp aplikacji z hipotezy wygenerowanej nam przez sztuczną inteligencję. Generalnie rzecz biorąc, takie prototypy można tworzyć po prostu z promptów, które zadamy sztucznej inteligencji. Ale to, co możemy zrobić również, to możemy stworzyć prototyp z istniejącej aplikacji. Czyli jeżeli już macie jakąś aplikację albo już macie jakąś stronę internetową, którą chcielibyście zmodyfikować tutaj w Miro, to również możecie to zrobić. I pokażemy to na przykładzie istniejącej aplikacji, z której ja sam korzystam, czyli Body Vibes. I przed naszymi zajęciami zrobiłem kilka zrzutów ekranu z tej aplikacji. Tutaj po prostu są konkretne zrzuty ekranu, jak widzicie, to są po prostu obrazki. Czyli mamy tutaj jakieś zajęcia, kickboxing, mamy listę zajęć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 533.0,
+          "end_seconds": 551.0,
+          "text": "Natomiast tak jak w przypadku tego poprzedniego prototypu, wszystko tutaj jest modyfikowalne, więc jesteśmy w stanie tak naprawdę ten prototyp zmienić i dostosować do naszych potrzeb, dodać jakieś zdjęcia, zmienić obrazki, poprzekładać jego różne elementy."
+        },
+        {
+          "start_seconds": 551.0,
+          "end_seconds": 560.0,
+          "text": "Słowem, zmodyfikować go w taki sposób, żeby on spełniał nasze oczekiwania, żebyśmy byli w stanie go pokazać naszym klientom czy użytkownikom."
+        },
+        {
+          "start_seconds": 560.0,
+          "end_seconds": 573.0,
+          "text": "Jest to bardzo wygodne dla osób, które nie mają doświadczenia technicznego czy designowego, a chcą zacząć szybko tworzyć prototypy, które są w stanie modyfikować z poziomu tablicy na Miro."
+        },
+        {
+          "start_seconds": 573.0,
+          "end_seconds": 579.0,
+          "text": "Stworzyliśmy sobie prototyp aplikacji z hipotezy wygenerowanej nam przez sztuczną inteligencję."
+        },
+        {
+          "start_seconds": 579.0,
+          "end_seconds": 586.0,
+          "text": "Generalnie rzecz biorąc, takie prototypy można tworzyć po prostu z promptów, które zadamy sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 592.0,
+          "text": "Ale to, co możemy zrobić również, to możemy stworzyć prototyp z istniejącej aplikacji."
+        },
+        {
+          "start_seconds": 592.0,
+          "end_seconds": 601.0,
+          "text": "Czyli jeżeli już macie jakąś aplikację albo już macie jakąś stronę internetową, którą chcielibyście zmodyfikować tutaj w Miro, to również możecie to zrobić."
+        },
+        {
+          "start_seconds": 601.0,
+          "end_seconds": 607.0,
+          "text": "I pokażemy to na przykładzie istniejącej aplikacji, z której ja sam korzystam, czyli Body Vibes."
+        },
+        {
+          "start_seconds": 607.0,
+          "end_seconds": 612.0,
+          "text": "I przed naszymi zajęciami zrobiłem kilka zrzutów ekranu z tej aplikacji."
+        },
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 616.0,
+          "text": "Tutaj po prostu są konkretne zrzuty ekranu, jak widzicie, to są po prostu obrazki."
+        },
+        {
+          "start_seconds": 616.0,
+          "end_seconds": 619.0,
+          "text": "Czyli mamy tutaj jakieś zajęcia, kickboxing, mamy listę zajęć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 619.0,
+      "end_seconds": 708.0,
+      "start_time": "00:10:19",
+      "end_time": "00:11:48",
+      "text": "Tę listę zajęć można sobie filtrować po godzinie, po dniach, widać ile miejsc jest wolnych, jest jakiś ekran potwierdzania rezerwacji i wreszcie mapa. Więc mając zrzuty ekranu naszej aplikacji mobilnej albo strony internetowej, ponownie wybieramy przybornik Miro AI, opcję Prototype i teraz zamiast promptu tekstowego wybieramy screenshot, czyli zrzut ekranu. A następnie rodzaj aplikacji, czyli mobile, desktop, tablet, tak jak w poprzednim przykładzie. Wybieramy aplikację mobilną i teraz Miro nas prosi o wgranie zdjęcia. Mam tutaj przygotowanych kilka zrzutów ekranu, tak jak widzieliście. Klikam otwórz, one się uploadują i on w tej chwili przerabia zrzut ekranu, który mu wysłałem, na prototyp, który też będziemy w stanie modyfikować. W trakcie kiedy on to robi, możemy spojrzeć sobie na przykłady, które wygenerowałem dla Was wcześniej, czyli tak jak widzicie, mamy tutaj ekran kickboxingu, mamy ekran zajęć i ekran mapy. Możemy je sobie nawet porównać jeden do jednego, czyli biorę zrzut ekranu z Body Vibes, biorę listę zajęć i mapę zajęć, i porównujemy. Jak widać, to co jest na dole to są screenshoty z aplikacji, a to co mamy na górze to są prototypy przygotowane w Miro.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 619.0,
+          "end_seconds": 628.0,
+          "text": "Tę listę zajęć można sobie filtrować po godzinie, po dniach, widać ile miejsc jest wolnych, jest jakiś ekran potwierdzania rezerwacji i wreszcie mapa."
+        },
+        {
+          "start_seconds": 628.0,
+          "end_seconds": 645.0,
+          "text": "Więc mając zrzuty ekranu naszej aplikacji mobilnej albo strony internetowej, ponownie wybieramy przybornik Miro AI, opcję Prototype i teraz zamiast promptu tekstowego wybieramy screenshot, czyli zrzut ekranu."
+        },
+        {
+          "start_seconds": 645.0,
+          "end_seconds": 653.0,
+          "text": "A następnie rodzaj aplikacji, czyli mobile, desktop, tablet, tak jak w poprzednim przykładzie."
+        },
+        {
+          "start_seconds": 653.0,
+          "end_seconds": 658.0,
+          "text": "Wybieramy aplikację mobilną i teraz Miro nas prosi o wgranie zdjęcia."
+        },
+        {
+          "start_seconds": 658.0,
+          "end_seconds": 663.0,
+          "text": "Mam tutaj przygotowanych kilka zrzutów ekranu, tak jak widzieliście."
+        },
+        {
+          "start_seconds": 663.0,
+          "end_seconds": 675.0,
+          "text": "Klikam otwórz, one się uploadują i on w tej chwili przerabia zrzut ekranu, który mu wysłałem, na prototyp, który też będziemy w stanie modyfikować."
+        },
+        {
+          "start_seconds": 675.0,
+          "end_seconds": 688.0,
+          "text": "W trakcie kiedy on to robi, możemy spojrzeć sobie na przykłady, które wygenerowałem dla Was wcześniej, czyli tak jak widzicie, mamy tutaj ekran kickboxingu, mamy ekran zajęć i ekran mapy."
+        },
+        {
+          "start_seconds": 688.0,
+          "end_seconds": 700.0,
+          "text": "Możemy je sobie nawet porównać jeden do jednego, czyli biorę zrzut ekranu z Body Vibes, biorę listę zajęć i mapę zajęć, i porównujemy."
+        },
+        {
+          "start_seconds": 700.0,
+          "end_seconds": 708.0,
+          "text": "Jak widać, to co jest na dole to są screenshoty z aplikacji, a to co mamy na górze to są prototypy przygotowane w Miro."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 708.0,
+      "end_seconds": 786.0,
+      "start_time": "00:11:48",
+      "end_time": "00:13:06",
+      "text": "Są drobne różnice oczywiście, ale co do zasady funkcjonalności pozostają te same. I ponownie, tak jak w przykładzie poprzednim, czyli aplikacja, którą wygenerowaliśmy sobie z promptów tekstowych, tak i tutaj możemy modyfikować sobie cały ten interfejs i dowolnie się nim bawić, zmieniać sobie przyciski, w jaki sposób one się będą układały, jaka będzie ich treść. Generalnie rzecz biorąc, modyfikując sobie cały tutaj wygląd tej aplikacji, po to, żeby w bardzo tani, zasadniczo bezkosztowy sposób, modyfikować interfejs i pokazywać go naszym użytkownikom czy użytkowniczkom i pytać, czy na przykład taki ekran kickboxingu, w sensie podglądu zajęć, spełnia Wasze oczekiwanie, czy jest bardziej czytelny, czy dzięki niemu macie więcej informacji, które chcecie znaleźć. Podobnie tutaj na przykładzie tej mapy. No mapa jest akurat zrzutem ekranu, tylko część z tych znaczków jest zaznaczona, że można je sobie przekładać. No ale dolna część tego interfejsu oczywiście jest ruchoma i można nim zarządzać. Spójrzmy w jaki sposób poradził sobie z wygenerowaniem prototypu na podstawie screenshotu. To jest to co się zadziało właśnie przed chwilą, ten screenshot, który wgrałem mu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 708.0,
+          "end_seconds": 712.0,
+          "text": "Są drobne różnice oczywiście, ale co do zasady funkcjonalności pozostają te same."
+        },
+        {
+          "start_seconds": 712.0,
+          "end_seconds": 730.0,
+          "text": "I ponownie, tak jak w przykładzie poprzednim, czyli aplikacja, którą wygenerowaliśmy sobie z promptów tekstowych, tak i tutaj możemy modyfikować sobie cały ten interfejs i dowolnie się nim bawić, zmieniać sobie przyciski, w jaki sposób one się będą układały, jaka będzie ich treść."
+        },
+        {
+          "start_seconds": 730.0,
+          "end_seconds": 759.0,
+          "text": "Generalnie rzecz biorąc, modyfikując sobie cały tutaj wygląd tej aplikacji, po to, żeby w bardzo tani, zasadniczo bezkosztowy sposób, modyfikować interfejs i pokazywać go naszym użytkownikom czy użytkowniczkom i pytać, czy na przykład taki ekran kickboxingu, w sensie podglądu zajęć, spełnia Wasze oczekiwanie, czy jest bardziej czytelny, czy dzięki niemu macie więcej informacji, które chcecie znaleźć."
+        },
+        {
+          "start_seconds": 759.0,
+          "end_seconds": 761.0,
+          "text": "Podobnie tutaj na przykładzie tej mapy."
+        },
+        {
+          "start_seconds": 761.0,
+          "end_seconds": 768.0,
+          "text": "No mapa jest akurat zrzutem ekranu, tylko część z tych znaczków jest zaznaczona, że można je sobie przekładać."
+        },
+        {
+          "start_seconds": 768.0,
+          "end_seconds": 775.0,
+          "text": "No ale dolna część tego interfejsu oczywiście jest ruchoma i można nim zarządzać."
+        },
+        {
+          "start_seconds": 775.0,
+          "end_seconds": 781.0,
+          "text": "Spójrzmy w jaki sposób poradził sobie z wygenerowaniem prototypu na podstawie screenshotu."
+        },
+        {
+          "start_seconds": 781.0,
+          "end_seconds": 786.0,
+          "text": "To jest to co się zadziało właśnie przed chwilą, ten screenshot, który wgrałem mu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 786.0,
+      "end_seconds": 869.0,
+      "start_time": "00:13:06",
+      "end_time": "00:14:29",
+      "text": "I jak widzicie powtarzalność jest dość wysoka, czyli jeżeli porównamy sobie screenshot, który wygenerowałem przed lekcją, ze screenshotem, który wygenerowałem w trakcie lekcji, to widzicie, że tutaj one są praktycznie identyczne. I też ponownie można sobie tutaj tymi elementami zarządzać, przekładać je, zmienić rozmiar zdjęcia, jak duże chcemy, żeby były te zdjęcia, żeby podglądy tych zajęć były, przesuwać sobie, zmieniać kolory tego interfejsu i robić generalnie bardzo dużo różnych rzeczy z nim, dostosowywać go do naszych hipotez czy do potrzeb naszych użytkowników. To w jaki sposób ja pracuję z tego typu zrzutami ekranu wygląda w taki sposób, że my często robimy zrzuty ekranu istniejących elementów naszej strony, czyli GOG-a i na bieżąco, w trakcie spotkania razem z designerami i programistami, po prostu się nim bawimy i modyfikujemy go. Ta funkcja jest szczególnie przydatna, kiedy prowadzicie warsztaty z klientami albo interesariuszami biznesowymi i chcecie oddać im kontrolę nad designem. W naturalny sposób interesariusze biznesowi czy klienci, nie zawsze będą umieli obsługiwać narzędzia do designu. Dzięki Miro są w stanie tak naprawdę myszką pozmieniać interfejs albo istniejącej, albo prototypowanej aplikacji, zupełnie tak łatwo, jakby układali slajdy w PowerPoint.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 786.0,
+          "end_seconds": 799.0,
+          "text": "I jak widzicie powtarzalność jest dość wysoka, czyli jeżeli porównamy sobie screenshot, który wygenerowałem przed lekcją, ze screenshotem, który wygenerowałem w trakcie lekcji, to widzicie, że tutaj one są praktycznie identyczne."
+        },
+        {
+          "start_seconds": 799.0,
+          "end_seconds": 824.0,
+          "text": "I też ponownie można sobie tutaj tymi elementami zarządzać, przekładać je, zmienić rozmiar zdjęcia, jak duże chcemy, żeby były te zdjęcia, żeby podglądy tych zajęć były, przesuwać sobie, zmieniać kolory tego interfejsu i robić generalnie bardzo dużo różnych rzeczy z nim, dostosowywać go do naszych hipotez czy do potrzeb naszych użytkowników."
+        },
+        {
+          "start_seconds": 824.0,
+          "end_seconds": 843.0,
+          "text": "To w jaki sposób ja pracuję z tego typu zrzutami ekranu wygląda w taki sposób, że my często robimy zrzuty ekranu istniejących elementów naszej strony, czyli GOG-a i na bieżąco, w trakcie spotkania razem z designerami i programistami, po prostu się nim bawimy i modyfikujemy go."
+        },
+        {
+          "start_seconds": 843.0,
+          "end_seconds": 852.0,
+          "text": "Ta funkcja jest szczególnie przydatna, kiedy prowadzicie warsztaty z klientami albo interesariuszami biznesowymi i chcecie oddać im kontrolę nad designem."
+        },
+        {
+          "start_seconds": 852.0,
+          "end_seconds": 858.0,
+          "text": "W naturalny sposób interesariusze biznesowi czy klienci, nie zawsze będą umieli obsługiwać narzędzia do designu."
+        },
+        {
+          "start_seconds": 858.0,
+          "end_seconds": 869.0,
+          "text": "Dzięki Miro są w stanie tak naprawdę myszką pozmieniać interfejs albo istniejącej, albo prototypowanej aplikacji, zupełnie tak łatwo, jakby układali slajdy w PowerPoint."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 869.0,
+      "end_seconds": 954.0,
+      "start_time": "00:14:29",
+      "end_time": "00:15:54",
+      "text": "Z perspektywy współpracy z klientem czy z interesariuszami, jest to dość rewolucyjne, a na pewno bardzo ułatwia moją pracę. Przez ostatnie 30 minut przeszliśmy przez kompletny cykl. Od surowych danych z badań użytkowników do gotowych prototypów aplikacji. Co konkretnie udało nam się osiągnąć? Po pierwsze, wygenerowaliśmy konkretne hipotezy produktowe z chaotycznych transkryptów wywiadów z użytkownikami. Zamiast godzin ręcznej analizy wykorzystaliśmy AI w Miro do automatycznego wyciągania kluczowych wniosków i przekształcenia ich w hipotezy produktowe. Po drugie, przetestowaliśmy funkcję OCR, która w kilka sekund przekształciła zdjęcie tablicy z fizycznymi karteczkami w edytowalne cyfrowe notatki. To coś, co normalnie zajęłoby kilka godzin ręcznej roboty. I po trzecie, na podstawie zebranego feedbacku stworzyliśmy od zera prototyp aplikacji Fitness, pokazując kompletne userflow od ekranu głównego po proces rezerwacji. A dodatkowo wzięliśmy istniejącą aplikację i dostosowaliśmy ją do potrzeb naszych użytkowników. Jak widzieliście, wszystko to zajęło naprawdę kilkanaście minut. To pokazuje, jak potężnym narzędziem jest Miro w połączeniu z AI do prototypowania i przetwarzania danych z badań nad użytkownikami. Miro wypełnia idealną niszę pomiędzy tradycyjnym designem a nowoczesnymi AI builderami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 869.0,
+          "end_seconds": 877.0,
+          "text": "Z perspektywy współpracy z klientem czy z interesariuszami, jest to dość rewolucyjne, a na pewno bardzo ułatwia moją pracę."
+        },
+        {
+          "start_seconds": 877.0,
+          "end_seconds": 880.0,
+          "text": "Przez ostatnie 30 minut przeszliśmy przez kompletny cykl."
+        },
+        {
+          "start_seconds": 880.0,
+          "end_seconds": 886.0,
+          "text": "Od surowych danych z badań użytkowników do gotowych prototypów aplikacji."
+        },
+        {
+          "start_seconds": 886.0,
+          "end_seconds": 888.0,
+          "text": "Co konkretnie udało nam się osiągnąć?"
+        },
+        {
+          "start_seconds": 888.0,
+          "end_seconds": 895.0,
+          "text": "Po pierwsze, wygenerowaliśmy konkretne hipotezy produktowe z chaotycznych transkryptów wywiadów z użytkownikami."
+        },
+        {
+          "start_seconds": 895.0,
+          "end_seconds": 905.0,
+          "text": "Zamiast godzin ręcznej analizy wykorzystaliśmy AI w Miro do automatycznego wyciągania kluczowych wniosków i przekształcenia ich w hipotezy produktowe."
+        },
+        {
+          "start_seconds": 905.0,
+          "end_seconds": 914.0,
+          "text": "Po drugie, przetestowaliśmy funkcję OCR, która w kilka sekund przekształciła zdjęcie tablicy z fizycznymi karteczkami w edytowalne cyfrowe notatki."
+        },
+        {
+          "start_seconds": 914.0,
+          "end_seconds": 919.0,
+          "text": "To coś, co normalnie zajęłoby kilka godzin ręcznej roboty."
+        },
+        {
+          "start_seconds": 919.0,
+          "end_seconds": 930.0,
+          "text": "I po trzecie, na podstawie zebranego feedbacku stworzyliśmy od zera prototyp aplikacji Fitness, pokazując kompletne userflow od ekranu głównego po proces rezerwacji."
+        },
+        {
+          "start_seconds": 930.0,
+          "end_seconds": 935.0,
+          "text": "A dodatkowo wzięliśmy istniejącą aplikację i dostosowaliśmy ją do potrzeb naszych użytkowników."
+        },
+        {
+          "start_seconds": 935.0,
+          "end_seconds": 940.0,
+          "text": "Jak widzieliście, wszystko to zajęło naprawdę kilkanaście minut."
+        },
+        {
+          "start_seconds": 940.0,
+          "end_seconds": 948.0,
+          "text": "To pokazuje, jak potężnym narzędziem jest Miro w połączeniu z AI do prototypowania i przetwarzania danych z badań nad użytkownikami."
+        },
+        {
+          "start_seconds": 948.0,
+          "end_seconds": 954.0,
+          "text": "Miro wypełnia idealną niszę pomiędzy tradycyjnym designem a nowoczesnymi AI builderami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 954.0,
+      "end_seconds": 1040.0,
+      "start_time": "00:15:54",
+      "end_time": "00:17:20",
+      "text": "Dla osób, które chcą powarsztatować z designem i przejść przez proces myślowy, ale niekoniecznie od razu tworzyć działające prototypy, to doskonały wybór. Jesteśmy w stanie w jednym miejscu wygenerować prototypy w formie obrazków, pobawić się nimi na spotkaniu zespołu, a później te zrzuty ekranu czy user flow można po prostu skopiować do narzędzi takich jak Lovable, V0 czy Bolt i one z tych designów są w stanie stworzyć działającą aplikację. Jeśli chcecie oszczędzić czas i przewarsztatować różne podejścia do UX czy funkcjonalności waszych produktów, Miro to świetny krok pomiędzy zebraniem feedbacku od użytkowników, a budowaniem działających aplikacji. AI fundamentalnie zmienia sposób, w jaki budujemy produkty cyfrowe. Największą korzyścią nie jest to, że maszyny robią za nas całą pracę, ale to, że zostaje nam więcej czasu na myślenie, co tak naprawdę zbudować, jak najlepiej rozwiązać problemy użytkowników. Mniej czasu marnujemy na tworzenie zaawansowanej dokumentacji czy specyfikacji, bo jeden obraz rzeczywiście wart jest tysiąca słów. Dzięki temu możemy szybciej zacząć testować z użytkownikami prototypy wysokiej jakości i efektywnie skrócić cały proces produkcji oprogramowania nawet o 50% lub więcej. Jak widzicie, to przyszłość budowania produktów. Szybka iteracja od pomysłu przez prototyp do działającej aplikacji, z użytkownikiem w centrum całego procesu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 954.0,
+          "end_seconds": 964.0,
+          "text": "Dla osób, które chcą powarsztatować z designem i przejść przez proces myślowy, ale niekoniecznie od razu tworzyć działające prototypy, to doskonały wybór."
+        },
+        {
+          "start_seconds": 964.0,
+          "end_seconds": 982.0,
+          "text": "Jesteśmy w stanie w jednym miejscu wygenerować prototypy w formie obrazków, pobawić się nimi na spotkaniu zespołu, a później te zrzuty ekranu czy user flow można po prostu skopiować do narzędzi takich jak Lovable, V0 czy Bolt i one z tych designów są w stanie stworzyć działającą aplikację."
+        },
+        {
+          "start_seconds": 982.0,
+          "end_seconds": 994.0,
+          "text": "Jeśli chcecie oszczędzić czas i przewarsztatować różne podejścia do UX czy funkcjonalności waszych produktów, Miro to świetny krok pomiędzy zebraniem feedbacku od użytkowników, a budowaniem działających aplikacji."
+        },
+        {
+          "start_seconds": 994.0,
+          "end_seconds": 998.0,
+          "text": "AI fundamentalnie zmienia sposób, w jaki budujemy produkty cyfrowe."
+        },
+        {
+          "start_seconds": 998.0,
+          "end_seconds": 1009.0,
+          "text": "Największą korzyścią nie jest to, że maszyny robią za nas całą pracę, ale to, że zostaje nam więcej czasu na myślenie, co tak naprawdę zbudować, jak najlepiej rozwiązać problemy użytkowników."
+        },
+        {
+          "start_seconds": 1009.0,
+          "end_seconds": 1018.0,
+          "text": "Mniej czasu marnujemy na tworzenie zaawansowanej dokumentacji czy specyfikacji, bo jeden obraz rzeczywiście wart jest tysiąca słów."
+        },
+        {
+          "start_seconds": 1018.0,
+          "end_seconds": 1029.0,
+          "text": "Dzięki temu możemy szybciej zacząć testować z użytkownikami prototypy wysokiej jakości i efektywnie skrócić cały proces produkcji oprogramowania nawet o 50% lub więcej."
+        },
+        {
+          "start_seconds": 1029.0,
+          "end_seconds": 1032.0,
+          "text": "Jak widzicie, to przyszłość budowania produktów."
+        },
+        {
+          "start_seconds": 1032.0,
+          "end_seconds": 1040.0,
+          "text": "Szybka iteracja od pomysłu przez prototyp do działającej aplikacji, z użytkownikiem w centrum całego procesu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1040.0,
+      "end_seconds": 1068.0,
+      "start_time": "00:17:20",
+      "end_time": "00:17:48",
+      "text": "Jestem przekonany, że już niebawem sami będziecie korzystali z aplikacji stworzonych w taki sposób. Mam nadzieję, że jesteście równie zainspirowani tym tematem jak ja. Korzystam z tych narzędzi na co dzień i liczę na to, że chociaż część z Was też ich spróbuje. Ja nazywam się Wojtek Strzałkowski i w razie pytań jestem do Waszej dyspozycji. Zapraszam do kontaktu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1040.0,
+          "end_seconds": 1047.0,
+          "text": "Jestem przekonany, że już niebawem sami będziecie korzystali z aplikacji stworzonych w taki sposób."
+        },
+        {
+          "start_seconds": 1047.0,
+          "end_seconds": 1052.0,
+          "text": "Mam nadzieję, że jesteście równie zainspirowani tym tematem jak ja."
+        },
+        {
+          "start_seconds": 1052.0,
+          "end_seconds": 1057.0,
+          "text": "Korzystam z tych narzędzi na co dzień i liczę na to, że chociaż część z Was też ich spróbuje."
+        },
+        {
+          "start_seconds": 1057.0,
+          "end_seconds": 1063.0,
+          "text": "Ja nazywam się Wojtek Strzałkowski i w razie pytań jestem do Waszej dyspozycji."
+        },
+        {
+          "start_seconds": 1063.0,
+          "end_seconds": 1068.0,
+          "text": "Zapraszam do kontaktu."
+        }
+      ]
+    }
+  ]
+}

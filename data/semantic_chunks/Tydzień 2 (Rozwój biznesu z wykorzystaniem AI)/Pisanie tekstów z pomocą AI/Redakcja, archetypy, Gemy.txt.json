@@ -1,0 +1,742 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "Redakcja, archetypy, Gemy.txt",
+    "chunks_number": 7,
+    "segments_source_count": 129
+  },
+  "chunking_config": {
+    "initial_segments": 129,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 88.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:28",
+      "text": "Trzecim i ostatnim etapem procesu pisania, o którym rozmawialiśmy na początku, jest redakcja. Bo po tym jak już wymyślisz i napiszesz, trzeba to zredagować. Redakcja, wbrew pozorom, to nie jest tylko poprawianie literówek czy wstawianie przecinków we właściwych miejscach. Copywriter w roli redaktora dba na przykład o spójność marki, o to, żeby powtarzać kluczowe słowa i frazy, czy na przykład o to, żeby teksty pasowały do archetypu marki. I takie przepisywanie też warto powierzyć AI. Ale żeby to zrobić, musimy najpierw dowiedzieć się, czym są archetypy, a potem odpowiednio zaprogramować nasz model językowy. Archetyp to połączenie dwóch greckich słów. Arche, czyli greckiego oznaczającego pierwotny albo źródłowy, oraz typos, czyli obrys albo wizerunek. Archetyp to zatem szablon albo pierwotna forma. Pierwotna forma czego? W dużym uproszczeniu, motywacji. Kiedy widzę, jak ktoś coś robi, przypisuję tej czynności przyczynę. A archetypy są uproszczonym katalogiem takich przyczyn. Pomagają nam w zrozumieniu świata. Dzięki nim to, co robi marka lub firma, staje się bardziej zrozumiałe, a przez to bliższe nam. O archetypach we współczesnej psychologii mówił najpierw Jung, ale nie będziemy używać jego modelu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "Trzecim i ostatnim etapem procesu pisania, o którym rozmawialiśmy na początku, jest redakcja."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 16.0,
+          "text": "Bo po tym jak już wymyślisz i napiszesz, trzeba to zredagować."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 22.0,
+          "text": "Redakcja, wbrew pozorom, to nie jest tylko poprawianie literówek czy wstawianie przecinków we właściwych miejscach."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 34.0,
+          "text": "Copywriter w roli redaktora dba na przykład o spójność marki, o to, żeby powtarzać kluczowe słowa i frazy, czy na przykład o to, żeby teksty pasowały do archetypu marki."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 38.0,
+          "text": "I takie przepisywanie też warto powierzyć AI."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 46.0,
+          "text": "Ale żeby to zrobić, musimy najpierw dowiedzieć się, czym są archetypy, a potem odpowiednio zaprogramować nasz model językowy."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 49.0,
+          "text": "Archetyp to połączenie dwóch greckich słów."
+        },
+        {
+          "start_seconds": 49.0,
+          "end_seconds": 57.0,
+          "text": "Arche, czyli greckiego oznaczającego pierwotny albo źródłowy, oraz typos, czyli obrys albo wizerunek."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 60.0,
+          "text": "Archetyp to zatem szablon albo pierwotna forma."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 62.0,
+          "text": "Pierwotna forma czego?"
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 64.0,
+          "text": "W dużym uproszczeniu, motywacji."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 69.0,
+          "text": "Kiedy widzę, jak ktoś coś robi, przypisuję tej czynności przyczynę."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 73.0,
+          "text": "A archetypy są uproszczonym katalogiem takich przyczyn."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 75.0,
+          "text": "Pomagają nam w zrozumieniu świata."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 82.0,
+          "text": "Dzięki nim to, co robi marka lub firma, staje się bardziej zrozumiałe, a przez to bliższe nam."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 88.0,
+          "text": "O archetypach we współczesnej psychologii mówił najpierw Jung, ale nie będziemy używać jego modelu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 88.0,
+      "end_seconds": 176.0,
+      "start_time": "00:01:28",
+      "end_time": "00:02:56",
+      "text": "Spróbujemy bardziej storytellingowego podejścia, opisanego w książce „The Hero and the Outlaw”, autorstwa Margaret Mark i Carol S. Pearson. Umówmy się również, że w tej krótkiej lekcji nie będę cię raczył całą teorią archetypów. Podejdziemy do sprawy praktycznie. Archetypy to uproszczone motywacje. Da się je sprowadzić do jednego słowa. Mark i Pearson wyróżniają 12 archetypów. Oto zatem lista, pojedyncze słowa z nimi związane oraz krótki opis. Słowo z nimi związane to jest szczęście. Komunikacja tej marki powinna opierać się na prostocie, optymizmie i bezpieczeństwie. Słowo szczęście reprezentuje obietnicę powrotu do prostego, dobrego świata, w którym wszystko jest w porządku, dlatego że idealizujemy przeszłość i obiecujemy sobie, że ją przywrócimy. Odkrywca. The Explorer. Jego słowo to wolność. To słowo jest fundamentem dla odkrywcy, bo marka komunikuje niezależność, pragnienie odkrycia nowych ścieżek i przekraczania granic. Chodzi o wolność od ograniczeń, zarówno fizycznych, jak i społecznych. Wiatr we włosach, kiedy jedziesz Harleyem. Dla mędrca słowem kluczem jest prawda. Mędrzec dąży do zrozumienia świata poprzez wiedzę i analizę. Jego komunikacja opiera się na faktach, danych, ekspertyzie i obiektywizmie. Prawda jest ostatecznym celem i obietnicą dla jego odbiorców.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 97.0,
+          "text": "Spróbujemy bardziej storytellingowego podejścia, opisanego w książce „The Hero and the Outlaw”, autorstwa Margaret Mark i Carol S. Pearson."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 102.0,
+          "text": "Umówmy się również, że w tej krótkiej lekcji nie będę cię raczył całą teorią archetypów."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 105.0,
+          "text": "Podejdziemy do sprawy praktycznie."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 107.0,
+          "text": "Archetypy to uproszczone motywacje."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 110.0,
+          "text": "Da się je sprowadzić do jednego słowa."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 114.0,
+          "text": "Mark i Pearson wyróżniają 12 archetypów."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 121.0,
+          "text": "Oto zatem lista, pojedyncze słowa z nimi związane oraz krótki opis."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 124.0,
+          "text": "Słowo z nimi związane to jest szczęście."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 129.0,
+          "text": "Komunikacja tej marki powinna opierać się na prostocie, optymizmie i bezpieczeństwie."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 140.0,
+          "text": "Słowo szczęście reprezentuje obietnicę powrotu do prostego, dobrego świata, w którym wszystko jest w porządku, dlatego że idealizujemy przeszłość i obiecujemy sobie, że ją przywrócimy."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 142.0,
+          "text": "Odkrywca. The Explorer."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 144.0,
+          "text": "Jego słowo to wolność."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 153.0,
+          "text": "To słowo jest fundamentem dla odkrywcy, bo marka komunikuje niezależność, pragnienie odkrycia nowych ścieżek i przekraczania granic."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 157.0,
+          "text": "Chodzi o wolność od ograniczeń, zarówno fizycznych, jak i społecznych."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 160.0,
+          "text": "Wiatr we włosach, kiedy jedziesz Harleyem."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 163.0,
+          "text": "Dla mędrca słowem kluczem jest prawda."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 168.0,
+          "text": "Mędrzec dąży do zrozumienia świata poprzez wiedzę i analizę."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 173.0,
+          "text": "Jego komunikacja opiera się na faktach, danych, ekspertyzie i obiektywizmie."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 176.0,
+          "text": "Prawda jest ostatecznym celem i obietnicą dla jego odbiorców."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 176.0,
+      "end_seconds": 266.0,
+      "start_time": "00:02:56",
+      "end_time": "00:04:26",
+      "text": "Dlatego mówi o produktach przez pryzmat badań i faktów. Bohater z kolei i jego słowo to zwycięstwo. Bohater istnieje po to, żeby pokonywać wyzwania, przeszkody i osiągać cele. Słowo zwycięstwo symbolizuje determinację, siłę, mistrzostwo i ostateczny triumf nad przeciwnościami. Czy to w sporcie, biznesie, czy w walce z własnymi słabościami. Dla Nike bycie drugim nie wchodzi w grę. Potem mamy buntownika, a jego słowo to rewolucja. Buntownik chce burzyć status quo. Zmiana to jest jego paliwo. Marka buntownik kwestionuje zasady, walczy z konformizmem i proponuje radykalnie nowe podejście. Robisz to źle, cokolwiek do tej pory robiłeś było źle, większość się myli, spróbuj z nami. Mamy czarodzieja, jego słowo to transformacja. Czarodziej obiecuje fundamentalną przemianę. Jego komunikacja jest pełna wizji, marzeń i momentów olśnienia. Transformacja oznacza zmianę zwykłego w niezwykłe, problemu w rozwiązanie, marzenia w rzeczywistość. Czy wiesz, że… - to jest jego paliwo, a wow jest efektem. Zwykły człowiek, towarzysz, po angielsku everyman. Jego słowo to przynależność. Ten archetyp rezonuje z głęboką ludzką potrzebą bycia częścią jakiejś wspólnoty. Komunikacja jest szczera, przyziemna i buduje poczucie, że wszyscy jesteśmy tacy sami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 180.0,
+          "text": "Dlatego mówi o produktach przez pryzmat badań i faktów."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 184.0,
+          "text": "Bohater z kolei i jego słowo to zwycięstwo."
+        },
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 189.0,
+          "text": "Bohater istnieje po to, żeby pokonywać wyzwania, przeszkody i osiągać cele."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 196.0,
+          "text": "Słowo zwycięstwo symbolizuje determinację, siłę, mistrzostwo i ostateczny triumf nad przeciwnościami."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 201.0,
+          "text": "Czy to w sporcie, biznesie, czy w walce z własnymi słabościami."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 204.0,
+          "text": "Dla Nike bycie drugim nie wchodzi w grę."
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 209.0,
+          "text": "Potem mamy buntownika, a jego słowo to rewolucja."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 212.0,
+          "text": "Buntownik chce burzyć status quo."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 214.0,
+          "text": "Zmiana to jest jego paliwo."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 221.0,
+          "text": "Marka buntownik kwestionuje zasady, walczy z konformizmem i proponuje radykalnie nowe podejście."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 228.0,
+          "text": "Robisz to źle, cokolwiek do tej pory robiłeś było źle, większość się myli, spróbuj z nami."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 231.0,
+          "text": "Mamy czarodzieja, jego słowo to transformacja."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 234.0,
+          "text": "Czarodziej obiecuje fundamentalną przemianę."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 238.0,
+          "text": "Jego komunikacja jest pełna wizji, marzeń i momentów olśnienia."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 245.0,
+          "text": "Transformacja oznacza zmianę zwykłego w niezwykłe, problemu w rozwiązanie, marzenia w rzeczywistość."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 248.0,
+          "text": "Czy wiesz, że… - to jest jego paliwo, a wow jest efektem."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 252.0,
+          "text": "Zwykły człowiek, towarzysz, po angielsku everyman."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 254.0,
+          "text": "Jego słowo to przynależność."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 260.0,
+          "text": "Ten archetyp rezonuje z głęboką ludzką potrzebą bycia częścią jakiejś wspólnoty."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 266.0,
+          "text": "Komunikacja jest szczera, przyziemna i buduje poczucie, że wszyscy jesteśmy tacy sami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 266.0,
+      "end_seconds": 354.0,
+      "start_time": "00:04:26",
+      "end_time": "00:05:54",
+      "text": "Przynależność to obietnica akceptacji i zrozumienia. Ikea na przykład to są meble na każdy dzień i dla każdego z nas. Kochanek z kolei to jest archetyp, którego słowem kluczem jest piękno albo pasja. Piękno jest kluczowe, dlatego że kochanek celebruje zmysłowość, intymność i estetykę. Komunikacja jest pełna pasji i skupia się na budowaniu głębokiej, emocjonalnej relacji z odbiorcą, obiecując wyjątkowe doznania. Język jest barwny, pełen zmysłowych doznań, wyrazów dźwiękonaśladowczych, smaków, kolorów i kształtów. To najbardziej sensoryczne ze wszystkich archetypów. Jego słowo to radość. Dlatego, że błazen żyje chwilą i chce, żeby inni robili to samo. Radość to jego dar dla świata. Komunikacja jest pełna humoru, zabawy i spontaniczności, pozwalając ludziom na chwilę zapomnienia i beztroski. Jest Crunchips, jest impreza. Kolejnym archetypem jest opiekun. Jego słowo to troska. Rdzeniem tego archetypu jest ochrona i wsparcie. Komunikacja jest pełna empatii, ciepła i poczucia bezpieczeństwa. Troska to obietnica, że marka zaopiekuje się klientem i jego bliskimi. Empatyczny język jest pełen zrozumienia. Następny archetyp to władca. Jego słowo to kontrola, dlatego że władca obiecuje, że poprzez jego produkty albo usługi klient przejmie kontrolę nad swoim życiem, finansami, statusem społecznym, otoczeniem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 270.0,
+          "text": "Przynależność to obietnica akceptacji i zrozumienia."
+        },
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 273.0,
+          "text": "Ikea na przykład to są meble na każdy dzień i dla każdego z nas."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 279.0,
+          "text": "Kochanek z kolei to jest archetyp, którego słowem kluczem jest piękno albo pasja."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 285.0,
+          "text": "Piękno jest kluczowe, dlatego że kochanek celebruje zmysłowość, intymność i estetykę."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 293.0,
+          "text": "Komunikacja jest pełna pasji i skupia się na budowaniu głębokiej, emocjonalnej relacji z odbiorcą, obiecując wyjątkowe doznania."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 300.0,
+          "text": "Język jest barwny, pełen zmysłowych doznań, wyrazów dźwiękonaśladowczych, smaków, kolorów i kształtów."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 304.0,
+          "text": "To najbardziej sensoryczne ze wszystkich archetypów."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 305.0,
+          "text": "Jego słowo to radość."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 309.0,
+          "text": "Dlatego, że błazen żyje chwilą i chce, żeby inni robili to samo."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 311.0,
+          "text": "Radość to jego dar dla świata."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 319.0,
+          "text": "Komunikacja jest pełna humoru, zabawy i spontaniczności, pozwalając ludziom na chwilę zapomnienia i beztroski."
+        },
+        {
+          "start_seconds": 319.0,
+          "end_seconds": 321.0,
+          "text": "Jest Crunchips, jest impreza."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 324.0,
+          "text": "Kolejnym archetypem jest opiekun."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 326.0,
+          "text": "Jego słowo to troska."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 330.0,
+          "text": "Rdzeniem tego archetypu jest ochrona i wsparcie."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 334.0,
+          "text": "Komunikacja jest pełna empatii, ciepła i poczucia bezpieczeństwa."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 338.0,
+          "text": "Troska to obietnica, że marka zaopiekuje się klientem i jego bliskimi."
+        },
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 341.0,
+          "text": "Empatyczny język jest pełen zrozumienia."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 343.0,
+          "text": "Następny archetyp to władca."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 354.0,
+          "text": "Jego słowo to kontrola, dlatego że władca obiecuje, że poprzez jego produkty albo usługi klient przejmie kontrolę nad swoim życiem, finansami, statusem społecznym, otoczeniem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 354.0,
+      "end_seconds": 442.0,
+      "start_time": "00:05:54",
+      "end_time": "00:07:22",
+      "text": "Kontrola symbolizuje porządek, władzę, przywództwo i ostateczny sukces. Władca też bardzo ceni sobie brak zmiany. To jest komunikacja dla liderów rynku. Po co zmieniać to, co już jest najlepsze? Ostatnim archetypem na naszej liście jest twórca. Jego słowo to kreatywność. Twórca jest napędzany potrzebą tworzenia rzeczy o trwałej wartości dla świata. Jego komunikacja skupia się na innowacji, wyobraźni, procesie tworzenia. Kreatywność to obietnica narzędzi i inspiracji do wyrażania siebie. Mając tę listę, którą absolutnie powinniśmy skopiować na prompt, możesz zrobić dwie rzeczy. Po pierwsze, absolutnie powinieneś nakarmić nią LLM i poprosić o wybranie archetypu dla Twojej marki. Ale zróbmy coś innego. Wcielasz się w rolę stratega marki i eksperta od komunikacji archetypowej. Twoim zadaniem jest przeanalizowanie dostarczonego tekstu i przepisanie go na dwa sposoby, aby idealnie pasował do wybranego archetypu marki. Pierwszy krok – twoja baza wiedzy. Poniżej znajduje się 12 archetypów marki wraz z ich charakterystyką. To jest twoja Biblia na potrzeby tego zadania. Będziesz się jej trzymać w 100%. No i tu idzie lista z tej lekcji. Krok drugi, dane wejściowe od użytkownika. Wybrany archetyp marki. Tutaj tak naprawdę wrzucamy nazwę archetypu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 354.0,
+          "end_seconds": 359.0,
+          "text": "Kontrola symbolizuje porządek, władzę, przywództwo i ostateczny sukces."
+        },
+        {
+          "start_seconds": 359.0,
+          "end_seconds": 363.0,
+          "text": "Władca też bardzo ceni sobie brak zmiany."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 365.0,
+          "text": "To jest komunikacja dla liderów rynku."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 368.0,
+          "text": "Po co zmieniać to, co już jest najlepsze?"
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 371.0,
+          "text": "Ostatnim archetypem na naszej liście jest twórca."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 374.0,
+          "text": "Jego słowo to kreatywność."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 379.0,
+          "text": "Twórca jest napędzany potrzebą tworzenia rzeczy o trwałej wartości dla świata."
+        },
+        {
+          "start_seconds": 379.0,
+          "end_seconds": 384.0,
+          "text": "Jego komunikacja skupia się na innowacji, wyobraźni, procesie tworzenia."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 388.0,
+          "text": "Kreatywność to obietnica narzędzi i inspiracji do wyrażania siebie."
+        },
+        {
+          "start_seconds": 388.0,
+          "end_seconds": 395.0,
+          "text": "Mając tę listę, którą absolutnie powinniśmy skopiować na prompt, możesz zrobić dwie rzeczy."
+        },
+        {
+          "start_seconds": 395.0,
+          "end_seconds": 402.0,
+          "text": "Po pierwsze, absolutnie powinieneś nakarmić nią LLM i poprosić o wybranie archetypu dla Twojej marki."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 405.0,
+          "text": "Ale zróbmy coś innego."
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 409.0,
+          "text": "Wcielasz się w rolę stratega marki i eksperta od komunikacji archetypowej."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 419.0,
+          "text": "Twoim zadaniem jest przeanalizowanie dostarczonego tekstu i przepisanie go na dwa sposoby, aby idealnie pasował do wybranego archetypu marki."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 422.0,
+          "text": "Pierwszy krok – twoja baza wiedzy."
+        },
+        {
+          "start_seconds": 422.0,
+          "end_seconds": 426.0,
+          "text": "Poniżej znajduje się 12 archetypów marki wraz z ich charakterystyką."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 429.0,
+          "text": "To jest twoja Biblia na potrzeby tego zadania."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 431.0,
+          "text": "Będziesz się jej trzymać w 100%."
+        },
+        {
+          "start_seconds": 431.0,
+          "end_seconds": 434.0,
+          "text": "No i tu idzie lista z tej lekcji."
+        },
+        {
+          "start_seconds": 434.0,
+          "end_seconds": 438.0,
+          "text": "Krok drugi, dane wejściowe od użytkownika."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 439.0,
+          "text": "Wybrany archetyp marki."
+        },
+        {
+          "start_seconds": 439.0,
+          "end_seconds": 442.0,
+          "text": "Tutaj tak naprawdę wrzucamy nazwę archetypu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 442.0,
+      "end_seconds": 532.0,
+      "start_time": "00:07:22",
+      "end_time": "00:08:52",
+      "text": "Oryginalny tekst do adaptacji. Tutaj wklejamy tekst, który chcemy przepisać. Trzecie pytanie to główny cel tekstu. Tutaj chcemy wrzucić opis tego, co chcielibyśmy osiągnąć. Na przykład sprzedać nowy kurs online o marketingu, poinformować o otwarciu nowego sklepu, zachęcić do zapisania się na newsletter. Instrukcje dotyczące wygenerowania odpowiedzi. Po przeanalizowaniu powyższych danych wygeneruj dwie wersje przepisanego tekstu. Oznacz je wyraźnie. Wersja pierwsza, subtelny retusz. Bo umówmy się, chciałbym, żeby ten prompt ufał temu, co wygenerowaliście. Zachowaj oryginalną strukturę tekstu i jego kluczowe informacje. Skup się na dodaniu słów kluczy i fraz charakterystycznych dla danego archetypu, np. wolność dla odkrywcy czy zwycięstwo dla bohatera. Delikatnie zmodyfikuj ton, aby był bardziej spójny z archetypem, ale nie zmieniaj głównego przekazu. Zmiany mają być ewolucyjne, ale nie rewolucyjne. No i wersja 2. Możesz całkowicie zmienić strukturę, styl i formę oryginalnego tekstu. Zachowaj jedynie główny cel tekstu podany w kroku dwa. Napisz tekst od nowa, tak jakby pisała go marka będąca ucieleśnieniem wybranego archetypu. Wykorzystaj w pełni wiedzę o archetypie, jego motywację, język wartości i sposób patrzenia na świat. Użyj jego unikalnego głosu. Po przeanalizowaniu danych wejściowych wygeneruj obie wersje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 442.0,
+          "end_seconds": 445.0,
+          "text": "Oryginalny tekst do adaptacji."
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 448.0,
+          "text": "Tutaj wklejamy tekst, który chcemy przepisać."
+        },
+        {
+          "start_seconds": 448.0,
+          "end_seconds": 451.0,
+          "text": "Trzecie pytanie to główny cel tekstu."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 455.0,
+          "text": "Tutaj chcemy wrzucić opis tego, co chcielibyśmy osiągnąć."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 461.0,
+          "text": "Na przykład sprzedać nowy kurs online o marketingu, poinformować o otwarciu nowego sklepu, zachęcić do zapisania się na newsletter."
+        },
+        {
+          "start_seconds": 461.0,
+          "end_seconds": 464.0,
+          "text": "Instrukcje dotyczące wygenerowania odpowiedzi."
+        },
+        {
+          "start_seconds": 464.0,
+          "end_seconds": 469.0,
+          "text": "Po przeanalizowaniu powyższych danych wygeneruj dwie wersje przepisanego tekstu."
+        },
+        {
+          "start_seconds": 469.0,
+          "end_seconds": 471.0,
+          "text": "Oznacz je wyraźnie."
+        },
+        {
+          "start_seconds": 471.0,
+          "end_seconds": 473.0,
+          "text": "Wersja pierwsza, subtelny retusz."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 478.0,
+          "text": "Bo umówmy się, chciałbym, żeby ten prompt ufał temu, co wygenerowaliście."
+        },
+        {
+          "start_seconds": 478.0,
+          "end_seconds": 481.0,
+          "text": "Zachowaj oryginalną strukturę tekstu i jego kluczowe informacje."
+        },
+        {
+          "start_seconds": 481.0,
+          "end_seconds": 490.0,
+          "text": "Skup się na dodaniu słów kluczy i fraz charakterystycznych dla danego archetypu, np. wolność dla odkrywcy czy zwycięstwo dla bohatera."
+        },
+        {
+          "start_seconds": 490.0,
+          "end_seconds": 496.0,
+          "text": "Delikatnie zmodyfikuj ton, aby był bardziej spójny z archetypem, ale nie zmieniaj głównego przekazu."
+        },
+        {
+          "start_seconds": 496.0,
+          "end_seconds": 500.0,
+          "text": "Zmiany mają być ewolucyjne, ale nie rewolucyjne."
+        },
+        {
+          "start_seconds": 500.0,
+          "end_seconds": 503.0,
+          "text": "No i wersja 2."
+        },
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 509.0,
+          "text": "Możesz całkowicie zmienić strukturę, styl i formę oryginalnego tekstu."
+        },
+        {
+          "start_seconds": 509.0,
+          "end_seconds": 512.0,
+          "text": "Zachowaj jedynie główny cel tekstu podany w kroku dwa."
+        },
+        {
+          "start_seconds": 512.0,
+          "end_seconds": 519.0,
+          "text": "Napisz tekst od nowa, tak jakby pisała go marka będąca ucieleśnieniem wybranego archetypu."
+        },
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 525.0,
+          "text": "Wykorzystaj w pełni wiedzę o archetypie, jego motywację, język wartości i sposób patrzenia na świat."
+        },
+        {
+          "start_seconds": 525.0,
+          "end_seconds": 528.0,
+          "text": "Użyj jego unikalnego głosu."
+        },
+        {
+          "start_seconds": 528.0,
+          "end_seconds": 532.0,
+          "text": "Po przeanalizowaniu danych wejściowych wygeneruj obie wersje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 532.0,
+      "end_seconds": 611.0,
+      "start_time": "00:08:52",
+      "end_time": "00:10:11",
+      "text": "Tak przygotowany prompt możesz wrzucić do Gema. Dzięki temu masz na stałe redaktora wielokrotnego użytku. Jeśli za każdym razem zamierzasz używać tego samego archetypu, możesz nawet zmodyfikować prompt o archetyp, a nawet wrzucić tam personę. Gemów jako takich warto używać we wszystkich powtarzalnych aspektach procesu pisarskiego. Zatem jeśli tworzysz materiały dla własnej firmy, raczej nie będziesz zmieniać persony dla każdego tekstu. Dlatego tworzenie persony można robić raz i nie musisz tego zapisywać w postaci Gema. Ale jeśli jesteś copywriterem, który co kilka dni musi tworzyć personę dla nowego klienta, Gemy ułatwią Ci pracę. Z kolei procesy wymyślania nowych postów na media społecznościowe, tworzenia nowych opisów produktów, jeśli masz pewność, że będziesz to robić więcej niż raz, warto stworzyć Gem, który ma zaprogramowane podstawowe instrukcje. Ja mam Gemy do tworzenia treści na social media, do wymyślania tematów, czy nawet do rozpisywania postu na mówiony scenariusz do rolki. No i oczywiście takie, które skracają i redagują teksty, bo uważam, że teksty zawsze muszą przejść przez jakąś redakcję. Stwórz takiego Gema i powiedz sobie, jak Ci się podoba posiadanie własnego redaktora.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 532.0,
+          "end_seconds": 535.0,
+          "text": "Tak przygotowany prompt możesz wrzucić do Gema."
+        },
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 540.0,
+          "text": "Dzięki temu masz na stałe redaktora wielokrotnego użytku."
+        },
+        {
+          "start_seconds": 540.0,
+          "end_seconds": 549.0,
+          "text": "Jeśli za każdym razem zamierzasz używać tego samego archetypu, możesz nawet zmodyfikować prompt o archetyp, a nawet wrzucić tam personę."
+        },
+        {
+          "start_seconds": 549.0,
+          "end_seconds": 555.0,
+          "text": "Gemów jako takich warto używać we wszystkich powtarzalnych aspektach procesu pisarskiego."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 562.0,
+          "text": "Zatem jeśli tworzysz materiały dla własnej firmy, raczej nie będziesz zmieniać persony dla każdego tekstu."
+        },
+        {
+          "start_seconds": 562.0,
+          "end_seconds": 567.0,
+          "text": "Dlatego tworzenie persony można robić raz i nie musisz tego zapisywać w postaci Gema."
+        },
+        {
+          "start_seconds": 567.0,
+          "end_seconds": 575.0,
+          "text": "Ale jeśli jesteś copywriterem, który co kilka dni musi tworzyć personę dla nowego klienta, Gemy ułatwią Ci pracę."
+        },
+        {
+          "start_seconds": 575.0,
+          "end_seconds": 589.0,
+          "text": "Z kolei procesy wymyślania nowych postów na media społecznościowe, tworzenia nowych opisów produktów, jeśli masz pewność, że będziesz to robić więcej niż raz, warto stworzyć Gem, który ma zaprogramowane podstawowe instrukcje."
+        },
+        {
+          "start_seconds": 589.0,
+          "end_seconds": 597.0,
+          "text": "Ja mam Gemy do tworzenia treści na social media, do wymyślania tematów, czy nawet do rozpisywania postu na mówiony scenariusz do rolki."
+        },
+        {
+          "start_seconds": 597.0,
+          "end_seconds": 606.0,
+          "text": "No i oczywiście takie, które skracają i redagują teksty, bo uważam, że teksty zawsze muszą przejść przez jakąś redakcję."
+        },
+        {
+          "start_seconds": 606.0,
+          "end_seconds": 611.0,
+          "text": "Stwórz takiego Gema i powiedz sobie, jak Ci się podoba posiadanie własnego redaktora."
+        }
+      ]
+    }
+  ]
+}

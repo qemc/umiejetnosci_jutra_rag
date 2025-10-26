@@ -1,0 +1,238 @@
+00:05 Pewnie zauważyliście, że zdefiniowanie
+dobrego prompta i klarownego kontekstu,
+00:10 może zająć trochę czasu.
+00:11 - Być może zastanawiacie się też,
+czy da się to jakoś uprościć, zautomatyzować.
+00:17 - I to właśnie będzie celem
+naszej dzisiejszej lekcji.
+00:19 - Regularnie prowadzimy
+szkolenia dla firm i instytucji.
+00:23 Kiedy pytamy,
+kto z publiczności korzysta z AI codziennie,
+00:27 około 2/3 sali podnosi rękę.
+00:30 - Ale kiedy pytamy, ile osób zbudowało
+przynajmniej jednego dedykowanego Gema w Gemini
+00:36 lub niestandardowy model GPT w Chat-GPT,
+00:39 na sali pozostaje
+maksymalnie 5% podniesionych rąk.
+00:42 - I dlaczego warto się tym zainteresować?
+00:46 Osoby, które tworzą własne Gemy,
+a znamy takie, które mają ich po 15-20,
+00:52 uzyskują od AI odpowiedzi,
+które są lepsze, szybsze
+00:57 i osadzone w ich unikalnych potrzebach.
+01:00 - Więc jeśli wiecie,
+jak bardzo dobrze tworzyć Gemy,
+01:03 czyli takich asystentów AI,
+możecie pominąć tę lekcję.
+01:07 Jeśli jednak chcecie się z tym zapoznać
+01:10 i dowiedzieć,
+jak my tworzymy takich asystentów AI,
+01:12 zostańcie z nami.
+01:13 - No dobrze.
+01:15 Dlaczego większość osób tego nie robi?
+01:18 - No bo albo o tym nie wiedzą,
+albo nie mieli czasu, żeby to dobrze ustawić.
+01:22 - Rzeczywiście, na początku wymaga to
+odrobiny czasu na konfigurację, przemyślenie.
+01:28 Istnieje pewna bariera wejścia,
+01:30 ale nie jest ona tak duża
+i zaraz wspólnie ją przekroczymy.
+01:36 No i tak jak w przypadku dobrych promptów,
+tak w przypadku Gemów podstawą jest kontekst
+01:41 i klarowne polecenie.
+01:42 - Ale jeszcze wracając,
+czym są te Gemy?
+01:46 - No to innymi słowami,
+takie dostosowane wersje Gemini,
+01:50 pomocne w wykonywaniu powtarzających się zadań,
+tacy nazwijmy to eksperci, asystenci AI,
+01:55 u których kontekst
+i instrukcje zostały dopasowane,
+01:59 dostrojone do konkretnego zadania.
+02:02 - Te zadania to na przykład podsumowania spotkań,
+pisanych maili do naszych przełożonych,
+02:09 odpowiadanie na konkretne zapytania klientów
+02:12 czy przygotowania postów na social media
+według określonego szablonu.
+02:17 - Gdzie znajdziemy Gemy
+i możliwości ich tworzenia?
+02:20 - W panelu po lewej stronie u góry.
+02:23 Znajdziemy tam sekcję Gemy
+z przyciskiem „Przeglądaj Gemy”.
+02:26 - Znajdziemy tam gotowych asystentów
+stworzonych przez Google,
+02:30 z których możemy korzystać od razu.
+02:32 Jak widzicie są to m.in. pomocnik w kodowaniu,
+02:36 kreatywny pomocnik,
+doradca zawodowy czy storybook.
+02:39 - No i ten ostatni polecamy Wam szczególnie,
+jeśli jesteście rodzicami
+02:43 i chcielibyście ożywić
+lub przerobić w ciekawą historię,
+02:47 rysunki autorstwa Waszych dzieci.
+02:49 - Mamy też oczywiście
+opcję stworzenia własnego asystenta AI.
+02:53 Jak to zrobić?
+02:54 Jaki jest ten idealny przepis na Gem?
+02:58 - Przepis jest niezwykle prosty.
+03:01 Powtarzalne zadanie plus kontekst,
+plus powtarzalny prompt, plus regularne użycie.
+03:07 Po pierwsze więc
+musimy wybrać jakieś powtarzalne zadanie.
+03:11 Następnie zdefiniować nasz kontekst,
+zbudować prompt, no i regularnie używać.
+03:17 - Stworzenie Gema zajmuje kilka,
+czasem kilkanaście minut
+03:21 i nie wymaga absolutnie żadnego kodowania.
+03:24 No i teraz pytanie, czy warto?
+- Policzmy to.
+03:27 Jeżeli dzięki stworzeniu Gema
+zaoszczędzisz powiedzmy 5 minut na jakimś zadaniu,
+03:32 na przykład unikając pisania
+za każdym razem precyzyjnego kontekstu
+03:36 i załóżmy,
+że robisz takie zadanie 3 razy w tygodniu,
+03:40 no to daje ci to średnio 15 minut tygodniowo,
+czyli około godzinę w miesiącu.
+03:45 No i to daje nam około 50 godzin w skali roku.
+03:50 - To możemy powiedzieć,
+że odzyskujemy cały tydzień roboczy,
+03:54 dzięki wykorzystaniu Gema
+do zaledwie jednego, powtarzalnego zadania.
+03:59 - Okej, ale zobaczmy jak to działa w praktyce.
+04:02 Zbudujmy Gema,
+który rozwiązuje jeden z większych problemów,
+04:06 myślę, że w większości firm,
+czyli chaos po spotkaniach.
+04:11 Nazwijmy go mistrz podsumowywania spotkań.
+04:15 - Jak miałoby to wyglądać w naszej codzienności?
+04:18 Za zgodą współpracowników
+nagrywam jakieś spotkanie
+04:22 i tworzę z niego transkrypcję,
+na przykład w Notebooku LM.
+04:25 A następnie tę transkrypcję
+wrzucam do naszego wcześniej przygotowanego Gema.
+04:31 - Zadaniem Gema ma być organizacja
+transkryptów użyteczne notatki,
+04:35 które wskażą,
+co jest do zrobienia po spotkaniu,
+04:38 kto ma to zrobić, do kiedy
+04:41 oraz podsumowanie, jakie ważne kwestie
+zostały omówione w jego trakcie,
+04:46 jakie były napięcia i energia zespołu.
+04:49 - No to co musimy wprowadzić
+do instrukcji takiego Gema,
+04:52 żeby działał w sposób, który opisaliśmy?
+04:55 Podczas instrukcji dla Gemów
+należy wziąć pod uwagę kilka kwestii,
+04:59 czyli w zasadzie to samo,
+co przy pisaniu promptów.
+05:02 Zadanie, kontekst, format, rola.
+05:05 I wiemy, że to może zająć sporo czasu.
+05:08 Dlatego pierwsza wskazówka.
+05:10 Sprawdźcie gotowy Gem przygotowany przez Google.
+05:14 Zobaczymy to teraz i sprawdzimy,
+05:16 jak wyglądają takie
+idealne instrukcje dla Gema według ich twórców.
+05:21 - Wystarczy, że wybierzemy
+jeden z predefiniowanych Gemów.
+05:24 Skopiujemy go i możemy podejrzeć,
+jak wyglądają instrukcje.
+05:29 Ok, ale jak już wiemy,
+jakich instrukcji potrzebują Gemy,
+05:32 wracamy do naszego przykładu.
+05:35 - Klikamy nowy Gem
+i wpisujemy to, co chcemy zrobić
+05:39 i tutaj druga wskazówka.
+05:41 Możecie wykorzystać Gemini do napisania
+dla Was profesjonalnej instrukcji Gema.
+05:47 Wystarczy, że wkleicie lub wpiszecie
+instrukcję dla Gema spisaną swoimi słowami
+05:53 i klikniecie w przycisk w lewym dolnym rogu,
+a Gemini przerobi Waszą instrukcję na tę modelową.
+06:00 - No i teraz musimy zrobić jeszcze dwie rzeczy.
+06:03 Po pierwsze,
+przeczytać tą nową instrukcję i sprawdzić,
+06:06 czy oddaje to, czego naprawdę potrzebujecie.
+06:09 Po drugie, dodać jakiś dodatkowy kontekst,
+06:11 który może pomóc Gemowi
+lepiej zrozumieć to zadanie.
+06:14 - Co ważne, możecie dodać do dziesięciu
+załączników do instrukcji każdego Gema.
+06:20 Mogą to być dokumenty firmowe,
+raporty branżowe, przewodniki onboardingowe,
+06:25 również w formie wideo,
+raporty z Deep Research
+06:28 czy informacje z Centrum Pomocy Waszej firmy.
+06:32 - OK. Kiedy dodaliśmy już wszystko,
+co może być użyteczne,
+06:36 po prawej stronie możemy przetestować,
+jak działa nasz Gem.
+06:40 I możemy jeszcze wprowadzać
+dalsze zmiany w jego instrukcji.
+06:43 Kiedy jesteśmy zadowoleni bądź zadowolone,
+zapisujemy Gema.
+06:47 - A jak to działa w przypadku
+naszego Gema do podsumowywania spotkań?
+06:52 Wrzucamy mu transkrypt spotkania
+i otrzymujemy perfekcyjne podsumowanie,
+06:57 z którym warto,
+aby zapoznał się cały zespół.
+07:00 A co najlepsze,
+takiego Gema można udostępnić osobom,
+07:04 z którymi współpracujecie.
+07:06 - No dobra, ale co jeśli zastanawiacie się,
+od czego zacząć?
+07:10 - Spójrzcie na swoją listę zadań
+i zróbcie sobie taki audyt swojej pracy.
+07:16 Co jest moim pareto?
+07:17 Co z mojej pracy daje 80% wartości, a co 20%?
+07:22 Co zajmuje mi 80% czasu,
+a wnosi jedynie 20% wartości
+07:28 i w końcu, jak tego szukać?
+07:30 - Możecie spojrzeć na swoje listy zadań,
+porozmawiać z menadżerem, menadżerką,
+07:35 czy kolegami i koleżankami z zespołu.
+07:37 Zidentyfikujcie te czynności,
+które są najbardziej powtarzane.
+07:41 To wasi pierwsi kandydaci na Gem.
+07:44 - A jeśli czujecie się zagubieni,
+poproście o pomoc AI.
+07:49 Jak to zrobić?
+07:50 Możemy spróbować załączyć
+naszą listę zadań spisaną w dowolnej formie,
+07:55 nawet luźnej notatki lub zdjęcia,
+przyklejonej do biurka fiszki
+07:59 i następnie wprowadzić następujący prompt.
+08:02 - Oto moja lista
+typowych zadań z ostatniego tygodnia.
+08:05 Jestem menadżerem marketingu.
+08:07 Zaproponuj 5 pomysłów na Gemy,
+08:09 które mogłyby
+najbardziej zwiększyć moją produktywność
+08:13 i zaoszczędzić mi najwięcej czasu.
+08:22 - Wybierzmy teraz
+jedno z zadań wskazanych przez Gemini
+08:26 i dla niego utwórzmy Gema.
+08:42 - A jeśli jeszcze nie wiemy, jak zacząć,
+przypomnijmy sobie dwie ważne rzeczy.
+08:47 Po pierwsze, dobra instrukcja.
+08:50 Możemy tu napisać kilka zdań
+08:52 i następnie kliknąć magiczną różdżkę
+lub dostosować prompt w osobnym oknie.
+08:57 Po drugie, dobry kontekst,
+09:00 czyli kim jesteśmy i ewentualne
+dodatkowe materiały o zadaniu lub filmie.
+09:05 - Okej, stop.
+09:07 To chyba dobry moment,
+aby zatrzymać ten materiał i wykonać to ćwiczenie.
+09:12 W końcu najwięcej uczymy się w praktyce.
+09:15 Spróbujcie zrobić choć jednego Gema.
+09:18 Zmapujcie te czynności,
+które są u Was powtarzalne.
+09:22 Możecie wybrać tę,
+która odpowiada za te 80% czasu
+09:26 lub jest po prostu dla Was bardzo ważna.
+09:29 - I ten Gem nie musi być idealny,
+ale ważne, abyście spróbowali.

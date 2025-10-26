@@ -1,0 +1,147 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Fundamenty pracy z generatywną AI",
+    "video_name": "Funkcje generowania obrazów i wideo.txt",
+    "chunks_number": 2,
+    "segments_source_count": 21
+  },
+  "chunking_config": {
+    "initial_segments": 21,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 88.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:28",
+      "text": "AI to nie tylko tekst. Coraz lepiej radzi sobie z generowaniem grafiki i wideo, co otwiera zupełnie nowe możliwości. - Zgadza się. Możemy poprosić o stworzenie fotorealistycznej ilustracji nowoczesnej fabryki. - Albo ikonografiki w stylu komiksu. Jak żyć w Warszawie. Albo jak myć ręce będąc T-Rexem. - Kluczem jest tu oczywiście dobry prompt. Jak wiecie z poprzedniej lekcji, musimy określić styl, obiekty, kolory, a nawet nastrój czy kompozycję. Oczywiście czasem pojawiają się błędy, na przykład w generowanym tekście na grafice. Ale technologia rozwija się błyskawicznie. - A co z wideo? To wciąż nowość, ale już teraz robi wrażenie. Możemy poprosić o wygenerowanie krótkiej sekwencji na podstawie opisu, np. przygotuj trailer kursu o AI, którego akcja będzie działa się na Marsie. Tutaj ponownie kluczem jest dobra instrukcja dla modelu. - Opiszę na czym mi zależy i poproszę Gemini o propozycję odpowiedniego prompta dla Veo, czyli modelu do generowania wideo, z poleceniem przygotowania 8-sekundowego materiału. - Następnie wybieram funkcjonalność wideo i wklejam przygotowany wcześniej prompt, a następnie generuję wideo. Na moment kiedy nagrywamy ta funkcja jest dostępna w wersji płatnej Gemini.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 7.0,
+          "text": "AI to nie tylko tekst."
+        },
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 13.0,
+          "text": "Coraz lepiej radzi sobie z generowaniem grafiki i wideo, co otwiera zupełnie nowe możliwości."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 14.0,
+          "text": "- Zgadza się."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 20.0,
+          "text": "Możemy poprosić o stworzenie fotorealistycznej ilustracji nowoczesnej fabryki."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 23.0,
+          "text": "- Albo ikonografiki w stylu komiksu."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 25.0,
+          "text": "Jak żyć w Warszawie."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 27.0,
+          "text": "Albo jak myć ręce będąc T-Rexem."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 30.0,
+          "text": "- Kluczem jest tu oczywiście dobry prompt."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 37.0,
+          "text": "Jak wiecie z poprzedniej lekcji, musimy określić styl, obiekty, kolory, a nawet nastrój czy kompozycję."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 43.0,
+          "text": "Oczywiście czasem pojawiają się błędy, na przykład w generowanym tekście na grafice."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 46.0,
+          "text": "Ale technologia rozwija się błyskawicznie."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 47.0,
+          "text": "- A co z wideo?"
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 50.0,
+          "text": "To wciąż nowość, ale już teraz robi wrażenie."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 60.0,
+          "text": "Możemy poprosić o wygenerowanie krótkiej sekwencji na podstawie opisu, np. przygotuj trailer kursu o AI, którego akcja będzie działa się na Marsie."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 63.0,
+          "text": "Tutaj ponownie kluczem jest dobra instrukcja dla modelu."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 76.0,
+          "text": "- Opiszę na czym mi zależy i poproszę Gemini o propozycję odpowiedniego prompta dla Veo, czyli modelu do generowania wideo, z poleceniem przygotowania 8-sekundowego materiału."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 83.0,
+          "text": "- Następnie wybieram funkcjonalność wideo i wklejam przygotowany wcześniej prompt, a następnie generuję wideo."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 88.0,
+          "text": "Na moment kiedy nagrywamy ta funkcja jest dostępna w wersji płatnej Gemini."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 88.0,
+      "end_seconds": 118.0,
+      "start_time": "00:01:28",
+      "end_time": "00:01:58",
+      "text": "Ale jeśli chcecie przetestować bezpłatnie starszy model Veo, otwórzcie EA Studio i tam spróbujcie model Veo bezpłatnie. - Generowanie wideo nie jest jeszcze idealne, ale to, co pokazaliśmy, obrazuje kierunek, w jakim zmierzamy. Więcej informacji o tym, jak wykorzystać generowanie wideo i grafik z AI w celach biznesowych, poznacie już w kolejnym tygodniu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 105.0,
+          "text": "Ale jeśli chcecie przetestować bezpłatnie starszy model Veo, otwórzcie EA Studio i tam spróbujcie model Veo bezpłatnie."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 113.0,
+          "text": "- Generowanie wideo nie jest jeszcze idealne, ale to, co pokazaliśmy, obrazuje kierunek, w jakim zmierzamy."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 118.0,
+          "text": "Więcej informacji o tym, jak wykorzystać generowanie wideo i grafik z AI w celach biznesowych, poznacie już w kolejnym tygodniu."
+        }
+      ]
+    }
+  ]
+}

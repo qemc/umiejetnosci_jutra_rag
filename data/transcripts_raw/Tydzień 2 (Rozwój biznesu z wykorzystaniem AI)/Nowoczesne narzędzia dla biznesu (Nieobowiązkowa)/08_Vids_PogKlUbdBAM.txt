@@ -1,0 +1,264 @@
+00:06 To teraz porozmawiamy o Vidsach.
+Vids to jest nowa aplikacja,
+00:11 która pojawiła się w pakiecie około rok temu
+i z definicji jest to edytor wideo.
+00:17 Edytor, do którego możecie, czy to wrzucić
+swoje własne nagrania zrobione aparatem, kamerą
+00:24 i wyedytować, pociąć,
+złożyć z tego rolkę,
+00:26 czy jakieś szkolenie, czy coś innego
+i w tym momencie po prostu wyeksportować.
+00:30 Ale też możecie jak najbardziej
+zbudować sobie nagranie bezpośrednio w Vidsach,
+00:37 nagrywając waszą kamerę,
+nagrywając wasz pulpit,
+00:40 nagrywając inne elementy,
+które tylko potrzebujecie.
+00:43 Możecie tutaj też dogenerować różnego typu wideo,
+możecie napisać skrypty i dogenerować skrypty.
+00:49 Macie naprawdę bardzo wiele możliwości,
+jak możecie dokonywać interakcji z Vidsami.
+00:55 Vidsy możecie utworzyć z poziomu Dysku Google.
+00:59 Wystarczy na Dysku wejść w nowy - utwórz Vids
+01:02 i w tym momencie
+wyświetli Wam się dokładnie ten panel.
+01:06 To jest panel,
+w którym macie możliwość dokonania wyboru,
+01:09 czy startujecie z pustym Videm,
+01:12 czy chcecie mieć Vida,
+na którym będziecie generować klipy za pomocą Veo,
+01:17 czy chcecie mieć zaplanowaną całą video historię,
+która będzie opowiadała na jakiś temat konkretny?
+01:26 Czy chcecie np. nagrać siebie lub ekran, lub oba
+01:30 i w tym momencie
+opowiedzieć o czymś konkretnym?
+01:33 Czy np. chcecie wrzucić swoje materiały,
+01:35 które macie zgromadzone
+gdzieś na Dysku Google czy na komputerze
+01:38 i odpowiednio wyedytować?
+01:40 Czy może chcecie
+wystartować z template'em z prezentacji,
+01:43 a nawet możecie nagrać
+waszego własnego awatara AI
+01:48 i w tym momencie awatar
+przygotowany na bazie tych kilku dostępnych person
+01:53 opowie zamiast was o danym temacie.
+01:56 Więc jak będą nagrywane kolejne lekcje
+do kolejnej edycji Umiejętności Jutra,
+02:02 kto wie, czy ja tu będę siedział,
+02:05 czy już będziecie Vidsieć
+szkolenia ponagrywane w ten sposób.
+02:08 Kto wie.
+02:09 Natomiast na potrzeby dzisiejszej lekcji
+przejdziemy przez planowanie video story.
+02:17 To jest element, którego myślę,
+ja używam najczęściej, jak zaczynam od początku.
+02:20 I teraz z tej perspektywy
+możemy albo wpisać po prostu prompta
+02:26 i wygenerować wideo
+na dany temat, który nas interesuje.
+02:30 Możemy oczywiście w tym promptcie
+odwołać się też małpką do danych dokumentów,
+02:35 plików, prezentacji i innych elementów.
+02:37 Lub tak jak tam mieliśmy
+wcześniejsze opcje do wyboru,
+02:40 wystartować ręcznie
+i zacząć w troszeczkę cięższy sposób.
+02:44 Natomiast my dzisiaj lecimy tak, od prompta.
+03:05 Potrzebuję wideo,
+które zaprezentuje mi topowe rasy psów w Europie
+03:11 i pomoże mi podjąć decyzję,
+którego psa powinienem dorwać.
+03:16 Klikam next.
+03:19 W tym momencie Gemini wygeneruje najpierw dla nas
+03:23 taki plan ramowy całej opowieści wideo,
+która powinna się tutaj znaleźć.
+03:27 Zobaczycie poszczególne elementy.
+03:30 Możecie porównać sobie to do slajdów prezentacji,
+03:34 czyli mamy poszczególne slajdy,
+w tym wypadku to będą sceny.
+03:38 Dana scena będzie opowiadała o jednym temacie.
+03:41 Cały flow wideo będzie miał ścieżkę dźwiękową,
+03:44 ale każdy poszczególny klocek
+dodatkowo będzie miał skrypt mówiony,
+03:50 który będzie opowiadał o danym fragmencie.
+03:52 Z tego poziomu możemy przejrzeć,
+jakiego typu sceny będą utworzone.
+03:57 Możemy je wyedytować,
+możemy dodać nowe bądź skasować.
+04:02 Jeżeli nam się to podoba,
+klikamy dalej
+04:06 i przechodzimy do punktu,
+w którym możemy wybrać szablon.
+04:09 Na dzień dzisiejszy
+nie możecie używać własnych szablonów.
+04:13 Musicie wybrać jeden z tych dwunastu,
+które tutaj są do dyspozycji.
+04:17 Załóżmy, że ten szablon ostatni
+najbardziej mi się w tym wypadku podoba.
+04:22 Tu mogę zobaczyć podgląd,
+jak to będzie wyglądało.
+04:25 Myślę, że to jest OK.
+04:26 Mamy wideo na całą klatkę,
+wygląda całkiem ładnie.
+04:29 I klikam utwórz.
+04:31 Musimy teraz chwilę poczekać,
+aż Gemini wygeneruje nam poszczególne sceny.
+04:37 W ramach tych scen wygeneruje nam tekst,
+który się na nich wyświetli.
+04:41 Wygeneruje nam do tego skrypty,
+które będą opowiedziane
+04:45 i też automatycznie zostanie
+wygenerowany dźwięk do tej narracji skryptowej.
+04:49 Zostaną też podłożone wideo,
+to nie są wideo generowane,
+04:53 to są wideo z naszego google'owego stocka,
+które możecie używać w ramach Vidsów.
+04:59 i zostanie też podłożona muzyka,
+też ze stocka, którą możecie wykorzystywać.
+05:03 Natomiast później pokażę Wam,
+w jaki sposób możemy generować dodatkowe wideo.
+05:09 Ok, już Vidsicie,
+że mamy wygenerowanego Vidsa.
+05:12 Zobaczmy w takim wypadku, jak on wygląda.
+05:37 Okej, tak jak widzicie
+mamy poszczególne sceny,
+05:41 w różnych scenach mamy klipy wideo, mamy tytuły,
+05:45 mamy wideo, które w sumie
+jest adekwatne do tego, co pokazuje.
+05:48 Mamy do tego narrację,
+która jest mówiona
+05:51 i opowiada o kontekście tego,
+co chcieliśmy wygenerować.
+05:55 I mamy pod spodem dźwięk.
+05:57 Nie będę Was uczył dzisiaj,
+w jaki sposób edytować wideo.
+06:01 Jeżeli to robicie, już prawdopodobnie jesteście
+zaznajomieni z widokiem osi czasu w edytorze,
+06:07 ścieżkami dźwiękowymi,
+tym jak to przycinać, modyfikować itd.
+06:11 Natomiast chciałbym się skupić
+teraz na tych funkcjach,
+06:15 które są funkcjami AI
+06:17 i które są, można powiedzieć,
+wyróżniające z perspektywy Vidsów.
+06:23 Zacznijmy od skryptów,
+bo to jest pierwsza z rzeczy,
+06:26 którą usłyszeliście w momencie,
+kiedy uruchomiliśmy wideo.
+06:30 Zobaczcie,
+że jak tu klikniemy po prawej stronie Scripts,
+06:33 wyświetli nam się lista skryptów,
+które zostały wygenerowane przez AI
+06:38 i dodane do poszczególnych scen.
+06:41 Jeżeli chciałbym
+któryś z tych skryptów wyedytować,
+06:44 wystarczy, że na niego kliknę.
+06:46 Mogę wprowadzić zmiany
+albo kliknąć Generate the voice over
+06:51 i w tym momencie generuję ten skrypt
+06:54 w formie automatycznej,
+tak jak przed chwilą słyszeliście.
+06:56 Lub mogę kliknąć Record myself
+i w tym momencie nagram swój własny głos,
+07:02 jak czytam ten skrypt,
+07:04 wyświetli mi się wtedy
+prompter na wysokości kamerki
+07:07 i będę mógł zobaczyć na prompterze,
+co po kolei muszę powiedzieć
+07:11 i mogę nagrać swoją własną narrację.
+07:13 Jeżeli natomiast chcę generować voice over,
+07:15 to zobaczcie,
+że klikając na to mamy do dyspozycji różne głosy.
+07:20 Możemy je zmienić
+i możemy przykładowo powiedzieć,
+07:23 że chcemy mieć głos bardziej narratora,
+07:25 głos osoby, która ma edukować,
+nauczyciela, osoby przekonującej,
+07:30 wyjaśniającej, coacha czy motywatora.
+07:33 Jak sobie wyświetlimy motywator na przykład…
+07:48 Zobaczycie, że te głosy różnią się
+bardzo mocno od siebie w tonie, w podejściu
+07:54 i w tym, jak będą akcentowały różne elementy.
+07:58 Możemy oczywiście to sobie
+wygenerować, update'ować, zmienić.
+08:02 Teraz tak, jeżeli będziemy chcieli
+wygenerować sobie jakieś dodatkowe wideo,
+08:07 czyli przykładowo chciałbym tutaj na tej klatce
+08:10 mieć dogenerowanego pudla,
+tak jak wcześniej generowaliśmy,
+08:14 takiego idącego fajnie po cyberpunkowym mieście,
+08:17 możemy po prawej stronie kliknąć Veo.
+08:20 Wyświetli nam się
+w tym momencie okienko generacji.
+08:23 Widzimy już tutaj to,
+na co wszyscy czekają,
+08:26 że to jest Veo 3 oczywiście,
+czyli lepiej być nie może.
+08:30 I możemy powiedzieć…
+08:51 Potrzebuję klipu pudla toy
+idącego ulicą cyberpunkowego miasta.
+08:58 Dramatyczne oświetlenie,
+noc, foto realistyczne, generuj.
+09:04 Musimy poczekać parę sekund
+i za parę sekund dostaniemy wygenerowaną,
+09:10 ośmiosekundową klatkę,
+którą będziemy mogli podejrzeć,
+09:14 wrzucić do naszego filmu
+lub jeżeli nam się nie spodoba wygenerować nową
+09:18 i ewentualnie tą nową klatką to zastąpić.
+09:21 Poczekajmy chwilę
+i zobaczmy, co nam się tu utworzy.
+09:24 Zobaczycie,
+że już się wygenerowało wideo.
+09:28 Najeżdżam na nie, klikam,
+wyświetla mi się w tym momencie w pełnym okienku.
+09:33 Chwilkę poczekamy i zaraz zobaczymy preview,
+czy to jest to, co nas interesuje.
+09:57 Jak widać całkiem fajne, przekonujące.
+10:00 Możemy wcisnąć Insert.
+10:02 Wstawiamy to wtedy do naszego wideo.
+10:06 Ostatnią rzeczą, która nam została z perspektywy
+generatywnej sztucznej inteligencji w Vidsach,
+10:12 to jest generowanie awatarów.
+10:14 Zobaczmy, jak możemy to zrobić.
+10:16 Tu po prawej stronie macie ikonkę Avatars,
+10:20 klikamy na Generate Avatar.
+10:22 Widzimy skrypty, które wcześniej
+już słyszeliśmy z perspektywy samej narracji.
+10:27 Zobaczcie, że tutaj na dole
+zamiast zmieniania tylko i wyłącznie tonu dźwięku,
+10:32 możemy wybrać sobie,
+jaka osoba, jaki avatar
+10:36 powinien nam opowiadać o danym elemencie.
+10:39 Możemy najechać.
+10:46 Możemy wybrać, kogo chcemy.
+10:52 Możemy kliknąć Preview.
+11:02 Preview już odczyta nam
+nasz skrypt językiem osoby, którą wybraliśmy,
+11:08 ale jeszcze obraz,
+który tutaj jest wygenerowany,
+11:11 nie będzie miał zsynchronizowanych ust.
+11:13 Dopiero jak klikniemy Generate,
+poczekamy aż wyrenderuje nam się pełne wideo,
+11:19 dopiero wtedy avatar, którego wybraliśmy,
+11:22 będzie odpowiednio ruszał ustami do słów,
+które mamy zapisane w skrypcie.
+11:27 Musimy chwilę poczekać, żeby zobaczyć efekt.
+11:30 Widzicie, że awatar już się wygenerował,
+11:32 automatycznie wstawił nam się
+na pełen ekran do tej klatki.
+11:36 Wciśnijmy play
+i zobaczmy, jak to wygląda.
+11:46 Chyba całkiem nieźle, prawda?
+11:48 Oczywiście w Vidsach
+możecie robić o wiele, wiele więcej.
+11:51 Zachęcam was do eksploracji,
+do przeklikania się po tym narzędziu
+11:56 i pamiętajcie, że wszystko co tu stworzycie,
+możecie albo udostępnić,
+12:00 podobnie jak pozostałe pliki Google,
+albo możecie zawsze kliknąć na plik
+12:06 i pobrać np. jako mp4,
+12:09 żeby później umieścić na YouTube
+czy wrzucić jako rolkę na wasze social media.

@@ -1,0 +1,359 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "Kwiat lotosu.txt",
+    "chunks_number": 4,
+    "segments_source_count": 59
+  },
+  "chunking_config": {
+    "initial_segments": 59,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 89.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:29",
+      "text": "Jeśli SCAMPER Ci się podobał, to następna technika Cię zachwyci. W latach 70. ubiegłego wieku opracował ją japoński specjalista do spraw innowacji Yasuno Matsumura. Technika nazywa się kwiat lotosu. Obił Ci się kiedyś o uszy termin mapa myśli? Większość ludzi o nim słyszała, ale niewiele osób wie dokładnie, jak taką mapę się robi. I to jest dokładnie problem, który rozwiązał Matsumura. Za pomocą kwiatu lotosu. Uprościł mapowanie myśli. Kwiat lotosu polega na tym, że w centrum wpisujesz sobie centralny problem. Na przykład marketing mojej firmy albo zdobywanie nowych klientów. A potem wokół tego problemu dopisujesz związane z nim zagadnienia, niczym płatki kwiatów wokół jego środka. Czyli dla naszego marketingu zagadnienia z nim związane to może być social media marketing, email marketing, współpraca z influencerami, plakaty na mieście i tak dalej. Następnie wybierasz sobie jeden z płatków i przekształcasz go w centralny problem do rozwiązania. Dopisujesz wokół niego kolejne płatki, czyli bierzesz email marketing i dopisujesz zdobywanie nowych subskrybentów, bo to jest powiązany problem, wybór platformy do email marketingu, wymyślanie treści newsletterów i tak dalej. Takie podejście pomaga Ci uporządkować myśli i procesy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 10.0,
+          "text": "Jeśli SCAMPER Ci się podobał, to następna technika Cię zachwyci."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 16.0,
+          "text": "W latach 70. ubiegłego wieku opracował ją japoński specjalista do spraw innowacji Yasuno Matsumura."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 19.0,
+          "text": "Technika nazywa się kwiat lotosu."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 23.0,
+          "text": "Obił Ci się kiedyś o uszy termin mapa myśli?"
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 29.0,
+          "text": "Większość ludzi o nim słyszała, ale niewiele osób wie dokładnie, jak taką mapę się robi."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 32.0,
+          "text": "I to jest dokładnie problem, który rozwiązał Matsumura."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 34.0,
+          "text": "Za pomocą kwiatu lotosu."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 36.0,
+          "text": "Uprościł mapowanie myśli."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 41.0,
+          "text": "Kwiat lotosu polega na tym, że w centrum wpisujesz sobie centralny problem."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 46.0,
+          "text": "Na przykład marketing mojej firmy albo zdobywanie nowych klientów."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 54.0,
+          "text": "A potem wokół tego problemu dopisujesz związane z nim zagadnienia, niczym płatki kwiatów wokół jego środka."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 65.0,
+          "text": "Czyli dla naszego marketingu zagadnienia z nim związane to może być social media marketing, email marketing, współpraca z influencerami, plakaty na mieście i tak dalej."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 71.0,
+          "text": "Następnie wybierasz sobie jeden z płatków i przekształcasz go w centralny problem do rozwiązania."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 85.0,
+          "text": "Dopisujesz wokół niego kolejne płatki, czyli bierzesz email marketing i dopisujesz zdobywanie nowych subskrybentów, bo to jest powiązany problem, wybór platformy do email marketingu, wymyślanie treści newsletterów i tak dalej."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 89.0,
+          "text": "Takie podejście pomaga Ci uporządkować myśli i procesy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 89.0,
+      "end_seconds": 178.0,
+      "start_time": "00:01:29",
+      "end_time": "00:02:58",
+      "text": "Nie zajmujesz się wszystkim naraz, tylko rozwiązujesz problemy z jednego płatka, a potem zajmujesz się kolejnym. Zamiast problemów możesz w ten sposób generować też nowe pomysły. To dużo bardziej optymistyczne zastosowanie tej techniki. A teraz wchodzi AI. W poprzedniej lekcji użyliśmy promptu do wygenerowania rozwiązania i przeszliśmy w sumie nad tym do porządku dziennego. Ale prawdziwa siła AI tkwi w łańcuchowym podejściu do rozwiązywania problemów. Czyli nie musisz zakończyć na jednej interakcji. Zobacz ten prompt. Chcę wygenerować pomysły marketingowe za pomocą techniki kwiat lotosu. Po pierwsze, zapytaj mnie o pierwotne zagadnienie, centrum kwiatu lotosu. Po drugie, wygeneruj osiem głównych obszarów, płatków, szerokie kategorie pomysłów. Po trzecie, wyświetlaj mi te obszary jako ponumerowaną listę. Po czwarte, poczekaj na moją decyzję, którą gałąź chcę rozwinąć. Po piąte, gdy wybiorę numer gałęzi, wygeneruj kolejne osiem pomysłów szczegółowych w ramach tej kategorii. Po szóste, proces powtarzaj tak długo, aż zatrzymam rozwijanie kolejnych gałęzi. Podawaj pomysły w punktach krótko i konkretnie. Każdy poziom ma rozszerzać poprzedni, a nie powtarzać te same idee. Używaj języka praktycznego, nastawionego na marketing i sprzedaż. Zwróć uwagę na strukturę tego promptu. Jest napisany, jak program komputerowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 96.0,
+          "text": "Nie zajmujesz się wszystkim naraz, tylko rozwiązujesz problemy z jednego płatka, a potem zajmujesz się kolejnym."
+        },
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 101.0,
+          "text": "Zamiast problemów możesz w ten sposób generować też nowe pomysły."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 105.0,
+          "text": "To dużo bardziej optymistyczne zastosowanie tej techniki."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 107.0,
+          "text": "A teraz wchodzi AI."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 114.0,
+          "text": "W poprzedniej lekcji użyliśmy promptu do wygenerowania rozwiązania i przeszliśmy w sumie nad tym do porządku dziennego."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 119.0,
+          "text": "Ale prawdziwa siła AI tkwi w łańcuchowym podejściu do rozwiązywania problemów."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 122.0,
+          "text": "Czyli nie musisz zakończyć na jednej interakcji."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 124.0,
+          "text": "Zobacz ten prompt."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 129.0,
+          "text": "Chcę wygenerować pomysły marketingowe za pomocą techniki kwiat lotosu."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 133.0,
+          "text": "Po pierwsze, zapytaj mnie o pierwotne zagadnienie, centrum kwiatu lotosu."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 138.0,
+          "text": "Po drugie, wygeneruj osiem głównych obszarów, płatków, szerokie kategorie pomysłów."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 142.0,
+          "text": "Po trzecie, wyświetlaj mi te obszary jako ponumerowaną listę."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 146.0,
+          "text": "Po czwarte, poczekaj na moją decyzję, którą gałąź chcę rozwinąć."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 153.0,
+          "text": "Po piąte, gdy wybiorę numer gałęzi, wygeneruj kolejne osiem pomysłów szczegółowych w ramach tej kategorii."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 160.0,
+          "text": "Po szóste, proces powtarzaj tak długo, aż zatrzymam rozwijanie kolejnych gałęzi."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 164.0,
+          "text": "Podawaj pomysły w punktach krótko i konkretnie."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 169.0,
+          "text": "Każdy poziom ma rozszerzać poprzedni, a nie powtarzać te same idee."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 173.0,
+          "text": "Używaj języka praktycznego, nastawionego na marketing i sprzedaż."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 176.0,
+          "text": "Zwróć uwagę na strukturę tego promptu."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 178.0,
+          "text": "Jest napisany, jak program komputerowy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 178.0,
+      "end_seconds": 266.0,
+      "start_time": "00:02:58",
+      "end_time": "00:04:26",
+      "text": "Mówi modelowi językowemu, co dokładnie i po kolei jest do zrobienia, a następnie dokłada kilka ogólnych instrukcji dodatkowych. I teraz przyjrzyjmy się też pojedynczym instrukcjom. To są przykłady techniki promptowania, która nazywa się Zero Shot Prompt. Polega na tym, że mówimy modelowi AI, co ma zrobić, nie podając żadnych dodatkowych parametrów. Nie jestem fanem tej metody. Dlaczego? Już tłumaczę. Większość ludzi używa AI błędnie, bo przyzwyczaiła nas do tego wyszukiwarka Google. Pomyśl, kiedy chcesz znaleźć w Warszawie restaurację sushi, otwierasz wyszukiwarkę, ale nie próbujesz nawet wpisać do niej pełnego zdania. Wpisujesz słowa klucze. Restauracja, sushi, Warszawa. Bo wiesz doskonale, że wyszukiwarka zrozumie Twoją intencję i da Ci odpowiednie wyniki. Problem polega na tym, że LLM-y, czyli duże modele językowe, takie jak ChatGPT czy Gemini, działają inaczej, bo czegoś innego się od nich oczekuje. Od Google oczekujemy tych samych wyników dla wszystkich. Jeśli restauracja sushi jest dobra, powinna być rekomendowana wszystkim. Od LLM-ów oczekujemy kreatywności. Nie chcemy, żeby każdy dostawał te same wyniki, prawda? Zatem powinniśmy zmienić swoje zachowanie. Im więcej słów w prompcie, tym lepsze wyniki. Przez lepsze rozumiem tu niewyglądające na pierwszy rzut oka na wygenerowane przez AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 188.0,
+          "text": "Mówi modelowi językowemu, co dokładnie i po kolei jest do zrobienia, a następnie dokłada kilka ogólnych instrukcji dodatkowych."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 191.0,
+          "text": "I teraz przyjrzyjmy się też pojedynczym instrukcjom."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 195.0,
+          "text": "To są przykłady techniki promptowania, która nazywa się Zero Shot Prompt."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 202.0,
+          "text": "Polega na tym, że mówimy modelowi AI, co ma zrobić, nie podając żadnych dodatkowych parametrów."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 204.0,
+          "text": "Nie jestem fanem tej metody."
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 206.0,
+          "text": "Dlaczego? Już tłumaczę."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 211.0,
+          "text": "Większość ludzi używa AI błędnie, bo przyzwyczaiła nas do tego wyszukiwarka Google."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 219.0,
+          "text": "Pomyśl, kiedy chcesz znaleźć w Warszawie restaurację sushi, otwierasz wyszukiwarkę, ale nie próbujesz nawet wpisać do niej pełnego zdania."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 221.0,
+          "text": "Wpisujesz słowa klucze."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 223.0,
+          "text": "Restauracja, sushi, Warszawa."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 229.0,
+          "text": "Bo wiesz doskonale, że wyszukiwarka zrozumie Twoją intencję i da Ci odpowiednie wyniki."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 237.0,
+          "text": "Problem polega na tym, że LLM-y, czyli duże modele językowe, takie jak ChatGPT czy Gemini, działają inaczej, bo czegoś innego się od nich oczekuje."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 241.0,
+          "text": "Od Google oczekujemy tych samych wyników dla wszystkich."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 245.0,
+          "text": "Jeśli restauracja sushi jest dobra, powinna być rekomendowana wszystkim."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 248.0,
+          "text": "Od LLM-ów oczekujemy kreatywności."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 251.0,
+          "text": "Nie chcemy, żeby każdy dostawał te same wyniki, prawda?"
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 256.0,
+          "text": "Zatem powinniśmy zmienić swoje zachowanie."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 260.0,
+          "text": "Im więcej słów w prompcie, tym lepsze wyniki."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 266.0,
+          "text": "Przez lepsze rozumiem tu niewyglądające na pierwszy rzut oka na wygenerowane przez AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 266.0,
+      "end_seconds": 290.0,
+      "start_time": "00:04:26",
+      "end_time": "00:04:50",
+      "text": "Więc umówmy się, że akceptujemy zero-shot prompty tylko jako część dłuższej instrukcji, tak jak tutaj. O metodach promptowania porozmawiamy sobie jeszcze w dalszych lekcjach. Tymczasem mam dla Ciebie zadanie domowe. Odpal ten prompt i zobacz, co wymyśli w kwestii e-mail marketingu. Przyda nam się do kolejnych lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 273.0,
+          "text": "Więc umówmy się, że akceptujemy zero-shot prompty tylko jako część dłuższej instrukcji, tak jak tutaj."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 277.0,
+          "text": "O metodach promptowania porozmawiamy sobie jeszcze w dalszych lekcjach."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 280.0,
+          "text": "Tymczasem mam dla Ciebie zadanie domowe."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 285.0,
+          "text": "Odpal ten prompt i zobacz, co wymyśli w kwestii e-mail marketingu."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 290.0,
+          "text": "Przyda nam się do kolejnych lekcji."
+        }
+      ]
+    }
+  ]
+}

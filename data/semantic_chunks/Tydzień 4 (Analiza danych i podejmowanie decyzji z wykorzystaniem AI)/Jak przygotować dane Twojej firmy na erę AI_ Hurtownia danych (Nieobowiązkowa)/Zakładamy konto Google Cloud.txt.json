@@ -1,0 +1,234 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Jak przygotować dane Twojej firmy na erę AI_ Hurtownia danych (Nieobowiązkowa)",
+    "video_name": "Zakładamy konto Google Cloud.txt",
+    "chunks_number": 4,
+    "segments_source_count": 34
+  },
+  "chunking_config": {
+    "initial_segments": 34,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 85.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:25",
+      "text": "Cześć, witam w kolejnej lekcji. W poprzednich lekcjach powiedzieliśmy sobie o teorii związanej z hurtownią danych. Mam nadzieję, że ten temat już wyczerpaliśmy i już nie masz tutaj żadnych pytań czy wątpliwości, czy jest to dla ciebie potrzebne. Przejdźmy więc do praktyki i zacznijmy od stworzenia miejsca, gdzie będą przechowywane Twoje dane, czyli od projektu Google BigQuery i konta Google Cloud. Dzięki temu będziemy mieć miejsce, gdzie będziemy mogli bezpiecznie przechowywać każdą ilość naszych danych. Aby założyć takie konto Google Cloud, najpierw wchodzimy na stronę cloud.google.com. Tam, po prawej stronie na górze, mamy taki przycisk START FREE i możemy założyć swoje konto. Zauważ, że podczas zakładania konta, mimo że było napisane START FREE, czyli zacznij za darmo, musimy podać nasze dane rozliczeniowe. Tak, musimy podpiąć naszą kartę, mimo że zakładamy darmowe konto Google Cloud. Spokojnie, na samym początku, nie wykorzystując żadnych narzędzi i możliwości, jakie daje nam chmura Google'a, nie będziemy ponosić żadnych kosztów. Dodatkowo, to na co warto zwrócić uwagę, to jest to, co jest to napisane po prawej stronie, czyli na samym początku dostajemy też od Google'a darmowe kredyty, do wykorzystania właśnie w naszej tej początkowej przygodzie z technologiami chmurowymi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 8.0,
+          "text": "Cześć, witam w kolejnej lekcji."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 12.0,
+          "text": "W poprzednich lekcjach powiedzieliśmy sobie o teorii związanej z hurtownią danych."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 19.0,
+          "text": "Mam nadzieję, że ten temat już wyczerpaliśmy i już nie masz tutaj żadnych pytań czy wątpliwości, czy jest to dla ciebie potrzebne."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 29.0,
+          "text": "Przejdźmy więc do praktyki i zacznijmy od stworzenia miejsca, gdzie będą przechowywane Twoje dane, czyli od projektu Google BigQuery i konta Google Cloud."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 35.0,
+          "text": "Dzięki temu będziemy mieć miejsce, gdzie będziemy mogli bezpiecznie przechowywać każdą ilość naszych danych."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 41.0,
+          "text": "Aby założyć takie konto Google Cloud, najpierw wchodzimy na stronę cloud.google.com."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 47.0,
+          "text": "Tam, po prawej stronie na górze, mamy taki przycisk START FREE i możemy założyć swoje konto."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 56.0,
+          "text": "Zauważ, że podczas zakładania konta, mimo że było napisane START FREE, czyli zacznij za darmo, musimy podać nasze dane rozliczeniowe."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 61.0,
+          "text": "Tak, musimy podpiąć naszą kartę, mimo że zakładamy darmowe konto Google Cloud."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 69.0,
+          "text": "Spokojnie, na samym początku, nie wykorzystując żadnych narzędzi i możliwości, jakie daje nam chmura Google'a, nie będziemy ponosić żadnych kosztów."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 85.0,
+          "text": "Dodatkowo, to na co warto zwrócić uwagę, to jest to, co jest to napisane po prawej stronie, czyli na samym początku dostajemy też od Google'a darmowe kredyty, do wykorzystania właśnie w naszej tej początkowej przygodzie z technologiami chmurowymi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 85.0,
+      "end_seconds": 156.0,
+      "start_time": "00:01:25",
+      "end_time": "00:02:36",
+      "text": "W tym przypadku jest to 300 dolarów do wykorzystania, co daje nam sporo możliwości na to, żeby pobawić się tymi rozwiązaniami i faktycznie zbudować swoją hurtownię danych praktycznie za darmo. Po tym, jak już założymy swoje konto i podepniemy tutaj płatności, możemy swobodnie korzystać z całej platformy Google Cloud. Jest to niezwykle rozbudowane narzędzie, którego nie będziemy się tutaj całościowo uczyć, ale przejdziemy sobie do sekcji BigQuery w kursie o SQL-u i właśnie wykorzystaniu AI w BigQuery. To, co musimy teraz wiedzieć odnośnie tworzenia hurtowni danych, to oprócz po prostu założenia swojego konta właśnie w Google Cloudzie, musimy jeszcze pod nasz nowy projekt podpiąć nasz profil płatności. Ponieważ w procesie rejestracji założyliśmy nasze konto, podpięliśmy naszą kartę, ale ona jest zapisana tylko na koncie Google Cloud. Nie jest podpięta pod nasz projekt, w którym będziemy tworzyć właśnie naszą hurtownię danych. Żeby to zrobić, musimy przejść do zakładki płatności i tam zobaczymy taką zakładkę TWOJE KONTA ROZLICZENIOWE, a w drugiej części TWOJE PROJEKTY.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 96.0,
+          "text": "W tym przypadku jest to 300 dolarów do wykorzystania, co daje nam sporo możliwości na to, żeby pobawić się tymi rozwiązaniami i faktycznie zbudować swoją hurtownię danych praktycznie za darmo."
+        },
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 104.0,
+          "text": "Po tym, jak już założymy swoje konto i podepniemy tutaj płatności, możemy swobodnie korzystać z całej platformy Google Cloud."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 117.0,
+          "text": "Jest to niezwykle rozbudowane narzędzie, którego nie będziemy się tutaj całościowo uczyć, ale przejdziemy sobie do sekcji BigQuery w kursie o SQL-u i właśnie wykorzystaniu AI w BigQuery."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 132.0,
+          "text": "To, co musimy teraz wiedzieć odnośnie tworzenia hurtowni danych, to oprócz po prostu założenia swojego konta właśnie w Google Cloudzie, musimy jeszcze pod nasz nowy projekt podpiąć nasz profil płatności."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 140.0,
+          "text": "Ponieważ w procesie rejestracji założyliśmy nasze konto, podpięliśmy naszą kartę, ale ona jest zapisana tylko na koncie Google Cloud."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 144.0,
+          "text": "Nie jest podpięta pod nasz projekt, w którym będziemy tworzyć właśnie naszą hurtownię danych."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 156.0,
+          "text": "Żeby to zrobić, musimy przejść do zakładki płatności i tam zobaczymy taką zakładkę TWOJE KONTA ROZLICZENIOWE, a w drugiej części TWOJE PROJEKTY."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 156.0,
+      "end_seconds": 237.0,
+      "start_time": "00:02:36",
+      "end_time": "00:03:57",
+      "text": "Musimy przejść właśnie do spisu naszych projektów i tam przy naszym projekcie, który będziemy chcieli wykorzystać właśnie do tworzenia hurtowni danych, musimy kliknąć te trzy kropeczki, które znajdują się po prawej stronie, wybrać opcję ZMIEŃ USTAWIENIA PŁATNOŚCI i w polu, które się pojawi, wybrać NASZE KONTO ROZLICZENIOWE. Dzięki temu będziemy mieć pełne i aktywne konto Google Cloud i aktywny projekt, na którym będziemy mogli swobodnie zapisywać nasze dane. To jest to, co musimy przygotować na koncie Google Cloud. Ale jednym z podstawowych źródeł danych do naszej hurtowni danych, powinno być właśnie Google Analytics. I od tego powinniśmy sobie zacząć. Od przesłania surowych danych z naszego konta Google Analytics właśnie do naszego projektu Google Cloud, do naszego konta Google BigQuery, bo Google BigQuery jest częścią już tutaj wewnątrz Google Cloud. Żeby podpiąć Google Analyticsa z Google Cloudem, musimy zalogować się teraz na konto Google Analytics i na samym dole, po lewej stronie przejść do zakładki administracja. Tam, będąc już w sekcji administracja, wybieramy ustawienia usługi, połączenia usług i sekcja połączenia z BigQuery. Tworzymy nowe połączenie, wybieramy nasz projekt z naszego konta Google Cloud, do którego też mamy dostęp.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 177.0,
+          "text": "Musimy przejść właśnie do spisu naszych projektów i tam przy naszym projekcie, który będziemy chcieli wykorzystać właśnie do tworzenia hurtowni danych, musimy kliknąć te trzy kropeczki, które znajdują się po prawej stronie, wybrać opcję ZMIEŃ USTAWIENIA PŁATNOŚCI i w polu, które się pojawi, wybrać NASZE KONTO ROZLICZENIOWE."
+        },
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 185.0,
+          "text": "Dzięki temu będziemy mieć pełne i aktywne konto Google Cloud i aktywny projekt, na którym będziemy mogli swobodnie zapisywać nasze dane."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 189.0,
+          "text": "To jest to, co musimy przygotować na koncie Google Cloud."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 195.0,
+          "text": "Ale jednym z podstawowych źródeł danych do naszej hurtowni danych, powinno być właśnie Google Analytics."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 197.0,
+          "text": "I od tego powinniśmy sobie zacząć."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 208.0,
+          "text": "Od przesłania surowych danych z naszego konta Google Analytics właśnie do naszego projektu Google Cloud, do naszego konta Google BigQuery, bo Google BigQuery jest częścią już tutaj wewnątrz Google Cloud."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 220.0,
+          "text": "Żeby podpiąć Google Analyticsa z Google Cloudem, musimy zalogować się teraz na konto Google Analytics i na samym dole, po lewej stronie przejść do zakładki administracja."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 229.0,
+          "text": "Tam, będąc już w sekcji administracja, wybieramy ustawienia usługi, połączenia usług i sekcja połączenia z BigQuery."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 237.0,
+          "text": "Tworzymy nowe połączenie, wybieramy nasz projekt z naszego konta Google Cloud, do którego też mamy dostęp."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 237.0,
+      "end_seconds": 326.0,
+      "start_time": "00:03:57",
+      "end_time": "00:05:26",
+      "text": "Włączamy typ eksportu codziennie i strumieniowanie danych, po to, aby mieć zaktualizowane dane, na bieżąco zbierane właśnie co godzinę tutaj na naszym koncie Google BigQuery, plus odświeżane te dane raz dziennie aktualizowane, żeby te dane były później sprawdzone, jeszcze raz tutaj dodatkowo przetworzone. I dzięki temu już za chwilę będziesz mógł/mogła zobaczyć surowe dane z Twojego konta Google Analytics na Twoim koncie Google BigQuery. Podejrzewam, że jeżeli nie miałeś/nie miałaś wcześniej doświadczenia z technologiami chmurowymi, tym bardziej z Google BigQuery, to nie wiesz, jak sprawdzić, czy te dane są zbierane czy nie, ale spokojnie, tym wszystkim zajmiemy się w kursie SQL i BigQuery z wykorzystaniem AI, który znajdziesz w dalszej części naszego programu. To, co musisz teraz wiedzieć, to, że dzięki ustawieniom tych kilku kroków, o którym sobie powiedzieliśmy, masz już swoje konto w technologii chmurowej, masz tutaj aktywny projekt, na który spływają dane, surowe dane z twojego konta Google Analytics i jesteś gotowy/gotowa na to, żeby rozpocząć swoją przygodę z tworzeniem hurtowni danych. To był ten fundament, mamy już go za sobą. Przejdźmy w takim razie do drugiej i trzeciej części przetwarzania naszych danych, czyli właśnie spięcia wszystkich pozostałych systemów, po to, żeby mieć te dane w jednym miejscu. Zapraszam w takim razie do następnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 260.0,
+          "text": "Włączamy typ eksportu codziennie i strumieniowanie danych, po to, aby mieć zaktualizowane dane, na bieżąco zbierane właśnie co godzinę tutaj na naszym koncie Google BigQuery, plus odświeżane te dane raz dziennie aktualizowane, żeby te dane były później sprawdzone, jeszcze raz tutaj dodatkowo przetworzone."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 268.0,
+          "text": "I dzięki temu już za chwilę będziesz mógł/mogła zobaczyć surowe dane z Twojego konta Google Analytics na Twoim koncie Google BigQuery."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 289.0,
+          "text": "Podejrzewam, że jeżeli nie miałeś/nie miałaś wcześniej doświadczenia z technologiami chmurowymi, tym bardziej z Google BigQuery, to nie wiesz, jak sprawdzić, czy te dane są zbierane czy nie, ale spokojnie, tym wszystkim zajmiemy się w kursie SQL i BigQuery z wykorzystaniem AI, który znajdziesz w dalszej części naszego programu."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 308.0,
+          "text": "To, co musisz teraz wiedzieć, to, że dzięki ustawieniom tych kilku kroków, o którym sobie powiedzieliśmy, masz już swoje konto w technologii chmurowej, masz tutaj aktywny projekt, na który spływają dane, surowe dane z twojego konta Google Analytics i jesteś gotowy/gotowa na to, żeby rozpocząć swoją przygodę z tworzeniem hurtowni danych."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 310.0,
+          "text": "To był ten fundament, mamy już go za sobą."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 321.0,
+          "text": "Przejdźmy w takim razie do drugiej i trzeciej części przetwarzania naszych danych, czyli właśnie spięcia wszystkich pozostałych systemów, po to, żeby mieć te dane w jednym miejscu."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 326.0,
+          "text": "Zapraszam w takim razie do następnej lekcji."
+        }
+      ]
+    }
+  ]
+}

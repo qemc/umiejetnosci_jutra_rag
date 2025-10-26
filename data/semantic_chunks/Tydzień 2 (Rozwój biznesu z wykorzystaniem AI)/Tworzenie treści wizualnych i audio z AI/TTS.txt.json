@@ -1,0 +1,333 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "TTS.txt",
+    "chunks_number": 3,
+    "segments_source_count": 56
+  },
+  "chunking_config": {
+    "initial_segments": 56,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Text to speech, czyli tekst na mowę, to podstawowe narzędzie Eleven Labs. W uproszczeniu, wpisujesz tekst, a sztuczna inteligencja czyta go na głos. Ale nie jak robot z lat dwutysięcznych. Nasze modele generują realistyczne, naturalnie brzmiące głosy, które potrafią intonować, akcentować, modulować emocje, a nawet śmiać się lub szeptać. To coś więcej niż syntezator mowy. To wirtualny lektor klasy premium, dostępny natychmiast w ponad 70 różnych językach i akcentach. A oto narzędzia i funkcje, które musisz znać na naszej stronie. Biblioteka gotowych głosów od ręki. Znajdziesz tu tysiące gotowych głosów. Męskich, żeńskich, naturalnych, w różnych językach. Możesz filtrować je po stylu, języku, akcentach i emocjach. Chcesz praktyczny tip? Zacznij od eksperymentów z gotowymi głosami, zanim przejdziesz do klonowania własnego głosu. Możesz zbudować nowy głos, pisząc jak go słyszysz uszami wyobraźni. Wpisz po prostu wiek. Młody, dorosły, może starszy. Podaj po przecinku płeć, akcent, no i styl. Czy chcesz dramatyczny głos, filmowy, a może spokojny? Voice Design to kreator, który pozwala Ci stworzyć unikalną tożsamość głosową. A kiedy warto z tego korzystać?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "Text to speech, czyli tekst na mowę, to podstawowe narzędzie Eleven Labs."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 17.0,
+          "text": "W uproszczeniu, wpisujesz tekst, a sztuczna inteligencja czyta go na głos."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 20.0,
+          "text": "Ale nie jak robot z lat dwutysięcznych."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 32.0,
+          "text": "Nasze modele generują realistyczne, naturalnie brzmiące głosy, które potrafią intonować, akcentować, modulować emocje, a nawet śmiać się lub szeptać."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 34.0,
+          "text": "To coś więcej niż syntezator mowy."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 43.0,
+          "text": "To wirtualny lektor klasy premium, dostępny natychmiast w ponad 70 różnych językach i akcentach."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 47.0,
+          "text": "A oto narzędzia i funkcje, które musisz znać na naszej stronie."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 50.0,
+          "text": "Biblioteka gotowych głosów od ręki."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 53.0,
+          "text": "Znajdziesz tu tysiące gotowych głosów."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 56.0,
+          "text": "Męskich, żeńskich, naturalnych, w różnych językach."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 61.0,
+          "text": "Możesz filtrować je po stylu, języku, akcentach i emocjach."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 62.0,
+          "text": "Chcesz praktyczny tip?"
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 70.0,
+          "text": "Zacznij od eksperymentów z gotowymi głosami, zanim przejdziesz do klonowania własnego głosu."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 75.0,
+          "text": "Możesz zbudować nowy głos, pisząc jak go słyszysz uszami wyobraźni."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 76.0,
+          "text": "Wpisz po prostu wiek."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 78.0,
+          "text": "Młody, dorosły, może starszy."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 82.0,
+          "text": "Podaj po przecinku płeć, akcent, no i styl."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 85.0,
+          "text": "Czy chcesz dramatyczny głos, filmowy, a może spokojny?"
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 90.0,
+          "text": "Voice Design to kreator, który pozwala Ci stworzyć unikalną tożsamość głosową."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 92.0,
+          "text": "A kiedy warto z tego korzystać?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:32",
+      "end_time": "00:03:02",
+      "text": "Gdy potrzebujesz głosu, na który masz bardzo konkretny brief. Lub gdy chcesz stworzyć fikcyjnego bohatera, postać do narracji lub własnego, wirtualnego asystenta. Voice cloning, czyli to, co tygryski lubią najbardziej. Sklonuj swój lub inny, jeśli masz do tego prawo, głos. Instant voice cloning. Uproszczony głos, ale działa od ręki i wystarczy kilka sekund próbki audio. Professional voice cloning. Wyższa jakość, ale potrzebne minimum 30 minut czystego audio. W każdym z tych klonów twój głos zachowuje barwę, intonację, styl mówienia. Ale obawiasz się, że to zbyt proste i ktoś może bez twojej wiedzy sklonować twój głos? W Eleven Labs można klonować tylko własny głos lub głos, do którego masz prawa. Każdy użytkownik przechodzi tzw. voice captcha. Mechanizm, w którym użytkownik musi nagrać próbkę własnej mowy, by potwierdzić swoją tożsamość przed utworzeniem klonu głosu. Co zapobiega nadużyciom. Ale o bezpieczeństwie w Eleven Labs obiecuję opowiedzieć więcej później. A teraz, jak z rękawa, podam przykładowe zastosowania i inspiracje, jak możesz wykorzystać generatywne głosy. Tworzysz profesjonalne prezentacje? Dodaj narrację głosową, bez mikrofonu i bez studia. Chcesz, by Twoja oferta mówiła do klientów w kilku językach?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 97.0,
+          "text": "Gdy potrzebujesz głosu, na który masz bardzo konkretny brief."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 105.0,
+          "text": "Lub gdy chcesz stworzyć fikcyjnego bohatera, postać do narracji lub własnego, wirtualnego asystenta."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 110.0,
+          "text": "Voice cloning, czyli to, co tygryski lubią najbardziej."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 114.0,
+          "text": "Sklonuj swój lub inny, jeśli masz do tego prawo, głos."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 116.0,
+          "text": "Instant voice cloning."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 122.0,
+          "text": "Uproszczony głos, ale działa od ręki i wystarczy kilka sekund próbki audio."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 124.0,
+          "text": "Professional voice cloning."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 128.0,
+          "text": "Wyższa jakość, ale potrzebne minimum 30 minut czystego audio."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 134.0,
+          "text": "W każdym z tych klonów twój głos zachowuje barwę, intonację, styl mówienia."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 139.0,
+          "text": "Ale obawiasz się, że to zbyt proste i ktoś może bez twojej wiedzy sklonować twój głos?"
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 145.0,
+          "text": "W Eleven Labs można klonować tylko własny głos lub głos, do którego masz prawa."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 149.0,
+          "text": "Każdy użytkownik przechodzi tzw. voice captcha."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 157.0,
+          "text": "Mechanizm, w którym użytkownik musi nagrać próbkę własnej mowy, by potwierdzić swoją tożsamość przed utworzeniem klonu głosu."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 159.0,
+          "text": "Co zapobiega nadużyciom."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 164.0,
+          "text": "Ale o bezpieczeństwie w Eleven Labs obiecuję opowiedzieć więcej później."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 172.0,
+          "text": "A teraz, jak z rękawa, podam przykładowe zastosowania i inspiracje, jak możesz wykorzystać generatywne głosy."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 175.0,
+          "text": "Tworzysz profesjonalne prezentacje?"
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 179.0,
+          "text": "Dodaj narrację głosową, bez mikrofonu i bez studia."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 182.0,
+          "text": "Chcesz, by Twoja oferta mówiła do klientów w kilku językach?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 240.0,
+      "start_time": "00:03:02",
+      "end_time": "00:04:00",
+      "text": "Zrób swój głos angielski, hiszpański, chiński, a może szwedzki. Bez aktorów i bez montażu. A czy wysyłasz powiadomienia ze swojego sklepu? Zamień je w ciepły głos. Twoje zamówienie zostało zrealizowane. A może publikujesz wideo na TikToku? Wygeneruj głos lektora w trzech stylach i sprawdź, który działa najlepiej. Na pewno jest z nami ktoś, kto pisze bloga lub posty na LinkedIn. Ludzie słuchają więcej niż czytają. A może robisz kampanię w pięciu krajach? No to przemów do każdego w jego języku. Ale jeśli jesteś studentem i tworzysz prezentację, zamień tekst w narrację, którą każdy zapamięta. Ale na pewno uczysz się czegoś na pamięć. Wygeneruj wersję audio i słuchaj w zapętleniu. Ja tak robię. Na pewno budujesz markę osobistą. Twój głos, twój podpis – niech cię usłyszą!",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 188.0,
+          "text": "Zrób swój głos angielski, hiszpański, chiński, a może szwedzki."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 190.0,
+          "text": "Bez aktorów i bez montażu."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 192.0,
+          "text": "A czy wysyłasz powiadomienia ze swojego sklepu?"
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 194.0,
+          "text": "Zamień je w ciepły głos."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 198.0,
+          "text": "Twoje zamówienie zostało zrealizowane."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 201.0,
+          "text": "A może publikujesz wideo na TikToku?"
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 206.0,
+          "text": "Wygeneruj głos lektora w trzech stylach i sprawdź, który działa najlepiej."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 211.0,
+          "text": "Na pewno jest z nami ktoś, kto pisze bloga lub posty na LinkedIn."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 213.0,
+          "text": "Ludzie słuchają więcej niż czytają."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 216.0,
+          "text": "A może robisz kampanię w pięciu krajach?"
+        },
+        {
+          "start_seconds": 216.0,
+          "end_seconds": 219.0,
+          "text": "No to przemów do każdego w jego języku."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 226.0,
+          "text": "Ale jeśli jesteś studentem i tworzysz prezentację, zamień tekst w narrację, którą każdy zapamięta."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 228.0,
+          "text": "Ale na pewno uczysz się czegoś na pamięć."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 232.0,
+          "text": "Wygeneruj wersję audio i słuchaj w zapętleniu."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 233.0,
+          "text": "Ja tak robię."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 235.0,
+          "text": "Na pewno budujesz markę osobistą."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 240.0,
+          "text": "Twój głos, twój podpis – niech cię usłyszą!"
+        }
+      ]
+    }
+  ]
+}

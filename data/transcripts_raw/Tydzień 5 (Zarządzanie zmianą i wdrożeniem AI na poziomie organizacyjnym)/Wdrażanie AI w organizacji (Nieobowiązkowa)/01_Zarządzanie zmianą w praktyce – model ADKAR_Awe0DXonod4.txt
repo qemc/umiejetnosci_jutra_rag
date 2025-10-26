@@ -1,0 +1,513 @@
+00:06 Witam na lekcji poświęconej wdrażaniu
+sztucznej inteligencji w Waszych firmach.
+00:10 Celem naszego spotkania
+będzie zrozumienie modelu ADKAR,
+00:14 który opisuje mechanizm
+przejścia ludzi przez każdą zmianę.
+00:18 Lekcja pozwoli nam nauczyć się tego modelu
+i podpowie, jak praktycznie wykorzystywać go
+00:23 w procesie wdrażania AI
+w małych przedsiębiorstwach.
+00:26 Proszę pamiętać,
+że jako uczestnicy naszego projektu
+00:31 jesteście liderami
+sztucznej inteligencji w swoich firmach.
+00:34 To od Waszej postawy
+i zaangażowania w dużej mierze będzie zależało,
+00:38 w jakim zakresie narzędzia,
+które poznaliście w trakcie naszych warsztatów,
+00:42 będą przyczyniały się do wzrostu
+konkurencyjności Waszych przedsiębiorstw.
+00:48 W trakcie lekcji
+dotyczącej tworzenia wartości w przedsiębiorstwie
+00:52 zastanawialiście się nad potencjalnymi pomysłami
+na wykorzystanie AI w Waszych organizacjach.
+00:58 Waszym zadaniem było zapisanie pomysłów
+związanych z trzema typami korzyści.
+01:03 Osiągnięcie niższych kosztów,
+01:05 podwyższenie jakości
+lub pozyskanie nowych kompetencji,
+01:09 tak, aby tworzyć wartość w nowych obszarach.
+01:12 Sięgnijcie do swoich notatek z tej lekcji,
+na pewno nam się przydadzą.
+01:17 Aby lepiej zrozumieć
+proces wdrożenia narzędzi AI w organizacji,
+01:21 posłużymy się przypadkiem firmy eBlink,
+działającej w branży e-commerce.
+01:27 Celem tego studium przypadku
+jest zilustrowanie tego,
+01:30 że niewłaściwe zarządzanie zmianą,
+a nie sama technologia, jest czymś,
+01:34 co często prowadzi do problemów.
+01:37 Jak zobaczycie, błędy wdrożeniowe
+01:39 przekształciły potencjalną
+korzystną innowację w źródło problemów
+01:44 i spadku satysfakcji klienta.
+01:46 Opisywana w przypadku technologia chatbotów
+01:49 jest funkcjonalna
+i gotowa do efektywnego wsparcia obsługi klienta.
+01:54 Jednak zmiany nie wdrażają się same,
+muszą być odpowiednio przygotowane i wprowadzone.
+02:00 Nasz przypadek dotyczy branży e-commerce,
+02:03 dynamicznie rozwijającego się
+rynku sprzedaży odzieży i akcesoriów online.
+02:07 Charakteryzuje się on wysoką konkurencyjnością
+i rosnącymi oczekiwaniami klientów.
+02:13 eBlink to mała firma zatrudniająca 20 pracowników.
+02:17 Po pięciu latach działalności na rynku
+02:20 wyrobiła sobie renomę dzięki szybkiej
+i spersonalizowanej obsłudze klienta,
+02:25 co stanowiło jej kluczową przewagą konkurencyjną.
+02:28 eBlink od początku swojej działalności
+stawiał na bezpośredni kontakt z klientem.
+02:34 Konsultanci znali
+stałych klientów i ich preferencje.
+02:38 Ta bliska relacja budowała lojalność
+02:41 i przekładała się
+na pozytywne opinie w Internecie.
+02:45 Jednak z czasem wraz z rozwojem firmy
+rosła liczba klientów i zapytań,
+02:51 a utrzymanie dotychczasowego poziomu obsługi
+02:54 stawało się coraz trudniejsze i droższe.
+02:58 Właściciele,
+poznawszy narzędzia chatbotów opartych na AI,
+03:03 dostrzegli w nich szansę
+na usprawnienie obsługi klienta
+03:07 i podjęli decyzję o wdrożeniu takiego rozwiązania.
+03:11 Ich celem było wykorzystanie technologii
+03:13 do wspomagania zespołu
+w obsłudze rutynowych zapytań,
+03:17 pozwalając konsultantom skupić się
+na bardziej złożonych i wymagających sprawach.
+03:23 Niestety sposób,
+w jaki wprowadzili tę zmianę, zniweczył te plany.
+03:29 Decyzja o wdrożeniu chatbota została podjęta
+przez właścicieli w sposób autorytarny i nagły.
+03:36 Założyli oni,
+że potrzeba wdrożenia chatbota jest tak oczywista,
+03:40 że wszyscy rozumieją,
+po co będzie wdrożony.
+03:43 Nie zdefiniowali nawet na własne potrzeby
+jasnych celów wdrożenia.
+03:48 Nie określono,
+jakie konkretne problemy czat miałby rozwiązywać,
+03:52 jakie wskaźniki miały świadczyć o sukcesie,
+03:56 ani jak nowa technologia wpisze się
+w dotychczasowy model obsługi klienta.
+04:01 Nie przeprowadzono żadnej analizy,
+04:04 które procesy
+najlepiej nadają się do automatyzacji,
+04:08 a które powinny pozostać w gestii ludzi.
+04:11 Nie było jasne,
+czy celem jest redukcja kosztów,
+04:14 skrócenie czasu odpowiedzi,
+czy też coś innego.
+04:18 Największym jednak błędem okazał się
+całkowity brak komunikacji z zespołem.
+04:24 Pracownicy zostali postawieni
+przed faktem dokonanym.
+04:28 Pewnego poniedziałkowego
+poranka poinformowano ich,
+04:32 że za dwa tygodnie
+obsługę klienta na stronie internetowej
+04:35 będzie wspierać cyfrowy asystent,
+czyli chatbot.
+04:39 Nie wyjaśniono im,
+dlaczego ta zmiana jest wprowadzana,
+04:43 jakie korzyści ma przynieść firmie
+04:45 i co najważniejsze,
+jak wpłynie na ich codzienną pracę.
+04:51 Wyobraźcie sobie Annę,
+konsultantkę z trzyletnim stażem w eBlink.
+04:56 Do tej pory była chwalona za empatię
+04:58 i umiejętność rozwiązywania nawet
+najbardziej skomplikowanych problemów klientów.
+05:04 Nagle jej rola stała się niejasna.
+05:06 Nie wiedziała,
+jakie zadania ma przyjąć chatbot,
+05:09 a jakie pozostają w jej gestii.
+05:12 Nie przeprowadzono
+żadnego badania wśród pracowników,
+05:15 by poznać ich obawy i oczekiwania
+związane z nową technologią.
+05:19 Anna i jej koledzy nie zostali przeszkoleni
+z obsługi panelu administracyjnego chatbota.
+05:25 Nie wiedzieli, jak konfigurować,
+jak dodawać nowe scenariusze rozmów,
+05:30 ani jak monitorować jego działanie.
+05:32 Nikt im tego nie wytłumaczył.
+05:34 Co gorsza.
+05:35 Nie mieli możliwości zgłaszania uwag
+i sugestii dotyczących funkcjonowania chatbota.
+05:40 Czuli się ignorowani
+i pozbawieni wpływu na zachodzące zmiany.
+05:45 Brak zaangażowania pracowników w proces wdrażania
+05:48 doprowadził do narastającej frustracji i oporu.
+05:52 Klienci, choć początkowo
+obsługiwani sprawnie przez chatbota,
+05:56 bo technologia działała dobrze,
+05:58 zaczęli odczuwać
+negatywne skutki złej organizacji pracy.
+06:03 Ponieważ pracownicy nie wiedzieli,
+kiedy i jak interweniować,
+06:06 zdarzyły się sytuacje,
+w których proste zapytania,
+06:10 które czat mógłby obsłużyć,
+niepotrzebnie trafiały do konsultantów,
+06:14 wydłużając czas oczekiwania.
+06:16 Z kolei bardziej złożone problemy,
+które wymagały ludzkiej interwencji,
+06:20 były błędnie obsługiwane przez chatbota,
+06:23 ponieważ pracownicy nie wiedzieli,
+jak przejąć taką rozmowę.
+06:27 To nie chatbot był problemem,
+ale brak jasnych procedur i podziału obowiązków.
+06:32 Wewnątrz firmy atmosfera była gęsta.
+06:35 Pracownicy czując się zagubieni,
+tracili motywację do pracy.
+06:40 Brak zaufania do kierownictwa pogłębiał kryzys.
+06:43 Zamiast obiecywanego, błyskawicznego usprawnienia,
+06:47 eBlink doświadczył spadku wydajności
+i pogorszenia relacji zarówno z klientami,
+06:52 jak i z własnym zespołem.
+06:55 Studium przypadku eBlink demonstruje,
+że sama technologia, nawet najlepsza,
+07:00 nie gwarantuje sukcesu.
+07:01 Kluczowe dla efektywnego wdrożenia innowacji
+są jasno zdefiniowane cele,
+07:07 określenie jakie konkretne korzyści
+ma przynieść wdrożenie i jak będą one mierzone.
+07:14 Kolejny czynnik to dobór narzędzia do celu,
+07:17 analiza potrzeb firmy i wybór rozwiązania,
+które najlepiej je zaspokoi.
+07:22 Dalej to komunikacja,
+informowanie pracowników
+07:26 o planowanych zmianach
+i ich celach, i wpływie na ich pracę.
+07:31 Ponadto badanie pracowników,
+07:33 zrozumienie ich obaw, oczekiwań
+i poziomu gotowości do zmiany.
+07:39 Kolejne to szkolenia,
+zapewnienie pracownikom wiedzy i umiejętności
+07:43 niezbędnych do efektywnego
+korzystania z nowego narzędzia.
+07:48 Musimy pamiętać o otwartości na uwagi,
+07:52 stworzenie kanałów komunikacji,
+07:54 które pozwolą pracownikom
+zgłaszać swoje spostrzeżenia i sugestie.
+07:59 Trzeba zadbać o zaangażowanie pracowników,
+włączać zespół w proces wdrażania zmian,
+08:05 dając im poczucie wpływu
+i współodpowiedzialności.
+08:10 Popatrzmy, jak model ADKAR
+może nam pomóc w rozwiązaniu problemu,
+08:15 który dotknął pracowników eBlink.
+08:18 ADKAR to akronim powstały od angielskich słów
+08:22 opisujących proces
+przechodzenia ludzi przez zmiany.
+08:25 Awareness –
+czyli świadomość potrzeby wdrożenia zmiany.
+08:29 Desire –
+chęć podjęcia się wysiłku zmiany.
+08:33 Knowledge –
+wiedza jak w nowych warunkach mam funkcjonować.
+08:38 Ability – umiejętności działania
+opanowane na podstawie zdobytej wiedzy.
+08:43 Reinforcement – utrwalenie nowego sposobu,
+aby nie powrócić do starych przyzwyczajeń.
+08:50 Spróbujmy przejść
+przez kolejne elementy modelu ADKAR,
+08:54 stawiając pytania pomocnicze do autodiagnozy
+08:57 zastosowania narzędzi AI
+w Waszych przedsiębiorstwach.
+09:03 Zacznijmy od pierwszego A, czyli awareness.
+09:06 Świadomość.
+09:07 Ten krok ma nam pomóc zrozumieć,
+dlaczego zmiana jest konieczna.
+09:13 Oto pytania pomocnicze.
+09:14 Czy wiesz, dlaczego wdrażamy AI?
+09:17 Czy rozumiesz korzyści,
+jakie AI przyniesie firmie?
+09:21 Czy zdajesz sobie sprawę
+z konsekwencji braku wdrożenia AI?
+09:25 Jak oceniasz swoją świadomość potrzeby
+wdrożenia AI w Twojej firmie w skali od 1 do 5?
+09:32 Jeżeli uzyskałeś
+ocenę 4 lub wyżej, możesz iść dalej.
+09:36 Jeżeli nie, zastanów się, czego Ci brakuje,
+09:40 aby Twoja świadomość
+była na zadawalającym poziomie.
+09:45 Kolejny krok to D, desire, chęci.
+09:48 Ten krok ma ocenić,
+jaką masz motywację do wprowadzenia zmiany.
+09:52 Oto pytania pomocnicze.
+09:54 Czy chcesz
+aktywnie uczestniczyć we wdrożeniu AI?
+09:59 Czy jesteś gotów na wysiłek
+związany z nauką nowych umiejętności?
+10:03 Co Cię motywuje do wdrożenia AI?
+10:06 Jak oceniasz swoją chęć we wdrożeniu AI
+w skali od 1 do 5?
+10:11 Jeżeli uzyskałeś 4 lub wyżej, możesz iść dalej.
+10:15 Jeśli nie, zastanów się, czego Ci brakuje,
+aby Twoja chęć była na zadawalającym poziomie.
+10:22 Po wytworzeniu
+określonego poziomu świadomości i chęci,
+10:26 przyszedł czas na knowledge, wiedzę.
+10:29 Jest to wiedza o korzyściach
+i sposobach zastosowania narzędzi AI,
+10:34 ale także wiedza o tym,
+jak wdrożyć zmianę w firmie.
+10:38 Spróbuj odpowiedzieć sobie
+na następujące pytania pomocnicze.
+10:42 Jakie szkolenia i wsparcie są mi potrzebne?
+10:45 Czy wiesz, jak działa nowe narzędzie AI?
+10:48 Czy rozumiesz proces wdrożenia AI?
+10:51 Jak oceniasz swoją wiedzę
+na temat AI w skali od 1 do 5?
+10:55 Proszę pamiętać, że sama wiedza nie wystarczy,
+aby efektywnie korzystać z narzędzi AI.
+11:00 Potrzebne są jeszcze praktyczne umiejętności.
+11:04 Zdobycie wiedzy
+na poziomie minimum 4 w skali od 1 do 5
+11:08 pozwala przejść do kolejnego kroku.
+11:09 Jeżeli brakuje Ci wiedzy na odpowiednim poziomie,
+koniecznie ją uzupełnij.
+11:15 Drugie A w modelu ADKAR to Ability, umiejętności.
+11:19 Umiejętności posługiwania się nowymi narzędziami,
+ale także umiejętności wdrożenia zmiany.
+11:25 Jak odpowiesz na następujące pytania?
+11:29 Czy masz możliwość ćwiczenia nowych umiejętności?
+11:32 Czy potrafisz wykorzystać AI w swojej pracy?
+11:35 Czy umiesz rozmawiać o AI
+ze swoimi współpracownikami?
+11:40 Jak oceniasz swoje umiejętności
+posługiwania się narzędziami AI w skali od 1 do 5?
+11:46 Podobnie jak poprzednio,
+jeżeli uzyskałeś ocenę 4,
+11:50 możesz już być blisko sukcesu.
+11:52 Jeżeli nie, daj sobie trochę czasu
+na wyćwiczenie nowych umiejętności.
+11:58 Często ludzie,
+mimo podjętych wysiłków przy wprowadzeniu zmian,
+12:03 z czasem wracają do starych przyzwyczajeń.
+12:05 Często nawet nieświadomie.
+12:07 Dlatego ostatni krok w modelu ADKAR –
+Reinforcement, utrwalenie,
+12:12 czyli to zamrożenie nowego sposobu działania,
+12:16 aby nie było możliwości
+powrotu do starych przyzwyczajeń.
+12:19 Oto pytania pomocnicze do Twojej autodiagnozy.
+12:22 Jak utrwalić nowe nawyki?
+12:25 Jak nagradzać postępy?
+12:26 Jak stworzyć kulturę ciągłego doskonalenia?
+12:30 Jak oceniasz swoje przyzwyczajenie
+do nowego standardu pracy w skali od 1 do 5?
+12:35 Jak widzisz,
+wszystkie elementy ADKAR są ważne
+12:39 i muszą być spełnione w odpowiedniej kolejności
+przy odpowiednim poziomie ich natężenia.
+12:45 Ty jako inicjator zmian,
+musisz przejść przez swojego ADKAR-a.
+12:49 Również Twoi współpracownicy muszą go zaliczyć.
+12:53 To samo musi zrobić Twój szef.
+12:57 Spójrzmy, jak model ADKAR moglibyśmy wykorzystać
+w opisywanym przypadku eBlink.
+13:03 Proces wdrożenia podzielimy na trzy fazy.
+13:05 Przygotowania, wdrożenia, utrzymania i rozwoju.
+13:10 Faza przygotowania.
+13:12 Właściwe wdrożenie
+trzeba poprzedzić fazą przygotowania,
+13:16 która ma pomóc zdefiniować stawiane cele,
+dobrać narzędzia
+13:20 i ocenić gotowość do wprowadzenia zmian.
+13:23 Zaczynamy od analizy potrzeb
+i definiowania celów.
+13:28 Musimy zidentyfikować
+konkretne problemy w obsłudze klienta,
+13:32 które chatbot ma rozwiązywać,
+13:35 np. długi czas oczekiwania na odpowiedź
+w sprawie statusu zamówienia
+13:39 czy powtarzające się pytania o rozmiary.
+13:42 Musimy określić mierzalne cele wdrożenia,
+np. skrócenie średniego czasu odpowiedzi o x%,
+13:49 odciążenie konsultantów o y%
+w obsłudze typowych zapytań.
+13:54 Musimy określić,
+które procesy zostaną zautomatyzowane,
+13:58 a które pozostaną w gestii pracowników.
+14:01 I na koniec musimy ustalić budżet na wdrożenie
+i eksploatację nowego narzędzia.
+14:07 Teraz możemy zastanowić się
+nad doborem właściwego narzędzia.
+14:10 Przeanalizujmy dostępne na rynku chatboty
+pod kątem funkcjonalności,
+14:16 możliwości integracji
+z systemami eBlink i łatwości obsługi.
+14:21 Wybierzmy chatbota,
+który najlepiej odpowiada zdefiniowanym celom
+14:24 i potrzebom firmy,
+a nie tylko na podstawie rekomendacji.
+14:29 Zaplanujmy testy rozwiązania
+przed pełnym wdrożeniem.
+14:34 Kiedy wiemy już,
+co będziemy chcieli osiągnąć,
+14:37 oceńmy gotowość zespołu eBlink
+do wprowadzanej zmiany.
+14:41 Zastosujmy nasz model ADKAR.
+14:45 Zaczynamy od awareness.
+14:48 Budujemy świadomość potrzeby wdrożenia chatbota.
+14:52 Zorganizujmy spotkania dla wszystkich pracowników,
+14:56 na którym przedstawione zostaną
+powody wdrożenia chatbota,
+15:00 np. problemy w obsłudze klienta,
+15:03 cele wdrożenia,
+co chcemy osiągnąć dzięki chatbotowi
+15:07 i plan wdrożenia,
+jakie będą kolejne kroki.
+15:11 Musimy pokazać też
+wpływ wdrożenia na pracę zespołu,
+15:15 jak zmienią się ich zadania i korzyści z wdrożenia
+dla firmy i dla pracowników,
+15:20 np. możliwość skupienia się
+na bardziej kreatywnych zadaniach.
+15:25 Udostępnijmy też pracownikom
+materiały informacyjne,
+15:29 na przykład prezentacje,
+listę najczęściej zadawanych pytań.
+15:34 Kolejny krok to desire.
+15:36 Wyzwalamy chęć wdrożenia chatbota.
+15:39 Przeprowadźmy anonimowe ankiety
+lub indywidualne rozmowy z pracownikami,
+15:44 aby poznać ich obawy, oczekiwania
+i sugestie dotyczące wdrożenia.
+15:51 Zidentyfikujmy agentów zmiany, pracowników,
+którzy są pozytywnie nastawieni do innowacji
+15:57 i mogą pomóc w przekonaniu innych.
+15:59 Organizujmy warsztaty, na których pracownicy
+będą mogli wyrazić swoje obawy
+16:04 i uzyskać odpowiedzi na pytania.
+16:08 Podkreślajmy korzyści dla pracowników,
+np. mniej rutynowych zadań,
+16:12 możliwość rozwoju nowych umiejętności.
+16:15 Pozyskanie grona
+chętnych pracowników do nowego sposobu pracy,
+16:20 pozwala przejść do drugiej fazy,
+właściwego wdrożenia.
+16:25 Faza wdrożenia.
+16:27 Zgodnie z modelem ADKAR zaczynamy pracowników
+szkolić i rozwijać ich umiejętności.
+16:33 W zakresie przekazywania wiedzy
+możemy przeprowadzić kompleksowe szkolenia
+16:39 dla pracowników
+z obsługi panelu administracyjnego chatbota.
+16:43 Będą one obejmowały
+między innymi konfigurację chatbota,
+16:47 dodawanie i modyfikowanie scenariuszy rozmów,
+16:50 monitorowanie działania chatbota,
+16:53 przejmowanie rozmów od chatbota,
+rozwiązywanie problemu.
+16:58 Elementem budowania wiedzy będzie też
+przygotowanie instrukcji i materiałów pomocniczych
+17:04 w zakresie nabywania umiejętności.
+17:07 Drugie A w modelu ADKAR,
+17:09 możemy zorganizować warsztaty praktyczne,
+17:12 podczas których pracownicy będą mogli przećwiczyć
+obsługę chatbota w symulowanych sytuacjach,
+17:18 zapewnić wsparcie techniczne
+i merytoryczne w początkowym okresie wdrożenia,
+17:23 czy stworzyć system mentorów.
+17:25 To doświadczeni pracownicy
+wspierający mniej doświadczonych.
+17:29 Aby zachować stały poziom zaangażowania
+pracowników i unikać spadku motywacji,
+17:34 konieczne jest
+zaplanowanie narzędzi komunikacyjnych
+17:37 i utrwalających nowe postawy, czyli reinforcement.
+17:41 W tym celu warto regularnie
+informować pracowników o postępach wdrożenia.
+17:47 Udostępniać kanały komunikacyjne,
+np. forum internetowe, skrzynkę mailową,
+17:52 gdzie pracownicy mogą zgłaszać
+swoje uwagi i sugestie,
+17:56 organizować regularne spotkania zespołu,
+17:58 na których omawiane są
+problemy i sukcesy związane z wdrożeniem,
+18:02 a także wprowadzić system nagród
+i wyróżnień dla pracowników,
+18:06 którzy aktywnie angażują się we wdrożenie
+i osiągają dobre wyniki.
+18:10 Pamiętajmy, aby ciągle monitorować
+18:13 i dokonywać ewaluacji działań chatbota
+oraz wprowadzać niezbędne korekty
+18:17 na podstawie opinii pracowników i kierowników.
+18:20 Tak przygotowani
+możemy przeprowadzić wdrożenie pilotażowe,
+18:25 czyli wdrażamy chatbota
+na ograniczonej liczbie klientów
+18:29 lub dla wybranego segmentu produktów.
+18:32 Dokładnie monitorujemy
+działanie chatbota i reakcji klientów.
+18:36 Zbieramy opinie od pracowników i klientów.
+18:40 Na tej podstawie wprowadzamy poprawki.
+18:43 Po tych korektach
+gotowi jesteśmy na pełne wdrożenie.
+18:48 Stopniowo rozszerzamy zakres działania chatbota
+na wszystkich klientów i produkty.
+18:53 Ciągle monitorujemy
+i optymalizujemy działania chatbota.
+18:57 Regularnie szkolimy
+i aktualizujemy wiedzę pracowników.
+19:02 Utrzymujemy z nimi stałą komunikację.
+19:06 Pełne wdrożenie nie kończy pracy.
+19:09 Pamiętajmy o utrwaleniu zmiany
+i stałym usprawnianiu działania chatbota.
+19:14 Tym samym przechodzimy
+do fazy utrzymania i rozwoju.
+19:20 Ciągłe doskonalenie i utrwalanie zmiany,
+czyli reinforcement w modelu ADKAR,
+19:25 może dokonywać się
+poprzez regularną analizę danych z chatbota,
+19:30 np. wskaźniki satysfakcji klientów,
+19:33 czas odpowiedzi,
+skuteczność rozwiązania problemów,
+19:37 czy poprzez wprowadzanie ulepszeń
+i aktualizacji na podstawie zebranych danych
+19:42 i zmieniających się potrzeb firmy.
+19:45 Utrzymywanie regularnego
+kontaktu z dostawcą chatbota
+19:48 w celu uzyskania wsparcia technicznego
+i informacji o nowych funkcjonalnościach
+19:53 albo cykliczne
+odświeżanie szkoleń dla pracowników.
+19:58 Pamiętajmy o dalszym nagradzaniu
+za zaangażowanie i innowacyjne pomysły.
+20:05 Dla utrwalenia przywołajmy jeszcze raz
+20:07 trzy fazy wdrożenia narzędzi AI
+w opisywanym przypadku.
+20:12 Faza przygotowawcza,
+20:14 jak sama nazwa wskazuje,
+ma nas należycie przygotować do wdrożenia.
+20:18 Ta faza wdrożenia poprzedzona
+20:20 szczegółową komunikacją,
+szkoleniami i wdrożeniem pilotażowym
+20:24 oraz faza utrzymania i rozwoju,
+20:27 dbająca nie tylko
+o zachowanie planowanych wskaźników,
+20:30 ale także o ich poprawę.
+20:34 Właśnie dowiedzieliście się,
+że niewłaściwe zarządzanie zmianą,
+20:38 a nie sama technologia jest czymś,
+co często prowadzi do problemów w organizacjach.
+20:43 Pomocnym narzędziem w przeprowadzeniu
+ludzi przez zmiany jest model ADKAR,
+20:48 który nie tylko
+wskazuje kolejność pracy nad ludźmi,
+20:50 ale także pozwala zidentyfikować
+kluczowe bariery wdrożenia.
+20:54 Jeszcze raz zachęcam
+do wykonania zadań praktycznych
+20:58 i zapraszam do udziału w kolejnych lekcjach,
+które jeszcze bardziej podpowiedzą,
+21:02 jak skutecznie zaplanować
+i wdrożyć narzędzia AI.

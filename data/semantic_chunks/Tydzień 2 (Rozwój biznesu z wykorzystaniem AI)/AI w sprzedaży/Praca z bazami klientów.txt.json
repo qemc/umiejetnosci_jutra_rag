@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Praca z bazami klientów.txt",
+    "chunks_number": 4,
+    "segments_source_count": 36
+  },
+  "chunking_config": {
+    "initial_segments": 36,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 89.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:29",
+      "text": "Cold mailing jest trudny, nie tylko dlatego, że w tym kanale jest coraz większa konkurencja, wynikająca z tego, że coraz więcej firm wysyła do siebie cold maile. Cold mailing jest trudny też dlatego, że jest względnie czasochłonny. Żeby móc wystartować z taką kampanią cold mailingową trzeba najpierw znaleźć firmy, do których chcielibyśmy się odezwać, dowiedzieć się czegoś o tych firmach, znaleźć odpowiednie dane kontaktowe do osób, do których chcielibyśmy się odezwać. Musimy też wiedzieć do jakich osób chcemy się odezwać i dowiedzieć się kto w danej firmie odpowiada za obszar, do którego chcemy w naszym cold mailu nawiązać. Na szczęście jest tak, że AI pomaga ułatwiać sobie, na wybranych odcinkach związanych z przygotowaniami kampanii cold mailingowych, pozwala ułatwiać sobie życie. Pokażę to na przykładzie. Załóżmy, że chcemy odezwać się do firm z branży budowlanej, ale załóżmy też, że chcemy, żeby nasza wiadomość już miała jakiś motyw przewodni. Chcemy, żeby ta wiadomość do czegoś nawiązywała, żeby pokazywała, że my jakąś pracę domową przed wysłaniem tej wiadomości wykonaliśmy. Pokażę to na przykładzie firm budowlanych. Załóżmy, że chcemy odezwać się do firm budowlanych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 15.0,
+          "text": "Cold mailing jest trudny, nie tylko dlatego, że w tym kanale jest coraz większa konkurencja, wynikająca z tego, że coraz więcej firm wysyła do siebie cold maile."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 20.0,
+          "text": "Cold mailing jest trudny też dlatego, że jest względnie czasochłonny."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 38.0,
+          "text": "Żeby móc wystartować z taką kampanią cold mailingową trzeba najpierw znaleźć firmy, do których chcielibyśmy się odezwać, dowiedzieć się czegoś o tych firmach, znaleźć odpowiednie dane kontaktowe do osób, do których chcielibyśmy się odezwać."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 49.0,
+          "text": "Musimy też wiedzieć do jakich osób chcemy się odezwać i dowiedzieć się kto w danej firmie odpowiada za obszar, do którego chcemy w naszym cold mailu nawiązać."
+        },
+        {
+          "start_seconds": 49.0,
+          "end_seconds": 62.0,
+          "text": "Na szczęście jest tak, że AI pomaga ułatwiać sobie, na wybranych odcinkach związanych z przygotowaniami kampanii cold mailingowych, pozwala ułatwiać sobie życie."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 64.0,
+          "text": "Pokażę to na przykładzie."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 74.0,
+          "text": "Załóżmy, że chcemy odezwać się do firm z branży budowlanej, ale załóżmy też, że chcemy, żeby nasza wiadomość już miała jakiś motyw przewodni."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 83.0,
+          "text": "Chcemy, żeby ta wiadomość do czegoś nawiązywała, żeby pokazywała, że my jakąś pracę domową przed wysłaniem tej wiadomości wykonaliśmy."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 86.0,
+          "text": "Pokażę to na przykładzie firm budowlanych."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 89.0,
+          "text": "Załóżmy, że chcemy odezwać się do firm budowlanych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 89.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:29",
+      "end_time": "00:02:57",
+      "text": "Mogę poprosić Google Gemini o to, żeby przygotowało np. listę 50 firm budowlanych. Załóżmy, że chcemy dotrzeć do generalnych wykonawców i chcemy na początek dostać strony internetowe tych firm. Tutaj jeszcze Gemini poprosiło mnie, żebym doprecyzował jedną rzecz. Doprecyzowałem, że to niekoniecznie muszą być największe firmy, że na ten moment wystarczy mi lista takich firm. No i dostałem listę firm z branży budowlanej, razem z ich adresem strony internetowej. Uzyskanie takiej listy zajęło mi kilkanaście sekund. Ręcznie, bez AI musiałbym to pewnie robić, pewnie przez kilkadziesiąt minut. No ale tak jak powiedziałem, chcemy, żeby nasza wiadomość była o czymś, żeby zwiększyć po prostu szansę na to, że nasz potencjalny klient będzie miał poczucie, że my wykonaliśmy pracę domową przed wysłaniem tej wiadomości. I tutaj doprecyzowałem, że lista jest dla mnie okej, że chciałbym stworzyć z tego prostą tabelę, ale chciałbym też, żeby w dodatkowej kolumnie były jeszcze informacje o realizacjach, przykładzie realizacji, które dana firma zrobiła. I dokładnie taką tabelę dostałem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 98.0,
+          "text": "Mogę poprosić Google Gemini o to, żeby przygotowało np. listę 50 firm budowlanych."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 105.0,
+          "text": "Załóżmy, że chcemy dotrzeć do generalnych wykonawców i chcemy na początek dostać strony internetowe tych firm."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 111.0,
+          "text": "Tutaj jeszcze Gemini poprosiło mnie, żebym doprecyzował jedną rzecz."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 117.0,
+          "text": "Doprecyzowałem, że to niekoniecznie muszą być największe firmy, że na ten moment wystarczy mi lista takich firm."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 127.0,
+          "text": "No i dostałem listę firm z branży budowlanej, razem z ich adresem strony internetowej."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 132.0,
+          "text": "Uzyskanie takiej listy zajęło mi kilkanaście sekund."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 139.0,
+          "text": "Ręcznie, bez AI musiałbym to pewnie robić, pewnie przez kilkadziesiąt minut."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 157.0,
+          "text": "No ale tak jak powiedziałem, chcemy, żeby nasza wiadomość była o czymś, żeby zwiększyć po prostu szansę na to, że nasz potencjalny klient będzie miał poczucie, że my wykonaliśmy pracę domową przed wysłaniem tej wiadomości."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 174.0,
+          "text": "I tutaj doprecyzowałem, że lista jest dla mnie okej, że chciałbym stworzyć z tego prostą tabelę, ale chciałbym też, żeby w dodatkowej kolumnie były jeszcze informacje o realizacjach, przykładzie realizacji, które dana firma zrobiła."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 177.0,
+          "text": "I dokładnie taką tabelę dostałem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 265.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:25",
+      "text": "I dzięki temu, jak będę pisał np. do firmy Budimex, to w tej wiadomości będę mógł nawiązać do tego, że ta firma robiła m.in. obwodnicę Starogardu Gdańskiego. Wykonanie takiego researchu zajęłoby mi kolejne kilkadziesiąt minut, a Gemini zajęło to kilkanaście sekund. Tutaj jeszcze doprecyzowałem, to, żeby ta lista zawierała znowu 50 firm. No i tu jest ta finalna lista, która myślę, że dobre kilkadziesiąt minut oszczędziłaby czasu osobie, która musiałaby taką listę ręcznie tworzyć. Jest jeszcze kwestia tego, na ile poprawne są te dane, które AI nam dostarcza. Ja podchodzę do tego w taki sposób, że jak mam taką listę, to staram się losowo sprawdzać kilka rekordów i ręcznie po prostu sprawdzam, czy dana informacja jest prawdziwa. I na bazie tej małej próbki wyrabiam sobie zdanie, na ile ta odpowiedź jest, ta informacja jest prawidłowa. To, co jest jeszcze ważne to to, że modele językowe różnie sobie radzą z tworzeniem długich list. Nie wiem, z jakiego modelu na co dzień korzystasz, z jakiej wersji tego modelu korzystasz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 191.0,
+          "text": "I dzięki temu, jak będę pisał np. do firmy Budimex, to w tej wiadomości będę mógł nawiązać do tego, że ta firma robiła m.in. obwodnicę Starogardu Gdańskiego."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 203.0,
+          "text": "Wykonanie takiego researchu zajęłoby mi kolejne kilkadziesiąt minut, a Gemini zajęło to kilkanaście sekund."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 209.0,
+          "text": "Tutaj jeszcze doprecyzowałem, to, żeby ta lista zawierała znowu 50 firm."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 221.0,
+          "text": "No i tu jest ta finalna lista, która myślę, że dobre kilkadziesiąt minut oszczędziłaby czasu osobie, która musiałaby taką listę ręcznie tworzyć."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 229.0,
+          "text": "Jest jeszcze kwestia tego, na ile poprawne są te dane, które AI nam dostarcza."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 241.0,
+          "text": "Ja podchodzę do tego w taki sposób, że jak mam taką listę, to staram się losowo sprawdzać kilka rekordów i ręcznie po prostu sprawdzam, czy dana informacja jest prawdziwa."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 250.0,
+          "text": "I na bazie tej małej próbki wyrabiam sobie zdanie, na ile ta odpowiedź jest, ta informacja jest prawidłowa."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 258.0,
+          "text": "To, co jest jeszcze ważne to to, że modele językowe różnie sobie radzą z tworzeniem długich list."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 265.0,
+          "text": "Nie wiem, z jakiego modelu na co dzień korzystasz, z jakiej wersji tego modelu korzystasz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 265.0,
+      "end_seconds": 353.0,
+      "start_time": "00:04:25",
+      "end_time": "00:05:53",
+      "text": "Nie wiem też, kiedy oglądasz to wideo, ale ja raczej rekomenduję takie podejście, że gdy zaczynasz w swojej pracy tworzyć listy jakiegoś typu, to zacznij od małych próbek. Czasami jest tak, że 50 rekordów na pierwszy raz to będzie trochę za dużo dla narzędzia, więc za pierwszym razem ja proponuję zacząć od mniejszej próbki albo robić to na raty. Na mniejszej próbce sprawdzić poprawność i potem prosić o kolejną listę, ewentualnie skalować to, co już zrobiłeś. I w ten sposób technologia AI jest w stanie wyręczyć ciebie z tych żmudnych zadań, żmudnych czynności, rzeczy, które trzeba zrobić, żeby zebrać informacje niezbędne do tego, żeby w ogóle uruchomić kampanię. I też ten czas możesz potem wykorzystać na napisanie lepszej wiadomości, bardziej kreatywnej wiadomości albo po prostu na wymyślenie jeszcze sprytniejszego pomysłu na kolejną kampanię. Zwróć też uwagę na to, że przez to, że te informacje o każdej firmie, przykład jakiejś realizacji, że to, że Gemini zrobiło to za nas, to często coś takiego, to, że możemy jakieś informacje uzyskać w łatwy sposób, to jest być albo nie być jakiegoś pomysłu. Niektóre pomysły, które kiedyś były zbyt czasochłonne, teraz przestają być czasochłonne, więc to zwiększa ilość ruchów, które w swoich działaniach sprzedażowo-marketingowych możesz wykonać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 279.0,
+          "text": "Nie wiem też, kiedy oglądasz to wideo, ale ja raczej rekomenduję takie podejście, że gdy zaczynasz w swojej pracy tworzyć listy jakiegoś typu, to zacznij od małych próbek."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 291.0,
+          "text": "Czasami jest tak, że 50 rekordów na pierwszy raz to będzie trochę za dużo dla narzędzia, więc za pierwszym razem ja proponuję zacząć od mniejszej próbki albo robić to na raty."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 301.0,
+          "text": "Na mniejszej próbce sprawdzić poprawność i potem prosić o kolejną listę, ewentualnie skalować to, co już zrobiłeś."
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 317.0,
+          "text": "I w ten sposób technologia AI jest w stanie wyręczyć ciebie z tych żmudnych zadań, żmudnych czynności, rzeczy, które trzeba zrobić, żeby zebrać informacje niezbędne do tego, żeby w ogóle uruchomić kampanię."
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 330.0,
+          "text": "I też ten czas możesz potem wykorzystać na napisanie lepszej wiadomości, bardziej kreatywnej wiadomości albo po prostu na wymyślenie jeszcze sprytniejszego pomysłu na kolejną kampanię."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 348.0,
+          "text": "Zwróć też uwagę na to, że przez to, że te informacje o każdej firmie, przykład jakiejś realizacji, że to, że Gemini zrobiło to za nas, to często coś takiego, to, że możemy jakieś informacje uzyskać w łatwy sposób, to jest być albo nie być jakiegoś pomysłu."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 353.0,
+          "text": "Niektóre pomysły, które kiedyś były zbyt czasochłonne, teraz przestają być czasochłonne, więc to zwiększa ilość ruchów, które w swoich działaniach sprzedażowo-marketingowych możesz wykonać."
+        }
+      ]
+    }
+  ]
+}

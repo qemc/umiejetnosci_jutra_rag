@@ -1,0 +1,100 @@
+00:05 Cześć! Witamy w lekcji o Notebook LM,
+czyli narzędziu AI,
+00:09 które jeden z jego twórców, Steven Johnson,
+nazwał narzędziem do rozumienia rzeczy.
+00:14 Nie chatbotem AI,
+ale narzędziem do rozumienia.
+00:18 I myślę, że to doskonale oddaje jego istotę.
+00:21 Na początek odpowiedzmy sobie na pytanie,
+kiedy sięgać po Notebooka?
+00:25 - To narzędzie AI przyda Wam się przede wszystkim,
+00:29 jeśli po pierwsze
+chcecie pracować na własnych, unikalnych
+00:33 i starannie wyselekcjonowanych źródłach.
+00:35 Dokumentach, notatkach,
+materiałach wideo, plikach audio,
+00:40 wybranych stronach internetowych
+czy filmach na YouTube.
+00:43 - Po drugie,
+jeśli zależy Wam na wiarygodnej ich analizie,
+00:47 dokładności odpowiedzi
+i minimalizowaniu halucynacji.
+00:50 I po trzecie, chcecie przekształcać
+Wasze treści w różne formaty,
+00:55 takie jak podcasty czy prezentacje wideo
+00:58 i, co ważne,
+wchodzić z nimi w interakcje.
+01:01 - Zwróćcie uwagę szczególnie
+na możliwość pracy na wielu własnych źródłach,
+01:06 z jednoczesnym minimalizowaniem halucynacji.
+01:08 - To klucz do zrozumienia
+prawdziwej wartości tego narzędzia
+01:12 i tego, co odróżnia go
+od dobrze znanych Wam chatbotów AI,
+01:17 jak choćby Gemini.
+01:18 - Bo choć oba narzędzia korzystają
+z tego samego, dużego modelu językowego,
+01:22 każde z nich
+zostało dostrojone do zupełnie innych zadań.
+01:26 Notebook jest zoptymalizowany
+pod kątem maksymalnej precyzji odpowiedzi
+01:31 i wierności źródłom, które wprowadzacie.
+01:33 - Ceną za to jest mniejsza kreatywność.
+01:36 W Gemini możemy za to liczyć
+na większą kreatywność odpowiedzi,
+01:40 ale jednocześnie ryzyko potencjalnej halucynacji.
+01:45 - To tak jakbyśmy wybierali
+pomiędzy rzetelnym analitykiem,
+01:48 który trzyma się faktów,
+01:50 a kreatywnym partnerem,
+który przeprowadzi z nami burzę mózgów.
+01:54 - Okej, a teraz zobaczcie,
+jak to wygląda w praktyce.
+01:58 W Notebook LM
+mamy już z Cezarym utworzone notatniki,
+02:03 na których będziemy pracować.
+02:05 Wybierzmy ten, do którego dodałem
+02:07 kilka obszernych źródeł
+o przyszłości rynku e-commerce.
+02:11 Widzicie dodane raporty w PDF,
+filmy z YouTube na ten temat,
+02:16 czy linki do stron internetowych
+i moje własne notatki,
+02:20 na przykład z wybranych newsletterów.
+02:23 - I zamiast analizować je godzinami,
+możemy po prostu zapytać:
+02:28 „podaj mi najważniejsze wnioski,
+jak AI wpłynie na przyszłość rynku e-commerce”.
+02:32 - I po chwili mamy gotową,
+precyzyjną odpowiedź,
+02:36 opartą wyłącznie
+na wybranych przeze mnie materiałach,
+02:40 z przepisami odnoszącymi do konkretnego źródła.
+02:44 - A co, gdybym w oparciu o tę wiedzę
+chciał przeprowadzić burzę mózgów
+02:48 nad zupełnie nową strategią
+dla małego sklepu e-commerce,
+02:51 na przykład ze stylową odzieżą męską?
+02:54 - W tym przypadku moim zdaniem
+kreatywność będzie ważniejsza niż precyzja.
+02:59 Dlatego na tym etapie zadania, zamiast Notebooka
+wykorzystałbym już Gemini lub ChatGPT.
+03:05 Dobrze jest znać różne narzędzia AI,
+03:08 ale jednocześnie wiedzieć z którego skorzystać
+lub jak je łączyć w pracy nad konkretnym zadaniem.
+03:14 - Co dalej?
+03:16 Jeśli znacie już Notebook LM i jego funkcje,
+03:19 sprawdźcie listę use cases,
+które omawiamy w kolejnych materiałach
+03:23 i wybierzcie te,
+które mogą wydać Wam się interesujące.
+03:26 Jeśli jednak
+nie znacie dobrze jeszcze tego narzędzia
+03:29 lub spotykacie się z nim po raz pierwszy,
+03:31 zostańcie z nami
+na pełnym dystansie tej podróży przez Notebook LM.
+03:36 - Naszym celem jest
+nie tylko pokazanie funkcjonalności narzędzia,
+03:40 ale też konkretnych przykładów zastosowań,
+03:43 które świetnie sprawdzają się u nas
+i u osób, z którymi pracujemy.

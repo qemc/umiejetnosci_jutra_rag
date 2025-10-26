@@ -1,0 +1,202 @@
+00:06 Teraz przejdźmy
+do naszej ulubionej funkcji tego narzędzia,
+00:09 czyli możliwości generowania podcastów
+00:12 na podstawie naszych materiałów
+w sekcji "Podsumowanie audio".
+00:17 - Zrobimy to na przykładzie już wykorzystywanego
+notatnika poświęconego technikom negocjacji.
+00:23 - W studio klikamy przycisk „wygeneruj”.
+00:26 Może to zająć kilka minut,
+00:29 dlatego przejdę teraz
+do tak samo przygotowanego wcześniej notatnika,
+00:33 gdzie już taki podcast wygenerowaliśmy.
+00:36 Posłuchajmy.
+00:37 - Witajcie.
+00:39 Dzisiaj zagłębiamy się w temat trudnych rozmów,
+no i negocjacji.
+00:43 - Tak, mamy sporo ciekawych materiałów.
+00:46 - Mamy wywiad z Chrisem Vossem,
+wiesz, tym byłym negocjatorem z FBI
+00:50 i do tego trochę badań akademickich,
+o strategiach w zarządzaniu konfliktem.
+00:55 - Jak widzicie, podsumowanie audio to ożywione
+dyskusje między wygenerowanymi przez AI głosami,
+01:02 które podsumowują
+najważniejsze tematy z dodanych źródeł.
+01:06 - Dzięki temu macie możliwość
+posłuchania podcastu na dowolny temat,
+01:10 gdziekolwiek jesteście.
+01:12 W podróży, w drodze do pracy,
+w domu czy w trakcie treningu.
+01:17 Jest to szczególnie łatwe,
+jeśli posiadacie aplikację mobilną Notebooka.
+01:22 - No i jak jeszcze
+można wykorzystać podsumowanie audio?
+01:26 - Jeżeli macie pod ręką,
+wykorzystajcie swoje CV.
+01:30 Dodajcie je do Notebooka i sprawdźcie,
+01:33 jak dwie osoby z ekscytacją
+rozmawiają o waszej podróży zawodowej.
+01:37 A jak chcecie zrobić komuś miłą niespodziankę,
+poproście ich o CV.
+01:42 Wygenerujcie na tej podstawie podcast
+i podeślijcie im go.
+01:46 - Gwarantuję Wam, że będzie im miło.
+01:48 Mi osobiście do tego zadania trochę bardziej
+sprawdza się wersja podcastów po angielsku.
+01:53 Głosy są wtedy jeszcze bardziej podekscytowane.
+01:57 - No a teraz ważne pytanie.
+01:58 Czy mamy wpływ
+na długość lub kierunek dyskusji podcastu?
+02:03 Oczywiście, że tak.
+02:05 Taką możliwość daje nam funkcja „Dostosuj”.
+02:08 Możemy określić w niej na przykład
+na jakich źródłach lub na jakim zagadnieniu
+02:13 mają skupić się prowadzący rozmowę,
+02:15 do jakiej grupy odbiorców
+powinni dostosowywać treść rozmowy
+02:19 lub wskazać,
+czy podcast powinien być długi czy krótki.
+02:23 - No dobra, a co się stanie,
+jak Notebook dostanie pusty plik?
+02:28 Sprawdźmy to.
+02:30 Dodajemy do źródeł pusty dokument
+bez jakiejkolwiek treści.
+02:36 Nawet nazwijmy go pustka.
+02:42 - Cześć, witamy w naszej dzisiejszej rozmowie.
+02:45 Mamy przed sobą zadanie dość nietypowe.
+02:49 Chodzi o materiał źródłowy
+opisany jako zbiór fragmentów, tytuł „Pustka”.
+02:56 I co najważniejsze,
+nie mamy dostępu do treści.
+03:00 Więc dzisiaj spróbujemy zbadać,
+co właściwie… co można wywnioskować,
+03:06 jakie pytania się rodzą,
+kiedy mamy tylko tyle – tytuł i formę.
+03:10 - Mówią, że z pustego i Salomon nie naleje,
+ale Notebook podcast już wygeneruje.
+03:16 - Czuję Cezary,
+że to stwierdzenie, jakże potężne,
+03:20 będzie nam jeszcze długo towarzyszyć.
+03:22 Ale teraz wróćmy już do naszego notatnika.
+03:25 - Dokładnie.
+03:27 Pokażemy wam coś,
+co wydaje nam się naprawdę magiczne.
+03:30 - Bo jak inaczej określić to, że możemy
+dołączyć do rozmowy z prowadzącymi podcast
+03:36 i dopytać o coś,
+co szczególnie nas interesuje?
+03:39 Aby to zrobić,
+zmienimy język na angielski.
+03:43 Wygenerujemy nasz podcast
+i tak jak poprzednio,
+03:47 zajmie to nam kilka minut.
+03:49 Dlatego przenosimy się do identycznego notatnika,
+03:52 w którym już mamy ten podcast wygenerowany.
+03:55 Posłuchajmy.
+03:56 Okay, so when you think about negotiation
+03:59 what pops into your head like what's
+the metaphor?
+04:01 Is it, you know like going to the dentist
+something you just dread a necessary evil.
+04:06 - Yeah, or maybe something else.
+04:08 - Or is it more like, I don't know,
+playing a game, a fun challenge.
+04:11 Maybe where you strategize to win?
+04:14 - Dobrze.
+04:15 Sprawdźmy w takim razie, co się stanie,
+gdy klikniemy funkcję tryb interaktywny.
+04:21 - Pojawia nam się nowy widok.
+04:24 Klikamy „odtwórz dźwięk”
+i zadajmy mu pytanie w języku angielskim.
+04:34 Negotiation starts in a few minutes.
+04:36 What is the one thing to remember?
+04:40 - Oh wow, ok,
+this is an excellent question and perfect timing.
+04:43 - Absolutely,
+if you've only got a few minutes,
+04:44 what's that one essential thing to lock in?
+04:46 - So we were just about to dive into this,
+but for right now,
+04:48 the absolute quickest win you can get.
+04:51 - It's all about your mindset.
+04:52 Believe you can be better.
+04:53 - Mamy to.
+04:54 Podsumowanie audio to funkcja,
+04:57 która robi na mnie i na Cezarym,
+chyba największe wrażenie.
+05:01 - Tak, szczególnie, że spora część źródeł,
+z których czerpiemy naszą wiedzę,
+05:05 jest dostępna głównie w formie tekstowej,
+05:07 a czasami po prostu
+wolimy posłuchać jakiegoś materiału,
+05:11 kiedy idziemy lub jedziemy
+na trening albo do pracy.
+05:14 Co więcej, w tradycyjnym chatbocie AI
+to ty prowadzisz rozmowę.
+05:18 Powinieneś lub powinnaś wiedzieć, o co zapytać.
+05:22 A tutaj, w trybie podcastu,
+rozmowa toczy się sama.
+05:25 Hostowie prowadzą cię przez temat krok po kroku.
+05:29 - I na koniec bonus,
+czyli podsumowania wideo.
+05:34 - Bo jak nie chce wam się
+czytać ani słuchać tylko podcastu,
+05:38 ale lubicie uczyć się
+przy wykorzystaniu materiałów wizualnych,
+05:42 to tutaj sprawdzą się
+właśnie podsumowania wideo.
+05:46 - Generując podsumowanie,
+weźcie pod uwagę, że narzędzie wykonuje to w tle,
+05:51 więc możecie w tym czasie generować inne elementy
+05:54 lub nawet przechodzić do innych ekranów.
+05:57 - Generowanie zajmuje zazwyczaj kilka minut,
+06:00 więc zajrzyjmy do materiału,
+który wcześniej przygotowaliśmy.
+06:04 - Trudne rozmowy to coś,
+co, no cóż, zdarza się każdemu,
+06:08 ale istnieje pewna sztuka,
+żeby prowadzić je naprawdę skutecznie.
+06:12 W tym materiale
+rozłożymy na czynniki pierwsze sprawdzone taktyki
+06:16 i zajrzymy do nauki, która za nimi stoi.
+06:18 Zmienimy złożony temat
+w proste i praktyczne wskazówki.
+06:22 A to jest myśl,
+która pochodzi, uwaga,
+06:24 od byłego negocjatora FBI do spraw zakładników.
+06:27 - Okej, jak widzimy, przypomina to
+coś w stylu prezentacji na zajęciach.
+06:31 Podcastowy głos ze slajdami.
+06:34 - Przeszliśmy przez to, jak używać Notebooka
+06:37 do zewnętrznych
+materiałów dostępnych w Internecie,
+06:40 które możecie sobie wyszukać.
+06:42 Ale co z naszymi materiałami?
+06:45 W kolejnej części skupimy się już
+na wybranych use case'ach,
+06:49 które wypracowaliśmy
+podczas wielu szkoleń i warsztatów
+06:53 prowadzonych przeze mnie i Cezarego
+właśnie dla firm.
+06:56 - A teraz, jeśli jeszcze
+nie zrobiliście Notebooka z CV, spróbujcie.
+07:01 Alternatywnie zróbcie Notebooka z pustą kartką.
+07:05 - Dlaczego do tego zachęcamy w ten sposób?
+07:08 Jeśli czujecie,
+że dopiero zgłębiacie podstawy narzędzi AI,
+07:13 mamy dla Was szybkie przemyślenie.
+07:15 - Ethan Mollick,
+jeden z badaczy AI na Wharton,
+07:18 ukłuł tezę o tym,
+że aby przekonać się do stosowania
+07:21 w długim okresie i na naszą korzyść narzędzie AI,
+07:24 potrzebujemy spędzić z nimi
+około 10 godzin, żeby się przyzwyczaić.
+07:30 To może być zabawa, grunt, żeby się oswoić.
+07:33 Wrzucanie CV czy pustej kartki
+to taka właśnie zabawa, takie oswajanie smoka.
+07:39 - I pozostaje nam życzyć Wam miłej zabawy.
+07:43 Dajcie znać na Discordzie,
+jakie macie przemyślenia.
+07:46 Do zobaczenia.

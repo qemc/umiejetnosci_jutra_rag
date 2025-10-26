@@ -1,0 +1,106 @@
+00:06 Czas na moment, na który wszyscy czekają.
+00:08 Trenowanie modelu AI.
+00:10 To tutaj maszyna zaczyna
+uczyć się na podstawie dostarczonych danych
+00:14 i dostosowywać swoje predykcje.
+00:17 Najczęstszy błąd?
+00:18 Zbyt skomplikowane modele na samym początku.
+00:21 Wiele zespołów od razu chce
+trenować wielowarstwowe sieci neuronowe,
+00:25 myśląc, że im bardziej zaawansowany model,
+tym lepiej.
+00:28 A prawda jest zupełnie inna.
+00:30 Zamiast zaczynać od czegoś,
+co jest czarną skrzynką,
+00:32 lepiej podejść do tego metodycznie.
+Na początek proste modele.
+00:36 Regresja liniowa, drzewa decyzyjne,
+proste sieci neuronowe.
+00:40 Po co?
+00:41 Bo dzięki nim możemy szybko zrozumieć,
+00:43 czy nasze dane faktycznie pozwalają
+przewidzieć to, na czym nam zależy.
+00:47 To jest zasada Minimum Viable Model, MVM.
+00:50 Tak jak w startupach
+mówi się o Minimum Viable Product,
+00:53 czyli najprostszej wersji produktu,
+00:55 który pozwala sprawdzić,
+czy coś w ogóle ma sens.
+00:58 Tak samo w AI zaczynamy od modelu,
+01:01 który jest łatwy do interpretacji
+i tani do wdrożenia.
+01:04 Co daje nam MVM?
+01:06 Trzy kluczowe rzeczy, które pozwalają nam
+uniknąć błędnych inwestycji czasu i zasobów.
+01:11 Po pierwsze, sprawdzamy jakość danych,
+01:13 zanim zainwestujemy
+w bardziej skomplikowane modele.
+01:15 Jeśli dane są niekompletne, zawierają błędy,
+01:18 są niespójne lub nie mają
+wystarczającej liczby istotnych cech,
+01:21 nawet najlepszy model nie przyniesie wartości.
+01:23 Na tym etapie możemy zobaczyć,
+czy dane faktycznie niosą wartość predykcyjną
+01:27 i czy wymagają dodatkowego przetworzenia,
+np. uzupełnienia brakujących wartości,
+01:32 standaryzacji formatów
+czy lepszego opisu zmiennych.
+01:36 Po drugie, MVM pozwala nam zrozumieć,
+jakie czynniki najmocniej wpływają na predykcję.
+01:41 AI często postrzegane jest jako czarna skrzynka,
+01:44 ale na początkowym etapie kluczowe jest
+zrozumienie mechanizmów decyzyjnych modelu.
+01:49 Może się okazać, że zmienne,
+które uznawaliśmy za istotne,
+01:52 w rzeczywistości nie mają dużego wpływu,
+a za prognozy odpowiadają inne,
+01:56 mniej oczywiste cechy.
+01:58 Jeśli np. budujemy model
+oceniający ryzyko kredytowe,
+02:00 możemy odkryć, że historia kredytowa jest mniej
+istotna niż poziom miesięcznych wydatków klienta.
+02:05 Taka wiedza jest bezcenna
+zarówno dla ulepszania modelu, jak i dla biznesu.
+02:10 Po trzecie, MVM pozwala nam ocenić,
+czy dalsze prace mają sens
+02:14 i czy predykcja jest w ogóle możliwa.
+02:16 Nie wszystkie problemy
+da się skutecznie rozwiązać za pomocą AI,
+02:20 a czasami zależności w danych
+są zbyt chaotyczne lub niestabilne.
+02:23 Jeśli na etapie prostego modelu widzimy,
+że nie ma żadnej wyraźnej struktury w danych,
+02:28 to wdrażanie bardziej zaawansowanych metod
+nie zmieni sytuacji.
+02:31 Przykładowo, jeśli próbujemy
+przewidzieć zachowanie rynku finansowego
+02:35 i okazuje się,
+że dane nie dają żadnej powtarzalnej informacji,
+02:38 nie ma sensu inwestować
+w kosztowne modele deep learningowe.
+02:42 Dzięki minimum viable model
+możemy więc podjąć decyzję,
+02:45 czy idziemy dalej i udoskonalamy model,
+02:47 czy może lepiej zatrzymać projekt na tym etapie
+i poszukać innego podejścia.
+02:52 To szybkie, tanie i efektywne narzędzie
+do testowania realnej wartości AI w biznesie.
+02:58 I jeszcze jedno.
+02:59 Proces trenowania modelu to nie black box.
+03:02 Często ludzie spoza zespołu data science
+traktują AI jak magię.
+03:07 Wkładasz dane, czekasz, potem masz wyniki.
+03:10 To błąd.
+03:11 Trenowanie modelu to proces, który wymaga
+zaangażowania nie tylko technicznych ekspertów,
+03:16 ale też ludzi z biznesu.
+03:18 Bo to oni wiedzą,
+czy model faktycznie odpowiada na potrzeby firmy.
+03:23 Podsumowując,
+nie zaczynajmy od najtrudniejszego.
+03:26 Zacznijmy od prostego modelu,
+który można łatwo zrozumieć,
+03:30 a potem stopniowo go rozwijajmy.
+03:31 To nie tylko oszczędność czasu i pieniędzy,
+03:34 ale też najlepszy sposób na zbudowanie AI,
+które faktycznie działa.

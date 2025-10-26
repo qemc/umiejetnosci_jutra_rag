@@ -1,0 +1,539 @@
+00:05 Cześć, witaj w kolejnej lekcji,
+00:08 w której będziemy
+skupiać się na optymalizacji SEO.
+00:11 Tym razem łączymy mocno treści
+z techniczną optymalizacją.
+00:15 Ja nazywam się Krzysiek Marzec,
+SEO zajmuję się od 2005 roku
+00:20 i będę dzisiaj starał się podzielić z Tobą wiedzą,
+00:23 która pozwoli Ci znacznie ulepszyć stronę.
+00:26 To wiedza, która może się skalować,
+ponieważ im większa jest Twoja strona,
+00:31 im więcej posiadasz treści,
+00:32 tym ważniejsze będą tagi
+takie jak title, description czy h1,
+00:36 w kontekście tego,
+jaką widoczność możesz osiągnąć.
+00:41 Te trzy tagi to najważniejsze elementy,
+które wskazują o tym, o czym jest strona.
+00:48 Oczywiście wiemy,
+że treść na stronie jest super ważna,
+00:50 ktoś inny powie, że linki są ważne,
+00:53 inna osoba powie
+o przygotowaniu technicznym i braku błędów,
+00:56 ale pod kątem tego,
+jaki element treści jest najważniejszy,
+01:00 żeby szybko Google'owi powiedzieć,
+o czym jest dana strona,
+01:03 tagi nie mają sobie równych.
+01:05 Title to tytuł strony,
+01:08 który jest widoczny w kodzie strony
+na nazwie zakładki w przeglądarce,
+01:13 ale w samej wyszukiwarce
+jest właśnie tytułem wyniku wyszukiwania.
+01:18 Czasem Google potrafi ten tytuł dla nas zmienić,
+01:21 zoptymalizować go w inny sposób,
+01:23 więc nie będzie w wynikach wyszukiwania
+1 do 1 ten, który mamy ustawiony na stronie,
+01:28 ale uwaga, mimo tego algorytmicznie to,
+co jest w tym tytule wpisane przez nas,
+01:34 słowa kluczowe, ich kolejność,
+będzie brane pod uwagę właśnie tak,
+01:38 jak to jest w źródle strony.
+01:40 Description to zupełnie inny tag.
+01:43 Jest elementem meta,
+czyli ukrytym na stronie
+01:47 i uwaga, będzie wyświetlał się
+w wynikach wyszukiwania często jako opis,
+01:52 czyli pod wspomnianym wcześniej tytułem.
+01:55 Ale tu znacznie częściej będzie nadpisywany,
+01:58 czyli w Google wynikach wyszukiwania
+będzie się pojawiało coś,
+02:01 co jest najlepszym otoczeniem treści
+dookoła naszego poszukiwanego słowa kluczowego.
+02:07 Czyli zamiast opisu może się pokazać coś,
+co jest bardziej precyzyjnie dobrane.
+02:12 Ale uwaga, w przypadku słów kluczowych,
+dla których opis jest dobrze przygotowany,
+02:17 najczęściej właśnie
+będzie pojawiał się opis, description.
+02:21 I tu mała podpowiedź.
+02:23 W przeciwieństwie do title,
+description nie jest brany pod uwagę
+02:26 samą algorytmiczną
+w kontekście występowania słów kluczowych,
+02:31 czy ich powielania.
+02:32 Będzie to dla nas ważne troszkę,
+02:34 dlatego że jeśli dane słowo kluczowe,
+którego szukamy, występuje w opisie,
+02:39 to mamy szansę na to,
+żeby było pogrubione w wynikach wyszukiwania,
+02:42 czyli znowu podkreślamy rolę opisu jako to,
+co przyciąga kliknięcia użytkowników.
+02:49 No i na koniec tag H1,
+czyli skrócenie od Heading 1,
+02:53 nagłówek pierwszego stopnia,
+on będzie pierwszym z serii nagłówków,
+02:58 potem jest H2, H3 itd.,
+które mówią o tym,
+03:01 cześć, to jest tytuł tej strony,
+to jest coś, co jest najważniejsze,
+03:04 ale uwaga,
+H1 już na stronie pojawia się w treści
+03:07 i najczęściej wizualnie to po prostu
+największy nagłówek, który możemy spotkać.
+03:14 W lekcji skupimy się na tym,
+gdzie szukać potencjału rozwoju,
+03:17 ulepszania tych tagów
+oraz jak pisać je lepiej z Gemini.
+03:22 Pierwsze, co będziemy musieli zrobić,
+to zebrać dużą ilość danych.
+03:27 Użyjemy do tego celu narzędzia Sitebulb.
+03:30 Sitebulb to prosty crawler, czyli narzędzie,
+które pozwala przemierzać całą stronę,
+03:35 poruszać się po niej tak jak roboty Google'a,
+03:38 po konkretnych linkach wewnątrz tej strony
+03:40 i pozwala nam przeanalizować tę stronę
+03:43 pod kątem ogromnej ilości danych,
+analizy parametrów SEO
+03:48 i tu w tym trochę przyspieszonym procesie
+znajdziemy odpowiedzi na wiele pytań,
+03:53 jak daną stronę ulepszyć.
+03:55 Ja wybrałem jedną z przykładowych stron.
+03:57 Polecam Ci zaglądnięcie na samym początku
+tej analizy do zakładki All Hints
+04:01 i sprawdzenie,
+co system podpowiada nam do ulepszenia.
+04:06 Zakładka All Hints również zawiera priorytety,
+04:09 czyli podkreśla coś, co jest dużym błędem
+albo na przykład jest okazją do ulepszeń.
+04:15 Dziś będziemy skupiać się na zakładce On Page
+04:18 i tam będziemy analizować nasze tagi,
+04:22 najważniejsze tagi,
+czyli Title, Description, H1.
+04:25 W tej zakładce
+możesz przejść również do podpowiedzi hints,
+04:29 ale również do parametrów URL
+i wyeksportować je wszystkie do dalszej analizy.
+04:35 Dowiesz się,
+które tytuły są za krótkie, za długie,
+04:39 gdzie są powielone lub na przykład
+jest wiele nagłówków h1 na stronie
+04:43 albo na przykład brakuje ich zupełnie.
+04:47 Ja wyeksportowałem do pliku CSV
+całą listę wszystkich podstron,
+04:53 które zostały wykryte w tym skanie
+i będę je teraz starał się przetwarzać w Gemini.
+04:59 Za każdym razem,
+kiedy zadajesz pytanie w Gemini,
+05:02 możesz dodać tam również konkretny plik,
+jakieś zdjęcie,
+05:06 a tak jak mój przypadek pokazuje,
+możesz dodać również całą bazę danych.
+05:10 Tutaj w prostym formacie CSV.
+05:12 Na podstawie tego pliku poprosiłem Gemini
+o przeanalizowanie wszystkich tytułów.
+05:18 On sam sobie, zauważ,
+poradzi ze znalezieniem informacji,
+05:23 gdzie ten tytuł jest.
+05:24 Mogę to oczywiście opisywać lepiej,
+kiedy ten plik ma gorszą strukturę.
+05:28 I poprosiłem go o ulepszenie tych,
+które mają mniej niż 40 znaków.
+05:32 To jest też podpowiedź, którą daje Sitebulb,
+05:36 że jeśli masz tytuł na mniej niż 40 znaków,
+to być może da się go napisać lepiej.
+05:41 Lepiej pod kątem dodania
+kolejnych słów kluczowych, dodania kontekstu,
+05:46 który spowoduje lepszą klikalność tego wyniku
+albo lepszą widoczność,
+05:50 czy nasycanie słów kluczowych
+w tym wyniku wyszukiwania.
+05:53 Zwróć uwagę na propozycje jakie daje Gemini.
+05:56 Są one świetne.
+05:58 Załóżmy, nazwa Era Innowacji
+wnosi tylko konkretną informację o tytule tej gry.
+06:04 Ale jeżeli ktoś szuka Era Innowacji,
+06:07 może czasem dopisać planszówka, gra planszowa.
+06:09 Możemy uzupełnić kontekst
+i powiedzieć dokładnie o czym jest nasza strona,
+06:14 dopisując go do tytułu.
+06:17 System zaproponował nam wiele różnych ulepszeń.
+06:20 W niektórych przypadkach
+dopisał nazwę tego, co znalazł,
+06:26 a w innych przypadkach dopisał markę,
+czyli tutaj Portal Games,
+06:31 po to, aby wyróżnić się tą marką
+na tle innych wyników wyszukiwania.
+06:36 Zresztą na sam koniec Gemini dokładnie tłumaczy,
+06:40 w jaki sposób ulepszał wspomniane tytuły.
+06:43 Zróbmy teraz podobny eksperyment,
+ale z nagłówkami H1.
+06:48 Z nagłówkami H1
+bardzo często większe okazje mamy wtedy,
+06:51 kiedy w samej H1 jest coś,
+co ma tylko jeden lub dwa wyrazy,
+06:56 tam jest szansa do ulepszania,
+natomiast jeżeli jest tych wyrazów za dużo,
+07:00 w moim przypadku 11,
+również to podpowiedź z narzędzia Sitebulb,
+07:04 będzie bardzo często wtedy coś nie tak.
+07:07 Ten tytuł będzie zbyt długi
+i być może część tego, co jest w tytule,
+07:11 powinno trafiać do treści.
+07:13 System podpowiedział mi konkretne parametry,
+którymi powinienem sugerować się przy budowaniu H1
+07:20 i podpowiedział mi, jak te H1 mogę ulepszyć.
+07:23 I tu uwaga.
+07:25 Ze względu na to, jak twoja strona wygląda,
+07:27 możesz zgodzić się
+lub nie zgodzić się zupełnie z tymi sugestiami.
+07:32 Warto to dobrze przemyśleć.
+07:34 Jeżeli na twojej stronie ładnie wygląda to,
+że pojawia się nazwa produktu,
+07:38 zostaw tak, jak jest.
+07:40 System, który podpowiada,
+że powinna tam być dopisana gra planszowa,
+07:44 sugeruje się tym, że może w ten sposób
+jeszcze bardziej nasycić tym kontekstem,
+07:49 słowem kluczowym, swoje wyniki.
+07:53 Czyli znów, jeżeli ktoś szuka produktu
+i dopisze gra planszowa,
+07:57 masz większą szansę,
+żeby pojawić się w wynikach wyszukiwania.
+08:01 Taki proces jest szczególnie przydatny w momencie,
+08:04 kiedy masz słowa kluczowe,
+które mogą być wieloznaczne,
+08:07 oznaczać różne produkty
+i ten kontekst może ulepszać proces wyszukiwania.
+08:13 Kiedy mówimy o procesie, to zastanów się,
+08:15 jak wykorzystać to,
+co podpowiada nam Gemini,
+08:19 do tego, żeby zrobić swój idealny
+proces tworzenia właśnie nagłówków i tytułów.
+08:24 Jeżeli będziemy cały czas próbowali je generować,
+to będzie to bardzo czasochłonne.
+08:30 Za każdym razem zadawanie pytania,
+musimy mieć jakąś swoją podstawę.
+08:34 Warto stworzyć taką bazę parametrów,
+które najczęściej opisują Twoje produkty,
+08:39 bo to one w kontekście nazwy tego produktu
+08:42 będą powodowały
+lepszą widoczność na kolejne słowa kluczowe.
+08:47 A baza cech
+będzie stanowiła znakomity punkt odniesienia,
+08:52 podczas pisania kolejnych tytułów.
+08:54 Zwróć uwagę, że jeśli opisujesz lodówki,
+to musisz odnieść się do ich wysokości,
+09:01 bo lodówek szukamy po tym,
+09:03 jak wpasują się w naszą już gotową kuchnię
+09:07 albo w jakiś projekt kuchni.
+09:08 I teraz jest to podpowiedź,
+którą możesz zastosować na podstawie opisu,
+09:13 ale również budowania samych kategorii
+i filtrów tych kategorii.
+09:18 Możesz nasycić jeszcze lepiej sam opis lodówki,
+09:21 wyróżniając właśnie
+jej wysokość, szerokość, wagę itd.
+09:27 Bardzo często w tytułach
+podkreślamy takie cechy jak materiał,
+09:31 z jakiego wykonany jest produkt czy jego kolor.
+09:34 Zamiast opisu spodnie dżinsowe,
+dodajmy czarne spodnie dżinsowe,
+09:38 albo spodnie dżinsowe niebieskie, zielone itd.
+09:41 Ułatwimy ich wyszukiwanie.
+09:43 Ktoś powie, można wyszukiwać po obrazach,
+09:46 ale jednak większość wyszukiwań
+będzie odbywała się w formie tekstowej.
+09:50 Pamiętajmy również o tym, że ten nasz materiał
+czy kolor może oznaczać wiele dodatkowych cech.
+09:56 Na przykład, kiedy sprzedajesz biżuterię,
+09:58 analiza tytułów powinna
+obejmować takie parametry jak kamień,
+10:03 który znajduje się w biżuterii,
+powinien być opisany,
+10:06 ale również kamień może
+mieć dla niektórych jeszcze inne znaczenie.
+10:10 Widziałem sklepy,
+które zyskiwały dodatkową widoczność,
+10:13 przypisując kamienie
+do konkretnych znaków zodiaku
+10:18 albo do konkretnych cech,
+które chcemy, żeby dana biżuteria podkreślała.
+10:22 Możemy iść dalej,
+analizując całą niszę, analizując materiały,
+10:27 nagle odkryjemy, że powinniśmy bardzo mocno
+podkreślać cechy takie jak pojemność, zasięg.
+10:33 Wyobraź sobie,
+że opisujesz router Wi-Fi.
+10:36 Podkreślmy,
+który standard Wi-Fi obejmuje ten router,
+10:39 nawet jeśli tego nie ma w jego nazwie,
+10:41 albo podkreślmy jego zasięg,
+jeżeli to jest to router,
+10:45 który wyróżnia się
+właśnie jakimś bardzo dużym zasięgiem
+10:48 i może pokryć całe mieszkanie
+albo działać w trudnych warunkach w biznesie.
+10:52 Na koniec przemyśl pisanie tytułów pod kątem
+zastosowania czy przeznaczenia danego produktu.
+10:59 Na przykład wrzucamy krótką nazwę danego monitora,
+dopisujemy doskonałe dla grafików,
+11:06 albo dla profesjonalistów,
+do nauki, do grania itd.
+11:12 Być może
+wyszukiwanie tego konkretnego modelu
+11:16 wtedy nie będzie opierało się
+tylko o słowo kluczowe związane z jego nazwą,
+11:20 ale również zacznie odpowiadać
+na zapytania bardziej precyzyjne,
+11:25 czyli jaki monitor,
+11:27 i tutaj na przykład nazwa firmy Dell,
+jest dobry dla grafików.
+11:31 Dzięki takiemu podejściu,
+takiej liście cech,
+11:35 którą zbudujesz tworząc kolejne tytuły,
+11:38 za każdym razem budując nowy,
+będziesz miał łatwiejsze zadanie.
+11:44 Ale spokojnie,
+w tym procesie znowu nie jesteśmy sami.
+11:47 Możemy po prostu zapytać Gemini
+11:50 co powinniśmy jeszcze uwzględnić
+w procesie pisania tytułów
+11:54 i tych ukrytych tytułów title
+i nagłówków na stronie H1,
+11:58 żeby były bardziej nasycone.
+12:00 System nie tylko podpowie nam przykłady rzeczy,
+które dorzucimy do naszej listy,
+12:05 ale również pokaże nam zastosowanie.
+12:08 Na przykład opisując grę
+Osadnicy z Katanu – 3-4 graczy,
+12:13 użyjemy szerszej formy.
+12:15 Osadnicy z Katanu –
+gra strategiczna dla 3-4 graczy.
+12:19 Wyobraź sobie teraz użytkownika,
+12:21 który szuka gry
+strategiczne planszowe dla czterech graczy.
+12:25 Znajduje idealną odpowiedź.
+12:26 Wcześniej to słowo gra strategiczna,
+czy nawet gra planszowa,
+12:31 mogło nie istnieć zupełnie ani w tytule,
+ani w innych parametrach opisu tego produktu.
+12:37 Niestety, bardzo często
+oczywiste rzeczy pomijamy.
+12:41 A tu, w procesie optymalizacji
+pod kątem wyszukiwarek,
+12:44 musimy koniecznie je uwzględniać w treści.
+12:48 Wróćmy teraz
+do wspomnianego wcześniej znacznika description.
+12:52 On będzie bardzo ważny
+pod kątem przyciągania kliknięć,
+12:56 dlatego będziemy zastanawiać się,
+jak go napisać, tak jakbyśmy pisali reklamę.
+13:01 W tym zapytaniu wykorzystałem
+kilka cech Gemini, które uważam, że są świetne.
+13:05 Pierwsze, poprosiłem,
+aby Gemini odwiedziło adres,
+13:08 o którym mówię, żeby sprawdziło treść.
+13:11 Oczywiście mógłbym całą tą treść tutaj przekleić,
+ale jest to metoda szybsza,
+13:16 szczególnie kiedy analizuję dziesiątki stron
+po to, aby wygenerować dobre opisy.
+13:21 Po drugie, poprosiłem o to i podkreśliłem,
+13:24 że zależy mi, żeby ten opis
+był przygotowany pod kątem użytkownika,
+13:28 ale również chcę konkretny efekt,
+czyli widoczność na słowo Food Chain Magnate.
+13:35 Ten akurat adres URL
+prezentuje dodatek do tej gry
+13:38 i chciałbym zobaczyć,
+jak Gemini sobie z tym poradzi,
+13:41 ponieważ chciałbym zobaczyć,
+czy nie wpadnie w pułapkę opisując mi produkt,
+13:45 a nie właśnie dodatek do produktu.
+13:48 I podkreślę jeszcze kilka cech na koniec.
+13:50 Pamiętaj o potencjalnym użyciu w opisie.
+13:52 I tu cała przygotowana przeze mnie lista
+podstawowych, takich standardowych elementów,
+13:58 pod kątem których optymalizuję
+kampanię na przykład Google Ads,
+14:01 czy reklamy, których używam w tych systemie.
+14:04 Czyli lista elementów, pod kątem których
+optymalizuję reklamy w Google Ads.
+14:09 Oczywiście lista może być szersza.
+14:11 Możesz zapytać Gemini o zasady,
+takie złote myśli na temat tego,
+14:17 co można by przetestować w samej reklamie
+14:20 pod kątem właśnie optymalizacji
+w kierunku większej ilości kliknięć.
+14:25 Zobaczmy, jak z tym przykładem
+poradził sobie Gemini
+14:28 i oceńmy to pod kątem podmiany,
+uwaga, czasem brakujących opisów,
+14:34 a czasem już gotowych, dobrych opisów.
+14:36 Pierwsze na co zwracamy uwagę
+w wygenerowanych opisach, to emotikony.
+14:40 To tutaj od Ciebie już zależy,
+czy chcesz ich użyć lub nie.
+14:44 Nie wszystkie emotikony, znaki specjalne
+będą działały w wynikach wyszukiwania Google.
+14:50 Natomiast elementy,
+które zastosował Gemini,
+14:53 takie jak użycie słowa kluczowego, czy oparcie się
+o call to action, USP czy VOC – język konsumenta,
+15:01 to już rzeczy,
+które powinniśmy wyłapywać z tych opisów
+15:05 i starać się uczyć na podstawie tego,
+co Gemini wygenerował,
+15:08 samemu stosować je w przyszłości.
+15:10 Być może te opisy będą inspiracją do ulepszania
+samej treści naszej strony internetowej.
+15:17 Ja tutaj powiedziałem stop.
+15:19 Chciałbym to jeszcze bardziej ulepszyć.
+15:21 Chciałbym pójść w kierunku,
+w którym ten opis będzie jeszcze skuteczniejszy.
+15:26 W tym celu zapytałem Gemini,
+15:28 czego ci brakuje,
+żeby jeszcze bardziej ulepszyć opis,
+15:33 który mógłbym zastosować na stronie.
+15:36 To dobra taktyka,
+w której ja pytam AI, czego brakuje,
+15:40 a AI dostaje te informacje
+i może stworzyć jeszcze lepszą treść.
+15:46 Na podstawie tych pytań może się również okazać,
+że będę musiał ulepszyć sam opis na stronie.
+15:52 A ulepszając opis mam możliwość
+użycia tych parametrów
+15:56 w tytule, H1 czy właśnie w description.
+16:00 Postarałem się odpowiedzieć
+od razu na pytanie Gemini,
+16:04 uzupełnić te parametry.
+16:07 W odpowiedzi dostaliśmy konkretne tytuły
+oraz opisy, które możemy wykorzystać.
+16:12 I na tej podstawie mogę przemyśleć właśnie,
+16:15 jak zostały podkreślone konkretne cechy,
+16:18 jak Gemini skupił się
+na pewnych elementach, które mogą nas wyróżniać,
+16:23 np. jak zastosował liczby,
+16:24 a czego tutaj jeszcze może ewentualnie brakować.
+16:27 Właśnie w opisie tego dodatku,
+który znajdziemy na stronie,
+16:31 znajdziemy kilka
+dodatkowych informacji na temat liczb,
+16:35 które my sami możemy zaproponować Gemini
+i poprosić o użycie w kolejnych opisach.
+16:41 Zwróć uwagę również na drobną pułapkę.
+16:43 System napisał tylko w Portal Games,
+16:46 czyli że ta gra
+jest tylko dostępna w tym sklepie.
+16:49 Musimy zweryfikować ten fakt,
+tak jak zawsze weryfikujemy wszystko,
+16:54 co zostanie wygenerowane przez AI.
+16:57 Na sam koniec zauważ,
+że Geminin stara się wyedukować mnie,
+17:01 co zrobił, jak użył języka korzyści
+albo co podkreślił w opisach.
+17:06 To super ważne,
+żeby nie ignorować tych podpowiedzi,
+17:10 tylko właśnie na ich podstawie
+uczyć się tworzyć lepsze opisy.
+17:14 Pokazałem Ci,
+jak ulepszać tytuły, H1, description.
+17:17 To tylko wierzchołek góry lodowej,
+co możemy robić z tymi parametrami.
+17:21 Czasami będziemy szukać za długich, brakujących.
+17:24 Tak jak mówiłem, powielanie się tych parametrów
+nie jest dobre między tymi stronami.
+17:29 To tak zwany duplicate content, duplikacja treści.
+17:32 Ale to nie koniec
+możliwości używania AI, tylko początek.
+17:37 Zwróć uwagę,
+że możemy zaimportować znacznie więcej informacji
+17:41 z wykonanego wcześniej
+skanu w narzędziu Sitebulb do AI
+17:46 i poprosić o konkretne podpowiedzi.
+17:48 Ja na tapetę wziąłem
+zakładkę przekierowania – Redirects,
+17:52 użyłem specjalnego filtra, który pokazuje
+tylko przekierowania wewnątrz tej strony,
+17:58 czyli nie mówi o linkach wychodzących,
+które zostały przekierowane.
+18:01 Wyeksportowałem całą tę listę,
+wrzuciłem do Gemini
+18:05 i poprosiłem, aby sprawdził,
+czy te przekierowania, które tam są, mają sens.
+18:11 Na podstawie dwóch plików, czyli pierwszego,
+który obejmuje całą strukturę
+18:15 wcześniej wyeksportowanych adresów URL
+razem z tytułami, H1 i opisami description,
+18:23 czyli takimi, które będą mówiły o tym,
+co na tej stronie jest,
+18:27 system dodatkowo dostaje listę tych przekierowań,
+18:30 czyli na jaki adres ktoś trafił
+i gdzie zostało to przekierowane
+18:34 i podpowiada mi od razu bardzo ciekawe rzeczy.
+18:37 Osoba początkująca w SEO mogłaby przeoczyć,
+18:40 że pojawia się tam przekierowanie 302,
+które jest przekierowaniem tymczasowym.
+18:45 Jeżeli jest to jakaś ważna strona,
+która miała wcześniej linki,
+18:48 powinna być przekierowana w nowe miejsce
+za pomocą przekierowania 301.
+18:52 Gemini świetnie mi to podpowiedział tutaj.
+18:55 Mogę zapytać też o konkret.
+18:57 Tam dziwne przekierowanie,
+19:00 kategoria gry planszowe
+przekierowuje do strony głównej.
+19:02 To jest ok pod kątem SEO,
+ale zapytam Gemini, czy da się to zrobić lepiej?
+19:07 System znowu przeanalizuje całą strukturę strony,
+19:10 bo dostał ode mnie ją wcześniej w tym pliku
+19:13 i zaproponuje mi konkretne rozwiązanie.
+19:15 Mamy teraz nową kategorię gry planszowe
+19:17 i faktycznie przy dobrym przekierowaniu
+tam powinienem przekierować starą kategorię.
+19:23 Być może tych miejsc jest więcej.
+19:25 Zwróć uwagę, że przekierowania,
+o których mówię tutaj,
+19:29 pochodzą z analizy struktury strony.
+19:32 Kiedy tworzymy przekierowanie,
+19:34 np. nazwę adresu URL konkretnej kategorii
+zmieniamy na inną,
+19:37 ono już nie powinno występować
+w samym przekierowaniu,
+19:41 czyli jest jak gdyby poza systemem.
+19:44 Nie będzie wykryte przy skanie strony.
+19:46 Dlatego podpowiadam Ci,
+że jeśli chcesz mieć pełen obraz swojej strony,
+19:51 to w narzędziach crawlerach,
+takich jak Screaming Frog czy Sitebulb,
+19:56 używaj dodatkowych danych.
+19:58 Na przykład łącz je z Google Analytics 4
+czy z Google Search Console.
+20:02 Gwarantuję Ci, jeśli Twoja strona
+ma już za sobą miesiące czy lata istnienia,
+20:07 to wykryjesz znacznie więcej podstron,
+20:09 szczególnie jeśli za Tobą były jakieś migracje,
+20:12 czyli zmiana konkretnego systemu,
+na którym ta strona działa.
+20:16 Wtedy wykryjesz jeszcze więcej przekierowań,
+20:18 a system Gemini będzie miał jeszcze większe pole
+do popisu w podpowiedziach dla Ciebie,
+20:23 jak te przekierowania poprawić.
+20:26 Mam nadzieję, że widzisz teraz
+znacznie większy potencjał
+20:29 w analizie tych niezwykle ważnych parametrów
+jak title, description czy H1,
+20:35 w kontekście optymalizacji swojej strony
+czy bardzo dużego systemu,
+20:40 czy mniejszej strony wizytówki,
+ale nawet sklepów internetowych.
+20:44 I widzisz również potencjał,
+że po tej analizie,
+20:47 kiedy tylko znajdziesz czas,
+warto zabrać się za inne podpowiedzi,
+20:51 które mogą dawać Tobie crawlery
+czy inne narzędzia SEO,
+20:56 właśnie przy masowej analizie ze wsparciem AI.
+20:59 Życzę samych sukcesów i pierwszych pozycji.
+21:03 Cześć!

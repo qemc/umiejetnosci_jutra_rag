@@ -1,0 +1,80 @@
+00:06 Cześć, witam was bardzo serdecznie.
+00:07 Ja nazywam się Kamil Stanuch,
+a to jest lekcja, która pokaże wam,
+00:11 jak odzyskać najcenniejszy zasób, jaki macie,
+czyli wasz czas.
+00:16 Dzisiaj powiemy głośno i wyraźnie –
+koniec z nudnym kopiuj/wklej.
+00:20 Koniec z powtarzalną ręczną pracą,
+a przynajmniej w pewnych aspektach,
+00:23 ponieważ czas na automatyzację.
+00:25 Ale zanim zaczniemy budować,
+chcę żebyście spojrzeli na te ekrany.
+00:29 To codzienne narzędzia i codzienne problemy.
+00:32 Ktoś wypełnia formularz zapisu na Wasz webinar,
+00:35 musicie ręcznie wysłać mu maila z potwierdzeniem.
+00:37 Macie listę 10,
+a może 100 osób w arkuszu kalkulacyjnym
+00:41 i chcecie wysłać
+do każdej spersonalizowanego maila.
+00:44 Czasem są to godziny ręcznego klepania maili.
+00:48 Albo na przykład Wasz kalendarz
+pęka w szwach od spotkań
+00:52 i każdego ranka musicie go analizować,
+żeby zaplanować dzień.
+00:55 I teraz pewnie myślicie
+o zaawansowanej sztucznej inteligencji.
+00:59 Na pewno wielu z Was słyszało już o agentach AI
+i potężnych możliwościach tych systemów.
+01:04 W kolejnych lekcjach dowiecie się o nich więcej,
+01:07 natomiast warto pamiętać, że do rozwiązania
+właśnie takich codziennych problemów
+01:11 można na początek zastosować prostsze,
+ale niezwykle skuteczne narzędzia.
+01:16 Choć niektóre z nich wykorzystują modele językowe,
+co zaraz pokażemy,
+01:20 nie są to jeszcze w pełni autonomiczni agenci.
+01:23 To raczej inteligentne systemy,
+które zautomatyzują część Waszej pracy
+01:27 i pozwolą zaoszczędzić realne godziny.
+01:30 I właśnie od nich zaczniemy naszą przygodę,
+01:33 bo z pewnością
+przydadzą się w Waszym codziennym życiu.
+01:36 Narzędziem,
+które nam w tym pomoże jest Make.com.
+01:40 Co to jest Make.com?
+01:41 Pomyślcie o tym,
+jak o cyfrowych klockach Lego dla aplikacji.
+01:46 Make to platforma, która pozwala
+łączyć ze sobą setki popularnych narzędzi,
+01:50 jak Gmail, Google Sheets, Slack,
+01:52 czy nawet modele językowe,
+bez pisania ani jednej linijki kodu.
+01:55 No ale jak tego używamy?
+01:57 Tworzymy w nim wizualne scenariusze,
+takie mapy, które mówią, gdy wydarzy się A,
+02:02 automatycznie zrób B, a potem C.
+02:05 No i po co to wszystko?
+02:07 Po to, żeby budować małych,
+wyspecjalizowanych cyfrowych asystentów,
+02:11 którzy wykonują za nas
+te nudne, powtarzalne zadania.
+02:15 24 godziny na dobę, 7 dni w tygodniu
+albo wtedy, kiedy potrzebujemy.
+02:20 Dlaczego Make.com
+jest dobrym narzędziem na początek?
+02:24 Na rynku jest sporo narzędzi
+i rozwiązań pozwalających automatyzować pracę.
+02:30 Make.com jest jednym z prostszych,
+02:33 a poza tym oferuje dosyć hojny darmowy plan
+02:36 z aż tysiącem kredytów miesięcznie
+na wykonanie zadań,
+02:39 co w zupełności wystarczy,
+by przetestować jego możliwości
+02:42 i nauczyć się podstaw.
+02:44 Więc dzisiaj chciałbym, żebyście przestali
+być tylko użytkownikami aplikacji,
+02:49 a stali się początkującymi architektami procesów.
+02:53 Nauczycie się łączyć ze sobą te cyfrowe klocki
+02:56 w działające, automatyczne systemy.
+02:59 Zaczynajmy więc.

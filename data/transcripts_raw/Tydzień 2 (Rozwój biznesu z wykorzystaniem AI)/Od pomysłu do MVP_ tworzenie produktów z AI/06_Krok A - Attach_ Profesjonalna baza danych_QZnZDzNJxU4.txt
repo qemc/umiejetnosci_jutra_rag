@@ -1,0 +1,129 @@
+00:05 Czas na krok A – Attach,
+z naszego frameworku FRAME.
+00:10 Użyjemy do tego narzędzia Supabase.
+00:13 Pomyślcie o Supabase jako o profesjonalnym,
+00:17 skalowalnym mózgu dla naszej aplikacji
+00:20 lub Google Spreadsheets na sterydach.
+00:23 To tutaj będą trafiać wszystkie nasze dane,
+a my będziemy mogli nimi łatwo zarządzać.
+00:28 Co najlepsze, Lovable potrafi zintegrować się
+z Supabase w pełni automatycznie.
+00:33 Nie musicie osadzać zewnętrznego kodu,
+00:36 wydamy teraz Lovable jedno potężne polecenie
+i on zrobi za nas wszystko.
+00:42 W pierwszej kolejności klikamy
+w prawym górnym rogu w przycisk Connect Supabase.
+00:51 Wyświetla nam się pole,
+w którym możemy wybrać projekt,
+00:55 do którego chcemy się podłączyć.
+00:57 Supabase jest darmowe i oferuje możliwość
+stworzenia dwóch baz danych za darmo,
+01:03 co na początek w zupełności wystarczy.
+01:07 Klikam teraz Connect a Project.
+01:09 Jestem już zalogowany,
+więc z pola wybieram organizację.
+01:14 Wybieram projekt.
+01:16 Jeśli nie mamy jeszcze gotowego projektu,
+01:19 możemy z poziomu Lovable kliknąć Create Project.
+01:25 W tym momencie Lovable
+poprosi nas o założenie nowego projektu.
+01:32 Nazwijmy je AI Career Coach.
+01:39 Generujemy hasło,
+którego nikomu nie udostępniamy
+01:44 i tworzymy nowy projekt.
+01:48 I gotowe.
+01:50 Mamy stworzony projekt.
+01:52 Wiem, że wygląda to bardzo skomplikowanie,
+natomiast zupełnie się tym nie przejmujcie.
+01:58 Lovable to potężne narzędzie,
+ale również bardzo intuicyjne
+02:02 i traktujcie je jako bazę,
+która jest w tle, którą będzie zarządzał Lovable.
+02:07 Macie tu również podgląd
+każdej z baz w postaci tabel
+02:11 i szereg innych rzeczy,
+które na pewnym etapie na pewno zrozumiecie
+02:16 i też zagłębicie się.
+02:19 Po stworzeniu nowego projektu
+mogę kliknąć Connect a Project
+02:23 i wybrać nasz AI Career Coach.
+02:29 Lovable sam synchronizuje się z Supabase,
+informuje nas, że Supabase jest podpięty
+02:36 i jesteśmy już gotowi.
+02:39 Zamykam okno i wracam do naszego projektu.
+02:46 Proszę go teraz,
+żeby zamiast Google Forms
+02:50 stworzył natywny komponent
+zapisu dla beta-userów,
+02:56 czyli waiting listę.
+02:57 Po wciśnięciu przycisku
+powinno się wyświetlić okno,
+03:02 w którym użytkownicy zostawią maila.
+03:04 Prosimy go również,
+żeby wykorzystał w tym celu Supabase
+03:08 i żeby dane, czyli e-mail,
+03:10 zapisywały się w nowej kolumnie
+w tabeli beta signups.
+03:17 I zobaczcie, co się teraz dzieje.
+03:19 To uważam,
+że jest najbardziej przełomowe.
+03:21 Lovable nie tylko projektuje dla nas formularz
+03:25 w wersji wizualnej,
+który będzie idealnie pasował do naszego stylu,
+03:29 on w tle pisze za nas cały kod w języku SQL,
+03:33 czyli języku bazy danych,
+którego nie musicie teraz znać
+03:36 i tworzy w bazie całą strukturę.
+03:40 Wyświetla nam ten kod,
+który my możemy zaaplikować,
+03:45 jeśli znacie się na SQL lub chcecie go poznać.
+03:49 Myślę, że jest to dobra inwestycja na przyszłość,
+03:52 ale w przypadku prostszych rozwiązań,
+03:56 Lovable w pełni się tutaj orientuje w tym
+03:59 i zajmie się tym za Was.
+04:03 Klikam teraz Apply Changes.
+04:05 Lovable podpiął się do naszej bazy danych
+04:08 i poinformował nas,
+że stworzył pełen formularz.
+04:11 Przetestujmy go.
+04:13 W tym momencie klikam Start Your Free Trial
+i wyświetla nam się model,
+04:17 czyli tak zwane okienko z polem do wpisania maila.
+04:22 Wpiszmy testowy adres e-mail,
+04:29 klikamy Join Beta Waitlist,
+04:31 informuje nas,
+że e-mail został dodany do bazy danych.
+04:36 Sprawdźmy jednak,
+czy faktycznie te maile lądują w bazie danych,
+04:40 tak jak w przypadku Google Forms.
+04:43 Aby to sprawdzić,
+wchodzimy do Supabase.
+04:47 Jesteśmy w naszym projekcie.
+04:51 Wybieramy edytor tabel.
+04:55 Klikamy beta signups.
+04:59 I gotowe.
+05:00 Nasz formularz działa.
+05:02 Zbiera maile.
+05:03 One lądują w Supabase,
+05:06 który jest niczym innym na tym etapie,
+jak Google Spreadsheets,
+05:11 czy dowolnym arkuszem,
+z którego możemy wyeksportować te maile
+05:15 lub komunikować się,
+kontaktować się z użytkownikami bezpośrednio.
+05:19 I to jest cały proces backendowy,
+który normalnie zająłby pewnie kilka godzin,
+05:26 wymagałby znajomości
+języków programowania jak Python,
+05:30 baz danych SQL,
+a tutaj wystarczy, że zatwierdzimy zmiany.
+05:35 Więc mamy nowy,
+w pełni natywny formularz,
+05:38 który wygląda o niebo lepiej.
+05:41 Ale czy wszystko absolutnie działa?
+05:44 Widzimy, że działa zapis maili,
+05:47 ale aplikacja i oprogramowanie
+zawsze składa się z szeregu innych czynników
+05:53 i aspektów, które warto sprawdzić.
+05:56 I tu przechodzimy do naszego kolejnego kroku,
+czyli Mock.

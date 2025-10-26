@@ -1,0 +1,84 @@
+00:05 Budowanie modelu AI
+to nie tylko kwestia danych i algorytmów.
+00:09 To również zarządzanie ryzykiem.
+00:11 AI może działać dobrze w warunkach testowych,
+00:14 ale co się stanie,
+gdy zacznie podejmować decyzje w rzeczywistości?
+00:18 Błędy w AI mogą kosztować.
+00:20 Czasem pieniądze, czasem reputację,
+a w niektórych przypadkach nawet ludzkie życie.
+00:25 Dlatego zanim wdrożymy model,
+musimy stworzyć tzw. siatkę bezpieczeństwa,
+00:30 która pozwoli nam kontrolować jego działanie
+i zminimalizować ryzyko błędnych decyzji.
+00:35 Wyobraźcie sobie lekarza,
+który przekazuje pacjentowi diagnozę,
+00:38 ale zamiast samemu analizować wyniki badań,
+00:41 korzysta z systemu AI,
+który sugeruje możliwe schorzenia.
+00:44 Model został wytrenowany na milionach przypadków,
+a jego skuteczność jest wysoka.
+00:49 Czy oznacza to, że lekarz może
+bezrefleksyjnie przekazać pacjentowi wynik od AI?
+00:55 Oczywiście, że nie.
+00:56 To właśnie przykład siatki bezpieczeństwa,
+00:58 w której człowiek
+pozostaje ostatecznym decydentem.
+01:01 AI może sugerować diagnozę, ale to lekarz
+bierze odpowiedzialność za jej potwierdzenie,
+01:06 konsultuje się z pacjentem
+i podejmuje decyzję o leczeniu.
+01:09 W sytuacjach,
+gdzie stawką jest ludzkie zdrowie i życie,
+01:12 AI nie może działać autonomicznie.
+01:14 Potrzebna jest kontrola eksperta.
+01:18 Nie każdy system AI wymaga tak ścisłej kontroli.
+01:21 Wyobraźmy sobie inny przypadek.
+01:23 Automatyczne podpowiedzi w czacie.
+01:25 AI analizuje kontekst rozmowy
+i sugeruje użytkownikowi gotowe odpowiedzi.
+01:30 Nawet jeśli czasem system się pomyli
+i nie zrozumie intencji,
+01:33 konsekwencje są niewielkie.
+01:35 Użytkownik po prostu zignoruje sugestie
+i wpisze własną wiadomość.
+01:40 Dlatego tak ważne jest dopasowanie poziomu nadzoru
+do wagi decyzji, jakie podejmuje AI.
+01:46 Wykorzystujemy do tego matrycę ryzyka AI,
+01:49 która pomaga określić,
+kiedy model może działać samodzielnie,
+01:52 a kiedy konieczna jest interwencja człowieka.
+01:55 Jeśli mamy wysoką stawkę i niską dokładność,
+model powinien jedynie sugerować decyzje,
+02:00 a człowiek powinien je zatwierdzać.
+02:02 Przykład?
+02:03 AI przewiduje,
+którzy pacjenci mogą źle zareagować na lek,
+02:06 ale lekarz musi potwierdzić
+każdą zmianę w terapii.
+02:09 Gdy stawka jest wysoka,
+ale model jest bardzo dokładny,
+02:12 możemy pozwolić mu
+działać nieco bardziej autonomicznie,
+02:15 ale nadal pod okiem człowieka.
+02:17 Przykład?
+02:18 Systemy wykrywające oszustwa finansowe w bankach.
+02:20 AI może wskazywać
+i blokować podejrzane transakcje,
+02:24 ale to analityk nadal
+weryfikuje je przed zamrożeniem konta.
+02:27 Z kolei, gdy stawka jest niska
+i dokładność modelu niewielka,
+02:31 najlepiej całkowicie zignorować wyniki AI
+i polegać na ludziach.
+02:34 Tak dzieje się np. w przypadku systemów,
+02:36 które próbują odpowiadać
+na komentarze w social media,
+02:39 ale często błędnie interpretują ton wypowiedzi.
+02:42 Jeśli jednak stawka jest niska,
+a dokładność wysoka,
+02:45 możemy w pełni zautomatyzować proces.
+02:47 Przykład? AI, który rekomenduje
+utwory w serwisach streamingowych.
+02:51 Nawet jeśli model się pomyli,
+użytkownik po prostu pominie dany utwór.

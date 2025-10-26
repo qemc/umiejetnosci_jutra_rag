@@ -1,0 +1,177 @@
+00:06 Pierwsza automatyzacja,
+wprawdzie prosta, ale skuteczna
+00:10 i być może pomocna w wielu przypadkach,
+jest za nami.
+00:14 Obsłużyliśmy jedno zdarzenie,
+00:17 czyli formularz zapisu
+i mail z potwierdzeniem.
+00:21 Ale co jeśli chcemy
+przetworzyć wiele danych naraz?
+00:25 Na przykład wysłać spersonalizowane maile
+do całej listy osób z Arkusza Google.
+00:30 To bardzo częsty przypadek,
+00:32 kiedy mamy wielu respondentów,
+nie dysponujemy może systemem mailingowym,
+00:38 ponieważ to są nasi znajomi albo pracownicy,
+ale chcemy te maile lekko spersonalizować.
+00:44 To bardzo częsty przypadek.
+00:46 Ręczna wysyłka zajęłaby nam trochę czasu.
+00:48 Musielibyśmy otworzyć każdego maila,
+00:51 napisać go
+i wysłać do każdego z naszych przyjaciół.
+00:55 W Make postaramy się zrobić to szybciej.
+00:58 Tu mam przygotowany
+Google Spreadsheets z zadaniami.
+01:02 Załóżmy, że nie mamy żadnego oprogramowania
+do zarządzania taskami.
+01:07 Przygotowałem sobie
+taki przykładowy Google Spreadsheets,
+01:11 w którym mamy imię, nazwisko,
+e-mail, zadanie oraz deadline.
+01:15 Cel chcemy wysłać
+do ponad 10 osób spersonalizowanego maila,
+01:20 w którym każdej z tych osób
+wskażemy jej zadanie oraz deadline.
+01:26 Jak to zrobić?
+01:27 Zaczynamy od modelu Google Sheets,
+który pobierze wszystkie dane z naszego arkusza.
+01:35 W tym celu wybieramy Search Rows.
+01:42 Make ponownie prosi nas o wybranie konta,
+które musimy autentykować.
+01:53 Potem jak zautentykowaliśmy aplikację,
+01:55 tzn. daliśmy jej dostęp
+do Google Sheets w naszym Google Drive,
+01:59 musimy wybrać spreadsheet,
+którym chcemy operować.
+02:03 W tym przypadku jest to zadania,
+ponieważ tak nazwałem nasz plik.
+02:08 Ma on tutaj też zakładkę zadania,
+którą też musimy określić.
+02:16 Jest to istotne,
+ponieważ to będzie źródło danych,
+02:19 z którego Make pobierał będzie dane.
+02:25 I klikamy SAVE.
+02:26 I dla pewności
+po podłączeniu tego pierwszego klocka,
+02:31 żeby sprawdzić,
+czy faktycznie pobiera poprawnie dane,
+02:34 możemy kliknąć prawym przyciskiem
+RUN THIS MODULE ONLY.
+02:38 W tym momencie Make odpali ten pojedynczy moduł
+i zwróci nam wszystkie dane.
+02:45 Jak widzicie, bardzo ładnie
+zaciągnął wszystkie poszczególne rekordy.
+02:51 Jest tutaj 10 rekordów,
+mamy wylistowane wszystkie dane.
+02:56 I teraz dodajemy, tak jak poprzednio,
+moduł Gmail z akcją SEND AN EMAIL.
+03:01 Lub dla bezpieczeństwa
+w tym przypadku poproszę go o CREATE A DRAFT,
+03:05 czyli zamiast wysyłać maile,
+stworzy nam wersje robocze.
+03:10 Dlaczego proponuję to rozwiązanie na początek?
+03:14 Ponieważ kiedy uczymy się nowego narzędzia,
+03:16 lepiej nie dawać pełnego dostępu do wysyłki maili,
+03:21 tylko stworzyć te wersje robocze,
+które możemy wysłać.
+03:25 Wiadomo, że nie jest to pełna automatyzacja,
+03:28 ale zaoszczędza nam trochę czasu,
+a mamy bezpieczeństwo i pewność,
+03:32 że nie wysłaliśmy przypadkiem błędnych maili,
+03:37 ponieważ wszystkie aplikacje,
+czasem zdarzają im się błędy
+03:41 lub czasem my możemy popełnić błąd w konfiguracji,
+03:44 więc bądźmy ostrożni.
+03:51 Klikam więc Gmail,
+wybieram z możliwych opcji CREATE A DRAFT.
+03:57 W pierwszej kolejności prosi nas
+o wybór foldera z naszej skrzynki pocztowej.
+04:03 W tym przypadku weźmy wersje robocze,
+ponieważ zdecydowaliśmy się stworzyć drafty maili.
+04:10 W dalszej kolejności wybieramy adresata
+04:13 i podobnie jak poprzednio
+nie wpisujemy tutaj maila,
+04:17 tylko zaznaczamy daną zmienną.
+04:21 W tym przypadku jest to kolumna C,
+w której znajdują się maile.
+04:36 Make działa bardzo inteligentnie,
+04:38 to znaczy wiedząc, że ma wiele rekordów,
+04:41 sam iteruje po wszystkich rekordach
+w naszym Arkuszu Kalkulacyjnym,
+04:44 trochę jak taśma produkcyjna.
+04:46 Make weźmie pierwszy wiersz,
+wyślę dla niego maila,
+04:50 potem weźmie drugi wiersz,
+wyślę kolejnego maila itd., aż do końca listy.
+04:55 Zmapowaliśmy więc odbiorcę.
+04:58 W temacie maila możemy wpisać dowolną treść.
+05:03 W polu content wpisujemy treść maila.
+05:06 W tym przypadku
+chcemy go już nieco bardziej spersonalizować,
+05:11 czyli użyć zmiennych imię, zadanie i deadline.
+05:16 Pokażę Wam, jak to zrobić.
+05:33 Wiem, że mail
+jest trochę suchy i mało sympatyczny,
+05:39 ale pamiętajcie, że na razie
+chcemy tylko przetestować, czy to działa.
+05:43 Chcę Wam pokazać metodę,
+jak Make operuje
+05:46 i żebyśmy przetestowali go.
+05:50 Po wypełnieniu wszystkich pól klikamy SAVE
+05:56 i pora znów przetestować nasz scenariusz.
+06:01 Uruchamiamy.
+06:07 I spójrzcie teraz na licznik operacji.
+06:09 Make przetwarza każdy wiersz osobno
+06:11 i w kilka sekund w zasadzie przygotowaliśmy
+w pełni spersonalizowane maile.
+06:17 Sprawdźmy, czy faktycznie
+znalazły się one w naszej skrzynce odbiorczej.
+06:26 Wracamy w tym celu do naszej
+skrzynki pocztowej, odświeżamy i udało się.
+06:33 Mamy wszystkie drafty maili przygotowane,
+06:36 kliknijmy, żeby zobaczyć.
+06:39 Jest.
+06:40 Mamy to.
+06:41 Jest tylko jeden problem.
+06:43 Tak jak widzicie, wpisałem wszystkie nasze
+zmienne i parametry do pola content,
+06:52 ale niestety mail wyświetlił się
+tak jakby był napisany w jednej linii.
+06:57 Musimy w tym celu użyć znaczników HTML,
+07:01 nie jest to takie skomplikowane,
+07:03 po to, żeby powiedzieć Gmailowi,
+jak ma sformatować tego maila,
+07:08 czyli wprowadzić poszczególne spacje albo entery.
+07:15 Pokażę Wam, jak to zrobić.
+07:23 W tym celu operujemy znacznikami z HTML,
+07:28 które wskazują nam, gdzie są nowe linie.
+07:48 Zapisaliśmy nowy format.
+07:52 Możemy skasować nasze dotychczasowe wersje robocze
+07:56 i spróbujemy
+jeszcze raz uruchomić nasz scenariusz.
+08:08 Sprawdźmy wersje robocze.
+08:11 Nasze drafty wyświetliły się.
+08:14 Jak widzicie, wygląda to lepiej.
+08:17 Wiem, że posługiwanie się tagami HTML
+nie jest tak przyjemne
+08:22 i być może nie jest to tak intuicyjne,
+ale tak działa make.com.
+08:26 Daje to natomiast też możliwości,
+żeby lekko ulepszyć naszego maila.
+08:32 Możemy użyć bolda, możemy użyć pochyleń,
+możemy umieścić tutaj linki.
+08:40 Pamiętajcie,
+że jest to jednorazowa intuicja,
+08:43 natomiast raz przygotowany taki template,
+możemy używać już co tydzień,
+08:48 czy w dowolnych interwałach czasowych.
+08:51 Ten przykład automatyzacji
+akurat nie jest może czymś,
+08:55 co chcielibyśmy regularnie wykonywać
+codziennie, czy co tydzień.
+08:58 Być może jest to coś co chcemy zrobić ad hoc,
+czyli kiedy potrzebujecie
+09:03 przygotować np. 100 maili
+09:05 albo coś wykonać w powtarzalnych ilościach.
+09:10 No to wtedy taka iteracja pewnie się przyda
+09:15 i może okazać się pomocna.

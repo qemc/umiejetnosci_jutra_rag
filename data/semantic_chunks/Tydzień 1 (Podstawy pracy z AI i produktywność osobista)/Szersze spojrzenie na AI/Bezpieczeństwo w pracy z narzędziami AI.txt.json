@@ -1,0 +1,416 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Szersze spojrzenie na AI",
+    "video_name": "Bezpieczeństwo w pracy z narzędziami AI.txt",
+    "chunks_number": 6,
+    "segments_source_count": 66
+  },
+  "chunking_config": {
+    "initial_segments": 66,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 86.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:26",
+      "text": "Na co dzień korzystamy z narzędzi AI, ale często nie zastanawiamy się, jakie dane udostępniamy i jakie mogą być tego konsekwencje. W tej lekcji dowiesz się, jak narzędzia AI wykorzystują dane, które wprowadzamy i jak dbać o swoje dane w tych aplikacjach. Zacznijmy od tego, czym tak właściwie jest prywatność i bezpieczeństwo. Prywatność to Twoje prawo do kontroli nad tym, jak Twoje dane są zbierane, przechowywane i wykorzystywane. Gdy korzystasz z aplikacji AI, wprowadzasz dane, które mogą obejmować Twoje imię, lokalizację, historię wyszukiwania czy preferencje. Bezpieczeństwo oznacza ochronę tych danych przed nieautoryzowanym dostępem, modyfikacją lub utratą. To także zapobieganie atakom, jak np. kradzież danych czy wprowadzenie szkodliwych danych do systemów AI. Dobrze, przejdźmy teraz do podstawowych zasad, o których powinniśmy pamiętać, chcąc chronić nasze dane i ich prywatność. Po pierwsze, wprowadzając dane do jakichkolwiek narzędzi udostępnianych w Internecie, powinniście zadać sobie pytanie, czy jest to na pewno konieczne i czy jest to bezpieczne. Narzędzia sztucznej inteligencji nie stanowią tutaj wyjątku. Nie wprowadzajcie żadnych danych, które nie są niezbędne do uzyskania pożądanego wyniku czy skorzystania z danej funkcjonalności narzędzia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "Na co dzień korzystamy z narzędzi AI, ale często nie zastanawiamy się, jakie dane udostępniamy i jakie mogą być tego konsekwencje."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 22.0,
+          "text": "W tej lekcji dowiesz się, jak narzędzia AI wykorzystują dane, które wprowadzamy i jak dbać o swoje dane w tych aplikacjach."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 26.0,
+          "text": "Zacznijmy od tego, czym tak właściwie jest prywatność i bezpieczeństwo."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 34.0,
+          "text": "Prywatność to Twoje prawo do kontroli nad tym, jak Twoje dane są zbierane, przechowywane i wykorzystywane."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 42.0,
+          "text": "Gdy korzystasz z aplikacji AI, wprowadzasz dane, które mogą obejmować Twoje imię, lokalizację, historię wyszukiwania czy preferencje."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 48.0,
+          "text": "Bezpieczeństwo oznacza ochronę tych danych przed nieautoryzowanym dostępem, modyfikacją lub utratą."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 55.0,
+          "text": "To także zapobieganie atakom, jak np. kradzież danych czy wprowadzenie szkodliwych danych do systemów AI."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 63.0,
+          "text": "Dobrze, przejdźmy teraz do podstawowych zasad, o których powinniśmy pamiętać, chcąc chronić nasze dane i ich prywatność."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 74.0,
+          "text": "Po pierwsze, wprowadzając dane do jakichkolwiek narzędzi udostępnianych w Internecie, powinniście zadać sobie pytanie, czy jest to na pewno konieczne i czy jest to bezpieczne."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 78.0,
+          "text": "Narzędzia sztucznej inteligencji nie stanowią tutaj wyjątku."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 86.0,
+          "text": "Nie wprowadzajcie żadnych danych, które nie są niezbędne do uzyskania pożądanego wyniku czy skorzystania z danej funkcjonalności narzędzia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 86.0,
+      "end_seconds": 169.0,
+      "start_time": "00:01:26",
+      "end_time": "00:02:49",
+      "text": "Zachowajcie szczególną uwagę w przypadku danych osobowych i innych danych wrażliwych, takich jak np. imię, nazwisko, dane adresowe, numer telefonu, dokumenty medyczne i numery kart kredytowych. Ponieważ z pewnością nie chcielibyście, aby te dane zostały ujawnione w wycieku lub wykorzystane w inny nieautoryzowany przez Was sposób, w tym do podszywania się pod Was czy do innego rodzaju oszustwa. A co jeżeli podanie takich danych jest uzasadnione i konieczne? Takie sytuacje mogą się oczywiście zdarzyć. Wtedy koniecznie zapoznajcie się z politykami prywatności i zasadami wykorzystywania Waszych danych. Jeżeli macie jakiekolwiek wątpliwości co do wiarygodności autorów aplikacji lub treści tych polityk, zrezygnujcie z wykorzystania ich i poszukajcie alternatywnego rozwiązania. Teraz możemy zadać sobie pytanie, jak w takim razie narzędzia AI wykorzystują dane, które wprowadzamy. Wiele osób zastanawia się, czy jeśli wprowadzą jakąś informację do narzędzia opartego na AI, ta sama informacja pojawi się później, gdy ktoś inny będzie szukał podobnych odpowiedzi. W dobie cyfrowych technologii nie zawsze łatwo jest zrozumieć, co dzieje się z naszymi danymi po ich wprowadzeniu. Niestety, nie ma na to pytanie uniwersalnej odpowiedzi. Wiele zależy od twórców aplikacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 101.0,
+          "text": "Zachowajcie szczególną uwagę w przypadku danych osobowych i innych danych wrażliwych, takich jak np. imię, nazwisko, dane adresowe, numer telefonu, dokumenty medyczne i numery kart kredytowych."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 113.0,
+          "text": "Ponieważ z pewnością nie chcielibyście, aby te dane zostały ujawnione w wycieku lub wykorzystane w inny nieautoryzowany przez Was sposób, w tym do podszywania się pod Was czy do innego rodzaju oszustwa."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 117.0,
+          "text": "A co jeżeli podanie takich danych jest uzasadnione i konieczne?"
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 120.0,
+          "text": "Takie sytuacje mogą się oczywiście zdarzyć."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 126.0,
+          "text": "Wtedy koniecznie zapoznajcie się z politykami prywatności i zasadami wykorzystywania Waszych danych."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 138.0,
+          "text": "Jeżeli macie jakiekolwiek wątpliwości co do wiarygodności autorów aplikacji lub treści tych polityk, zrezygnujcie z wykorzystania ich i poszukajcie alternatywnego rozwiązania."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 144.0,
+          "text": "Teraz możemy zadać sobie pytanie, jak w takim razie narzędzia AI wykorzystują dane, które wprowadzamy."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 156.0,
+          "text": "Wiele osób zastanawia się, czy jeśli wprowadzą jakąś informację do narzędzia opartego na AI, ta sama informacja pojawi się później, gdy ktoś inny będzie szukał podobnych odpowiedzi."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 163.0,
+          "text": "W dobie cyfrowych technologii nie zawsze łatwo jest zrozumieć, co dzieje się z naszymi danymi po ich wprowadzeniu."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 166.0,
+          "text": "Niestety, nie ma na to pytanie uniwersalnej odpowiedzi."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 169.0,
+          "text": "Wiele zależy od twórców aplikacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 169.0,
+      "end_seconds": 257.0,
+      "start_time": "00:02:49",
+      "end_time": "00:04:17",
+      "text": "Właśnie dlatego powinniśmy zapoznać się z politykami prywatności obowiązującymi w stosunku do wykorzystywanych przez nas narzędzi. To, co dzieje się z naszymi danymi, powinno być w nich dokładnie opisane. Zasady prywatności powinny gwarantować użytkownikom co najmniej, że ich dane nie są automatycznie udostępniane innym użytkownikom, a modele AI, które są trenowane na określonych zbiorach danych, nie wykorzystują do tego danych użytkowników bez udostępnienia im odpowiedniej informacji na ten temat. Co to znaczy? Po pierwsze, jeśli wprowadzisz jakąś informację do narzędzia AI, np. opis projektu lub preferencje, te dane będą używane tylko do przetwarzania Twojego zapytania. Powinny być przechowywane w ramach Twojej interakcji z narzędziem AI i nie powinny być udostępniane innym osobom, ani trafiać do publicznych baz danych. Po drugie, odpowiedzialnie trenowane modele AI mogą zgodnie z polityką prywatności korzystać z danych użytkowników np. do ulepszania jakości odpowiedzi, ale bez łączenia ich z indywidualnym kontem czy umieszczania w bazach danych dostępnych dla innych. Warto pamiętać, że nasze dane, jeśli nie są odpowiednio chronione, mogą zostać ujawnione na skutek kradzieży lub wycieku. Jak już wspominałem, może to prowadzić do poważnych konsekwencji, takich jak kradzież tożsamości czy nadużycia finansowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 177.0,
+          "text": "Właśnie dlatego powinniśmy zapoznać się z politykami prywatności obowiązującymi w stosunku do wykorzystywanych przez nas narzędzi."
+        },
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 181.0,
+          "text": "To, co dzieje się z naszymi danymi, powinno być w nich dokładnie opisane."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 201.0,
+          "text": "Zasady prywatności powinny gwarantować użytkownikom co najmniej, że ich dane nie są automatycznie udostępniane innym użytkownikom, a modele AI, które są trenowane na określonych zbiorach danych, nie wykorzystują do tego danych użytkowników bez udostępnienia im odpowiedniej informacji na ten temat."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 202.0,
+          "text": "Co to znaczy?"
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 214.0,
+          "text": "Po pierwsze, jeśli wprowadzisz jakąś informację do narzędzia AI, np. opis projektu lub preferencje, te dane będą używane tylko do przetwarzania Twojego zapytania."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 223.0,
+          "text": "Powinny być przechowywane w ramach Twojej interakcji z narzędziem AI i nie powinny być udostępniane innym osobom, ani trafiać do publicznych baz danych."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 241.0,
+          "text": "Po drugie, odpowiedzialnie trenowane modele AI mogą zgodnie z polityką prywatności korzystać z danych użytkowników np. do ulepszania jakości odpowiedzi, ale bez łączenia ich z indywidualnym kontem czy umieszczania w bazach danych dostępnych dla innych."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 249.0,
+          "text": "Warto pamiętać, że nasze dane, jeśli nie są odpowiednio chronione, mogą zostać ujawnione na skutek kradzieży lub wycieku."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 257.0,
+          "text": "Jak już wspominałem, może to prowadzić do poważnych konsekwencji, takich jak kradzież tożsamości czy nadużycia finansowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 257.0,
+      "end_seconds": 341.0,
+      "start_time": "00:04:17",
+      "end_time": "00:05:41",
+      "text": "Dlatego dbanie o bezpieczeństwo danych w aplikacjach AI jest kluczowe. Co możecie zrobić w tym zakresie? Jak mogliście już usłyszeć, czytajcie polityki prywatności. Przed użyciem jakiejkolwiek aplikacji AI sprawdźcie, jakie dane są przez nią zbierane i jak są wykorzystywane. Przykładowo, w aplikacjach takich jak Gemini Google wyjaśnia, że przechowuje dane przez określony czas i pozwala na ich usuwanie. W prosty sposób możecie zapoznać się z tymi informacjami w Centrum Prywatności dotyczącymi aplikacji z Gemini. Kolejna wskazówka to używajcie odpowiednich ustawień prywatności. Pamiętajcie, że aplikacje stworzone z poszanowaniem prywatności danych pozwalają Wam na pełną kontrolę nad tym, co się dzieje z Waszymi danymi. I w końcu unikajcie wprowadzania danych wrażliwych. Przekazywanie prywatnych danych, takich jak adresy e-mail czy dane finansowe, powinno być ograniczone do minimum. Zamiast tego używajcie ogólnych danych, które w przypadku wycieku nie stanowią zagrożenia. Przejdźmy teraz do kolejnego aspektu, związanego bardziej z naszym życiem zawodowym. Odpowiedzialność za dane i bezpieczeństwo może bowiem wyglądać inaczej, w zależności od tego, czy jesteś konsumentem, czy reprezentujesz przedsiębiorstwo. Także w przypadku rozwiązań AI warto trzymać się ogólnie obowiązującej zasady.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 261.0,
+          "text": "Dlatego dbanie o bezpieczeństwo danych w aplikacjach AI jest kluczowe."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "Co możecie zrobić w tym zakresie?"
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 267.0,
+          "text": "Jak mogliście już usłyszeć, czytajcie polityki prywatności."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 275.0,
+          "text": "Przed użyciem jakiejkolwiek aplikacji AI sprawdźcie, jakie dane są przez nią zbierane i jak są wykorzystywane."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 284.0,
+          "text": "Przykładowo, w aplikacjach takich jak Gemini Google wyjaśnia, że przechowuje dane przez określony czas i pozwala na ich usuwanie."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 291.0,
+          "text": "W prosty sposób możecie zapoznać się z tymi informacjami w Centrum Prywatności dotyczącymi aplikacji z Gemini."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 295.0,
+          "text": "Kolejna wskazówka to używajcie odpowiednich ustawień prywatności."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 304.0,
+          "text": "Pamiętajcie, że aplikacje stworzone z poszanowaniem prywatności danych pozwalają Wam na pełną kontrolę nad tym, co się dzieje z Waszymi danymi."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 308.0,
+          "text": "I w końcu unikajcie wprowadzania danych wrażliwych."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 315.0,
+          "text": "Przekazywanie prywatnych danych, takich jak adresy e-mail czy dane finansowe, powinno być ograniczone do minimum."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 321.0,
+          "text": "Zamiast tego używajcie ogólnych danych, które w przypadku wycieku nie stanowią zagrożenia."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 326.0,
+          "text": "Przejdźmy teraz do kolejnego aspektu, związanego bardziej z naszym życiem zawodowym."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 336.0,
+          "text": "Odpowiedzialność za dane i bezpieczeństwo może bowiem wyglądać inaczej, w zależności od tego, czy jesteś konsumentem, czy reprezentujesz przedsiębiorstwo."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 341.0,
+          "text": "Także w przypadku rozwiązań AI warto trzymać się ogólnie obowiązującej zasady."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 341.0,
+      "end_seconds": 431.0,
+      "start_time": "00:05:41",
+      "end_time": "00:07:11",
+      "text": "W sferze cyfrowej nie mieszać ze sobą życia prywatnego i zawodowego, w szczególności nie wykorzystywać kont prywatnych i powiązanych z nimi aplikacji, do przetwarzania danych biznesowych. Dane biznesowe mogą podlegać zupełnie innym regulacjom, nie stanowić Twojej własności i wymagać innych zasad bezpieczeństwa i prywatności niż dane prywatne. W szczególności rozwiązania AI przeznaczone do zastosowań biznesowych mogą posiadać inne zasady gromadzenia i przetwarzania danych, zwykle bardziej zaawansowane niż rozwiązania konsumenckie. Przykładem może być rozwiązanie Google Cloud Vertex AI obejmujące zaawansowane metody kontroli suwerenności danych. Aby zrozumieć tę różnicę, skupmy się na chwilę na zasadach prywatności dotyczących generatywnej AI w Google Workspace. Zaprojektowaliśmy naszą technologię w taki sposób, aby treści takie jak maile czy dokumenty nie były udostępniane innym bez Twojej zgody. To zobowiązanie dotyczy wszystkich produktów Google Workspace do użytku osobistego i biznesowego, w tym Gmail, Dokumenty Google, Arkusze, Dysk, Kalendarz i inne rozwiązania z pakietu. Twoje dane pozostają w Workspace i nie są wykorzystywane do trenowania ani ulepszania generatywnej AI, w tym dużych modeli językowych. Podsumowując, także w kontekście narzędzi AI bezpieczeństwo i prywatność są kluczowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 354.0,
+          "text": "W sferze cyfrowej nie mieszać ze sobą życia prywatnego i zawodowego, w szczególności nie wykorzystywać kont prywatnych i powiązanych z nimi aplikacji, do przetwarzania danych biznesowych."
+        },
+        {
+          "start_seconds": 354.0,
+          "end_seconds": 365.0,
+          "text": "Dane biznesowe mogą podlegać zupełnie innym regulacjom, nie stanowić Twojej własności i wymagać innych zasad bezpieczeństwa i prywatności niż dane prywatne."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 377.0,
+          "text": "W szczególności rozwiązania AI przeznaczone do zastosowań biznesowych mogą posiadać inne zasady gromadzenia i przetwarzania danych, zwykle bardziej zaawansowane niż rozwiązania konsumenckie."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 384.0,
+          "text": "Przykładem może być rozwiązanie Google Cloud Vertex AI obejmujące zaawansowane metody kontroli suwerenności danych."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 393.0,
+          "text": "Aby zrozumieć tę różnicę, skupmy się na chwilę na zasadach prywatności dotyczących generatywnej AI w Google Workspace."
+        },
+        {
+          "start_seconds": 393.0,
+          "end_seconds": 402.0,
+          "text": "Zaprojektowaliśmy naszą technologię w taki sposób, aby treści takie jak maile czy dokumenty nie były udostępniane innym bez Twojej zgody."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 415.0,
+          "text": "To zobowiązanie dotyczy wszystkich produktów Google Workspace do użytku osobistego i biznesowego, w tym Gmail, Dokumenty Google, Arkusze, Dysk, Kalendarz i inne rozwiązania z pakietu."
+        },
+        {
+          "start_seconds": 415.0,
+          "end_seconds": 424.0,
+          "text": "Twoje dane pozostają w Workspace i nie są wykorzystywane do trenowania ani ulepszania generatywnej AI, w tym dużych modeli językowych."
+        },
+        {
+          "start_seconds": 424.0,
+          "end_seconds": 431.0,
+          "text": "Podsumowując, także w kontekście narzędzi AI bezpieczeństwo i prywatność są kluczowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 431.0,
+      "end_seconds": 509.0,
+      "start_time": "00:07:11",
+      "end_time": "00:08:29",
+      "text": "Jako użytkownicy musimy aktywnie dbać o nasze dane, rozumiejąc, jak narzędzia zbierają informacje, jak je wykorzystują i jak możemy zminimalizować ryzyko utraty kontroli, w szczególności niepożądanego ujawnienia danych. Na koniec kilka prostych i szybkich działań, które możesz podjąć, by zacząć lepiej chronić swoje dane. Zaktualizuj swoje hasła i włącz weryfikację dwuetapową. Ochrona cyfrowej tożsamości to zawsze powinien być Twój numer jeden. Sprawdź ustawienia prywatności w aplikacjach AI, z których korzystasz i wyłącz funkcje, które mogą zbierać niepotrzebne dane. Dowiedz się, jakie są zasady stosowania rozwiązań AI w twojej firmie i dostosuj się do nich. Przejrzyj dokumentację prywatności. Zanim zaczniesz korzystać z nowych narzędzi AI, zapoznaj się z polityką prywatności dostawcy i warunkami użytkowania. Dowiedz się, jakie dane są zbierane i w jaki sposób są wykorzystywane. Usuwaj regularnie historyczne dane. Jeśli korzystasz z aplikacji AI, przejdź do sekcji zarządzania danymi i usuń rozmowy, dane lub aktywności, które są zbędne. Działając w ten sposób ograniczysz ilość przechowywanych informacji o Tobie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 431.0,
+          "end_seconds": 445.0,
+          "text": "Jako użytkownicy musimy aktywnie dbać o nasze dane, rozumiejąc, jak narzędzia zbierają informacje, jak je wykorzystują i jak możemy zminimalizować ryzyko utraty kontroli, w szczególności niepożądanego ujawnienia danych."
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 452.0,
+          "text": "Na koniec kilka prostych i szybkich działań, które możesz podjąć, by zacząć lepiej chronić swoje dane."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 457.0,
+          "text": "Zaktualizuj swoje hasła i włącz weryfikację dwuetapową."
+        },
+        {
+          "start_seconds": 457.0,
+          "end_seconds": 462.0,
+          "text": "Ochrona cyfrowej tożsamości to zawsze powinien być Twój numer jeden."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 470.0,
+          "text": "Sprawdź ustawienia prywatności w aplikacjach AI, z których korzystasz i wyłącz funkcje, które mogą zbierać niepotrzebne dane."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 477.0,
+          "text": "Dowiedz się, jakie są zasady stosowania rozwiązań AI w twojej firmie i dostosuj się do nich."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 480.0,
+          "text": "Przejrzyj dokumentację prywatności."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 487.0,
+          "text": "Zanim zaczniesz korzystać z nowych narzędzi AI, zapoznaj się z polityką prywatności dostawcy i warunkami użytkowania."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 493.0,
+          "text": "Dowiedz się, jakie dane są zbierane i w jaki sposób są wykorzystywane."
+        },
+        {
+          "start_seconds": 493.0,
+          "end_seconds": 495.0,
+          "text": "Usuwaj regularnie historyczne dane."
+        },
+        {
+          "start_seconds": 495.0,
+          "end_seconds": 504.0,
+          "text": "Jeśli korzystasz z aplikacji AI, przejdź do sekcji zarządzania danymi i usuń rozmowy, dane lub aktywności, które są zbędne."
+        },
+        {
+          "start_seconds": 504.0,
+          "end_seconds": 509.0,
+          "text": "Działając w ten sposób ograniczysz ilość przechowywanych informacji o Tobie."
+        }
+      ]
+    }
+  ]
+}

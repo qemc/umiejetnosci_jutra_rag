@@ -1,0 +1,940 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Strategia SEO z AI (Nieobowiązkowa)",
+    "video_name": "Ulepszanie tytułów i opisów stron z AI.txt",
+    "chunks_number": 15,
+    "segments_source_count": 151
+  },
+  "chunking_config": {
+    "initial_segments": 151,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 78.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:18",
+      "text": "Cześć, witaj w kolejnej lekcji, w której będziemy skupiać się na optymalizacji SEO. Tym razem łączymy mocno treści z techniczną optymalizacją. Ja nazywam się Krzysiek Marzec, SEO zajmuję się od 2005 roku i będę dzisiaj starał się podzielić z Tobą wiedzą, która pozwoli Ci znacznie ulepszyć stronę. To wiedza, która może się skalować, ponieważ im większa jest Twoja strona, im więcej posiadasz treści, tym ważniejsze będą tagi takie jak title, description czy h1, w kontekście tego, jaką widoczność możesz osiągnąć. Te trzy tagi to najważniejsze elementy, które wskazują o tym, o czym jest strona. Oczywiście wiemy, że treść na stronie jest super ważna, ktoś inny powie, że linki są ważne, inna osoba powie o przygotowaniu technicznym i braku błędów, ale pod kątem tego, jaki element treści jest najważniejszy, żeby szybko Google'owi powiedzieć, o czym jest dana strona, tagi nie mają sobie równych. Title to tytuł strony, który jest widoczny w kodzie strony na nazwie zakładki w przeglądarce, ale w samej wyszukiwarce jest właśnie tytułem wyniku wyszukiwania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 11.0,
+          "text": "Cześć, witaj w kolejnej lekcji, w której będziemy skupiać się na optymalizacji SEO."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 15.0,
+          "text": "Tym razem łączymy mocno treści z techniczną optymalizacją."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 26.0,
+          "text": "Ja nazywam się Krzysiek Marzec, SEO zajmuję się od 2005 roku i będę dzisiaj starał się podzielić z Tobą wiedzą, która pozwoli Ci znacznie ulepszyć stronę."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 41.0,
+          "text": "To wiedza, która może się skalować, ponieważ im większa jest Twoja strona, im więcej posiadasz treści, tym ważniejsze będą tagi takie jak title, description czy h1, w kontekście tego, jaką widoczność możesz osiągnąć."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 48.0,
+          "text": "Te trzy tagi to najważniejsze elementy, które wskazują o tym, o czym jest strona."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 65.0,
+          "text": "Oczywiście wiemy, że treść na stronie jest super ważna, ktoś inny powie, że linki są ważne, inna osoba powie o przygotowaniu technicznym i braku błędów, ale pod kątem tego, jaki element treści jest najważniejszy, żeby szybko Google'owi powiedzieć, o czym jest dana strona, tagi nie mają sobie równych."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 78.0,
+          "text": "Title to tytuł strony, który jest widoczny w kodzie strony na nazwie zakładki w przeglądarce, ale w samej wyszukiwarce jest właśnie tytułem wyniku wyszukiwania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 78.0,
+      "end_seconds": 152.0,
+      "start_time": "00:01:18",
+      "end_time": "00:02:32",
+      "text": "Czasem Google potrafi ten tytuł dla nas zmienić, zoptymalizować go w inny sposób, więc nie będzie w wynikach wyszukiwania 1 do 1 ten, który mamy ustawiony na stronie, ale uwaga, mimo tego algorytmicznie to, co jest w tym tytule wpisane przez nas, słowa kluczowe, ich kolejność, będzie brane pod uwagę właśnie tak, jak to jest w źródle strony. Description to zupełnie inny tag. Jest elementem meta, czyli ukrytym na stronie i uwaga, będzie wyświetlał się w wynikach wyszukiwania często jako opis, czyli pod wspomnianym wcześniej tytułem. Ale tu znacznie częściej będzie nadpisywany, czyli w Google wynikach wyszukiwania będzie się pojawiało coś, co jest najlepszym otoczeniem treści dookoła naszego poszukiwanego słowa kluczowego. Czyli zamiast opisu może się pokazać coś, co jest bardziej precyzyjnie dobrane. Ale uwaga, w przypadku słów kluczowych, dla których opis jest dobrze przygotowany, najczęściej właśnie będzie pojawiał się opis, description. I tu mała podpowiedź. W przeciwieństwie do title, description nie jest brany pod uwagę samą algorytmiczną w kontekście występowania słów kluczowych, czy ich powielania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 100.0,
+          "text": "Czasem Google potrafi ten tytuł dla nas zmienić, zoptymalizować go w inny sposób, więc nie będzie w wynikach wyszukiwania 1 do 1 ten, który mamy ustawiony na stronie, ale uwaga, mimo tego algorytmicznie to, co jest w tym tytule wpisane przez nas, słowa kluczowe, ich kolejność, będzie brane pod uwagę właśnie tak, jak to jest w źródle strony."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 103.0,
+          "text": "Description to zupełnie inny tag."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 115.0,
+          "text": "Jest elementem meta, czyli ukrytym na stronie i uwaga, będzie wyświetlał się w wynikach wyszukiwania często jako opis, czyli pod wspomnianym wcześniej tytułem."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 127.0,
+          "text": "Ale tu znacznie częściej będzie nadpisywany, czyli w Google wynikach wyszukiwania będzie się pojawiało coś, co jest najlepszym otoczeniem treści dookoła naszego poszukiwanego słowa kluczowego."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 132.0,
+          "text": "Czyli zamiast opisu może się pokazać coś, co jest bardziej precyzyjnie dobrane."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 141.0,
+          "text": "Ale uwaga, w przypadku słów kluczowych, dla których opis jest dobrze przygotowany, najczęściej właśnie będzie pojawiał się opis, description."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 143.0,
+          "text": "I tu mała podpowiedź."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 152.0,
+          "text": "W przeciwieństwie do title, description nie jest brany pod uwagę samą algorytmiczną w kontekście występowania słów kluczowych, czy ich powielania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 152.0,
+      "end_seconds": 237.0,
+      "start_time": "00:02:32",
+      "end_time": "00:03:57",
+      "text": "Będzie to dla nas ważne troszkę, dlatego że jeśli dane słowo kluczowe, którego szukamy, występuje w opisie, to mamy szansę na to, żeby było pogrubione w wynikach wyszukiwania, czyli znowu podkreślamy rolę opisu jako to, co przyciąga kliknięcia użytkowników. No i na koniec tag H1, czyli skrócenie od Heading 1, nagłówek pierwszego stopnia, on będzie pierwszym z serii nagłówków, potem jest H2, H3 itd., które mówią o tym, cześć, to jest tytuł tej strony, to jest coś, co jest najważniejsze, ale uwaga, H1 już na stronie pojawia się w treści i najczęściej wizualnie to po prostu największy nagłówek, który możemy spotkać. W lekcji skupimy się na tym, gdzie szukać potencjału rozwoju, ulepszania tych tagów oraz jak pisać je lepiej z Gemini. Pierwsze, co będziemy musieli zrobić, to zebrać dużą ilość danych. Użyjemy do tego celu narzędzia Sitebulb. Sitebulb to prosty crawler, czyli narzędzie, które pozwala przemierzać całą stronę, poruszać się po niej tak jak roboty Google'a, po konkretnych linkach wewnątrz tej strony i pozwala nam przeanalizować tę stronę pod kątem ogromnej ilości danych, analizy parametrów SEO i tu w tym trochę przyspieszonym procesie znajdziemy odpowiedzi na wiele pytań, jak daną stronę ulepszyć. Ja wybrałem jedną z przykładowych stron.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 169.0,
+          "text": "Będzie to dla nas ważne troszkę, dlatego że jeśli dane słowo kluczowe, którego szukamy, występuje w opisie, to mamy szansę na to, żeby było pogrubione w wynikach wyszukiwania, czyli znowu podkreślamy rolę opisu jako to, co przyciąga kliknięcia użytkowników."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 194.0,
+          "text": "No i na koniec tag H1, czyli skrócenie od Heading 1, nagłówek pierwszego stopnia, on będzie pierwszym z serii nagłówków, potem jest H2, H3 itd., które mówią o tym, cześć, to jest tytuł tej strony, to jest coś, co jest najważniejsze, ale uwaga, H1 już na stronie pojawia się w treści i najczęściej wizualnie to po prostu największy nagłówek, który możemy spotkać."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 202.0,
+          "text": "W lekcji skupimy się na tym, gdzie szukać potencjału rozwoju, ulepszania tych tagów oraz jak pisać je lepiej z Gemini."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 207.0,
+          "text": "Pierwsze, co będziemy musieli zrobić, to zebrać dużą ilość danych."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 210.0,
+          "text": "Użyjemy do tego celu narzędzia Sitebulb."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 235.0,
+          "text": "Sitebulb to prosty crawler, czyli narzędzie, które pozwala przemierzać całą stronę, poruszać się po niej tak jak roboty Google'a, po konkretnych linkach wewnątrz tej strony i pozwala nam przeanalizować tę stronę pod kątem ogromnej ilości danych, analizy parametrów SEO i tu w tym trochę przyspieszonym procesie znajdziemy odpowiedzi na wiele pytań, jak daną stronę ulepszyć."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 237.0,
+          "text": "Ja wybrałem jedną z przykładowych stron."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 237.0,
+      "end_seconds": 324.0,
+      "start_time": "00:03:57",
+      "end_time": "00:05:24",
+      "text": "Polecam Ci zaglądnięcie na samym początku tej analizy do zakładki All Hints i sprawdzenie, co system podpowiada nam do ulepszenia. Zakładka All Hints również zawiera priorytety, czyli podkreśla coś, co jest dużym błędem albo na przykład jest okazją do ulepszeń. Dziś będziemy skupiać się na zakładce On Page i tam będziemy analizować nasze tagi, najważniejsze tagi, czyli Title, Description, H1. W tej zakładce możesz przejść również do podpowiedzi hints, ale również do parametrów URL i wyeksportować je wszystkie do dalszej analizy. Dowiesz się, które tytuły są za krótkie, za długie, gdzie są powielone lub na przykład jest wiele nagłówków h1 na stronie albo na przykład brakuje ich zupełnie. Ja wyeksportowałem do pliku CSV całą listę wszystkich podstron, które zostały wykryte w tym skanie i będę je teraz starał się przetwarzać w Gemini. Za każdym razem, kiedy zadajesz pytanie w Gemini, możesz dodać tam również konkretny plik, jakieś zdjęcie, a tak jak mój przypadek pokazuje, możesz dodać również całą bazę danych. Tutaj w prostym formacie CSV. Na podstawie tego pliku poprosiłem Gemini o przeanalizowanie wszystkich tytułów. On sam sobie, zauważ, poradzi ze znalezieniem informacji, gdzie ten tytuł jest.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 246.0,
+          "text": "Polecam Ci zaglądnięcie na samym początku tej analizy do zakładki All Hints i sprawdzenie, co system podpowiada nam do ulepszenia."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 255.0,
+          "text": "Zakładka All Hints również zawiera priorytety, czyli podkreśla coś, co jest dużym błędem albo na przykład jest okazją do ulepszeń."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 265.0,
+          "text": "Dziś będziemy skupiać się na zakładce On Page i tam będziemy analizować nasze tagi, najważniejsze tagi, czyli Title, Description, H1."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 275.0,
+          "text": "W tej zakładce możesz przejść również do podpowiedzi hints, ale również do parametrów URL i wyeksportować je wszystkie do dalszej analizy."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 287.0,
+          "text": "Dowiesz się, które tytuły są za krótkie, za długie, gdzie są powielone lub na przykład jest wiele nagłówków h1 na stronie albo na przykład brakuje ich zupełnie."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 299.0,
+          "text": "Ja wyeksportowałem do pliku CSV całą listę wszystkich podstron, które zostały wykryte w tym skanie i będę je teraz starał się przetwarzać w Gemini."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 310.0,
+          "text": "Za każdym razem, kiedy zadajesz pytanie w Gemini, możesz dodać tam również konkretny plik, jakieś zdjęcie, a tak jak mój przypadek pokazuje, możesz dodać również całą bazę danych."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 312.0,
+          "text": "Tutaj w prostym formacie CSV."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 318.0,
+          "text": "Na podstawie tego pliku poprosiłem Gemini o przeanalizowanie wszystkich tytułów."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 324.0,
+          "text": "On sam sobie, zauważ, poradzi ze znalezieniem informacji, gdzie ten tytuł jest."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 324.0,
+      "end_seconds": 408.0,
+      "start_time": "00:05:24",
+      "end_time": "00:06:48",
+      "text": "Mogę to oczywiście opisywać lepiej, kiedy ten plik ma gorszą strukturę. I poprosiłem go o ulepszenie tych, które mają mniej niż 40 znaków. To jest też podpowiedź, którą daje Sitebulb, że jeśli masz tytuł na mniej niż 40 znaków, to być może da się go napisać lepiej. Lepiej pod kątem dodania kolejnych słów kluczowych, dodania kontekstu, który spowoduje lepszą klikalność tego wyniku albo lepszą widoczność, czy nasycanie słów kluczowych w tym wyniku wyszukiwania. Zwróć uwagę na propozycje jakie daje Gemini. Są one świetne. Załóżmy, nazwa Era Innowacji wnosi tylko konkretną informację o tytule tej gry. Ale jeżeli ktoś szuka Era Innowacji, może czasem dopisać planszówka, gra planszowa. Możemy uzupełnić kontekst i powiedzieć dokładnie o czym jest nasza strona, dopisując go do tytułu. System zaproponował nam wiele różnych ulepszeń. W niektórych przypadkach dopisał nazwę tego, co znalazł, a w innych przypadkach dopisał markę, czyli tutaj Portal Games, po to, aby wyróżnić się tą marką na tle innych wyników wyszukiwania. Zresztą na sam koniec Gemini dokładnie tłumaczy, w jaki sposób ulepszał wspomniane tytuły. Zróbmy teraz podobny eksperyment, ale z nagłówkami H1.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 328.0,
+          "text": "Mogę to oczywiście opisywać lepiej, kiedy ten plik ma gorszą strukturę."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 332.0,
+          "text": "I poprosiłem go o ulepszenie tych, które mają mniej niż 40 znaków."
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 341.0,
+          "text": "To jest też podpowiedź, którą daje Sitebulb, że jeśli masz tytuł na mniej niż 40 znaków, to być może da się go napisać lepiej."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 353.0,
+          "text": "Lepiej pod kątem dodania kolejnych słów kluczowych, dodania kontekstu, który spowoduje lepszą klikalność tego wyniku albo lepszą widoczność, czy nasycanie słów kluczowych w tym wyniku wyszukiwania."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 356.0,
+          "text": "Zwróć uwagę na propozycje jakie daje Gemini."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 358.0,
+          "text": "Są one świetne."
+        },
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 364.0,
+          "text": "Załóżmy, nazwa Era Innowacji wnosi tylko konkretną informację o tytule tej gry."
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 369.0,
+          "text": "Ale jeżeli ktoś szuka Era Innowacji, może czasem dopisać planszówka, gra planszowa."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 377.0,
+          "text": "Możemy uzupełnić kontekst i powiedzieć dokładnie o czym jest nasza strona, dopisując go do tytułu."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 380.0,
+          "text": "System zaproponował nam wiele różnych ulepszeń."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 396.0,
+          "text": "W niektórych przypadkach dopisał nazwę tego, co znalazł, a w innych przypadkach dopisał markę, czyli tutaj Portal Games, po to, aby wyróżnić się tą marką na tle innych wyników wyszukiwania."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 403.0,
+          "text": "Zresztą na sam koniec Gemini dokładnie tłumaczy, w jaki sposób ulepszał wspomniane tytuły."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 408.0,
+          "text": "Zróbmy teraz podobny eksperyment, ale z nagłówkami H1."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 408.0,
+      "end_seconds": 493.0,
+      "start_time": "00:06:48",
+      "end_time": "00:08:13",
+      "text": "Z nagłówkami H1 bardzo często większe okazje mamy wtedy, kiedy w samej H1 jest coś, co ma tylko jeden lub dwa wyrazy, tam jest szansa do ulepszania, natomiast jeżeli jest tych wyrazów za dużo, w moim przypadku 11, również to podpowiedź z narzędzia Sitebulb, będzie bardzo często wtedy coś nie tak. Ten tytuł będzie zbyt długi i być może część tego, co jest w tytule, powinno trafiać do treści. System podpowiedział mi konkretne parametry, którymi powinienem sugerować się przy budowaniu H1 i podpowiedział mi, jak te H1 mogę ulepszyć. I tu uwaga. Ze względu na to, jak twoja strona wygląda, możesz zgodzić się lub nie zgodzić się zupełnie z tymi sugestiami. Warto to dobrze przemyśleć. Jeżeli na twojej stronie ładnie wygląda to, że pojawia się nazwa produktu, zostaw tak, jak jest. System, który podpowiada, że powinna tam być dopisana gra planszowa, sugeruje się tym, że może w ten sposób jeszcze bardziej nasycić tym kontekstem, słowem kluczowym, swoje wyniki. Czyli znów, jeżeli ktoś szuka produktu i dopisze gra planszowa, masz większą szansę, żeby pojawić się w wynikach wyszukiwania. Taki proces jest szczególnie przydatny w momencie, kiedy masz słowa kluczowe, które mogą być wieloznaczne, oznaczać różne produkty i ten kontekst może ulepszać proces wyszukiwania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 427.0,
+          "text": "Z nagłówkami H1 bardzo często większe okazje mamy wtedy, kiedy w samej H1 jest coś, co ma tylko jeden lub dwa wyrazy, tam jest szansa do ulepszania, natomiast jeżeli jest tych wyrazów za dużo, w moim przypadku 11, również to podpowiedź z narzędzia Sitebulb, będzie bardzo często wtedy coś nie tak."
+        },
+        {
+          "start_seconds": 427.0,
+          "end_seconds": 433.0,
+          "text": "Ten tytuł będzie zbyt długi i być może część tego, co jest w tytule, powinno trafiać do treści."
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 443.0,
+          "text": "System podpowiedział mi konkretne parametry, którymi powinienem sugerować się przy budowaniu H1 i podpowiedział mi, jak te H1 mogę ulepszyć."
+        },
+        {
+          "start_seconds": 443.0,
+          "end_seconds": 445.0,
+          "text": "I tu uwaga."
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 452.0,
+          "text": "Ze względu na to, jak twoja strona wygląda, możesz zgodzić się lub nie zgodzić się zupełnie z tymi sugestiami."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 454.0,
+          "text": "Warto to dobrze przemyśleć."
+        },
+        {
+          "start_seconds": 454.0,
+          "end_seconds": 460.0,
+          "text": "Jeżeli na twojej stronie ładnie wygląda to, że pojawia się nazwa produktu, zostaw tak, jak jest."
+        },
+        {
+          "start_seconds": 460.0,
+          "end_seconds": 473.0,
+          "text": "System, który podpowiada, że powinna tam być dopisana gra planszowa, sugeruje się tym, że może w ten sposób jeszcze bardziej nasycić tym kontekstem, słowem kluczowym, swoje wyniki."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 481.0,
+          "text": "Czyli znów, jeżeli ktoś szuka produktu i dopisze gra planszowa, masz większą szansę, żeby pojawić się w wynikach wyszukiwania."
+        },
+        {
+          "start_seconds": 481.0,
+          "end_seconds": 493.0,
+          "text": "Taki proces jest szczególnie przydatny w momencie, kiedy masz słowa kluczowe, które mogą być wieloznaczne, oznaczać różne produkty i ten kontekst może ulepszać proces wyszukiwania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 493.0,
+      "end_seconds": 583.0,
+      "start_time": "00:08:13",
+      "end_time": "00:09:43",
+      "text": "Kiedy mówimy o procesie, to zastanów się, jak wykorzystać to, co podpowiada nam Gemini, do tego, żeby zrobić swój idealny proces tworzenia właśnie nagłówków i tytułów. Jeżeli będziemy cały czas próbowali je generować, to będzie to bardzo czasochłonne. Za każdym razem zadawanie pytania, musimy mieć jakąś swoją podstawę. Warto stworzyć taką bazę parametrów, które najczęściej opisują Twoje produkty, bo to one w kontekście nazwy tego produktu będą powodowały lepszą widoczność na kolejne słowa kluczowe. A baza cech będzie stanowiła znakomity punkt odniesienia, podczas pisania kolejnych tytułów. Zwróć uwagę, że jeśli opisujesz lodówki, to musisz odnieść się do ich wysokości, bo lodówek szukamy po tym, jak wpasują się w naszą już gotową kuchnię albo w jakiś projekt kuchni. I teraz jest to podpowiedź, którą możesz zastosować na podstawie opisu, ale również budowania samych kategorii i filtrów tych kategorii. Możesz nasycić jeszcze lepiej sam opis lodówki, wyróżniając właśnie jej wysokość, szerokość, wagę itd. Bardzo często w tytułach podkreślamy takie cechy jak materiał, z jakiego wykonany jest produkt czy jego kolor. Zamiast opisu spodnie dżinsowe, dodajmy czarne spodnie dżinsowe, albo spodnie dżinsowe niebieskie, zielone itd. Ułatwimy ich wyszukiwanie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 493.0,
+          "end_seconds": 504.0,
+          "text": "Kiedy mówimy o procesie, to zastanów się, jak wykorzystać to, co podpowiada nam Gemini, do tego, żeby zrobić swój idealny proces tworzenia właśnie nagłówków i tytułów."
+        },
+        {
+          "start_seconds": 504.0,
+          "end_seconds": 510.0,
+          "text": "Jeżeli będziemy cały czas próbowali je generować, to będzie to bardzo czasochłonne."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 514.0,
+          "text": "Za każdym razem zadawanie pytania, musimy mieć jakąś swoją podstawę."
+        },
+        {
+          "start_seconds": 514.0,
+          "end_seconds": 527.0,
+          "text": "Warto stworzyć taką bazę parametrów, które najczęściej opisują Twoje produkty, bo to one w kontekście nazwy tego produktu będą powodowały lepszą widoczność na kolejne słowa kluczowe."
+        },
+        {
+          "start_seconds": 527.0,
+          "end_seconds": 534.0,
+          "text": "A baza cech będzie stanowiła znakomity punkt odniesienia, podczas pisania kolejnych tytułów."
+        },
+        {
+          "start_seconds": 534.0,
+          "end_seconds": 548.0,
+          "text": "Zwróć uwagę, że jeśli opisujesz lodówki, to musisz odnieść się do ich wysokości, bo lodówek szukamy po tym, jak wpasują się w naszą już gotową kuchnię albo w jakiś projekt kuchni."
+        },
+        {
+          "start_seconds": 548.0,
+          "end_seconds": 558.0,
+          "text": "I teraz jest to podpowiedź, którą możesz zastosować na podstawie opisu, ale również budowania samych kategorii i filtrów tych kategorii."
+        },
+        {
+          "start_seconds": 558.0,
+          "end_seconds": 567.0,
+          "text": "Możesz nasycić jeszcze lepiej sam opis lodówki, wyróżniając właśnie jej wysokość, szerokość, wagę itd."
+        },
+        {
+          "start_seconds": 567.0,
+          "end_seconds": 574.0,
+          "text": "Bardzo często w tytułach podkreślamy takie cechy jak materiał, z jakiego wykonany jest produkt czy jego kolor."
+        },
+        {
+          "start_seconds": 574.0,
+          "end_seconds": 581.0,
+          "text": "Zamiast opisu spodnie dżinsowe, dodajmy czarne spodnie dżinsowe, albo spodnie dżinsowe niebieskie, zielone itd."
+        },
+        {
+          "start_seconds": 581.0,
+          "end_seconds": 583.0,
+          "text": "Ułatwimy ich wyszukiwanie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 583.0,
+      "end_seconds": 672.0,
+      "start_time": "00:09:43",
+      "end_time": "00:11:12",
+      "text": "Ktoś powie, można wyszukiwać po obrazach, ale jednak większość wyszukiwań będzie odbywała się w formie tekstowej. Pamiętajmy również o tym, że ten nasz materiał czy kolor może oznaczać wiele dodatkowych cech. Na przykład, kiedy sprzedajesz biżuterię, analiza tytułów powinna obejmować takie parametry jak kamień, który znajduje się w biżuterii, powinien być opisany, ale również kamień może mieć dla niektórych jeszcze inne znaczenie. Widziałem sklepy, które zyskiwały dodatkową widoczność, przypisując kamienie do konkretnych znaków zodiaku albo do konkretnych cech, które chcemy, żeby dana biżuteria podkreślała. Możemy iść dalej, analizując całą niszę, analizując materiały, nagle odkryjemy, że powinniśmy bardzo mocno podkreślać cechy takie jak pojemność, zasięg. Wyobraź sobie, że opisujesz router Wi-Fi. Podkreślmy, który standard Wi-Fi obejmuje ten router, nawet jeśli tego nie ma w jego nazwie, albo podkreślmy jego zasięg, jeżeli to jest to router, który wyróżnia się właśnie jakimś bardzo dużym zasięgiem i może pokryć całe mieszkanie albo działać w trudnych warunkach w biznesie. Na koniec przemyśl pisanie tytułów pod kątem zastosowania czy przeznaczenia danego produktu. Na przykład wrzucamy krótką nazwę danego monitora, dopisujemy doskonałe dla grafików, albo dla profesjonalistów, do nauki, do grania itd.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 583.0,
+          "end_seconds": 590.0,
+          "text": "Ktoś powie, można wyszukiwać po obrazach, ale jednak większość wyszukiwań będzie odbywała się w formie tekstowej."
+        },
+        {
+          "start_seconds": 590.0,
+          "end_seconds": 596.0,
+          "text": "Pamiętajmy również o tym, że ten nasz materiał czy kolor może oznaczać wiele dodatkowych cech."
+        },
+        {
+          "start_seconds": 596.0,
+          "end_seconds": 610.0,
+          "text": "Na przykład, kiedy sprzedajesz biżuterię, analiza tytułów powinna obejmować takie parametry jak kamień, który znajduje się w biżuterii, powinien być opisany, ale również kamień może mieć dla niektórych jeszcze inne znaczenie."
+        },
+        {
+          "start_seconds": 610.0,
+          "end_seconds": 622.0,
+          "text": "Widziałem sklepy, które zyskiwały dodatkową widoczność, przypisując kamienie do konkretnych znaków zodiaku albo do konkretnych cech, które chcemy, żeby dana biżuteria podkreślała."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 633.0,
+          "text": "Możemy iść dalej, analizując całą niszę, analizując materiały, nagle odkryjemy, że powinniśmy bardzo mocno podkreślać cechy takie jak pojemność, zasięg."
+        },
+        {
+          "start_seconds": 633.0,
+          "end_seconds": 636.0,
+          "text": "Wyobraź sobie, że opisujesz router Wi-Fi."
+        },
+        {
+          "start_seconds": 636.0,
+          "end_seconds": 652.0,
+          "text": "Podkreślmy, który standard Wi-Fi obejmuje ten router, nawet jeśli tego nie ma w jego nazwie, albo podkreślmy jego zasięg, jeżeli to jest to router, który wyróżnia się właśnie jakimś bardzo dużym zasięgiem i może pokryć całe mieszkanie albo działać w trudnych warunkach w biznesie."
+        },
+        {
+          "start_seconds": 652.0,
+          "end_seconds": 659.0,
+          "text": "Na koniec przemyśl pisanie tytułów pod kątem zastosowania czy przeznaczenia danego produktu."
+        },
+        {
+          "start_seconds": 659.0,
+          "end_seconds": 672.0,
+          "text": "Na przykład wrzucamy krótką nazwę danego monitora, dopisujemy doskonałe dla grafików, albo dla profesjonalistów, do nauki, do grania itd."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 672.0,
+      "end_seconds": 761.0,
+      "start_time": "00:11:12",
+      "end_time": "00:12:41",
+      "text": "Być może wyszukiwanie tego konkretnego modelu wtedy nie będzie opierało się tylko o słowo kluczowe związane z jego nazwą, ale również zacznie odpowiadać na zapytania bardziej precyzyjne, czyli jaki monitor, i tutaj na przykład nazwa firmy Dell, jest dobry dla grafików. Dzięki takiemu podejściu, takiej liście cech, którą zbudujesz tworząc kolejne tytuły, za każdym razem budując nowy, będziesz miał łatwiejsze zadanie. Ale spokojnie, w tym procesie znowu nie jesteśmy sami. Możemy po prostu zapytać Gemini co powinniśmy jeszcze uwzględnić w procesie pisania tytułów i tych ukrytych tytułów title i nagłówków na stronie H1, żeby były bardziej nasycone. System nie tylko podpowie nam przykłady rzeczy, które dorzucimy do naszej listy, ale również pokaże nam zastosowanie. Na przykład opisując grę Osadnicy z Katanu – 3-4 graczy, użyjemy szerszej formy. Osadnicy z Katanu – gra strategiczna dla 3-4 graczy. Wyobraź sobie teraz użytkownika, który szuka gry strategiczne planszowe dla czterech graczy. Znajduje idealną odpowiedź. Wcześniej to słowo gra strategiczna, czy nawet gra planszowa, mogło nie istnieć zupełnie ani w tytule, ani w innych parametrach opisu tego produktu. Niestety, bardzo często oczywiste rzeczy pomijamy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 672.0,
+          "end_seconds": 691.0,
+          "text": "Być może wyszukiwanie tego konkretnego modelu wtedy nie będzie opierało się tylko o słowo kluczowe związane z jego nazwą, ale również zacznie odpowiadać na zapytania bardziej precyzyjne, czyli jaki monitor, i tutaj na przykład nazwa firmy Dell, jest dobry dla grafików."
+        },
+        {
+          "start_seconds": 691.0,
+          "end_seconds": 704.0,
+          "text": "Dzięki takiemu podejściu, takiej liście cech, którą zbudujesz tworząc kolejne tytuły, za każdym razem budując nowy, będziesz miał łatwiejsze zadanie."
+        },
+        {
+          "start_seconds": 704.0,
+          "end_seconds": 707.0,
+          "text": "Ale spokojnie, w tym procesie znowu nie jesteśmy sami."
+        },
+        {
+          "start_seconds": 707.0,
+          "end_seconds": 720.0,
+          "text": "Możemy po prostu zapytać Gemini co powinniśmy jeszcze uwzględnić w procesie pisania tytułów i tych ukrytych tytułów title i nagłówków na stronie H1, żeby były bardziej nasycone."
+        },
+        {
+          "start_seconds": 720.0,
+          "end_seconds": 728.0,
+          "text": "System nie tylko podpowie nam przykłady rzeczy, które dorzucimy do naszej listy, ale również pokaże nam zastosowanie."
+        },
+        {
+          "start_seconds": 728.0,
+          "end_seconds": 735.0,
+          "text": "Na przykład opisując grę Osadnicy z Katanu – 3-4 graczy, użyjemy szerszej formy."
+        },
+        {
+          "start_seconds": 735.0,
+          "end_seconds": 739.0,
+          "text": "Osadnicy z Katanu – gra strategiczna dla 3-4 graczy."
+        },
+        {
+          "start_seconds": 739.0,
+          "end_seconds": 745.0,
+          "text": "Wyobraź sobie teraz użytkownika, który szuka gry strategiczne planszowe dla czterech graczy."
+        },
+        {
+          "start_seconds": 745.0,
+          "end_seconds": 746.0,
+          "text": "Znajduje idealną odpowiedź."
+        },
+        {
+          "start_seconds": 746.0,
+          "end_seconds": 757.0,
+          "text": "Wcześniej to słowo gra strategiczna, czy nawet gra planszowa, mogło nie istnieć zupełnie ani w tytule, ani w innych parametrach opisu tego produktu."
+        },
+        {
+          "start_seconds": 757.0,
+          "end_seconds": 761.0,
+          "text": "Niestety, bardzo często oczywiste rzeczy pomijamy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 761.0,
+      "end_seconds": 936.0,
+      "start_time": "00:12:41",
+      "end_time": "00:15:36",
+      "text": "A tu, w procesie optymalizacji pod kątem wyszukiwarek, musimy koniecznie je uwzględniać w treści. Wróćmy teraz do wspomnianego wcześniej znacznika description. On będzie bardzo ważny pod kątem przyciągania kliknięć, dlatego będziemy zastanawiać się, jak go napisać, tak jakbyśmy pisali reklamę. W tym zapytaniu wykorzystałem kilka cech Gemini, które uważam, że są świetne. Pierwsze, poprosiłem, aby Gemini odwiedziło adres, o którym mówię, żeby sprawdziło treść. Oczywiście mógłbym całą tą treść tutaj przekleić, ale jest to metoda szybsza, szczególnie kiedy analizuję dziesiątki stron po to, aby wygenerować dobre opisy. Po drugie, poprosiłem o to i podkreśliłem, że zależy mi, żeby ten opis był przygotowany pod kątem użytkownika, ale również chcę konkretny efekt, czyli widoczność na słowo Food Chain Magnate. Ten akurat adres URL prezentuje dodatek do tej gry i chciałbym zobaczyć, jak Gemini sobie z tym poradzi, ponieważ chciałbym zobaczyć, czy nie wpadnie w pułapkę opisując mi produkt, a nie właśnie dodatek do produktu. I podkreślę jeszcze kilka cech na koniec. Pamiętaj o potencjalnym użyciu w opisie. I tu cała przygotowana przeze mnie lista podstawowych, takich standardowych elementów, pod kątem których optymalizuję kampanię na przykład Google Ads, czy reklamy, których używam w tych systemie. Czyli lista elementów, pod kątem których optymalizuję reklamy w Google Ads. Oczywiście lista może być szersza. Możesz zapytać Gemini o zasady, takie złote myśli na temat tego, co można by przetestować w samej reklamie pod kątem właśnie optymalizacji w kierunku większej ilości kliknięć. Zobaczmy, jak z tym przykładem poradził sobie Gemini i oceńmy to pod kątem podmiany, uwaga, czasem brakujących opisów, a czasem już gotowych, dobrych opisów. Pierwsze na co zwracamy uwagę w wygenerowanych opisach, to emotikony. To tutaj od Ciebie już zależy, czy chcesz ich użyć lub nie. Nie wszystkie emotikony, znaki specjalne będą działały w wynikach wyszukiwania Google. Natomiast elementy, które zastosował Gemini, takie jak użycie słowa kluczowego, czy oparcie się o call to action, USP czy VOC – język konsumenta, to już rzeczy, które powinniśmy wyłapywać z tych opisów i starać się uczyć na podstawie tego, co Gemini wygenerował, samemu stosować je w przyszłości. Być może te opisy będą inspiracją do ulepszania samej treści naszej strony internetowej. Ja tutaj powiedziałem stop. Chciałbym to jeszcze bardziej ulepszyć. Chciałbym pójść w kierunku, w którym ten opis będzie jeszcze skuteczniejszy. W tym celu zapytałem Gemini, czego ci brakuje, żeby jeszcze bardziej ulepszyć opis, który mógłbym zastosować na stronie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 761.0,
+          "end_seconds": 768.0,
+          "text": "A tu, w procesie optymalizacji pod kątem wyszukiwarek, musimy koniecznie je uwzględniać w treści."
+        },
+        {
+          "start_seconds": 768.0,
+          "end_seconds": 772.0,
+          "text": "Wróćmy teraz do wspomnianego wcześniej znacznika description."
+        },
+        {
+          "start_seconds": 772.0,
+          "end_seconds": 781.0,
+          "text": "On będzie bardzo ważny pod kątem przyciągania kliknięć, dlatego będziemy zastanawiać się, jak go napisać, tak jakbyśmy pisali reklamę."
+        },
+        {
+          "start_seconds": 781.0,
+          "end_seconds": 785.0,
+          "text": "W tym zapytaniu wykorzystałem kilka cech Gemini, które uważam, że są świetne."
+        },
+        {
+          "start_seconds": 785.0,
+          "end_seconds": 791.0,
+          "text": "Pierwsze, poprosiłem, aby Gemini odwiedziło adres, o którym mówię, żeby sprawdziło treść."
+        },
+        {
+          "start_seconds": 791.0,
+          "end_seconds": 801.0,
+          "text": "Oczywiście mógłbym całą tą treść tutaj przekleić, ale jest to metoda szybsza, szczególnie kiedy analizuję dziesiątki stron po to, aby wygenerować dobre opisy."
+        },
+        {
+          "start_seconds": 801.0,
+          "end_seconds": 815.0,
+          "text": "Po drugie, poprosiłem o to i podkreśliłem, że zależy mi, żeby ten opis był przygotowany pod kątem użytkownika, ale również chcę konkretny efekt, czyli widoczność na słowo Food Chain Magnate."
+        },
+        {
+          "start_seconds": 815.0,
+          "end_seconds": 828.0,
+          "text": "Ten akurat adres URL prezentuje dodatek do tej gry i chciałbym zobaczyć, jak Gemini sobie z tym poradzi, ponieważ chciałbym zobaczyć, czy nie wpadnie w pułapkę opisując mi produkt, a nie właśnie dodatek do produktu."
+        },
+        {
+          "start_seconds": 828.0,
+          "end_seconds": 830.0,
+          "text": "I podkreślę jeszcze kilka cech na koniec."
+        },
+        {
+          "start_seconds": 830.0,
+          "end_seconds": 832.0,
+          "text": "Pamiętaj o potencjalnym użyciu w opisie."
+        },
+        {
+          "start_seconds": 832.0,
+          "end_seconds": 844.0,
+          "text": "I tu cała przygotowana przeze mnie lista podstawowych, takich standardowych elementów, pod kątem których optymalizuję kampanię na przykład Google Ads, czy reklamy, których używam w tych systemie."
+        },
+        {
+          "start_seconds": 844.0,
+          "end_seconds": 849.0,
+          "text": "Czyli lista elementów, pod kątem których optymalizuję reklamy w Google Ads."
+        },
+        {
+          "start_seconds": 849.0,
+          "end_seconds": 851.0,
+          "text": "Oczywiście lista może być szersza."
+        },
+        {
+          "start_seconds": 851.0,
+          "end_seconds": 865.0,
+          "text": "Możesz zapytać Gemini o zasady, takie złote myśli na temat tego, co można by przetestować w samej reklamie pod kątem właśnie optymalizacji w kierunku większej ilości kliknięć."
+        },
+        {
+          "start_seconds": 865.0,
+          "end_seconds": 876.0,
+          "text": "Zobaczmy, jak z tym przykładem poradził sobie Gemini i oceńmy to pod kątem podmiany, uwaga, czasem brakujących opisów, a czasem już gotowych, dobrych opisów."
+        },
+        {
+          "start_seconds": 876.0,
+          "end_seconds": 880.0,
+          "text": "Pierwsze na co zwracamy uwagę w wygenerowanych opisach, to emotikony."
+        },
+        {
+          "start_seconds": 880.0,
+          "end_seconds": 884.0,
+          "text": "To tutaj od Ciebie już zależy, czy chcesz ich użyć lub nie."
+        },
+        {
+          "start_seconds": 884.0,
+          "end_seconds": 890.0,
+          "text": "Nie wszystkie emotikony, znaki specjalne będą działały w wynikach wyszukiwania Google."
+        },
+        {
+          "start_seconds": 890.0,
+          "end_seconds": 910.0,
+          "text": "Natomiast elementy, które zastosował Gemini, takie jak użycie słowa kluczowego, czy oparcie się o call to action, USP czy VOC – język konsumenta, to już rzeczy, które powinniśmy wyłapywać z tych opisów i starać się uczyć na podstawie tego, co Gemini wygenerował, samemu stosować je w przyszłości."
+        },
+        {
+          "start_seconds": 910.0,
+          "end_seconds": 917.0,
+          "text": "Być może te opisy będą inspiracją do ulepszania samej treści naszej strony internetowej."
+        },
+        {
+          "start_seconds": 917.0,
+          "end_seconds": 919.0,
+          "text": "Ja tutaj powiedziałem stop."
+        },
+        {
+          "start_seconds": 919.0,
+          "end_seconds": 921.0,
+          "text": "Chciałbym to jeszcze bardziej ulepszyć."
+        },
+        {
+          "start_seconds": 921.0,
+          "end_seconds": 926.0,
+          "text": "Chciałbym pójść w kierunku, w którym ten opis będzie jeszcze skuteczniejszy."
+        },
+        {
+          "start_seconds": 926.0,
+          "end_seconds": 936.0,
+          "text": "W tym celu zapytałem Gemini, czego ci brakuje, żeby jeszcze bardziej ulepszyć opis, który mógłbym zastosować na stronie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 936.0,
+      "end_seconds": 1026.0,
+      "start_time": "00:15:36",
+      "end_time": "00:17:06",
+      "text": "To dobra taktyka, w której ja pytam AI, czego brakuje, a AI dostaje te informacje i może stworzyć jeszcze lepszą treść. Na podstawie tych pytań może się również okazać, że będę musiał ulepszyć sam opis na stronie. A ulepszając opis mam możliwość użycia tych parametrów w tytule, H1 czy właśnie w description. Postarałem się odpowiedzieć od razu na pytanie Gemini, uzupełnić te parametry. W odpowiedzi dostaliśmy konkretne tytuły oraz opisy, które możemy wykorzystać. I na tej podstawie mogę przemyśleć właśnie, jak zostały podkreślone konkretne cechy, jak Gemini skupił się na pewnych elementach, które mogą nas wyróżniać, np. jak zastosował liczby, a czego tutaj jeszcze może ewentualnie brakować. Właśnie w opisie tego dodatku, który znajdziemy na stronie, znajdziemy kilka dodatkowych informacji na temat liczb, które my sami możemy zaproponować Gemini i poprosić o użycie w kolejnych opisach. Zwróć uwagę również na drobną pułapkę. System napisał tylko w Portal Games, czyli że ta gra jest tylko dostępna w tym sklepie. Musimy zweryfikować ten fakt, tak jak zawsze weryfikujemy wszystko, co zostanie wygenerowane przez AI. Na sam koniec zauważ, że Geminin stara się wyedukować mnie, co zrobił, jak użył języka korzyści albo co podkreślił w opisach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 936.0,
+          "end_seconds": 946.0,
+          "text": "To dobra taktyka, w której ja pytam AI, czego brakuje, a AI dostaje te informacje i może stworzyć jeszcze lepszą treść."
+        },
+        {
+          "start_seconds": 946.0,
+          "end_seconds": 952.0,
+          "text": "Na podstawie tych pytań może się również okazać, że będę musiał ulepszyć sam opis na stronie."
+        },
+        {
+          "start_seconds": 952.0,
+          "end_seconds": 960.0,
+          "text": "A ulepszając opis mam możliwość użycia tych parametrów w tytule, H1 czy właśnie w description."
+        },
+        {
+          "start_seconds": 960.0,
+          "end_seconds": 967.0,
+          "text": "Postarałem się odpowiedzieć od razu na pytanie Gemini, uzupełnić te parametry."
+        },
+        {
+          "start_seconds": 967.0,
+          "end_seconds": 972.0,
+          "text": "W odpowiedzi dostaliśmy konkretne tytuły oraz opisy, które możemy wykorzystać."
+        },
+        {
+          "start_seconds": 972.0,
+          "end_seconds": 987.0,
+          "text": "I na tej podstawie mogę przemyśleć właśnie, jak zostały podkreślone konkretne cechy, jak Gemini skupił się na pewnych elementach, które mogą nas wyróżniać, np. jak zastosował liczby, a czego tutaj jeszcze może ewentualnie brakować."
+        },
+        {
+          "start_seconds": 987.0,
+          "end_seconds": 1001.0,
+          "text": "Właśnie w opisie tego dodatku, który znajdziemy na stronie, znajdziemy kilka dodatkowych informacji na temat liczb, które my sami możemy zaproponować Gemini i poprosić o użycie w kolejnych opisach."
+        },
+        {
+          "start_seconds": 1001.0,
+          "end_seconds": 1003.0,
+          "text": "Zwróć uwagę również na drobną pułapkę."
+        },
+        {
+          "start_seconds": 1003.0,
+          "end_seconds": 1009.0,
+          "text": "System napisał tylko w Portal Games, czyli że ta gra jest tylko dostępna w tym sklepie."
+        },
+        {
+          "start_seconds": 1009.0,
+          "end_seconds": 1017.0,
+          "text": "Musimy zweryfikować ten fakt, tak jak zawsze weryfikujemy wszystko, co zostanie wygenerowane przez AI."
+        },
+        {
+          "start_seconds": 1017.0,
+          "end_seconds": 1026.0,
+          "text": "Na sam koniec zauważ, że Geminin stara się wyedukować mnie, co zrobił, jak użył języka korzyści albo co podkreślił w opisach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 1026.0,
+      "end_seconds": 1091.0,
+      "start_time": "00:17:06",
+      "end_time": "00:18:11",
+      "text": "To super ważne, żeby nie ignorować tych podpowiedzi, tylko właśnie na ich podstawie uczyć się tworzyć lepsze opisy. Pokazałem Ci, jak ulepszać tytuły, H1, description. To tylko wierzchołek góry lodowej, co możemy robić z tymi parametrami. Czasami będziemy szukać za długich, brakujących. Tak jak mówiłem, powielanie się tych parametrów nie jest dobre między tymi stronami. To tak zwany duplicate content, duplikacja treści. Ale to nie koniec możliwości używania AI, tylko początek. Zwróć uwagę, że możemy zaimportować znacznie więcej informacji z wykonanego wcześniej skanu w narzędziu Sitebulb do AI i poprosić o konkretne podpowiedzi. Ja na tapetę wziąłem zakładkę przekierowania – Redirects, użyłem specjalnego filtra, który pokazuje tylko przekierowania wewnątrz tej strony, czyli nie mówi o linkach wychodzących, które zostały przekierowane. Wyeksportowałem całą tę listę, wrzuciłem do Gemini i poprosiłem, aby sprawdził, czy te przekierowania, które tam są, mają sens.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1026.0,
+          "end_seconds": 1034.0,
+          "text": "To super ważne, żeby nie ignorować tych podpowiedzi, tylko właśnie na ich podstawie uczyć się tworzyć lepsze opisy."
+        },
+        {
+          "start_seconds": 1034.0,
+          "end_seconds": 1037.0,
+          "text": "Pokazałem Ci, jak ulepszać tytuły, H1, description."
+        },
+        {
+          "start_seconds": 1037.0,
+          "end_seconds": 1041.0,
+          "text": "To tylko wierzchołek góry lodowej, co możemy robić z tymi parametrami."
+        },
+        {
+          "start_seconds": 1041.0,
+          "end_seconds": 1044.0,
+          "text": "Czasami będziemy szukać za długich, brakujących."
+        },
+        {
+          "start_seconds": 1044.0,
+          "end_seconds": 1049.0,
+          "text": "Tak jak mówiłem, powielanie się tych parametrów nie jest dobre między tymi stronami."
+        },
+        {
+          "start_seconds": 1049.0,
+          "end_seconds": 1052.0,
+          "text": "To tak zwany duplicate content, duplikacja treści."
+        },
+        {
+          "start_seconds": 1052.0,
+          "end_seconds": 1057.0,
+          "text": "Ale to nie koniec możliwości używania AI, tylko początek."
+        },
+        {
+          "start_seconds": 1057.0,
+          "end_seconds": 1068.0,
+          "text": "Zwróć uwagę, że możemy zaimportować znacznie więcej informacji z wykonanego wcześniej skanu w narzędziu Sitebulb do AI i poprosić o konkretne podpowiedzi."
+        },
+        {
+          "start_seconds": 1068.0,
+          "end_seconds": 1081.0,
+          "text": "Ja na tapetę wziąłem zakładkę przekierowania – Redirects, użyłem specjalnego filtra, który pokazuje tylko przekierowania wewnątrz tej strony, czyli nie mówi o linkach wychodzących, które zostały przekierowane."
+        },
+        {
+          "start_seconds": 1081.0,
+          "end_seconds": 1091.0,
+          "text": "Wyeksportowałem całą tę listę, wrzuciłem do Gemini i poprosiłem, aby sprawdził, czy te przekierowania, które tam są, mają sens."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1091.0,
+      "end_seconds": 1172.0,
+      "start_time": "00:18:11",
+      "end_time": "00:19:32",
+      "text": "Na podstawie dwóch plików, czyli pierwszego, który obejmuje całą strukturę wcześniej wyeksportowanych adresów URL razem z tytułami, H1 i opisami description, czyli takimi, które będą mówiły o tym, co na tej stronie jest, system dodatkowo dostaje listę tych przekierowań, czyli na jaki adres ktoś trafił i gdzie zostało to przekierowane i podpowiada mi od razu bardzo ciekawe rzeczy. Osoba początkująca w SEO mogłaby przeoczyć, że pojawia się tam przekierowanie 302, które jest przekierowaniem tymczasowym. Jeżeli jest to jakaś ważna strona, która miała wcześniej linki, powinna być przekierowana w nowe miejsce za pomocą przekierowania 301. Gemini świetnie mi to podpowiedział tutaj. Mogę zapytać też o konkret. Tam dziwne przekierowanie, kategoria gry planszowe przekierowuje do strony głównej. To jest ok pod kątem SEO, ale zapytam Gemini, czy da się to zrobić lepiej? System znowu przeanalizuje całą strukturę strony, bo dostał ode mnie ją wcześniej w tym pliku i zaproponuje mi konkretne rozwiązanie. Mamy teraz nową kategorię gry planszowe i faktycznie przy dobrym przekierowaniu tam powinienem przekierować starą kategorię. Być może tych miejsc jest więcej. Zwróć uwagę, że przekierowania, o których mówię tutaj, pochodzą z analizy struktury strony.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1091.0,
+          "end_seconds": 1117.0,
+          "text": "Na podstawie dwóch plików, czyli pierwszego, który obejmuje całą strukturę wcześniej wyeksportowanych adresów URL razem z tytułami, H1 i opisami description, czyli takimi, które będą mówiły o tym, co na tej stronie jest, system dodatkowo dostaje listę tych przekierowań, czyli na jaki adres ktoś trafił i gdzie zostało to przekierowane i podpowiada mi od razu bardzo ciekawe rzeczy."
+        },
+        {
+          "start_seconds": 1117.0,
+          "end_seconds": 1125.0,
+          "text": "Osoba początkująca w SEO mogłaby przeoczyć, że pojawia się tam przekierowanie 302, które jest przekierowaniem tymczasowym."
+        },
+        {
+          "start_seconds": 1125.0,
+          "end_seconds": 1132.0,
+          "text": "Jeżeli jest to jakaś ważna strona, która miała wcześniej linki, powinna być przekierowana w nowe miejsce za pomocą przekierowania 301."
+        },
+        {
+          "start_seconds": 1132.0,
+          "end_seconds": 1135.0,
+          "text": "Gemini świetnie mi to podpowiedział tutaj."
+        },
+        {
+          "start_seconds": 1135.0,
+          "end_seconds": 1137.0,
+          "text": "Mogę zapytać też o konkret."
+        },
+        {
+          "start_seconds": 1137.0,
+          "end_seconds": 1142.0,
+          "text": "Tam dziwne przekierowanie, kategoria gry planszowe przekierowuje do strony głównej."
+        },
+        {
+          "start_seconds": 1142.0,
+          "end_seconds": 1147.0,
+          "text": "To jest ok pod kątem SEO, ale zapytam Gemini, czy da się to zrobić lepiej?"
+        },
+        {
+          "start_seconds": 1147.0,
+          "end_seconds": 1155.0,
+          "text": "System znowu przeanalizuje całą strukturę strony, bo dostał ode mnie ją wcześniej w tym pliku i zaproponuje mi konkretne rozwiązanie."
+        },
+        {
+          "start_seconds": 1155.0,
+          "end_seconds": 1163.0,
+          "text": "Mamy teraz nową kategorię gry planszowe i faktycznie przy dobrym przekierowaniu tam powinienem przekierować starą kategorię."
+        },
+        {
+          "start_seconds": 1163.0,
+          "end_seconds": 1165.0,
+          "text": "Być może tych miejsc jest więcej."
+        },
+        {
+          "start_seconds": 1165.0,
+          "end_seconds": 1172.0,
+          "text": "Zwróć uwagę, że przekierowania, o których mówię tutaj, pochodzą z analizy struktury strony."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1172.0,
+      "end_seconds": 1259.0,
+      "start_time": "00:19:32",
+      "end_time": "00:20:59",
+      "text": "Kiedy tworzymy przekierowanie, np. nazwę adresu URL konkretnej kategorii zmieniamy na inną, ono już nie powinno występować w samym przekierowaniu, czyli jest jak gdyby poza systemem. Nie będzie wykryte przy skanie strony. Dlatego podpowiadam Ci, że jeśli chcesz mieć pełen obraz swojej strony, to w narzędziach crawlerach, takich jak Screaming Frog czy Sitebulb, używaj dodatkowych danych. Na przykład łącz je z Google Analytics 4 czy z Google Search Console. Gwarantuję Ci, jeśli Twoja strona ma już za sobą miesiące czy lata istnienia, to wykryjesz znacznie więcej podstron, szczególnie jeśli za Tobą były jakieś migracje, czyli zmiana konkretnego systemu, na którym ta strona działa. Wtedy wykryjesz jeszcze więcej przekierowań, a system Gemini będzie miał jeszcze większe pole do popisu w podpowiedziach dla Ciebie, jak te przekierowania poprawić. Mam nadzieję, że widzisz teraz znacznie większy potencjał w analizie tych niezwykle ważnych parametrów jak title, description czy H1, w kontekście optymalizacji swojej strony czy bardzo dużego systemu, czy mniejszej strony wizytówki, ale nawet sklepów internetowych. I widzisz również potencjał, że po tej analizie, kiedy tylko znajdziesz czas, warto zabrać się za inne podpowiedzi, które mogą dawać Tobie crawlery czy inne narzędzia SEO, właśnie przy masowej analizie ze wsparciem AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1172.0,
+          "end_seconds": 1184.0,
+          "text": "Kiedy tworzymy przekierowanie, np. nazwę adresu URL konkretnej kategorii zmieniamy na inną, ono już nie powinno występować w samym przekierowaniu, czyli jest jak gdyby poza systemem."
+        },
+        {
+          "start_seconds": 1184.0,
+          "end_seconds": 1186.0,
+          "text": "Nie będzie wykryte przy skanie strony."
+        },
+        {
+          "start_seconds": 1186.0,
+          "end_seconds": 1198.0,
+          "text": "Dlatego podpowiadam Ci, że jeśli chcesz mieć pełen obraz swojej strony, to w narzędziach crawlerach, takich jak Screaming Frog czy Sitebulb, używaj dodatkowych danych."
+        },
+        {
+          "start_seconds": 1198.0,
+          "end_seconds": 1202.0,
+          "text": "Na przykład łącz je z Google Analytics 4 czy z Google Search Console."
+        },
+        {
+          "start_seconds": 1202.0,
+          "end_seconds": 1216.0,
+          "text": "Gwarantuję Ci, jeśli Twoja strona ma już za sobą miesiące czy lata istnienia, to wykryjesz znacznie więcej podstron, szczególnie jeśli za Tobą były jakieś migracje, czyli zmiana konkretnego systemu, na którym ta strona działa."
+        },
+        {
+          "start_seconds": 1216.0,
+          "end_seconds": 1226.0,
+          "text": "Wtedy wykryjesz jeszcze więcej przekierowań, a system Gemini będzie miał jeszcze większe pole do popisu w podpowiedziach dla Ciebie, jak te przekierowania poprawić."
+        },
+        {
+          "start_seconds": 1226.0,
+          "end_seconds": 1244.0,
+          "text": "Mam nadzieję, że widzisz teraz znacznie większy potencjał w analizie tych niezwykle ważnych parametrów jak title, description czy H1, w kontekście optymalizacji swojej strony czy bardzo dużego systemu, czy mniejszej strony wizytówki, ale nawet sklepów internetowych."
+        },
+        {
+          "start_seconds": 1244.0,
+          "end_seconds": 1259.0,
+          "text": "I widzisz również potencjał, że po tej analizie, kiedy tylko znajdziesz czas, warto zabrać się za inne podpowiedzi, które mogą dawać Tobie crawlery czy inne narzędzia SEO, właśnie przy masowej analizie ze wsparciem AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1259.0,
+      "end_seconds": 1264.0,
+      "start_time": "00:20:59",
+      "end_time": "00:21:04",
+      "text": "Życzę samych sukcesów i pierwszych pozycji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1259.0,
+          "end_seconds": 1264.0,
+          "text": "Życzę samych sukcesów i pierwszych pozycji."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+00:06 Cześć, z tej strony Krzysiek Modrzewski.
+00:09 Jak pewnie się domyślasz,
+chociażby po samej nazwie,
+00:12 ten kurs dotyczy SQL i Google BigQuery.
+00:15 Jeżeli jeszcze
+nie miałeś/miałaś z nim doświadczenia,
+00:18 to możesz się zastanawiać,
+czy w ogóle warto się tego uczyć.
+00:21 Czy faktycznie Ci się to przyda?
+00:23 No cóż,
+odpowiedzmy sobie na te pytania
+00:26 i rozwiejmy wszelkie wątpliwości.
+00:28 Ale zanim do tego przejdziemy,
+to musimy wyjaśnić sobie,
+00:30 co to jest Google BigQuery i SQL.
+Zacznijmy od tego pierwszego.
+00:34 Firma Google, której misją jest, uwaga,
+uporządkowanie światowych zasobów informacji tak,
+00:39 by stały się
+powszechnie dostępne i użyteczne dla każdego,
+00:42 już dawno temu potrzebowała na swoje potrzeby
+00:45 analizować bardzo duże zbiory danych
+00:47 ze wszystkich usług,
+takich jak wyszukiwarka Google,
+00:50 YouTube, Google Maps i wiele innych.
+00:52 W tym celu powstała
+technologia nazwana Google BigQuery,
+00:54 która potrafi przechowywać
+i analizować dane o olbrzymich rozmiarach.
+00:59 Innymi słowy, można by było powiedzieć,
+01:01 że jest to narzędzie do zarządzania zbiorem
+tabel danych o bardzo różnych wielkościach.
+01:06 Często spotykana komunikacja Google BigQuery
+brzmi petabyte scale data warehouse,
+01:12 czyli hurtownia danych
+skalująca się do rozmiarów petabajtów.
+01:16 Dla przypomnienia,
+jeden petabajt to jeden milion gigabajtów.
+01:21 Sporo, co?
+01:23 Jako że rozwiązanie sprawdziło się
+do wewnętrznych analiz w Google,
+01:26 w związku z tym w 2017 roku Google BigQuery
+został udostępniony jako produkt
+01:31 do przechowywania i analizowania zbiorów danych
+01:33 na rozwijającej się
+platformie chmurowej Google Cloud.
+01:36 Dzięki temu każda firma również mogła
+z tej technologii samodzielnie skorzystać.
+01:41 No dobrze,
+ale jak to wygląda właściwie w praktyce?
+01:45 Bo na razie to tylko tak sobie gadamy i gadamy.
+01:47 Jeżeli chodzi o tabele danych,
+to przypominają one to,
+01:51 co możesz znać z tradycyjnych
+Arkuszy Kalkulacyjnych czy na przykład Excela.
+01:55 Zobacz, tak właśnie może wyglądać
+01:57 przykładowa tabela
+z informacjami o zamówieniach w sklepie online.
+02:00 Przypomina ona zwykłą tabelkę –
+ma kolumny, nagłówki, wiersze.
+02:04 W przeciwieństwie jednak do popularnych arkuszy,
+z których pewnie na co dzień korzystasz,
+02:08 ta tabela może mieć setki tysięcy rekordów.
+02:11 I co ważne, dalej być użyteczna
+i dawać możliwość szybkiego dostępu do informacji.
+02:16 I tutaj przechodzimy właśnie do tematu SQL.
+02:19 Te tabele w Google BigQuery niestety
+nie działają tak jak zwykły arkusz kalkulacyjny.
+02:25 Nie możemy tak po prostu wpisać tam danych,
+02:27 zaznaczyć komórki czy,
+nie wiem, wykorzystać jakiejś funkcji.
+02:30 Z taką bazą danych
+komunikujemy się za pomocą języka
+02:33 albo raczej sformułowań SQL,
+czyli Structured Query Language.
+02:38 Wyobraź sobie,
+że masz taką ogromną bibliotekę pełną książek,
+02:41 i to są nasze dane,
+ale nie masz pojęcia, gdzie co leży.
+02:45 SQL w takim wypadku
+będzie pełnił rolę bibliotekarza.
+02:48 Kogoś, kto pomoże Ci znaleźć
+dokładnie te informacje, których potrzebujesz.
+02:51 Mówiąc bardziej technicznie, SQL
+to język zapytań używany do pracy z bazami danych.
+02:56 Dzięki niemu możemy wyszukiwać,
+filtrować, analizować, dodawać czy też modyfikować
+03:02 dane przechowywane w bazach.
+03:03 Może brzmi to strasznie,
+ale nie ma się czego bać.
+03:06 W praktyce to po prostu
+sposób zadawania pytań Twoim danym.
+03:09 Na przykład pokaż mi wszystkich klientów,
+którzy kupili w zeszłym miesiącu.
+03:13 Albo znajdź produkty,
+które sprzedają się najlepiej w weekendy.
+03:17 Czy sprawdź, które kampanie marketingowe
+przyniosły najwięcej konwersji.
+03:21 Dzięki SQL
+nie musisz przeglądać tych danych ręcznie.
+03:25 Wystarczy,
+że napiszesz jedno zapytanie,
+03:28 a odpowiedź dostaniesz praktycznie natychmiast.
+03:30 Dobrze, a jak to wygląda w praktyce?
+03:33 Tworząc takie zapytanie do bazy danych
+używamy przyjętego schematu konkretnych formuł,
+03:38 takich konkretnych poleceń,
+03:39 np. SELECT, FROM, WHERE,
+GROUP BY czy ORDER BY.
+03:44 Spójrz na prosty przykład.
+03:46 Załóżmy, że chcesz sprawdzić
+sprzedaż z ostatniego miesiąca.
+03:50 W SQL napisał czy napisałabyś, coś takiego.
+03:52 Select * from orders,
+where date – tu podajemy datę –
+03:58 and date – podajemy datę końcową.
+04:00 Albo jakbyś potrzebował czy potrzebowała
+imiona i adresy e-mail klientów z bazy danych,
+04:05 to zapytanie mogłoby wyglądać tak.
+04:07 Select name i e-mail,
+czyli co mam wybrać.
+04:10 From nazwa bazy danych customers.
+04:13 Widzisz?
+To jak układanie takich klocków.
+04:16 Mówisz bazie danych,
+04:18 wybierz wszystkie zamówienia
+ze stycznia 2024 roku, dając tę konkretną datę.
+04:24 Proste.
+04:25 Tutaj tylko dwie uwagi.
+04:27 Po pierwsze, po wykonaniu takiego zapytania
+otrzymujemy informację zwrotną
+04:31 zawsze w postaci tabeli,
+04:33 ale takiej, którą później możemy zapisać
+lub wyeksportować do innych narzędzi,
+04:37 na przykład Looker Studio,
+Google Sheets czy Excel,
+04:40 poprzez po prostu plik CSV.
+04:42 Druga kwestia dotyczy tego,
+że to, co pokazałem przed chwilą,
+04:45 to przykład bardzo prostego zapytania,
+04:47 ale mogą być też
+takie zdecydowanie bardziej złożone.
+04:50 Na przykład, gdy chcesz połączyć dane o klientach
+z ich zamówieniami i kampaniami marketingowymi,
+04:56 kod staje się dużo, dużo dłuższy.
+04:58 Ale spokojnie.
+04:59 To właśnie tutaj wkracza sztuczna inteligencja,
+05:02 która pomoże Ci tworzyć
+nawet najbardziej skomplikowane zapytania.
+05:06 To jak posiadanie takiego osobistego tłumacza,
+05:09 który zamienia Twoje biznesowe pytania
+na język baz danych.
+05:12 Podsumowując w żołnierskich słowach,
+05:15 Google BigQuery to miejsce
+na nasze tabele z danymi,
+05:19 z których możemy
+wyciągać informacje za pomocą zapytań SQL.
+05:23 Skoro już to wiesz,
+to teraz być może zastanawiasz się,
+05:27 do czego to możesz właściwie
+wykorzystać w swoim biznesie.
+05:30 Cóż, lista jest naprawdę długa.
+05:33 Przykładowo, w firmach e-commerce,
+05:36 w Google BigQuery
+możesz przechowywać dane o swoich klientach,
+05:39 o produktach i zamówieniach,
+i na ich podstawie robić analizy sprzedaży,
+05:44 śledzić zachowania klientów,
+czy monitorować stany magazynowe.
+05:48 W marketingu i analityce,
+mając wszystkie dane w jednym miejscu,
+05:52 takim jakim jest właśnie Google BigQuery,
+możesz tworzyć szczegółowe raporty o kampaniach,
+05:57 analizować segmenty klientów,
+czy robić optymalizację strategii.
+06:03 Wyobraź sobie, że zamiast logowania się
+do kilku kont Google Ads, Meta, TikToka
+06:07 i pobierania tych wszystkich informacji do arkuszy
+i później łączenia,
+06:11 wszystkie dane masz zebrane i gotowe
+do wykorzystania właśnie w jednym miejscu.
+06:15 To jest przewaga konkurencyjna,
+o którą warto się postarać.
+06:18 To teraz odpowiedzmy w końcu na pytanie,
+czy musisz się tego uczyć.
+06:23 Jeżeli bierzesz udział w tym programie,
+06:25 to prawdopodobnie albo jesteś specjalistą
+06:27 czy specjalistką
+w firmie działającej w Internecie
+06:29 albo jej właścicielem czy właścicielką.
+06:31 W tym drugim przypadku
+sprawa jest zdecydowanie prostsza.
+06:35 Nie, nie musisz uczyć się SQL-a ani poznawać
+wszystkich zakamarków Google BigQuery.
+06:41 Ale, i tutaj mam bardzo ważny komunikat,
+musisz wiedzieć, do czego te narzędzia służą
+06:46 i jak mogą pomóc w rozwoju Twojego biznesu.
+06:49 Dlaczego?
+06:50 Ponieważ to Ty podejmujesz decyzję
+o kierunku rozwoju firmy.
+06:54 Także o zatrudnieniu odpowiednich ludzi
+czy rozwiązaniu kluczowych problemów.
+06:59 Nawet jeżeli sam czy sama
+nie będziesz na co dzień pracować z danymi,
+07:02 warto znać te nowoczesne rozwiązania.
+07:04 Zwłaszcza te wspierane przez AI.
+07:07 Jeżeli natomiast
+jesteś specjalistą czy specjalistką,
+07:10 wszystko zależy od tego,
+czym się aktualnie zajmujesz
+07:13 i w jakim kierunku chcesz się rozwijać.
+07:15 Jeżeli pracujesz w marketingu lub analityce,
+07:17 szybko zauważysz,
+że samo Google Analytics już nie wystarcza.
+07:20 Wyciąganie raportów z różnych narzędzi,
+07:22 przeklejanie danych do Excela
+staje się nieefektywne,
+07:26 szczególnie gdy zarządzasz dużymi zbiorami danych.
+07:28 I właśnie tutaj wkracza SQL i BigQuery.
+07:30 Szczególnie jeżeli rozważasz stworzenie
+własnej hurtowni danych, czyli Data Warehouse.
+07:34 Takie rozwiązanie
+pozwala Ci zebrać wszystkie dane w jednym miejscu
+07:38 i przekształcić je w realne działania,
+które mają wpływ na wyniki.
+07:42 Na koniec chciałbym Cię uspokoić.
+07:43 Nie musisz od razu stawać się
+programistką czy data scientistem.
+07:48 Dzięki sztucznej inteligencji ta droga
+jest prostsza niż kiedykolwiek wcześniej.
+07:52 AI będzie Twoim przewodnikiem,
+pomagając Ci osiągnąć to, czego potrzebujesz.
+07:57 Efektywnie i bez zbędnych komplikacji.
+08:01 Jak widzisz, bez względu na to,
+czy jesteś właścicielem firmy czy specjalistą,
+08:06 znajomość SQL i BigQuery to nie bariera,
+a szansa na rozwój.
+08:09 A dzięki AI ta droga
+jest teraz prostsza niż kiedykolwiek.
+08:14 Odkryjmy zatem wspólnie,
+jak sztuczna inteligencja może Ci w tym pomóc.
+08:18 Zapraszam do kolejnej lekcji.

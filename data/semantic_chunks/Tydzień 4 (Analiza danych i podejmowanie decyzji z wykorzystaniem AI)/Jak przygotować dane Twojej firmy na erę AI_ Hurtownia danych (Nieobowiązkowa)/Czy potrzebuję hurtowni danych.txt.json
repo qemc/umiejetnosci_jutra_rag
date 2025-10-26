@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Jak przygotować dane Twojej firmy na erę AI_ Hurtownia danych (Nieobowiązkowa)",
+    "video_name": "Czy potrzebuję hurtowni danych.txt",
+    "chunks_number": 4,
+    "segments_source_count": 45
+  },
+  "chunking_config": {
+    "initial_segments": 45,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:34",
+      "text": "Wiesz już czym jest hurtownia danych i jaką może przynieść przewagę w podejmowaniu decyzji w firmie. Ale może też pojawiła się Ci się w głowie taka wątpliwość, czy to na pewno jest dla ciebie? Bo może to jest tylko dla dużych firm. Może ty akurat tego nie potrzebujesz, bo przecież stworzenie czegoś takiego musi być szalenie skomplikowane. A jak skomplikowane, to z pewnością drogie. O tych ostatnich kwestiach porozmawiamy sobie w następnej lekcji, a teraz przyjrzyjmy się, kto i kiedy powinien zacząć zastanawiać się nad hurtownią danych. Jeżeli dopiero co założyłeś, założyłaś firmę albo pracujesz w firmie, gdzie jest kilka lub kilkanaście osób, dopiero szlifujecie swój produkt, ustawiacie procesy, a wydatki marketingowe są bardzo małe lub w ogóle jeszcze ich nie ma, to faktycznie, zgodzę się, myślenie o hurtowni danych możesz odłożyć na później. Zdecydowanie masz teraz ważniejsze rzeczy na głowie, a większość decyzji i tak nie opierasz na danych z jakichś systemów, w końcu nawet tych systemów pewnie nie ma. Ale jeżeli coś konkretnego byś potrzebował czy potrzebowała, no to raz czy dwa możesz zalogować się do odpowiedniego interfejsu i to sobie sprawdzić. Ale to jest pierwszy scenariusz. Taki, który mam nadzieję szybko się skończy, a firma się rozrośnie. W takiej sytuacji z pewnością pojawi się więcej wydatków marketingowych do optymalizacji, jak i zdecydowanie więcej narzędzi, z których będziemy korzystać. Twoja baza użytkowników i klientów też będzie rosła, prawda? I nagle okaże się, że warto byłoby coś więcej o nich wiedzieć. To już jest ta sytuacja z historii marketing managera.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 12.0,
+          "text": "Wiesz już czym jest hurtownia danych i jaką może przynieść przewagę w podejmowaniu decyzji w firmie."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 19.0,
+          "text": "Ale może też pojawiła się Ci się w głowie taka wątpliwość, czy to na pewno jest dla ciebie?"
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 20.0,
+          "text": "Bo może to jest tylko dla dużych firm."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 26.0,
+          "text": "Może ty akurat tego nie potrzebujesz, bo przecież stworzenie czegoś takiego musi być szalenie skomplikowane."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 28.0,
+          "text": "A jak skomplikowane, to z pewnością drogie."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 37.0,
+          "text": "O tych ostatnich kwestiach porozmawiamy sobie w następnej lekcji, a teraz przyjrzyjmy się, kto i kiedy powinien zacząć zastanawiać się nad hurtownią danych."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 53.0,
+          "text": "Jeżeli dopiero co założyłeś, założyłaś firmę albo pracujesz w firmie, gdzie jest kilka lub kilkanaście osób, dopiero szlifujecie swój produkt, ustawiacie procesy, a wydatki marketingowe są bardzo małe lub w ogóle jeszcze ich nie ma, to faktycznie, zgodzę się, myślenie o hurtowni danych możesz odłożyć na później."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 61.0,
+          "text": "Zdecydowanie masz teraz ważniejsze rzeczy na głowie, a większość decyzji i tak nie opierasz na danych z jakichś systemów, w końcu nawet tych systemów pewnie nie ma."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 69.0,
+          "text": "Ale jeżeli coś konkretnego byś potrzebował czy potrzebowała, no to raz czy dwa możesz zalogować się do odpowiedniego interfejsu i to sobie sprawdzić."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 70.0,
+          "text": "Ale to jest pierwszy scenariusz."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 74.0,
+          "text": "Taki, który mam nadzieję szybko się skończy, a firma się rozrośnie."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 84.0,
+          "text": "W takiej sytuacji z pewnością pojawi się więcej wydatków marketingowych do optymalizacji, jak i zdecydowanie więcej narzędzi, z których będziemy korzystać."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 88.0,
+          "text": "Twoja baza użytkowników i klientów też będzie rosła, prawda?"
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 91.0,
+          "text": "I nagle okaże się, że warto byłoby coś więcej o nich wiedzieć."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 94.0,
+          "text": "To już jest ta sytuacja z historii marketing managera."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:01",
+      "text": "I to są już sygnały, że warto zacząć myśleć o hurtowni danych. Jest to też dobry moment, bo łatwiej zintegrować mniejszą ilość systemów, a szybkość podejmowania decyzji może być kluczowa, aby prześcignąć konkurencję, zwłaszcza na tym etapie. Dlatego jeżeli korzystasz z Google Ads, robisz reklamę w social media na Facebooku, Instagramie czy TikToku, współpracujesz z afiliacjami i korzystasz z Google Analyticsa, a już wiesz, jakby widzisz, że wyciąganie danych czy raportowanie zajmuje zdecydowanie więcej czasu niż wypicie jednej kawy, to jest to właściwy moment. Ale przejdźmy jeszcze do trzeciego scenariusza. Firmy działającej na kilku rynkach. W takiej sytuacji zazwyczaj każdy rynek to kolejne systemy, kolejne konta, kolejne interfejsy z danymi. To już nie jest pytanie czy, tylko kiedy. Posiadanie hurtowni danych w takiej organizacji jest wręcz krytyczne. Nie wyobrażam sobie podejmowania decyzji biznesowych, kiedy nie jestem w stanie na jednym obrazku zobaczyć wszystkich wyników kampanii, porównać poszczególnych działań między sobą, zastanowić się nad zatowarowaniem czy podejmowaniem jakichkolwiek innych decyzji. Przy takiej skali biznesu wydatki marketingowe są też zdecydowanie większe i dobre decyzje oparte na danych mogą przynieść nam albo milionowe zyski, albo błędne lub opóźnione akcje, spowodować duże straty. Czy tam przynajmniej wyrzucaniem tych pieniędzy w błoto, jak to się mówi. Pamiętaj jeszcze, że to, że kiedyś ktoś zrobił Ci „dobry raport” albo „przecież widzę to w takim i takim narzędziu”, nie rozwiązuje sprawy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 98.0,
+          "text": "I to są już sygnały, że warto zacząć myśleć o hurtowni danych."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 107.0,
+          "text": "Jest to też dobry moment, bo łatwiej zintegrować mniejszą ilość systemów, a szybkość podejmowania decyzji może być kluczowa, aby prześcignąć konkurencję, zwłaszcza na tym etapie."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 124.0,
+          "text": "Dlatego jeżeli korzystasz z Google Ads, robisz reklamę w social media na Facebooku, Instagramie czy TikToku, współpracujesz z afiliacjami i korzystasz z Google Analyticsa, a już wiesz, jakby widzisz, że wyciąganie danych czy raportowanie zajmuje zdecydowanie więcej czasu niż wypicie jednej kawy, to jest to właściwy moment."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 127.0,
+          "text": "Ale przejdźmy jeszcze do trzeciego scenariusza."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 129.0,
+          "text": "Firmy działającej na kilku rynkach."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 134.0,
+          "text": "W takiej sytuacji zazwyczaj każdy rynek to kolejne systemy, kolejne konta, kolejne interfejsy z danymi."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 137.0,
+          "text": "To już nie jest pytanie czy, tylko kiedy."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 141.0,
+          "text": "Posiadanie hurtowni danych w takiej organizacji jest wręcz krytyczne."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 155.0,
+          "text": "Nie wyobrażam sobie podejmowania decyzji biznesowych, kiedy nie jestem w stanie na jednym obrazku zobaczyć wszystkich wyników kampanii, porównać poszczególnych działań między sobą, zastanowić się nad zatowarowaniem czy podejmowaniem jakichkolwiek innych decyzji."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 167.0,
+          "text": "Przy takiej skali biznesu wydatki marketingowe są też zdecydowanie większe i dobre decyzje oparte na danych mogą przynieść nam albo milionowe zyski, albo błędne lub opóźnione akcje, spowodować duże straty."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 171.0,
+          "text": "Czy tam przynajmniej wyrzucaniem tych pieniędzy w błoto, jak to się mówi."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 181.0,
+          "text": "Pamiętaj jeszcze, że to, że kiedyś ktoś zrobił Ci „dobry raport” albo „przecież widzę to w takim i takim narzędziu”, nie rozwiązuje sprawy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 270.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:30",
+      "text": "Nie chodzi o jakieś obejście na gazomierzu, jak to się dawniej robiło, tylko o profesjonalne podejście do zbierania, przechowywania i wykorzystania Twoich danych, co ma prowadzić do lepszych decyzji biznesowych i na końcu większych zysków. Tu chodzi o Twoją firmę. Ale to jeszcze nie wszystko. Pamiętaj też, że to nie tylko Ty czy Twoi współpracownicy mogą korzystać z zebranych danych. Są jeszcze systemy marketingowe. Mając połączone dane ze sprzedaży i magazynu, możesz tworzyć inteligentne feedy produktowe. To tak, jakby Twój Google Ads dokładnie wiedział, które produkty cieszą się większą popularnością, a które zalegają na magazynie. Z kolei łącząc dane o klientach z CRM z danymi o ich zachowaniu, systemy marketingowe mogą docierać do nowych klientów, którzy są bliźniaczo podobni do Twoich najlepszych, najbardziej lojalnych klientów. Dane w hurtowni to nie tylko archiwa do przeglądania, to żyjący zasób, który może automatyzować i usprawniać pracę całej firmy. I wreszcie najważniejszy powód w kontekście tego kursu. Wiele firm już teraz stara się wdrożyć różne narzędzia i rozwiązania AI do swojej rzeczywistości. Ale trzeba pamiętać, że AI też działa i uczy się na podstawie danych, jakie mu dostarczamy. A hurtownia danych to idealnie przygotowane, aktualne i zintegrowane dane, na podstawie których AI może nie tylko odpowiadać na Twoje pytania, ale nawet już samodzielnie działać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 193.0,
+          "text": "Nie chodzi o jakieś obejście na gazomierzu, jak to się dawniej robiło, tylko o profesjonalne podejście do zbierania, przechowywania i wykorzystania Twoich danych, co ma prowadzić do lepszych decyzji biznesowych i na końcu większych zysków."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 196.0,
+          "text": "Tu chodzi o Twoją firmę."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 197.0,
+          "text": "Ale to jeszcze nie wszystko."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 203.0,
+          "text": "Pamiętaj też, że to nie tylko Ty czy Twoi współpracownicy mogą korzystać z zebranych danych."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 206.0,
+          "text": "Są jeszcze systemy marketingowe."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 213.0,
+          "text": "Mając połączone dane ze sprzedaży i magazynu, możesz tworzyć inteligentne feedy produktowe."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 220.0,
+          "text": "To tak, jakby Twój Google Ads dokładnie wiedział, które produkty cieszą się większą popularnością, a które zalegają na magazynie."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 234.0,
+          "text": "Z kolei łącząc dane o klientach z CRM z danymi o ich zachowaniu, systemy marketingowe mogą docierać do nowych klientów, którzy są bliźniaczo podobni do Twoich najlepszych, najbardziej lojalnych klientów."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 242.0,
+          "text": "Dane w hurtowni to nie tylko archiwa do przeglądania, to żyjący zasób, który może automatyzować i usprawniać pracę całej firmy."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 246.0,
+          "text": "I wreszcie najważniejszy powód w kontekście tego kursu."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 252.0,
+          "text": "Wiele firm już teraz stara się wdrożyć różne narzędzia i rozwiązania AI do swojej rzeczywistości."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 259.0,
+          "text": "Ale trzeba pamiętać, że AI też działa i uczy się na podstawie danych, jakie mu dostarczamy."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 270.0,
+          "text": "A hurtownia danych to idealnie przygotowane, aktualne i zintegrowane dane, na podstawie których AI może nie tylko odpowiadać na Twoje pytania, ale nawet już samodzielnie działać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 270.0,
+      "end_seconds": 294.0,
+      "start_time": "00:04:30",
+      "end_time": "00:04:54",
+      "text": "Bez hurtowni danych AI będzie czymś, czym będzie można się jedynie, wiecie, pochwalić na statusach czy zebraniach firmowych, a to już trochę za mało. Podsumowując, czas na Twoją decyzję. Zrób rachunek sumienia. Spójrz na swoją firmę, spójrz na swoje procesy, na to jak wygląda raportowanie i podejmowanie decyzji. Sprawdź na podstawie jakich danych działają systemy marketingowe i zdecyduj, czy jesteś gotowy i gotowa na swoją hurtownię danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 278.0,
+          "text": "Bez hurtowni danych AI będzie czymś, czym będzie można się jedynie, wiecie, pochwalić na statusach czy zebraniach firmowych, a to już trochę za mało."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 281.0,
+          "text": "Podsumowując, czas na Twoją decyzję."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 283.0,
+          "text": "Zrób rachunek sumienia."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 289.0,
+          "text": "Spójrz na swoją firmę, spójrz na swoje procesy, na to jak wygląda raportowanie i podejmowanie decyzji."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 294.0,
+          "text": "Sprawdź na podstawie jakich danych działają systemy marketingowe i zdecyduj, czy jesteś gotowy i gotowa na swoją hurtownię danych."
+        }
+      ]
+    }
+  ]
+}

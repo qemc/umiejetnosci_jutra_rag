@@ -1,0 +1,3761 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Strategia AI w firmach",
+    "video_name": "5 poziomów dojrzałości w firmie.txt",
+    "chunks_number": 41,
+    "segments_source_count": 658
+  },
+  "chunking_config": {
+    "initial_segments": 658,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Po tym jak przyjrzeliśmy się przyczynom wdrożenia AI, naturalne pytanie brzmi, jak właściwie wygląda ta droga? Jak firmy przechodzą od pierwszych eksperymentów do zaawansowanych wdrożeń? Eksperci z Gartnera stworzyli model dojrzałości AI, który świetnie pokazuje tę drogę. Wyobraźcie sobie to jako mapę rozwoju, gdzie mamy pięć wyraźnych poziomów. Przyjrzyjmy się każdemu z nich. Poziom pierwszy to pierwsze kroki. To jak nauka jazdy na rowerze z bocznymi kółkami. Firma zaczyna dostrzegać potencjał AI w kontekście biznesowym. Pojawiają się pierwsze weekendowe projekty. Dokładnie jak ten sklep meblowy z Poznania, o którym mówiliśmy wcześniej. Jeden prompt, jedna automatyzacja, pierwszy sukces. Poziom drugi, podstawowa automatyzacja. Tutaj firma zaczyna świadomie wykorzystywać AI do konkretnych, pojedynczych procesów. To już nie są eksperymenty weekendowe, ale przemyślane projekty. Bank automatyzujący kategoryzację przelewów albo e-commerce wykorzystujący AI do tagowania produktów. Proste, ale efektywne zastosowania. Poziom trzeci to integracja AI. Tu zaczyna się prawdziwa zabawa. Firmy nie tylko automatyzują pojedyncze procesy, ale zaczynają wbudowywać AI w istniejące produkty i narzędzia. Pojawiają się pierwsze end-to-end zautomatyzowane procesy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "Po tym jak przyjrzeliśmy się przyczynom wdrożenia AI, naturalne pytanie brzmi, jak właściwie wygląda ta droga?"
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 18.0,
+          "text": "Jak firmy przechodzą od pierwszych eksperymentów do zaawansowanych wdrożeń?"
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 24.0,
+          "text": "Eksperci z Gartnera stworzyli model dojrzałości AI, który świetnie pokazuje tę drogę."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 29.0,
+          "text": "Wyobraźcie sobie to jako mapę rozwoju, gdzie mamy pięć wyraźnych poziomów."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 31.0,
+          "text": "Przyjrzyjmy się każdemu z nich."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 34.0,
+          "text": "Poziom pierwszy to pierwsze kroki."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 37.0,
+          "text": "To jak nauka jazdy na rowerze z bocznymi kółkami."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 41.0,
+          "text": "Firma zaczyna dostrzegać potencjał AI w kontekście biznesowym."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 43.0,
+          "text": "Pojawiają się pierwsze weekendowe projekty."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 48.0,
+          "text": "Dokładnie jak ten sklep meblowy z Poznania, o którym mówiliśmy wcześniej."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 52.0,
+          "text": "Jeden prompt, jedna automatyzacja, pierwszy sukces."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 56.0,
+          "text": "Poziom drugi, podstawowa automatyzacja."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 61.0,
+          "text": "Tutaj firma zaczyna świadomie wykorzystywać AI do konkretnych, pojedynczych procesów."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 66.0,
+          "text": "To już nie są eksperymenty weekendowe, ale przemyślane projekty."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 72.0,
+          "text": "Bank automatyzujący kategoryzację przelewów albo e-commerce wykorzystujący AI do tagowania produktów."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 76.0,
+          "text": "Proste, ale efektywne zastosowania."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 79.0,
+          "text": "Poziom trzeci to integracja AI."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 81.0,
+          "text": "Tu zaczyna się prawdziwa zabawa."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 88.0,
+          "text": "Firmy nie tylko automatyzują pojedyncze procesy, ale zaczynają wbudowywać AI w istniejące produkty i narzędzia."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 92.0,
+          "text": "Pojawiają się pierwsze end-to-end zautomatyzowane procesy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 175.0,
+      "start_time": "00:01:32",
+      "end_time": "00:02:55",
+      "text": "To jak przejście od automatycznych świateł w domu do prawdziwego smart home'u, gdzie wszystkie systemy ze sobą współpracują. Poziom czwarty, zaawansowane wdrożenia. AI staje się kluczowym elementem wielu procesów w firmie. To nie tylko automatyzacja czy usprawnienia. To obudowanie całych produktów opartych o sztuczną inteligencję. Pomyślcie o Allegro i ich systemie rekomendacji, który łączy dane o zachowaniach użytkowników, historie zakupów oraz trendy rynkowe. I wreszcie poziom piąty – AI First. To najwyższy poziom dojrzałości, gdzie cały model biznesowy jest zbudowany wokół AI. Przykład? Netflix, o którym mówiliśmy, gdzie każdy aspekt doświadczenia użytkownika jest personalizowany przez AI, od doboru treści po miniaturki filmów. Co ciekawe, te poziomy nie są jak schody, po których musicie wspinać się krok po kroku. Możecie mieć różne części organizacji na różnych poziomach. Wasz dział obsługi klienta może być na poziomie drugim z prostym chatbotem, podczas gdy dział produktowy już eksperymentuje z zaawansowanymi rozwiązaniami z poziomu czwartego. Kluczowe jest zrozumienie, gdzie jesteście teraz i jaki powinien być Wasz następny krok. Bo wiecie, co jest najgorsze w AI? Próba przeskoczenia zbyt wielu poziomów naraz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 100.0,
+          "text": "To jak przejście od automatycznych świateł w domu do prawdziwego smart home'u, gdzie wszystkie systemy ze sobą współpracują."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 103.0,
+          "text": "Poziom czwarty, zaawansowane wdrożenia."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 107.0,
+          "text": "AI staje się kluczowym elementem wielu procesów w firmie."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 110.0,
+          "text": "To nie tylko automatyzacja czy usprawnienia."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 114.0,
+          "text": "To obudowanie całych produktów opartych o sztuczną inteligencję."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 123.0,
+          "text": "Pomyślcie o Allegro i ich systemie rekomendacji, który łączy dane o zachowaniach użytkowników, historie zakupów oraz trendy rynkowe."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 127.0,
+          "text": "I wreszcie poziom piąty – AI First."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 132.0,
+          "text": "To najwyższy poziom dojrzałości, gdzie cały model biznesowy jest zbudowany wokół AI."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 142.0,
+          "text": "Przykład? Netflix, o którym mówiliśmy, gdzie każdy aspekt doświadczenia użytkownika jest personalizowany przez AI, od doboru treści po miniaturki filmów."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 147.0,
+          "text": "Co ciekawe, te poziomy nie są jak schody, po których musicie wspinać się krok po kroku."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 151.0,
+          "text": "Możecie mieć różne części organizacji na różnych poziomach."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 162.0,
+          "text": "Wasz dział obsługi klienta może być na poziomie drugim z prostym chatbotem, podczas gdy dział produktowy już eksperymentuje z zaawansowanymi rozwiązaniami z poziomu czwartego."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 169.0,
+          "text": "Kluczowe jest zrozumienie, gdzie jesteście teraz i jaki powinien być Wasz następny krok."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 172.0,
+          "text": "Bo wiecie, co jest najgorsze w AI?"
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 175.0,
+          "text": "Próba przeskoczenia zbyt wielu poziomów naraz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 175.0,
+      "end_seconds": 262.0,
+      "start_time": "00:02:55",
+      "end_time": "00:04:22",
+      "text": "To jak próba nauczenia się jazdy przez wejście na tor wyścigowy – może skończyć się boleśnie. Na potrzeby naszego kursu skupimy się szczególnie na poziomach pierwszym i drugim. Bo to właśnie te poziomy mają najbardziej praktyczne zastosowanie dla większości organizacji. Nie każda firma musi, czy nawet powinna dążyć do bycia drugim Netflixem. Dla wielu z Was największą wartość biznesową przyniosą właśnie te pierwsze poziomy dojrzałości AI. Pomyślcie o tym tak. Te pierwsze dwa poziomy to jak złote żniwa efektywności. To tutaj często znajdziecie najszybszy zwrot z inwestycji i najmniej skomplikowane wdrożenia. To właśnie na tych poziomach pojedynczy prompt może zaoszczędzić 60% czasu pracy, a prosty model AI może zautomatyzować żmudne zadania, które dotychczas zajmowały godzinę. Dlatego w kolejnych częściach naszego kursu zgłębimy się szczególnie w te dwa pierwsze poziomy. Pokażę Wam konkretne przykłady, narzędzia i strategie, które możecie zastosować już teraz w swoich organizacjach, bez potrzeby wielomilionowych inwestycji czy zespołu data scientistów. Przejdźmy teraz do bardzo konkretnego przykładu, który świetnie pokazuje jak wygląda poziom pierwszy w praktyce. Weźmy mały sklep odzieżowy online. Biznes, który prawdopodobnie jest bliski wielu z Was. Jakie jest wdrożenie? Proste.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 183.0,
+          "text": "To jak próba nauczenia się jazdy przez wejście na tor wyścigowy – może skończyć się boleśnie."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 189.0,
+          "text": "Na potrzeby naszego kursu skupimy się szczególnie na poziomach pierwszym i drugim."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 195.0,
+          "text": "Bo to właśnie te poziomy mają najbardziej praktyczne zastosowanie dla większości organizacji."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 199.0,
+          "text": "Nie każda firma musi, czy nawet powinna dążyć do bycia drugim Netflixem."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 206.0,
+          "text": "Dla wielu z Was największą wartość biznesową przyniosą właśnie te pierwsze poziomy dojrzałości AI."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 208.0,
+          "text": "Pomyślcie o tym tak."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 211.0,
+          "text": "Te pierwsze dwa poziomy to jak złote żniwa efektywności."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 216.0,
+          "text": "To tutaj często znajdziecie najszybszy zwrot z inwestycji i najmniej skomplikowane wdrożenia."
+        },
+        {
+          "start_seconds": 216.0,
+          "end_seconds": 228.0,
+          "text": "To właśnie na tych poziomach pojedynczy prompt może zaoszczędzić 60% czasu pracy, a prosty model AI może zautomatyzować żmudne zadania, które dotychczas zajmowały godzinę."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 234.0,
+          "text": "Dlatego w kolejnych częściach naszego kursu zgłębimy się szczególnie w te dwa pierwsze poziomy."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 247.0,
+          "text": "Pokażę Wam konkretne przykłady, narzędzia i strategie, które możecie zastosować już teraz w swoich organizacjach, bez potrzeby wielomilionowych inwestycji czy zespołu data scientistów."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 254.0,
+          "text": "Przejdźmy teraz do bardzo konkretnego przykładu, który świetnie pokazuje jak wygląda poziom pierwszy w praktyce."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 256.0,
+          "text": "Weźmy mały sklep odzieżowy online."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 260.0,
+          "text": "Biznes, który prawdopodobnie jest bliski wielu z Was."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 262.0,
+          "text": "Jakie jest wdrożenie? Proste."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 262.0,
+      "end_seconds": 350.0,
+      "start_time": "00:04:22",
+      "end_time": "00:05:50",
+      "text": "Wykorzystanie AI do szybkiej odpowiedzi na typowe pytania klientów. Gotowe narzędzie takie jak Gemini. Inwestycja? Sama subskrypcja Gemini. Redukcja czasu pracy działu obsługi klienta o 30-50%. Ale najważniejsze pytanie - jak to zrobić? Przeprowadzę Was przez to krok po kroku. Stwórzcie plik z najczęstszymi pytaniami klientów. Co warto tam umieścić? Czas i opcje dostawy. Politykę zwrotów, informacje o rozmiarówce, wszystko, o co klienci pytają regularnie. I tutaj mała wskazówka. Możecie użyć Google Docs, Worda albo nawet zwykłego notatnika. AI jest na tyle sprytne, że poradzi sobie z dowolnym formatem. Krok drugi. Stwórzcie prompt dla AI. To kluczowy element. Musicie opisać, czym zajmuje się Wasz biznes, jaką rolę ma odgrywać AI i w jakim formacie ma zwracać odpowiedzi. Do tego wklejacie plik z najczęstszymi pytaniami jako element kontekstu prompta. Struktura dobrego prompta jest prosta. Cel, format odpowiedzi od AI, ostrzeżenia i kontekst. Krok trzeci. Przetestujcie odpowiedzi AI na kilku przypadkach. To ważne, bo czasem AI może źle zrozumieć kontekst albo, jak to mówimy w branży, halucynować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 267.0,
+          "text": "Wykorzystanie AI do szybkiej odpowiedzi na typowe pytania klientów."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 269.0,
+          "text": "Gotowe narzędzie takie jak Gemini."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 274.0,
+          "text": "Inwestycja? Sama subskrypcja Gemini."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 280.0,
+          "text": "Redukcja czasu pracy działu obsługi klienta o 30-50%."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 284.0,
+          "text": "Ale najważniejsze pytanie - jak to zrobić?"
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 288.0,
+          "text": "Przeprowadzę Was przez to krok po kroku."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 291.0,
+          "text": "Stwórzcie plik z najczęstszymi pytaniami klientów."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 293.0,
+          "text": "Co warto tam umieścić?"
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 295.0,
+          "text": "Czas i opcje dostawy."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 300.0,
+          "text": "Politykę zwrotów, informacje o rozmiarówce, wszystko, o co klienci pytają regularnie."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 302.0,
+          "text": "I tutaj mała wskazówka."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 306.0,
+          "text": "Możecie użyć Google Docs, Worda albo nawet zwykłego notatnika."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 310.0,
+          "text": "AI jest na tyle sprytne, że poradzi sobie z dowolnym formatem."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 313.0,
+          "text": "Krok drugi. Stwórzcie prompt dla AI."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 315.0,
+          "text": "To kluczowy element."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 323.0,
+          "text": "Musicie opisać, czym zajmuje się Wasz biznes, jaką rolę ma odgrywać AI i w jakim formacie ma zwracać odpowiedzi."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 330.0,
+          "text": "Do tego wklejacie plik z najczęstszymi pytaniami jako element kontekstu prompta."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 333.0,
+          "text": "Struktura dobrego prompta jest prosta."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 339.0,
+          "text": "Cel, format odpowiedzi od AI, ostrzeżenia i kontekst."
+        },
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 343.0,
+          "text": "Krok trzeci. Przetestujcie odpowiedzi AI na kilku przypadkach."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 350.0,
+          "text": "To ważne, bo czasem AI może źle zrozumieć kontekst albo, jak to mówimy w branży, halucynować."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 350.0,
+      "end_seconds": 438.0,
+      "start_time": "00:05:50",
+      "end_time": "00:07:18",
+      "text": "W takich sytuacjach warto doprecyzować prompt, żeby uniknąć takich sytuacji w przyszłości. I wreszcie krok czwarty. Po prostu wklejajcie maile od klientów bezpośrednio do AI i kopiujcie jego odpowiedzi. A po tygodniu? Policzcie, ile czasu zaoszczędziliście. Gwarantuję, że będziecie pozytywnie zaskoczeni. To właśnie jest piękno poziomu pierwszego. Nie potrzebujecie tu zespołu programistów, miesięcy przygotowań czy skomplikowanych integracji. Potrzebujecie tylko systematycznego podejścia i chęci do eksperymentowania. I pamiętajcie, te 30-50% oszczędności czasu to nie jest magia. To rezultat przemyślanego krok po kroku procesu wdrożenia AI do konkretnego, powtarzalnego zadania w firmie. Teraz zobaczmy, jak to działa w praktyce. Więc otwieram Gemini. To jest podstawowy widok, w którym komunikuję się z LLM-em. Mam już przygotowany prompt naszego sklepu odzieżowego, o którym wspominałem wcześniej. Wklejam ten prompt. Możemy sobie przez niego przejść w szczegółach. Jak widzicie, jest on w specyficzny sposób sformatowany. Zaczynamy od nagłówka. To będzie asystent obsługi klienta Urban Vibes. To jest nazwa naszej firmy. Opisuje rolę asystenta. W tym wypadku jesteś asystentem obsługi klienta Urban Vibes, modnego sklepu odzieżowego w Warszawie. Odpowiadasz na maile klientów w sposób pomocny i przyjazny, zgodny z głosem marki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 355.0,
+          "text": "W takich sytuacjach warto doprecyzować prompt, żeby uniknąć takich sytuacji w przyszłości."
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 357.0,
+          "text": "I wreszcie krok czwarty."
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 362.0,
+          "text": "Po prostu wklejajcie maile od klientów bezpośrednio do AI i kopiujcie jego odpowiedzi."
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 363.0,
+          "text": "A po tygodniu?"
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 365.0,
+          "text": "Policzcie, ile czasu zaoszczędziliście."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 368.0,
+          "text": "Gwarantuję, że będziecie pozytywnie zaskoczeni."
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 372.0,
+          "text": "To właśnie jest piękno poziomu pierwszego."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 377.0,
+          "text": "Nie potrzebujecie tu zespołu programistów, miesięcy przygotowań czy skomplikowanych integracji."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 382.0,
+          "text": "Potrzebujecie tylko systematycznego podejścia i chęci do eksperymentowania."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 387.0,
+          "text": "I pamiętajcie, te 30-50% oszczędności czasu to nie jest magia."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 396.0,
+          "text": "To rezultat przemyślanego krok po kroku procesu wdrożenia AI do konkretnego, powtarzalnego zadania w firmie."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 400.0,
+          "text": "Teraz zobaczmy, jak to działa w praktyce."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 402.0,
+          "text": "Więc otwieram Gemini."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 408.0,
+          "text": "To jest podstawowy widok, w którym komunikuję się z LLM-em."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 412.0,
+          "text": "Mam już przygotowany prompt naszego sklepu odzieżowego, o którym wspominałem wcześniej."
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 414.0,
+          "text": "Wklejam ten prompt."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 416.0,
+          "text": "Możemy sobie przez niego przejść w szczegółach."
+        },
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 419.0,
+          "text": "Jak widzicie, jest on w specyficzny sposób sformatowany."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 421.0,
+          "text": "Zaczynamy od nagłówka."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 423.0,
+          "text": "To będzie asystent obsługi klienta Urban Vibes."
+        },
+        {
+          "start_seconds": 423.0,
+          "end_seconds": 426.0,
+          "text": "To jest nazwa naszej firmy."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 428.0,
+          "text": "Opisuje rolę asystenta."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 434.0,
+          "text": "W tym wypadku jesteś asystentem obsługi klienta Urban Vibes, modnego sklepu odzieżowego w Warszawie."
+        },
+        {
+          "start_seconds": 434.0,
+          "end_seconds": 438.0,
+          "text": "Odpowiadasz na maile klientów w sposób pomocny i przyjazny, zgodny z głosem marki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 438.0,
+      "end_seconds": 519.0,
+      "start_time": "00:07:18",
+      "end_time": "00:08:39",
+      "text": "Czyli widzicie, jakby tutaj zwracamy uwagę na to, w jaki sposób mają te odpowiedzi wyglądać w kierunku klienta. Następnie opisujemy w prompcie zachowanie. Odpowiadaj w swobodnym, ale profesjonalnym tonie. Bądź pomocny i szukaj rozwiązań. Trzymaj się ścisłej polityki sklepu. Okazuj zrozumienie dla sytuacji klienta. Czyli chcemy, żeby ten asystent empatyzował z naszymi klientami. Podajemy dane naszego sklepu. Oczywiście są to zmyślone dane. Ten sklep nie istnieje. No i wklejamy zasady naszego sklepu. Czyli jaka jest polityka zwrotów, dostawa, czy jest możliwa wymiana rozmiaru, jakie płatności obsługujemy itd. No i teraz tak, to co jest super tutaj kluczowe, zobaczcie, aktualne promocje. Dajemy mu informacje – nie wymyślaj, czekaj na informacje. Jest to super ważne, żeby uniknąć tego, o czym wspominałem, czyli właśnie tego halucynowania. Nie chcemy, żeby asystent sam wymyślał promocje, które później przekaże klientom. Był taki przypadek linii lotniczej, która jakby wykorzystała chatbota AI do tego, żeby komunikować się ze swoimi klientami i on wymyślał różnego rodzaju promocje, które później sąd w Stanach Zjednoczonych uznał, że skoro tak przedstawiciel firmy zwrócił się do klienta i taką przekazał informacje, to firma musi tę promocję uhonorować i tę zniżkę temu klientowi dać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 445.0,
+          "text": "Czyli widzicie, jakby tutaj zwracamy uwagę na to, w jaki sposób mają te odpowiedzi wyglądać w kierunku klienta."
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 447.0,
+          "text": "Następnie opisujemy w prompcie zachowanie."
+        },
+        {
+          "start_seconds": 447.0,
+          "end_seconds": 450.0,
+          "text": "Odpowiadaj w swobodnym, ale profesjonalnym tonie."
+        },
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 451.0,
+          "text": "Bądź pomocny i szukaj rozwiązań."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 453.0,
+          "text": "Trzymaj się ścisłej polityki sklepu."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 456.0,
+          "text": "Okazuj zrozumienie dla sytuacji klienta."
+        },
+        {
+          "start_seconds": 456.0,
+          "end_seconds": 460.0,
+          "text": "Czyli chcemy, żeby ten asystent empatyzował z naszymi klientami."
+        },
+        {
+          "start_seconds": 460.0,
+          "end_seconds": 463.0,
+          "text": "Podajemy dane naszego sklepu. Oczywiście są to zmyślone dane."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 465.0,
+          "text": "Ten sklep nie istnieje."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 467.0,
+          "text": "No i wklejamy zasady naszego sklepu."
+        },
+        {
+          "start_seconds": 467.0,
+          "end_seconds": 476.0,
+          "text": "Czyli jaka jest polityka zwrotów, dostawa, czy jest możliwa wymiana rozmiaru, jakie płatności obsługujemy itd."
+        },
+        {
+          "start_seconds": 476.0,
+          "end_seconds": 480.0,
+          "text": "No i teraz tak, to co jest super tutaj kluczowe, zobaczcie, aktualne promocje."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 484.0,
+          "text": "Dajemy mu informacje – nie wymyślaj, czekaj na informacje."
+        },
+        {
+          "start_seconds": 484.0,
+          "end_seconds": 488.0,
+          "text": "Jest to super ważne, żeby uniknąć tego, o czym wspominałem, czyli właśnie tego halucynowania."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 494.0,
+          "text": "Nie chcemy, żeby asystent sam wymyślał promocje, które później przekaże klientom."
+        },
+        {
+          "start_seconds": 494.0,
+          "end_seconds": 519.0,
+          "text": "Był taki przypadek linii lotniczej, która jakby wykorzystała chatbota AI do tego, żeby komunikować się ze swoimi klientami i on wymyślał różnego rodzaju promocje, które później sąd w Stanach Zjednoczonych uznał, że skoro tak przedstawiciel firmy zwrócił się do klienta i taką przekazał informacje, to firma musi tę promocję uhonorować i tę zniżkę temu klientowi dać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 519.0,
+      "end_seconds": 599.0,
+      "start_time": "00:08:39",
+      "end_time": "00:09:59",
+      "text": "Więc pilnujemy, żeby te aktualne promocje czy inne informacje kluczowe, takie wrażliwe, żeby asystent dopytał nas czy agenta obsługi klienta, z którym będzie współpracował. Następnie pokazujemy mu format odpowiedzi, jaki chcemy, żeby był. Przywitanie z imieniem klienta, jasna odpowiedź na główne pytanie, informacje o zasadach itd. Styl i ton – przyjazny i przystępny, młodzieżowy i na czasie. Sklep nazywa się Urban Vibes. Profesjonalny, ale nie formalny, empatyczny i wyrozumiały. I właśnie, te ostrzeżenia, o których wspominałem. Czego nie robić? Nie wymyślać promocji ani zniżek, nie obiecywać konkretnych dat dostawy, nie zmieniać zasad sklepu, nie podawać informacji spoza tej listy. I można dać również przykład dobrych odpowiedzi, jakieś takie szczególne frazy, które chcemy, żeby ten sklep wykorzystywał. Dać przykłady odpowiedzi z przeszłości, które nasi pracownicy udzielili, które uznajemy, że są wyjątkowo dobre. No i dodatkowy kontekst, wszystko, co może być dla niego ważne. Więc tak skonstruowany prompt, jak widzicie, jest on dość długi, ale dzięki temu daje pełen kontekst sytuacji naszemu asystentowi. Wysyłamy do Gemini, on go przetwarza. No i właśnie, super. Jestem gotowy, aby wcielić się w rolę asystenta obsługi klienta Urban Vibes i odpowiadać na maile klientów zgodnie z swoimi wytycznymi. Postaram się być pomocny, przyjazny i postępować zgodnie z zasadami sklepu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 531.0,
+          "text": "Więc pilnujemy, żeby te aktualne promocje czy inne informacje kluczowe, takie wrażliwe, żeby asystent dopytał nas czy agenta obsługi klienta, z którym będzie współpracował."
+        },
+        {
+          "start_seconds": 531.0,
+          "end_seconds": 534.0,
+          "text": "Następnie pokazujemy mu format odpowiedzi, jaki chcemy, żeby był."
+        },
+        {
+          "start_seconds": 534.0,
+          "end_seconds": 539.0,
+          "text": "Przywitanie z imieniem klienta, jasna odpowiedź na główne pytanie, informacje o zasadach itd."
+        },
+        {
+          "start_seconds": 539.0,
+          "end_seconds": 543.0,
+          "text": "Styl i ton – przyjazny i przystępny, młodzieżowy i na czasie."
+        },
+        {
+          "start_seconds": 543.0,
+          "end_seconds": 544.0,
+          "text": "Sklep nazywa się Urban Vibes."
+        },
+        {
+          "start_seconds": 544.0,
+          "end_seconds": 547.0,
+          "text": "Profesjonalny, ale nie formalny, empatyczny i wyrozumiały."
+        },
+        {
+          "start_seconds": 547.0,
+          "end_seconds": 550.0,
+          "text": "I właśnie, te ostrzeżenia, o których wspominałem."
+        },
+        {
+          "start_seconds": 550.0,
+          "end_seconds": 551.0,
+          "text": "Czego nie robić?"
+        },
+        {
+          "start_seconds": 551.0,
+          "end_seconds": 558.0,
+          "text": "Nie wymyślać promocji ani zniżek, nie obiecywać konkretnych dat dostawy, nie zmieniać zasad sklepu, nie podawać informacji spoza tej listy."
+        },
+        {
+          "start_seconds": 558.0,
+          "end_seconds": 565.0,
+          "text": "I można dać również przykład dobrych odpowiedzi, jakieś takie szczególne frazy, które chcemy, żeby ten sklep wykorzystywał."
+        },
+        {
+          "start_seconds": 565.0,
+          "end_seconds": 572.0,
+          "text": "Dać przykłady odpowiedzi z przeszłości, które nasi pracownicy udzielili, które uznajemy, że są wyjątkowo dobre."
+        },
+        {
+          "start_seconds": 572.0,
+          "end_seconds": 576.0,
+          "text": "No i dodatkowy kontekst, wszystko, co może być dla niego ważne."
+        },
+        {
+          "start_seconds": 576.0,
+          "end_seconds": 584.0,
+          "text": "Więc tak skonstruowany prompt, jak widzicie, jest on dość długi, ale dzięki temu daje pełen kontekst sytuacji naszemu asystentowi."
+        },
+        {
+          "start_seconds": 584.0,
+          "end_seconds": 588.0,
+          "text": "Wysyłamy do Gemini, on go przetwarza."
+        },
+        {
+          "start_seconds": 588.0,
+          "end_seconds": 589.0,
+          "text": "No i właśnie, super."
+        },
+        {
+          "start_seconds": 589.0,
+          "end_seconds": 595.0,
+          "text": "Jestem gotowy, aby wcielić się w rolę asystenta obsługi klienta Urban Vibes i odpowiadać na maile klientów zgodnie z swoimi wytycznymi."
+        },
+        {
+          "start_seconds": 595.0,
+          "end_seconds": 599.0,
+          "text": "Postaram się być pomocny, przyjazny i postępować zgodnie z zasadami sklepu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 599.0,
+      "end_seconds": 689.0,
+      "start_time": "00:09:59",
+      "end_time": "00:11:29",
+      "text": "Mam tu przygotowany mail od klienta, który przekleję właśnie teraz do asystenta i zobaczymy, w jaki sposób udzieli on odpowiedzi. Mamy tutaj, proszę bardzo, mail od pani Anny Kowalskiej. Dzień dobry, kupiłam wczoraj u Was bluzę Street Vibes w rozmiarze M, ale chyba będzie za mała. Nie oderwałam jeszcze metki. Czy mogę ją wymienić na rozmiar L? Albo najlepiej, czy mogę najpierw zamówić L, przymierzyć obie i tę niedopasowaną zwrócić? Wolałabym nie zostać bez bluzy, bo jest super. Dodam, że mieszkam w Warszawie, więc mogę podjechać do sklepu, jak będzie taka możliwość. Jak widzimy, jest to dość złożony request, złożona prośba od klienta. Ona chce wymienić tę bluzę na jakąś inną, ale tak naprawdę najpierw chce zamówić, przymierzyć obie i jedną zwrócić. Czyli jest to request od klienta, wymagający kilku różnych akcji od agenta obsługi klienta. Zobaczymy, czy Gemini sobie z nim poradzi. Przesyłamy tego maila. Proszę. I od razu odpowiada. Dzięki za wiadomość i super, że bluza Street Vibes Ci się spodobała. Jasne, że możesz ją wymienić na rozmiar L. W naszym sklepie stacjonarnym wymiana rozmiaru to bułka z masłem. Możesz śmiało wpaść do nas na Złotą 59 z bluzą i paragonem, a pomożemy Ci dobrać idealny rozmiar. Wymiana w sklepie jest najszybszą opcją, więc od razu wyjdziesz z odpowiednią bluzą. Jeśli wolisz najpierw zamówić rozmiar L i porównać obie bluzy w domu, to też nie ma problemu. Pamiętaj tylko, że na zwrot masz 30 dni od daty zakupu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 599.0,
+          "end_seconds": 611.0,
+          "text": "Mam tu przygotowany mail od klienta, który przekleję właśnie teraz do asystenta i zobaczymy, w jaki sposób udzieli on odpowiedzi."
+        },
+        {
+          "start_seconds": 611.0,
+          "end_seconds": 617.0,
+          "text": "Mamy tutaj, proszę bardzo, mail od pani Anny Kowalskiej."
+        },
+        {
+          "start_seconds": 617.0,
+          "end_seconds": 621.0,
+          "text": "Dzień dobry, kupiłam wczoraj u Was bluzę Street Vibes w rozmiarze M, ale chyba będzie za mała."
+        },
+        {
+          "start_seconds": 621.0,
+          "end_seconds": 623.0,
+          "text": "Nie oderwałam jeszcze metki."
+        },
+        {
+          "start_seconds": 623.0,
+          "end_seconds": 625.0,
+          "text": "Czy mogę ją wymienić na rozmiar L?"
+        },
+        {
+          "start_seconds": 625.0,
+          "end_seconds": 630.0,
+          "text": "Albo najlepiej, czy mogę najpierw zamówić L, przymierzyć obie i tę niedopasowaną zwrócić?"
+        },
+        {
+          "start_seconds": 630.0,
+          "end_seconds": 632.0,
+          "text": "Wolałabym nie zostać bez bluzy, bo jest super."
+        },
+        {
+          "start_seconds": 632.0,
+          "end_seconds": 635.0,
+          "text": "Dodam, że mieszkam w Warszawie, więc mogę podjechać do sklepu, jak będzie taka możliwość."
+        },
+        {
+          "start_seconds": 635.0,
+          "end_seconds": 639.0,
+          "text": "Jak widzimy, jest to dość złożony request, złożona prośba od klienta."
+        },
+        {
+          "start_seconds": 639.0,
+          "end_seconds": 647.0,
+          "text": "Ona chce wymienić tę bluzę na jakąś inną, ale tak naprawdę najpierw chce zamówić, przymierzyć obie i jedną zwrócić."
+        },
+        {
+          "start_seconds": 647.0,
+          "end_seconds": 656.0,
+          "text": "Czyli jest to request od klienta, wymagający kilku różnych akcji od agenta obsługi klienta."
+        },
+        {
+          "start_seconds": 656.0,
+          "end_seconds": 658.0,
+          "text": "Zobaczymy, czy Gemini sobie z nim poradzi."
+        },
+        {
+          "start_seconds": 658.0,
+          "end_seconds": 661.0,
+          "text": "Przesyłamy tego maila."
+        },
+        {
+          "start_seconds": 661.0,
+          "end_seconds": 664.0,
+          "text": "Proszę. I od razu odpowiada."
+        },
+        {
+          "start_seconds": 664.0,
+          "end_seconds": 667.0,
+          "text": "Dzięki za wiadomość i super, że bluza Street Vibes Ci się spodobała."
+        },
+        {
+          "start_seconds": 667.0,
+          "end_seconds": 669.0,
+          "text": "Jasne, że możesz ją wymienić na rozmiar L."
+        },
+        {
+          "start_seconds": 669.0,
+          "end_seconds": 672.0,
+          "text": "W naszym sklepie stacjonarnym wymiana rozmiaru to bułka z masłem."
+        },
+        {
+          "start_seconds": 672.0,
+          "end_seconds": 677.0,
+          "text": "Możesz śmiało wpaść do nas na Złotą 59 z bluzą i paragonem, a pomożemy Ci dobrać idealny rozmiar."
+        },
+        {
+          "start_seconds": 677.0,
+          "end_seconds": 681.0,
+          "text": "Wymiana w sklepie jest najszybszą opcją, więc od razu wyjdziesz z odpowiednią bluzą."
+        },
+        {
+          "start_seconds": 681.0,
+          "end_seconds": 686.0,
+          "text": "Jeśli wolisz najpierw zamówić rozmiar L i porównać obie bluzy w domu, to też nie ma problemu."
+        },
+        {
+          "start_seconds": 686.0,
+          "end_seconds": 689.0,
+          "text": "Pamiętaj tylko, że na zwrot masz 30 dni od daty zakupu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 689.0,
+      "end_seconds": 769.0,
+      "start_time": "00:11:29",
+      "end_time": "00:12:49",
+      "text": "Jak widzimy, ton jest nieformalny, przyjazny, tak jak poprosiliśmy asystenta. Jeżeli sprawdzimy sobie z oryginalnym promptem właśnie jego zachowanie, on odpowiedział faktycznie w swobodnym, ale profesjonalnym tonie. Jest pomocny i szuka rozwiązań. I teraz pytanie najważniejsze. Czy ściśle trzyma się polityki sklepu? Zasady sklepu były takie. Zwroty, 30 dni z paragonem, wymiana rozmiaru możliwa w sklepie. Zobaczmy, co on tutaj odpowiedział. Faktycznie – jasne, że możesz ją wymienić, czyli zgadza się z polityką sklepu. W naszym sklepie stacjonarnym wymiana rozmiaru to bułka z masłem. Faktycznie wspomina o tym, że musi się to odbyć w sklepie stacjonarnym. Wspomina adres, adres jest prawidłowy, że też wymiana następuje z paragonem. No i ogólnie jakby ton jest dość pomocny. Wymiana w sklepie jest najszybszą opcją itd. Tak że widzicie, jest to, zamiast napisania takiego maila, prawdopodobnie jakiemuś agentowi obsługi klienta zajęłoby chwilkę czasu, żeby się zastanowić, ją skomponować. Też kwestia jest taka, czy odpowiadając na 10, 20, 50 tego typu maili dziennie, jaka jest pojemność tego agenta obsługi klienta do tego, żeby za każdym razem odpowiadać w tak angażujący i przyjazny sposób. AI się nie męczy, tak? Za każdym razem robi to w ułamek sekundy, za każdym razem będzie tak samo przyjazny.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 689.0,
+          "end_seconds": 695.0,
+          "text": "Jak widzimy, ton jest nieformalny, przyjazny, tak jak poprosiliśmy asystenta."
+        },
+        {
+          "start_seconds": 695.0,
+          "end_seconds": 701.0,
+          "text": "Jeżeli sprawdzimy sobie z oryginalnym promptem właśnie jego zachowanie, on odpowiedział faktycznie w swobodnym, ale profesjonalnym tonie."
+        },
+        {
+          "start_seconds": 701.0,
+          "end_seconds": 703.0,
+          "text": "Jest pomocny i szuka rozwiązań."
+        },
+        {
+          "start_seconds": 703.0,
+          "end_seconds": 705.0,
+          "text": "I teraz pytanie najważniejsze."
+        },
+        {
+          "start_seconds": 705.0,
+          "end_seconds": 707.0,
+          "text": "Czy ściśle trzyma się polityki sklepu?"
+        },
+        {
+          "start_seconds": 707.0,
+          "end_seconds": 709.0,
+          "text": "Zasady sklepu były takie."
+        },
+        {
+          "start_seconds": 709.0,
+          "end_seconds": 715.0,
+          "text": "Zwroty, 30 dni z paragonem, wymiana rozmiaru możliwa w sklepie."
+        },
+        {
+          "start_seconds": 715.0,
+          "end_seconds": 716.0,
+          "text": "Zobaczmy, co on tutaj odpowiedział."
+        },
+        {
+          "start_seconds": 716.0,
+          "end_seconds": 720.0,
+          "text": "Faktycznie – jasne, że możesz ją wymienić, czyli zgadza się z polityką sklepu."
+        },
+        {
+          "start_seconds": 720.0,
+          "end_seconds": 723.0,
+          "text": "W naszym sklepie stacjonarnym wymiana rozmiaru to bułka z masłem."
+        },
+        {
+          "start_seconds": 723.0,
+          "end_seconds": 726.0,
+          "text": "Faktycznie wspomina o tym, że musi się to odbyć w sklepie stacjonarnym."
+        },
+        {
+          "start_seconds": 726.0,
+          "end_seconds": 732.0,
+          "text": "Wspomina adres, adres jest prawidłowy, że też wymiana następuje z paragonem."
+        },
+        {
+          "start_seconds": 732.0,
+          "end_seconds": 735.0,
+          "text": "No i ogólnie jakby ton jest dość pomocny."
+        },
+        {
+          "start_seconds": 735.0,
+          "end_seconds": 737.0,
+          "text": "Wymiana w sklepie jest najszybszą opcją itd."
+        },
+        {
+          "start_seconds": 737.0,
+          "end_seconds": 748.0,
+          "text": "Tak że widzicie, jest to, zamiast napisania takiego maila, prawdopodobnie jakiemuś agentowi obsługi klienta zajęłoby chwilkę czasu, żeby się zastanowić, ją skomponować."
+        },
+        {
+          "start_seconds": 748.0,
+          "end_seconds": 764.0,
+          "text": "Też kwestia jest taka, czy odpowiadając na 10, 20, 50 tego typu maili dziennie, jaka jest pojemność tego agenta obsługi klienta do tego, żeby za każdym razem odpowiadać w tak angażujący i przyjazny sposób."
+        },
+        {
+          "start_seconds": 764.0,
+          "end_seconds": 765.0,
+          "text": "AI się nie męczy, tak?"
+        },
+        {
+          "start_seconds": 765.0,
+          "end_seconds": 769.0,
+          "text": "Za każdym razem robi to w ułamek sekundy, za każdym razem będzie tak samo przyjazny."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 769.0,
+      "end_seconds": 855.0,
+      "start_time": "00:12:49",
+      "end_time": "00:14:15",
+      "text": "Oczywiście poziom jego stylu i tonu możemy sobie konfigurować, zadając mu dodatkowe prompty na zasadzie odpowiedź bardziej formalnie, mniej formalnie, w bullet pointach czy w paragrafach. Wszystko tutaj to się da zrobić. Najważniejsze tak naprawdę w tym wszystkim jest to, że zajmuje to tak naprawdę ułamek sekundy, żeby wygenerować takiego maila. No i dosłownie 30 sekund na to, żeby przekleić go do maila i wysłać do klienta. Jest to gigantyczna oszczędność czasu, która dla takiej firmy jak właśnie Street Vibes, czyli jakiś mały butik sklepowy, zwalnia tak naprawdę prawdopodobnie dużą część ich etatu na robienie innej, bardziej kreatywnej, bardziej twórczej, bardziej przychodowej pracy. Jest jeszcze drugi sposób wykorzystania AI w firmie, który nazywam tak naprawdę asystentem CEO, czyli asystentem prezesa firmy. Jest to sposób, z którego ja osobiście najczęściej korzystam z AI. Ja osobiście jestem head of product w firmie GOG.com. Jest to sklep, w którym sprzedajemy gry komputerowe i wykorzystuję AI jako asystenta do mojej pracy jako head of product. I w tym celu wykorzystuję na przykład Gemini, który ma coś takiego jak manager gemów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 769.0,
+          "end_seconds": 781.0,
+          "text": "Oczywiście poziom jego stylu i tonu możemy sobie konfigurować, zadając mu dodatkowe prompty na zasadzie odpowiedź bardziej formalnie, mniej formalnie, w bullet pointach czy w paragrafach."
+        },
+        {
+          "start_seconds": 781.0,
+          "end_seconds": 783.0,
+          "text": "Wszystko tutaj to się da zrobić."
+        },
+        {
+          "start_seconds": 783.0,
+          "end_seconds": 789.0,
+          "text": "Najważniejsze tak naprawdę w tym wszystkim jest to, że zajmuje to tak naprawdę ułamek sekundy, żeby wygenerować takiego maila."
+        },
+        {
+          "start_seconds": 789.0,
+          "end_seconds": 793.0,
+          "text": "No i dosłownie 30 sekund na to, żeby przekleić go do maila i wysłać do klienta."
+        },
+        {
+          "start_seconds": 793.0,
+          "end_seconds": 817.0,
+          "text": "Jest to gigantyczna oszczędność czasu, która dla takiej firmy jak właśnie Street Vibes, czyli jakiś mały butik sklepowy, zwalnia tak naprawdę prawdopodobnie dużą część ich etatu na robienie innej, bardziej kreatywnej, bardziej twórczej, bardziej przychodowej pracy."
+        },
+        {
+          "start_seconds": 817.0,
+          "end_seconds": 827.0,
+          "text": "Jest jeszcze drugi sposób wykorzystania AI w firmie, który nazywam tak naprawdę asystentem CEO, czyli asystentem prezesa firmy."
+        },
+        {
+          "start_seconds": 827.0,
+          "end_seconds": 831.0,
+          "text": "Jest to sposób, z którego ja osobiście najczęściej korzystam z AI."
+        },
+        {
+          "start_seconds": 831.0,
+          "end_seconds": 836.0,
+          "text": "Ja osobiście jestem head of product w firmie GOG.com."
+        },
+        {
+          "start_seconds": 836.0,
+          "end_seconds": 849.0,
+          "text": "Jest to sklep, w którym sprzedajemy gry komputerowe i wykorzystuję AI jako asystenta do mojej pracy jako head of product."
+        },
+        {
+          "start_seconds": 849.0,
+          "end_seconds": 855.0,
+          "text": "I w tym celu wykorzystuję na przykład Gemini, który ma coś takiego jak manager gemów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 855.0,
+      "end_seconds": 942.0,
+      "start_time": "00:14:15",
+      "end_time": "00:15:42",
+      "text": "Kiedy wejdziecie sobie w gema, możecie skonfigurować sobie swój własny gem, czyli taki rodzaj asystenta, który pozwoli Wam odbijać pomysły z nim na bardzo konkretny, zadany temat. Jak to działa? Jeżeli otworzycie sobie takiego gema, tak jak tutaj w moim wypadku head of product, nadajecie mu nazwę oczywiście, w tym wypadku head of product, no i dajecie mu instrukcję, czyli co konkretnie chcecie, żeby ten gem dla Was robił. W tym wypadku ja tutaj wpisałem mu kontekst tak naprawdę tego, w jaki sposób ja pracuję jako head of product, co jest dla mnie ważne, jakie wyznaję wartości w pracy, kontekst mojej firmy i jakby moich zadań codziennych, pracuję nad strategią, pracuję z zespołem, muszę ich motywować, muszę wymyślać nowe projekty, no i ostatecznie kontekst całej firmy, tak, czyli jaką firmą jest GOG.com, ile mamy przychodów, jaką mamy konkurencję i tak dalej. Jakby tutaj opisujemy sobie tak naprawdę, co my od tego gema chcemy, tak? Czyli ja właśnie konkretne instrukcje. Przykładowo tutaj: Help me operate as a product leader by challenging conventional thinking, suggesting ways to get deeper customer insights, helping craft clear product vision and strategy, i tak dalej, i tak dalej. Jak widać jakby daje mu konkretne instrukcje do tego, w jaki sposób chcę, żeby on mnie challenge'ował, w jaki sposób chcę, żeby on ze mną wchodził w interakcję, żeby pomóc mi w mojej pracy. Więc wejdźmy sobie tutaj na ten nasz gem head of product, który sobie przygotowałem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 855.0,
+          "end_seconds": 868.0,
+          "text": "Kiedy wejdziecie sobie w gema, możecie skonfigurować sobie swój własny gem, czyli taki rodzaj asystenta, który pozwoli Wam odbijać pomysły z nim na bardzo konkretny, zadany temat."
+        },
+        {
+          "start_seconds": 868.0,
+          "end_seconds": 870.0,
+          "text": "Jak to działa?"
+        },
+        {
+          "start_seconds": 870.0,
+          "end_seconds": 881.0,
+          "text": "Jeżeli otworzycie sobie takiego gema, tak jak tutaj w moim wypadku head of product, nadajecie mu nazwę oczywiście, w tym wypadku head of product, no i dajecie mu instrukcję, czyli co konkretnie chcecie, żeby ten gem dla Was robił."
+        },
+        {
+          "start_seconds": 881.0,
+          "end_seconds": 911.0,
+          "text": "W tym wypadku ja tutaj wpisałem mu kontekst tak naprawdę tego, w jaki sposób ja pracuję jako head of product, co jest dla mnie ważne, jakie wyznaję wartości w pracy, kontekst mojej firmy i jakby moich zadań codziennych, pracuję nad strategią, pracuję z zespołem, muszę ich motywować, muszę wymyślać nowe projekty, no i ostatecznie kontekst całej firmy, tak, czyli jaką firmą jest GOG.com, ile mamy przychodów, jaką mamy konkurencję i tak dalej."
+        },
+        {
+          "start_seconds": 911.0,
+          "end_seconds": 915.0,
+          "text": "Jakby tutaj opisujemy sobie tak naprawdę, co my od tego gema chcemy, tak?"
+        },
+        {
+          "start_seconds": 915.0,
+          "end_seconds": 918.0,
+          "text": "Czyli ja właśnie konkretne instrukcje."
+        },
+        {
+          "start_seconds": 918.0,
+          "end_seconds": 930.0,
+          "text": "Przykładowo tutaj: Help me operate as a product leader by challenging conventional thinking, suggesting ways to get deeper customer insights, helping craft clear product vision and strategy, i tak dalej, i tak dalej."
+        },
+        {
+          "start_seconds": 930.0,
+          "end_seconds": 939.0,
+          "text": "Jak widać jakby daje mu konkretne instrukcje do tego, w jaki sposób chcę, żeby on mnie challenge'ował, w jaki sposób chcę, żeby on ze mną wchodził w interakcję, żeby pomóc mi w mojej pracy."
+        },
+        {
+          "start_seconds": 939.0,
+          "end_seconds": 942.0,
+          "text": "Więc wejdźmy sobie tutaj na ten nasz gem head of product, który sobie przygotowałem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 942.0,
+      "end_seconds": 1024.0,
+      "start_time": "00:15:42",
+      "end_time": "00:17:04",
+      "text": "No i wcześniej miałem z nim taką rozmowę, w którym zapytałem go o ocenę umiejętności product managera. Możemy odklikać i zobaczyć. W tej dyskusji tutaj zadałem mu pytanie. Przygotuj listę kluczowych umiejętności dla product managera. Są to pracownicy, którzy do mnie raportują. Oni zajmują się pracą z zespołami deweloperskimi nad wdrażaniem nowych produktów digitalowych. Na poziomie mid, którą wykorzystam w ewaluacji moich pracowników. Więc zadałem mu takie pytanie. No i on jakby tutaj na podstawie tych wartości, które są dla mnie ważne, zaprezentował listę umiejętności i wartości takich product managerów, które oni powinni posiadać, żeby spełniać moje oczekiwania. Więc obsesja na punkcie klienta, głębokie zrozumienie klienta, empatia, adwokatura klienta, prototypowanie i walidacja, tworzenie prototypów o wysokiej wierności, myślenie strategiczne i wizja produktu, zarządzanie produktem i zespołem itd. itd. Więc on tutaj mi wygenerował takie powiedzmy małe wypracowanie odnośnie tego, jakie są te cechy, które ja cenię w product managerach. Natomiast jakby ok, to jest dobre jako dokument, w którym ja się mogę z nimi podzielić teraz i powiedzieć im – słuchajcie, takie są moje wymagania względem was. Ale chciałem tutaj troszeczkę refine’ować tę odpowiedź i poprosiłem go, żeby opracował ją w formie tabeli, gdzie PM musi sam siebie ocenić w każdym z tych wymiarów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 942.0,
+          "end_seconds": 947.0,
+          "text": "No i wcześniej miałem z nim taką rozmowę, w którym zapytałem go o ocenę umiejętności product managera."
+        },
+        {
+          "start_seconds": 947.0,
+          "end_seconds": 949.0,
+          "text": "Możemy odklikać i zobaczyć."
+        },
+        {
+          "start_seconds": 949.0,
+          "end_seconds": 951.0,
+          "text": "W tej dyskusji tutaj zadałem mu pytanie."
+        },
+        {
+          "start_seconds": 951.0,
+          "end_seconds": 955.0,
+          "text": "Przygotuj listę kluczowych umiejętności dla product managera."
+        },
+        {
+          "start_seconds": 955.0,
+          "end_seconds": 958.0,
+          "text": "Są to pracownicy, którzy do mnie raportują."
+        },
+        {
+          "start_seconds": 958.0,
+          "end_seconds": 962.0,
+          "text": "Oni zajmują się pracą z zespołami deweloperskimi nad wdrażaniem nowych produktów digitalowych."
+        },
+        {
+          "start_seconds": 962.0,
+          "end_seconds": 966.0,
+          "text": "Na poziomie mid, którą wykorzystam w ewaluacji moich pracowników."
+        },
+        {
+          "start_seconds": 966.0,
+          "end_seconds": 967.0,
+          "text": "Więc zadałem mu takie pytanie."
+        },
+        {
+          "start_seconds": 967.0,
+          "end_seconds": 982.0,
+          "text": "No i on jakby tutaj na podstawie tych wartości, które są dla mnie ważne, zaprezentował listę umiejętności i wartości takich product managerów, które oni powinni posiadać, żeby spełniać moje oczekiwania."
+        },
+        {
+          "start_seconds": 982.0,
+          "end_seconds": 995.0,
+          "text": "Więc obsesja na punkcie klienta, głębokie zrozumienie klienta, empatia, adwokatura klienta, prototypowanie i walidacja, tworzenie prototypów o wysokiej wierności, myślenie strategiczne i wizja produktu, zarządzanie produktem i zespołem itd. itd."
+        },
+        {
+          "start_seconds": 995.0,
+          "end_seconds": 1005.0,
+          "text": "Więc on tutaj mi wygenerował takie powiedzmy małe wypracowanie odnośnie tego, jakie są te cechy, które ja cenię w product managerach."
+        },
+        {
+          "start_seconds": 1005.0,
+          "end_seconds": 1014.0,
+          "text": "Natomiast jakby ok, to jest dobre jako dokument, w którym ja się mogę z nimi podzielić teraz i powiedzieć im – słuchajcie, takie są moje wymagania względem was."
+        },
+        {
+          "start_seconds": 1014.0,
+          "end_seconds": 1024.0,
+          "text": "Ale chciałem tutaj troszeczkę refine’ować tę odpowiedź i poprosiłem go, żeby opracował ją w formie tabeli, gdzie PM musi sam siebie ocenić w każdym z tych wymiarów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1024.0,
+      "end_seconds": 1107.0,
+      "start_time": "00:17:04",
+      "end_time": "00:18:27",
+      "text": "Czyli chcę wykorzystać to do samooceny moich pracowników, przekazując im jakby tę tabelę z tymi wartościami, umiejętnościami, które od nich wymagam i proszę ich o to, żeby sami się ocenili w jakiejś skali. Zostawiłem to Gemini do zaprezentowania, jakby do wymyślenia, w jaki sposób ma to wyglądać. Jak widzicie, on zaprezentował tutaj taką tabelę. Mamy obszar – obsesja na punkcie klienta, lista umiejętności, głębokie zrozumienie klienta, empatia. No i konkretny opis, jakby taki z perspektywy pierwszej osoby tego PM-a. Potrafię przeprowadzać badania użytkowników, analizować dane behawioralne i wyciągać wnioski z feedbacku, aby identyfikować potrzeby i problemy klientów. Skala oceny, samoocena pracownika, ocena przełożonego, czyli moja, uwagi. No i on to zrobił dla całej tej listy tych wszystkich umiejętności. Oraz dodał tutaj kilka różnych sugestii. Jak widzicie tutaj, to w czym mi to najbardziej pomaga tak naprawdę, to, jeżeli się nad tym głębiej zastanowić, przygotowanie takiej tabelki tutaj od zera, to jest prawdopodobnie godzina mojej pracy, o ile nie więcej, być może nawet pół dnia mojej pracy. Muszę usiąść, zastanowić się jakie są te konkretne umiejętności, które ja chciałbym w nich widzieć, w jaki sposób one powinny być opisane z perspektywy pierwszej osoby, żeby oni mogli dokonać tej samooceny, przyznać temu jakąś skalę, no i oczywiście to wszystko zedytować, upewnić się, że stylistyka jest odpowiednia itd.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1024.0,
+          "end_seconds": 1036.0,
+          "text": "Czyli chcę wykorzystać to do samooceny moich pracowników, przekazując im jakby tę tabelę z tymi wartościami, umiejętnościami, które od nich wymagam i proszę ich o to, żeby sami się ocenili w jakiejś skali."
+        },
+        {
+          "start_seconds": 1036.0,
+          "end_seconds": 1041.0,
+          "text": "Zostawiłem to Gemini do zaprezentowania, jakby do wymyślenia, w jaki sposób ma to wyglądać."
+        },
+        {
+          "start_seconds": 1041.0,
+          "end_seconds": 1043.0,
+          "text": "Jak widzicie, on zaprezentował tutaj taką tabelę."
+        },
+        {
+          "start_seconds": 1043.0,
+          "end_seconds": 1049.0,
+          "text": "Mamy obszar – obsesja na punkcie klienta, lista umiejętności, głębokie zrozumienie klienta, empatia."
+        },
+        {
+          "start_seconds": 1049.0,
+          "end_seconds": 1053.0,
+          "text": "No i konkretny opis, jakby taki z perspektywy pierwszej osoby tego PM-a."
+        },
+        {
+          "start_seconds": 1053.0,
+          "end_seconds": 1061.0,
+          "text": "Potrafię przeprowadzać badania użytkowników, analizować dane behawioralne i wyciągać wnioski z feedbacku, aby identyfikować potrzeby i problemy klientów."
+        },
+        {
+          "start_seconds": 1061.0,
+          "end_seconds": 1066.0,
+          "text": "Skala oceny, samoocena pracownika, ocena przełożonego, czyli moja, uwagi."
+        },
+        {
+          "start_seconds": 1066.0,
+          "end_seconds": 1070.0,
+          "text": "No i on to zrobił dla całej tej listy tych wszystkich umiejętności."
+        },
+        {
+          "start_seconds": 1070.0,
+          "end_seconds": 1074.0,
+          "text": "Oraz dodał tutaj kilka różnych sugestii."
+        },
+        {
+          "start_seconds": 1074.0,
+          "end_seconds": 1088.0,
+          "text": "Jak widzicie tutaj, to w czym mi to najbardziej pomaga tak naprawdę, to, jeżeli się nad tym głębiej zastanowić, przygotowanie takiej tabelki tutaj od zera, to jest prawdopodobnie godzina mojej pracy, o ile nie więcej, być może nawet pół dnia mojej pracy."
+        },
+        {
+          "start_seconds": 1088.0,
+          "end_seconds": 1107.0,
+          "text": "Muszę usiąść, zastanowić się jakie są te konkretne umiejętności, które ja chciałbym w nich widzieć, w jaki sposób one powinny być opisane z perspektywy pierwszej osoby, żeby oni mogli dokonać tej samooceny, przyznać temu jakąś skalę, no i oczywiście to wszystko zedytować, upewnić się, że stylistyka jest odpowiednia itd."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1107.0,
+      "end_seconds": 1179.0,
+      "start_time": "00:18:27",
+      "end_time": "00:19:39",
+      "text": "Dzięki AI jestem w stanie tak naprawdę ten pierwszy etap, czyli stworzenie tej pierwszej wersji tego dokumentu, zrobić tak naprawdę w ułamek sekund. On to przygotował dosłownie w mniej niż sekundę. I już mam jakiś materiał, nad którym mogę pracować. Już mogę to odbić ze swoimi współpracownikami, już mogę sobie to czytać, zacząć sobie edytować. To jest właśnie ten zero-shot prompting, czyli jakby to przejście od poziomu zero tak naprawdę do już jakiegoś poziomu pierwszego contentu wygenerowanego przez AI. W takiej pracy jak moja, właśnie menedżera dużego zespołu ludzi, którzy pracują nad produktem digitalowym, jest to niesamowite ułatwienie w mojej pracy i sprawia, że jestem w stanie tak naprawdę zrobić 10 razy więcej tego typu pracy, w ciągu tego samego dni. Więc jakby dla Was moim zdaniem tutaj taki główny take away jest, że jesteście w stanie takiego asystenta przygotować tak naprawdę do kontekstu każdej Waszej osobnej firmy. I nie ma znaczenia, czy jesteście freelancerem, który zajmuje się graphic design, czy jesteście właścicielem butiku odzieżowego, czy prezesem jakiejś małej, średniej firmy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1107.0,
+          "end_seconds": 1115.0,
+          "text": "Dzięki AI jestem w stanie tak naprawdę ten pierwszy etap, czyli stworzenie tej pierwszej wersji tego dokumentu, zrobić tak naprawdę w ułamek sekund."
+        },
+        {
+          "start_seconds": 1115.0,
+          "end_seconds": 1117.0,
+          "text": "On to przygotował dosłownie w mniej niż sekundę."
+        },
+        {
+          "start_seconds": 1117.0,
+          "end_seconds": 1120.0,
+          "text": "I już mam jakiś materiał, nad którym mogę pracować."
+        },
+        {
+          "start_seconds": 1120.0,
+          "end_seconds": 1124.0,
+          "text": "Już mogę to odbić ze swoimi współpracownikami, już mogę sobie to czytać, zacząć sobie edytować."
+        },
+        {
+          "start_seconds": 1124.0,
+          "end_seconds": 1137.0,
+          "text": "To jest właśnie ten zero-shot prompting, czyli jakby to przejście od poziomu zero tak naprawdę do już jakiegoś poziomu pierwszego contentu wygenerowanego przez AI."
+        },
+        {
+          "start_seconds": 1137.0,
+          "end_seconds": 1154.0,
+          "text": "W takiej pracy jak moja, właśnie menedżera dużego zespołu ludzi, którzy pracują nad produktem digitalowym, jest to niesamowite ułatwienie w mojej pracy i sprawia, że jestem w stanie tak naprawdę zrobić 10 razy więcej tego typu pracy, w ciągu tego samego dni."
+        },
+        {
+          "start_seconds": 1154.0,
+          "end_seconds": 1164.0,
+          "text": "Więc jakby dla Was moim zdaniem tutaj taki główny take away jest, że jesteście w stanie takiego asystenta przygotować tak naprawdę do kontekstu każdej Waszej osobnej firmy."
+        },
+        {
+          "start_seconds": 1164.0,
+          "end_seconds": 1179.0,
+          "text": "I nie ma znaczenia, czy jesteście freelancerem, który zajmuje się graphic design, czy jesteście właścicielem butiku odzieżowego, czy prezesem jakiejś małej, średniej firmy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1179.0,
+      "end_seconds": 1266.0,
+      "start_time": "00:19:39",
+      "end_time": "00:21:06",
+      "text": "Jeżeli dacie temu AI-owi odpowiedni kontekst do tego, czym się zajmujecie, jakie są Wasze cele i co chcecie osiągnąć, on może być dla Was takim właśnie lustrem czy soundboardem do tego, żeby odbijać od niego Wasze myśli i generować dla Was pomysły w sytuacjach i w momentach, w których nie wiem, czujecie blokadę albo macie bardzo mało czasu, albo po prostu nie macie pomysłu co dalej. Tak że bardzo polecam, to jest najbardziej jakby chyba prosty i najbardziej efektywny sposób współpracy takiej jeden na jeden z AI-em, jeżeli chcecie pracować nad sobą jako menedżerem czy właścicielem firmy, czy właścicielem swojej jednoosobowej działalności. Kiedy już oswoicie się z pierwszym poziomem i zaczniecie dostrzegać realne korzyści z AI w codziennej pracy, naturalnie pojawi się pytanie o kolejny krok. I tu dochodzimy do ważnego rozróżnienia w świecie AI, narzędzi konsumenckich i firmowych. Wyobraźmy sobie to jako dwie ścieżki rozwoju. Na jednej mamy popularne narzędzia jak ChatGPT+, Gemini Advance czy Cloud Pro, każde za około 20 dolarów miesięcznie. To właśnie te rozwiązania, które świetnie sprawdzają się na poziomie pierwszym przy pojedynczych eksperymentach i osobistych projektach. Ale jest też druga ścieżka, profesjonalne rozwiązania biznesowe. Spójrzmy na to z trzech kluczowych perspektyw. Pierwsza perspektywa, absolutnie kluczowa dla firm – bezpieczeństwo. W wersjach konsumenckich wszystkie prompty są widoczne dla dostawcy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1179.0,
+          "end_seconds": 1203.0,
+          "text": "Jeżeli dacie temu AI-owi odpowiedni kontekst do tego, czym się zajmujecie, jakie są Wasze cele i co chcecie osiągnąć, on może być dla Was takim właśnie lustrem czy soundboardem do tego, żeby odbijać od niego Wasze myśli i generować dla Was pomysły w sytuacjach i w momentach, w których nie wiem, czujecie blokadę albo macie bardzo mało czasu, albo po prostu nie macie pomysłu co dalej."
+        },
+        {
+          "start_seconds": 1203.0,
+          "end_seconds": 1217.0,
+          "text": "Tak że bardzo polecam, to jest najbardziej jakby chyba prosty i najbardziej efektywny sposób współpracy takiej jeden na jeden z AI-em, jeżeli chcecie pracować nad sobą jako menedżerem czy właścicielem firmy, czy właścicielem swojej jednoosobowej działalności."
+        },
+        {
+          "start_seconds": 1217.0,
+          "end_seconds": 1227.0,
+          "text": "Kiedy już oswoicie się z pierwszym poziomem i zaczniecie dostrzegać realne korzyści z AI w codziennej pracy, naturalnie pojawi się pytanie o kolejny krok."
+        },
+        {
+          "start_seconds": 1227.0,
+          "end_seconds": 1233.0,
+          "text": "I tu dochodzimy do ważnego rozróżnienia w świecie AI, narzędzi konsumenckich i firmowych."
+        },
+        {
+          "start_seconds": 1233.0,
+          "end_seconds": 1236.0,
+          "text": "Wyobraźmy sobie to jako dwie ścieżki rozwoju."
+        },
+        {
+          "start_seconds": 1236.0,
+          "end_seconds": 1243.0,
+          "text": "Na jednej mamy popularne narzędzia jak ChatGPT+, Gemini Advance czy Cloud Pro, każde za około 20 dolarów miesięcznie."
+        },
+        {
+          "start_seconds": 1243.0,
+          "end_seconds": 1250.0,
+          "text": "To właśnie te rozwiązania, które świetnie sprawdzają się na poziomie pierwszym przy pojedynczych eksperymentach i osobistych projektach."
+        },
+        {
+          "start_seconds": 1250.0,
+          "end_seconds": 1255.0,
+          "text": "Ale jest też druga ścieżka, profesjonalne rozwiązania biznesowe."
+        },
+        {
+          "start_seconds": 1255.0,
+          "end_seconds": 1258.0,
+          "text": "Spójrzmy na to z trzech kluczowych perspektyw."
+        },
+        {
+          "start_seconds": 1258.0,
+          "end_seconds": 1262.0,
+          "text": "Pierwsza perspektywa, absolutnie kluczowa dla firm – bezpieczeństwo."
+        },
+        {
+          "start_seconds": 1262.0,
+          "end_seconds": 1266.0,
+          "text": "W wersjach konsumenckich wszystkie prompty są widoczne dla dostawcy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 16,
+      "start_seconds": 1266.0,
+      "end_seconds": 1349.0,
+      "start_time": "00:21:06",
+      "end_time": "00:22:29",
+      "text": "Macie tylko standardowe warunki użycia i ograniczoną kontrolę nad swoimi danymi. W wersjach firmowych pełna integracja z polityką bezpieczeństwa Waszej firmy, możliwość podpisania NDA, a przede wszystkim kontrola nad danymi firmowymi. To nie jest tylko wygoda, to kwestia compliance i bezpieczeństwa danych. Druga różnica to integracja. W wersjach konsumenckich musicie korzystać z osobnej strony czy aplikacji, ręcznie kopiować treści, nie macie dostępu do dokumentów firmowych. Wersje biznesowe działają bezpośrednio w Waszych dokumentach firmowych, są zintegrowane z mailem służbowym, mają dostęp do firmowych danych. To ogromna różnica w codziennej pracy. I wreszcie trzecia różnica – zastosowanie. Wersje konsumenckie są świetne do testów, osobistych projektów, nauki możliwości AI. Ale wersje firmowe są stworzone do pracy zespołowej i pracy z dokumentami firmowymi. Kiedy więc warto przejść na rozwiązania firmowe? Gdy spełniacie choć jeden z tych warunków. Po pierwsze pracujecie z wrażliwymi daniami firmowymi. Po drugie potrzebujecie integracji z istniejącymi narzędziami. Po trzecie wasza praca wymaga współpracy zespołowej nad dokumentami. Po czwarte chcecie mieć kontrolę nad tym jak AI jest używane w organizacji. To trochę jak przejście z osobistego konta e-mail na firmowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1266.0,
+          "end_seconds": 1271.0,
+          "text": "Macie tylko standardowe warunki użycia i ograniczoną kontrolę nad swoimi danymi."
+        },
+        {
+          "start_seconds": 1271.0,
+          "end_seconds": 1280.0,
+          "text": "W wersjach firmowych pełna integracja z polityką bezpieczeństwa Waszej firmy, możliwość podpisania NDA, a przede wszystkim kontrola nad danymi firmowymi."
+        },
+        {
+          "start_seconds": 1280.0,
+          "end_seconds": 1284.0,
+          "text": "To nie jest tylko wygoda, to kwestia compliance i bezpieczeństwa danych."
+        },
+        {
+          "start_seconds": 1284.0,
+          "end_seconds": 1287.0,
+          "text": "Druga różnica to integracja."
+        },
+        {
+          "start_seconds": 1287.0,
+          "end_seconds": 1295.0,
+          "text": "W wersjach konsumenckich musicie korzystać z osobnej strony czy aplikacji, ręcznie kopiować treści, nie macie dostępu do dokumentów firmowych."
+        },
+        {
+          "start_seconds": 1295.0,
+          "end_seconds": 1304.0,
+          "text": "Wersje biznesowe działają bezpośrednio w Waszych dokumentach firmowych, są zintegrowane z mailem służbowym, mają dostęp do firmowych danych."
+        },
+        {
+          "start_seconds": 1304.0,
+          "end_seconds": 1306.0,
+          "text": "To ogromna różnica w codziennej pracy."
+        },
+        {
+          "start_seconds": 1306.0,
+          "end_seconds": 1310.0,
+          "text": "I wreszcie trzecia różnica – zastosowanie."
+        },
+        {
+          "start_seconds": 1310.0,
+          "end_seconds": 1315.0,
+          "text": "Wersje konsumenckie są świetne do testów, osobistych projektów, nauki możliwości AI."
+        },
+        {
+          "start_seconds": 1315.0,
+          "end_seconds": 1320.0,
+          "text": "Ale wersje firmowe są stworzone do pracy zespołowej i pracy z dokumentami firmowymi."
+        },
+        {
+          "start_seconds": 1320.0,
+          "end_seconds": 1324.0,
+          "text": "Kiedy więc warto przejść na rozwiązania firmowe?"
+        },
+        {
+          "start_seconds": 1324.0,
+          "end_seconds": 1326.0,
+          "text": "Gdy spełniacie choć jeden z tych warunków."
+        },
+        {
+          "start_seconds": 1326.0,
+          "end_seconds": 1331.0,
+          "text": "Po pierwsze pracujecie z wrażliwymi daniami firmowymi."
+        },
+        {
+          "start_seconds": 1331.0,
+          "end_seconds": 1335.0,
+          "text": "Po drugie potrzebujecie integracji z istniejącymi narzędziami."
+        },
+        {
+          "start_seconds": 1335.0,
+          "end_seconds": 1340.0,
+          "text": "Po trzecie wasza praca wymaga współpracy zespołowej nad dokumentami."
+        },
+        {
+          "start_seconds": 1340.0,
+          "end_seconds": 1346.0,
+          "text": "Po czwarte chcecie mieć kontrolę nad tym jak AI jest używane w organizacji."
+        },
+        {
+          "start_seconds": 1346.0,
+          "end_seconds": 1349.0,
+          "text": "To trochę jak przejście z osobistego konta e-mail na firmowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 17,
+      "start_seconds": 1349.0,
+      "end_seconds": 1439.0,
+      "start_time": "00:22:29",
+      "end_time": "00:23:59",
+      "text": "Tak, Gmail za darmo działa, ale czy chcielibyście prowadzić całą komunikację biznesową przez prywatne skrzynki? Pamiętajcie jednak, nie ma tu złych wyborów. Wersje konsumenckie są świetne na początek – do testów i pierwszych wdrożeń. To naturalny pierwszy krok. Ale gdy AI staje się istotnym elementem Waszych procesów biznesowych, warto rozważyć przejście na rozwiązanie firmowe takie jak Google Workspace AI. To inwestycja w bezpieczeństwo, efektywność i profesjonalizm Waszej organizacji. Po opanowaniu pierwszego poziomu i zobaczeniu, jak AI może wspierać pojedyncze zadania, naturalnie pojawia się pytanie co dalej? I tu wkraczamy na poziom drugi. To poziom, gdzie przechodzimy od manualnych eksperymentów, do systematycznych, zautomatyzowanych procesów. Najlepiej zobrazuję to na konkretnym przykładzie, który prawdopodobnie będzie bliski wielu z Was. Weźmy średniej wielkości sklep internetowy z różnorodnym asortymentem. Na poziomie pierwszym moglibyście używać Chata GPT do opisywania produktów. Kopiować, wklejać, poprawiać. Działało, ale było czasochłonne. Szczególnie gdy liczba produktów rosła. Przy 10 produktach to nie problem, ale co, gdy mamy ich 1000 albo 10 000? Na poziomie drugim przechodzimy do prawdziwej automatyzacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1349.0,
+          "end_seconds": 1357.0,
+          "text": "Tak, Gmail za darmo działa, ale czy chcielibyście prowadzić całą komunikację biznesową przez prywatne skrzynki?"
+        },
+        {
+          "start_seconds": 1357.0,
+          "end_seconds": 1359.0,
+          "text": "Pamiętajcie jednak, nie ma tu złych wyborów."
+        },
+        {
+          "start_seconds": 1359.0,
+          "end_seconds": 1364.0,
+          "text": "Wersje konsumenckie są świetne na początek – do testów i pierwszych wdrożeń."
+        },
+        {
+          "start_seconds": 1364.0,
+          "end_seconds": 1366.0,
+          "text": "To naturalny pierwszy krok."
+        },
+        {
+          "start_seconds": 1366.0,
+          "end_seconds": 1376.0,
+          "text": "Ale gdy AI staje się istotnym elementem Waszych procesów biznesowych, warto rozważyć przejście na rozwiązanie firmowe takie jak Google Workspace AI."
+        },
+        {
+          "start_seconds": 1376.0,
+          "end_seconds": 1384.0,
+          "text": "To inwestycja w bezpieczeństwo, efektywność i profesjonalizm Waszej organizacji."
+        },
+        {
+          "start_seconds": 1384.0,
+          "end_seconds": 1392.0,
+          "text": "Po opanowaniu pierwszego poziomu i zobaczeniu, jak AI może wspierać pojedyncze zadania, naturalnie pojawia się pytanie co dalej?"
+        },
+        {
+          "start_seconds": 1392.0,
+          "end_seconds": 1396.0,
+          "text": "I tu wkraczamy na poziom drugi."
+        },
+        {
+          "start_seconds": 1396.0,
+          "end_seconds": 1404.0,
+          "text": "To poziom, gdzie przechodzimy od manualnych eksperymentów, do systematycznych, zautomatyzowanych procesów."
+        },
+        {
+          "start_seconds": 1404.0,
+          "end_seconds": 1409.0,
+          "text": "Najlepiej zobrazuję to na konkretnym przykładzie, który prawdopodobnie będzie bliski wielu z Was."
+        },
+        {
+          "start_seconds": 1409.0,
+          "end_seconds": 1414.0,
+          "text": "Weźmy średniej wielkości sklep internetowy z różnorodnym asortymentem."
+        },
+        {
+          "start_seconds": 1414.0,
+          "end_seconds": 1419.0,
+          "text": "Na poziomie pierwszym moglibyście używać Chata GPT do opisywania produktów."
+        },
+        {
+          "start_seconds": 1419.0,
+          "end_seconds": 1422.0,
+          "text": "Kopiować, wklejać, poprawiać."
+        },
+        {
+          "start_seconds": 1422.0,
+          "end_seconds": 1425.0,
+          "text": "Działało, ale było czasochłonne."
+        },
+        {
+          "start_seconds": 1425.0,
+          "end_seconds": 1427.0,
+          "text": "Szczególnie gdy liczba produktów rosła."
+        },
+        {
+          "start_seconds": 1427.0,
+          "end_seconds": 1435.0,
+          "text": "Przy 10 produktach to nie problem, ale co, gdy mamy ich 1000 albo 10 000?"
+        },
+        {
+          "start_seconds": 1435.0,
+          "end_seconds": 1439.0,
+          "text": "Na poziomie drugim przechodzimy do prawdziwej automatyzacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 18,
+      "start_seconds": 1439.0,
+      "end_seconds": 1528.0,
+      "start_time": "00:23:59",
+      "end_time": "00:25:28",
+      "text": "Co to oznacza w praktyce? Automatyczne tagowanie i kategoryzację produktów za pomocą AI. System samodzielnie analizuje zdjęcia produktów, ich nazwy i opisy, a następnie przypisuje je do odpowiednich kategorii. Wykorzystujemy do tego API dostępnych modeli, takich jak Vision API czy Gemini. Zatrzymamy się na moment przy kosztach i rezultatach. Inwestycja ta to zazwyczaj od 500 do 1000 zł miesięcznie na same API plus minimalne koszty infrastruktury. Może się to wydawać sporo w porównaniu z 20 dolarami za Chat GPT, ale spójrzmy na rezultaty. Redukcja czasu kategoryzacji o 70-80% i znacząca poprawa jakości wyszukiwania w sklepie. Przy setkach czy tysiącach produktów ROI staje się oczywiste. Ale czym właściwie jest to API? Wyobraźcie sobie kelnera w restauracji. Wy, czyli Wasza aplikacja, składacie zamówienie. Jaki jest kolor i krój tego produktu? Kelner, czyli API, przekazuje je do kuchni, czyli do modelu AI w odpowiednim formacie. Kuchnia przetwarza zamówienie i przygotowuje odpowiedź, a kelner przynosi Wam gotowe danie. W tym wypadku informacje – czerwony, koktajlowy. To jest właśnie API, zbiór reguł, w jakich aplikacje komunikują się ze sobą.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1439.0,
+          "end_seconds": 1441.0,
+          "text": "Co to oznacza w praktyce?"
+        },
+        {
+          "start_seconds": 1441.0,
+          "end_seconds": 1446.0,
+          "text": "Automatyczne tagowanie i kategoryzację produktów za pomocą AI."
+        },
+        {
+          "start_seconds": 1446.0,
+          "end_seconds": 1454.0,
+          "text": "System samodzielnie analizuje zdjęcia produktów, ich nazwy i opisy, a następnie przypisuje je do odpowiednich kategorii."
+        },
+        {
+          "start_seconds": 1454.0,
+          "end_seconds": 1460.0,
+          "text": "Wykorzystujemy do tego API dostępnych modeli, takich jak Vision API czy Gemini."
+        },
+        {
+          "start_seconds": 1460.0,
+          "end_seconds": 1463.0,
+          "text": "Zatrzymamy się na moment przy kosztach i rezultatach."
+        },
+        {
+          "start_seconds": 1463.0,
+          "end_seconds": 1470.0,
+          "text": "Inwestycja ta to zazwyczaj od 500 do 1000 zł miesięcznie na same API plus minimalne koszty infrastruktury."
+        },
+        {
+          "start_seconds": 1470.0,
+          "end_seconds": 1478.0,
+          "text": "Może się to wydawać sporo w porównaniu z 20 dolarami za Chat GPT, ale spójrzmy na rezultaty."
+        },
+        {
+          "start_seconds": 1478.0,
+          "end_seconds": 1486.0,
+          "text": "Redukcja czasu kategoryzacji o 70-80% i znacząca poprawa jakości wyszukiwania w sklepie."
+        },
+        {
+          "start_seconds": 1486.0,
+          "end_seconds": 1492.0,
+          "text": "Przy setkach czy tysiącach produktów ROI staje się oczywiste."
+        },
+        {
+          "start_seconds": 1492.0,
+          "end_seconds": 1495.0,
+          "text": "Ale czym właściwie jest to API?"
+        },
+        {
+          "start_seconds": 1495.0,
+          "end_seconds": 1498.0,
+          "text": "Wyobraźcie sobie kelnera w restauracji."
+        },
+        {
+          "start_seconds": 1498.0,
+          "end_seconds": 1502.0,
+          "text": "Wy, czyli Wasza aplikacja, składacie zamówienie."
+        },
+        {
+          "start_seconds": 1502.0,
+          "end_seconds": 1505.0,
+          "text": "Jaki jest kolor i krój tego produktu?"
+        },
+        {
+          "start_seconds": 1505.0,
+          "end_seconds": 1512.0,
+          "text": "Kelner, czyli API, przekazuje je do kuchni, czyli do modelu AI w odpowiednim formacie."
+        },
+        {
+          "start_seconds": 1512.0,
+          "end_seconds": 1517.0,
+          "text": "Kuchnia przetwarza zamówienie i przygotowuje odpowiedź, a kelner przynosi Wam gotowe danie."
+        },
+        {
+          "start_seconds": 1517.0,
+          "end_seconds": 1521.0,
+          "text": "W tym wypadku informacje – czerwony, koktajlowy."
+        },
+        {
+          "start_seconds": 1521.0,
+          "end_seconds": 1528.0,
+          "text": "To jest właśnie API, zbiór reguł, w jakich aplikacje komunikują się ze sobą."
+        }
+      ]
+    },
+    {
+      "chunk_index": 19,
+      "start_seconds": 1528.0,
+      "end_seconds": 1618.0,
+      "start_time": "00:25:28",
+      "end_time": "00:26:58",
+      "text": "Proces wdrożenia takiej automatyzacji zazwyczaj wygląda tak. Krok pierwszy to dokumentacja techniczna. Co to właściwie znaczy? Macie sklep na Shopify i chcecie użyć Vertex AI od Google Cloud. Musicie znaleźć dwa dokumenty. Jeden opisujący jak Shopify pozwala na komunikację z zewnętrznymi systemami. Drugi mówiący jak używać AI od Google. To jak zbieranie instrukcji obsługi dla dwóch urządzeń, które chcemy ze sobą połączyć. Krok drugi jest fascynujący. Wykorzystujemy AI do wdrażania AI. Bierzecie te dokumentacje techniczne i wklejacie je do swojego ulubionego modelu językowego, na przykład Chata GPT czy Claude. Prosicie go o przygotowanie instrukcji, jak połączyć te systemy. To jakby poprosić eksperta o przetłumaczenie dwóch instrukcji obsługi na jeden spójny przewodnik działania. Krok trzeci to rozbicie problemu na mikroskopijne części. Dlaczego to takie ważne? Bo przy każdym API płacicie za użycie, za tokeny, za zapytania. Im bardziej precyzyjnie określicie każdy krok, tym mniej będziecie płacić i tym mniejsze ryzyko błędu. Na przykład zamiast prosić AI o analizę całego produktu na raz, możecie osobno pytać o kolor, osobno o kategorię, osobno o styl. I wreszcie krok czwarty, czyli testowanie. Tu złota zasada brzmi – testujcie na każdym możliwym etapie. Wysłaliście zapytanie do API? Sprawdźcie, czy odpowiedź przyszła. Sprawdźcie, czy są w odpowiednim formacie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1528.0,
+          "end_seconds": 1531.0,
+          "text": "Proces wdrożenia takiej automatyzacji zazwyczaj wygląda tak."
+        },
+        {
+          "start_seconds": 1531.0,
+          "end_seconds": 1534.0,
+          "text": "Krok pierwszy to dokumentacja techniczna."
+        },
+        {
+          "start_seconds": 1534.0,
+          "end_seconds": 1536.0,
+          "text": "Co to właściwie znaczy?"
+        },
+        {
+          "start_seconds": 1536.0,
+          "end_seconds": 1541.0,
+          "text": "Macie sklep na Shopify i chcecie użyć Vertex AI od Google Cloud."
+        },
+        {
+          "start_seconds": 1541.0,
+          "end_seconds": 1542.0,
+          "text": "Musicie znaleźć dwa dokumenty."
+        },
+        {
+          "start_seconds": 1542.0,
+          "end_seconds": 1547.0,
+          "text": "Jeden opisujący jak Shopify pozwala na komunikację z zewnętrznymi systemami."
+        },
+        {
+          "start_seconds": 1547.0,
+          "end_seconds": 1550.0,
+          "text": "Drugi mówiący jak używać AI od Google."
+        },
+        {
+          "start_seconds": 1550.0,
+          "end_seconds": 1556.0,
+          "text": "To jak zbieranie instrukcji obsługi dla dwóch urządzeń, które chcemy ze sobą połączyć."
+        },
+        {
+          "start_seconds": 1556.0,
+          "end_seconds": 1558.0,
+          "text": "Krok drugi jest fascynujący."
+        },
+        {
+          "start_seconds": 1558.0,
+          "end_seconds": 1561.0,
+          "text": "Wykorzystujemy AI do wdrażania AI."
+        },
+        {
+          "start_seconds": 1561.0,
+          "end_seconds": 1569.0,
+          "text": "Bierzecie te dokumentacje techniczne i wklejacie je do swojego ulubionego modelu językowego, na przykład Chata GPT czy Claude."
+        },
+        {
+          "start_seconds": 1569.0,
+          "end_seconds": 1573.0,
+          "text": "Prosicie go o przygotowanie instrukcji, jak połączyć te systemy."
+        },
+        {
+          "start_seconds": 1573.0,
+          "end_seconds": 1580.0,
+          "text": "To jakby poprosić eksperta o przetłumaczenie dwóch instrukcji obsługi na jeden spójny przewodnik działania."
+        },
+        {
+          "start_seconds": 1580.0,
+          "end_seconds": 1584.0,
+          "text": "Krok trzeci to rozbicie problemu na mikroskopijne części."
+        },
+        {
+          "start_seconds": 1584.0,
+          "end_seconds": 1586.0,
+          "text": "Dlaczego to takie ważne?"
+        },
+        {
+          "start_seconds": 1586.0,
+          "end_seconds": 1590.0,
+          "text": "Bo przy każdym API płacicie za użycie, za tokeny, za zapytania."
+        },
+        {
+          "start_seconds": 1590.0,
+          "end_seconds": 1596.0,
+          "text": "Im bardziej precyzyjnie określicie każdy krok, tym mniej będziecie płacić i tym mniejsze ryzyko błędu."
+        },
+        {
+          "start_seconds": 1596.0,
+          "end_seconds": 1602.0,
+          "text": "Na przykład zamiast prosić AI o analizę całego produktu na raz, możecie osobno pytać o kolor, osobno o kategorię, osobno o styl."
+        },
+        {
+          "start_seconds": 1602.0,
+          "end_seconds": 1605.0,
+          "text": "I wreszcie krok czwarty, czyli testowanie."
+        },
+        {
+          "start_seconds": 1605.0,
+          "end_seconds": 1609.0,
+          "text": "Tu złota zasada brzmi – testujcie na każdym możliwym etapie."
+        },
+        {
+          "start_seconds": 1609.0,
+          "end_seconds": 1611.0,
+          "text": "Wysłaliście zapytanie do API?"
+        },
+        {
+          "start_seconds": 1611.0,
+          "end_seconds": 1615.0,
+          "text": "Sprawdźcie, czy odpowiedź przyszła."
+        },
+        {
+          "start_seconds": 1615.0,
+          "end_seconds": 1618.0,
+          "text": "Sprawdźcie, czy są w odpowiednim formacie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 20,
+      "start_seconds": 1618.0,
+      "end_seconds": 1707.0,
+      "start_time": "00:26:58",
+      "end_time": "00:28:27",
+      "text": "Zapisaliście w bazie? Sprawdźcie, czy można je odczytać. To nie jest oczywiście już tak proste, jak skopiowanie tekstu z Chata GPT, ale wciąż jest w zasięgu możliwości większości firm. Potrzebujecie albo podstawowej znajomości programowania, albo, i to dobra wiadomość, możecie użyć narzędzi no-code, jak Replit, które znacząco upraszczają ten proces. Co ważne, nie musicie robić wszystkiego na raz. Zacznijcie od jednej prostej automatyzacji. Może to być na przykład automatyczne tagowanie nowych produktów. Kiedy to zadziała, możecie dodać automatyczne generowanie opisów. Potem może system rekomendacji. Krok po kroku budujecie coraz bardziej zaawansowany system. Pokażę Wam, jak to wygląda w praktyce. Tak jak wspominałem, dla sklepu internetowego opartego o Shopify spróbujemy wykorzystać Gemini do tego, żeby zintegrować jakby AI Google do tagowania produktów razem z naszym sklepem. Czyli tak naprawdę próbujemy wykorzystać AI do wdrożenia AI. Zobaczymy, jak nam pójdzie. To, co potrzebujemy, to dwa dokumenty. Pierwszy to jest dokumentacja platformy sklepowej, na której się znajdujemy. W tym wypadku jest to Shopify. Jeżeli macie swoją własną platformę sklepową lub swoją własną aplikację, poproście Waszego programistę czy twórcę tej platformy, żeby Wam taką dokumentację przedstawił. A druga dokumentacja to jest dokumentacja tej konkretnej usługi cloudowej, z którą w tym wypadku chcecie się połączyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1618.0,
+          "end_seconds": 1619.0,
+          "text": "Zapisaliście w bazie?"
+        },
+        {
+          "start_seconds": 1619.0,
+          "end_seconds": 1622.0,
+          "text": "Sprawdźcie, czy można je odczytać."
+        },
+        {
+          "start_seconds": 1622.0,
+          "end_seconds": 1630.0,
+          "text": "To nie jest oczywiście już tak proste, jak skopiowanie tekstu z Chata GPT, ale wciąż jest w zasięgu możliwości większości firm."
+        },
+        {
+          "start_seconds": 1630.0,
+          "end_seconds": 1639.0,
+          "text": "Potrzebujecie albo podstawowej znajomości programowania, albo, i to dobra wiadomość, możecie użyć narzędzi no-code, jak Replit, które znacząco upraszczają ten proces."
+        },
+        {
+          "start_seconds": 1639.0,
+          "end_seconds": 1642.0,
+          "text": "Co ważne, nie musicie robić wszystkiego na raz."
+        },
+        {
+          "start_seconds": 1642.0,
+          "end_seconds": 1645.0,
+          "text": "Zacznijcie od jednej prostej automatyzacji."
+        },
+        {
+          "start_seconds": 1645.0,
+          "end_seconds": 1648.0,
+          "text": "Może to być na przykład automatyczne tagowanie nowych produktów."
+        },
+        {
+          "start_seconds": 1648.0,
+          "end_seconds": 1652.0,
+          "text": "Kiedy to zadziała, możecie dodać automatyczne generowanie opisów."
+        },
+        {
+          "start_seconds": 1652.0,
+          "end_seconds": 1655.0,
+          "text": "Potem może system rekomendacji."
+        },
+        {
+          "start_seconds": 1655.0,
+          "end_seconds": 1659.0,
+          "text": "Krok po kroku budujecie coraz bardziej zaawansowany system."
+        },
+        {
+          "start_seconds": 1659.0,
+          "end_seconds": 1663.0,
+          "text": "Pokażę Wam, jak to wygląda w praktyce."
+        },
+        {
+          "start_seconds": 1663.0,
+          "end_seconds": 1678.0,
+          "text": "Tak jak wspominałem, dla sklepu internetowego opartego o Shopify spróbujemy wykorzystać Gemini do tego, żeby zintegrować jakby AI Google do tagowania produktów razem z naszym sklepem."
+        },
+        {
+          "start_seconds": 1678.0,
+          "end_seconds": 1681.0,
+          "text": "Czyli tak naprawdę próbujemy wykorzystać AI do wdrożenia AI."
+        },
+        {
+          "start_seconds": 1681.0,
+          "end_seconds": 1683.0,
+          "text": "Zobaczymy, jak nam pójdzie."
+        },
+        {
+          "start_seconds": 1683.0,
+          "end_seconds": 1685.0,
+          "text": "To, co potrzebujemy, to dwa dokumenty."
+        },
+        {
+          "start_seconds": 1685.0,
+          "end_seconds": 1690.0,
+          "text": "Pierwszy to jest dokumentacja platformy sklepowej, na której się znajdujemy."
+        },
+        {
+          "start_seconds": 1690.0,
+          "end_seconds": 1692.0,
+          "text": "W tym wypadku jest to Shopify."
+        },
+        {
+          "start_seconds": 1692.0,
+          "end_seconds": 1700.0,
+          "text": "Jeżeli macie swoją własną platformę sklepową lub swoją własną aplikację, poproście Waszego programistę czy twórcę tej platformy, żeby Wam taką dokumentację przedstawił."
+        },
+        {
+          "start_seconds": 1700.0,
+          "end_seconds": 1707.0,
+          "text": "A druga dokumentacja to jest dokumentacja tej konkretnej usługi cloudowej, z którą w tym wypadku chcecie się połączyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 21,
+      "start_seconds": 1707.0,
+      "end_seconds": 1796.0,
+      "start_time": "00:28:27",
+      "end_time": "00:29:56",
+      "text": "Ja tutaj wybrałem sobie Vertex AI od Google, który pozwala tagować i opisywać obrazki na podstawie tekstu. Jak spojrzycie tutaj w dokumentacji, nawet oni pokazują przykłady, jak to działa, że wysyłamy mu na przykład zdjęcie łódki na rzece i on jakby oddaje opis, tak naprawdę, tego zdjęcia. No oczywiście jest to funkcjonalność, którą większość modeli językowych jest w stanie zrobić, jeżeli wkleimy ten obraz i on nam zwróci tą odpowiedź, ale właśnie na poziomie drugim próbujemy zbudować te pierwsze podstawowe automatyzacje. Chcemy, żeby to wszystko się działo bez naszego udziału. Więc co robimy? Opisujemy tak naprawdę do Gemini, jaki mamy problem. Chcę zintegrować swój sklep na Shopify z Vertex AI do tagowania produktów. Przedstawię ci dokumentację obu platform i na tej podstawie przygotuj instrukcję dla mnie. I to, co teraz robimy może się wydawać dość prymitywne, ale zapewniam Was, że tak to się robi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1707.0,
+          "end_seconds": 1716.0,
+          "text": "Ja tutaj wybrałem sobie Vertex AI od Google, który pozwala tagować i opisywać obrazki na podstawie tekstu."
+        },
+        {
+          "start_seconds": 1716.0,
+          "end_seconds": 1727.0,
+          "text": "Jak spojrzycie tutaj w dokumentacji, nawet oni pokazują przykłady, jak to działa, że wysyłamy mu na przykład zdjęcie łódki na rzece i on jakby oddaje opis, tak naprawdę, tego zdjęcia."
+        },
+        {
+          "start_seconds": 1727.0,
+          "end_seconds": 1740.0,
+          "text": "No oczywiście jest to funkcjonalność, którą większość modeli językowych jest w stanie zrobić, jeżeli wkleimy ten obraz i on nam zwróci tą odpowiedź, ale właśnie na poziomie drugim próbujemy zbudować te pierwsze podstawowe automatyzacje."
+        },
+        {
+          "start_seconds": 1740.0,
+          "end_seconds": 1743.0,
+          "text": "Chcemy, żeby to wszystko się działo bez naszego udziału."
+        },
+        {
+          "start_seconds": 1743.0,
+          "end_seconds": 1744.0,
+          "text": "Więc co robimy?"
+        },
+        {
+          "start_seconds": 1744.0,
+          "end_seconds": 1748.0,
+          "text": "Opisujemy tak naprawdę do Gemini, jaki mamy problem."
+        },
+        {
+          "start_seconds": 1748.0,
+          "end_seconds": 1768.0,
+          "text": "Chcę zintegrować swój sklep na Shopify z Vertex AI do tagowania produktów."
+        },
+        {
+          "start_seconds": 1768.0,
+          "end_seconds": 1790.0,
+          "text": "Przedstawię ci dokumentację obu platform i na tej podstawie przygotuj instrukcję dla mnie."
+        },
+        {
+          "start_seconds": 1790.0,
+          "end_seconds": 1796.0,
+          "text": "I to, co teraz robimy może się wydawać dość prymitywne, ale zapewniam Was, że tak to się robi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 22,
+      "start_seconds": 1796.0,
+      "end_seconds": 1885.0,
+      "start_time": "00:29:56",
+      "end_time": "00:31:25",
+      "text": "Czyli to, co robimy, to tak naprawdę kopiujemy tą całą stronę internetową, czyli dokumentację Shopify, która nas interesuje, od początku do końca. Jest to ważne, ponieważ musimy zadać kontekst temu LLM-owi, czyli on musi jakby wiedzieć, z czym pracuje. Oczywiście można go zapytać, żeby on się połączył z Internetem i sprawdził to sam, ale najlepszy efekt oczywiście przynosi skopiowanie całości tej strony z dokumentacją i wklejenie bezpośrednio jako prompt do czata. Więc jak widzimy, bierzemy tutaj sobie tę stronę Shopify i wklejamy ją po prostu tutaj do naszego Gemini. Jest wklejona i to, co robimy, to wrzucamy od razu bezpośrednio dokumentację też Vertex AI, czyli po prostu też ją sobie możemy całą skopiować. W zasadzie mogę to zrobić Ctrl+A i też ją sobie wklejam tutaj do Gemini. Więc jak widzicie, wyszedł z tego mega długi prompt, który jakby opisuje, w jaki sposób działają obie te aplikacje i w jaki sposób pozwala im się ze sobą łączyć. Wysyłamy tak zadany prompt do Gemini i patrzymy, co się dzieje. On to oczywiście chwilę przetwarza i pyk, zwraca nam instrukcję. Czyli on mówi nam teraz konkretnie, co musi się wydarzyć po naszej stronie, żeby ta integracja zadziałała.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1796.0,
+          "end_seconds": 1807.0,
+          "text": "Czyli to, co robimy, to tak naprawdę kopiujemy tą całą stronę internetową, czyli dokumentację Shopify, która nas interesuje, od początku do końca."
+        },
+        {
+          "start_seconds": 1807.0,
+          "end_seconds": 1814.0,
+          "text": "Jest to ważne, ponieważ musimy zadać kontekst temu LLM-owi, czyli on musi jakby wiedzieć, z czym pracuje."
+        },
+        {
+          "start_seconds": 1814.0,
+          "end_seconds": 1828.0,
+          "text": "Oczywiście można go zapytać, żeby on się połączył z Internetem i sprawdził to sam, ale najlepszy efekt oczywiście przynosi skopiowanie całości tej strony z dokumentacją i wklejenie bezpośrednio jako prompt do czata."
+        },
+        {
+          "start_seconds": 1828.0,
+          "end_seconds": 1838.0,
+          "text": "Więc jak widzimy, bierzemy tutaj sobie tę stronę Shopify i wklejamy ją po prostu tutaj do naszego Gemini."
+        },
+        {
+          "start_seconds": 1838.0,
+          "end_seconds": 1851.0,
+          "text": "Jest wklejona i to, co robimy, to wrzucamy od razu bezpośrednio dokumentację też Vertex AI, czyli po prostu też ją sobie możemy całą skopiować."
+        },
+        {
+          "start_seconds": 1851.0,
+          "end_seconds": 1859.0,
+          "text": "W zasadzie mogę to zrobić Ctrl+A i też ją sobie wklejam tutaj do Gemini."
+        },
+        {
+          "start_seconds": 1859.0,
+          "end_seconds": 1870.0,
+          "text": "Więc jak widzicie, wyszedł z tego mega długi prompt, który jakby opisuje, w jaki sposób działają obie te aplikacje i w jaki sposób pozwala im się ze sobą łączyć."
+        },
+        {
+          "start_seconds": 1870.0,
+          "end_seconds": 1875.0,
+          "text": "Wysyłamy tak zadany prompt do Gemini i patrzymy, co się dzieje."
+        },
+        {
+          "start_seconds": 1875.0,
+          "end_seconds": 1879.0,
+          "text": "On to oczywiście chwilę przetwarza i pyk, zwraca nam instrukcję."
+        },
+        {
+          "start_seconds": 1879.0,
+          "end_seconds": 1885.0,
+          "text": "Czyli on mówi nam teraz konkretnie, co musi się wydarzyć po naszej stronie, żeby ta integracja zadziałała."
+        }
+      ]
+    },
+    {
+      "chunk_index": 23,
+      "start_seconds": 1885.0,
+      "end_seconds": 1974.0,
+      "start_time": "00:31:25",
+      "end_time": "00:32:54",
+      "text": "Czyli daje nam konkretną informację. Prosi nas, żebyśmy stworzyli subskrypcję na webhooki Shopify. Wchodzimy, jakby on konkretnie też mówi, gdzie, w jaki sposób to zrobić. Po stronie Google'a jakby uruchomienie tego modelu Vertex, wysyłanie konkretnych product data to Vertex i tak dalej, i tak dalej. Jakieś additional tips. Więc jest jakby zaczyna, to jest pierwsza instrukcja, którą bardzo wysokopoziomowo on nam daje, odnośnie tego, co zrobić. Więc możemy go zapytać dokładnie. Czyli teraz prosimy go, żeby on nam podał bardziej dokładne instrukcje na każdym kroku i dał przykłady właśnie w kodzie, jak to zrobić konkretnie. Więc jak widzicie tutaj on rozbudowuje tak naprawdę tą instrukcję o dodatkowe informacje, czyli właśnie jakie eventy wykorzystać do tego, żeby te dwie platformy porozumiewały się ze sobą, jaki format powinien tego być. Jakby co to, jaki URL powinien być dla tych produktów itd., podając nawet fragmenty kodu dla konkretnego etapu tak naprawdę wdrażania tej integracji. Jak widzicie on to dzieli na takie mniejsze zadania. Czyli pierwsze to jest create a webhook subscription in Shopify, czyli stworzenie tego webhooka.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1885.0,
+          "end_seconds": 1887.0,
+          "text": "Czyli daje nam konkretną informację."
+        },
+        {
+          "start_seconds": 1887.0,
+          "end_seconds": 1893.0,
+          "text": "Prosi nas, żebyśmy stworzyli subskrypcję na webhooki Shopify."
+        },
+        {
+          "start_seconds": 1893.0,
+          "end_seconds": 1897.0,
+          "text": "Wchodzimy, jakby on konkretnie też mówi, gdzie, w jaki sposób to zrobić."
+        },
+        {
+          "start_seconds": 1897.0,
+          "end_seconds": 1907.0,
+          "text": "Po stronie Google'a jakby uruchomienie tego modelu Vertex, wysyłanie konkretnych product data to Vertex i tak dalej, i tak dalej."
+        },
+        {
+          "start_seconds": 1907.0,
+          "end_seconds": 1908.0,
+          "text": "Jakieś additional tips."
+        },
+        {
+          "start_seconds": 1908.0,
+          "end_seconds": 1914.0,
+          "text": "Więc jest jakby zaczyna, to jest pierwsza instrukcja, którą bardzo wysokopoziomowo on nam daje, odnośnie tego, co zrobić."
+        },
+        {
+          "start_seconds": 1914.0,
+          "end_seconds": 1932.0,
+          "text": "Więc możemy go zapytać dokładnie."
+        },
+        {
+          "start_seconds": 1932.0,
+          "end_seconds": 1940.0,
+          "text": "Czyli teraz prosimy go, żeby on nam podał bardziej dokładne instrukcje na każdym kroku i dał przykłady właśnie w kodzie, jak to zrobić konkretnie."
+        },
+        {
+          "start_seconds": 1940.0,
+          "end_seconds": 1955.0,
+          "text": "Więc jak widzicie tutaj on rozbudowuje tak naprawdę tą instrukcję o dodatkowe informacje, czyli właśnie jakie eventy wykorzystać do tego, żeby te dwie platformy porozumiewały się ze sobą, jaki format powinien tego być."
+        },
+        {
+          "start_seconds": 1955.0,
+          "end_seconds": 1966.0,
+          "text": "Jakby co to, jaki URL powinien być dla tych produktów itd., podając nawet fragmenty kodu dla konkretnego etapu tak naprawdę wdrażania tej integracji."
+        },
+        {
+          "start_seconds": 1966.0,
+          "end_seconds": 1969.0,
+          "text": "Jak widzicie on to dzieli na takie mniejsze zadania."
+        },
+        {
+          "start_seconds": 1969.0,
+          "end_seconds": 1974.0,
+          "text": "Czyli pierwsze to jest create a webhook subscription in Shopify, czyli stworzenie tego webhooka."
+        }
+      ]
+    },
+    {
+      "chunk_index": 24,
+      "start_seconds": 1974.0,
+      "end_seconds": 2063.0,
+      "start_time": "00:32:54",
+      "end_time": "00:34:23",
+      "text": "Drugi to jest jakby włączenie tego modelu Vertex AI i dla każdego tutaj daje przykłady kodu. I teraz jakby w jaki sposób z tym pracować? No w taki, że faktycznie idziemy po tych jego instrukcjach i zadajemy mu konkretne pytania, dobra jestem na tym etapie, co dalej, tak? Jakby tutaj Shopify mi zwraca taką informację, co mam z tym zrobić? Tutaj Vertex jakby daje mi taki komunikat, co mam z tym zrobić? W ten sposób możemy tak naprawdę wejść w dialog z Gemini czy z Chatem GPT i zacząć zadawać mu pytanie odnośnie tego w jaki sposób te dwie platformy ze sobą połączyć. Wspominałem też o tym narzędziu właśnie Replit, Ono jest jakby stworzone specyficznie jakby pod ten use case. Czyli Replit jest jakby narzędziem do generowania kodu na podstawie promptów w języku naturalnym i jest dość skutecznym narzędziem. Ma nawet oficjalną integrację z Google Cloudem, więc jeżeli chcecie spróbować sobie sami w ten sposób dokonać takiej integracji, to możecie to zrobić w ten sposób. Jeśli chodzi o samo wdrożenie, macie przed sobą dwie ścieżki. Pierwsza to współpraca z programistą, który stworzy bezpośrednią integrację między waszym systemem a API. Oznacza to pełną kontrolę nad rozwiązaniem, możliwość dostosowania każdego elementu i lepsze zabezpieczenie, ale też wyższy koszt początkowy i dłuższy czas wdrożenia. Druga to właśnie wykorzystanie narzędzi no-code, tak jak wspomniany Replit w połączeniu z Gemini. To rozwiązanie działa trochę jak klocki Lego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1974.0,
+          "end_seconds": 1980.0,
+          "text": "Drugi to jest jakby włączenie tego modelu Vertex AI i dla każdego tutaj daje przykłady kodu."
+        },
+        {
+          "start_seconds": 1980.0,
+          "end_seconds": 1982.0,
+          "text": "I teraz jakby w jaki sposób z tym pracować?"
+        },
+        {
+          "start_seconds": 1982.0,
+          "end_seconds": 1989.0,
+          "text": "No w taki, że faktycznie idziemy po tych jego instrukcjach i zadajemy mu konkretne pytania, dobra jestem na tym etapie, co dalej, tak?"
+        },
+        {
+          "start_seconds": 1989.0,
+          "end_seconds": 1993.0,
+          "text": "Jakby tutaj Shopify mi zwraca taką informację, co mam z tym zrobić?"
+        },
+        {
+          "start_seconds": 1993.0,
+          "end_seconds": 1997.0,
+          "text": "Tutaj Vertex jakby daje mi taki komunikat, co mam z tym zrobić?"
+        },
+        {
+          "start_seconds": 1997.0,
+          "end_seconds": 2007.0,
+          "text": "W ten sposób możemy tak naprawdę wejść w dialog z Gemini czy z Chatem GPT i zacząć zadawać mu pytanie odnośnie tego w jaki sposób te dwie platformy ze sobą połączyć."
+        },
+        {
+          "start_seconds": 2007.0,
+          "end_seconds": 2015.0,
+          "text": "Wspominałem też o tym narzędziu właśnie Replit, Ono jest jakby stworzone specyficznie jakby pod ten use case."
+        },
+        {
+          "start_seconds": 2015.0,
+          "end_seconds": 2025.0,
+          "text": "Czyli Replit jest jakby narzędziem do generowania kodu na podstawie promptów w języku naturalnym i jest dość skutecznym narzędziem."
+        },
+        {
+          "start_seconds": 2025.0,
+          "end_seconds": 2033.0,
+          "text": "Ma nawet oficjalną integrację z Google Cloudem, więc jeżeli chcecie spróbować sobie sami w ten sposób dokonać takiej integracji, to możecie to zrobić w ten sposób."
+        },
+        {
+          "start_seconds": 2033.0,
+          "end_seconds": 2037.0,
+          "text": "Jeśli chodzi o samo wdrożenie, macie przed sobą dwie ścieżki."
+        },
+        {
+          "start_seconds": 2037.0,
+          "end_seconds": 2044.0,
+          "text": "Pierwsza to współpraca z programistą, który stworzy bezpośrednią integrację między waszym systemem a API."
+        },
+        {
+          "start_seconds": 2044.0,
+          "end_seconds": 2055.0,
+          "text": "Oznacza to pełną kontrolę nad rozwiązaniem, możliwość dostosowania każdego elementu i lepsze zabezpieczenie, ale też wyższy koszt początkowy i dłuższy czas wdrożenia."
+        },
+        {
+          "start_seconds": 2055.0,
+          "end_seconds": 2060.0,
+          "text": "Druga to właśnie wykorzystanie narzędzi no-code, tak jak wspomniany Replit w połączeniu z Gemini."
+        },
+        {
+          "start_seconds": 2060.0,
+          "end_seconds": 2063.0,
+          "text": "To rozwiązanie działa trochę jak klocki Lego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 25,
+      "start_seconds": 2063.0,
+      "end_seconds": 2152.0,
+      "start_time": "00:34:23",
+      "end_time": "00:35:52",
+      "text": "Łączycie ze sobą gotowe elementy bez pisania kodu. Daje to znacznie niższy próg wejścia, szybsze wdrożenie i niższy koszt początkowy, choć kosztem mniejszej kontroli i ograniczonych możliwości customizacji. Wybór między tymi ścieżkami zależy głównie od waszego budżetu, skali działania i dostępnych kompetencji technicznych w zespole. Co ciekawe, możecie też zacząć od rozwiązania no-code, przetestować koncept, a gdy się sprawdzi, przejść do własnego rozwiązania. Ale pamiętajcie o kilku kluczowych zasadach przy przechodzeniu na poziom drugi z poziomu pierwszego. Po pierwsze, zacznijcie od jednego, dobrze zdefiniowanego procesu. Nie próbujcie zautomatyzować wszystkiego naraz. Wybierzcie proces, który jest powtarzalny, czasochłonny, a jednocześnie ma duży wpływ na waszą organizację. To może być obsługa klienta, kategoryzacja produktów czy analiza danych sprzedażowych. Kluczem jest precyzyjne określenie zakresu projektu i kryteriów sukcesu. Po drugie, upewnijcie się, że macie dostęp do odpowiedniej jakości danych. Automatyzacja oparta na AI jest tak dobra jak dane, na których jest trenowana. Zanim zaczniecie integrować AI z waszymi procesami, zweryfikujcie jakość, kompletność i spójność waszych danych. Jeśli to konieczne, poświęćcie czas na oczyszczenie i ustrukturyzowanie danych. To fundament, na którym zbudujecie wasze rozwiązanie AI. Po trzecie, zainwestujcie w monitoring i system alertów. Wraz z automatyzacją procesów musicie mieć pewność, że wszystko zadziała, jak należy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2063.0,
+          "end_seconds": 2066.0,
+          "text": "Łączycie ze sobą gotowe elementy bez pisania kodu."
+        },
+        {
+          "start_seconds": 2066.0,
+          "end_seconds": 2075.0,
+          "text": "Daje to znacznie niższy próg wejścia, szybsze wdrożenie i niższy koszt początkowy, choć kosztem mniejszej kontroli i ograniczonych możliwości customizacji."
+        },
+        {
+          "start_seconds": 2075.0,
+          "end_seconds": 2083.0,
+          "text": "Wybór między tymi ścieżkami zależy głównie od waszego budżetu, skali działania i dostępnych kompetencji technicznych w zespole."
+        },
+        {
+          "start_seconds": 2083.0,
+          "end_seconds": 2091.0,
+          "text": "Co ciekawe, możecie też zacząć od rozwiązania no-code, przetestować koncept, a gdy się sprawdzi, przejść do własnego rozwiązania."
+        },
+        {
+          "start_seconds": 2091.0,
+          "end_seconds": 2097.0,
+          "text": "Ale pamiętajcie o kilku kluczowych zasadach przy przechodzeniu na poziom drugi z poziomu pierwszego."
+        },
+        {
+          "start_seconds": 2097.0,
+          "end_seconds": 2101.0,
+          "text": "Po pierwsze, zacznijcie od jednego, dobrze zdefiniowanego procesu."
+        },
+        {
+          "start_seconds": 2101.0,
+          "end_seconds": 2104.0,
+          "text": "Nie próbujcie zautomatyzować wszystkiego naraz."
+        },
+        {
+          "start_seconds": 2104.0,
+          "end_seconds": 2110.0,
+          "text": "Wybierzcie proces, który jest powtarzalny, czasochłonny, a jednocześnie ma duży wpływ na waszą organizację."
+        },
+        {
+          "start_seconds": 2110.0,
+          "end_seconds": 2116.0,
+          "text": "To może być obsługa klienta, kategoryzacja produktów czy analiza danych sprzedażowych."
+        },
+        {
+          "start_seconds": 2116.0,
+          "end_seconds": 2120.0,
+          "text": "Kluczem jest precyzyjne określenie zakresu projektu i kryteriów sukcesu."
+        },
+        {
+          "start_seconds": 2120.0,
+          "end_seconds": 2124.0,
+          "text": "Po drugie, upewnijcie się, że macie dostęp do odpowiedniej jakości danych."
+        },
+        {
+          "start_seconds": 2124.0,
+          "end_seconds": 2129.0,
+          "text": "Automatyzacja oparta na AI jest tak dobra jak dane, na których jest trenowana."
+        },
+        {
+          "start_seconds": 2129.0,
+          "end_seconds": 2135.0,
+          "text": "Zanim zaczniecie integrować AI z waszymi procesami, zweryfikujcie jakość, kompletność i spójność waszych danych."
+        },
+        {
+          "start_seconds": 2135.0,
+          "end_seconds": 2140.0,
+          "text": "Jeśli to konieczne, poświęćcie czas na oczyszczenie i ustrukturyzowanie danych."
+        },
+        {
+          "start_seconds": 2140.0,
+          "end_seconds": 2144.0,
+          "text": "To fundament, na którym zbudujecie wasze rozwiązanie AI."
+        },
+        {
+          "start_seconds": 2144.0,
+          "end_seconds": 2147.0,
+          "text": "Po trzecie, zainwestujcie w monitoring i system alertów."
+        },
+        {
+          "start_seconds": 2147.0,
+          "end_seconds": 2152.0,
+          "text": "Wraz z automatyzacją procesów musicie mieć pewność, że wszystko zadziała, jak należy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 26,
+      "start_seconds": 2152.0,
+      "end_seconds": 2235.0,
+      "start_time": "00:35:52",
+      "end_time": "00:37:15",
+      "text": "Wdróżcie system monitoringu, który będzie śledzić kluczowe metryki i alarmować was w przypadku anomalii. Może to być np. nagły spadek accuracy modelu AI, wzrost liczby błędów czy wydłużony czas odpowiedzi. Wczesne wykrywanie problemów pozwoli wam szybko reagować i minimalizować ryzyka. Po czwarte, zachowajcie możliwość ludzkiej interwencji. Nawet najlepsze systemy AI nie są doskonałe. Zawsze będą przypadki, których AI nie będzie w stanie obsłużyć lub decyzje, które wymagają ludzkiej weryfikacji. Projektując proces, uwzględnijcie możliwość eskalacji do człowieka. Może to być opcja „porozmawiaj z konsultantem” w chatbocie czy ścieżka akceptacji dla automatycznie wygenerowanych opisów produktów. Balans między automatyzacją a kontrolą człowieka to klucz do efektywnego wdrożenia AI. Po piąte, systematycznie mierzcie ROI. Wdrożenie AI na poziomie drugim to inwestycja czasu i zasobów. Aby ocenić jej sensowność, musicie mierzyć zwrot z inwestycji. Zdefiniujcie kluczowe metryki, takie jak oszczędność czasu, poprawa obsługi klienta, wzrost konwersji i monitorujcie je regularnie. Porównujcie wyniki przed i po wdrożeniu AI. To pomoże Wam uzasadnić dalsze inwestycje i zidentyfikować obszary do optymalizacji. Poziom drugi to nie rewolucja, to ewolucja.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2152.0,
+          "end_seconds": 2164.0,
+          "text": "Wdróżcie system monitoringu, który będzie śledzić kluczowe metryki i alarmować was w przypadku anomalii. Może to być np. nagły spadek accuracy modelu AI, wzrost liczby błędów czy wydłużony czas odpowiedzi."
+        },
+        {
+          "start_seconds": 2164.0,
+          "end_seconds": 2170.0,
+          "text": "Wczesne wykrywanie problemów pozwoli wam szybko reagować i minimalizować ryzyka."
+        },
+        {
+          "start_seconds": 2170.0,
+          "end_seconds": 2174.0,
+          "text": "Po czwarte, zachowajcie możliwość ludzkiej interwencji."
+        },
+        {
+          "start_seconds": 2174.0,
+          "end_seconds": 2177.0,
+          "text": "Nawet najlepsze systemy AI nie są doskonałe."
+        },
+        {
+          "start_seconds": 2177.0,
+          "end_seconds": 2184.0,
+          "text": "Zawsze będą przypadki, których AI nie będzie w stanie obsłużyć lub decyzje, które wymagają ludzkiej weryfikacji."
+        },
+        {
+          "start_seconds": 2184.0,
+          "end_seconds": 2188.0,
+          "text": "Projektując proces, uwzględnijcie możliwość eskalacji do człowieka."
+        },
+        {
+          "start_seconds": 2188.0,
+          "end_seconds": 2196.0,
+          "text": "Może to być opcja „porozmawiaj z konsultantem” w chatbocie czy ścieżka akceptacji dla automatycznie wygenerowanych opisów produktów."
+        },
+        {
+          "start_seconds": 2196.0,
+          "end_seconds": 2202.0,
+          "text": "Balans między automatyzacją a kontrolą człowieka to klucz do efektywnego wdrożenia AI."
+        },
+        {
+          "start_seconds": 2202.0,
+          "end_seconds": 2205.0,
+          "text": "Po piąte, systematycznie mierzcie ROI."
+        },
+        {
+          "start_seconds": 2205.0,
+          "end_seconds": 2209.0,
+          "text": "Wdrożenie AI na poziomie drugim to inwestycja czasu i zasobów."
+        },
+        {
+          "start_seconds": 2209.0,
+          "end_seconds": 2213.0,
+          "text": "Aby ocenić jej sensowność, musicie mierzyć zwrot z inwestycji."
+        },
+        {
+          "start_seconds": 2213.0,
+          "end_seconds": 2222.0,
+          "text": "Zdefiniujcie kluczowe metryki, takie jak oszczędność czasu, poprawa obsługi klienta, wzrost konwersji i monitorujcie je regularnie."
+        },
+        {
+          "start_seconds": 2222.0,
+          "end_seconds": 2225.0,
+          "text": "Porównujcie wyniki przed i po wdrożeniu AI."
+        },
+        {
+          "start_seconds": 2225.0,
+          "end_seconds": 2231.0,
+          "text": "To pomoże Wam uzasadnić dalsze inwestycje i zidentyfikować obszary do optymalizacji."
+        },
+        {
+          "start_seconds": 2231.0,
+          "end_seconds": 2235.0,
+          "text": "Poziom drugi to nie rewolucja, to ewolucja."
+        }
+      ]
+    },
+    {
+      "chunk_index": 27,
+      "start_seconds": 2235.0,
+      "end_seconds": 2414.0,
+      "start_time": "00:37:15",
+      "end_time": "00:40:14",
+      "text": "To naturalne rozwinięcie Waszych pierwszych eksperymentów z AI w kierunku systematycznych, skalowalnych rozwiązań. To krok, który pozwala Wam przejść od pojedynczych sukcesów do systematycznej transformacji procesów w Waszej organizacji. Wymaga to strategicznego podejścia, inwestycji w dane, infrastrukturę oraz ciągłego monitorowania i dostrajania. Ale korzyści w postaci oszczędności czasu, poprawy jakości i skalowalności, są warte tego wysiłku. Poziom drugi to moment, w którym AI przestaje być ciekawostką, a staje się integralną częścią Waszego biznesu. Poziom trzeci to moment, kiedy AI przestaje być dodatkiem, a staje się nieodłączną częścią naszych produktów i procesów. Na tym etapie wdrażamy AI do istniejących systemów, automatyzujemy całe ścieżki obsługi klienta, personalizujemy komunikację na niespotykaną dotąd skalę. Wyobraźmy sobie dużą sieć hoteli, która postanowiła zintegrować AI ze swoim systemem obsługi klienta. AI stało się niezmordowanym wsparciem dla pracowników, przyjmując część konwersacji i dając im więcej czasu na bardziej złożone zadania. Modele predykcyjne zaczęły wspierać decyzje, np. o zwrotach, optymalizując zarówno czas, jak i satysfakcję gości. A wszystko to dzięki zaawansowanym modelom przetwarzania języka naturalnego i uczenia maszynowego, które potrafią zrozumieć potrzeby gości lepiej niż niejeden recepcjonista. Oczywiście taka zmiana wymaga inwestycji. Od tworzenia własnych modeli AI dopasowanych do specyfiki firmy, przez budowę zespołu data science, aż po zapewnienie odpowiedniej infrastruktury IT. Łączny koszt takiego projektu może sięgać dziesiątek tysięcy złotych miesięcznie. Ale korzyści są tego warte. Dzięki AI można poprawić wydajność obsługi klienta nawet o 15-20%. Jeden pracownik ze wsparciem AI jest w stanie obsłużyć kilku gości jednocześnie, bez obniżania jakości. Procesy decyzyjne np. przy zwrotach, stają się szybsze, a typowe zapytania gości mogą być załatwiane automatycznie, bez angażowania człowieka. To są realne korzyści, które usprawniają działanie firmy i przekładają się na zadowolenie klienta. Poziom trzeci to duży krok naprzód, wymagający pewnych nakładów i dobrego planowania. Ale dla firm, które się na to zdecydują, korzyści mogą być znaczące. AI zaczyna odgrywać kluczową rolę w działaniu firmy, optymalizując procesy i poprawiając obsługę klienta na nowym poziomie. To etap, na którym firma może zyskać przewagę konkurencyjną w swojej branży. Przenieśmy się teraz na poziom, gdzie AI przestaje być tylko dodatkiem, a staje się fundamentem kluczowych procesów w firmie. Poziom czwarty, czyli zaawansowane wdrożenia, to etap, w którym sztuczna inteligencja przestaje być narzędziem używanym w jednym dziale, czy dla innego procesu. Tutaj AI jest wplecione w strategię organizacji, wspierając jej kluczowe działania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2235.0,
+          "end_seconds": 2243.0,
+          "text": "To naturalne rozwinięcie Waszych pierwszych eksperymentów z AI w kierunku systematycznych, skalowalnych rozwiązań."
+        },
+        {
+          "start_seconds": 2243.0,
+          "end_seconds": 2250.0,
+          "text": "To krok, który pozwala Wam przejść od pojedynczych sukcesów do systematycznej transformacji procesów w Waszej organizacji."
+        },
+        {
+          "start_seconds": 2250.0,
+          "end_seconds": 2258.0,
+          "text": "Wymaga to strategicznego podejścia, inwestycji w dane, infrastrukturę oraz ciągłego monitorowania i dostrajania."
+        },
+        {
+          "start_seconds": 2258.0,
+          "end_seconds": 2265.0,
+          "text": "Ale korzyści w postaci oszczędności czasu, poprawy jakości i skalowalności, są warte tego wysiłku."
+        },
+        {
+          "start_seconds": 2265.0,
+          "end_seconds": 2271.0,
+          "text": "Poziom drugi to moment, w którym AI przestaje być ciekawostką, a staje się integralną częścią Waszego biznesu."
+        },
+        {
+          "start_seconds": 2271.0,
+          "end_seconds": 2278.0,
+          "text": "Poziom trzeci to moment, kiedy AI przestaje być dodatkiem, a staje się nieodłączną częścią naszych produktów i procesów."
+        },
+        {
+          "start_seconds": 2278.0,
+          "end_seconds": 2289.0,
+          "text": "Na tym etapie wdrażamy AI do istniejących systemów, automatyzujemy całe ścieżki obsługi klienta, personalizujemy komunikację na niespotykaną dotąd skalę."
+        },
+        {
+          "start_seconds": 2289.0,
+          "end_seconds": 2295.0,
+          "text": "Wyobraźmy sobie dużą sieć hoteli, która postanowiła zintegrować AI ze swoim systemem obsługi klienta."
+        },
+        {
+          "start_seconds": 2295.0,
+          "end_seconds": 2304.0,
+          "text": "AI stało się niezmordowanym wsparciem dla pracowników, przyjmując część konwersacji i dając im więcej czasu na bardziej złożone zadania."
+        },
+        {
+          "start_seconds": 2304.0,
+          "end_seconds": 2311.0,
+          "text": "Modele predykcyjne zaczęły wspierać decyzje, np. o zwrotach, optymalizując zarówno czas, jak i satysfakcję gości."
+        },
+        {
+          "start_seconds": 2311.0,
+          "end_seconds": 2322.0,
+          "text": "A wszystko to dzięki zaawansowanym modelom przetwarzania języka naturalnego i uczenia maszynowego, które potrafią zrozumieć potrzeby gości lepiej niż niejeden recepcjonista."
+        },
+        {
+          "start_seconds": 2322.0,
+          "end_seconds": 2325.0,
+          "text": "Oczywiście taka zmiana wymaga inwestycji."
+        },
+        {
+          "start_seconds": 2325.0,
+          "end_seconds": 2336.0,
+          "text": "Od tworzenia własnych modeli AI dopasowanych do specyfiki firmy, przez budowę zespołu data science, aż po zapewnienie odpowiedniej infrastruktury IT."
+        },
+        {
+          "start_seconds": 2336.0,
+          "end_seconds": 2341.0,
+          "text": "Łączny koszt takiego projektu może sięgać dziesiątek tysięcy złotych miesięcznie."
+        },
+        {
+          "start_seconds": 2341.0,
+          "end_seconds": 2343.0,
+          "text": "Ale korzyści są tego warte."
+        },
+        {
+          "start_seconds": 2343.0,
+          "end_seconds": 2348.0,
+          "text": "Dzięki AI można poprawić wydajność obsługi klienta nawet o 15-20%."
+        },
+        {
+          "start_seconds": 2348.0,
+          "end_seconds": 2355.0,
+          "text": "Jeden pracownik ze wsparciem AI jest w stanie obsłużyć kilku gości jednocześnie, bez obniżania jakości."
+        },
+        {
+          "start_seconds": 2355.0,
+          "end_seconds": 2364.0,
+          "text": "Procesy decyzyjne np. przy zwrotach, stają się szybsze, a typowe zapytania gości mogą być załatwiane automatycznie, bez angażowania człowieka."
+        },
+        {
+          "start_seconds": 2364.0,
+          "end_seconds": 2370.0,
+          "text": "To są realne korzyści, które usprawniają działanie firmy i przekładają się na zadowolenie klienta."
+        },
+        {
+          "start_seconds": 2370.0,
+          "end_seconds": 2376.0,
+          "text": "Poziom trzeci to duży krok naprzód, wymagający pewnych nakładów i dobrego planowania."
+        },
+        {
+          "start_seconds": 2376.0,
+          "end_seconds": 2380.0,
+          "text": "Ale dla firm, które się na to zdecydują, korzyści mogą być znaczące."
+        },
+        {
+          "start_seconds": 2380.0,
+          "end_seconds": 2388.0,
+          "text": "AI zaczyna odgrywać kluczową rolę w działaniu firmy, optymalizując procesy i poprawiając obsługę klienta na nowym poziomie."
+        },
+        {
+          "start_seconds": 2388.0,
+          "end_seconds": 2392.0,
+          "text": "To etap, na którym firma może zyskać przewagę konkurencyjną w swojej branży."
+        },
+        {
+          "start_seconds": 2392.0,
+          "end_seconds": 2399.0,
+          "text": "Przenieśmy się teraz na poziom, gdzie AI przestaje być tylko dodatkiem, a staje się fundamentem kluczowych procesów w firmie."
+        },
+        {
+          "start_seconds": 2399.0,
+          "end_seconds": 2409.0,
+          "text": "Poziom czwarty, czyli zaawansowane wdrożenia, to etap, w którym sztuczna inteligencja przestaje być narzędziem używanym w jednym dziale, czy dla innego procesu."
+        },
+        {
+          "start_seconds": 2409.0,
+          "end_seconds": 2414.0,
+          "text": "Tutaj AI jest wplecione w strategię organizacji, wspierając jej kluczowe działania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 28,
+      "start_seconds": 2414.0,
+      "end_seconds": 2504.0,
+      "start_time": "00:40:14",
+      "end_time": "00:41:44",
+      "text": "Co to właściwie oznacza? To moment, w którym sztuczna inteligencja nie tylko usprawnia istniejące procesy, ale wręcz je przeprojektowuje. Firmy na tym poziomie używają AI do tworzenia przewagi rynkowej. Przewagi, którą trudno skopiować. To nie tylko optymalizacja kosztów, ale także zupełnie nowe możliwości personalizacji, skalowalności i automatyzacji. W praktyce oznacza to, że każdy element działalności firmy, od obsługi klienta, przez zarządzanie produktami, aż po podejmowanie decyzji strategicznych, może być wspierany lub napędzany przez AI. Spójrzmy na przykład Allegro, największej platformy e-commerce w Polsce. Na pierwszy rzut oka wygląda to, że to jest zwykła strona zakupowa, ale kryje się za nią zaawansowany ekosystem oparty na AI. Zacznijmy od wyników wyszukiwania. Wydaje się proste. Wpisujesz frazę i otrzymujesz wynik. Jednak AI sprawia, że te wyniki są po pierwsze dopasowane do Twoich preferencji. Algorytmy analizują historię Twoich wyszukiwań i zakupów, aby przewidzieć, co może Cię zainteresować. Po drugie jest w nich korekta błędów. Gdy wpisujesz nazwę produktu z literówką, AI automatycznie rozpozna intencje i wyświetli właściwe wyniki. I po trzecie zawiera dynamiczne sortowanie po trafności. Na przykład, jeśli wcześniej oglądałeś konkretną kategorię produktów, algorytmy sortują oferty w taki sposób, by były one bardziej widoczne. To jednak nie wszystko. Kolejnym elementem są grupowanie ofert i moderacja treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2414.0,
+          "end_seconds": 2416.0,
+          "text": "Co to właściwie oznacza?"
+        },
+        {
+          "start_seconds": 2416.0,
+          "end_seconds": 2422.0,
+          "text": "To moment, w którym sztuczna inteligencja nie tylko usprawnia istniejące procesy, ale wręcz je przeprojektowuje."
+        },
+        {
+          "start_seconds": 2422.0,
+          "end_seconds": 2426.0,
+          "text": "Firmy na tym poziomie używają AI do tworzenia przewagi rynkowej."
+        },
+        {
+          "start_seconds": 2426.0,
+          "end_seconds": 2428.0,
+          "text": "Przewagi, którą trudno skopiować."
+        },
+        {
+          "start_seconds": 2428.0,
+          "end_seconds": 2437.0,
+          "text": "To nie tylko optymalizacja kosztów, ale także zupełnie nowe możliwości personalizacji, skalowalności i automatyzacji."
+        },
+        {
+          "start_seconds": 2437.0,
+          "end_seconds": 2449.0,
+          "text": "W praktyce oznacza to, że każdy element działalności firmy, od obsługi klienta, przez zarządzanie produktami, aż po podejmowanie decyzji strategicznych, może być wspierany lub napędzany przez AI."
+        },
+        {
+          "start_seconds": 2449.0,
+          "end_seconds": 2453.0,
+          "text": "Spójrzmy na przykład Allegro, największej platformy e-commerce w Polsce."
+        },
+        {
+          "start_seconds": 2453.0,
+          "end_seconds": 2461.0,
+          "text": "Na pierwszy rzut oka wygląda to, że to jest zwykła strona zakupowa, ale kryje się za nią zaawansowany ekosystem oparty na AI."
+        },
+        {
+          "start_seconds": 2461.0,
+          "end_seconds": 2463.0,
+          "text": "Zacznijmy od wyników wyszukiwania."
+        },
+        {
+          "start_seconds": 2463.0,
+          "end_seconds": 2465.0,
+          "text": "Wydaje się proste."
+        },
+        {
+          "start_seconds": 2465.0,
+          "end_seconds": 2467.0,
+          "text": "Wpisujesz frazę i otrzymujesz wynik."
+        },
+        {
+          "start_seconds": 2467.0,
+          "end_seconds": 2472.0,
+          "text": "Jednak AI sprawia, że te wyniki są po pierwsze dopasowane do Twoich preferencji."
+        },
+        {
+          "start_seconds": 2472.0,
+          "end_seconds": 2478.0,
+          "text": "Algorytmy analizują historię Twoich wyszukiwań i zakupów, aby przewidzieć, co może Cię zainteresować."
+        },
+        {
+          "start_seconds": 2478.0,
+          "end_seconds": 2481.0,
+          "text": "Po drugie jest w nich korekta błędów."
+        },
+        {
+          "start_seconds": 2481.0,
+          "end_seconds": 2488.0,
+          "text": "Gdy wpisujesz nazwę produktu z literówką, AI automatycznie rozpozna intencje i wyświetli właściwe wyniki."
+        },
+        {
+          "start_seconds": 2488.0,
+          "end_seconds": 2491.0,
+          "text": "I po trzecie zawiera dynamiczne sortowanie po trafności."
+        },
+        {
+          "start_seconds": 2491.0,
+          "end_seconds": 2499.0,
+          "text": "Na przykład, jeśli wcześniej oglądałeś konkretną kategorię produktów, algorytmy sortują oferty w taki sposób, by były one bardziej widoczne."
+        },
+        {
+          "start_seconds": 2499.0,
+          "end_seconds": 2500.0,
+          "text": "To jednak nie wszystko."
+        },
+        {
+          "start_seconds": 2500.0,
+          "end_seconds": 2504.0,
+          "text": "Kolejnym elementem są grupowanie ofert i moderacja treści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 29,
+      "start_seconds": 2504.0,
+      "end_seconds": 2585.0,
+      "start_time": "00:41:44",
+      "end_time": "00:43:05",
+      "text": "Wyobraźmy sobie, że użytkownik wstawia zdjęcie produktu, który nie spełnia regulaminu. AI automatycznie wychwytuje te niezgodności, oszczędzając pracę ludzi i przyspieszając proces. Podobnie działa grupowanie. Podobne produkty są automatycznie łączone, co ułatwia porównywanie i wybór klientom. I wreszcie reklamy. Na Allegro system reklamowy jest napędzany przez AI, która na podstawie przewidywanych wyników decyduje, które reklamy są najbardziej efektywne. To AI w czasie rzeczywistym ocenia, które oferty powinny znaleźć się na górze wyników wyszukiwania. Oczywiście Allegro to tylko jeden przykład. Na poziomie czwartym firmy mogą wdrażać AI na wiele sposobów, a możliwości są niemal nieograniczone. Pierwszym przykładem są systemy rekomendacyjne. Wyobraźmy sobie, że wchodzisz na stronę główną sklepu internetowego, a każda rekomendacja jest idealnie dopasowana do Twoich potrzeb. To efekt pracy zaawansowanych algorytmów. Takie systemy są odpowiedzialne za rekomendacje typu klienci, którzy kupili ten produkt, wybrali też… Ale to nie wszystko. AI może przewidywać Twoje zainteresowania, a nawet na podstawie niewielkiej ilości danych sugerując produkty, o których nawet nie pomyślałeś. Drugim zastosowaniem jest analityka sprzedażowa. Dzięki AI firmy mogą przewidywać popyt na konkretne produkty, co pozwala lepiej zarządzać zapasami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2504.0,
+          "end_seconds": 2508.0,
+          "text": "Wyobraźmy sobie, że użytkownik wstawia zdjęcie produktu, który nie spełnia regulaminu."
+        },
+        {
+          "start_seconds": 2508.0,
+          "end_seconds": 2514.0,
+          "text": "AI automatycznie wychwytuje te niezgodności, oszczędzając pracę ludzi i przyspieszając proces."
+        },
+        {
+          "start_seconds": 2514.0,
+          "end_seconds": 2515.0,
+          "text": "Podobnie działa grupowanie."
+        },
+        {
+          "start_seconds": 2515.0,
+          "end_seconds": 2520.0,
+          "text": "Podobne produkty są automatycznie łączone, co ułatwia porównywanie i wybór klientom."
+        },
+        {
+          "start_seconds": 2520.0,
+          "end_seconds": 2522.0,
+          "text": "I wreszcie reklamy."
+        },
+        {
+          "start_seconds": 2522.0,
+          "end_seconds": 2530.0,
+          "text": "Na Allegro system reklamowy jest napędzany przez AI, która na podstawie przewidywanych wyników decyduje, które reklamy są najbardziej efektywne."
+        },
+        {
+          "start_seconds": 2530.0,
+          "end_seconds": 2537.0,
+          "text": "To AI w czasie rzeczywistym ocenia, które oferty powinny znaleźć się na górze wyników wyszukiwania."
+        },
+        {
+          "start_seconds": 2537.0,
+          "end_seconds": 2539.0,
+          "text": "Oczywiście Allegro to tylko jeden przykład."
+        },
+        {
+          "start_seconds": 2539.0,
+          "end_seconds": 2546.0,
+          "text": "Na poziomie czwartym firmy mogą wdrażać AI na wiele sposobów, a możliwości są niemal nieograniczone."
+        },
+        {
+          "start_seconds": 2546.0,
+          "end_seconds": 2549.0,
+          "text": "Pierwszym przykładem są systemy rekomendacyjne."
+        },
+        {
+          "start_seconds": 2549.0,
+          "end_seconds": 2556.0,
+          "text": "Wyobraźmy sobie, że wchodzisz na stronę główną sklepu internetowego, a każda rekomendacja jest idealnie dopasowana do Twoich potrzeb."
+        },
+        {
+          "start_seconds": 2556.0,
+          "end_seconds": 2559.0,
+          "text": "To efekt pracy zaawansowanych algorytmów."
+        },
+        {
+          "start_seconds": 2559.0,
+          "end_seconds": 2568.0,
+          "text": "Takie systemy są odpowiedzialne za rekomendacje typu klienci, którzy kupili ten produkt, wybrali też… Ale to nie wszystko."
+        },
+        {
+          "start_seconds": 2568.0,
+          "end_seconds": 2576.0,
+          "text": "AI może przewidywać Twoje zainteresowania, a nawet na podstawie niewielkiej ilości danych sugerując produkty, o których nawet nie pomyślałeś."
+        },
+        {
+          "start_seconds": 2576.0,
+          "end_seconds": 2579.0,
+          "text": "Drugim zastosowaniem jest analityka sprzedażowa."
+        },
+        {
+          "start_seconds": 2579.0,
+          "end_seconds": 2585.0,
+          "text": "Dzięki AI firmy mogą przewidywać popyt na konkretne produkty, co pozwala lepiej zarządzać zapasami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 30,
+      "start_seconds": 2585.0,
+      "end_seconds": 2674.0,
+      "start_time": "00:43:05",
+      "end_time": "00:44:34",
+      "text": "Algorytmy analizują dane historyczne, trendy sezonowe i zachowania klientów, pomagając podejmować decyzje, które wcześniej wymagałyby wielu godzin pracy analityków. Supermarkety, które mogą zoptymalizować ceny na podstawie przewidywalnego popytu w weekendy czy święta. Ale na tym się nie kończy. AI na poziomie czwartym wspiera także moderację treści. Dzięki AI firmy mogą automatycznie sprawdzać tysiące nowych ofert, zdjęć czy opisów dziennie. Systemy wychwytują niezgodności z regulaminem, co oszczędza czas i minimalizuje ryzyko. Również obsługę klienta. Wyobraźcie sobie, że AI analizuje ton wiadomości klienta, wychwytując frustracje i proponując rozwiązanie, zanim klient zdąży poprosić o pomoc. To nie tylko zwiększa zadowolenie klientów, ale także znacząco zmniejsza obciążenie działu obsługi. Oczywiście takie zaawansowane wdrożenia wymagają większych inwestycji. I to zarówno w technologię, jak i ludzi. Przyjrzyjmy się kosztom. Potrzebujecie od 10 do 15 osób, które będą tworzyć i optymalizować modele AI. Koszt od 250 do 500 tys. zł miesięcznie. Data science – kolejne 15-20 osób, które zajmują się analizą danych i ich przygotowaniem. Koszt od 300 do 600 tys. miesięcznie. Wdrożenie AI wymaga potężnej mocy obliczeniowej, co oznacza koszty rzędu 100-300 tys. miesięcznie na infrastrukturę chmurową.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2585.0,
+          "end_seconds": 2597.0,
+          "text": "Algorytmy analizują dane historyczne, trendy sezonowe i zachowania klientów, pomagając podejmować decyzje, które wcześniej wymagałyby wielu godzin pracy analityków."
+        },
+        {
+          "start_seconds": 2597.0,
+          "end_seconds": 2604.0,
+          "text": "Supermarkety, które mogą zoptymalizować ceny na podstawie przewidywalnego popytu w weekendy czy święta."
+        },
+        {
+          "start_seconds": 2604.0,
+          "end_seconds": 2605.0,
+          "text": "Ale na tym się nie kończy."
+        },
+        {
+          "start_seconds": 2605.0,
+          "end_seconds": 2610.0,
+          "text": "AI na poziomie czwartym wspiera także moderację treści."
+        },
+        {
+          "start_seconds": 2610.0,
+          "end_seconds": 2615.0,
+          "text": "Dzięki AI firmy mogą automatycznie sprawdzać tysiące nowych ofert, zdjęć czy opisów dziennie."
+        },
+        {
+          "start_seconds": 2615.0,
+          "end_seconds": 2621.0,
+          "text": "Systemy wychwytują niezgodności z regulaminem, co oszczędza czas i minimalizuje ryzyko."
+        },
+        {
+          "start_seconds": 2621.0,
+          "end_seconds": 2622.0,
+          "text": "Również obsługę klienta."
+        },
+        {
+          "start_seconds": 2622.0,
+          "end_seconds": 2631.0,
+          "text": "Wyobraźcie sobie, że AI analizuje ton wiadomości klienta, wychwytując frustracje i proponując rozwiązanie, zanim klient zdąży poprosić o pomoc."
+        },
+        {
+          "start_seconds": 2631.0,
+          "end_seconds": 2637.0,
+          "text": "To nie tylko zwiększa zadowolenie klientów, ale także znacząco zmniejsza obciążenie działu obsługi."
+        },
+        {
+          "start_seconds": 2637.0,
+          "end_seconds": 2642.0,
+          "text": "Oczywiście takie zaawansowane wdrożenia wymagają większych inwestycji."
+        },
+        {
+          "start_seconds": 2642.0,
+          "end_seconds": 2644.0,
+          "text": "I to zarówno w technologię, jak i ludzi."
+        },
+        {
+          "start_seconds": 2644.0,
+          "end_seconds": 2648.0,
+          "text": "Przyjrzyjmy się kosztom."
+        },
+        {
+          "start_seconds": 2648.0,
+          "end_seconds": 2652.0,
+          "text": "Potrzebujecie od 10 do 15 osób, które będą tworzyć i optymalizować modele AI."
+        },
+        {
+          "start_seconds": 2652.0,
+          "end_seconds": 2657.0,
+          "text": "Koszt od 250 do 500 tys. zł miesięcznie."
+        },
+        {
+          "start_seconds": 2657.0,
+          "end_seconds": 2663.0,
+          "text": "Data science – kolejne 15-20 osób, które zajmują się analizą danych i ich przygotowaniem."
+        },
+        {
+          "start_seconds": 2663.0,
+          "end_seconds": 2667.0,
+          "text": "Koszt od 300 do 600 tys. miesięcznie."
+        },
+        {
+          "start_seconds": 2667.0,
+          "end_seconds": 2674.0,
+          "text": "Wdrożenie AI wymaga potężnej mocy obliczeniowej, co oznacza koszty rzędu 100-300 tys. miesięcznie na infrastrukturę chmurową."
+        }
+      ]
+    },
+    {
+      "chunk_index": 31,
+      "start_seconds": 2674.0,
+      "end_seconds": 2763.0,
+      "start_time": "00:44:34",
+      "end_time": "00:46:03",
+      "text": "Razem z licencjami i szkoleniami całkowity koszt wdrożenia może wynosić od 900 tys. do 2 mln zł miesięcznie. Pamiętajmy, te inwestycje zwracają się wielokrotnie. Firmy, które wdrażają AI na takim poziomie, uzyskują przewagę rynkową, której trudno dorównać. Podsumowując, poziom 4 to nie tylko kolejne usprawnienia. To transformacja, która zmienia sposób działania firmy na fundamentalnym poziomie. Takie wdrożenia wymagają zasobów, wiedzy i strategii, ale jednocześnie otwierają drzwi do niespotykanych możliwości. Dla firm, które są gotowe na ten krok, AI staje się prawdziwym game changerem, umożliwiającym skalowanie działań, tworzenie personalizowanych doświadczeń dla klientów i budowanie przewagi konkurencyjnej. Przechodzimy teraz do ostatniego poziomu dojrzałości AI w firmach – AI First. Co oznacza bycie firmą AI First? Są to organizacje, które oparły cały swój model biznesowy na wykorzystaniu sztucznej inteligencji. W przypadku tych firm AI nie jest już narzędziem wspomagającym procesy, ani nawet kluczowym elementem niektórych działań. Jest to fundament, na którym opiera się cała ich działalność. Te firmy posiadają gigantyczne zbiory danych, które są przetwarzane w czasie rzeczywistym, aby spersonalizować, zoptymalizować i zautomatyzować każdy aspekt interakcji z klientem. Możemy powiedzieć, że gdyby nie AI, te firmy nie mogłyby istnieć w swojej obecnej formie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2674.0,
+          "end_seconds": 2683.0,
+          "text": "Razem z licencjami i szkoleniami całkowity koszt wdrożenia może wynosić od 900 tys. do 2 mln zł miesięcznie."
+        },
+        {
+          "start_seconds": 2683.0,
+          "end_seconds": 2686.0,
+          "text": "Pamiętajmy, te inwestycje zwracają się wielokrotnie."
+        },
+        {
+          "start_seconds": 2686.0,
+          "end_seconds": 2692.0,
+          "text": "Firmy, które wdrażają AI na takim poziomie, uzyskują przewagę rynkową, której trudno dorównać."
+        },
+        {
+          "start_seconds": 2692.0,
+          "end_seconds": 2696.0,
+          "text": "Podsumowując, poziom 4 to nie tylko kolejne usprawnienia."
+        },
+        {
+          "start_seconds": 2696.0,
+          "end_seconds": 2702.0,
+          "text": "To transformacja, która zmienia sposób działania firmy na fundamentalnym poziomie."
+        },
+        {
+          "start_seconds": 2702.0,
+          "end_seconds": 2709.0,
+          "text": "Takie wdrożenia wymagają zasobów, wiedzy i strategii, ale jednocześnie otwierają drzwi do niespotykanych możliwości."
+        },
+        {
+          "start_seconds": 2709.0,
+          "end_seconds": 2721.0,
+          "text": "Dla firm, które są gotowe na ten krok, AI staje się prawdziwym game changerem, umożliwiającym skalowanie działań, tworzenie personalizowanych doświadczeń dla klientów i budowanie przewagi konkurencyjnej."
+        },
+        {
+          "start_seconds": 2721.0,
+          "end_seconds": 2726.0,
+          "text": "Przechodzimy teraz do ostatniego poziomu dojrzałości AI w firmach – AI First."
+        },
+        {
+          "start_seconds": 2726.0,
+          "end_seconds": 2729.0,
+          "text": "Co oznacza bycie firmą AI First?"
+        },
+        {
+          "start_seconds": 2729.0,
+          "end_seconds": 2735.0,
+          "text": "Są to organizacje, które oparły cały swój model biznesowy na wykorzystaniu sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 2735.0,
+          "end_seconds": 2741.0,
+          "text": "W przypadku tych firm AI nie jest już narzędziem wspomagającym procesy, ani nawet kluczowym elementem niektórych działań."
+        },
+        {
+          "start_seconds": 2741.0,
+          "end_seconds": 2745.0,
+          "text": "Jest to fundament, na którym opiera się cała ich działalność."
+        },
+        {
+          "start_seconds": 2745.0,
+          "end_seconds": 2757.0,
+          "text": "Te firmy posiadają gigantyczne zbiory danych, które są przetwarzane w czasie rzeczywistym, aby spersonalizować, zoptymalizować i zautomatyzować każdy aspekt interakcji z klientem."
+        },
+        {
+          "start_seconds": 2757.0,
+          "end_seconds": 2763.0,
+          "text": "Możemy powiedzieć, że gdyby nie AI, te firmy nie mogłyby istnieć w swojej obecnej formie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 32,
+      "start_seconds": 2763.0,
+      "end_seconds": 2853.0,
+      "start_time": "00:46:03",
+      "end_time": "00:47:33",
+      "text": "Przykłady? Netflix, TikTok, Cleo AI. Każda z tych firm działa na innym rynku, ale wszystkie łączy to, że AI jest ich mózgiem, napędza ich produkty, usługi i sposób, w jaki wchodzą w interakcje z użytkownikami. Omówmy to na konkretnych przypadkach, zaczynając od Netflixa. Netflix to doskonały przykład firmy AI First, ponieważ każdy aspekt tej platformy, który widzimy jako użytkownicy, jest sterowany przez zaawansowane algorytmy sztucznej inteligencji. Weźmy chociażby miniaturki filmów i seriali, które widzimy na stronie głównej. Wydaje się, że są one wybrane losowo lub przez człowieka. W rzeczywistości za wyborem każdego obrazka stoi skomplikowany proces. Netflix analizuje dane o użytkownikach, o filmach i o tym, jak użytkownicy reagują na określone treści. Na tej podstawie dobiera miniaturki, które mają największą szansę przyciągnąć Waszą uwagę. Spójrzmy na konkretny przykład. Serial Stranger Things. Różni użytkownicy zobaczą różne wersje miniaturki. Na jednej znajdzie się kadr mroczny, z krwią i tajemniczym klimatem, a na innej wesoła scena z bohaterami. Bo Netflix wie, że użytkownicy mają różne preferencje. Jeśli preferujesz horrory, zobaczysz mroczny kadr. Jeśli interesują Cię relacje między postaciami, dostaniesz obrazek przedstawiający interakcję bohaterów. Wszystko to jest zoptymalizowane w czasie rzeczywistym. Kolejny przykład, film Good Will Hunting.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2763.0,
+          "end_seconds": 2767.0,
+          "text": "Przykłady? Netflix, TikTok, Cleo AI."
+        },
+        {
+          "start_seconds": 2767.0,
+          "end_seconds": 2778.0,
+          "text": "Każda z tych firm działa na innym rynku, ale wszystkie łączy to, że AI jest ich mózgiem, napędza ich produkty, usługi i sposób, w jaki wchodzą w interakcje z użytkownikami."
+        },
+        {
+          "start_seconds": 2778.0,
+          "end_seconds": 2784.0,
+          "text": "Omówmy to na konkretnych przypadkach, zaczynając od Netflixa."
+        },
+        {
+          "start_seconds": 2784.0,
+          "end_seconds": 2794.0,
+          "text": "Netflix to doskonały przykład firmy AI First, ponieważ każdy aspekt tej platformy, który widzimy jako użytkownicy, jest sterowany przez zaawansowane algorytmy sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 2794.0,
+          "end_seconds": 2799.0,
+          "text": "Weźmy chociażby miniaturki filmów i seriali, które widzimy na stronie głównej."
+        },
+        {
+          "start_seconds": 2799.0,
+          "end_seconds": 2802.0,
+          "text": "Wydaje się, że są one wybrane losowo lub przez człowieka."
+        },
+        {
+          "start_seconds": 2802.0,
+          "end_seconds": 2806.0,
+          "text": "W rzeczywistości za wyborem każdego obrazka stoi skomplikowany proces."
+        },
+        {
+          "start_seconds": 2806.0,
+          "end_seconds": 2814.0,
+          "text": "Netflix analizuje dane o użytkownikach, o filmach i o tym, jak użytkownicy reagują na określone treści."
+        },
+        {
+          "start_seconds": 2814.0,
+          "end_seconds": 2820.0,
+          "text": "Na tej podstawie dobiera miniaturki, które mają największą szansę przyciągnąć Waszą uwagę."
+        },
+        {
+          "start_seconds": 2820.0,
+          "end_seconds": 2822.0,
+          "text": "Spójrzmy na konkretny przykład."
+        },
+        {
+          "start_seconds": 2822.0,
+          "end_seconds": 2824.0,
+          "text": "Serial Stranger Things."
+        },
+        {
+          "start_seconds": 2824.0,
+          "end_seconds": 2827.0,
+          "text": "Różni użytkownicy zobaczą różne wersje miniaturki."
+        },
+        {
+          "start_seconds": 2827.0,
+          "end_seconds": 2836.0,
+          "text": "Na jednej znajdzie się kadr mroczny, z krwią i tajemniczym klimatem, a na innej wesoła scena z bohaterami."
+        },
+        {
+          "start_seconds": 2836.0,
+          "end_seconds": 2839.0,
+          "text": "Bo Netflix wie, że użytkownicy mają różne preferencje."
+        },
+        {
+          "start_seconds": 2839.0,
+          "end_seconds": 2843.0,
+          "text": "Jeśli preferujesz horrory, zobaczysz mroczny kadr."
+        },
+        {
+          "start_seconds": 2843.0,
+          "end_seconds": 2848.0,
+          "text": "Jeśli interesują Cię relacje między postaciami, dostaniesz obrazek przedstawiający interakcję bohaterów."
+        },
+        {
+          "start_seconds": 2848.0,
+          "end_seconds": 2851.0,
+          "text": "Wszystko to jest zoptymalizowane w czasie rzeczywistym."
+        },
+        {
+          "start_seconds": 2851.0,
+          "end_seconds": 2853.0,
+          "text": "Kolejny przykład, film Good Will Hunting."
+        }
+      ]
+    },
+    {
+      "chunk_index": 33,
+      "start_seconds": 2853.0,
+      "end_seconds": 2940.0,
+      "start_time": "00:47:33",
+      "end_time": "00:49:00",
+      "text": "Tutaj Netflix stosuje podejście jeszcze bardziej precyzyjne. Film może być pokazany jako romantyczny lub komediowy, w zależności od preferencji użytkownika. Jeśli ktoś ogląda głównie filmy romantyczne, zobaczy miniaturkę z Mattem Damonem i jego partnerką w scenie miłosnej. Jeśli natomiast preferuje komedię, zobaczy Robina Williamsa, który odgrywa kluczową rolę komediową w filmie. Te decyzje nie są przypadkowe. Netflix analizuje setki atrybutów filmów i preferencji użytkownika, aby wybrać najlepszy obrazek. Ale miniaturki to tylko jedna część personalizacji. Netflix poszedł jeszcze dalej, automatyzując proces wyboru najlepszych kadrów. Za pomocą AI platforma analizuje każdy film i serial, wybiera najciekawsze sceny, a następnie przypisuje im atrybuty, takie jak emocje bohaterów, atmosfera czy tematyka. Na przykład scena z Willem Smithem może zostać opisana jako emocjonalna, dynamiczna lub mroczna. Algorytmy automatycznie przetwarzają cały content, przypisując te atrybuty, które później są używane do personalizacji. To wszystko dzieje się na ogromną skalę. Każda scena każdego filmu i serialu musi być przetworzona i opisana. AI robi to w sposób ciągły, co pozwala Netflixowi dynamicznie dostosowywać swoją ofertę do zmieniających się preferencji użytkowników. Jak duża jest ta skala?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2853.0,
+          "end_seconds": 2857.0,
+          "text": "Tutaj Netflix stosuje podejście jeszcze bardziej precyzyjne."
+        },
+        {
+          "start_seconds": 2857.0,
+          "end_seconds": 2864.0,
+          "text": "Film może być pokazany jako romantyczny lub komediowy, w zależności od preferencji użytkownika."
+        },
+        {
+          "start_seconds": 2864.0,
+          "end_seconds": 2872.0,
+          "text": "Jeśli ktoś ogląda głównie filmy romantyczne, zobaczy miniaturkę z Mattem Damonem i jego partnerką w scenie miłosnej."
+        },
+        {
+          "start_seconds": 2872.0,
+          "end_seconds": 2878.0,
+          "text": "Jeśli natomiast preferuje komedię, zobaczy Robina Williamsa, który odgrywa kluczową rolę komediową w filmie."
+        },
+        {
+          "start_seconds": 2878.0,
+          "end_seconds": 2880.0,
+          "text": "Te decyzje nie są przypadkowe."
+        },
+        {
+          "start_seconds": 2880.0,
+          "end_seconds": 2887.0,
+          "text": "Netflix analizuje setki atrybutów filmów i preferencji użytkownika, aby wybrać najlepszy obrazek."
+        },
+        {
+          "start_seconds": 2887.0,
+          "end_seconds": 2891.0,
+          "text": "Ale miniaturki to tylko jedna część personalizacji."
+        },
+        {
+          "start_seconds": 2891.0,
+          "end_seconds": 2895.0,
+          "text": "Netflix poszedł jeszcze dalej, automatyzując proces wyboru najlepszych kadrów."
+        },
+        {
+          "start_seconds": 2895.0,
+          "end_seconds": 2906.0,
+          "text": "Za pomocą AI platforma analizuje każdy film i serial, wybiera najciekawsze sceny, a następnie przypisuje im atrybuty, takie jak emocje bohaterów, atmosfera czy tematyka."
+        },
+        {
+          "start_seconds": 2906.0,
+          "end_seconds": 2913.0,
+          "text": "Na przykład scena z Willem Smithem może zostać opisana jako emocjonalna, dynamiczna lub mroczna."
+        },
+        {
+          "start_seconds": 2913.0,
+          "end_seconds": 2921.0,
+          "text": "Algorytmy automatycznie przetwarzają cały content, przypisując te atrybuty, które później są używane do personalizacji."
+        },
+        {
+          "start_seconds": 2921.0,
+          "end_seconds": 2924.0,
+          "text": "To wszystko dzieje się na ogromną skalę."
+        },
+        {
+          "start_seconds": 2924.0,
+          "end_seconds": 2929.0,
+          "text": "Każda scena każdego filmu i serialu musi być przetworzona i opisana."
+        },
+        {
+          "start_seconds": 2929.0,
+          "end_seconds": 2938.0,
+          "text": "AI robi to w sposób ciągły, co pozwala Netflixowi dynamicznie dostosowywać swoją ofertę do zmieniających się preferencji użytkowników."
+        },
+        {
+          "start_seconds": 2938.0,
+          "end_seconds": 2940.0,
+          "text": "Jak duża jest ta skala?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 34,
+      "start_seconds": 2940.0,
+      "end_seconds": 3030.0,
+      "start_time": "00:49:00",
+      "end_time": "00:50:30",
+      "text": "Netflix obsługuje ponad 280 milionów użytkowników na całym świecie. Każdego dnia przetwarza miliardy interakcji, od kliknięć w miniaturki, przez wybory filmów, aż po informacje o tym, kiedy użytkownik przestał oglądać dany odcinek. Te dane są stale analizowane i wykorzystywane do udoskonalenia rekomendacji, personalizowania treści i optymalizacji doświadczenia użytkownika. I to wszystko dzieje się w czasie rzeczywistym. Algorytmy uczą się na bieżąco, co oznacza, że każdy wybór użytkownika, każdy klik, każda sekunda spędzona na oglądaniu wpływa na to, co zobaczysz następnym razem. Bez AI taki poziom personalizacji i efektywności byłby niemożliwy do osiągnięcia. Przenieśmy się teraz do innego przykładu. Cleo AI, czyli inteligentnego asystenta finansowego, który również należy do firm AI First. Cleo AI to aplikacja, która pomaga użytkownikom zarządzać ich finansami w nowoczesny sposób. Jest to usługa oparta o AI, która działa jak konwersacyjny doradca finansowy. Użytkownicy mogą w naturalnym języku pytać Cleo o swój stan konta, analizę wydatków czy prognozy finansowe. Np. ile wydałem w tym miesiącu na jedzenie? Czy mogę zaoszczędzić na wakacje, jeśli będę odkładać 200 zł miesięcznie? Ale Cleo nie ogranicza się tylko do odpowiadania na pytania. Na podstawie analizy wzorców wydatków użytkownika potrafi stworzyć prognozy i sugestie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2940.0,
+          "end_seconds": 2945.0,
+          "text": "Netflix obsługuje ponad 280 milionów użytkowników na całym świecie."
+        },
+        {
+          "start_seconds": 2945.0,
+          "end_seconds": 2955.0,
+          "text": "Każdego dnia przetwarza miliardy interakcji, od kliknięć w miniaturki, przez wybory filmów, aż po informacje o tym, kiedy użytkownik przestał oglądać dany odcinek."
+        },
+        {
+          "start_seconds": 2955.0,
+          "end_seconds": 2965.0,
+          "text": "Te dane są stale analizowane i wykorzystywane do udoskonalenia rekomendacji, personalizowania treści i optymalizacji doświadczenia użytkownika."
+        },
+        {
+          "start_seconds": 2965.0,
+          "end_seconds": 2969.0,
+          "text": "I to wszystko dzieje się w czasie rzeczywistym."
+        },
+        {
+          "start_seconds": 2969.0,
+          "end_seconds": 2980.0,
+          "text": "Algorytmy uczą się na bieżąco, co oznacza, że każdy wybór użytkownika, każdy klik, każda sekunda spędzona na oglądaniu wpływa na to, co zobaczysz następnym razem."
+        },
+        {
+          "start_seconds": 2980.0,
+          "end_seconds": 2985.0,
+          "text": "Bez AI taki poziom personalizacji i efektywności byłby niemożliwy do osiągnięcia."
+        },
+        {
+          "start_seconds": 2985.0,
+          "end_seconds": 2988.0,
+          "text": "Przenieśmy się teraz do innego przykładu."
+        },
+        {
+          "start_seconds": 2988.0,
+          "end_seconds": 2994.0,
+          "text": "Cleo AI, czyli inteligentnego asystenta finansowego, który również należy do firm AI First."
+        },
+        {
+          "start_seconds": 2994.0,
+          "end_seconds": 3000.0,
+          "text": "Cleo AI to aplikacja, która pomaga użytkownikom zarządzać ich finansami w nowoczesny sposób."
+        },
+        {
+          "start_seconds": 3000.0,
+          "end_seconds": 3004.0,
+          "text": "Jest to usługa oparta o AI, która działa jak konwersacyjny doradca finansowy."
+        },
+        {
+          "start_seconds": 3004.0,
+          "end_seconds": 3012.0,
+          "text": "Użytkownicy mogą w naturalnym języku pytać Cleo o swój stan konta, analizę wydatków czy prognozy finansowe."
+        },
+        {
+          "start_seconds": 3012.0,
+          "end_seconds": 3015.0,
+          "text": "Np. ile wydałem w tym miesiącu na jedzenie?"
+        },
+        {
+          "start_seconds": 3015.0,
+          "end_seconds": 3021.0,
+          "text": "Czy mogę zaoszczędzić na wakacje, jeśli będę odkładać 200 zł miesięcznie?"
+        },
+        {
+          "start_seconds": 3021.0,
+          "end_seconds": 3024.0,
+          "text": "Ale Cleo nie ogranicza się tylko do odpowiadania na pytania."
+        },
+        {
+          "start_seconds": 3024.0,
+          "end_seconds": 3030.0,
+          "text": "Na podstawie analizy wzorców wydatków użytkownika potrafi stworzyć prognozy i sugestie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 35,
+      "start_seconds": 3030.0,
+      "end_seconds": 3199.0,
+      "start_time": "00:50:30",
+      "end_time": "00:53:19",
+      "text": "Na przykład, jeśli Cleo zauważy, że wydajesz zbyt dużo na jedzenie na mieście, zasugeruje, żebyś spróbował gotować w domu. Jeśli zbyt dużo pieniędzy idzie na niepotrzebne zakupy, Cleo może pomóc stworzyć plan oszczędnościowy. Cleo wyróżnia się także swoim nietypowym podejściem do interakcji z użytkownikiem. Jedną z najbardziej unikalnych funkcji jest tzw. roast mode, w którym Cleo żartobliwie komentuje Twoje wydatki. Na przykład, czy naprawdę potrzebujesz kupować codziennie kawę na mieście? Twoja karta kredytowa płacze. Może warto spróbować czegoś innego? To podejście jest szczególnie atrakcyjne dla młodszych użytkowników, którzy doceniają luz i humor w komunikacji. Dzięki temu Cleo stało się bardzo popularne wśród generacji Z, która szuka prostych, ale interaktywnych narzędzi do zarządzania finansami. W przypadku Cleo AI kluczowym elementem sukcesu była nie tylko sama technologia, ale również ogromne inwestycje, które firma poczyniła, aby osiągnąć obecny poziom zaawansowania. Cleo musiał zbudować swój model AI od podstaw, wykorzystując m.in. zaawansowane technologie oparte na przetwarzaniu języka naturalnego oraz modele uczenia maszynowego, takie jak te rozwijane w oparciu o GPT. Ale to nie wszystko. Budowa aplikacji Cleo wymagała powołania całego zespołu data science, który stał się centralnym punktem firmy. To właśnie ci specjaliści zajmują się analizą danych użytkowników, rozwijaniem modeli predykcyjnych i optymalizacją systemu pod kątem doświadczeń użytkowników. W praktyce w takich firmach jak Cleo zespół data science pełni rolę silnika, który napędza całą organizację. Żeby obsłużyć miliony zapytań użytkowników w czasie rzeczywistym, Cleo musiało zainwestować również w odpowiednią infrastrukturę obliczeniową. To obejmuje serwery chmurowe, które umożliwiają przetwarzanie dużej ilości danych na bieżąco, narzędzia analityczne i programistyczne, które wspierają rozwój i wdrażanie modeli AI, mechanizmy zabezpieczające dane, co jest szczególnie istotne w kontekście finansów osobistych użytkowników. Dzięki tym inwestycjom Cleo jest w stanie nie tylko odpowiadać na pytania w czasie rzeczywistym, ale również dostarczać użytkownikom analizę ich wydatków i prognozy finansowe. Cleo wiedziało, że aby konkurować z tradycyjnymi bankami i fintechami, potrzebuje stworzyć coś więcej niż tylko narzędzie do zarządzania finansami. Dlatego ogromna część inwestycji została skierowana na stworzenie unikalnego interfejsu użytkownika, który jest w pełni napędzany przez AI. Kluczowym aspektem było tutaj wdrożenie personalizacji na poziomie, który sprawia, że każdy użytkownik ma wrażenie, że aplikacja jest dostosowana wyłącznie do jego potrzeb. Np. funkcja roast mode, o której wspominałem wcześniej, została stworzona po to, aby wyróżnić Cleo na tle konkurencji. Takie elementy nie powstałyby bez odpowiednich nakładów na badania, testów z użytkownikami i rozwój modeli językowych. Przeszliśmy właśnie przez wszystkie poziomy dojrzałości w wykorzystaniu sztucznej inteligencji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3030.0,
+          "end_seconds": 3036.0,
+          "text": "Na przykład, jeśli Cleo zauważy, że wydajesz zbyt dużo na jedzenie na mieście, zasugeruje, żebyś spróbował gotować w domu."
+        },
+        {
+          "start_seconds": 3036.0,
+          "end_seconds": 3043.0,
+          "text": "Jeśli zbyt dużo pieniędzy idzie na niepotrzebne zakupy, Cleo może pomóc stworzyć plan oszczędnościowy."
+        },
+        {
+          "start_seconds": 3043.0,
+          "end_seconds": 3047.0,
+          "text": "Cleo wyróżnia się także swoim nietypowym podejściem do interakcji z użytkownikiem."
+        },
+        {
+          "start_seconds": 3047.0,
+          "end_seconds": 3054.0,
+          "text": "Jedną z najbardziej unikalnych funkcji jest tzw. roast mode, w którym Cleo żartobliwie komentuje Twoje wydatki."
+        },
+        {
+          "start_seconds": 3054.0,
+          "end_seconds": 3058.0,
+          "text": "Na przykład, czy naprawdę potrzebujesz kupować codziennie kawę na mieście?"
+        },
+        {
+          "start_seconds": 3058.0,
+          "end_seconds": 3061.0,
+          "text": "Twoja karta kredytowa płacze."
+        },
+        {
+          "start_seconds": 3061.0,
+          "end_seconds": 3063.0,
+          "text": "Może warto spróbować czegoś innego?"
+        },
+        {
+          "start_seconds": 3063.0,
+          "end_seconds": 3068.0,
+          "text": "To podejście jest szczególnie atrakcyjne dla młodszych użytkowników, którzy doceniają luz i humor w komunikacji."
+        },
+        {
+          "start_seconds": 3068.0,
+          "end_seconds": 3077.0,
+          "text": "Dzięki temu Cleo stało się bardzo popularne wśród generacji Z, która szuka prostych, ale interaktywnych narzędzi do zarządzania finansami."
+        },
+        {
+          "start_seconds": 3077.0,
+          "end_seconds": 3086.0,
+          "text": "W przypadku Cleo AI kluczowym elementem sukcesu była nie tylko sama technologia, ale również ogromne inwestycje, które firma poczyniła, aby osiągnąć obecny poziom zaawansowania."
+        },
+        {
+          "start_seconds": 3086.0,
+          "end_seconds": 3099.0,
+          "text": "Cleo musiał zbudować swój model AI od podstaw, wykorzystując m.in. zaawansowane technologie oparte na przetwarzaniu języka naturalnego oraz modele uczenia maszynowego, takie jak te rozwijane w oparciu o GPT."
+        },
+        {
+          "start_seconds": 3099.0,
+          "end_seconds": 3100.0,
+          "text": "Ale to nie wszystko."
+        },
+        {
+          "start_seconds": 3100.0,
+          "end_seconds": 3106.0,
+          "text": "Budowa aplikacji Cleo wymagała powołania całego zespołu data science, który stał się centralnym punktem firmy."
+        },
+        {
+          "start_seconds": 3106.0,
+          "end_seconds": 3115.0,
+          "text": "To właśnie ci specjaliści zajmują się analizą danych użytkowników, rozwijaniem modeli predykcyjnych i optymalizacją systemu pod kątem doświadczeń użytkowników."
+        },
+        {
+          "start_seconds": 3115.0,
+          "end_seconds": 3122.0,
+          "text": "W praktyce w takich firmach jak Cleo zespół data science pełni rolę silnika, który napędza całą organizację."
+        },
+        {
+          "start_seconds": 3122.0,
+          "end_seconds": 3130.0,
+          "text": "Żeby obsłużyć miliony zapytań użytkowników w czasie rzeczywistym, Cleo musiało zainwestować również w odpowiednią infrastrukturę obliczeniową."
+        },
+        {
+          "start_seconds": 3130.0,
+          "end_seconds": 3146.0,
+          "text": "To obejmuje serwery chmurowe, które umożliwiają przetwarzanie dużej ilości danych na bieżąco, narzędzia analityczne i programistyczne, które wspierają rozwój i wdrażanie modeli AI, mechanizmy zabezpieczające dane, co jest szczególnie istotne w kontekście finansów osobistych użytkowników."
+        },
+        {
+          "start_seconds": 3146.0,
+          "end_seconds": 3157.0,
+          "text": "Dzięki tym inwestycjom Cleo jest w stanie nie tylko odpowiadać na pytania w czasie rzeczywistym, ale również dostarczać użytkownikom analizę ich wydatków i prognozy finansowe."
+        },
+        {
+          "start_seconds": 3157.0,
+          "end_seconds": 3164.0,
+          "text": "Cleo wiedziało, że aby konkurować z tradycyjnymi bankami i fintechami, potrzebuje stworzyć coś więcej niż tylko narzędzie do zarządzania finansami."
+        },
+        {
+          "start_seconds": 3164.0,
+          "end_seconds": 3171.0,
+          "text": "Dlatego ogromna część inwestycji została skierowana na stworzenie unikalnego interfejsu użytkownika, który jest w pełni napędzany przez AI."
+        },
+        {
+          "start_seconds": 3171.0,
+          "end_seconds": 3181.0,
+          "text": "Kluczowym aspektem było tutaj wdrożenie personalizacji na poziomie, który sprawia, że każdy użytkownik ma wrażenie, że aplikacja jest dostosowana wyłącznie do jego potrzeb."
+        },
+        {
+          "start_seconds": 3181.0,
+          "end_seconds": 3187.0,
+          "text": "Np. funkcja roast mode, o której wspominałem wcześniej, została stworzona po to, aby wyróżnić Cleo na tle konkurencji."
+        },
+        {
+          "start_seconds": 3187.0,
+          "end_seconds": 3194.0,
+          "text": "Takie elementy nie powstałyby bez odpowiednich nakładów na badania, testów z użytkownikami i rozwój modeli językowych."
+        },
+        {
+          "start_seconds": 3194.0,
+          "end_seconds": 3199.0,
+          "text": "Przeszliśmy właśnie przez wszystkie poziomy dojrzałości w wykorzystaniu sztucznej inteligencji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 36,
+      "start_seconds": 3199.0,
+      "end_seconds": 3288.0,
+      "start_time": "00:53:19",
+      "end_time": "00:54:48",
+      "text": "Od prostych eksperymentów, przez systematyczne automatyzacje, aż po firmy, które oparły cały swój model biznesowy na AI. I teraz pytanie do Was. Na jakim etapie znajduje się Wasza organizacja? Czy bliżej Wam do sklepu meblowego z Poznania, który w weekend wdrożył prostą automatyzację dzięki Gemini? Czy może widzicie w swoim podejściu elementy bardziej zaawansowane, np. integrację AI w kluczowych procesach, jak w przypadku Allegro? A może aspirujecie do poziomu Cleo, AI First, gdzie każda decyzja opiera się na analizie danych i personalizacji? W następnej lekcji omówimy sobie, jak praktycznie określić, na którym jesteście poziomie wdrożenia AI i jakie powinny być Wasze następne kroki. Przejdźmy teraz do bardzo konkretnej części. Jak zaplanować konkretny krok w rozwoju AI w Waszej organizacji? Przygotowałem checklistę, która pomoże Wam określić, gdzie jesteście i co powinno być Waszym następnym krokiem. Spójrzmy najpierw na typowe cechy firm, dla których poziom pierwszy będzie idealnym startem. Mniej niż 50 zapytań dziennie. To może być mały sklep internetowy, gdzie większość komunikacji z klientami to proste pytania o dostępność produktów czy czas dostawy. Odpowiedzi nie muszą być natychmiastowe. Klient może poczekać kilka minut, co daje Wam przestrzeń na weryfikację odpowiedzi AI. Mały zespół, brak programisty na pokładzie. Dokładnie jak ten sklep meblowy z Poznania, o którym mówiliśmy wcześniej. Co szczególnie ważne na tym poziomie, treść zapytań często się zmienia i wymaga ludzkiej weryfikacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3199.0,
+          "end_seconds": 3206.0,
+          "text": "Od prostych eksperymentów, przez systematyczne automatyzacje, aż po firmy, które oparły cały swój model biznesowy na AI."
+        },
+        {
+          "start_seconds": 3206.0,
+          "end_seconds": 3207.0,
+          "text": "I teraz pytanie do Was."
+        },
+        {
+          "start_seconds": 3207.0,
+          "end_seconds": 3210.0,
+          "text": "Na jakim etapie znajduje się Wasza organizacja?"
+        },
+        {
+          "start_seconds": 3210.0,
+          "end_seconds": 3217.0,
+          "text": "Czy bliżej Wam do sklepu meblowego z Poznania, który w weekend wdrożył prostą automatyzację dzięki Gemini?"
+        },
+        {
+          "start_seconds": 3217.0,
+          "end_seconds": 3225.0,
+          "text": "Czy może widzicie w swoim podejściu elementy bardziej zaawansowane, np. integrację AI w kluczowych procesach, jak w przypadku Allegro?"
+        },
+        {
+          "start_seconds": 3225.0,
+          "end_seconds": 3232.0,
+          "text": "A może aspirujecie do poziomu Cleo, AI First, gdzie każda decyzja opiera się na analizie danych i personalizacji?"
+        },
+        {
+          "start_seconds": 3232.0,
+          "end_seconds": 3240.0,
+          "text": "W następnej lekcji omówimy sobie, jak praktycznie określić, na którym jesteście poziomie wdrożenia AI i jakie powinny być Wasze następne kroki."
+        },
+        {
+          "start_seconds": 3240.0,
+          "end_seconds": 3242.0,
+          "text": "Przejdźmy teraz do bardzo konkretnej części."
+        },
+        {
+          "start_seconds": 3242.0,
+          "end_seconds": 3246.0,
+          "text": "Jak zaplanować konkretny krok w rozwoju AI w Waszej organizacji?"
+        },
+        {
+          "start_seconds": 3246.0,
+          "end_seconds": 3253.0,
+          "text": "Przygotowałem checklistę, która pomoże Wam określić, gdzie jesteście i co powinno być Waszym następnym krokiem."
+        },
+        {
+          "start_seconds": 3253.0,
+          "end_seconds": 3258.0,
+          "text": "Spójrzmy najpierw na typowe cechy firm, dla których poziom pierwszy będzie idealnym startem."
+        },
+        {
+          "start_seconds": 3258.0,
+          "end_seconds": 3260.0,
+          "text": "Mniej niż 50 zapytań dziennie."
+        },
+        {
+          "start_seconds": 3260.0,
+          "end_seconds": 3269.0,
+          "text": "To może być mały sklep internetowy, gdzie większość komunikacji z klientami to proste pytania o dostępność produktów czy czas dostawy."
+        },
+        {
+          "start_seconds": 3269.0,
+          "end_seconds": 3271.0,
+          "text": "Odpowiedzi nie muszą być natychmiastowe."
+        },
+        {
+          "start_seconds": 3271.0,
+          "end_seconds": 3275.0,
+          "text": "Klient może poczekać kilka minut, co daje Wam przestrzeń na weryfikację odpowiedzi AI."
+        },
+        {
+          "start_seconds": 3275.0,
+          "end_seconds": 3278.0,
+          "text": "Mały zespół, brak programisty na pokładzie."
+        },
+        {
+          "start_seconds": 3278.0,
+          "end_seconds": 3282.0,
+          "text": "Dokładnie jak ten sklep meblowy z Poznania, o którym mówiliśmy wcześniej."
+        },
+        {
+          "start_seconds": 3282.0,
+          "end_seconds": 3288.0,
+          "text": "Co szczególnie ważne na tym poziomie, treść zapytań często się zmienia i wymaga ludzkiej weryfikacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 37,
+      "start_seconds": 3288.0,
+      "end_seconds": 3376.0,
+      "start_time": "00:54:48",
+      "end_time": "00:56:16",
+      "text": "To może być branża modowa, gdzie klienci pytają o detale produktów albo firma szkoleniowa, gdzie każde zapytanie jest nieco inne. Budżet poniżej 1000 zł miesięcznie pozwala na eksperymentowanie z narzędziami takimi jak Gemini czy Claude bez dużego ryzyka finansowego. Jeśli większość z powyższych punktów dotyczy Twojej firmy, poziom 1 będzie dla Ciebie odpowiedni. Z drugiej strony, kiedy warto pomyśleć o poziomie 2? Wyobraźcie sobie firmę logistyczną, obsługującą ponad 50 zapytań dziennie o status przesyłek. Tu odpowiedzi muszą być natychmiastowe. Klient czeka na informacje o swojej paczce. Macie dostęp do programistów, którzy mogą zintegrować AI z Waszym systemem CRM czy platformą e-commerce. Pytania i odpowiedzi mają stały format – gdzie jest moja paczka, kiedy będzie dostawa, czy mogę zmienić adres. Na tym poziomie kluczowa staje się skalowalność rozwiązania i możliwość monitorowania wyników. Jeśli prowadzicie sklep internetowy z tysiącami produktów, potrzebujecie systemu, który automatycznie kategoryzuje nowe produkty i aktualizuje opisy. Ale jeśli macie call center, gdzie te same pytania pojawiają się setki razy dziennie, automatyzacja staje się nie tylko opcją, ale też koniecznością. Jeśli większość z powyższych punktów dotyczy Twojej firmy, powinieneś rozważyć poziom drugi. Ale uwaga! Są też wyraźne czerwone flagi, które mówią stop. Pierwsza czerwona flaga to brak konkretnego problemu do rozwiązania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3288.0,
+          "end_seconds": 3295.0,
+          "text": "To może być branża modowa, gdzie klienci pytają o detale produktów albo firma szkoleniowa, gdzie każde zapytanie jest nieco inne."
+        },
+        {
+          "start_seconds": 3295.0,
+          "end_seconds": 3303.0,
+          "text": "Budżet poniżej 1000 zł miesięcznie pozwala na eksperymentowanie z narzędziami takimi jak Gemini czy Claude bez dużego ryzyka finansowego."
+        },
+        {
+          "start_seconds": 3303.0,
+          "end_seconds": 3310.0,
+          "text": "Jeśli większość z powyższych punktów dotyczy Twojej firmy, poziom 1 będzie dla Ciebie odpowiedni."
+        },
+        {
+          "start_seconds": 3310.0,
+          "end_seconds": 3314.0,
+          "text": "Z drugiej strony, kiedy warto pomyśleć o poziomie 2?"
+        },
+        {
+          "start_seconds": 3314.0,
+          "end_seconds": 3319.0,
+          "text": "Wyobraźcie sobie firmę logistyczną, obsługującą ponad 50 zapytań dziennie o status przesyłek."
+        },
+        {
+          "start_seconds": 3319.0,
+          "end_seconds": 3322.0,
+          "text": "Tu odpowiedzi muszą być natychmiastowe."
+        },
+        {
+          "start_seconds": 3322.0,
+          "end_seconds": 3324.0,
+          "text": "Klient czeka na informacje o swojej paczce."
+        },
+        {
+          "start_seconds": 3324.0,
+          "end_seconds": 3330.0,
+          "text": "Macie dostęp do programistów, którzy mogą zintegrować AI z Waszym systemem CRM czy platformą e-commerce."
+        },
+        {
+          "start_seconds": 3330.0,
+          "end_seconds": 3337.0,
+          "text": "Pytania i odpowiedzi mają stały format – gdzie jest moja paczka, kiedy będzie dostawa, czy mogę zmienić adres."
+        },
+        {
+          "start_seconds": 3337.0,
+          "end_seconds": 3342.0,
+          "text": "Na tym poziomie kluczowa staje się skalowalność rozwiązania i możliwość monitorowania wyników."
+        },
+        {
+          "start_seconds": 3342.0,
+          "end_seconds": 3352.0,
+          "text": "Jeśli prowadzicie sklep internetowy z tysiącami produktów, potrzebujecie systemu, który automatycznie kategoryzuje nowe produkty i aktualizuje opisy."
+        },
+        {
+          "start_seconds": 3352.0,
+          "end_seconds": 3360.0,
+          "text": "Ale jeśli macie call center, gdzie te same pytania pojawiają się setki razy dziennie, automatyzacja staje się nie tylko opcją, ale też koniecznością."
+        },
+        {
+          "start_seconds": 3360.0,
+          "end_seconds": 3368.0,
+          "text": "Jeśli większość z powyższych punktów dotyczy Twojej firmy, powinieneś rozważyć poziom drugi."
+        },
+        {
+          "start_seconds": 3368.0,
+          "end_seconds": 3372.0,
+          "text": "Ale uwaga! Są też wyraźne czerwone flagi, które mówią stop."
+        },
+        {
+          "start_seconds": 3372.0,
+          "end_seconds": 3376.0,
+          "text": "Pierwsza czerwona flaga to brak konkretnego problemu do rozwiązania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 38,
+      "start_seconds": 3376.0,
+      "end_seconds": 3464.0,
+      "start_time": "00:56:16",
+      "end_time": "00:57:44",
+      "text": "Nie wystarczy powiedzieć, chcemy wdrożyć chatbota. Kluczowe pytanie brzmi, co konkretnie ten chatbot ma rozwiązać? Ile czasu obecnie zajmuje ten proces? Ilu pracowników jest w niego zaangażowanych? Jeśli nie potraficie odpowiedzieć na te pytania, zatrzymajcie się. Druga kwestia, brak zdefiniowanych procesów w firmie. Zanim pomyślicie o AI, musicie dokładnie wiedzieć, jak działają Wasze procesy biznesowe. Jaką ścieżkę przechodzi zapytanie od klienta? Kto podejmuje jakie decyzje? Gdzie są wąskie gardła? AI nie naprawi chaotycznej organizacji. Wręcz przeciwnie, może tylko pogłębić problemy. W przypadku małej firmy albo jednoosobowej działalności nie będzie z tym problemu. Jednak schody zaczynają się przy większych organizacjach. Trzecia sprawa, odpowiedzialność za projekt. AI to nie jest narzędzie, które można po prostu włączyć i zapomnieć. Potrzebujecie konkretnej osoby, która będzie odpowiedzialna za monitorowanie jakości odpowiedzi, aktualizację wiedzy systemu, zbieranie feedbacku od użytkowników. Bez tego nawet najlepsze rozwiązanie zacznie z czasem działać coraz gorzej. Dzięki naszemu kursowi to właśnie ty możesz być taką osobą w swojej firmie. I wreszcie kwestia danych. Jeśli pracujecie z danymi medycznymi, informacjami o transakcjach finansowych czy danymi osobowymi, standardowe, publiczne, dostępne wersje AI nie wystarczą. Potrzebujecie specjalistycznych rozwiązań z odpowiednimi certyfikatami bezpieczeństwa i zgodnością z regulacjami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3376.0,
+          "end_seconds": 3379.0,
+          "text": "Nie wystarczy powiedzieć, chcemy wdrożyć chatbota."
+        },
+        {
+          "start_seconds": 3379.0,
+          "end_seconds": 3383.0,
+          "text": "Kluczowe pytanie brzmi, co konkretnie ten chatbot ma rozwiązać?"
+        },
+        {
+          "start_seconds": 3383.0,
+          "end_seconds": 3385.0,
+          "text": "Ile czasu obecnie zajmuje ten proces?"
+        },
+        {
+          "start_seconds": 3385.0,
+          "end_seconds": 3388.0,
+          "text": "Ilu pracowników jest w niego zaangażowanych?"
+        },
+        {
+          "start_seconds": 3388.0,
+          "end_seconds": 3392.0,
+          "text": "Jeśli nie potraficie odpowiedzieć na te pytania, zatrzymajcie się."
+        },
+        {
+          "start_seconds": 3392.0,
+          "end_seconds": 3395.0,
+          "text": "Druga kwestia, brak zdefiniowanych procesów w firmie."
+        },
+        {
+          "start_seconds": 3395.0,
+          "end_seconds": 3401.0,
+          "text": "Zanim pomyślicie o AI, musicie dokładnie wiedzieć, jak działają Wasze procesy biznesowe."
+        },
+        {
+          "start_seconds": 3401.0,
+          "end_seconds": 3404.0,
+          "text": "Jaką ścieżkę przechodzi zapytanie od klienta?"
+        },
+        {
+          "start_seconds": 3404.0,
+          "end_seconds": 3407.0,
+          "text": "Kto podejmuje jakie decyzje?"
+        },
+        {
+          "start_seconds": 3407.0,
+          "end_seconds": 3408.0,
+          "text": "Gdzie są wąskie gardła?"
+        },
+        {
+          "start_seconds": 3408.0,
+          "end_seconds": 3411.0,
+          "text": "AI nie naprawi chaotycznej organizacji."
+        },
+        {
+          "start_seconds": 3411.0,
+          "end_seconds": 3414.0,
+          "text": "Wręcz przeciwnie, może tylko pogłębić problemy."
+        },
+        {
+          "start_seconds": 3414.0,
+          "end_seconds": 3418.0,
+          "text": "W przypadku małej firmy albo jednoosobowej działalności nie będzie z tym problemu."
+        },
+        {
+          "start_seconds": 3418.0,
+          "end_seconds": 3422.0,
+          "text": "Jednak schody zaczynają się przy większych organizacjach."
+        },
+        {
+          "start_seconds": 3422.0,
+          "end_seconds": 3424.0,
+          "text": "Trzecia sprawa, odpowiedzialność za projekt."
+        },
+        {
+          "start_seconds": 3424.0,
+          "end_seconds": 3428.0,
+          "text": "AI to nie jest narzędzie, które można po prostu włączyć i zapomnieć."
+        },
+        {
+          "start_seconds": 3428.0,
+          "end_seconds": 3437.0,
+          "text": "Potrzebujecie konkretnej osoby, która będzie odpowiedzialna za monitorowanie jakości odpowiedzi, aktualizację wiedzy systemu, zbieranie feedbacku od użytkowników."
+        },
+        {
+          "start_seconds": 3437.0,
+          "end_seconds": 3441.0,
+          "text": "Bez tego nawet najlepsze rozwiązanie zacznie z czasem działać coraz gorzej."
+        },
+        {
+          "start_seconds": 3441.0,
+          "end_seconds": 3446.0,
+          "text": "Dzięki naszemu kursowi to właśnie ty możesz być taką osobą w swojej firmie."
+        },
+        {
+          "start_seconds": 3446.0,
+          "end_seconds": 3448.0,
+          "text": "I wreszcie kwestia danych."
+        },
+        {
+          "start_seconds": 3448.0,
+          "end_seconds": 3458.0,
+          "text": "Jeśli pracujecie z danymi medycznymi, informacjami o transakcjach finansowych czy danymi osobowymi, standardowe, publiczne, dostępne wersje AI nie wystarczą."
+        },
+        {
+          "start_seconds": 3458.0,
+          "end_seconds": 3464.0,
+          "text": "Potrzebujecie specjalistycznych rozwiązań z odpowiednimi certyfikatami bezpieczeństwa i zgodnością z regulacjami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 39,
+      "start_seconds": 3464.0,
+      "end_seconds": 3549.0,
+      "start_time": "00:57:44",
+      "end_time": "00:59:09",
+      "text": "To nie jest obszar na eksperymenty czy oszczędności. A kiedy właściwie wiemy, że czas przejść z poziomu pierwszego na poziom drugi? Pozwólcie, że podam Wam kilka bardzo konkretnych sygnałów. Pierwszy - zaczynacie tracić za dużo czasu na ręczną pracę. Przykład z życia. Jeśli Wasz zespół spędza kilka godzin dziennie na kopiowaniu tych samych odpowiedzi do klientów albo ręcznie kategoryzuje setki produktów, to wyraźny sygnał, że pora na automatyzację. Drugi - klienci zaczynają narzekać na czas odpowiedzi. Jeśli słyszycie coraz częściej – czekałem za długo na odpowiedź albo konkurencja odpowiada szybciej, to moment, żeby pomyśleć o bardziej zaawansowanych rozwiązaniach. Trzeci sygnał – zauważacie, że te same procesy powtarzają się każdego dnia. To może być analiza dokumentów, odpowiadanie na maile, kategoryzacja zgłoszeń. Jeśli widzicie wzorce, które się regularnie powtarzają, to świetny kandydat do automatyzacji. I wreszcie Wasza skala działania rośnie. Jeśli z 50 zapytań dziennie robią się setki, jeśli z dziesiątek produktów robią się tysiące, ręczne zarządzanie przestaje być opcją. Ale jest coś, o czym koniecznie muszę wspomnieć. Nie musicie przechodzić na poziom drugi ze wszystkim naraz. Możecie zacząć od jednego działu czy procesu, podczas gdy reszta organizacji działa nadal na poziomie pierwszym. To nie jest wyścig. To raczej stopniowa ewolucja tam, gdzie przyniesie najwięcej korzyści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3464.0,
+          "end_seconds": 3467.0,
+          "text": "To nie jest obszar na eksperymenty czy oszczędności."
+        },
+        {
+          "start_seconds": 3467.0,
+          "end_seconds": 3471.0,
+          "text": "A kiedy właściwie wiemy, że czas przejść z poziomu pierwszego na poziom drugi?"
+        },
+        {
+          "start_seconds": 3471.0,
+          "end_seconds": 3474.0,
+          "text": "Pozwólcie, że podam Wam kilka bardzo konkretnych sygnałów."
+        },
+        {
+          "start_seconds": 3474.0,
+          "end_seconds": 3477.0,
+          "text": "Pierwszy - zaczynacie tracić za dużo czasu na ręczną pracę."
+        },
+        {
+          "start_seconds": 3477.0,
+          "end_seconds": 3478.0,
+          "text": "Przykład z życia."
+        },
+        {
+          "start_seconds": 3478.0,
+          "end_seconds": 3488.0,
+          "text": "Jeśli Wasz zespół spędza kilka godzin dziennie na kopiowaniu tych samych odpowiedzi do klientów albo ręcznie kategoryzuje setki produktów, to wyraźny sygnał, że pora na automatyzację."
+        },
+        {
+          "start_seconds": 3488.0,
+          "end_seconds": 3492.0,
+          "text": "Drugi - klienci zaczynają narzekać na czas odpowiedzi."
+        },
+        {
+          "start_seconds": 3492.0,
+          "end_seconds": 3503.0,
+          "text": "Jeśli słyszycie coraz częściej – czekałem za długo na odpowiedź albo konkurencja odpowiada szybciej, to moment, żeby pomyśleć o bardziej zaawansowanych rozwiązaniach."
+        },
+        {
+          "start_seconds": 3503.0,
+          "end_seconds": 3508.0,
+          "text": "Trzeci sygnał – zauważacie, że te same procesy powtarzają się każdego dnia."
+        },
+        {
+          "start_seconds": 3508.0,
+          "end_seconds": 3513.0,
+          "text": "To może być analiza dokumentów, odpowiadanie na maile, kategoryzacja zgłoszeń."
+        },
+        {
+          "start_seconds": 3513.0,
+          "end_seconds": 3519.0,
+          "text": "Jeśli widzicie wzorce, które się regularnie powtarzają, to świetny kandydat do automatyzacji."
+        },
+        {
+          "start_seconds": 3519.0,
+          "end_seconds": 3522.0,
+          "text": "I wreszcie Wasza skala działania rośnie."
+        },
+        {
+          "start_seconds": 3522.0,
+          "end_seconds": 3531.0,
+          "text": "Jeśli z 50 zapytań dziennie robią się setki, jeśli z dziesiątek produktów robią się tysiące, ręczne zarządzanie przestaje być opcją."
+        },
+        {
+          "start_seconds": 3531.0,
+          "end_seconds": 3534.0,
+          "text": "Ale jest coś, o czym koniecznie muszę wspomnieć."
+        },
+        {
+          "start_seconds": 3534.0,
+          "end_seconds": 3537.0,
+          "text": "Nie musicie przechodzić na poziom drugi ze wszystkim naraz."
+        },
+        {
+          "start_seconds": 3537.0,
+          "end_seconds": 3543.0,
+          "text": "Możecie zacząć od jednego działu czy procesu, podczas gdy reszta organizacji działa nadal na poziomie pierwszym."
+        },
+        {
+          "start_seconds": 3543.0,
+          "end_seconds": 3545.0,
+          "text": "To nie jest wyścig."
+        },
+        {
+          "start_seconds": 3545.0,
+          "end_seconds": 3549.0,
+          "text": "To raczej stopniowa ewolucja tam, gdzie przyniesie najwięcej korzyści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 40,
+      "start_seconds": 3549.0,
+      "end_seconds": 3638.0,
+      "start_time": "00:59:09",
+      "end_time": "01:00:38",
+      "text": "Mając już jasność, co do poziomu Waszej organizacji porozmawiajmy o tym, jak konkretnie zaplanować kolejne kroki. To proces, który zawsze zaczyna się od solidnego audytu tego, co już macie. Najpierw musicie znaleźć wszystkie powtarzalne procesy w firmie. Te codzienne, rutynowe zadania, które pochłaniają czas Waszego zespołu. Równolegle trzeba przeanalizować dane, które już zbieracie. Może macie skarb w postaci historii interakcji z klientami czy logów systemowych, których jeszcze nie wykorzystujecie. Przy wyborze pierwszego projektu kierujcie się zasadą minimalnego ryzyka i maksymalnego zwrotu. Zacznijcie od czegoś prostego i niskobudżetowego. Świetnym przykładem jest właśnie Gemini, który za 20 dolarów miesięczny może zautomatyzować podstawową komunikację z klientami. Kluczowy element to budowa kompetencji w zespole. I tu mam dla Was dobrą wiadomość. Po ukończeniu tego kursu to właśnie Wy możecie stać się pierwszymi ekspertami od AI w Waszej organizacji. Możecie przeprowadzić podobne szkolenia dla swoich zespołów, przekazując wiedzę o tym, jak praktycznie wykorzystać AI w codziennej pracy. To często lepsze rozwiązanie niż szukanie zewnętrznych ekspertów, bo znacie specyfikę swojej firmy i jej realne potrzeby. Wdrożenie powinno być stopniowe. Zacznijcie od małego projektu pilotażowego, dokładnie mierzcie rezultaty, wprowadzajcie poprawki. To podejście iteracyjne, gdzie każdy kolejny krok bazuje na wnioskach z poprzedniego. I wreszcie myślcie długoterminowo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3549.0,
+          "end_seconds": 3556.0,
+          "text": "Mając już jasność, co do poziomu Waszej organizacji porozmawiajmy o tym, jak konkretnie zaplanować kolejne kroki."
+        },
+        {
+          "start_seconds": 3556.0,
+          "end_seconds": 3561.0,
+          "text": "To proces, który zawsze zaczyna się od solidnego audytu tego, co już macie."
+        },
+        {
+          "start_seconds": 3561.0,
+          "end_seconds": 3565.0,
+          "text": "Najpierw musicie znaleźć wszystkie powtarzalne procesy w firmie."
+        },
+        {
+          "start_seconds": 3565.0,
+          "end_seconds": 3569.0,
+          "text": "Te codzienne, rutynowe zadania, które pochłaniają czas Waszego zespołu."
+        },
+        {
+          "start_seconds": 3569.0,
+          "end_seconds": 3573.0,
+          "text": "Równolegle trzeba przeanalizować dane, które już zbieracie."
+        },
+        {
+          "start_seconds": 3573.0,
+          "end_seconds": 3579.0,
+          "text": "Może macie skarb w postaci historii interakcji z klientami czy logów systemowych, których jeszcze nie wykorzystujecie."
+        },
+        {
+          "start_seconds": 3579.0,
+          "end_seconds": 3586.0,
+          "text": "Przy wyborze pierwszego projektu kierujcie się zasadą minimalnego ryzyka i maksymalnego zwrotu."
+        },
+        {
+          "start_seconds": 3586.0,
+          "end_seconds": 3589.0,
+          "text": "Zacznijcie od czegoś prostego i niskobudżetowego."
+        },
+        {
+          "start_seconds": 3589.0,
+          "end_seconds": 3596.0,
+          "text": "Świetnym przykładem jest właśnie Gemini, który za 20 dolarów miesięczny może zautomatyzować podstawową komunikację z klientami."
+        },
+        {
+          "start_seconds": 3596.0,
+          "end_seconds": 3599.0,
+          "text": "Kluczowy element to budowa kompetencji w zespole."
+        },
+        {
+          "start_seconds": 3599.0,
+          "end_seconds": 3602.0,
+          "text": "I tu mam dla Was dobrą wiadomość."
+        },
+        {
+          "start_seconds": 3602.0,
+          "end_seconds": 3607.0,
+          "text": "Po ukończeniu tego kursu to właśnie Wy możecie stać się pierwszymi ekspertami od AI w Waszej organizacji."
+        },
+        {
+          "start_seconds": 3607.0,
+          "end_seconds": 3614.0,
+          "text": "Możecie przeprowadzić podobne szkolenia dla swoich zespołów, przekazując wiedzę o tym, jak praktycznie wykorzystać AI w codziennej pracy."
+        },
+        {
+          "start_seconds": 3614.0,
+          "end_seconds": 3622.0,
+          "text": "To często lepsze rozwiązanie niż szukanie zewnętrznych ekspertów, bo znacie specyfikę swojej firmy i jej realne potrzeby."
+        },
+        {
+          "start_seconds": 3622.0,
+          "end_seconds": 3624.0,
+          "text": "Wdrożenie powinno być stopniowe."
+        },
+        {
+          "start_seconds": 3624.0,
+          "end_seconds": 3630.0,
+          "text": "Zacznijcie od małego projektu pilotażowego, dokładnie mierzcie rezultaty, wprowadzajcie poprawki."
+        },
+        {
+          "start_seconds": 3630.0,
+          "end_seconds": 3635.0,
+          "text": "To podejście iteracyjne, gdzie każdy kolejny krok bazuje na wnioskach z poprzedniego."
+        },
+        {
+          "start_seconds": 3635.0,
+          "end_seconds": 3638.0,
+          "text": "I wreszcie myślcie długoterminowo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 41,
+      "start_seconds": 3638.0,
+      "end_seconds": 3652.0,
+      "start_time": "01:00:38",
+      "end_time": "01:00:52",
+      "text": "Określcie, dokąd zmierzacie z AI w swojej organizacji. Stwórzcie mapę drogową kolejnych projektów. Technologia rozwija się błyskawicznie. To, co dziś wydaje się zaawansowane, za rok może być standardem rynkowym.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3638.0,
+          "end_seconds": 3641.0,
+          "text": "Określcie, dokąd zmierzacie z AI w swojej organizacji."
+        },
+        {
+          "start_seconds": 3641.0,
+          "end_seconds": 3644.0,
+          "text": "Stwórzcie mapę drogową kolejnych projektów."
+        },
+        {
+          "start_seconds": 3644.0,
+          "end_seconds": 3647.0,
+          "text": "Technologia rozwija się błyskawicznie."
+        },
+        {
+          "start_seconds": 3647.0,
+          "end_seconds": 3652.0,
+          "text": "To, co dziś wydaje się zaawansowane, za rok może być standardem rynkowym."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Intro.txt",
+    "chunks_number": 4,
+    "segments_source_count": 55
+  },
+  "chunking_config": {
+    "initial_segments": 55,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Nazywam się Kamil Sołdacki i jestem internistą dźwięku oraz audiodirectorem w Eleven Labs. A dziś… Chwila, chwila. [wypowiedzi w różnych językach] A teraz posłuchaj, jak brzmię, gdyby mój głos był odrobinę inny. Czy to nadal ja? Ty to powiedziałeś? Czy ja to powiedziałem? Ty, a może ja? To chyba nie ma znaczenia, jeśli mówimy jednym głosem. To nie magia. To nie deepfake. To dopiero początek. Witaj w kursie Umiejętności Jutra AI w części poświęconej AI Audio. Zobaczymy razem, co możesz zrobić, kiedy Twój głos i cała przestrzeń dźwiękowa stają się narzędziem. Eleven Labs to firma zajmująca się badaniami i wdrażaniem audio AI, a nasze rozwiązania są wykorzystywane przez gigantów technologicznych, w tym Nvidia, Perplexity, Synthesia, Hagen, ESPN, Time, Cheese.com, The Washington Post oraz liczne firmy edukacyjne i gamingowe. By the way, czy ty lub twoje dziecko gracie w Fortnite? Tak, tam też jesteśmy. A co potrafimy? Z tekstu tworzymy realistyczny głos, który brzmi tak naturalnie, że trudno odróżnić go od prawdziwego człowieka.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Nazywam się Kamil Sołdacki i jestem internistą dźwięku oraz audiodirectorem w Eleven Labs."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 15.0,
+          "text": "A dziś… Chwila, chwila."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 32.0,
+          "text": "[wypowiedzi w różnych językach] A teraz posłuchaj, jak brzmię, gdyby mój głos był odrobinę inny."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 34.0,
+          "text": "Czy to nadal ja?"
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 36.0,
+          "text": "Ty to powiedziałeś? Czy ja to powiedziałem?"
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 38.0,
+          "text": "Ty, a może ja?"
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 41.0,
+          "text": "To chyba nie ma znaczenia, jeśli mówimy jednym głosem."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 43.0,
+          "text": "To nie magia."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 44.0,
+          "text": "To nie deepfake."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 46.0,
+          "text": "To dopiero początek."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 52.0,
+          "text": "Witaj w kursie Umiejętności Jutra AI w części poświęconej AI Audio."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 58.0,
+          "text": "Zobaczymy razem, co możesz zrobić, kiedy Twój głos i cała przestrzeń dźwiękowa stają się narzędziem."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 77.0,
+          "text": "Eleven Labs to firma zajmująca się badaniami i wdrażaniem audio AI, a nasze rozwiązania są wykorzystywane przez gigantów technologicznych, w tym Nvidia, Perplexity, Synthesia, Hagen, ESPN, Time, Cheese.com, The Washington Post oraz liczne firmy edukacyjne i gamingowe."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 81.0,
+          "text": "By the way, czy ty lub twoje dziecko gracie w Fortnite?"
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 83.0,
+          "text": "Tak, tam też jesteśmy."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 85.0,
+          "text": "A co potrafimy?"
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 92.0,
+          "text": "Z tekstu tworzymy realistyczny głos, który brzmi tak naturalnie, że trudno odróżnić go od prawdziwego człowieka."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:32",
+      "end_time": "00:02:59",
+      "text": "Możemy też sklonować Twój głos lub głos dowolnej osoby, ale tylko jeśli masz na to zgodę i używać go do generowania treści nawet w 74 językach. Umożliwiamy tłumaczenie filmów i nagrań z zachowaniem oryginalnego brzmienia i stylu mówienia. A to wszystko można zrobić bez studia, bez mikrofonu i bez budżetu reklamy jak Super Bowl. Jednak brzmi trochę jak magia? No trochę tak, ale działa i to z niewiarygodną skutecznością i jakością. W dzisiejszym świecie czas, jakość i skalowalność są kluczowe. A dzięki Eleven Labs możesz tworzyć treści audio i wideo szybciej niż kiedykolwiek. Na przykład podcasty, voice-overy, spoty reklamowe czy audiobooki. Zautomatyzować kontakt z klientem i np. wprowadzić voicebota, który będzie prowadził rozmowy w Twoim stylu. Lub możesz zwiększyć swoją produktywność, bo zamiast godzin nagrań w profesjonalnym studio, masz narzędzie, które działa w minutę. Nieważne, czy jesteś menadżerem sektora małych i średnich przedsiębiorstw, specjalistą od marketingu czy studentem ostatniego roku. Jeśli chcesz być liderem wykorzystania AI w swojej branży, Eleven Labs daje Ci konkretne narzędzia. A ja dziś zainspiruję Ciebie, jak je wykorzystać. Gotowy by zacząć?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 103.0,
+          "text": "Możemy też sklonować Twój głos lub głos dowolnej osoby, ale tylko jeśli masz na to zgodę i używać go do generowania treści nawet w 74 językach."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 109.0,
+          "text": "Umożliwiamy tłumaczenie filmów i nagrań z zachowaniem oryginalnego brzmienia i stylu mówienia."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 118.0,
+          "text": "A to wszystko można zrobić bez studia, bez mikrofonu i bez budżetu reklamy jak Super Bowl."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 120.0,
+          "text": "Jednak brzmi trochę jak magia?"
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 126.0,
+          "text": "No trochę tak, ale działa i to z niewiarygodną skutecznością i jakością."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 131.0,
+          "text": "W dzisiejszym świecie czas, jakość i skalowalność są kluczowe."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 137.0,
+          "text": "A dzięki Eleven Labs możesz tworzyć treści audio i wideo szybciej niż kiedykolwiek."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 142.0,
+          "text": "Na przykład podcasty, voice-overy, spoty reklamowe czy audiobooki."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 149.0,
+          "text": "Zautomatyzować kontakt z klientem i np. wprowadzić voicebota, który będzie prowadził rozmowy w Twoim stylu."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 158.0,
+          "text": "Lub możesz zwiększyć swoją produktywność, bo zamiast godzin nagrań w profesjonalnym studio, masz narzędzie, które działa w minutę."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 166.0,
+          "text": "Nieważne, czy jesteś menadżerem sektora małych i średnich przedsiębiorstw, specjalistą od marketingu czy studentem ostatniego roku."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 173.0,
+          "text": "Jeśli chcesz być liderem wykorzystania AI w swojej branży, Eleven Labs daje Ci konkretne narzędzia."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 177.0,
+          "text": "A ja dziś zainspiruję Ciebie, jak je wykorzystać."
+        },
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 179.0,
+          "text": "Gotowy by zacząć?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:59",
+      "end_time": "00:04:24",
+      "text": "Jednak zanim opowiem Ci, jak działa Eleven Labs i jakie niesamowite rzeczy możesz z nami robić, chcę zaprosić Cię do historii, która nie ma nic wspólnego z marketingiem, skalą czy trendami AI. Pewnego dnia budzisz się i nie możesz już mówić. Nie możesz powiedzieć „kocham Cię” swoim dzieciom. Nie możesz pożegnać się z przyjaciółmi. Nie możesz wyrazić bólu, radości, ani nawet „proszę o wodę”. Ale nagle ktoś przychodzi i oddaje Ci Twój głos. Twój śmiech, Twoją intonację, Twoją tożsamość. Brzmi jak scenariusz serialu Black Mirror? Nie, to codzienność w Eleven Labs. Ta historia, prawdziwa, pełna emocji i nadziei, to najlepszy dowód, że technologia może być dobra z natury. Że AI nie musi być zimna i bezduszna. Że może być jak głos serca, odtworzony z fragmentów przeszłości, by znów mówić do najbliższych. Bo nie każdy może mówić, ale każdy zasługuje na to, by być usłyszanym. Impact Program to inicjatywa Eleven Labs, która daje prawdziwy, osobisty głos ludziom, którzy stracili zdolność mówienia w wyniku choroby, wypadku, traumy lub operacji. I nie chodzi o syntetyczny głos AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 192.0,
+          "text": "Jednak zanim opowiem Ci, jak działa Eleven Labs i jakie niesamowite rzeczy możesz z nami robić, chcę zaprosić Cię do historii, która nie ma nic wspólnego z marketingiem, skalą czy trendami AI."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 196.0,
+          "text": "Pewnego dnia budzisz się i nie możesz już mówić."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 200.0,
+          "text": "Nie możesz powiedzieć „kocham Cię” swoim dzieciom."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 202.0,
+          "text": "Nie możesz pożegnać się z przyjaciółmi."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 207.0,
+          "text": "Nie możesz wyrazić bólu, radości, ani nawet „proszę o wodę”."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 212.0,
+          "text": "Ale nagle ktoś przychodzi i oddaje Ci Twój głos."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 217.0,
+          "text": "Twój śmiech, Twoją intonację, Twoją tożsamość."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 220.0,
+          "text": "Brzmi jak scenariusz serialu Black Mirror?"
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 224.0,
+          "text": "Nie, to codzienność w Eleven Labs."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 232.0,
+          "text": "Ta historia, prawdziwa, pełna emocji i nadziei, to najlepszy dowód, że technologia może być dobra z natury."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 235.0,
+          "text": "Że AI nie musi być zimna i bezduszna."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 243.0,
+          "text": "Że może być jak głos serca, odtworzony z fragmentów przeszłości, by znów mówić do najbliższych."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 248.0,
+          "text": "Bo nie każdy może mówić, ale każdy zasługuje na to, by być usłyszanym."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 261.0,
+          "text": "Impact Program to inicjatywa Eleven Labs, która daje prawdziwy, osobisty głos ludziom, którzy stracili zdolność mówienia w wyniku choroby, wypadku, traumy lub operacji."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "I nie chodzi o syntetyczny głos AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 318.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:18",
+      "text": "Chodzi o ich własny głos, zrekonstruowany z wcześniejszych nagrań głosowych, utrwalony we wspomnieniach jak archiwa rodzinne, przywrócony dzięki technologii. To najbardziej emocjonalna i sensowna część tego, co robimy. Bo w świecie, który zachwyca się coraz to nowszymi możliwościami sztucznej inteligencji, łatwo zapomnieć, że za każdą technologią stoi człowiek. Dlatego zanim ruszysz dalej z tym kursem, zanim zaczniesz odkrywać konkretne narzędzia, automatyzacje i możliwości, zatrzymaj się na chwilę. Pomyśl, jak mogę użyć tego, czego się nauczę, nie tylko, żeby przyspieszyć moją pracę, ale żeby też pomóc komuś innemu. To właśnie wtedy technologia nabiera sensu. Miej serce i patrzaj sercem. To nie tylko cytat. To najlepsza strategia innowacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 274.0,
+          "text": "Chodzi o ich własny głos, zrekonstruowany z wcześniejszych nagrań głosowych, utrwalony we wspomnieniach jak archiwa rodzinne, przywrócony dzięki technologii."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 278.0,
+          "text": "To najbardziej emocjonalna i sensowna część tego, co robimy."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 287.0,
+          "text": "Bo w świecie, który zachwyca się coraz to nowszymi możliwościami sztucznej inteligencji, łatwo zapomnieć, że za każdą technologią stoi człowiek."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 296.0,
+          "text": "Dlatego zanim ruszysz dalej z tym kursem, zanim zaczniesz odkrywać konkretne narzędzia, automatyzacje i możliwości, zatrzymaj się na chwilę."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 306.0,
+          "text": "Pomyśl, jak mogę użyć tego, czego się nauczę, nie tylko, żeby przyspieszyć moją pracę, ale żeby też pomóc komuś innemu."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 309.0,
+          "text": "To właśnie wtedy technologia nabiera sensu."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 311.0,
+          "text": "Miej serce i patrzaj sercem."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 313.0,
+          "text": "To nie tylko cytat."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 318.0,
+          "text": "To najlepsza strategia innowacji."
+        }
+      ]
+    }
+  ]
+}

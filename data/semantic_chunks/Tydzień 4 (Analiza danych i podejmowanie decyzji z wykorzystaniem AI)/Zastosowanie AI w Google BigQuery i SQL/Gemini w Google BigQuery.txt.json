@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Zastosowanie AI w Google BigQuery i SQL",
+    "video_name": "Gemini w Google BigQuery.txt",
+    "chunks_number": 6,
+    "segments_source_count": 44
+  },
+  "chunking_config": {
+    "initial_segments": 44,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Cześć, witam cię w kolejnej lekcji wykorzystania AI w SQL i Google BigQuery. Do tej pory pokazałem ci, jak możesz korzystać z pomocy AI w pisaniu zapytań SQL czy w ogóle nauki SQL, ale przy wykorzystaniu zewnętrznych czatów. Teraz przejdźmy do samego Google BigQuery i zobaczmy jakie rozwiązania AI są tutaj wbudowane. Jak jestem w moim interfejsie Google BigQuery, w mojej tabeli orders, tutaj przykładowej tabeli danych właśnie ze sklepu internetowego i przejdę do opcji pisania zapytań SQL, czyli tutaj w funkcji Query, to w tym polu, gdzie mogę pisać moje zapytanie SQL, po lewej stronie pojawia się taki mały rysik z taką jakby gwiazdeczką. To jest właśnie możliwość czatowania bezpośrednio z Gemini'em, po to, żeby mi pomógł napisać zapytanie SQL, którego potrzebuję. Uwaga, jeżeli nie masz wyświetlonego takiego rysiku, to prawdopodobnie dlatego, że nie masz podpiętego projektu rozliczeniowego pod swój projekt Google Cloud. Google BigQuery, ten, który jest tutaj. Żeby móc skorzystać właśnie z tych pełnych funkcjonalności, należy dodać projekt rozliczeniowy, czyli tą kartę, którą podpiliśmy do naszego projektu bezpośrednio w BigQuery. Robiliśmy to w kursie hurtowni danych. Przypominam, bo czasami taka informacja może się tutaj znaleźć. Jak już mamy to pełne konto włączone, to faktycznie ten rysik tutaj powinien się pojawić i możemy z niego skorzystać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "Cześć, witam cię w kolejnej lekcji wykorzystania AI w SQL i Google BigQuery."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 20.0,
+          "text": "Do tej pory pokazałem ci, jak możesz korzystać z pomocy AI w pisaniu zapytań SQL czy w ogóle nauki SQL, ale przy wykorzystaniu zewnętrznych czatów."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 25.0,
+          "text": "Teraz przejdźmy do samego Google BigQuery i zobaczmy jakie rozwiązania AI są tutaj wbudowane."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 46.0,
+          "text": "Jak jestem w moim interfejsie Google BigQuery, w mojej tabeli orders, tutaj przykładowej tabeli danych właśnie ze sklepu internetowego i przejdę do opcji pisania zapytań SQL, czyli tutaj w funkcji Query, to w tym polu, gdzie mogę pisać moje zapytanie SQL, po lewej stronie pojawia się taki mały rysik z taką jakby gwiazdeczką."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 55.0,
+          "text": "To jest właśnie możliwość czatowania bezpośrednio z Gemini'em, po to, żeby mi pomógł napisać zapytanie SQL, którego potrzebuję."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 65.0,
+          "text": "Uwaga, jeżeli nie masz wyświetlonego takiego rysiku, to prawdopodobnie dlatego, że nie masz podpiętego projektu rozliczeniowego pod swój projekt Google Cloud."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 68.0,
+          "text": "Google BigQuery, ten, który jest tutaj."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 79.0,
+          "text": "Żeby móc skorzystać właśnie z tych pełnych funkcjonalności, należy dodać projekt rozliczeniowy, czyli tą kartę, którą podpiliśmy do naszego projektu bezpośrednio w BigQuery."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 81.0,
+          "text": "Robiliśmy to w kursie hurtowni danych."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 85.0,
+          "text": "Przypominam, bo czasami taka informacja może się tutaj znaleźć."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 92.0,
+          "text": "Jak już mamy to pełne konto włączone, to faktycznie ten rysik tutaj powinien się pojawić i możemy z niego skorzystać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 175.0,
+      "start_time": "00:01:32",
+      "end_time": "00:02:55",
+      "text": "I teraz na przykład chciałbym dostać tutaj zapytanie, dostać wynik informacji, ilu klientów w moim sklepie internetowym, złożyło tylko jedno zamówienie, ilu klientów zrobiło dwa, trzy itd. zamówień. Mam tą informację, wiem, że ta informacja jest tutaj dostępna, z tego względu, że mam tabelę orders, która zawiera user ID mojego klienta i order ID, czyli ilość zamówień, które ten użytkownik wykonał. Przejdźmy więc w takim razie tutaj do Gemini'a i poprośmy go o pomoc właśnie w napisaniu takiego zapytania SQL. Napisałem więc taką instrukcję. Potrzebuję wyciągnąć informację, ilu użytkowników – i tu pokazuję, z którego pola na pewno ma to wyciągnąć, unikalny user ID – wykonało tylko jedno zamówienie, order ID, a ilu wykonało dwa zamówienia, ilu wykonało trzy zamówienia oraz ilu wykonało cztery i więcej zamówień. Wygeneruj mi takie zapytanie SQL. Czyli nie muszę się przelogowywać, nie muszę mieć otwartego Gemini'a czy jakiegoś innego czata w oknie, tylko bezpośrednio tutaj dostaję informację, jak takie zapytanie SQL powinno wyglądać. Otrzymałem wynik całego tutaj zapytania i teraz chciałem zwrócić uwagę na jedną rzecz. Po pierwsze od razu widzę, czy zapytanie jest poprawne i ile danych przeprocesuję i mogę kliknąć INSERT.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 106.0,
+          "text": "I teraz na przykład chciałbym dostać tutaj zapytanie, dostać wynik informacji, ilu klientów w moim sklepie internetowym, złożyło tylko jedno zamówienie, ilu klientów zrobiło dwa, trzy itd. zamówień."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 122.0,
+          "text": "Mam tą informację, wiem, że ta informacja jest tutaj dostępna, z tego względu, że mam tabelę orders, która zawiera user ID mojego klienta i order ID, czyli ilość zamówień, które ten użytkownik wykonał."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 129.0,
+          "text": "Przejdźmy więc w takim razie tutaj do Gemini'a i poprośmy go o pomoc właśnie w napisaniu takiego zapytania SQL."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 131.0,
+          "text": "Napisałem więc taką instrukcję."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 147.0,
+          "text": "Potrzebuję wyciągnąć informację, ilu użytkowników – i tu pokazuję, z którego pola na pewno ma to wyciągnąć, unikalny user ID – wykonało tylko jedno zamówienie, order ID, a ilu wykonało dwa zamówienia, ilu wykonało trzy zamówienia oraz ilu wykonało cztery i więcej zamówień."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 150.0,
+          "text": "Wygeneruj mi takie zapytanie SQL."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 163.0,
+          "text": "Czyli nie muszę się przelogowywać, nie muszę mieć otwartego Gemini'a czy jakiegoś innego czata w oknie, tylko bezpośrednio tutaj dostaję informację, jak takie zapytanie SQL powinno wyglądać."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 168.0,
+          "text": "Otrzymałem wynik całego tutaj zapytania i teraz chciałem zwrócić uwagę na jedną rzecz."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 175.0,
+          "text": "Po pierwsze od razu widzę, czy zapytanie jest poprawne i ile danych przeprocesuję i mogę kliknąć INSERT."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 175.0,
+      "end_seconds": 242.0,
+      "start_time": "00:02:55",
+      "end_time": "00:04:02",
+      "text": "Tylko zwróćcie na to uwagę, że jeżeli w tym przypadku kliknę INSERT, to pojawi mi się błąd – Syntax error. Bo system dodał to zapytanie do tego, co już tutaj miałem wpisane, a wcześniej była jakaś informacja select i from, czyli tak naprawdę muszę usunąć to, co jest tutaj, było wcześniej i usunąć to, co było tutaj na końcu, po to, żeby faktycznie było tylko to dokładnie zapytanie, które mi napisał. Dlatego najłatwiej po prostu tworzyć takie zapytania albo kopiując to, co on mi wygenerował i wkleić tutaj już po usunięciu tej zawartości, co była poprzednio, albo po prostu tworząc tutaj plusikiem nowe zapytanie i wtedy nie będziemy mieli tego wstępu, który tutaj był na początku. Ale okej, widzę, że teraz wszystko jest dobrze, klikam więc uruchom i po chwili dostanę informację, że jedno zamówienie wykonało tylu klientów, dwa zamówienia wykonało tylu klientów, trzy zamówienia tylu, a cztery zamówienia tylu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 183.0,
+          "text": "Tylko zwróćcie na to uwagę, że jeżeli w tym przypadku kliknę INSERT, to pojawi mi się błąd – Syntax error."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 209.0,
+          "text": "Bo system dodał to zapytanie do tego, co już tutaj miałem wpisane, a wcześniej była jakaś informacja select i from, czyli tak naprawdę muszę usunąć to, co jest tutaj, było wcześniej i usunąć to, co było tutaj na końcu, po to, żeby faktycznie było tylko to dokładnie zapytanie, które mi napisał."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 227.0,
+          "text": "Dlatego najłatwiej po prostu tworzyć takie zapytania albo kopiując to, co on mi wygenerował i wkleić tutaj już po usunięciu tej zawartości, co była poprzednio, albo po prostu tworząc tutaj plusikiem nowe zapytanie i wtedy nie będziemy mieli tego wstępu, który tutaj był na początku."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 242.0,
+          "text": "Ale okej, widzę, że teraz wszystko jest dobrze, klikam więc uruchom i po chwili dostanę informację, że jedno zamówienie wykonało tylu klientów, dwa zamówienia wykonało tylu klientów, trzy zamówienia tylu, a cztery zamówienia tylu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 242.0,
+      "end_seconds": 332.0,
+      "start_time": "00:04:02",
+      "end_time": "00:05:32",
+      "text": "I teraz oczywiście te dane mogę pobrać, zapisać w formie CSV-ki albo zapisać również w innej tabeli BigQuery, ale mogę też otworzyć je bezpośrednio tutaj w spreadsheet'cie googlowym, albo mogę od razu pobrać do wizualizacji w Looker Studio i tam np. zrobić z tego wykres liniowy czy tam wykres słupkowy, pokazujący mi właśnie tę ilość użytkowników, którzy wykonali tylko jedno, dwa, trzy i cztery i więcej zamówień. Czyli zobaczcie, nie wychodząc w ogóle tutaj z panelu Google BigQuery, mogłem skorzystać z pomocy AI, do napisania tego kodu SQL. W przypadku większych zapytań SQL, jeżeli wiemy, co tutaj się znajduje i jak chcemy je zoptymalizować, to też mogę zrobić tak, żeby zaznaczyć fragment tego zapytania i tutaj kliknąć tę opcję właśnie tego Gemini, tych gwiazdeczek, które się tutaj pojawiają i poprosić o wyjaśnienie na przykład tego query albo przetransformowania tego. Czyli na przykład tutaj piszemy wtedy, jak chcemy zmienić to zapytanie SQL, ten kawałek tego zapytania albo znowu np. chcemy wyjaśnienie tego elementu, jeżeli go nie rozumiemy, na przykład jest dla nas coś niezrozumiałego, to tutaj wtedy pojawia nam się taki nowy panel asystenta, który wyjaśni krok po kroku to, co tutaj zostało wykonane. Akurat wyjaśnił mi całe zapytanie SQL, ale dzięki temu mogę się właśnie tego tutaj też nauczyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 273.0,
+          "text": "I teraz oczywiście te dane mogę pobrać, zapisać w formie CSV-ki albo zapisać również w innej tabeli BigQuery, ale mogę też otworzyć je bezpośrednio tutaj w spreadsheet'cie googlowym, albo mogę od razu pobrać do wizualizacji w Looker Studio i tam np. zrobić z tego wykres liniowy czy tam wykres słupkowy, pokazujący mi właśnie tę ilość użytkowników, którzy wykonali tylko jedno, dwa, trzy i cztery i więcej zamówień."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 283.0,
+          "text": "Czyli zobaczcie, nie wychodząc w ogóle tutaj z panelu Google BigQuery, mogłem skorzystać z pomocy AI, do napisania tego kodu SQL."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 302.0,
+          "text": "W przypadku większych zapytań SQL, jeżeli wiemy, co tutaj się znajduje i jak chcemy je zoptymalizować, to też mogę zrobić tak, żeby zaznaczyć fragment tego zapytania i tutaj kliknąć tę opcję właśnie tego Gemini, tych gwiazdeczek, które się tutaj pojawiają i poprosić o wyjaśnienie na przykład tego query albo przetransformowania tego."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 326.0,
+          "text": "Czyli na przykład tutaj piszemy wtedy, jak chcemy zmienić to zapytanie SQL, ten kawałek tego zapytania albo znowu np. chcemy wyjaśnienie tego elementu, jeżeli go nie rozumiemy, na przykład jest dla nas coś niezrozumiałego, to tutaj wtedy pojawia nam się taki nowy panel asystenta, który wyjaśni krok po kroku to, co tutaj zostało wykonane."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 332.0,
+          "text": "Akurat wyjaśnił mi całe zapytanie SQL, ale dzięki temu mogę się właśnie tego tutaj też nauczyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 332.0,
+      "end_seconds": 414.0,
+      "start_time": "00:05:32",
+      "end_time": "00:06:54",
+      "text": "To dla przykładu jeszcze zobaczmy sobie coś innego, a mianowicie przejdźmy sobie do tabeli products i zobaczcie, że w schemacie tej tabeli mam informację o koszcie danego produktu i jaki jest retail price tego produktu. No to teraz w takim razie zróbmy sobie zapytanie SQL, które dostawi nam dodatkową kolumnę z informacją, jaka jest nasza marża, czyli ile tak naprawdę zarabiamy na tym produkcie, po to, żeby na przykład wykorzystać później tę informację w pliku produktowym, który mamy zbudowany dla Google Ads czy innych narzędzi marketingowych. W tym celu znowu przechodzę tutaj do preview mojej tabeli. W tym celu przechodzę tutaj do zakładki QUERY. Mogę usunąć to, co jest tutaj, po to, żeby nic mi nie przeszkadzało i klikam ten rysik i teraz piszę prompt, tłumacząc AI, co potrzebuję. Dodałem taki prosty prompt – potrzebuję dodać nową kolumnę zawierającą informację o tym, ile zarabiam na danym produkcie odejmując koszt od retail price. Jak widzicie, dostałem pewien błąd, a mianowicie nierozpoznane pole retail price.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 346.0,
+          "text": "To dla przykładu jeszcze zobaczmy sobie coś innego, a mianowicie przejdźmy sobie do tabeli products i zobaczcie, że w schemacie tej tabeli mam informację o koszcie danego produktu i jaki jest retail price tego produktu."
+        },
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 368.0,
+          "text": "No to teraz w takim razie zróbmy sobie zapytanie SQL, które dostawi nam dodatkową kolumnę z informacją, jaka jest nasza marża, czyli ile tak naprawdę zarabiamy na tym produkcie, po to, żeby na przykład wykorzystać później tę informację w pliku produktowym, który mamy zbudowany dla Google Ads czy innych narzędzi marketingowych."
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 377.0,
+          "text": "W tym celu znowu przechodzę tutaj do preview mojej tabeli."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 382.0,
+          "text": "W tym celu przechodzę tutaj do zakładki QUERY."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 394.0,
+          "text": "Mogę usunąć to, co jest tutaj, po to, żeby nic mi nie przeszkadzało i klikam ten rysik i teraz piszę prompt, tłumacząc AI, co potrzebuję."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 407.0,
+          "text": "Dodałem taki prosty prompt – potrzebuję dodać nową kolumnę zawierającą informację o tym, ile zarabiam na danym produkcie odejmując koszt od retail price."
+        },
+        {
+          "start_seconds": 407.0,
+          "end_seconds": 414.0,
+          "text": "Jak widzicie, dostałem pewien błąd, a mianowicie nierozpoznane pole retail price."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 414.0,
+      "end_seconds": 481.0,
+      "start_time": "00:06:54",
+      "end_time": "00:08:01",
+      "text": "Ponieważ widocznie system uznał, że biorę dane z innej tabeli, a mianowicie zobaczcie, że from BigQuery public data thelook_ecommerce.orders, czyli nie products, a z innej tabeli. Zaraz to sobie poprawimy, ale w tej chwili możemy to sobie tutaj dodać do mojego pola. No i tutaj zmieniam po prostu tabelę nie orders, a products. I teraz widzę, że wszystko jest w porządku. I w odpowiedzi dostałem całą tabelę, która na końcu zawiera dodatkową kolumnę profit per product, zawierającą, ile zarabiam na danym produkcie. I coś takiego właśnie mogę wykorzystać w kampaniach marketingowych, wiedząc, ile maksymalnie mogę wydać na promocję danego produktu, żeby do niego nie dokładać. I tak właśnie mogę skorzystać z pomocy sztucznej inteligencji Gemini bezpośrednio w panelu Google BigQuery do pisania zapytania SQL. Ale to nie jedyne rozwiązanie AI, które znajduje się w Google BigQuery i o tym powiemy sobie w następnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 426.0,
+          "text": "Ponieważ widocznie system uznał, że biorę dane z innej tabeli, a mianowicie zobaczcie, że from BigQuery public data thelook_ecommerce.orders, czyli nie products, a z innej tabeli."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 432.0,
+          "text": "Zaraz to sobie poprawimy, ale w tej chwili możemy to sobie tutaj dodać do mojego pola."
+        },
+        {
+          "start_seconds": 432.0,
+          "end_seconds": 440.0,
+          "text": "No i tutaj zmieniam po prostu tabelę nie orders, a products."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 449.0,
+          "text": "I teraz widzę, że wszystko jest w porządku."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 460.0,
+          "text": "I w odpowiedzi dostałem całą tabelę, która na końcu zawiera dodatkową kolumnę profit per product, zawierającą, ile zarabiam na danym produkcie."
+        },
+        {
+          "start_seconds": 460.0,
+          "end_seconds": 469.0,
+          "text": "I coś takiego właśnie mogę wykorzystać w kampaniach marketingowych, wiedząc, ile maksymalnie mogę wydać na promocję danego produktu, żeby do niego nie dokładać."
+        },
+        {
+          "start_seconds": 469.0,
+          "end_seconds": 476.0,
+          "text": "I tak właśnie mogę skorzystać z pomocy sztucznej inteligencji Gemini bezpośrednio w panelu Google BigQuery do pisania zapytania SQL."
+        },
+        {
+          "start_seconds": 476.0,
+          "end_seconds": 481.0,
+          "text": "Ale to nie jedyne rozwiązanie AI, które znajduje się w Google BigQuery i o tym powiemy sobie w następnej lekcji."
+        }
+      ]
+    }
+  ]
+}

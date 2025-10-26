@@ -1,0 +1,203 @@
+00:06 Cześć.
+00:08 Chciałbym wprowadzić Cię
+w koncepcję analizy RFM,
+00:11 czyli metody analizy pomagającej
+identyfikować najcenniejszych klientów,
+00:15 ale nie tylko,
+00:16 ponieważ ta metoda pozwala nam
+na generalnie lepsze zrozumienie
+00:20 zachowania takiego biznesowego
+naszych wszystkich klientów.
+00:24 Dzięki temu możemy
+zupełnie inaczej spojrzeć na nasz biznes,
+00:27 jak również zmienić
+strategię i działania marketingowe.
+00:31 RFM może pomóc nam określić,
+w których klientów warto inwestować,
+00:35 których należy pielęgnować,
+a którzy mają
+00:38 takie mniejsze znaczenie dla wyników firmy
+i o których może lepiej nawet wręcz zapomnieć.
+00:43 RFM składa się z trzech elementów
+00:45 i każdy z nich odzwierciedla
+kluczowy aspekt zachowania naszych klientów.
+00:52 Na początku mamy R.
+00:54 Jest to skrót od recency.
+00:56 Po polsku
+można byłoby to przetłumaczyć jako niedawność
+00:59 i naprawdę tak to podają słowniki,
+01:02 ale jakoś dla mnie bardziej przemawia
+określenie tutaj świeżość.
+01:06 Jest lepszym rozwiązaniem.
+01:08 Ale ze względu na to,
+że działam w marketingu,
+01:11 to raczej będę
+trzymał się angielskiego nazewnictwa,
+01:13 bo jest też po prostu popularniejsze.
+01:15 I właśnie to recency, o którym mówimy,
+01:18 pokazuje nam, ile czasu minęło
+od ostatniej transakcji danego klienta.
+01:22 To jest pierwszy wskaźnik.
+01:26 Drugi to F od Frequency.
+01:28 Tym razem od razu mamy lepsze określenie polskie,
+czyli częstotliwość,
+01:32 ale dla porządku
+będę się otrzymał już angielskiej nazwy.
+01:35 I frequency pokazuje,
+jak często klienci robią u nas zakupy.
+01:40 A trzeci element tej układanki to M od Monetary.
+01:43 I tutaj to Monetary,
+wartość pieniężna powiedzmy sobie,
+01:47 pokazuje właśnie jaka jest wartość
+zakupów naszych klientów w czasie.
+01:50 Innymi słowy RFM to metoda,
+która bada jak niedawno klient dokonał zakupy,
+01:55 jak często kupuje i ile wydaje na te zakupy.
+01:58 I co ważne RFM opiera się na danych,
+które już masz w swojej bazie.
+02:03 To oznacza dwie rzeczy.
+02:04 Po pierwsze, korzystasz ze wszystkich danych.
+02:07 Należą one do Ciebie
+i znajdują się w Twojej bazie danych.
+02:10 Po drugie,
+są to dane w 100% prawdziwe.
+02:12 Żadne ciasteczka, consenty, skrypty
+nie psują nam tych informacji,
+02:16 ponieważ jeżeli użytkownik
+staje się naszym klientem,
+02:18 to musimy mieć
+dokładne informacje o całej transakcji.
+02:22 Są to więc najlepsze dostępne dane.
+02:25 Dlatego właśnie analiza RFM jest tak skuteczna
+i tak ważna dla każdego biznesu.
+02:31 Nie wiem, czy zwróciłeś/zwróciłaś uwagę,
+że w poprzedniej lekcji wspomniałem o analizie RFM
+02:37 i segmentacji RFM.
+02:38 Czym jest analiza już wiesz,
+02:40 ale o co chodzi z tą całą segmentacją?
+02:42 Z jednej strony dzięki analizie RFM
+02:44 możemy znacznie więcej dowiedzieć się
+o zachowaniach zakupowych naszych klientów,
+02:48 ale tak naprawdę ich głównym celem
+02:50 jest podział klientów na segmenty o różnych
+poziomach zaangażowania i wartości dla firmy.
+02:55 Na podstawie wyników RFM
+możesz, czy możemy pogrupować klientów,
+03:00 np. na takich kilka grup jak najlepsi klienci,
+03:04 ci, którzy regularnie kupują i wydają najwięcej.
+03:09 Nowi klienci, osoby, które dopiero
+dokonały swojego pierwszego zamówienia,
+03:15 czy skorzystały po raz pierwszy z naszej oferty.
+03:17 Klienci wymagający reaktywacji,
+tacy, którzy kiedyś byli aktywni,
+03:21 ale od dłuższego czasu
+np. nie zrobili już u nas zakupów.
+03:26 Potencjalni lojalni klienci,
+03:29 czyli osoby z dużym potencjałem,
+które często kupują,
+03:32 ale jeszcze nie osiągnęły
+tego najwyższego poziomu wydatków,
+03:35 który charakteryzowałby
+naszych najlepszych klientów.
+03:38 I dzięki segmentacji RFM możesz
+dostosować komunikację do różnych grup,
+03:43 np. oferować rabaty
+klientom wymagającym reaktywacji
+03:46 lub nagradzać lojalnych klientów
+za ich wysokie zaangażowanie.
+03:51 A jak segmentuje się dane w analizie RFM?
+03:53 Bo uwaga, to wcale nie jest takie oczywiste.
+03:57 Aby móc podzielić klientów na segmenty
+stosuje się podejście numeryczne.
+04:01 Każdy klient otrzymuje ocenę w skali od 1 do 5
+dla każdej z trzech analizowanych cech,
+04:06 czyli wspomnianym już właśnie wcześniej
+recency, frequency i monetary.
+04:10 Przy czym 1 to najniższy wynik,
+najmniej korzystny, a 5 to wynik najwyższy,
+04:15 czyli najbardziej korzystny.
+04:16 I teraz uwaga.
+04:18 Proces ten przebiega
+poprzez podział na decyle lub kwantyle,
+04:21 co oznacza,
+że dane są dzielone na równe części,
+04:25 np. 5 grup dla każdej cechy.
+04:27 Przykładowo dla Recency,
+klienci, którzy dokonali zakupu najwcześniej,
+04:32 czyli najdalej od dzisiaj, dostaną ocenę 1,
+04:34 a ci, którzy kupili niedawno, ocenę 5.
+04:38 Dla Frequency, klienci z największą
+liczbą transakcji otrzymają 5,
+04:41 a ci z najmniejszą oczywiście 1.
+04:43 I dla Monetary, klienci,
+którzy wydali najwięcej otrzymają 5,
+04:46 a ci, którzy wydali najmniej otrzymają 1.
+04:50 To jeszcze spójrzmy na przykład takiego podziału.
+04:53 Wyobraźmy sobie,
+że masz listę 20 klientów.
+04:57 Wartości dla recency są uporządkowane
+od tej najstarszej transakcji,
+05:01 nazwijmy tego najstarszego klienta, do najnowszej.
+05:04 Jeżeli podzielisz
+tych użytkowników na pięć równych grup,
+05:07 każda po pięć osób,
+to grupa pierwsza, czyli ci najdawniejsi,
+05:12 z najdawniejszą transakcją,
+będą mieli wynik jeden.
+05:14 A grupa piąta, to ci,
+którzy niedawno zrobili zamówienie,
+05:17 będą mieli wynik pięć.
+05:18 To samo robisz dla frequency i dla monetary.
+05:21 A następnie każdemu klientowi
+przypisujesz trójkę tych wyników,
+05:24 na przykład R5, F4 czy M3.
+05:28 I teraz przechodząc już do samej tej segmentacji,
+05:32 po przypisaniu tych wartości dla każdej cechy,
+klienci są ugrupowani na segmenty,
+05:37 które odzwierciedlają właśnie
+ich zachowania zakupowe.
+05:40 Tych segmentów może być dużo.
+05:42 Dla przykładu, np. może być 555,
+to są najlepsi klienci, kupują często,
+05:46 niedawno i wydają najwięcej.
+05:48 511 to nowi klienci,
+którzy niedawno dokonali dużego zakupu,
+05:53 ale jeszcze nie są stałymi,
+regularnymi klientami.
+05:56 A 155 to klienci w grupie ryzyka.
+05:59 Kiedyś wydawali dużo,
+ale od dawna nie dokonali zakupu.
+06:03 Zauważ, że w przeciwieństwie do segmentacji
+demograficznej lub psychograficznej,
+06:07 analiza RFM klasyfikuje klientów
+na podstawie zachowań zakupowych,
+06:12 koncentrując się na tym,
+jak kupują, a nie kim są.
+06:16 Dzięki temu jest to
+zdecydowanie bardziej praktyczne podejście
+06:19 do zastosowania w strategiach marketingowych
+06:22 ukierunkowanych
+na sprzedaż i na zarabianie pieniędzy.
+06:27 Okej, teorię już mamy, to co teraz?
+06:30 W kolejnych lekcjach
+dokładnie omówimy każdą z tych trzech cech,
+06:34 każdy z tych trzech obszarów.
+06:36 Najpierw zajmiemy się teorią,
+krótką, a następnie przejdziemy do praktyki
+06:40 i pokażę Ci,
+jak za pomocą właśnie sztucznej inteligencji,
+06:42 przeprowadzić analizę RFM
+i jak wyciągnąć kluczowe wnioski,
+06:45 które pomogą Ci zwiększyć zysk w Twojej firmie,
+bo taki jest cel tej analizy.
+06:50 Nie martw się, nie będziemy zagłębiać się
+we wszystkie techniczne aspekty tej metody.
+06:55 Skupimy się na najważniejszych podstawach,
+06:57 które pozwolą Ci zrozumieć, jak działa RFM
+06:59 i co najważniejsze,
+jak wykorzystać tę wiedzę w praktyce
+07:03 bez skomplikowanych narzędzi analitycznych,
+07:05 po prostu korzystając
+z pomocy sztucznej inteligencji.
+07:09 Jesteś gotowy/gotowa?
+07:11 To zaczynajmy.

@@ -1,0 +1,556 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Zarządzanie projektami AI",
+    "video_name": "Cykl życia projeku AI_ Zdefiniuj problem.txt",
+    "chunks_number": 6,
+    "segments_source_count": 94
+  },
+  "chunking_config": {
+    "initial_segments": 94,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 90.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:30",
+      "text": "Zanim przejdziemy do szczegółów, pokażę Wam kompletny cykl życia projektu AI. To nie jest teoretyczny model. To praktyczne kroki, które wypracowałem przy dziesiątkach projektów. I uwaga, kolejność tych kroków jest kluczowa. Często widzę firmy, które zaczynają od trenowania modelu albo zatrudniania data scientistów, a potem zastanawiają się nad problemem do rozwiązania. To jak budowanie domu od dachu. Zaczynamy od zdefiniowania problemu. I nie, wdrożenie AI to nie jest problem. Problem to np. zmniejszenie liczby zwrotów o 30% albo skrócenie czasu obsługi klienta o połowę. Potem szukamy danych. I tu ciekawostka. Czasem na tym etapie okazuje się, że projekt nie ma sensu, bo po prostu nie mamy odpowiednich danych. Lepiej wiedzieć to na początku niż po wydaniu budżetu. Krok trzeci to często pomijany, ale kluczowy element. Próba rozwiązania problemu bez AI. Czasem proste reguły if-else dają 80% rezultatu przy 20% wysiłku. Dopiero potem przechodzimy do tworzenia zabezpieczeń, trenowania modelu, zbierania feedbacku i monitorowania wyników. Ten cykl nie jest liniowy. Często wracamy do poprzednich kroków, uczymy się i dostosowujemy podejście. Ale zawsze zaczynamy od jasno zdefiniowanego problemu biznesowego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 10.0,
+          "text": "Zanim przejdziemy do szczegółów, pokażę Wam kompletny cykl życia projektu AI."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 12.0,
+          "text": "To nie jest teoretyczny model."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 16.0,
+          "text": "To praktyczne kroki, które wypracowałem przy dziesiątkach projektów."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 20.0,
+          "text": "I uwaga, kolejność tych kroków jest kluczowa."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 28.0,
+          "text": "Często widzę firmy, które zaczynają od trenowania modelu albo zatrudniania data scientistów, a potem zastanawiają się nad problemem do rozwiązania."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 32.0,
+          "text": "To jak budowanie domu od dachu."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 34.0,
+          "text": "Zaczynamy od zdefiniowania problemu."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 38.0,
+          "text": "I nie, wdrożenie AI to nie jest problem."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 45.0,
+          "text": "Problem to np. zmniejszenie liczby zwrotów o 30% albo skrócenie czasu obsługi klienta o połowę."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 47.0,
+          "text": "Potem szukamy danych."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 48.0,
+          "text": "I tu ciekawostka."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 54.0,
+          "text": "Czasem na tym etapie okazuje się, że projekt nie ma sensu, bo po prostu nie mamy odpowiednich danych."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 58.0,
+          "text": "Lepiej wiedzieć to na początku niż po wydaniu budżetu."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 61.0,
+          "text": "Krok trzeci to często pomijany, ale kluczowy element."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 64.0,
+          "text": "Próba rozwiązania problemu bez AI."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 71.0,
+          "text": "Czasem proste reguły if-else dają 80% rezultatu przy 20% wysiłku."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 79.0,
+          "text": "Dopiero potem przechodzimy do tworzenia zabezpieczeń, trenowania modelu, zbierania feedbacku i monitorowania wyników."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 81.0,
+          "text": "Ten cykl nie jest liniowy."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 86.0,
+          "text": "Często wracamy do poprzednich kroków, uczymy się i dostosowujemy podejście."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 90.0,
+          "text": "Ale zawsze zaczynamy od jasno zdefiniowanego problemu biznesowego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 90.0,
+      "end_seconds": 178.0,
+      "start_time": "00:01:30",
+      "end_time": "00:02:58",
+      "text": "W kolejnych częściach przejdziemy przez każdy z tych elementów szczegółowo, pokazując konkretne przykłady i narzędzia, które możecie zastosować w swoich projektach. Zacznijmy od zdefiniowania problemu. Jak już pewnie zauważyliście, kładę na to szczególny nacisk. Aby się nie powtarzać i dać Wam konkretne narzędzie, omówimy sobie prosty framework RIGC, który stworzyłem, żeby odpowiedzieć sobie na pytanie, czy dany problem nadaje się dla AI. Nawiązując do popularnych memów o RIGCZ, czyli rozum i godność człowieka, stworzyłem podobny skrót dla projektów AI - RIGC. Tak jak RIGCZ określa, czy ktoś ma rozum, tak RIGC pomoże nam określić, czy nasz projekt AI ma sens. RIGC składa się z czterech kluczowych elementów. R jak relevant, czyli istotność, czyli czy projekt bezpośrednio wpływa na kluczowe cele biznesowe. I jak impactful, czyli wpływ, czy możemy wymiernie określić potencjalne korzyści z tego projektu. G jak grounded in data, czyli oparcie w danych, czy mamy dane potrzebne do realizacji. I wreszcie C, compatible, kompatybilność, czy rozwiązanie zintegruje się z obecnymi operacjami naszej firmy. Zobaczmy, jak to działa w praktyce na przykładzie hipotetycznej firmy telekomunikacyjnej, która chciała wdrożyć chatbota do obsługi klienta. Relevant? Jak najbardziej. Firma miała problem z poziomem satysfakcji klientów, a czas odpowiedzi był kluczowym czynnikiem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 98.0,
+          "text": "W kolejnych częściach przejdziemy przez każdy z tych elementów szczegółowo, pokazując konkretne przykłady i narzędzia, które możecie zastosować w swoich projektach."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 101.0,
+          "text": "Zacznijmy od zdefiniowania problemu."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 105.0,
+          "text": "Jak już pewnie zauważyliście, kładę na to szczególny nacisk."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 117.0,
+          "text": "Aby się nie powtarzać i dać Wam konkretne narzędzie, omówimy sobie prosty framework RIGC, który stworzyłem, żeby odpowiedzieć sobie na pytanie, czy dany problem nadaje się dla AI."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 124.0,
+          "text": "Nawiązując do popularnych memów o RIGCZ, czyli rozum i godność człowieka, stworzyłem podobny skrót dla projektów AI - RIGC."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 132.0,
+          "text": "Tak jak RIGCZ określa, czy ktoś ma rozum, tak RIGC pomoże nam określić, czy nasz projekt AI ma sens."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 134.0,
+          "text": "RIGC składa się z czterech kluczowych elementów."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 140.0,
+          "text": "R jak relevant, czyli istotność, czyli czy projekt bezpośrednio wpływa na kluczowe cele biznesowe."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 147.0,
+          "text": "I jak impactful, czyli wpływ, czy możemy wymiernie określić potencjalne korzyści z tego projektu."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 153.0,
+          "text": "G jak grounded in data, czyli oparcie w danych, czy mamy dane potrzebne do realizacji."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 161.0,
+          "text": "I wreszcie C, compatible, kompatybilność, czy rozwiązanie zintegruje się z obecnymi operacjami naszej firmy."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 170.0,
+          "text": "Zobaczmy, jak to działa w praktyce na przykładzie hipotetycznej firmy telekomunikacyjnej, która chciała wdrożyć chatbota do obsługi klienta."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 172.0,
+          "text": "Relevant? Jak najbardziej."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 178.0,
+          "text": "Firma miała problem z poziomem satysfakcji klientów, a czas odpowiedzi był kluczowym czynnikiem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 178.0,
+      "end_seconds": 267.0,
+      "start_time": "00:02:58",
+      "end_time": "00:04:27",
+      "text": "Chatbot bezpośrednio wspierał ich strategiczny cel poprawy doświadczenia klienta. Impactful? Liczby mówiły same za siebie. Analiza pokazała, że natychmiastowe odpowiedzi na częste pytania mogły znacząco odciążyć zespół i poprawić satysfakcję klientów. Pomyślcie, każda minuta zaoszczędzona w trakcie czasu odpowiedzi bezpośrednio przekłada się na doświadczenie klienta. Grounded and data? Tu często firmy się potykają, ale ten telekom miał asa w rękawie. Lata szczegółowo zapisanych interakcji z obsługą klienta. Tak, dane wymagały czyszczenia, ale fundamenty były solidne. I wreszcie Compatible. Istniejąca platforma obsługi klienta mogła być zintegrowana z rozwiązaniem chatbota, choć wymagało to pewnych dostosowań w procesach pracy. Ta systematyczna analiza dała im pewność, by działać, ale jest tu kluczowy wniosek. Bez któregokolwiek z tych elementów projekt mógł się nie udać. Gdyby nie mieli historycznych danych z czatów, albo gdyby ich systemy nie mogły zintegrować rozwiązania, rozmawialibyśmy o zupełnie innym wyniku. Użyteczność RIGC tkwi w prostocie. Nie potrzebujecie skomplikowanych kalkulacji czy niekończących się spotkań. Tylko cztery proste pytania, które mogą uchronić przed inwestowaniem w niewłaściwe rozwiązania. Zobaczmy teraz inny przykład zastosowania tego frameworku. Wyszukiwanie produktów za pomocą obrazu w sklepie internetowym. Brzmi świetnie, prawda? Ale diabeł tkwi w szczegółach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 182.0,
+          "text": "Chatbot bezpośrednio wspierał ich strategiczny cel poprawy doświadczenia klienta."
+        },
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 186.0,
+          "text": "Impactful? Liczby mówiły same za siebie."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 193.0,
+          "text": "Analiza pokazała, że natychmiastowe odpowiedzi na częste pytania mogły znacząco odciążyć zespół i poprawić satysfakcję klientów."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 200.0,
+          "text": "Pomyślcie, każda minuta zaoszczędzona w trakcie czasu odpowiedzi bezpośrednio przekłada się na doświadczenie klienta."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 202.0,
+          "text": "Grounded and data?"
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 206.0,
+          "text": "Tu często firmy się potykają, ale ten telekom miał asa w rękawie."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 210.0,
+          "text": "Lata szczegółowo zapisanych interakcji z obsługą klienta."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 214.0,
+          "text": "Tak, dane wymagały czyszczenia, ale fundamenty były solidne."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 216.0,
+          "text": "I wreszcie Compatible."
+        },
+        {
+          "start_seconds": 216.0,
+          "end_seconds": 224.0,
+          "text": "Istniejąca platforma obsługi klienta mogła być zintegrowana z rozwiązaniem chatbota, choć wymagało to pewnych dostosowań w procesach pracy."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 229.0,
+          "text": "Ta systematyczna analiza dała im pewność, by działać, ale jest tu kluczowy wniosek."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 233.0,
+          "text": "Bez któregokolwiek z tych elementów projekt mógł się nie udać."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 242.0,
+          "text": "Gdyby nie mieli historycznych danych z czatów, albo gdyby ich systemy nie mogły zintegrować rozwiązania, rozmawialibyśmy o zupełnie innym wyniku."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 245.0,
+          "text": "Użyteczność RIGC tkwi w prostocie."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 249.0,
+          "text": "Nie potrzebujecie skomplikowanych kalkulacji czy niekończących się spotkań."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 256.0,
+          "text": "Tylko cztery proste pytania, które mogą uchronić przed inwestowaniem w niewłaściwe rozwiązania."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 259.0,
+          "text": "Zobaczmy teraz inny przykład zastosowania tego frameworku."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 263.0,
+          "text": "Wyszukiwanie produktów za pomocą obrazu w sklepie internetowym."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 264.0,
+          "text": "Brzmi świetnie, prawda?"
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 267.0,
+          "text": "Ale diabeł tkwi w szczegółach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 267.0,
+      "end_seconds": 355.0,
+      "start_time": "00:04:27",
+      "end_time": "00:05:55",
+      "text": "Relevant? Na pierwszy rzut oka wygląda obiecująco. Inicjatywa faktycznie wpisuje się w strategiczny cel firmy. Chcemy zwiększyć satysfakcję i konwersję użytkowników poprzez lepszą personalizację. Więc ten element możemy zaliczyć na zielono. Impactful? Tu zaczynają się schody. Owszem, to innowacyjne rozwiązanie, które mogłoby wyróżnić nas na rynku, ale brakuje nam twardych danych wskazujących, że użytkownicy faktycznie chcieliby z tego korzystać i że przełoży się to na większą sprzedaż. To klasyczny przykład rozwiązania w poszukiwaniu problemu. Grounded in data? I tu trafiamy na ścianę. Choć mamy zdjęcia produktów, to brakuje nam kluczowych metadanych potrzebnych do skutecznego wytrenowania modelu. To trochę jak próba nauczenia kogoś języka obcego bez słownika. Teoretycznie możliwe, ale praktycznie bardzo trudne i nieefektywne. I jasne, moglibyśmy spróbować obejść ten problem integrując zewnętrzne API jak Vertex AI do automatycznego tagowania produktów. Ale to nie tylko dodatkowo komplikuje cały projekt, ale też znacząco podnosi koszty operacyjne. Zamiast rozwiązywać jeden problem, dokładamy sobie kolejne, i techniczne, i finansowe. To dobry przykład tego, jak próba obejścia braku danych może prowadzić do jeszcze większej złożoności projektu. Czasem lepiej przyznać, że nie jesteśmy jeszcze gotowi na dane rozwiązanie, niż budować skomplikowaną konstrukcję workaroundów. I wreszcie Compatible.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 270.0,
+          "text": "Relevant? Na pierwszy rzut oka wygląda obiecująco."
+        },
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 273.0,
+          "text": "Inicjatywa faktycznie wpisuje się w strategiczny cel firmy."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 279.0,
+          "text": "Chcemy zwiększyć satysfakcję i konwersję użytkowników poprzez lepszą personalizację."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 281.0,
+          "text": "Więc ten element możemy zaliczyć na zielono."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 285.0,
+          "text": "Impactful? Tu zaczynają się schody."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 298.0,
+          "text": "Owszem, to innowacyjne rozwiązanie, które mogłoby wyróżnić nas na rynku, ale brakuje nam twardych danych wskazujących, że użytkownicy faktycznie chcieliby z tego korzystać i że przełoży się to na większą sprzedaż."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 302.0,
+          "text": "To klasyczny przykład rozwiązania w poszukiwaniu problemu."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 306.0,
+          "text": "Grounded in data? I tu trafiamy na ścianę."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 312.0,
+          "text": "Choć mamy zdjęcia produktów, to brakuje nam kluczowych metadanych potrzebnych do skutecznego wytrenowania modelu."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 315.0,
+          "text": "To trochę jak próba nauczenia kogoś języka obcego bez słownika."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 319.0,
+          "text": "Teoretycznie możliwe, ale praktycznie bardzo trudne i nieefektywne."
+        },
+        {
+          "start_seconds": 319.0,
+          "end_seconds": 327.0,
+          "text": "I jasne, moglibyśmy spróbować obejść ten problem integrując zewnętrzne API jak Vertex AI do automatycznego tagowania produktów."
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 333.0,
+          "text": "Ale to nie tylko dodatkowo komplikuje cały projekt, ale też znacząco podnosi koszty operacyjne."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 339.0,
+          "text": "Zamiast rozwiązywać jeden problem, dokładamy sobie kolejne, i techniczne, i finansowe."
+        },
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 346.0,
+          "text": "To dobry przykład tego, jak próba obejścia braku danych może prowadzić do jeszcze większej złożoności projektu."
+        },
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 354.0,
+          "text": "Czasem lepiej przyznać, że nie jesteśmy jeszcze gotowi na dane rozwiązanie, niż budować skomplikowaną konstrukcję workaroundów."
+        },
+        {
+          "start_seconds": 354.0,
+          "end_seconds": 355.0,
+          "text": "I wreszcie Compatible."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 355.0,
+      "end_seconds": 442.0,
+      "start_time": "00:05:55",
+      "end_time": "00:07:22",
+      "text": "Technicznie rzecz biorąc moglibyśmy to zaimplementować w naszej aplikacji mobilnej, ale wymagałoby to znaczących nakładów finansowych i zasobów technicznych. To nie jest coś, co zrobimy w jeden weekend z programistą. W przeciwieństwie do naszego pierwszego przykładu z chatbotem, ten projekt nie przechodzi w frameworku RIGC. Szczególnie czerwona flaga przy danych powinna nas zatrzymać. To klasyczny przykład sytuacji, gdzie lepiej poczekać i najpierw zainwestować w uporządkowanie danych niż rzucać się na ambitne wdrożenie bez solidnych fundamentów. Pamiętajcie, RIGC to nie tylko narzędzie do oceny projektów, ale też mapa drogowa pokazująca, co musimy naprawić, zanim ruszymy z implementacją. W tym przypadku zamiast forsować wdrożenie za wszelką cenę, powinniśmy skupić się na budowie solidnej bazy metadanych produktowych. Proponuję trzy proste reguły kciuka, które pomogą szybko ocenić, czy dany problem faktycznie nadaje się do rozwiązania przez machine learning. Pierwsza reguła – personalizacja czy customizacja. Jest zasadnicza różnica między pozwalaniem użytkownikom na ręczne dostosowywanie czegoś, czyli customizacja, a automatycznym dostosowywaniem się do ich zachowań, czyli personalizacją. Jeśli użytkownik sam może łatwo ustawić swoje preferencje, machine learning prawdopodobnie nie jest potrzebny. Ale jeśli wzorce są zbyt złożone lub zmieniają się w czasie, to dobry kandydat dla machine learning.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 364.0,
+          "text": "Technicznie rzecz biorąc moglibyśmy to zaimplementować w naszej aplikacji mobilnej, ale wymagałoby to znaczących nakładów finansowych i zasobów technicznych."
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 368.0,
+          "text": "To nie jest coś, co zrobimy w jeden weekend z programistą."
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 374.0,
+          "text": "W przeciwieństwie do naszego pierwszego przykładu z chatbotem, ten projekt nie przechodzi w frameworku RIGC."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 377.0,
+          "text": "Szczególnie czerwona flaga przy danych powinna nas zatrzymać."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 386.0,
+          "text": "To klasyczny przykład sytuacji, gdzie lepiej poczekać i najpierw zainwestować w uporządkowanie danych niż rzucać się na ambitne wdrożenie bez solidnych fundamentów."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 395.0,
+          "text": "Pamiętajcie, RIGC to nie tylko narzędzie do oceny projektów, ale też mapa drogowa pokazująca, co musimy naprawić, zanim ruszymy z implementacją."
+        },
+        {
+          "start_seconds": 395.0,
+          "end_seconds": 404.0,
+          "text": "W tym przypadku zamiast forsować wdrożenie za wszelką cenę, powinniśmy skupić się na budowie solidnej bazy metadanych produktowych."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 412.0,
+          "text": "Proponuję trzy proste reguły kciuka, które pomogą szybko ocenić, czy dany problem faktycznie nadaje się do rozwiązania przez machine learning."
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 417.0,
+          "text": "Pierwsza reguła – personalizacja czy customizacja."
+        },
+        {
+          "start_seconds": 417.0,
+          "end_seconds": 428.0,
+          "text": "Jest zasadnicza różnica między pozwalaniem użytkownikom na ręczne dostosowywanie czegoś, czyli customizacja, a automatycznym dostosowywaniem się do ich zachowań, czyli personalizacją."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 434.0,
+          "text": "Jeśli użytkownik sam może łatwo ustawić swoje preferencje, machine learning prawdopodobnie nie jest potrzebny."
+        },
+        {
+          "start_seconds": 434.0,
+          "end_seconds": 442.0,
+          "text": "Ale jeśli wzorce są zbyt złożone lub zmieniają się w czasie, to dobry kandydat dla machine learning."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 442.0,
+      "end_seconds": 503.0,
+      "start_time": "00:07:22",
+      "end_time": "00:08:23",
+      "text": "Nikt nie chce ręcznie ustawiać swoich preferencji filmowych, ale algorytm może je wywnioskować z historii oglądania. Druga reguła? Rozpoznawanie lub łączenie wzorów. To jak filtr spamu w Waszej skrzynce mailowej. Nikt z nas nie chciałby ręcznie przeglądać każdego maila i sprawdzać, czy to spam, zwłaszcza, że oszuści ciągle wymyślają nowe sztuczki. Machine Learning świetnie sobie z tym radzi, bo potrafi rozpoznawać subtelne wzorce w treści, nagłówkach i zachowaniu nadawców, automatycznie dostosowując się do nowych typów spamu. I wreszcie trzecia reguła, powtarzalna sekwencja akcji. Weźmy obsługę klienta w Uberze, gdy zgłaszacie problem z przejazdem. Gdyby to był prosty, powtarzalny proces, np. jeśli kierowca się spóźnił, zwróć 10%, wystarczyłyby proste reguły if-else. Ale rzeczywistość jest bardziej skomplikowana. Trzeba wziąć pod uwagę historię klienta, typ problemu, lokalizację, porę dnia, warunki pogodowe i wiele innych czynników. Tu machine learning może pomóc zadecydować, jaką formę rekompensaty zaproponować, bazując na tysiącach podobnych przypadków i ich rozwiązań.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 442.0,
+          "end_seconds": 449.0,
+          "text": "Nikt nie chce ręcznie ustawiać swoich preferencji filmowych, ale algorytm może je wywnioskować z historii oglądania."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 452.0,
+          "text": "Druga reguła? Rozpoznawanie lub łączenie wzorów."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 455.0,
+          "text": "To jak filtr spamu w Waszej skrzynce mailowej."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 462.0,
+          "text": "Nikt z nas nie chciałby ręcznie przeglądać każdego maila i sprawdzać, czy to spam, zwłaszcza, że oszuści ciągle wymyślają nowe sztuczki."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 473.0,
+          "text": "Machine Learning świetnie sobie z tym radzi, bo potrafi rozpoznawać subtelne wzorce w treści, nagłówkach i zachowaniu nadawców, automatycznie dostosowując się do nowych typów spamu."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 476.0,
+          "text": "I wreszcie trzecia reguła, powtarzalna sekwencja akcji."
+        },
+        {
+          "start_seconds": 476.0,
+          "end_seconds": 480.0,
+          "text": "Weźmy obsługę klienta w Uberze, gdy zgłaszacie problem z przejazdem."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 488.0,
+          "text": "Gdyby to był prosty, powtarzalny proces, np. jeśli kierowca się spóźnił, zwróć 10%, wystarczyłyby proste reguły if-else."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 491.0,
+          "text": "Ale rzeczywistość jest bardziej skomplikowana."
+        },
+        {
+          "start_seconds": 491.0,
+          "end_seconds": 498.0,
+          "text": "Trzeba wziąć pod uwagę historię klienta, typ problemu, lokalizację, porę dnia, warunki pogodowe i wiele innych czynników."
+        },
+        {
+          "start_seconds": 498.0,
+          "end_seconds": 503.0,
+          "text": "Tu machine learning może pomóc zadecydować, jaką formę rekompensaty zaproponować, bazując na tysiącach podobnych przypadków i ich rozwiązań."
+        }
+      ]
+    }
+  ]
+}

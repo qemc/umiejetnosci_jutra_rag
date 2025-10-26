@@ -1,0 +1,582 @@
+00:06 Witaj na lekcji dotyczącej
+praktycznego wykorzystania narzędzia Notebook LM
+00:10 w codziennej pracy.
+00:12 Nazywam się Przemek Modrzewski
+i od ponad 10 lat pracuję
+00:15 z największymi klientami firmy Google
+00:17 w zakresie strategicznego wsparcia i optymalizacji
+działań marketingowych w oparciu o dane.
+00:23 W mojej pracy nieodzownym elementem staje się
+wykorzystanie narzędzi sztucznej inteligencji
+00:28 i w tej lekcji podzielę się z Wami
+moimi doświadczeniami z wykorzystania
+00:33 chyba mojego ulubionego narzędzia AI,
+00:36 jakim jest Notebook LM od Google.
+00:38 Tak więc,
+jeśli macie już zatemperowane ołówki,
+00:41 to zapraszam do oglądania.
+00:44 W Google moim zadaniem
+jest przede wszystkim wsparcie merytoryczne
+00:48 największych klientów firmy w zakresie analityki
+i efektywnego wykorzystania narzędzi reklamowych
+00:52 w ekosystemie Google.
+00:54 Moja praca polega na analizowaniu
+różnego rodzaju danych,
+00:58 dokumentów technicznych
+i wyników z licznych spotkań,
+01:01 aby tworzyć rekomendacje i opracowanie.
+01:04 To wszystko po to,
+aby moi klienci mogli prowadzić
+01:07 bardziej efektywne działania marketingowe
+dla swoich biznesów.
+01:11 Choć lubię analizować dane, wiele zadań
+01:14 takich jak czytanie technicznej dokumentacji
+czy tworzenie notatek,
+01:17 jest dla mnie dość czasochłonne
+i przede wszystkim monotonne.
+01:21 Dlatego zacząłem szukać sposobu
+na zautomatyzowanie tych powtarzalnych czynności.
+01:25 Kiedy został nam przedstawiony Notebook LM,
+01:28 wiedziałem, że to będzie moje główne narzędzie
+wsparcia do zwiększania efektywności mojej pracy
+01:33 i zmniejszania ilości
+monotonnych powtarzalnych czynności.
+01:37 Zachowując przy tym oczywiście pewność,
+01:40 że Notebook LM nie wychodzi
+poza wyznaczone przeze mnie granice merytoryczne.
+01:44 To do czego najczęściej
+właśnie wykorzystuję to narzędzie,
+01:48 to przede wszystkim analizowanie dokumentacji
+technicznych Google Analytics
+01:52 i Google Ads oraz innych narzędzi,
+01:55 odpowiadanie na maile i pytania moich klientów,
+01:58 tworzenie materiałów edukacyjnych,
+no i podsumowywanie spotkań
+02:02 i tworzenie notatek z tych spotkań.
+02:05 Będziemy teraz pracować
+na moim przykładzie z życia Googlersa,
+02:08 opiekującego się zaawansowanymi klientami,
+02:11 którzy mają różne wyzwania związane
+z codzienną pracą z kampaniami reklamowymi
+02:16 i narzędziami analitycznymi.
+02:18 Te wyzwania najczęściej rozwiązujemy
+na wielu spotkaniach albo w wątkach mailowych.
+02:23 Tutaj dużym wyzwaniem
+często omawianym z moimi klientami
+02:26 jest prowadzenie kampanii związanych
+z promocją firmowych aplikacji mobilnych.
+02:32 Jak być może wiesz, świat aplikacji mobilnych
+jest coraz bardziej istotniejszy dla biznesu
+02:38 i większości dużych firm,
+02:39 ale też coraz częściej
+także dla średnich biznesów,
+02:43 które coraz częściej decydują się
+na posiadanie własnej aplikacji mobilnej.
+02:47 Jest to trend marketingowy,
+za którym wszyscy w tej chwili gonią,
+02:52 bo aplikacja mobilna jest wielokrotnie
+bardziej efektywnym kanałem marketingowym
+02:56 w zakresie sprzedaży
+niż zwykła strona internetowa.
+02:59 No ale niewiele firm wciąż wie,
+jak tworzyć efektywne kampanie marketingowe
+03:04 do promowania aplikacji,
+no i tutaj właśnie wchodzę ja.
+03:08 Zatem to, co planuję zrobić,
+to wyposażyć moich klientów w najlepsze praktyki
+03:13 i sprawdzone rozwiązania
+do rozpoczęcia prowadzenia
+03:17 efektywnych kampanii
+promocji aplikacji mobilnej w Google.
+03:21 W takim przypadku muszę zebrać informacje
+z co najmniej kilku źródeł,
+03:26 np. oficjalnych stron pomocy Google,
+ale też z dokumentacji wewnętrznych,
+03:31 gdzie zbieramy wszystkie wnioski
+i najlepsze praktyki z całego świata,
+03:35 aby później móc pomóc naszym klientom
+i dzielić się z nimi najlepszymi praktykami.
+03:40 No i oczywiście potrzebuję przejrzeć
+też całą dokumentację techniczną,
+03:44 dotyczącą prowadzenia tego rodzaju kampanii.
+03:46 No trochę tego będzie.
+03:49 Po wstępnych oględzinach w tym przypadku
+mam do przejrzenia około 100 dokumentów
+03:53 i linków zebranych na dany temat.
+03:55 No to teraz tylko to przejrzeć wszystko,
+03:57 zrobić notatki, potem stworzyć,
+napisać przewodnik i gotowe.
+04:02 W normalnych warunkach
+pewnie zajęłoby mi to około tygodnia pracy.
+04:05 Pracy, która jest żmudna i czasochłonna.
+04:08 Czyli coś czego najbardziej nie lubię.
+04:10 No i tutaj pojawia się Notebook LM
+04:12 i jeszcze parę innych
+rozwiązań sztucznej inteligencji.
+04:16 Poza Notebookiem w tym przypadku
+wykorzystam jeszcze takie rozwiązania jak Gemini
+04:21 oraz jedno narzędzie ze stajni Google Cloud.
+04:25 Zaraz przejdziemy cały proces krok po kroku
+04:28 i tutaj przekonasz się
+jakie to może być łatwe, proste i efektywne.
+04:33 To to przechodzimy do meritum.
+04:35 Jak pewnie już wiesz jedną z najlepszych
+cech Notebooka LM jest to,
+04:39 że pozwala zadawać pytania w języku naturalnym
+dotyczące przesłanych dokumentów.
+04:43 Pytania można zadawać na różne sposoby.
+04:45 Można zasugerować się pytaniami,
+które są podane jako przykłady,
+04:51 ale można też oczywiście
+zadawać własne pytania w okienku czatu.
+04:55 Na przykład ja tutaj od razu chcę wygenerować
+04:58 listę najlepszych praktyk w zakresie
+tworzenia kampanii do promocji aplikacji.
+05:02 I tutaj po prostu pytam narzędzie w prosty sposób
+05:06 o utworzenie pewnego
+podsumowania z dodanych dokumentów.
+05:10 Zwróćcie uwagę, że moje polecenie jest napisane
+w bardzo powiedzmy to niechlujny sposób.
+05:18 Mieszanka polskiego i angielskiego,
+i dodatkowo z takim akronimem ACi,
+05:22 co oznacza App Campaign for Installs.
+05:25 Jednak, jak jasno widać, nasz notatnik
+poradził sobie z tym pytaniem całkiem nieźle
+05:31 i podał obszerną listę najlepszych praktyk
+tworzenia kampanii do promocji aplikacji.
+05:36 Tutaj warto zwrócić uwagę,
+że oprócz prostego udzielenia odpowiedzi,
+05:41 Notebook LM zawiera szczegółowe cytaty
+pokazujące skąd wziął odpowiedź.
+05:45 Są one pokazywane jako małe cyfry
+w takich szarych owalach obok informacji.
+05:50 Po najechaniu kursorem lub kliknięciu numeru
+pojawia się konkretne miejsce w dokumentach,
+05:56 które dodaliśmy,
+skąd ten dany pomysł został wzięty.
+06:01 Oprócz zadawania samych pytań możesz poprosić
+sztuczną inteligencję o generowanie pomysłów.
+06:06 Jako przykład poprośmy sztuczną inteligencję
+o burzę mózgów w zakresie najczęstszych błędów
+06:13 podczas tworzenia kampanii promocji aplikacji.
+06:15 Chwila oczekiwania i gotowe.
+06:18 W ten sposób możemy eksplorować
+naszą bazę w dowolny sposób,
+06:22 bez obawy, że sztuczna inteligencja
+posłuży się jakimiś nieznanymi nam zasobami
+06:26 albo będzie halucynować.
+06:28 Z kolei jeśli zapytamy o zagadnienia,
+których nie ma w materiałach,
+06:32 notatnik także nam o tym powie.
+06:34 Zwróć uwagę,
+że strona czatu jest tymczasowa.
+06:37 Po zamknięciu lub odświeżeniu przeglądarki
+czat zniknie.
+06:40 Jeśli chcesz zachować jakąkolwiek część rozmowy,
+zapisz dane wejściowe jako notatka,
+06:46 klikając zapisz do notatki w prawym dolnym rogu
+każdej odpowiedzi sztucznej inteligencji.
+06:52 No dobrze, ale jak pewnie widzicie,
+te teksty i materiały wygenerowane przez notatnik
+06:57 są dość suche.
+06:59 Może jak ktoś zna się
+bardzo dobrze na danym temacie,
+07:03 to wyciągnie dla siebie to, co potrzebuje.
+07:05 Gorzej, jeśli chcemy wysłać
+takie materiały do osób,
+07:08 które nie są specjalistami w danej dziedzinie
+albo potrzebują trochę mniej surowej treści.
+07:13 I tutaj właśnie przychodzi
+nam z pomocą funkcja tworzenia podcastów.
+07:18 Sama koncepcja podcastu
+o zadanym temacie jest dla mnie rewolucyjna,
+07:23 gdyż forma przekazu,
+jaką jest rozmowa dwóch osób na dany temat,
+07:28 gdzie jeszcze rozmówcy próbują
+temat przybliżyć w łatwo przyswajalny sposób,
+07:34 rozmawiając i operując przykładami,
+07:36 jest według mnie jedną
+z najlepiej przyswajalnych form nowej wiedzy.
+07:40 Zwłaszcza jeśli słuchacz
+nie jest w danej dziedzinie ekspertem.
+07:44 Funkcja podcastu w Notatniku LM to coś więcej
+niż oprogramowanie do zamiany tekstu na mowę.
+07:49 Podcast nie jest transkrypcją werbalną.
+07:52 Zamiast tego jest to rozmowa
+między dwoma gospodarzami
+07:55 omawiającymi kluczowe punkty dokumentów.
+07:57 Głosy są niezwykle ludzkie i emocjonalne.
+08:00 Spróbujmy teraz
+wygenerować podcast z naszych dokumentów.
+08:04 Możemy od razu rozpocząć tworzenie podcastu,
+08:06 klikając na niego
+albo spróbować dodać swoje zalecenia
+08:09 i oczekiwania co do treści naszej rozmowy.
+08:12 Na przykład na czym mają się skupiać rozmówcy,
+a jakie tematy po prostu pomijać.
+08:16 Można też wskazać jakąś konkretną grupę odbiorców,
+do której ten podcast będzie skierowany.
+08:21 Jeśli dodamy już rekomendacje,
+co nie jest w ogóle obowiązkowe,
+08:26 wystarczy następnie nacisnąć przycisk generuj
+i po kilku minutach materiał będzie stworzony.
+08:30 No i tutaj mamy gotowy podcast.
+08:33 Możemy go oczywiście
+przesłuchać od razu w interfejsie
+08:36 albo pobrać go jako plik w formie audio.
+08:39 Warto tutaj pamiętać, że podcast nie obejmuje
+wszystkich treści z naszych załadowanych źródeł.
+08:44 Zamiast tego sztuczna inteligencja decyduje,
+08:46 które części
+są najważniejsze do omówienia i je omawia.
+08:49 Jeśli po utworzeniu podcastu
+jego treść jest dla nas niesatysfakcjonująca,
+08:54 możemy go usunąć,
+dodać dodatkowe rekomendacje
+08:57 i wygenerować kolejny materiał.
+09:00 Co do samej możliwości tworzenia podcastu,
+09:02 uważam, że ta opcja
+jest genialna w swojej prostocie,
+09:05 a treści i sposób przekazu obu rozmówców
+jest bardzo naturalny.
+09:10 Praktycznie brzmi to totalnie
+jakby rozmawiały dwie prawdziwe osoby.
+09:14 Super.
+09:16 No dobrze, ale wracając
+do naszego zadania tworzenia przewodnika.
+09:19 Podcast jednak nie do końca jest tym,
+co potrzebuję przekazać moim klientom.
+09:24 Oczywiście mogę im wysłać
+dany materiał do przesłuchania,
+09:28 co zresztą często też robię,
+09:29 ale jednak ma to swoje ograniczenia.
+09:32 Możemy naszym notatnikiem
+podzielić się z innymi użytkownikami,
+09:37 ale pamiętaj tylko,
+że jeśli posiadasz darmową wersję,
+09:40 to podzielisz się także
+wszystkimi informacjami o źródłach,
+09:44 które dodałeś do notatnika.
+09:46 W wersji premium możesz udostępnić tutaj
+tylko czat bez udostępniania źródeł,
+09:52 co może być też często krytyczne
+w wielu przypadkach,
+09:55 np. przy udzielaniu dostępu
+do bazy wiedzy firmy, klientom,
+10:00 gdzie znajdują się na przykład materiały,
+których nie należy udostępniać publicznie,
+10:05 ale chcemy dzielić się
+informacjami pewnymi z naszymi klientami.
+10:10 A wracając do naszego materiału.
+10:12 Mimo że został on omówiony
+w naprawdę przystępny sposób,
+10:16 to jest to jednak materiał głosowy,
+co nie zawsze jest przydatne w każdej sytuacji.
+10:22 W związku z tym, aby dopasować jeszcze lepiej
+dany materiał pod moje potrzeby biznesowe,
+10:28 posłużę się dodatkowymi rozwiązaniami,
+takimi jak Google Cloud i Gemini.
+10:33 Tutaj muszę wyraźnie powiedzieć,
+10:35 że mimo,
+że Google Cloud to bardzo rozbudowany system,
+10:37 to nie musimy my jako marketerzy
+się go w ogóle bać.
+10:41 Zapewniam Was, że większość z opcji
+nie jest wcale skomplikowana w obsłudze
+10:46 i daje ogromne dodatkowe możliwości
+nie tylko w analityce,
+10:49 ale także w marketingu.
+10:51 Zresztą zaraz przekonasz się o tym osobiście.
+10:54 To, co chcę na tym etapie
+przede wszystkim osiągnąć,
+10:57 to wykorzystać przyjazny materiał w formie rozmowy
+11:00 do przygotowania
+przydatnych materiałów edukacyjnych.
+11:02 Tak samo użytecznych jak nasz podcast.
+11:04 Przyjaznym i łatwym językiem o trudnych sprawach,
+jak to się teraz mówi.
+11:09 Ponieważ rozmowa jest nagrana,
+11:11 to potrzebuję na początku stworzyć transkrypcję
+tej rozmowy w formie pliku tekstowego.
+11:15 No i właśnie w tym celu
+wykorzystamy funkcję Google Cloud,
+11:18 pozwalającą na właśnie takie formatowanie treści.
+11:22 Będzie to funkcja Speech to Text.
+11:25 Wystarczy wyszukać ją w wyszukiwarce
+lub bezpośrednio w konsoli Google Cloud.
+11:30 A jeśli nie masz jeszcze konta w Google Cloud
+to możesz je otworzyć w kilku prostych krokach
+11:36 i to nic nie kosztuje.
+11:37 A na pierwsze zapoznanie się z produktami
+spod parasola Google Cloud,
+11:41 każdy nowy użytkownik
+otrzymuje 300 dolarów kredytów,
+11:45 co w mojej ocenie naprawdę pozwala na
+przetestowanie większości dostępnych tam narzędzi.
+11:50 W tym oczywiście narzędzia Speech to Text.
+11:53 Oczywiście możesz użyć innych narzędzi
+do transkrypcji, jeśli je znasz i używasz,
+11:58 ale polecam zapoznać się
+z ekosystemem Google Cloud,
+12:01 bo jest tam wiele narzędzi
+związanych ze sztuczną inteligencją,
+12:04 które są naprawdę warte poznania.
+12:06 Google Cloud i model sztucznej inteligencji
+potrzebuje trochę czasu,
+12:11 aby przerobić cały ten nasz
+materiał audio na tekst,
+12:14 ale jak już to zrobi,
+to dostaniemy odpowiednią informację w interfejsie
+12:17 i nasza transkrypcja
+będzie widoczna w podziale na przedziały czasowe.
+12:22 Na końcu cały tekst możemy zapisać
+i pobrać w formacie tekstowym TXT na nasz dysk.
+12:28 W ten sposób
+mam pełną transkrypcję w formacie tekstowym
+12:31 i możemy ją dalej wykorzystać do tworzenia
+treści na bazie transkrypcji naszego podcastu.
+12:37 Aby taką transkrypcję
+dobrze wykorzystać w formie pisanej,
+12:41 musimy go trochę podrasować,
+12:43 po prostu, żeby się ten nasz tekst łatwo czytało.
+12:45 Transkrypcja rozmowy
+nie jest najwygodniejszą formą do czytania.
+12:49 I tu w tym celu posłuży mi Gemini,
+gdzie załaduję plik tekstowy
+12:53 i będę mógł go wykorzystać na wiele sposobów.
+12:56 Nasz tekst to jest ciągle
+po prostu wywiad w formie pisemnej,
+13:00 dlatego to, co zrobimy teraz,
+13:02 to zlecę stworzenie
+przewodnika dla początkujących albo artykułu,
+13:06 który będzie można przeczytać w wygodny sposób.
+13:09 I teraz może paść takie pytanie,
+13:12 dlaczego wykonałem całą
+tę omawianą przez nas pracę tylko po to,
+13:15 aby stworzyć tekst, który mógłby
+zostać wygenerowany bezpośrednio przez czat.
+13:19 Bez całej tej gimnastyki z podcastem,
+z transkrypcją, prawda?
+13:23 Zrobiłem to dokładnie w ten sposób,
+13:25 bo dzięki takiemu zabiegowi
+osiągnąłem kilka rzeczy.
+13:28 Przede wszystkim mam jasny, logiczny
+13:30 i przejrzysty tekst
+na podstawie łatwej do przyswojenia rozmowy,
+13:34 tekstu przyjaznego dla każdej osoby
+13:36 niespecjalizującej się
+w kampaniach promocji aplikacji.
+13:39 Po drugie,
+zawartość jest w pełni kontrolowana przeze mnie,
+13:43 bo treść została stworzona na podstawie
+dodanych przeze mnie wcześniej materiałów.
+13:47 To daje mi pewność,
+że treść jest w pełni bezpieczna,
+13:50 bo stworzona jest tylko na podstawie dokumentów,
+które wybrałem ja.
+13:54 I tutaj ważna informacja.
+13:56 Należy pamiętać,
+żeby przy tworzeniu artykułu w Gemini podkreślić,
+14:00 aby AI korzystał tylko z podanego tekstu
+i nie dawał nic od siebie.
+14:06 No i po trzecie, mając dobrą bazę,
+możemy tworzyć różne warianty treści.
+14:11 Na przykład ja stworzyłem artykuł,
+14:13 ale dodatkowo też
+przewodnik krok po kroku dla początkujących
+14:16 na podstawie mojej transkrypcji.
+14:18 Obie te wersje można wysłać klientowi
+według jego preferencji.
+14:22 Tutaj warto dodać,
+że sama wygenerowana treść przez Notebook LM
+14:26 może służyć także
+jako źródło w późniejszych projektach.
+14:29 Ja osobiście często tworzę notatniki oparte
+o wcześniej stworzone podsumowania w Notebooku,
+14:34 co daje wysokiej jakości źródło
+skompilowane z wielu innych źródeł.
+14:38 Tym samym mogę tworzyć
+coraz bardziej zaawansowane w treści notatniki,
+14:41 bez obawy o przeładowanie treścią
+14:43 lub możliwości odbiegania od sedna tematu
+przez sztuczną inteligencję.
+14:47 Oczywiście to wszystko to tylko przykład,
+14:50 ale im bardziej skomplikowane zagadnienie,
+tym ten sposób będzie lepiej działał.
+14:54 A właściwie będą lepiej widoczne
+benefity płynące z takiego podejścia.
+14:58 Ale to nie koniec.
+15:00 Przykładów wykorzystania Notebooka są setki,
+15:03 jeśli nie tysiące obecnie w Internecie.
+15:05 Na przykład kolejnym bardzo często
+wykorzystywanym przeze mnie rozwiązaniem
+15:09 jest wykorzystanie Notebooka
+jako osobistego skryby,
+15:12 czyli osoby, która notuje wszystko,
+co się dzieje na spotkaniach.
+15:16 Znacie pewnie już takie rozwiązania
+jak w przypadku Google Meet,
+15:20 gdzie Gemini może słuchać konwersacji
+i ją później nam podsumować w formie maila.
+15:26 To właśnie tak podobnie wykorzystanie Notebooka,
+ale w nieco szerszym zakresie.
+15:30 Po prostu nagrywam rozmowy biznesowe,
+oczywiście za zgodą wszystkich rozmówców,
+15:34 aby później dodać je jako źródło do notatnika.
+15:37 Osobiście używam aplikacji dyktafonu od Google,
+15:41 gdzie nagrane treści
+mogą mieć od razu transkrypcję.
+15:45 Niestety jeszcze
+nie ma tego w języku polskim, ale walczymy o to.
+15:49 Te nagrania są od razu też widoczne online
+15:51 i można się nimi podzielić z innymi
+15:54 albo po prostu pobrać je
+w formie pliku dźwiękowego w formacie M4A.
+15:58 W ten sposób mogę tworzyć podsumowanie rozmowy
+i podzielić łatwo zadania między rozmówców.
+16:03 Jest to bardzo wygodne,
+16:05 bo nie potrzebuję tutaj
+żadnych specjalnie dedykowanych narzędzi,
+16:08 a wystarczy tylko darmowa
+aplikacja Dyktafonu od Google i Notebook LM.
+16:13 Ale to nie wszystko.
+16:14 Jeśli dodam do mojego nagrania materiały
+merytoryczne dotyczące omawianego tematu,
+16:19 mogę po pierwsze szukać różnic w podejśiu,
+16:22 mogę tworzyć rekomendacje na podstawie
+materiałów i szczegółów naszej rozmowy.
+16:27 I na przykład mogę też
+odnosić się do faktów z materiałów,
+16:30 zlecając stworzenie podsumowania
+dotyczącego omawianego tematu.
+16:35 Jest to dla mnie szczególnie istotne,
+kiedy mam średnio od 7 do 10 spotkań z klientami,
+16:41 gdzie omawiamy bardzo różne zagadnienia.
+16:44 Od strategicznego podejścia do marketingu,
+16:47 przez kwestie analityczne,
+16:50 aż do technicznych i operacyjnych
+zagadnień związanych z marketingiem.
+16:54 Co więcej, dzięki takiemu podejściu
+mogę tworzyć całe podsumowania okresowe,
+16:59 np. kwartalne, co zostało zaplanowane,
+co zostało dowiezione z obu stron
+17:04 i w którą stronę
+mamy iść dalej z naszymi działaniami.
+17:06 Szczerze powiem, że ten sposób
+diametralnie zmienił moje podejście do spotkań.
+17:11 Zazwyczaj każde spotkanie
+kojarzyło mi się z dużym obciążeniem,
+17:15 dlatego że prawie każde właśnie takie spotkanie
+wymagało odniesienia się do omawianego tematu,
+17:20 podsumowanie go,
+zaproponowanie konkretnych rozwiązań itd.
+17:24 Przy odpowiednio dobranych źródłach
+i nagraniu spotkania,
+17:27 praktycznie 80% tej pracy
+obecnie wykonuje za mnie Notebook LM.
+17:32 Ja jedynie muszę zadać odpowiednie prompty,
+17:34 przygotować źródła
+i na końcu wszystko zweryfikować.
+17:37 Dzięki Notebookowi mogę teraz cieszyć się
+na myśl o spotkaniu z ludźmi z branży,
+17:42 aby wymieniać doświadczenia,
+17:44 zamiast spędzać całe godziny
+na żmudnej pracy skryby.
+17:47 Życie jest teraz dużo przyjemniejsze.
+17:50 Na koniec podzielę się z Wami
+jeszcze jednym sposobem,
+17:53 w jaki wykorzystuję Notebooka w mojej pracy.
+17:55 Z uwagi na to, że moja rola obecnie wymaga
+analizowania dużych ilości treści i dokumentów,
+18:01 często technicznych,
+w celu tworzenia przyjaznych
+18:04 i zrozumiałych materiałów edukacyjnych,
+18:06 to Notebook LM stał się dla mnie takim
+game changerem również w tym obszarze.
+18:12 Zawsze dążę do tego, aby każde szkolenie,
+prezentacja czy materiał szkoleniowy
+18:17 albo np. materiał w Help Center
+był tworzony w myśl zasady –
+18:22 prostym językiem o trudnych sprawach.
+18:24 Niestety nierzadko jest zupełnie na odwrót.
+18:27 Wierzę w zasadę,
+jeśli czegoś nie umiem wyjaśnić prostymi słowami,
+18:30 to znaczy,
+że tego do końca nie rozumiem.
+18:33 Może to dość radykalne podejście,
+ale u mnie się sprawdza.
+18:37 Stąd według mnie każdy materiał edukacyjny
+powinien być tworzony w taki sposób,
+18:42 aby każdy mógł go zrozumieć
+na swoim poziomie zaawansowania.
+18:46 I tutaj tworzenie takich materiałów
+nie zawsze jest takie proste,
+18:50 bo wymaga po pierwsze
+dogłębnego zrozumienia tematu,
+18:53 ale też odpowiedniego strategicznego
+i dydaktycznego podejścia z ludzkim pierwiastkiem,
+18:58 zrozumienia odbiorcy.
+19:00 Odkryłem, że Notebook LM
+potrafi być świetnym partnerem
+19:04 do właśnie tworzenia
+takich prostych materiałów do nauki
+19:07 oraz jasnych
+i dobrze ustrukturyzowanych prezentacji.
+19:10 Nawet te dotyczące bardzo trudnych zagadnień.
+19:13 Stąd jeśli tworzę teraz
+plan prezentacji na zadany temat,
+19:16 staram się przede wszystkim znaleźć
+odpowiednie wartościowe materiały w różnej formie,
+19:21 takie jak artykuły,
+książki, czy filmy na YouTube.
+19:24 I dopiero na tej podstawie rozpoczynam prace
+nad strukturą przewodników czy prezentacji,
+19:29 które będą miały przystępną formę.
+19:32 Po wypracowaniu sobie
+odpowiedniej przejrzystej narracji,
+19:37 przenoszę się później do innych narzędzi,
+19:40 takich jak Gemini,
+w celu dalszego budowania narracji lub kontentu.
+19:44 Często też wykonuję ćwiczenie z podcastem,
+19:47 który staram się skonfigurować
+pod odpowiednią grupę odbiorców.
+19:51 Wielokrotnie już sam podcast
+był w stanie zainspirować mnie
+19:54 i nakierować na odpowiedni sposób
+tworzenia materiałów tak,
+19:57 aby był on szczególnie przystępny
+dla danej grupy odbiorców.
+20:01 Mam nadzieję,
+że te przykłady Wam się spodobały
+20:03 i że zrobicie na ich podstawie
+własne eksperymenty.
+20:06 No a może po prostu te przykłady
+będą dobrym zaczynem do innych pomysłów,
+20:11 jak wykorzystać Notebook LM
+do bardziej efektywnej pracy,
+20:14 a w szczególności minimalizowania
+powtarzalnych, czasochłonnych czy żmudnych zadań.
+20:20 Życie zawodowe powinno być twórcze,
+20:22 bo my jako ludzie jesteśmy z natury twórczy
+20:25 i im mniej czasu będziemy poświęcać
+na nudne czynności dla naszego mózgu,
+20:29 tym bardziej kreatywni i szczęśliwsi będziemy.
+20:33 Na koniec zachęcam
+do zapoznania się ze stroną pomocy technicznej,
+20:37 która jest pełna informacji o tym,
+jak korzystać z Notebook LM.
+20:40 Jest to szczególnie pomocne
+20:41 w przypadku ciągłych aktualizacji
+naszego narzędzia o nowe funkcje.
+20:46 Jest też dostępne forum na platformie Discord
+20:49 i jest to bardzo dobre miejsce
+jako źródło informacji.
+20:53 Tak więc zachęcam do eksplorowania,
+20:55 bo codziennie pojawiają się
+nowe pomysły na wykorzystanie Notebooka
+20:58 i może któryś z nich
+zmieni pozytywnie Wasze życie.
+21:01 To tyle z mojej strony.
+21:03 Dziękuję za uwagę i mam nadzieję
+do zobaczenia na kolejnych lekcjach naszego kursu.
+21:07 Cześć.

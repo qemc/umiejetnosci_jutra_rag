@@ -1,0 +1,541 @@
+00:06 Cześć, witajcie w kolejnej lekcji,
+gdzie zgłębiamy zagadnienia z SEO,
+00:10 ale z użyciem AI.
+00:12 Dzisiaj będziemy dalej pozostawać
+w obszarze tworzenia treści lepszej pod Google,
+00:18 ale w trochę inny sposób niż ostatnio.
+00:20 Dla tych,
+z którymi widzę się pierwszy raz,
+00:23 nazywam się Krzysiek Marzec,
+mam przyjemność zajmować się działaniami w Google,
+00:27 jeżeli chodzi
+o pozycjonowanie i reklamę od 2005 roku
+00:31 i uwielbiam dzielić się swoją wiedzą z innymi,
+00:34 tak żebyśmy wszyscy mogli korzystać
+z lepszych wyników naszych kampanii.
+00:38 O czym będę dzisiaj mówił?
+00:40 Będę mówił o jakości treści na stronach
+00:43 i będziemy w pewien sposób próbowali
+tą jakość jeszcze bardziej podnieść.
+00:47 Tworzyliśmy już poradnik,
+tworzyliśmy już treści
+00:50 i wiemy jak używać promptów po to, żeby treść
+była bardziej przyjazna zarówno pod użytkownika,
+00:55 ale też trochę
+trzeba dać się najeść robotom Google'a,
+00:58 czyli miała więcej nasycenia odpowiednich,
+kontekstowo dobranych słów kluczowych.
+01:03 Dziś odpowiemy sobie na pytanie, w którym…
+01:06 Właściwie będziemy cały czas
+odpowiadać na pewne pytania.
+01:09 Chodzi o to, żeby zrozumieć,
+01:11 że proces zakupowy to bardzo często pewna rozmowa
+01:15 w głowie naszego użytkownika lub najgorzej,
+01:18 kiedy przeniesie się
+właśnie na inne strony, naszej konkurencji,
+01:21 gdzie szuka informacji o produktach czy usługach,
+01:24 lub zadzwoni do nas,
+01:25 ponieważ wtedy bardzo często
+nasza sprzedaż nie mogłaby się skalować.
+01:29 Wyobraźcie sobie, że każdy zakup na Allegro
+01:32 musiałby być potwierdzany
+jakimiś pytaniami telefonicznie.
+01:35 Nie ma szans osiągnięcia dużej skali.
+01:38 Kiedy to się odbywa automatycznie bez nas,
+jest znacznie, znacznie lepiej.
+01:42 I uwaga, treść na stronie może
+tego użytkownika przyciągnąć lub go odrzucić,
+01:47 szczególnie wtedy, kiedy tej treści brakuje.
+01:49 Czyli nasza strona
+musi odpowiadać na pytania użytkownika,
+01:52 ale również
+będzie pojawiało się coś jeszcze, coś ciekawego.
+01:56 Z punktu widzenia psychologii marketingu,
+01:59 my możemy użytkownikowi dać punkty,
+02:01 w których ten użytkownik
+będzie porównywał produkty od tej chwili
+02:05 i będzie na podstawie tych punktów
+wybierał odpowiednio dla siebie ofertę.
+02:11 Kiedy szukam np. odkurzacza,
+mogę nie mieć zupełnie pojęcia o tym,
+02:16 jaka jest różnica w mocy ssącej odkurzacza.
+02:19 Mogę poznać to przy czytaniu opisów produktów.
+02:22 Ale uwaga, za chwilę dowiem się,
+że istnieje coś takiego jak filtr HEPA.
+02:26 Następnie, szybko kojarząc fakty,
+np. posiadania alergika w domu,
+02:30 zacznę szukać odkurzaczy
+tylko i wyłącznie z filtrami HEPA.
+02:35 Ten opis dostarczył mi informację
+albo porównanie dwóch odkurzaczy,
+02:40 albo wyróżnienie tej cechy
+dostarczyło mi informację,
+02:43 która od teraz będzie bardzo ważną dla mnie
+przy wyborze tego konkretnego produktu.
+02:48 I właśnie to zadanie może spełniać sekcja FAQ –
+02:52 Frequently Asked Questions,
+najczęściej zadawane pytania.
+02:57 Dlatego na tym etapie warto zadać sobie pytanie
+i poszukamy na nie odpowiedzi,
+03:01 jak szukać pytań dookoła naszych produktów,
+03:05 zagadnień, na które my musimy odpowiedzieć
+03:07 jako twórcy strony, jako osoby,
+które próbują sprzedać daną usługę czy produkt.
+03:12 Sekcja, o której będę dzisiaj mówił, czyli FAQ,
+03:15 jest bardzo różnie
+wkomponowana na stronach internetowych,
+03:18 ale jest super ważna.
+03:20 Niektórzy dochodzą do takich majstersztyków,
+posiadając dużą społeczność,
+03:24 że pytania i odpowiedzi
+są udzielane właśnie przez tę społeczność.
+03:29 Tak by było najlepiej,
+03:31 ale bardzo często
+nie mamy możliwości wpuścić użytkowników,
+03:34 żeby odpowiadali o naszych produktach
+albo mamy ich za mało.
+03:38 Dlatego sami będziemy musieli
+stworzyć własną sekcję.
+03:42 Bardzo ważne, żeby rozumieć,
+03:44 że te pytania będą
+rozwiązywały wiele problemów użytkownika,
+03:47 np. o wymiary, wagę, o elementy dodatkowe,
+03:51 które niekoniecznie są dobrze opisane na stronie.
+03:54 Chociaż tutaj bardzo często polecam krok wstecz
+03:57 i zastanowić się, czy właśnie opis
+nie powinien zawierać tych parametrów,
+04:01 które są dla użytkownika najważniejsze.
+04:04 Żyjemy w czasach,
+w których większość opisów produktów
+04:07 dostarczana jest bardzo szeroko przez producenta,
+ze wszystkimi parametrami, wymiarami itd.
+04:12 Pamiętajmy, że tworząc jakąś usługę,
+04:15 niekoniecznie tak samo
+od razu odpowiadamy na te pytania.
+04:18 Warto to rozwijać.
+04:20 Warto się mocno zastanowić,
+czego w tym opisie naszej usługi brakuje
+04:24 i to nam też podpowie trochę AI,
+zaraz do tego wrócimy.
+04:27 Natomiast jeśli chodzi o całą sekcję FAQ,
+rozwiązuje ona szereg problemów.
+04:33 Od tych, o których najbardziej nam dziś zależy,
+czyli optymalizacji pod kątem wyszukiwarki,
+04:38 po takie, które będą ułatwiały życie całej firmie,
+04:41 czyli wpływ i uproszczenie procesu sprzedaży.
+04:45 Może się okazać,
+że dobrze zadane i odpowiedziane pytanie
+04:49 będzie powodowało wzrost konwersji.
+04:51 To jest super ważne,
+żebyśmy wiedzieli po co to robimy,
+04:54 że nie tylko chcemy mieć większą widoczność,
+odpowiadać na więcej słów kluczowych w Google,
+05:00 ale również rozwiązać problem użytkownika
+05:02 i prowadzić częściej do zakupu tego, co oferujemy.
+05:05 Pierwsze, co będziemy chcieli zrobić,
+05:07 to będziemy analizowali wyniki wyszukiwania Google
+i będziemy używać do tego również AI.
+05:12 Dlaczego?
+05:14 Przede wszystkim Google to ogromna ilość danych.
+05:17 Te dane są przetwarzane w taki sposób,
+05:19 żeby wyświetlać nam
+jak najlepsze odpowiedzi na nasze pytanie.
+05:23 Dlatego pytania, które znajdziesz w wynikach
+wyszukiwania Google na konkretne słowa kluczowe,
+05:28 już są w niejaki sposób skazane na sukces,
+bo są mocno z tym słowem powiązane.
+05:34 Być może są zadawane przez użytkowników,
+05:37 którzy również takiego słowa szukają
+w kontekście Twojego produktu i Twojej usługi.
+05:41 Pamiętaj, że wyniki wyszukiwania Google
+05:44 odpowiadają na wszystkie pytania
+wszystkich użytkowników,
+05:47 a Twoja strona powinna
+skupiać się właśnie na Twoim produkcie.
+05:50 Ale nie bój się analizować
+i brać pod uwagę tego,
+05:54 co jest w wynikach wyszukiwania.
+05:55 Potem będziemy wspierać się Gemini
+i jeszcze Notebook LM.
+06:00 Dodatkowe narzędzia
+mogą nam pomóc w poszukiwaniu pytań.
+06:03 Są tu dwa poziomy narzędzi,
+bardzo podstawowe, takie jak Keyword Tool
+06:08 i dużo bardziej zaawansowane,
+takie jak na przykład Contadu.
+06:11 Pokażę konkretne przykłady,
+z których skorzystamy
+06:14 i z tych narzędzi
+również korzystają specjaliści SEO.
+06:17 Na koniec pamiętajmy o czynniku ludzkim.
+06:21 Wydaje mi się,
+że ten proces nie jest dobrym procesem,
+06:24 jeśli zapomnimy o tym,
+06:25 że osoba odpowiedzialna
+za sprzedaż danego produktu
+06:28 powinna zbierać te pytania
+i wypowiedzieć się koniecznie,
+06:32 jak same pytania i odpowiedzi
+powinny być na przykład na stronie uszeregowane,
+06:36 co powinny obejmować
+06:38 i właśnie odejmować powinny tej osobie pracy,
+06:42 czyli powinny automatycznie
+załatwiać wiele problemów,
+06:46 które wcześniej były mailem, telefonem,
+06:48 czymś, co musiało doprecyzować ofertę.
+06:51 Jeśli popatrzymy na pytania,
+zauważymy, że są to różne typy pytań.
+06:56 Zwróćmy uwagę na przykład na te.
+06:58 Po poszukiwaniu laptopa do nauki
+zauważę bardzo ogólne pytania
+07:01 i na te pytania np. Komputronik czy euro.com.pl
+odpowiadają konkretnym poradnikiem lub rankingiem.
+07:08 Jeśli chcę zrobić analizę do konkretnego produktu,
+07:12 w tym przypadku konkretny laptop,
+pytania będą zupełnie inne.
+07:16 Powinniśmy teraz to rozumieć,
+bo pytań będzie kilka różnych poziomów czy typów,
+07:22 ale wyróżnijmy sobie trzy najważniejsze.
+07:25 Pierwszy z nich to będą pytania,
+które wymagają komponowania w ofertę.
+07:29 Będą po prostu elementem
+opisu produktu czy konkretnej usługi
+07:33 i powinny znaleźć się koniecznie tam.
+07:35 Drugi typ pytań to właśnie poradniki.
+07:38 Bardzo często pytanie jest tak mocne,
+07:41 że trzeba napisać cały artykuł na ten temat
+lub całą sekcję w ofercie.
+07:45 Trzeci typ to właśnie te pytania,
+07:48 które będą idealnie nadawały się
+do naszej sekcji FAQ.
+07:51 Zacznijmy od tego prostego przykładu.
+07:54 Tutaj zapytałem Gemini o wygenerowanie 10 pytań
+07:57 do mojego działu FAQ
+na temat konkretnego produktu.
+08:01 Zwróć uwagę, że poprosiłem,
+żeby nastąpiła optymalizacja pod kątem SEO,
+08:07 ale również chcę udzielać
+wyczerpujących odpowiedzi i pomagać użytkownikowi.
+08:12 Zadaję konkretne pytania o cechy tego produktu.
+08:15 Możesz pomyśleć, że odpowiedzi na niektóre pytania
+są kompletnie bez sensu,
+08:20 ponieważ będziemy poruszać się
+w obrębie tego, że już jest to w opisie.
+08:26 Już jest tam tabelka
+w opisie tego konkretnego produktu,
+08:29 która mówi o tych cechach, które tu widzimy.
+08:32 Natomiast powielenie tego w sekcji FAQ powoduje,
+08:35 że użytkownik,
+który ma czas zapoznać się z opisem,
+08:38 ma większą szansę,
+żeby znaleźć to czego szuka,
+08:42 w postaci odpowiedzi na jego pytanie
+08:44 oraz, uwaga, powtarzamy słowa kluczowe.
+08:48 Zwróć uwagę, że wielu użytkowników
+08:51 może poszukiwać tego modelu
+przez pryzmat konkretnego elementu,
+08:55 konkretnej cechy,
+np. wpisywać w Google ten model i gwarancja.
+09:01 Wyobraź sobie,
+jaką przewagę ma Twoja strona,
+09:03 opisując dodatkowo gwarancję na ten model,
+09:06 versus strony,
+które w ogóle nie poruszają tego zagadnienia,
+09:09 mają napisane tylko gwarancja, a obok 24 miesiące.
+09:13 Być może kontekst kolejnych słów,
+09:16 długiego ogona,
+czyli bardziej precyzyjnych zapytań,
+09:19 będzie jeszcze bardziej zaadresowany.
+09:21 Pamiętaj, że odpowiadamy tutaj
+również na słowa kluczowe,
+09:25 które mogą być pytaniami
+albo nawet wyszukiwaniami głosowymi.
+09:29 Adresujemy znacznie szerszą
+chmurę słów dookoła danego produktu
+09:34 niż wcześniej konkretna tabelka,
+09:37 którą wkleiłem tutaj
+do wygenerowania tego działu FAQ.
+09:41 Spróbujmy zadać drugie pytanie do Gemini.
+09:44 Pójdziemy troszkę dalej z naszym zagadnieniem.
+09:46 Poprosiłem Gemini
+o wygenerowanie trzech dodatkowych pytań,
+09:51 ale uwaga,
+w kontekście zastosowania tego laptopa.
+09:55 Czy on jest do nauki, czy do grania?
+09:56 Bardzo często tworząc bazę swoich produktów,
+warto zastanowić się nad tym,
+10:01 jakie parametry
+stale będą obsługiwać nasze produkty
+10:04 lub konkretne kategorie produktów.
+10:07 Dany laptop
+może być wybierany do konkretnych zastosowań.
+10:11 To jest jeden z parametrów,
+10:13 które muszę po prostu pamiętać
+przy generowaniu opisów i treści.
+10:17 Na tym etapie
+super ważne jest również uwzględnienie pytań,
+10:21 które podpowiada Google.
+10:22 Dlatego poprosimy jeszcze o wygenerowanie
+przez Gemini odpowiedzi na te pytania,
+10:27 które pojawiły się w wynikach wyszukiwania.
+10:30 Pamiętaj, że jeśli w wynikach wyszukiwania
+pojawia się pytanie,
+10:34 użytkownik wybiera Twoją stronę, trafia na nią,
+10:37 to to pytanie dalej może być zasadne.
+10:39 Twoja strona odpowiada na to pytanie,
+więc zostanę na niej.
+10:43 Nie wrócę do wyniku wyszukiwania Google.
+10:45 Zwróć uwagę na to,
+że doskonałym narzędziem
+10:48 do wygenerowania takiego FAQ
+w takiej podstawowej postaci jest Notebook LM.
+10:53 Tutaj przesłałem konkretny plik, który stanowi
+opis mojego kursu programowania dla dzieci
+10:59 i na podstawie tego generuję notatkę
+11:02 i wybieram opcję
+„generowanie najczęściej zadawanych pytań”.
+11:05 Mam informację od razu.
+11:07 W przypadku dużej ilości danych na wstępie
+11:11 lepiej jest wygenerować proste odpowiedzi
+i posiadać je na stronie niż ich nie mieć wcale.
+11:17 Ale uwaga,
+będę podkreślał to kilkukrotnie,
+11:19 zawsze staraj się sprawdzić,
+co system podpowiedział.
+11:23 Pamiętaj, musisz zawsze weryfikować to,
+co zwracają ci wyniki sztucznej inteligencji.
+11:30 Pomyślmy o tym jeszcze,
+jak możemy zadać te pytania,
+11:33 aby nasza sekcja FAQ
+była skierowana w odpowiednim kierunku.
+11:38 np. może odpowiadać na potrzeby użytkowników.
+11:41 Mogę zadać takie pytania.
+11:43 Zwróć uwagę, że mówię o korzyściach,
+11:46 czyli posługuję się, czy chciałbym,
+aby AI posługiwało się językiem korzyści
+11:51 i definiuje personę, czyli kto jest odbiorcą.
+11:54 Rodzice mogą zadać te pytania
+podczas wyboru takiego kursu.
+11:59 Kurs jest przeznaczony
+dla dzieci w wieku 7-12 lat.
+12:03 Wyniki będą inne,
+jeżeli poprosimy o kurs dla młodzieży
+12:07 czy opis FAQ dla kursu dla dorosłych.
+12:10 Możemy zastanowić się nad tym,
+że chcemy odpowiedzieć na pytania,
+12:14 które będą pojawiały się
+w procesie zapisu dziecka na taki kurs
+12:18 albo optymalizować to pod słowa kluczowe.
+12:21 Te przykłady są napisane w trochę inny sposób,
+dlatego będą zwracać inne efekty.
+12:28 Możemy też zastanowić się nad tym,
+co jest największym blokerem,
+12:31 taką blokadą zapisania dziecka na taki kurs,
+12:35 czyli chcemy znaleźć pytania
+i odpowiedzi na te pytania,
+12:39 które rozwijają wszelkie obawy.
+12:41 Na przykład powiedzą o tym,
+że łatwo będzie wycofać się,
+12:45 pierwsza lekcja jest za darmo,
+można odrabiać lekcję,
+12:48 kiedy dziecko jest na przykład chore itd.
+12:50 Możemy też podkreślić unikalne cechy.
+12:53 Pamiętaj, że USP, Unique Selling Proposition
+12:56 to super ważny element
+w budowaniu reklamy, oferty,
+13:00 tak że warto odnosić się do niego,
+jeżeli mamy taki USP wypracowany,
+13:04 właśnie w tej sekcji FAQ.
+13:06 A idąc tym tropem,
+po prostu zastanów się i zadaj takie pytanie,
+13:11 co musisz wiedzieć, Gemini,
+żeby lepiej odpowiadać na moje pytania.
+13:15 Śmiało możesz zadać takie pytanie do Gemini
+13:18 po to, żeby uzupełnić dane
+13:20 i dzięki temu zrozumieć również na tym etapie,
+13:24 jakich elementów na Twojej stronie brakuje.
+13:27 Tu wracamy trochę, bo niektóre z nich
+będą do wkomponowania w samą ofertę,
+13:32 inne do FAQ,
+13:34 a inne z kolei powinny być doprecyzowane
+13:37 nawet na poziomie biznesowym,
+13:39 bo być może jeszcze nikt nie przemyślał
+odpowiedzi na te konkretne elementy,
+13:44 które przydałyby się do stworzenia tej sekcji.
+13:47 Przejdźmy teraz do poszukiwania pytań,
+na które chcemy odpowiadać.
+13:51 Świetnym narzędziem będzie Keyword Tool IO,
+13:53 gdzie po wybraniu odpowiedniego języka i kraju
+13:56 możemy wpisać konkretne słowo kluczowe.
+13:58 Niestety będzie tutaj dużo zapytań,
+które nie będą w ogóle dla nas wartościowe.
+14:03 Co robimy?
+14:04 Kopiujemy wszystkie te słowa,
+które system nam zwraca
+14:08 i przechodzimy do planera słów kluczowych,
+14:10 który dostępny jest
+na koncie Google Ads w sekcji planowanie
+14:14 i właśnie w sekcji
+poznaj liczbę wyszukiwań i prognozy,
+14:17 pozwala na analizę dużej ilości słów kluczowych.
+14:20 Na podstawie tej całej listy
+znajdę słowa kluczowe,
+14:24 mogę to posortować
+po średniej miesięcznej liczbie wyszukiwań,
+14:27 które faktycznie warto zaadresować.
+14:30 Tu znowu mówimy sobie stop.
+14:32 Część z tych słów
+będzie świetna do wykorzystania w sekcji FAQ,
+14:38 ale niektóre z nich
+zupełnie nie nadają się na naszą stronę,
+14:41 nie pomagają nam biznesowo.
+14:43 Inne z kolei będą oznaczały
+kategorie lub znowu całe poradniki.
+14:47 Pamiętaj, nie zawsze do konkretnego opisu produktu
+trzeba używać wszystkich pytań.
+14:54 Bardzo dobrze zastanowić się,
+14:56 czy one nie powinny trafić
+do innych sekcji Twojej strony.
+14:59 Bardzo dobrym narzędziem
+w budowaniu takiej bazy pytań i odpowiedzi
+15:03 będzie Contadu.
+15:05 Wychodzi ono trochę dalej niż Keyword Tool.
+15:08 Keyword Tool swoje pytania
+generuje na podstawie mechanizmu people also ask,
+15:13 czyli podobne zadawane pytania,
+15:15 oraz mechanizmu, który uzupełnia
+15:17 i stara się za nas
+dokończyć wyszukiwane słowo kluczowe.
+15:21 Tutaj mogę tworząc konkretny projekt
+wybrać słowo kluczowe,
+15:26 a następnie konkretną konkurencję.
+15:28 Ja wybrałem top 10 wyników
+na słowo catering Kraków.
+15:33 System analizuje te wyniki wyszukiwania
+i również analizuje strony mojej konkurencji,
+15:39 dlatego teraz
+tu po prawej stronie w zakładce outline,
+15:41 mogę wybrać kolejną zakładkę questions, pytania
+15:45 i znaleźć pytania, które nie tylko
+pochodzą z mechanizmu People Also Asked,
+15:49 czy mechanizmu Google Suggest,
+15:52 ale również ze strony mojej konkurencji.
+15:55 Gorąco polecam Ci przeanalizować te pytania
+i również wrzuć je do Gemini,
+16:00 po to, żeby system
+podpowiedział Ci najważniejsze z nich,
+16:03 albo na bazie tych pytań
+spróbował je połączyć ze sobą
+16:07 i zbudował dla Ciebie listę
+tych najbardziej kluczowych,
+16:10 które powinniśmy zaadresować.
+16:12 Pamiętaj, że bez czynnika ludzkiego
+cała ta analiza nie miałaby większego sensu.
+16:17 Możemy spróbować
+symulować takim zapytaniem w Gemini to,
+16:21 co powinno paść na takim spotkaniu
+16:25 i próbować uzupełniać oferty,
+akurat tutaj sprzedaży samochodów,
+16:29 o odpowiedzi na te pytania.
+16:31 Przy czym gwarantuję Ci, że jeżeli
+zaangażujemy w proces osoby związane ze sprzedażą,
+16:37 to na pewno tych pytań będzie więcej
+16:40 i na pewno docenią to, że sama nasza strona
+będzie rozwiązywała ich problemy.
+16:45 Pamiętaj, że to nie koniec tej strategii.
+16:47 Sekcja FAQ trafia na twoją stronę,
+16:50 ale również może zostać stworzona
+w postaci filmów wideo
+16:54 i trafiać na przykład na YouTube'a,
+drugą największą wyszukiwarkę w Polsce.
+17:00 W tym przypadku
+nie tylko odpowiadamy na pytania użytkowników,
+17:04 zdobywamy jeszcze większą
+widoczność i zasięgi w Google,
+17:07 ale również możemy pokazać
+konkretne rozwiązania, produkty,
+17:10 odpowiadając na proste pytania,
+a nie mamy takiej możliwości w postaci tekstowej.
+17:16 Zsumujmy zatem pełen proces,
+który może służyć Ci do optymalizacji FAQ.
+17:21 Po pierwsze, musisz posiadać szeroką bazę pytań.
+17:25 Przede wszystkim pytania
+pochodzące z wyników wyszukiwania
+17:29 plus dodatkowe narzędzia,
+takie jak wspomniany Keyword Tool czy Contadu,
+17:33 ale również czynnik ludzki,
+17:35 czyli te pytania, które faktycznie padają
+podczas sprzedaży Twoich produktów czy ofert.
+17:41 Potem tworzymy odpowiedzi dla użytkownika,
+17:44 ale musimy pamiętać,
+żeby tworzyć je w danym kontekście,
+17:48 pod konkretną personę.
+17:50 Jeżeli to jest kurs dla dzieci,
+17:53 to opisujemy cechy,
+korzyści przez pryzmat dziecka,
+17:57 ale kierujemy wszystko do rodziców tych dzieci.
+17:59 Zastanawiamy się,
+jakie mają konkretne obawy,
+18:02 ale też jakie mają potrzeby.
+18:04 Może ich celem jest to, żeby dziecko
+lepiej radziło sobie na lekcjach informatyki,
+18:08 ale może ich celem jest
+nauczenie konkretnego języka programowania,
+18:12 bo już planują karierę tego dziecka.
+18:14 A może chcą,
+żeby po prostu dobrze się bawiło.
+18:17 Warto zaadresować wszystkie aspekty,
+18:19 które dana persona
+może mieć w stosunku do naszego produktu, usługi.
+18:25 Warto również zakotwiczyć u użytkownika
+te konkretne punkty porównań, o których mówiłem,
+18:32 czyli wymienić te cechy,
+na podstawie których porównujemy swoje produkty.
+18:36 Możemy zrobić krok wstecz i zastanowić się,
+jak budowalibyśmy ranking danych produktów,
+18:41 jak można by porównać do siebie dwa kursy,
+18:44 czy pod względem ilości lekcji,
+doświadczenia prowadzącego
+18:48 i odpowiadając na zadawane sobie właściwie pytania
+18:52 możemy podkreślać te cechy –
+18:53 kim jest prowadzący?
+18:55 To osoba z doświadczeniem pedagogicznym
+18:57 i x latami w branży,
+czy x latami doświadczenia w uczeniu dzieci.
+19:02 Na tym etapie również warto odnieść się do emocji,
+19:05 takich prostych emocji jak rozwianie obaw
+19:09 albo na przykład przekonanie,
+że dokonujesz świetnego wyboru.
+19:12 No i na koniec coś,
+co zawsze musi zamykać dany proces w SEO,
+19:17 czyli analiza wyników.
+19:18 Po pierwsze, implementując sekcję FAQ,
+musimy sprawdzić szereg parametrów technicznych,
+19:24 czy treści,
+które trafiają na stronę, indeksują się.
+19:28 Część stron wykorzystuje technologię JavaScript,
+19:30 aby ukrywać treści
+i dopiero po kliknięciu na pytanie,
+19:34 treść się rozwija, pojawia się odpowiedź.
+19:37 Musimy tak zakodować tę treść,
+19:39 aby nawet ta ukryta forma
+trafiała do bazy danych Google,
+19:43 czyli indeksowała się,
+czyli była dostępna dla robota.
+19:47 Po sprawdzeniu tego
+musimy sprawdzić również różnicę,
+19:51 czy te działania powodują wzrost widoczności,
+19:54 czy może jednak uszkadzamy swoją stronę.
+19:56 I na koniec analiza, czy to sprzedaje,
+czy rośnie nam współczynnik konwersji, czy maleje,
+20:02 czy coś poszło nie tak.
+20:04 Widziałem strony,
+które ulepszano na siłę,
+20:06 dodawano za dużo treści,
+zaczynało to przygniatać użytkownika końcowego,
+20:11 niestety wpływało to negatywnie
+20:13 na sam wynik kampanii i współczynnik konwersji.
+20:17 Dlatego zawsze na koniec procesu mówię sprawdzam
+20:20 i analizuję, czy idę w dobrym kierunku czy złym.
+20:23 Powodzenia w budowaniu
+Twojej sekcji FAQ razem z AI.

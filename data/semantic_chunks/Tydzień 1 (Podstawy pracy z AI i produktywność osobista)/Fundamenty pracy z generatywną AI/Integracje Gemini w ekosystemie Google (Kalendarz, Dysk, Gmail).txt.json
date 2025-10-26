@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Fundamenty pracy z generatywną AI",
+    "video_name": "Integracje Gemini w ekosystemie Google (Kalendarz, Dysk, Gmail).txt",
+    "chunks_number": 2,
+    "segments_source_count": 26
+  },
+  "chunking_config": {
+    "initial_segments": 26,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:33",
+      "text": "A teraz przechodzimy do funkcjonalności, które może znacząco uprościć nam życie. Mówimy o integracji z narzędziami, których używamy na co dzień. W AI kluczowy jest kontekst, a teraz możemy go dostarczyć bezpośrednio z naszych aplikacji. - W ustawieniach Gemini w sekcji Aplikacje możemy włączyć integrację z naszym ekosystemem Google. Gmailem, Kalendarzem, Dokumentami. Zobaczcie jak to działa. Wybieram aplikację Gmail i wpisuję – streść w trzech punktach, na czym najbardziej zależy klientowi, na podstawie naszej ostatniej korespondencji. Po chwili bez szukania w mailach mam odpowiedź. Albo możecie poprosić o podsumowanie waszych maili z dzisiaj i rekomendacje, które wydają się kluczowe. - A teraz spójrzmy, jak Gemini może pomóc nam z organizacją naszego kalendarza. - Wybieramy Kalendarz Google i pytamy jak wygląda mój plan dnia i ile mam dziś wolnego czasu na spotkania przed 17. Dodatkowo możecie przeszukać cały dysk. Na przykład wiem, że mam się odezwać z follow-upem do kilku klientów i mam to gdzieś zapisane w CRM, ale nie mogę na szybko znaleźć, do których klientów i w sumie nie pamiętam, czy było to do zrobienia dzisiaj czy jutro. Sprawdzam więc z Dyskiem Google, do kogo mam się dzisiaj odezwać. - Dostajemy odpowiedź.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 10.0,
+          "text": "A teraz przechodzimy do funkcjonalności, które może znacząco uprościć nam życie."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 14.0,
+          "text": "Mówimy o integracji z narzędziami, których używamy na co dzień."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 19.0,
+          "text": "W AI kluczowy jest kontekst, a teraz możemy go dostarczyć bezpośrednio z naszych aplikacji."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 26.0,
+          "text": "- W ustawieniach Gemini w sekcji Aplikacje możemy włączyć integrację z naszym ekosystemem Google."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 30.0,
+          "text": "Gmailem, Kalendarzem, Dokumentami."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 32.0,
+          "text": "Zobaczcie jak to działa."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 43.0,
+          "text": "Wybieram aplikację Gmail i wpisuję – streść w trzech punktach, na czym najbardziej zależy klientowi, na podstawie naszej ostatniej korespondencji."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 47.0,
+          "text": "Po chwili bez szukania w mailach mam odpowiedź."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 55.0,
+          "text": "Albo możecie poprosić o podsumowanie waszych maili z dzisiaj i rekomendacje, które wydają się kluczowe."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 60.0,
+          "text": "- A teraz spójrzmy, jak Gemini może pomóc nam z organizacją naszego kalendarza."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 73.0,
+          "text": "- Wybieramy Kalendarz Google i pytamy jak wygląda mój plan dnia i ile mam dziś wolnego czasu na spotkania przed 17."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 75.0,
+          "text": "Dodatkowo możecie przeszukać cały dysk."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 87.0,
+          "text": "Na przykład wiem, że mam się odezwać z follow-upem do kilku klientów i mam to gdzieś zapisane w CRM, ale nie mogę na szybko znaleźć, do których klientów i w sumie nie pamiętam, czy było to do zrobienia dzisiaj czy jutro."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 91.0,
+          "text": "Sprawdzam więc z Dyskiem Google, do kogo mam się dzisiaj odezwać."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 93.0,
+          "text": "- Dostajemy odpowiedź."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 175.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:55",
+      "text": "Gemini przeanalizował dysk i znalazł dokument, w którym miałem zorganizowane coś właśnie na kształt tego CRM-a. - I zobaczcie, że nie powiedzieliśmy ani słowa o CRM-ie w prompcie, a Gemini szukając Dysk Google znalazł ten dokument i odnalazł konkretne informacje, na których nam zależało. - Myślę, że to wprowadza nową jakość naszej pracy. Chatbot staje się naszym osobistym asystentem, który ma dostęp do naszego kontekstu pracy. Warto dodać, że podobne integracje są też dostępne w innych narzędziach, na przykład Claude z kalendarzem Google. - Na koniec chcemy Wam zasygnalizować, o czym będziemy mówić w kolejnych lekcjach. Widząc te wszystkie możliwości, naturalnie nasuwa się pytanie o produktywność osobistą, więcej use case'ów i automatyzację. - O tym, jak jeszcze lepiej promptować, definiować kontekst, do jakich zadań i jak tworzyć Gemy, czyli asystentów AI oraz jak organizować swoją pracę wokół tego, w czym AI może nam pomóc, powiemy już w kolejnych lekcjach. - Wasze zadanie na dziś to wybranie jednego z pokazowanych use case'ów i przetestowanie go na własnych zadaniach. Zachęcamy Was do eksperymentowania, bo to najlepsza droga, żeby nauczyć się pracy z AI. - Dzięki i do usłyszenia. - Dzięki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 100.0,
+          "text": "Gemini przeanalizował dysk i znalazł dokument, w którym miałem zorganizowane coś właśnie na kształt tego CRM-a."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 111.0,
+          "text": "- I zobaczcie, że nie powiedzieliśmy ani słowa o CRM-ie w prompcie, a Gemini szukając Dysk Google znalazł ten dokument i odnalazł konkretne informacje, na których nam zależało."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 115.0,
+          "text": "- Myślę, że to wprowadza nową jakość naszej pracy."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 122.0,
+          "text": "Chatbot staje się naszym osobistym asystentem, który ma dostęp do naszego kontekstu pracy."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 128.0,
+          "text": "Warto dodać, że podobne integracje są też dostępne w innych narzędziach, na przykład Claude z kalendarzem Google."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 133.0,
+          "text": "- Na koniec chcemy Wam zasygnalizować, o czym będziemy mówić w kolejnych lekcjach."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 141.0,
+          "text": "Widząc te wszystkie możliwości, naturalnie nasuwa się pytanie o produktywność osobistą, więcej use case'ów i automatyzację."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 157.0,
+          "text": "- O tym, jak jeszcze lepiej promptować, definiować kontekst, do jakich zadań i jak tworzyć Gemy, czyli asystentów AI oraz jak organizować swoją pracę wokół tego, w czym AI może nam pomóc, powiemy już w kolejnych lekcjach."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 165.0,
+          "text": "- Wasze zadanie na dziś to wybranie jednego z pokazowanych use case'ów i przetestowanie go na własnych zadaniach."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 170.0,
+          "text": "Zachęcamy Was do eksperymentowania, bo to najlepsza droga, żeby nauczyć się pracy z AI."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 175.0,
+          "text": "- Dzięki i do usłyszenia. - Dzięki."
+        }
+      ]
+    }
+  ]
+}

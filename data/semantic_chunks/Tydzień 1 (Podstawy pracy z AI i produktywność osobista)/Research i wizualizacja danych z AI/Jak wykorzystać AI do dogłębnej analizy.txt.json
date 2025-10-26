@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Research i wizualizacja danych z AI",
+    "video_name": "Jak wykorzystać AI do dogłębnej analizy.txt",
+    "chunks_number": 3,
+    "segments_source_count": 26
+  },
+  "chunking_config": {
+    "initial_segments": 26,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:36",
+      "text": "W dzisiejszej lekcji dowiecie się, jak zrobić dogłębny research, na każdy interesujący was temat – biznesowy, naukowy czy akademicki, wykorzystując do tego narzędzia AI – Deep research. Niezależnie od tego, czy planujemy wejście na nowy rynek i potrzebujemy dogłębnie zrozumieć jego potencjał, zidentyfikować różnice w zachowaniach konsumentów i rozpoznać kluczowych konkurentów, czy po prostu chcecie gruntownie zrozumieć nowy temat, solidny research jest niezbędną podstawą. Każdy z nas na to uczucie znużenia po godzinach spędzonych na przeszukiwaniu Google'a, YouTube'a, Reddita, dziesiątek stron internetowych, raportów i artykułów naukowych, w poszukiwaniu rzetelnych informacji i wiarygodnych źródeł. Dziś z pomocą przychodzi nam sztuczna inteligencja. Mamy już do dyspozycji narzędzia, które analizują dla nas dziesiątki, a nawet setki wartościowych źródeł internetowych oraz naszych własnych danych. Generują raporty na dany temat w zaledwie kilka minut. Główne takie narzędzia AI, które specjalizują się w głębokim researchu, to Gemini Deep Research, Chat GPT Deep Research, Perplexity oraz stricte akademickie narzędzia, takie jak mój ulubiony STORM, eksperymentalne narzędzie udostępnione przez Uniwersytet Stanforda. Każde z tych narzędzi ma nieco inną charakterystykę i przeznaczenie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 21.0,
+          "text": "W dzisiejszej lekcji dowiecie się, jak zrobić dogłębny research, na każdy interesujący was temat – biznesowy, naukowy czy akademicki, wykorzystując do tego narzędzia AI – Deep research."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 40.0,
+          "text": "Niezależnie od tego, czy planujemy wejście na nowy rynek i potrzebujemy dogłębnie zrozumieć jego potencjał, zidentyfikować różnice w zachowaniach konsumentów i rozpoznać kluczowych konkurentów, czy po prostu chcecie gruntownie zrozumieć nowy temat, solidny research jest niezbędną podstawą."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 55.0,
+          "text": "Każdy z nas na to uczucie znużenia po godzinach spędzonych na przeszukiwaniu Google'a, YouTube'a, Reddita, dziesiątek stron internetowych, raportów i artykułów naukowych, w poszukiwaniu rzetelnych informacji i wiarygodnych źródeł."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 59.0,
+          "text": "Dziś z pomocą przychodzi nam sztuczna inteligencja."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 68.0,
+          "text": "Mamy już do dyspozycji narzędzia, które analizują dla nas dziesiątki, a nawet setki wartościowych źródeł internetowych oraz naszych własnych danych."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 72.0,
+          "text": "Generują raporty na dany temat w zaledwie kilka minut."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 92.0,
+          "text": "Główne takie narzędzia AI, które specjalizują się w głębokim researchu, to Gemini Deep Research, Chat GPT Deep Research, Perplexity oraz stricte akademickie narzędzia, takie jak mój ulubiony STORM, eksperymentalne narzędzie udostępnione przez Uniwersytet Stanforda."
+        },
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 96.0,
+          "text": "Każde z tych narzędzi ma nieco inną charakterystykę i przeznaczenie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:05",
+      "text": "Perplexity to najszybszy z wymienionych modeli. Idealny do szybkiego researchu, gdy zależy nam na czasie i zwięzłej formie, bez wchodzenia w zbędne szczegóły. Jeśli za 5 minut macie spotkanie na temat, o którym jeszcze niewiele wiecie, Perplexity będzie idealnym rozwiązaniem. Gemini i ChartGPT Deep Research natomiast specjalizują się w dogłębnej już analizie, nad której przebiegiem mamy pełną kontrolę. Pozwala to maksymalnie zgłębić interesujący nas temat. Jeśli chcecie dogłębnie przeanalizować dany problem, przygotować analizę przed podjęciem ważnej decyzji biznesowej lub upewnić się, że macie kompletną wiedzę na dany temat, warto skorzystać z Gemini lub ChartGPT Deep Research. Storm natomiast ma charakter akademicki i doskonale sprawdza się w zastosowaniach naukowych. Należy jednak pamiętać, że to wciąż wersja eksperymentalna, która ma pewne ograniczenia. Kiedy ja potrzebowałem przeanalizować badania naukowe z ostatnich dekad na temat dyfuzji innowacji i zebrać je w formie naukowej dyskusji, STORM okazał się niezastąpiony. Natomiast w zastosowaniach biznesowych i osobistych prezentował raporty w bardzo naukowej formie i mniej praktycznej i przydatnej w codziennym życiu. Wszystkie te narzędzia działają podobnie. Przeszukują zasoby Internetu, aby stworzyć raport na zadany temat i dołączają przypisy i wskazują źródła informacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 101.0,
+          "text": "Perplexity to najszybszy z wymienionych modeli."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 108.0,
+          "text": "Idealny do szybkiego researchu, gdy zależy nam na czasie i zwięzłej formie, bez wchodzenia w zbędne szczegóły."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 116.0,
+          "text": "Jeśli za 5 minut macie spotkanie na temat, o którym jeszcze niewiele wiecie, Perplexity będzie idealnym rozwiązaniem."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 124.0,
+          "text": "Gemini i ChartGPT Deep Research natomiast specjalizują się w dogłębnej już analizie, nad której przebiegiem mamy pełną kontrolę."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 129.0,
+          "text": "Pozwala to maksymalnie zgłębić interesujący nas temat."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 144.0,
+          "text": "Jeśli chcecie dogłębnie przeanalizować dany problem, przygotować analizę przed podjęciem ważnej decyzji biznesowej lub upewnić się, że macie kompletną wiedzę na dany temat, warto skorzystać z Gemini lub ChartGPT Deep Research."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 150.0,
+          "text": "Storm natomiast ma charakter akademicki i doskonale sprawdza się w zastosowaniach naukowych."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 155.0,
+          "text": "Należy jednak pamiętać, że to wciąż wersja eksperymentalna, która ma pewne ograniczenia."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 166.0,
+          "text": "Kiedy ja potrzebowałem przeanalizować badania naukowe z ostatnich dekad na temat dyfuzji innowacji i zebrać je w formie naukowej dyskusji, STORM okazał się niezastąpiony."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 175.0,
+          "text": "Natomiast w zastosowaniach biznesowych i osobistych prezentował raporty w bardzo naukowej formie i mniej praktycznej i przydatnej w codziennym życiu."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 178.0,
+          "text": "Wszystkie te narzędzia działają podobnie."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 185.0,
+          "text": "Przeszukują zasoby Internetu, aby stworzyć raport na zadany temat i dołączają przypisy i wskazują źródła informacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 235.0,
+      "start_time": "00:03:05",
+      "end_time": "00:03:55",
+      "text": "Dzięki temu każdą informację można łatwo zweryfikować i przejść do źródła, aby pogłębić wiedzę dotyczącą danego fragmentu raportu. Duży wpływ na jakość generowanych raportów mają konkretne modele AI wykorzystywane przez wybrane narzędzie podczas analizy. W bezpłatnych wersjach Gemini i ChatGPT macie dostęp do ograniczonej liczby wyszukiwań przy wykorzystaniu podstawowych modeli. W wersjach płatnych możecie korzystać z zaawansowanych modeli, które zapewniają znacząco wyższą jakość analizy i głębię reportu, idealną do zastosowań biznesowych. W zależności od potrzeb możecie wybrać narzędzie i model, który najlepiej odpowiada Waszym aktualnym wymaganiom. W dzisiejszej lekcji ja skupię się na głębokiej analizie i efektywnym korzystaniu z Gemini Deep Research i modelu Gemini 2.5 Pro, prezentując Wam dwa przykłady – biznesowy i osobisty.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 195.0,
+          "text": "Dzięki temu każdą informację można łatwo zweryfikować i przejść do źródła, aby pogłębić wiedzę dotyczącą danego fragmentu raportu."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 202.0,
+          "text": "Duży wpływ na jakość generowanych raportów mają konkretne modele AI wykorzystywane przez wybrane narzędzie podczas analizy."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 211.0,
+          "text": "W bezpłatnych wersjach Gemini i ChatGPT macie dostęp do ograniczonej liczby wyszukiwań przy wykorzystaniu podstawowych modeli."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 223.0,
+          "text": "W wersjach płatnych możecie korzystać z zaawansowanych modeli, które zapewniają znacząco wyższą jakość analizy i głębię reportu, idealną do zastosowań biznesowych."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 230.0,
+          "text": "W zależności od potrzeb możecie wybrać narzędzie i model, który najlepiej odpowiada Waszym aktualnym wymaganiom."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 235.0,
+          "text": "W dzisiejszej lekcji ja skupię się na głębokiej analizie i efektywnym korzystaniu z Gemini Deep Research i modelu Gemini 2.5 Pro, prezentując Wam dwa przykłady – biznesowy i osobisty."
+        }
+      ]
+    }
+  ]
+}

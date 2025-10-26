@@ -1,0 +1,544 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Vids.txt",
+    "chunks_number": 9,
+    "segments_source_count": 85
+  },
+  "chunking_config": {
+    "initial_segments": 85,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "To teraz porozmawiamy o Vidsach. Vids to jest nowa aplikacja, która pojawiła się w pakiecie około rok temu i z definicji jest to edytor wideo. Edytor, do którego możecie, czy to wrzucić swoje własne nagrania zrobione aparatem, kamerą i wyedytować, pociąć, złożyć z tego rolkę, czy jakieś szkolenie, czy coś innego i w tym momencie po prostu wyeksportować. Ale też możecie jak najbardziej zbudować sobie nagranie bezpośrednio w Vidsach, nagrywając waszą kamerę, nagrywając wasz pulpit, nagrywając inne elementy, które tylko potrzebujecie. Możecie tutaj też dogenerować różnego typu wideo, możecie napisać skrypty i dogenerować skrypty. Macie naprawdę bardzo wiele możliwości, jak możecie dokonywać interakcji z Vidsami. Vidsy możecie utworzyć z poziomu Dysku Google. Wystarczy na Dysku wejść w nowy - utwórz Vids i w tym momencie wyświetli Wam się dokładnie ten panel. To jest panel, w którym macie możliwość dokonania wyboru, czy startujecie z pustym Videm, czy chcecie mieć Vida, na którym będziecie generować klipy za pomocą Veo, czy chcecie mieć zaplanowaną całą video historię, która będzie opowiadała na jakiś temat konkretny? Czy chcecie np. nagrać siebie lub ekran, lub oba i w tym momencie opowiedzieć o czymś konkretnym?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 17.0,
+          "text": "To teraz porozmawiamy o Vidsach. Vids to jest nowa aplikacja, która pojawiła się w pakiecie około rok temu i z definicji jest to edytor wideo."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 30.0,
+          "text": "Edytor, do którego możecie, czy to wrzucić swoje własne nagrania zrobione aparatem, kamerą i wyedytować, pociąć, złożyć z tego rolkę, czy jakieś szkolenie, czy coś innego i w tym momencie po prostu wyeksportować."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 43.0,
+          "text": "Ale też możecie jak najbardziej zbudować sobie nagranie bezpośrednio w Vidsach, nagrywając waszą kamerę, nagrywając wasz pulpit, nagrywając inne elementy, które tylko potrzebujecie."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 49.0,
+          "text": "Możecie tutaj też dogenerować różnego typu wideo, możecie napisać skrypty i dogenerować skrypty."
+        },
+        {
+          "start_seconds": 49.0,
+          "end_seconds": 55.0,
+          "text": "Macie naprawdę bardzo wiele możliwości, jak możecie dokonywać interakcji z Vidsami."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 59.0,
+          "text": "Vidsy możecie utworzyć z poziomu Dysku Google."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 66.0,
+          "text": "Wystarczy na Dysku wejść w nowy - utwórz Vids i w tym momencie wyświetli Wam się dokładnie ten panel."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 86.0,
+          "text": "To jest panel, w którym macie możliwość dokonania wyboru, czy startujecie z pustym Videm, czy chcecie mieć Vida, na którym będziecie generować klipy za pomocą Veo, czy chcecie mieć zaplanowaną całą video historię, która będzie opowiadała na jakiś temat konkretny?"
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 93.0,
+          "text": "Czy chcecie np. nagrać siebie lub ekran, lub oba i w tym momencie opowiedzieć o czymś konkretnym?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 164.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:44",
+      "text": "Czy np. chcecie wrzucić swoje materiały, które macie zgromadzone gdzieś na Dysku Google czy na komputerze i odpowiednio wyedytować? Czy może chcecie wystartować z template'em z prezentacji, a nawet możecie nagrać waszego własnego awatara AI i w tym momencie awatar przygotowany na bazie tych kilku dostępnych person opowie zamiast was o danym temacie. Więc jak będą nagrywane kolejne lekcje do kolejnej edycji Umiejętności Jutra, kto wie, czy ja tu będę siedział, czy już będziecie Vidsieć szkolenia ponagrywane w ten sposób. Natomiast na potrzeby dzisiejszej lekcji przejdziemy przez planowanie video story. To jest element, którego myślę, ja używam najczęściej, jak zaczynam od początku. I teraz z tej perspektywy możemy albo wpisać po prostu prompta i wygenerować wideo na dany temat, który nas interesuje. Możemy oczywiście w tym promptcie odwołać się też małpką do danych dokumentów, plików, prezentacji i innych elementów. Lub tak jak tam mieliśmy wcześniejsze opcje do wyboru, wystartować ręcznie i zacząć w troszeczkę cięższy sposób.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 100.0,
+          "text": "Czy np. chcecie wrzucić swoje materiały, które macie zgromadzone gdzieś na Dysku Google czy na komputerze i odpowiednio wyedytować?"
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 116.0,
+          "text": "Czy może chcecie wystartować z template'em z prezentacji, a nawet możecie nagrać waszego własnego awatara AI i w tym momencie awatar przygotowany na bazie tych kilku dostępnych person opowie zamiast was o danym temacie."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 129.0,
+          "text": "Więc jak będą nagrywane kolejne lekcje do kolejnej edycji Umiejętności Jutra, kto wie, czy ja tu będę siedział, czy już będziecie Vidsieć szkolenia ponagrywane w ten sposób."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 137.0,
+          "text": "Natomiast na potrzeby dzisiejszej lekcji przejdziemy przez planowanie video story."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 140.0,
+          "text": "To jest element, którego myślę, ja używam najczęściej, jak zaczynam od początku."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 150.0,
+          "text": "I teraz z tej perspektywy możemy albo wpisać po prostu prompta i wygenerować wideo na dany temat, który nas interesuje."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 157.0,
+          "text": "Możemy oczywiście w tym promptcie odwołać się też małpką do danych dokumentów, plików, prezentacji i innych elementów."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 164.0,
+          "text": "Lub tak jak tam mieliśmy wcześniejsze opcje do wyboru, wystartować ręcznie i zacząć w troszeczkę cięższy sposób."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 164.0,
+      "end_seconds": 253.0,
+      "start_time": "00:02:44",
+      "end_time": "00:04:13",
+      "text": "Natomiast my dzisiaj lecimy tak, od prompta. Potrzebuję wideo, które zaprezentuje mi topowe rasy psów w Europie i pomoże mi podjąć decyzję, którego psa powinienem dorwać. W tym momencie Gemini wygeneruje najpierw dla nas taki plan ramowy całej opowieści wideo, która powinna się tutaj znaleźć. Zobaczycie poszczególne elementy. Możecie porównać sobie to do slajdów prezentacji, czyli mamy poszczególne slajdy, w tym wypadku to będą sceny. Dana scena będzie opowiadała o jednym temacie. Cały flow wideo będzie miał ścieżkę dźwiękową, ale każdy poszczególny klocek dodatkowo będzie miał skrypt mówiony, który będzie opowiadał o danym fragmencie. Z tego poziomu możemy przejrzeć, jakiego typu sceny będą utworzone. Możemy je wyedytować, możemy dodać nowe bądź skasować. Jeżeli nam się to podoba, klikamy dalej i przechodzimy do punktu, w którym możemy wybrać szablon. Na dzień dzisiejszy nie możecie używać własnych szablonów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 185.0,
+          "text": "Natomiast my dzisiaj lecimy tak, od prompta."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 199.0,
+          "text": "Potrzebuję wideo, które zaprezentuje mi topowe rasy psów w Europie i pomoże mi podjąć decyzję, którego psa powinienem dorwać."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 207.0,
+          "text": "W tym momencie Gemini wygeneruje najpierw dla nas taki plan ramowy całej opowieści wideo, która powinna się tutaj znaleźć."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 210.0,
+          "text": "Zobaczycie poszczególne elementy."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 218.0,
+          "text": "Możecie porównać sobie to do slajdów prezentacji, czyli mamy poszczególne slajdy, w tym wypadku to będą sceny."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 221.0,
+          "text": "Dana scena będzie opowiadała o jednym temacie."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 232.0,
+          "text": "Cały flow wideo będzie miał ścieżkę dźwiękową, ale każdy poszczególny klocek dodatkowo będzie miał skrypt mówiony, który będzie opowiadał o danym fragmencie."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 237.0,
+          "text": "Z tego poziomu możemy przejrzeć, jakiego typu sceny będą utworzone."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 242.0,
+          "text": "Możemy je wyedytować, możemy dodać nowe bądź skasować."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 249.0,
+          "text": "Jeżeli nam się to podoba, klikamy dalej i przechodzimy do punktu, w którym możemy wybrać szablon."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 253.0,
+          "text": "Na dzień dzisiejszy nie możecie używać własnych szablonów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 253.0,
+      "end_seconds": 337.0,
+      "start_time": "00:04:13",
+      "end_time": "00:05:37",
+      "text": "Musicie wybrać jeden z tych dwunastu, które tutaj są do dyspozycji. Załóżmy, że ten szablon ostatni najbardziej mi się w tym wypadku podoba. Tu mogę zobaczyć podgląd, jak to będzie wyglądało. Myślę, że to jest OK. Mamy wideo na całą klatkę, wygląda całkiem ładnie. I klikam utwórz. Musimy teraz chwilę poczekać, aż Gemini wygeneruje nam poszczególne sceny. W ramach tych scen wygeneruje nam tekst, który się na nich wyświetli. Wygeneruje nam do tego skrypty, które będą opowiedziane i też automatycznie zostanie wygenerowany dźwięk do tej narracji skryptowej. Zostaną też podłożone wideo, to nie są wideo generowane, to są wideo z naszego google'owego stocka, które możecie używać w ramach Vidsów. i zostanie też podłożona muzyka, też ze stocka, którą możecie wykorzystywać. Natomiast później pokażę Wam, w jaki sposób możemy generować dodatkowe wideo. Ok, już Vidsicie, że mamy wygenerowanego Vidsa. Zobaczmy w takim wypadku, jak on wygląda.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 257.0,
+          "text": "Musicie wybrać jeden z tych dwunastu, które tutaj są do dyspozycji."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 262.0,
+          "text": "Załóżmy, że ten szablon ostatni najbardziej mi się w tym wypadku podoba."
+        },
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 265.0,
+          "text": "Tu mogę zobaczyć podgląd, jak to będzie wyglądało."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 266.0,
+          "text": "Myślę, że to jest OK."
+        },
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 269.0,
+          "text": "Mamy wideo na całą klatkę, wygląda całkiem ładnie."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 271.0,
+          "text": "I klikam utwórz."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 277.0,
+          "text": "Musimy teraz chwilę poczekać, aż Gemini wygeneruje nam poszczególne sceny."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 281.0,
+          "text": "W ramach tych scen wygeneruje nam tekst, który się na nich wyświetli."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 289.0,
+          "text": "Wygeneruje nam do tego skrypty, które będą opowiedziane i też automatycznie zostanie wygenerowany dźwięk do tej narracji skryptowej."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 299.0,
+          "text": "Zostaną też podłożone wideo, to nie są wideo generowane, to są wideo z naszego google'owego stocka, które możecie używać w ramach Vidsów."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 303.0,
+          "text": "i zostanie też podłożona muzyka, też ze stocka, którą możecie wykorzystywać."
+        },
+        {
+          "start_seconds": 303.0,
+          "end_seconds": 309.0,
+          "text": "Natomiast później pokażę Wam, w jaki sposób możemy generować dodatkowe wideo."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 312.0,
+          "text": "Ok, już Vidsicie, że mamy wygenerowanego Vidsa."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 337.0,
+          "text": "Zobaczmy w takim wypadku, jak on wygląda."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 337.0,
+      "end_seconds": 416.0,
+      "start_time": "00:05:37",
+      "end_time": "00:06:56",
+      "text": "Okej, tak jak widzicie mamy poszczególne sceny, w różnych scenach mamy klipy wideo, mamy tytuły, mamy wideo, które w sumie jest adekwatne do tego, co pokazuje. Mamy do tego narrację, która jest mówiona i opowiada o kontekście tego, co chcieliśmy wygenerować. I mamy pod spodem dźwięk. Nie będę Was uczył dzisiaj, w jaki sposób edytować wideo. Jeżeli to robicie, już prawdopodobnie jesteście zaznajomieni z widokiem osi czasu w edytorze, ścieżkami dźwiękowymi, tym jak to przycinać, modyfikować itd. Natomiast chciałbym się skupić teraz na tych funkcjach, które są funkcjami AI i które są, można powiedzieć, wyróżniające z perspektywy Vidsów. Zacznijmy od skryptów, bo to jest pierwsza z rzeczy, którą usłyszeliście w momencie, kiedy uruchomiliśmy wideo. Zobaczcie, że jak tu klikniemy po prawej stronie Scripts, wyświetli nam się lista skryptów, które zostały wygenerowane przez AI i dodane do poszczególnych scen. Jeżeli chciałbym któryś z tych skryptów wyedytować, wystarczy, że na niego kliknę. Mogę wprowadzić zmiany albo kliknąć Generate the voice over i w tym momencie generuję ten skrypt w formie automatycznej, tak jak przed chwilą słyszeliście.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 348.0,
+          "text": "Okej, tak jak widzicie mamy poszczególne sceny, w różnych scenach mamy klipy wideo, mamy tytuły, mamy wideo, które w sumie jest adekwatne do tego, co pokazuje."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 355.0,
+          "text": "Mamy do tego narrację, która jest mówiona i opowiada o kontekście tego, co chcieliśmy wygenerować."
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 357.0,
+          "text": "I mamy pod spodem dźwięk."
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 361.0,
+          "text": "Nie będę Was uczył dzisiaj, w jaki sposób edytować wideo."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 371.0,
+          "text": "Jeżeli to robicie, już prawdopodobnie jesteście zaznajomieni z widokiem osi czasu w edytorze, ścieżkami dźwiękowymi, tym jak to przycinać, modyfikować itd."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 383.0,
+          "text": "Natomiast chciałbym się skupić teraz na tych funkcjach, które są funkcjami AI i które są, można powiedzieć, wyróżniające z perspektywy Vidsów."
+        },
+        {
+          "start_seconds": 383.0,
+          "end_seconds": 390.0,
+          "text": "Zacznijmy od skryptów, bo to jest pierwsza z rzeczy, którą usłyszeliście w momencie, kiedy uruchomiliśmy wideo."
+        },
+        {
+          "start_seconds": 390.0,
+          "end_seconds": 401.0,
+          "text": "Zobaczcie, że jak tu klikniemy po prawej stronie Scripts, wyświetli nam się lista skryptów, które zostały wygenerowane przez AI i dodane do poszczególnych scen."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 406.0,
+          "text": "Jeżeli chciałbym któryś z tych skryptów wyedytować, wystarczy, że na niego kliknę."
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 416.0,
+          "text": "Mogę wprowadzić zmiany albo kliknąć Generate the voice over i w tym momencie generuję ten skrypt w formie automatycznej, tak jak przed chwilą słyszeliście."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 416.0,
+      "end_seconds": 503.0,
+      "start_time": "00:06:56",
+      "end_time": "00:08:23",
+      "text": "Lub mogę kliknąć Record myself i w tym momencie nagram swój własny głos, jak czytam ten skrypt, wyświetli mi się wtedy prompter na wysokości kamerki i będę mógł zobaczyć na prompterze, co po kolei muszę powiedzieć i mogę nagrać swoją własną narrację. Jeżeli natomiast chcę generować voice over, to zobaczcie, że klikając na to mamy do dyspozycji różne głosy. Możemy je zmienić i możemy przykładowo powiedzieć, że chcemy mieć głos bardziej narratora, głos osoby, która ma edukować, nauczyciela, osoby przekonującej, wyjaśniającej, coacha czy motywatora. Jak sobie wyświetlimy motywator na przykład… Zobaczycie, że te głosy różnią się bardzo mocno od siebie w tonie, w podejściu i w tym, jak będą akcentowały różne elementy. Możemy oczywiście to sobie wygenerować, update'ować, zmienić. Teraz tak, jeżeli będziemy chcieli wygenerować sobie jakieś dodatkowe wideo, czyli przykładowo chciałbym tutaj na tej klatce mieć dogenerowanego pudla, tak jak wcześniej generowaliśmy, takiego idącego fajnie po cyberpunkowym mieście, możemy po prawej stronie kliknąć Veo. Wyświetli nam się w tym momencie okienko generacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 433.0,
+          "text": "Lub mogę kliknąć Record myself i w tym momencie nagram swój własny głos, jak czytam ten skrypt, wyświetli mi się wtedy prompter na wysokości kamerki i będę mógł zobaczyć na prompterze, co po kolei muszę powiedzieć i mogę nagrać swoją własną narrację."
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 440.0,
+          "text": "Jeżeli natomiast chcę generować voice over, to zobaczcie, że klikając na to mamy do dyspozycji różne głosy."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 453.0,
+          "text": "Możemy je zmienić i możemy przykładowo powiedzieć, że chcemy mieć głos bardziej narratora, głos osoby, która ma edukować, nauczyciela, osoby przekonującej, wyjaśniającej, coacha czy motywatora."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 478.0,
+          "text": "Jak sobie wyświetlimy motywator na przykład… Zobaczycie, że te głosy różnią się bardzo mocno od siebie w tonie, w podejściu i w tym, jak będą akcentowały różne elementy."
+        },
+        {
+          "start_seconds": 478.0,
+          "end_seconds": 482.0,
+          "text": "Możemy oczywiście to sobie wygenerować, update'ować, zmienić."
+        },
+        {
+          "start_seconds": 482.0,
+          "end_seconds": 500.0,
+          "text": "Teraz tak, jeżeli będziemy chcieli wygenerować sobie jakieś dodatkowe wideo, czyli przykładowo chciałbym tutaj na tej klatce mieć dogenerowanego pudla, tak jak wcześniej generowaliśmy, takiego idącego fajnie po cyberpunkowym mieście, możemy po prawej stronie kliknąć Veo."
+        },
+        {
+          "start_seconds": 500.0,
+          "end_seconds": 503.0,
+          "text": "Wyświetli nam się w tym momencie okienko generacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 503.0,
+      "end_seconds": 573.0,
+      "start_time": "00:08:23",
+      "end_time": "00:09:33",
+      "text": "Widzimy już tutaj to, na co wszyscy czekają, że to jest Veo 3 oczywiście, czyli lepiej być nie może. I możemy powiedzieć… Potrzebuję klipu pudla toy idącego ulicą cyberpunkowego miasta. Dramatyczne oświetlenie, noc, foto realistyczne, generuj. Musimy poczekać parę sekund i za parę sekund dostaniemy wygenerowaną, ośmiosekundową klatkę, którą będziemy mogli podejrzeć, wrzucić do naszego filmu lub jeżeli nam się nie spodoba wygenerować nową i ewentualnie tą nową klatką to zastąpić. Poczekajmy chwilę i zobaczmy, co nam się tu utworzy. Zobaczycie, że już się wygenerowało wideo. Najeżdżam na nie, klikam, wyświetla mi się w tym momencie w pełnym okienku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 510.0,
+          "text": "Widzimy już tutaj to, na co wszyscy czekają, że to jest Veo 3 oczywiście, czyli lepiej być nie może."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 538.0,
+          "text": "I możemy powiedzieć… Potrzebuję klipu pudla toy idącego ulicą cyberpunkowego miasta."
+        },
+        {
+          "start_seconds": 538.0,
+          "end_seconds": 544.0,
+          "text": "Dramatyczne oświetlenie, noc, foto realistyczne, generuj."
+        },
+        {
+          "start_seconds": 544.0,
+          "end_seconds": 561.0,
+          "text": "Musimy poczekać parę sekund i za parę sekund dostaniemy wygenerowaną, ośmiosekundową klatkę, którą będziemy mogli podejrzeć, wrzucić do naszego filmu lub jeżeli nam się nie spodoba wygenerować nową i ewentualnie tą nową klatką to zastąpić."
+        },
+        {
+          "start_seconds": 561.0,
+          "end_seconds": 564.0,
+          "text": "Poczekajmy chwilę i zobaczmy, co nam się tu utworzy."
+        },
+        {
+          "start_seconds": 564.0,
+          "end_seconds": 568.0,
+          "text": "Zobaczycie, że już się wygenerowało wideo."
+        },
+        {
+          "start_seconds": 568.0,
+          "end_seconds": 573.0,
+          "text": "Najeżdżam na nie, klikam, wyświetla mi się w tym momencie w pełnym okienku."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 573.0,
+      "end_seconds": 662.0,
+      "start_time": "00:09:33",
+      "end_time": "00:11:02",
+      "text": "Chwilkę poczekamy i zaraz zobaczymy preview, czy to jest to, co nas interesuje. Jak widać całkiem fajne, przekonujące. Możemy wcisnąć Insert. Wstawiamy to wtedy do naszego wideo. Ostatnią rzeczą, która nam została z perspektywy generatywnej sztucznej inteligencji w Vidsach, to jest generowanie awatarów. Zobaczmy, jak możemy to zrobić. Tu po prawej stronie macie ikonkę Avatars, klikamy na Generate Avatar. Widzimy skrypty, które wcześniej już słyszeliśmy z perspektywy samej narracji. Zobaczcie, że tutaj na dole zamiast zmieniania tylko i wyłącznie tonu dźwięku, możemy wybrać sobie, jaka osoba, jaki avatar powinien nam opowiadać o danym elemencie. Możemy wybrać, kogo chcemy. Możemy kliknąć Preview.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 573.0,
+          "end_seconds": 597.0,
+          "text": "Chwilkę poczekamy i zaraz zobaczymy preview, czy to jest to, co nas interesuje."
+        },
+        {
+          "start_seconds": 597.0,
+          "end_seconds": 600.0,
+          "text": "Jak widać całkiem fajne, przekonujące."
+        },
+        {
+          "start_seconds": 600.0,
+          "end_seconds": 602.0,
+          "text": "Możemy wcisnąć Insert."
+        },
+        {
+          "start_seconds": 602.0,
+          "end_seconds": 606.0,
+          "text": "Wstawiamy to wtedy do naszego wideo."
+        },
+        {
+          "start_seconds": 606.0,
+          "end_seconds": 614.0,
+          "text": "Ostatnią rzeczą, która nam została z perspektywy generatywnej sztucznej inteligencji w Vidsach, to jest generowanie awatarów."
+        },
+        {
+          "start_seconds": 614.0,
+          "end_seconds": 616.0,
+          "text": "Zobaczmy, jak możemy to zrobić."
+        },
+        {
+          "start_seconds": 616.0,
+          "end_seconds": 622.0,
+          "text": "Tu po prawej stronie macie ikonkę Avatars, klikamy na Generate Avatar."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 627.0,
+          "text": "Widzimy skrypty, które wcześniej już słyszeliśmy z perspektywy samej narracji."
+        },
+        {
+          "start_seconds": 627.0,
+          "end_seconds": 646.0,
+          "text": "Zobaczcie, że tutaj na dole zamiast zmieniania tylko i wyłącznie tonu dźwięku, możemy wybrać sobie, jaka osoba, jaki avatar powinien nam opowiadać o danym elemencie."
+        },
+        {
+          "start_seconds": 646.0,
+          "end_seconds": 652.0,
+          "text": "Możemy wybrać, kogo chcemy."
+        },
+        {
+          "start_seconds": 652.0,
+          "end_seconds": 662.0,
+          "text": "Możemy kliknąć Preview."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 662.0,
+      "end_seconds": 716.0,
+      "start_time": "00:11:02",
+      "end_time": "00:11:56",
+      "text": "Preview już odczyta nam nasz skrypt językiem osoby, którą wybraliśmy, ale jeszcze obraz, który tutaj jest wygenerowany, nie będzie miał zsynchronizowanych ust. Dopiero jak klikniemy Generate, poczekamy aż wyrenderuje nam się pełne wideo, dopiero wtedy avatar, którego wybraliśmy, będzie odpowiednio ruszał ustami do słów, które mamy zapisane w skrypcie. Musimy chwilę poczekać, żeby zobaczyć efekt. Widzicie, że awatar już się wygenerował, automatycznie wstawił nam się na pełen ekran do tej klatki. Wciśnijmy play i zobaczmy, jak to wygląda. Chyba całkiem nieźle, prawda? Oczywiście w Vidsach możecie robić o wiele, wiele więcej. Zachęcam was do eksploracji, do przeklikania się po tym narzędziu i pamiętajcie, że wszystko co tu stworzycie, możecie albo udostępnić, podobnie jak pozostałe pliki Google, albo możecie zawsze kliknąć na plik i pobrać np. jako mp4, żeby później umieścić na YouTube czy wrzucić jako rolkę na wasze social media.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 662.0,
+          "end_seconds": 673.0,
+          "text": "Preview już odczyta nam nasz skrypt językiem osoby, którą wybraliśmy, ale jeszcze obraz, który tutaj jest wygenerowany, nie będzie miał zsynchronizowanych ust."
+        },
+        {
+          "start_seconds": 673.0,
+          "end_seconds": 687.0,
+          "text": "Dopiero jak klikniemy Generate, poczekamy aż wyrenderuje nam się pełne wideo, dopiero wtedy avatar, którego wybraliśmy, będzie odpowiednio ruszał ustami do słów, które mamy zapisane w skrypcie."
+        },
+        {
+          "start_seconds": 687.0,
+          "end_seconds": 690.0,
+          "text": "Musimy chwilę poczekać, żeby zobaczyć efekt."
+        },
+        {
+          "start_seconds": 690.0,
+          "end_seconds": 696.0,
+          "text": "Widzicie, że awatar już się wygenerował, automatycznie wstawił nam się na pełen ekran do tej klatki."
+        },
+        {
+          "start_seconds": 696.0,
+          "end_seconds": 706.0,
+          "text": "Wciśnijmy play i zobaczmy, jak to wygląda."
+        },
+        {
+          "start_seconds": 706.0,
+          "end_seconds": 708.0,
+          "text": "Chyba całkiem nieźle, prawda?"
+        },
+        {
+          "start_seconds": 708.0,
+          "end_seconds": 711.0,
+          "text": "Oczywiście w Vidsach możecie robić o wiele, wiele więcej."
+        },
+        {
+          "start_seconds": 711.0,
+          "end_seconds": 716.0,
+          "text": "Zachęcam was do eksploracji, do przeklikania się po tym narzędziu i pamiętajcie, że wszystko co tu stworzycie, możecie albo udostępnić, podobnie jak pozostałe pliki Google, albo możecie zawsze kliknąć na plik i pobrać np. jako mp4, żeby później umieścić na YouTube czy wrzucić jako rolkę na wasze social media."
+        }
+      ]
+    }
+  ]
+}

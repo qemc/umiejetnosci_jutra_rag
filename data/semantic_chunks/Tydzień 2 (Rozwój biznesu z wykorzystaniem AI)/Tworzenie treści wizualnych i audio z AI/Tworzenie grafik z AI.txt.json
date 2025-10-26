@@ -1,0 +1,1055 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Tworzenie grafik z AI.txt",
+    "chunks_number": 15,
+    "segments_source_count": 174
+  },
+  "chunking_config": {
+    "initial_segments": 174,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:35",
+      "text": "W dzisiejszej lekcji popracujemy nad grafiką i jej tworzeniem w AI. Obraz szybciej niż słowa, potrafi wywołać pewne skojarzenia. I w przypadku sztucznej inteligencji ważne jest, aby to robić dobrze, bo w przeciwnym wypadku możemy mieć efekt odwrotny od zamierzonego. Jak powiedział Thomas Watson, „Good design is good business”. Na najbardziej podstawowym poziomie oznacza to, że dobre projektowanie i kreatywność przekłada się na konkretne korzyści biznesowe. Nie jest to tylko kwestia estetyki czy ładnego wyglądu. To strategiczne narzędzie biznesowe. Wyobraź sobie dwa sklepy internetowe. Jeden z chaotycznym, nieczytelnym interfejsem, a drugi z przejrzystym, intuicyjnym designem. W którym chętniej i szybciej zrobisz zakupy? Głębiej wchodząc w to zagadnienie, dobry design buduje zaufanie, profesjonalnie wyglądające materiały sprawiają, że firma jest postrzegana jako bardziej wiarygodna. To jak garnitur na ważnym spotkaniu biznesowym. Pierwsze wrażenie ma znaczenie. Oszczędza czas i pieniądze. Dobrze zaprojektowane procesy i materiały są efektywniejsze. Przykładowo czytelna faktura zmniejsza liczbę pytań od klientów, a intuicyjna aplikacja redukuje koszty obsługi klienta.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 12.0,
+          "text": "W dzisiejszej lekcji popracujemy nad grafiką i jej tworzeniem w AI."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 16.0,
+          "text": "Obraz szybciej niż słowa, potrafi wywołać pewne skojarzenia."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 25.0,
+          "text": "I w przypadku sztucznej inteligencji ważne jest, aby to robić dobrze, bo w przeciwnym wypadku możemy mieć efekt odwrotny od zamierzonego."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 30.0,
+          "text": "Jak powiedział Thomas Watson, „Good design is good business”."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 39.0,
+          "text": "Na najbardziej podstawowym poziomie oznacza to, że dobre projektowanie i kreatywność przekłada się na konkretne korzyści biznesowe."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 43.0,
+          "text": "Nie jest to tylko kwestia estetyki czy ładnego wyglądu."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 46.0,
+          "text": "To strategiczne narzędzie biznesowe."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 48.0,
+          "text": "Wyobraź sobie dwa sklepy internetowe."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 56.0,
+          "text": "Jeden z chaotycznym, nieczytelnym interfejsem, a drugi z przejrzystym, intuicyjnym designem."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 59.0,
+          "text": "W którym chętniej i szybciej zrobisz zakupy?"
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 72.0,
+          "text": "Głębiej wchodząc w to zagadnienie, dobry design buduje zaufanie, profesjonalnie wyglądające materiały sprawiają, że firma jest postrzegana jako bardziej wiarygodna."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 76.0,
+          "text": "To jak garnitur na ważnym spotkaniu biznesowym."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 78.0,
+          "text": "Pierwsze wrażenie ma znaczenie."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 80.0,
+          "text": "Oszczędza czas i pieniądze."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 85.0,
+          "text": "Dobrze zaprojektowane procesy i materiały są efektywniejsze."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 95.0,
+          "text": "Przykładowo czytelna faktura zmniejsza liczbę pytań od klientów, a intuicyjna aplikacja redukuje koszty obsługi klienta."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 178.0,
+      "start_time": "00:01:35",
+      "end_time": "00:02:58",
+      "text": "Atrakcyjnie wizualne produkty i materiały marketingowe, przyciągają uwagę i zachęcają do zakupu. To jak wystawa sklepowa, która zatrzymuje przechodniów. Wyróżnia na tle konkurencji. W świecie, gdzie większość produktów ma podobne cechy, design może być tym, co przekonuje klienta do wyboru właśnie Twojej oferty. W dzisiejszych czasach znaczenie tych słów jest jeszcze większe niż gdy Watson je wypowiedział. W epocie cyfrowej, gdzie mamy milisekundy na przykucie uwagi potencjalnego klienta, dobry design nie jest już luksusem. Jest koniecznością biznesową. To szczególnie ważne dla małych firm. Kiedyś profesjonalny design był zarezerwowany dla dużych korporacji z ogromnymi budżetami. Dziś dzięki narzędziom AI każda firma może tworzyć materiały na profesjonalnym poziomie. To wyrównuje szanse w konkurowaniu o uwagę klientów. Dobra grafika to nie jest po prostu ładny obrazek. To sposób opowiadania historii waszej marki. Każdy kolor, każda kompozycja, każdy detal może wzmocnić wasz przekaz lub go po prostu osłabić. Miałem okazję pracować przy kilku tego typu projektach. Na przykład firma wprowadzała walizki podróżne na rynek.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 103.0,
+          "text": "Atrakcyjnie wizualne produkty i materiały marketingowe, przyciągają uwagę i zachęcają do zakupu."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 106.0,
+          "text": "To jak wystawa sklepowa, która zatrzymuje przechodniów."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 109.0,
+          "text": "Wyróżnia na tle konkurencji."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 119.0,
+          "text": "W świecie, gdzie większość produktów ma podobne cechy, design może być tym, co przekonuje klienta do wyboru właśnie Twojej oferty."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 125.0,
+          "text": "W dzisiejszych czasach znaczenie tych słów jest jeszcze większe niż gdy Watson je wypowiedział."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 134.0,
+          "text": "W epocie cyfrowej, gdzie mamy milisekundy na przykucie uwagi potencjalnego klienta, dobry design nie jest już luksusem."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 135.0,
+          "text": "Jest koniecznością biznesową."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 138.0,
+          "text": "To szczególnie ważne dla małych firm."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 145.0,
+          "text": "Kiedyś profesjonalny design był zarezerwowany dla dużych korporacji z ogromnymi budżetami."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 152.0,
+          "text": "Dziś dzięki narzędziom AI każda firma może tworzyć materiały na profesjonalnym poziomie."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 155.0,
+          "text": "To wyrównuje szanse w konkurowaniu o uwagę klientów."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 159.0,
+          "text": "Dobra grafika to nie jest po prostu ładny obrazek."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 162.0,
+          "text": "To sposób opowiadania historii waszej marki."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 170.0,
+          "text": "Każdy kolor, każda kompozycja, każdy detal może wzmocnić wasz przekaz lub go po prostu osłabić."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 174.0,
+          "text": "Miałem okazję pracować przy kilku tego typu projektach."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 178.0,
+          "text": "Na przykład firma wprowadzała walizki podróżne na rynek."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 178.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:58",
+      "end_time": "00:04:24",
+      "text": "Gdy zaczynasz biznes, to koszty takiej sesji produktowej na całym świecie mogłyby zagarnąć budżet z innych obszarów, na przykład reklamy. Więc albo by nie powstały, albo byłyby z użyciem zdjęć stokowych, gdzie mogłoby się okazać, że ktoś też korzysta z takiego samego zdjęcia. Pokażę Wam dzisiaj, jak wykorzystać AI do tworzenia spójnych, profesjonalnych materiałów wizualnych dla Waszego biznesu. Zobaczymy, jak tworzyć grafiki do social mediów, prezentacji biznesowych czy sesji produktowych. Ale co najważniejsze, nauczycie się robić to w sposób przemyślany i celowy. Najnowsza generacja narzędzi do tworzenia grafiki opiera się na modelach dyfuzyjnych. Bazują one na zjawisku występującym w naturze, czyli dyfuzji. Procesie, w którym cząsteczki przemieszczają się z obszaru o wyższym stężeniu do obszaru o niższym. W kontekście modeli generatywnych dyfuzja oznacza stopniowe dodawanie szumu do danych. Podobnie jak cząsteczki dyfundują, aż pozostaje tylko szum. Następnie model uczy się odwracać ten proces dodawania szumu, aby odtworzyć oryginalne dane. Stąd nazwa modele dyfuzji. Mogą one służyć do generowania obrazu, wideo czy dźwięku. Modele do generowania grafiki możemy podzielić na kilka głównych kategorii.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 188.0,
+          "text": "Gdy zaczynasz biznes, to koszty takiej sesji produktowej na całym świecie mogłyby zagarnąć budżet z innych obszarów, na przykład reklamy."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 199.0,
+          "text": "Więc albo by nie powstały, albo byłyby z użyciem zdjęć stokowych, gdzie mogłoby się okazać, że ktoś też korzysta z takiego samego zdjęcia."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 208.0,
+          "text": "Pokażę Wam dzisiaj, jak wykorzystać AI do tworzenia spójnych, profesjonalnych materiałów wizualnych dla Waszego biznesu."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 214.0,
+          "text": "Zobaczymy, jak tworzyć grafiki do social mediów, prezentacji biznesowych czy sesji produktowych."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 219.0,
+          "text": "Ale co najważniejsze, nauczycie się robić to w sposób przemyślany i celowy."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 225.0,
+          "text": "Najnowsza generacja narzędzi do tworzenia grafiki opiera się na modelach dyfuzyjnych."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 230.0,
+          "text": "Bazują one na zjawisku występującym w naturze, czyli dyfuzji."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 237.0,
+          "text": "Procesie, w którym cząsteczki przemieszczają się z obszaru o wyższym stężeniu do obszaru o niższym."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 241.0,
+          "text": "W kontekście modeli generatywnych dyfuzja oznacza stopniowe dodawanie szumu do danych."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 246.0,
+          "text": "Podobnie jak cząsteczki dyfundują, aż pozostaje tylko szum."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 253.0,
+          "text": "Następnie model uczy się odwracać ten proces dodawania szumu, aby odtworzyć oryginalne dane."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 255.0,
+          "text": "Stąd nazwa modele dyfuzji."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 260.0,
+          "text": "Mogą one służyć do generowania obrazu, wideo czy dźwięku."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 264.0,
+          "text": "Modele do generowania grafiki możemy podzielić na kilka głównych kategorii."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 343.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:43",
+      "text": "Po pierwsze mamy dedykowane aplikacje, gdzie mamy jeden konkretny model i takim przykładem jest na przykład Midjourney, Recraft czy Ideogram, gdzie użytkownicy za pomocą promptów tworzą grafiki przy pomocy określonych pojedynczych tekstów. Drugą grupą są agregatory modeli, na przykład Pimento czy Freepik, które integrują w sobie jeden lub kilka silników generujących grafikę lub wideo, dając do dyspozycji szereg możliwości. Mamy też modele open source, takie jak Flux czy Stable Diffusion, które można uruchomić na własnym, odpowiednio mocnym komputerze, w narzędziu, które nazywa się ComfyUI, którego wygląd widzicie właśnie na ekranie. Istnieją także narzędzia specjalistyczne do poprawy jakości gotowych grafik czy zdjęć, np. Topaz albo Magnific, które potrafią powiększać obrazy i wyostrzać detale. A na koniec warto wspomnieć o modelach wbudowanych w popularne czaty LLM, którego przykładem jest Imagen 4. Imagen to najnowszy model Google zintegrowany z Gemini, który generuje realistyczne obrazy w wysokiej rozdzielczości poprzez naturalną konwersację.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 284.0,
+          "text": "Po pierwsze mamy dedykowane aplikacje, gdzie mamy jeden konkretny model i takim przykładem jest na przykład Midjourney, Recraft czy Ideogram, gdzie użytkownicy za pomocą promptów tworzą grafiki przy pomocy określonych pojedynczych tekstów."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 297.0,
+          "text": "Drugą grupą są agregatory modeli, na przykład Pimento czy Freepik, które integrują w sobie jeden lub kilka silników generujących grafikę lub wideo, dając do dyspozycji szereg możliwości."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 312.0,
+          "text": "Mamy też modele open source, takie jak Flux czy Stable Diffusion, które można uruchomić na własnym, odpowiednio mocnym komputerze, w narzędziu, które nazywa się ComfyUI, którego wygląd widzicie właśnie na ekranie."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 324.0,
+          "text": "Istnieją także narzędzia specjalistyczne do poprawy jakości gotowych grafik czy zdjęć, np. Topaz albo Magnific, które potrafią powiększać obrazy i wyostrzać detale."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 332.0,
+          "text": "A na koniec warto wspomnieć o modelach wbudowanych w popularne czaty LLM, którego przykładem jest Imagen 4."
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 343.0,
+          "text": "Imagen to najnowszy model Google zintegrowany z Gemini, który generuje realistyczne obrazy w wysokiej rozdzielczości poprzez naturalną konwersację."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 343.0,
+      "end_seconds": 431.0,
+      "start_time": "00:05:43",
+      "end_time": "00:07:11",
+      "text": "Kluczową zaletą tego rozwiązania jest możliwość modyfikowania wygenerowanych obrazów przez odniesienia się do konkretnego rezultatu i opisanie żądanych zmian w naturalnym języku, eliminując tym samym potrzebę przepisywania całego prompta, jak ma to miejsce w standardowych narzędziach. To chodźmy, spróbujmy stworzyć pierwsze przykładowe grafiki. Obrazy, które dostaliśmy, wyglądają w większości dobrze, ale czy one są dokładnie tym, co chcieliśmy osiągnąć? Zacznijmy od zrozumienia jak patrzeć na grafikę. Znacie powiedzenie obraz jest wart tysiąca słów? To zróbmy to w drugą stronę. Może jednak nie wpisujmy tysiąca słów jako prompt, ale tak około 20-30 wystarczy. Weźmy prosty przykład. Zdjęcie filiżanki kawy. Kawa, espresso, filiżanka, biały kolor, spodek, łyżeczka, drewno, stół. I możemy tak wymieniać wiele różnych elementów, które widać na obrazie. Spróbujcie wziąć teraz własne zdjęcie i poszukać takich opisów. Ewentualnie możecie skorzystać z moich przykładów. Dla niewprawnego oka, to po prostu kawa na stole. Ale profesjonalista dostrzega znacznie więcej.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 363.0,
+          "text": "Kluczową zaletą tego rozwiązania jest możliwość modyfikowania wygenerowanych obrazów przez odniesienia się do konkretnego rezultatu i opisanie żądanych zmian w naturalnym języku, eliminując tym samym potrzebę przepisywania całego prompta, jak ma to miejsce w standardowych narzędziach."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 369.0,
+          "text": "To chodźmy, spróbujmy stworzyć pierwsze przykładowe grafiki."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 378.0,
+          "text": "Obrazy, które dostaliśmy, wyglądają w większości dobrze, ale czy one są dokładnie tym, co chcieliśmy osiągnąć?"
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 382.0,
+          "text": "Zacznijmy od zrozumienia jak patrzeć na grafikę."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 386.0,
+          "text": "Znacie powiedzenie obraz jest wart tysiąca słów?"
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 388.0,
+          "text": "To zróbmy to w drugą stronę."
+        },
+        {
+          "start_seconds": 388.0,
+          "end_seconds": 396.0,
+          "text": "Może jednak nie wpisujmy tysiąca słów jako prompt, ale tak około 20-30 wystarczy."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 397.0,
+          "text": "Weźmy prosty przykład."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 401.0,
+          "text": "Zdjęcie filiżanki kawy."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 408.0,
+          "text": "Kawa, espresso, filiżanka, biały kolor, spodek, łyżeczka, drewno, stół."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 414.0,
+          "text": "I możemy tak wymieniać wiele różnych elementów, które widać na obrazie."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 419.0,
+          "text": "Spróbujcie wziąć teraz własne zdjęcie i poszukać takich opisów."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 423.0,
+          "text": "Ewentualnie możecie skorzystać z moich przykładów."
+        },
+        {
+          "start_seconds": 423.0,
+          "end_seconds": 427.0,
+          "text": "Dla niewprawnego oka, to po prostu kawa na stole."
+        },
+        {
+          "start_seconds": 427.0,
+          "end_seconds": 431.0,
+          "text": "Ale profesjonalista dostrzega znacznie więcej."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 431.0,
+      "end_seconds": 520.0,
+      "start_time": "00:07:11",
+      "end_time": "00:08:40",
+      "text": "Dostrzega w nim kompozycję, oświetlenie, kolor, jaki jest nastrój i jakieś detale tła. To właśnie te elementy decydują o tym, czy AI prawidłowo i w sposób taki jak chcemy, wygeneruje nasze zdjęcie. Jeśli nie dostanie tych elementów, to je po prostu sam wymyśla. Przejdźmy teraz do praktyki. Jednym z kluczowych elementów pracy z AI jest umiejętność precyzyjnego opisywania tego, co chcemy uzyskać. To jak rozmowa z bardzo zdolnym, ale dosłownie myślącym grafikiem. Schemat tworzenia dobrych promptów graficznych składa się z kilku elementów. Na przykład historia obrazu, jaki jest temat, klimat, tło i szczegóły. Oraz parametry techniczne, takie jak technika, w jakiej ma być wygenerowany obraz, sprzęt, jakim obraz miałby być namalowany, światło i kompozycja. Pokażę Wam to na przykładzie. Zamiast napisać po prostu zrób zdjęcie lodów, tworzymy bardziej szczegółowy opis. Temat lody w wafelku trzymane w dłoni. Dwie gałki w wafelku rożek, jedna gałka pomarańczowa, druga czekoladowa, widoczna dłoń trzymająca lody, biała serwetka. Tło – miejska ulica z kawiarnianym parasolem, budynkiem i samochodami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 431.0,
+          "end_seconds": 439.0,
+          "text": "Dostrzega w nim kompozycję, oświetlenie, kolor, jaki jest nastrój i jakieś detale tła."
+        },
+        {
+          "start_seconds": 439.0,
+          "end_seconds": 448.0,
+          "text": "To właśnie te elementy decydują o tym, czy AI prawidłowo i w sposób taki jak chcemy, wygeneruje nasze zdjęcie."
+        },
+        {
+          "start_seconds": 448.0,
+          "end_seconds": 453.0,
+          "text": "Jeśli nie dostanie tych elementów, to je po prostu sam wymyśla."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 455.0,
+          "text": "Przejdźmy teraz do praktyki."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 463.0,
+          "text": "Jednym z kluczowych elementów pracy z AI jest umiejętność precyzyjnego opisywania tego, co chcemy uzyskać."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 468.0,
+          "text": "To jak rozmowa z bardzo zdolnym, ale dosłownie myślącym grafikiem."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 473.0,
+          "text": "Schemat tworzenia dobrych promptów graficznych składa się z kilku elementów."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 478.0,
+          "text": "Na przykład historia obrazu, jaki jest temat, klimat, tło i szczegóły."
+        },
+        {
+          "start_seconds": 478.0,
+          "end_seconds": 492.0,
+          "text": "Oraz parametry techniczne, takie jak technika, w jakiej ma być wygenerowany obraz, sprzęt, jakim obraz miałby być namalowany, światło i kompozycja."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 494.0,
+          "text": "Pokażę Wam to na przykładzie."
+        },
+        {
+          "start_seconds": 494.0,
+          "end_seconds": 500.0,
+          "text": "Zamiast napisać po prostu zrób zdjęcie lodów, tworzymy bardziej szczegółowy opis."
+        },
+        {
+          "start_seconds": 500.0,
+          "end_seconds": 504.0,
+          "text": "Temat lody w wafelku trzymane w dłoni."
+        },
+        {
+          "start_seconds": 504.0,
+          "end_seconds": 513.0,
+          "text": "Dwie gałki w wafelku rożek, jedna gałka pomarańczowa, druga czekoladowa, widoczna dłoń trzymająca lody, biała serwetka."
+        },
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 520.0,
+          "text": "Tło – miejska ulica z kawiarnianym parasolem, budynkiem i samochodami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 520.0,
+      "end_seconds": 609.0,
+      "start_time": "00:08:40",
+      "end_time": "00:10:09",
+      "text": "Rozmyte tło, to zawsze pomaga. Klimat letni, radosny, swobodny. Technika to niech będzie fotografia. Sprzęt – aparat z obiektywem o płytkiej głębi ostrości, np. smartfon. Światło naturalne, dzienne, jasne, słoneczne. Kompozycja, point of view, czyli oczami bohatera. To teraz porównajmy te dwa typy promptowania. Jak widzicie, dostaliśmy dowolne zdjęcie lodów. Są różne smaki, ale my mamy konkretne zamówienie na konkretne zdjęcie, ponieważ mamy nowe smaki – czekoladowy i pomarańczowy, więc stosujemy nasz rozbudowany prompt. I jak, widzicie różnicę? Pierwszy prompt jest ogólnym zarysem, drugi jest jak precyzyjna instrukcja dla fotografa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 520.0,
+          "end_seconds": 523.0,
+          "text": "Rozmyte tło, to zawsze pomaga."
+        },
+        {
+          "start_seconds": 523.0,
+          "end_seconds": 526.0,
+          "text": "Klimat letni, radosny, swobodny."
+        },
+        {
+          "start_seconds": 526.0,
+          "end_seconds": 529.0,
+          "text": "Technika to niech będzie fotografia."
+        },
+        {
+          "start_seconds": 529.0,
+          "end_seconds": 533.0,
+          "text": "Sprzęt – aparat z obiektywem o płytkiej głębi ostrości, np. smartfon."
+        },
+        {
+          "start_seconds": 533.0,
+          "end_seconds": 539.0,
+          "text": "Światło naturalne, dzienne, jasne, słoneczne."
+        },
+        {
+          "start_seconds": 539.0,
+          "end_seconds": 543.0,
+          "text": "Kompozycja, point of view, czyli oczami bohatera."
+        },
+        {
+          "start_seconds": 543.0,
+          "end_seconds": 560.0,
+          "text": "To teraz porównajmy te dwa typy promptowania."
+        },
+        {
+          "start_seconds": 560.0,
+          "end_seconds": 566.0,
+          "text": "Jak widzicie, dostaliśmy dowolne zdjęcie lodów."
+        },
+        {
+          "start_seconds": 566.0,
+          "end_seconds": 600.0,
+          "text": "Są różne smaki, ale my mamy konkretne zamówienie na konkretne zdjęcie, ponieważ mamy nowe smaki – czekoladowy i pomarańczowy, więc stosujemy nasz rozbudowany prompt."
+        },
+        {
+          "start_seconds": 600.0,
+          "end_seconds": 602.0,
+          "text": "I jak, widzicie różnicę?"
+        },
+        {
+          "start_seconds": 602.0,
+          "end_seconds": 609.0,
+          "text": "Pierwszy prompt jest ogólnym zarysem, drugi jest jak precyzyjna instrukcja dla fotografa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 609.0,
+      "end_seconds": 699.0,
+      "start_time": "00:10:09",
+      "end_time": "00:11:39",
+      "text": "Dobre zdjęcie, poza historią, którą opowiada, to połączenie trzech elementów – typu zdjęcia, kompozycji i oświetlenia. Odpowiednio dobrane tworzą przekaz, który buduje wizerunek i realizuje cele biznesowe. Świadome wykorzystanie tych elementów zwiększa skuteczność komunikacji wizualnej. Obiekt – przedmiot fotografii, czyli to co fotografujemy. Czy to będzie portret, czy to będzie zdjęcie lifestyle'owe, czy jakieś kulinarne, może makro. Kompozycja, czyli to jak układamy elementy na kadrze. Może być centralna, asymetryczna. Możemy zrobić zdjęcie od dołu lub dać szeroki plan. No to standardowo mamy dzienne, ale bardzo fajny efekt uzyskujemy, gdy użyjemy złotej godziny. Mamy też do dyspozycji światło studyjne lub UV. To teraz przetestuj, jak to działa w praktyce. Stwórz własne zdjęcie lub skorzystaj z mojego przykładu promptu. Zdjęcie makro zegarka na metalicznym tle. Asymetryczna kompozycja, metalowa obudowa, wyraziste szczegóły wyświetlacza, biała tarcza, ciepłe światło, złota godzina i miękkie refleksy. W drugim przykładzie zmieniłem część elementów z promptu, czyli dałem zdjęcie podwodne zegarka na ręku, podczas nurkowania w morzu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 609.0,
+          "end_seconds": 618.0,
+          "text": "Dobre zdjęcie, poza historią, którą opowiada, to połączenie trzech elementów – typu zdjęcia, kompozycji i oświetlenia."
+        },
+        {
+          "start_seconds": 618.0,
+          "end_seconds": 625.0,
+          "text": "Odpowiednio dobrane tworzą przekaz, który buduje wizerunek i realizuje cele biznesowe."
+        },
+        {
+          "start_seconds": 625.0,
+          "end_seconds": 631.0,
+          "text": "Świadome wykorzystanie tych elementów zwiększa skuteczność komunikacji wizualnej."
+        },
+        {
+          "start_seconds": 631.0,
+          "end_seconds": 635.0,
+          "text": "Obiekt – przedmiot fotografii, czyli to co fotografujemy."
+        },
+        {
+          "start_seconds": 635.0,
+          "end_seconds": 642.0,
+          "text": "Czy to będzie portret, czy to będzie zdjęcie lifestyle'owe, czy jakieś kulinarne, może makro."
+        },
+        {
+          "start_seconds": 642.0,
+          "end_seconds": 646.0,
+          "text": "Kompozycja, czyli to jak układamy elementy na kadrze."
+        },
+        {
+          "start_seconds": 646.0,
+          "end_seconds": 649.0,
+          "text": "Może być centralna, asymetryczna."
+        },
+        {
+          "start_seconds": 649.0,
+          "end_seconds": 655.0,
+          "text": "Możemy zrobić zdjęcie od dołu lub dać szeroki plan."
+        },
+        {
+          "start_seconds": 655.0,
+          "end_seconds": 662.0,
+          "text": "No to standardowo mamy dzienne, ale bardzo fajny efekt uzyskujemy, gdy użyjemy złotej godziny."
+        },
+        {
+          "start_seconds": 662.0,
+          "end_seconds": 667.0,
+          "text": "Mamy też do dyspozycji światło studyjne lub UV."
+        },
+        {
+          "start_seconds": 667.0,
+          "end_seconds": 671.0,
+          "text": "To teraz przetestuj, jak to działa w praktyce."
+        },
+        {
+          "start_seconds": 671.0,
+          "end_seconds": 676.0,
+          "text": "Stwórz własne zdjęcie lub skorzystaj z mojego przykładu promptu."
+        },
+        {
+          "start_seconds": 676.0,
+          "end_seconds": 679.0,
+          "text": "Zdjęcie makro zegarka na metalicznym tle."
+        },
+        {
+          "start_seconds": 679.0,
+          "end_seconds": 690.0,
+          "text": "Asymetryczna kompozycja, metalowa obudowa, wyraziste szczegóły wyświetlacza, biała tarcza, ciepłe światło, złota godzina i miękkie refleksy."
+        },
+        {
+          "start_seconds": 690.0,
+          "end_seconds": 699.0,
+          "text": "W drugim przykładzie zmieniłem część elementów z promptu, czyli dałem zdjęcie podwodne zegarka na ręku, podczas nurkowania w morzu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 699.0,
+      "end_seconds": 780.0,
+      "start_time": "00:11:39",
+      "end_time": "00:13:00",
+      "text": "Asymetryczna kompozycja, metalowa obudowa, wyraziste szczegóły wyświetlacza, biała tarcza i podwodne refleksy światła. W tle rafa koralowa i ryby. W trzecim znów wprowadziłem drobne zmiany w prompcie, pozostawiając nasz opis produktu taki jak pierwotnie. Mamy zdjęcie portretowe zegarka, leży na stercie starych książek, asymetryczna kompozycja, metalowa obudowa, wyraziste szczegóły wyświetlacza, biała tarcza, no i jest to zdjęcie nocne z lekkim światłem księżyca wpadającym przez okno. Więc teraz Ty wygeneruj serię zdjęć produktowych zmieniając typ zdjęcia, na przykład makro, portret albo podwodne. Możecie też wybrać swoje propozycje. Kompozycję, asymetryczna, od dołu, od góry. Światło – złota godzina, przetestujcie koniecznie, UV czy zdjęcie nocne. AI daje nam dostęp do ogromnej biblioteki stylów wizualnych. Od realistycznych fotografii po abstrakcyjne ilustracje. Od vintage po ultranowoczesne. Ale kluczem jest wybór stylu, który pasuje tak naprawdę do Waszej marki i Waszego przekazu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 699.0,
+          "end_seconds": 710.0,
+          "text": "Asymetryczna kompozycja, metalowa obudowa, wyraziste szczegóły wyświetlacza, biała tarcza i podwodne refleksy światła."
+        },
+        {
+          "start_seconds": 710.0,
+          "end_seconds": 712.0,
+          "text": "W tle rafa koralowa i ryby."
+        },
+        {
+          "start_seconds": 712.0,
+          "end_seconds": 721.0,
+          "text": "W trzecim znów wprowadziłem drobne zmiany w prompcie, pozostawiając nasz opis produktu taki jak pierwotnie."
+        },
+        {
+          "start_seconds": 721.0,
+          "end_seconds": 738.0,
+          "text": "Mamy zdjęcie portretowe zegarka, leży na stercie starych książek, asymetryczna kompozycja, metalowa obudowa, wyraziste szczegóły wyświetlacza, biała tarcza, no i jest to zdjęcie nocne z lekkim światłem księżyca wpadającym przez okno."
+        },
+        {
+          "start_seconds": 738.0,
+          "end_seconds": 747.0,
+          "text": "Więc teraz Ty wygeneruj serię zdjęć produktowych zmieniając typ zdjęcia, na przykład makro, portret albo podwodne."
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 750.0,
+          "text": "Możecie też wybrać swoje propozycje."
+        },
+        {
+          "start_seconds": 750.0,
+          "end_seconds": 756.0,
+          "text": "Kompozycję, asymetryczna, od dołu, od góry."
+        },
+        {
+          "start_seconds": 756.0,
+          "end_seconds": 762.0,
+          "text": "Światło – złota godzina, przetestujcie koniecznie, UV czy zdjęcie nocne."
+        },
+        {
+          "start_seconds": 762.0,
+          "end_seconds": 767.0,
+          "text": "AI daje nam dostęp do ogromnej biblioteki stylów wizualnych."
+        },
+        {
+          "start_seconds": 767.0,
+          "end_seconds": 771.0,
+          "text": "Od realistycznych fotografii po abstrakcyjne ilustracje."
+        },
+        {
+          "start_seconds": 771.0,
+          "end_seconds": 773.0,
+          "text": "Od vintage po ultranowoczesne."
+        },
+        {
+          "start_seconds": 773.0,
+          "end_seconds": 780.0,
+          "text": "Ale kluczem jest wybór stylu, który pasuje tak naprawdę do Waszej marki i Waszego przekazu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 780.0,
+      "end_seconds": 862.0,
+      "start_time": "00:13:00",
+      "end_time": "00:14:22",
+      "text": "Na przykład dla marki kosmetycznej, takiej naturalnej, raczej to będą delikatne, świetliste style z organicznymi elementami. Dla firmy technologicznej raczej minimalistyczne, chłodne, precyzyjne kompozycje. Dla rodzinnej restauracji ciepłe, przytulne ujęcia z elementami lifestyle'owymi. Ważne jest też dostosowanie stylu do samej platformy. Instagram wymaga innych proporcji i stylu niż na przykład zdjęcia na LinkedIn. Facebook preferuje inne formaty niż TikTok. Prezentacje biznesowe rządzą się swoimi prawami. Przygotuj grafikę do kampanii sezonowej, korzystając z przykładowych połączeń. Na przykład grafika świąteczna, żeby była w stylu vintage albo w jakimś retro. Letnia kampania, tu zastosujmy akwarele, kolory pastelowe. A może wiosenną kolekcję potraktujmy w stylu impresjonistycznym. Natomiast jesienne szkolenia – dajmy jakiś flat design albo infografikę. Modele do generowania obrazów są świetne w tworzeniu nowych obrazów, ale odwzorowanie czegoś jeden do jednego bywa dla nich nie lada wyzwaniem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 780.0,
+          "end_seconds": 791.0,
+          "text": "Na przykład dla marki kosmetycznej, takiej naturalnej, raczej to będą delikatne, świetliste style z organicznymi elementami."
+        },
+        {
+          "start_seconds": 791.0,
+          "end_seconds": 796.0,
+          "text": "Dla firmy technologicznej raczej minimalistyczne, chłodne, precyzyjne kompozycje."
+        },
+        {
+          "start_seconds": 796.0,
+          "end_seconds": 802.0,
+          "text": "Dla rodzinnej restauracji ciepłe, przytulne ujęcia z elementami lifestyle'owymi."
+        },
+        {
+          "start_seconds": 802.0,
+          "end_seconds": 807.0,
+          "text": "Ważne jest też dostosowanie stylu do samej platformy."
+        },
+        {
+          "start_seconds": 807.0,
+          "end_seconds": 813.0,
+          "text": "Instagram wymaga innych proporcji i stylu niż na przykład zdjęcia na LinkedIn."
+        },
+        {
+          "start_seconds": 813.0,
+          "end_seconds": 817.0,
+          "text": "Facebook preferuje inne formaty niż TikTok."
+        },
+        {
+          "start_seconds": 817.0,
+          "end_seconds": 820.0,
+          "text": "Prezentacje biznesowe rządzą się swoimi prawami."
+        },
+        {
+          "start_seconds": 820.0,
+          "end_seconds": 827.0,
+          "text": "Przygotuj grafikę do kampanii sezonowej, korzystając z przykładowych połączeń."
+        },
+        {
+          "start_seconds": 827.0,
+          "end_seconds": 833.0,
+          "text": "Na przykład grafika świąteczna, żeby była w stylu vintage albo w jakimś retro."
+        },
+        {
+          "start_seconds": 833.0,
+          "end_seconds": 839.0,
+          "text": "Letnia kampania, tu zastosujmy akwarele, kolory pastelowe."
+        },
+        {
+          "start_seconds": 839.0,
+          "end_seconds": 845.0,
+          "text": "A może wiosenną kolekcję potraktujmy w stylu impresjonistycznym."
+        },
+        {
+          "start_seconds": 845.0,
+          "end_seconds": 852.0,
+          "text": "Natomiast jesienne szkolenia – dajmy jakiś flat design albo infografikę."
+        },
+        {
+          "start_seconds": 852.0,
+          "end_seconds": 862.0,
+          "text": "Modele do generowania obrazów są świetne w tworzeniu nowych obrazów, ale odwzorowanie czegoś jeden do jednego bywa dla nich nie lada wyzwaniem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 862.0,
+      "end_seconds": 951.0,
+      "start_time": "00:14:22",
+      "end_time": "00:15:51",
+      "text": "Tutaj z pomocą przychodzą nam narzędzia, które wykorzystują nasze obrazy czy zdjęcia produktów i dodają do niego elementy wygenerowane w AI. Jednym z takich narzędzi jest Background Replace w aplikacji Freepik, gdzie wystarczy wgrać własne zdjęcie, najlepiej na jakimś jednolitym, jasnym czy kontrastowym tle. W tym wypadku nasz produkt będzie zawsze taki sam jak na zdjęciu. Wchodząc do narzędzia Freepik mamy w AI Suite coś takiego jak edytor obrazów. W tym miejscu możemy wgrać nasze zdjęcie. Na przykład zdjęcie sukienki. I teraz chcąc zmienić tło, możemy albo je zrobić przezroczyste, albo zmienić kolor, ale my chcielibyśmy je zastąpić i możemy wpisać prompt. Dajmy na to jakąś kwiecistą łąkę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 862.0,
+          "end_seconds": 874.0,
+          "text": "Tutaj z pomocą przychodzą nam narzędzia, które wykorzystują nasze obrazy czy zdjęcia produktów i dodają do niego elementy wygenerowane w AI."
+        },
+        {
+          "start_seconds": 874.0,
+          "end_seconds": 885.0,
+          "text": "Jednym z takich narzędzi jest Background Replace w aplikacji Freepik, gdzie wystarczy wgrać własne zdjęcie, najlepiej na jakimś jednolitym, jasnym czy kontrastowym tle."
+        },
+        {
+          "start_seconds": 885.0,
+          "end_seconds": 890.0,
+          "text": "W tym wypadku nasz produkt będzie zawsze taki sam jak na zdjęciu."
+        },
+        {
+          "start_seconds": 890.0,
+          "end_seconds": 900.0,
+          "text": "Wchodząc do narzędzia Freepik mamy w AI Suite coś takiego jak edytor obrazów."
+        },
+        {
+          "start_seconds": 900.0,
+          "end_seconds": 908.0,
+          "text": "W tym miejscu możemy wgrać nasze zdjęcie."
+        },
+        {
+          "start_seconds": 908.0,
+          "end_seconds": 911.0,
+          "text": "Na przykład zdjęcie sukienki."
+        },
+        {
+          "start_seconds": 911.0,
+          "end_seconds": 924.0,
+          "text": "I teraz chcąc zmienić tło, możemy albo je zrobić przezroczyste, albo zmienić kolor, ale my chcielibyśmy je zastąpić i możemy wpisać prompt."
+        },
+        {
+          "start_seconds": 924.0,
+          "end_seconds": 951.0,
+          "text": "Dajmy na to jakąś kwiecistą łąkę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 951.0,
+      "end_seconds": 1037.0,
+      "start_time": "00:15:51",
+      "end_time": "00:17:17",
+      "text": "Teraz wybieramy, ile chcemy mieć propozycji obrazów, zachowujemy szczegóły i zmieniamy tło. W tym momencie Freepik generuje nam nowy obraz, wykorzystując nasze produktowe zdjęcie. I już zupełnie inaczej to wygląda. Drugim sposobem na użycie własnego produktu czy twarzy, jest wytrenowanie własnego modelu. Jest to bardziej zaawansowana funkcja, która uczy model graficzny tego, jak wygląda nasz produkt lub czyjaś twarz. Tutaj pokażę Wam inne narzędzie, które nazywa się Pimento. Po zalogowaniu się do Pimento mamy możliwość stworzenia stylu postaci albo przedmiotów. Aby wytrenować postać potrzebujemy wgrać przynajmniej 4 zdjęcia. Dużo lepiej to działa jeżeli wgramy więcej niż 10-15 zdjęć. Mam tu przykładowe zdjęcia, które wgrywam. Po wgraniu model będzie trenował na tych danych naszą postać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 951.0,
+          "end_seconds": 961.0,
+          "text": "Teraz wybieramy, ile chcemy mieć propozycji obrazów, zachowujemy szczegóły i zmieniamy tło."
+        },
+        {
+          "start_seconds": 961.0,
+          "end_seconds": 971.0,
+          "text": "W tym momencie Freepik generuje nam nowy obraz, wykorzystując nasze produktowe zdjęcie."
+        },
+        {
+          "start_seconds": 971.0,
+          "end_seconds": 975.0,
+          "text": "I już zupełnie inaczej to wygląda."
+        },
+        {
+          "start_seconds": 975.0,
+          "end_seconds": 981.0,
+          "text": "Drugim sposobem na użycie własnego produktu czy twarzy, jest wytrenowanie własnego modelu."
+        },
+        {
+          "start_seconds": 981.0,
+          "end_seconds": 990.0,
+          "text": "Jest to bardziej zaawansowana funkcja, która uczy model graficzny tego, jak wygląda nasz produkt lub czyjaś twarz."
+        },
+        {
+          "start_seconds": 990.0,
+          "end_seconds": 996.0,
+          "text": "Tutaj pokażę Wam inne narzędzie, które nazywa się Pimento."
+        },
+        {
+          "start_seconds": 996.0,
+          "end_seconds": 1005.0,
+          "text": "Po zalogowaniu się do Pimento mamy możliwość stworzenia stylu postaci albo przedmiotów."
+        },
+        {
+          "start_seconds": 1005.0,
+          "end_seconds": 1014.0,
+          "text": "Aby wytrenować postać potrzebujemy wgrać przynajmniej 4 zdjęcia."
+        },
+        {
+          "start_seconds": 1014.0,
+          "end_seconds": 1020.0,
+          "text": "Dużo lepiej to działa jeżeli wgramy więcej niż 10-15 zdjęć."
+        },
+        {
+          "start_seconds": 1020.0,
+          "end_seconds": 1024.0,
+          "text": "Mam tu przykładowe zdjęcia, które wgrywam."
+        },
+        {
+          "start_seconds": 1024.0,
+          "end_seconds": 1037.0,
+          "text": "Po wgraniu model będzie trenował na tych danych naszą postać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1037.0,
+      "end_seconds": 1124.0,
+      "start_time": "00:17:17",
+      "end_time": "00:18:44",
+      "text": "Wybieramy jej nazwę, opis. No i gdy już mamy stworzoną naszą postać, wybieramy do stworzenia projekt i teraz możemy sobie wybierać postacie z dostępnych albo z naszych stworzonych. I jeżeli bym wpisał postać, gdy wygeneruje zdjęcie. To jest już ze mną.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1037.0,
+          "end_seconds": 1063.0,
+          "text": "Wybieramy jej nazwę, opis."
+        },
+        {
+          "start_seconds": 1063.0,
+          "end_seconds": 1086.0,
+          "text": "No i gdy już mamy stworzoną naszą postać, wybieramy do stworzenia projekt i teraz możemy sobie wybierać postacie z dostępnych albo z naszych stworzonych."
+        },
+        {
+          "start_seconds": 1086.0,
+          "end_seconds": 1119.0,
+          "text": "I jeżeli bym wpisał postać, gdy wygeneruje zdjęcie."
+        },
+        {
+          "start_seconds": 1119.0,
+          "end_seconds": 1124.0,
+          "text": "To jest już ze mną."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1124.0,
+      "end_seconds": 1213.0,
+      "start_time": "00:18:44",
+      "end_time": "00:20:13",
+      "text": "Na koniec zostawiam Was z zadaniem praktycznym. Może masz zaplanowany jakiś post do opublikowania, więc teraz przygotuj zestaw grafik, wykorzystując AI do tego. Przeanalizuj swój post i pomyśl, do jakich kanałów potrzebujesz grafiki. Dla grafiki określ temat zdjęcia, co ma się na nim znaleźć, jakie chcesz parametry, w jakim stylu, żeby był. Wygeneruj 3-4 podobne ujęcia tego samego zdjęcia. Przetestuj różne parametry techniczne, przetestuj też różne style. Zobacz, co dla Ciebie będzie najlepsze. Na każdym etapie zapisuj użyte prompty. Zobacz, co zadziałało, a co wymaga poprawy. Podsumowując, tworzenie profesjonalnych materiałów dzięki AI nawet małe firmy mogą tworzyć materiały wizualne na profesjonalnym poziomie, co wcześniej było tylko dostępne głównie dla dużych firm ze znaczącymi budżetami marketingowymi. Drugi element to efektywna komunikacja wizualna. AI pomaga nie tylko tworzyć atrakcyjne materiały, ale przede wszystkim skutecznie komunikować przekaz. Narzędzia AI potrafią analizować trendy i preferencje odbiorców, co pozwala na tworzenie treści, które rzeczywiście rezonują z docelową grupą. Trzecim aspektem jest budowanie spójnego wizerunku marki. To kluczowy element w dzisiejszym wielokanałowym świecie marketingu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1124.0,
+          "end_seconds": 1128.0,
+          "text": "Na koniec zostawiam Was z zadaniem praktycznym."
+        },
+        {
+          "start_seconds": 1128.0,
+          "end_seconds": 1138.0,
+          "text": "Może masz zaplanowany jakiś post do opublikowania, więc teraz przygotuj zestaw grafik, wykorzystując AI do tego."
+        },
+        {
+          "start_seconds": 1138.0,
+          "end_seconds": 1142.0,
+          "text": "Przeanalizuj swój post i pomyśl, do jakich kanałów potrzebujesz grafiki."
+        },
+        {
+          "start_seconds": 1142.0,
+          "end_seconds": 1150.0,
+          "text": "Dla grafiki określ temat zdjęcia, co ma się na nim znaleźć, jakie chcesz parametry, w jakim stylu, żeby był."
+        },
+        {
+          "start_seconds": 1150.0,
+          "end_seconds": 1154.0,
+          "text": "Wygeneruj 3-4 podobne ujęcia tego samego zdjęcia."
+        },
+        {
+          "start_seconds": 1154.0,
+          "end_seconds": 1159.0,
+          "text": "Przetestuj różne parametry techniczne, przetestuj też różne style."
+        },
+        {
+          "start_seconds": 1159.0,
+          "end_seconds": 1161.0,
+          "text": "Zobacz, co dla Ciebie będzie najlepsze."
+        },
+        {
+          "start_seconds": 1161.0,
+          "end_seconds": 1165.0,
+          "text": "Na każdym etapie zapisuj użyte prompty."
+        },
+        {
+          "start_seconds": 1165.0,
+          "end_seconds": 1168.0,
+          "text": "Zobacz, co zadziałało, a co wymaga poprawy."
+        },
+        {
+          "start_seconds": 1168.0,
+          "end_seconds": 1185.0,
+          "text": "Podsumowując, tworzenie profesjonalnych materiałów dzięki AI nawet małe firmy mogą tworzyć materiały wizualne na profesjonalnym poziomie, co wcześniej było tylko dostępne głównie dla dużych firm ze znaczącymi budżetami marketingowymi."
+        },
+        {
+          "start_seconds": 1185.0,
+          "end_seconds": 1189.0,
+          "text": "Drugi element to efektywna komunikacja wizualna."
+        },
+        {
+          "start_seconds": 1189.0,
+          "end_seconds": 1195.0,
+          "text": "AI pomaga nie tylko tworzyć atrakcyjne materiały, ale przede wszystkim skutecznie komunikować przekaz."
+        },
+        {
+          "start_seconds": 1195.0,
+          "end_seconds": 1204.0,
+          "text": "Narzędzia AI potrafią analizować trendy i preferencje odbiorców, co pozwala na tworzenie treści, które rzeczywiście rezonują z docelową grupą."
+        },
+        {
+          "start_seconds": 1204.0,
+          "end_seconds": 1208.0,
+          "text": "Trzecim aspektem jest budowanie spójnego wizerunku marki."
+        },
+        {
+          "start_seconds": 1208.0,
+          "end_seconds": 1213.0,
+          "text": "To kluczowy element w dzisiejszym wielokanałowym świecie marketingu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1213.0,
+      "end_seconds": 1244.0,
+      "start_time": "00:20:13",
+      "end_time": "00:20:44",
+      "text": "AI pomaga utrzymać spójność wizualną we wszystkich punktach styku z klientem, od mediów społecznościowych po materiały drukowane, budując tym samym rozpoznawalny i profesjonalny wizerunek marki. Ostatnim, ale niemniej ważnym elementem jest oszczędność czasu i budżetu na grafikę. To praktyczny wymiar wykorzystania AI, który pokazuje, że dobre projektowanie nie musi być drogie ani czasochłonne. AI automatyzuje wiele powtarzalnych zadań, pozwalając skupić się na strategicznych aspektach komunikacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1213.0,
+          "end_seconds": 1226.0,
+          "text": "AI pomaga utrzymać spójność wizualną we wszystkich punktach styku z klientem, od mediów społecznościowych po materiały drukowane, budując tym samym rozpoznawalny i profesjonalny wizerunek marki."
+        },
+        {
+          "start_seconds": 1226.0,
+          "end_seconds": 1232.0,
+          "text": "Ostatnim, ale niemniej ważnym elementem jest oszczędność czasu i budżetu na grafikę."
+        },
+        {
+          "start_seconds": 1232.0,
+          "end_seconds": 1239.0,
+          "text": "To praktyczny wymiar wykorzystania AI, który pokazuje, że dobre projektowanie nie musi być drogie ani czasochłonne."
+        },
+        {
+          "start_seconds": 1239.0,
+          "end_seconds": 1244.0,
+          "text": "AI automatyzuje wiele powtarzalnych zadań, pozwalając skupić się na strategicznych aspektach komunikacji."
+        }
+      ]
+    }
+  ]
+}

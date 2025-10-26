@@ -1,0 +1,320 @@
+00:06 To teraz nadeszła pora na Arkusze googlowe,
+00:09 generowanie danych, analizę danych,
+tworzenie wykresów, modyfikowanie danych,
+00:14 tworzenie formuł czy formuł AI-owych,
+00:17 czyli to,
+na co na pewno większość z Was też czekała,
+00:21 bo nie ukrywajmy, Arkusze zawsze
+są narzędziem, o które każdy pyta.
+00:25 I Arkusze, a przede wszystkim te,
+które zawierają w sobie ogromne ilości danych,
+00:31 bardzo często są narzędziami,
+które są dość ciężkie do zrozumienia,
+00:36 mają wysoki próg wejścia
+i żeby być ekspertem w Arkuszach Kalkulacyjnych,
+00:40 trzeba naprawdę dużo czasu spędzić nad nauką.
+00:44 I tu myślę, że Gemini będzie w stanie
+Wam naprawdę bardzo mocno pomóc,
+00:49 ponieważ już nie będziecie musieli
+być ekspertami w pisaniu różnych formuł
+00:55 „jeżeli”, „vlookup-ów” i tak dalej,
+00:59 tylko będziecie mogli w side panelu zapytać
+01:02 o wyciągnięcie dla Was konkretnych wniosków,
+01:04 przefiltrowanie, przeanalizowanie danych,
+01:07 czy też wygenerowanie konkretnej formuły,
+którą macie na myśli
+01:10 i Gemini będzie Wam w tym pomagał.
+01:12 Zobaczmy,
+jak to będzie mogło wyglądać,
+01:15 natomiast żeby do tego dojść
+i żeby móc dane analizować,
+01:20 musimy zacząć od tego,
+żeby jakieś dane tutaj w tym Arkuszu mieć.
+01:24 Dlatego zobaczcie, że po prawej stronie
+pojawia nam się pasek boczny mówiący
+01:30 o różnego typu tabelkach, które możemy wstawić.
+01:34 Możemy tutaj wrzucić sobie
+zbiór różnego typu feedbacku,
+01:38 możemy zrobić sobie
+klasyfikację różnego typu wydatków,
+01:42 możemy stworzyć sobie tabelę,
+01:45 która będzie nam pomagała w generowaniu
+różnego typu kampanii marketingowych reklam,
+01:50 odpowiedzi do maili,
+podsumowywania różnych spotkań, które mieliśmy,
+01:56 jakieś puste.
+01:57 I tu na dole mamy jeszcze więcej kategorii,
+która daje nam ogrom dodatkowych szablonów,
+02:01 tabelek, których możemy wykorzystać.
+02:03 Plus możemy też u góry kliknąć
+na „Pomóż mi stworzyć tabelę”
+02:09 i wykorzystując tę funkcjonalność
+możemy promptem poprosić o dowolną tabelę,
+02:14 która nas interesuje.
+02:15 Więc przykładowo poprosimy o coś takiego.
+02:43 Potrzebuję tabelę podsumowującą,
+02:45 jakie rodzaje psów, jakie ilości,
+02:49 żyją w różnych krajach europejskich.
+02:53 Literówka,
+to już poprawiamy,
+02:56 Enter.
+02:58 I Gemini teraz przeszuka informacje z Internetu
+03:01 i podsumuje mi jakąś tabelkę.
+03:04 To jest dość prosta tabelka.
+03:06 Możemy ewentualnie
+spróbować wygenerować ją ponownie,
+03:09 jeżeli nam się nie podoba.
+03:10 Natomiast myślę, że na potrzeby dzisiejszego
+ćwiczenia to nam w zupełności wystarczy.
+03:15 Wciskam Insert.
+03:17 W ramach tej tabeli widzimy w jakim kraju,
+jakie mamy najpopularniejsze rasy psów,
+03:23 w jakich ilościach wyestymowane,
+jakie są najczęściej używane imiona itd.
+03:30 Teraz możemy pójść krok dalej
+i możemy przykładowo poprosić Gemini'a,
+03:35 żeby stworzył nam jakiś wykres.
+03:54 Przygotuj wykres podsumowujący,
+ile psów mamy w różnych krajach.
+03:58 Dość prosty wykres,
+bazując na tych ilościach danych,
+04:01 ale nie chodzi o to,
+jak jest prosty wykres,
+04:04 chodzi o to,
+w jaki sposób został stworzony.
+04:07 Zobaczcie, że wykres,
+który nam się tutaj pojawił,
+04:10 mamy w pełni interaktywny.
+04:12 Możemy go wstawić,
+umieścić tutaj w dowolnym miejscu,
+04:16 które nas interesuje w ramach naszego Arkusza,
+04:18 tak żebyśmy widzieli, co się dzieje.
+04:20 Została wstawiona nowa zakładka,
+w której mamy dane wyekstraktowane
+04:23 i mamy ten konkretny wykres,
+który możemy zmodyfikować.
+04:27 Zjeżdżając na dół
+zobaczymy też podsumowanie mówiące,
+04:31 jakie dane zostały znalezione i dlaczego tak.
+04:34 Ale najważniejsze w tym wszystkim jest to,
+04:36 co znajduje się tutaj u góry,
+pod tą malutką ikonką strzałki
+04:42 i napisem Analysis Steps.
+04:44 Zobaczcie, że rozwijając to zobaczymy
+w jaki sposób Gemini analizowało dane.
+04:50 Zobaczymy,
+że żeby stworzyć tą summaryzację,
+04:53 Gemini używało funkcjonalności
+df.info() i floatów64
+04:59 i później robiło różne inne rzeczy.
+05:02 Co to tak naprawdę znaczy?
+05:04 Klikamy dalej.
+05:06 Tu mamy taką ikonkę Show Code.
+05:07 Rozwiniemy ją.
+05:09 Zobaczcie, że w tym miejscu wyświetla nam się
+kod w Pythonie używający biblioteki Pandas.
+05:15 Jak pamiętacie historycznie,
+pojawiały się pierwsze modele GenAI,
+05:20 to te modele miały duże problemy z matematyką.
+05:25 Od samego początku były świetnymi humanistami,
+05:27 pisały piosenki, wierszyki,
+analizowały treści itd.,
+05:32 ale jak pytaliśmy o 2 plus 2,
+bardzo często wychodziło 5.
+05:36 Ponieważ te modele były uczone na danych,
+które były danymi słownymi.
+05:40 W ramach Arkuszy Kalkulacyjnych
+nie możemy pozwolić sobie na to,
+05:45 żeby jakikolwiek model
+dokonał albo jakiejś halucynacji,
+05:49 albo podał nam nieprawidłowe dane.
+05:52 Dlatego przyjęliśmy tego typu podejście,
+że zamiast edukować model,
+05:57 jak ma odpowiadać
+na konkretnego rodzaju dane cyfrowe,
+06:02 nauczyliśmy model jak ma używać narzędzi.
+06:05 I w tym konkretnym wypadku
+daliśmy modelowi Pythona,
+06:09 daliśmy modelowi biblioteki takie jak Pandas,
+06:13 które są bardzo często
+używane przez analityków biznesowych
+06:16 i zobaczcie, że teraz nieważne,
+ile tych danych by tam finalnie było,
+06:21 jak bardzo skomplikowana byłaby to tabela
+06:24 i jakie powiązania
+analizy Gemini musiałoby wykonać,
+06:28 to Gemini zrozumie jak to zrobić,
+06:31 wygeneruje do tego kod, który bezpośrednio
+będzie odpowiedzialny za przeanalizowanie danych
+06:37 i dopiero wtedy ten kod
+zostanie uruchomiony na Waszych danych
+06:41 i wygeneruje Wam na przykład w tym wypadku wykres,
+06:44 w innym wypadku to może być
+jakieś podsumowanie, analiza, raport,
+06:49 cokolwiek innego sobie zażyczycie.
+06:51 Więc to jest super
+06:52 z perspektywy zachowania
+jak najwyższej jakości i uniknięcia halucynacji.
+06:59 Nadal może się zdarzyć oczywiście,
+że Gemini użyje narzędzia w zły sposób,
+07:04 będzie jakiś błąd i ten wykres
+przykładowo pokaże Wam nie to, co potrzebujecie,
+07:08 ale w takim wypadku dajcie znać Geminiowi,
+że mieliście na myśli coś innego.
+07:13 Będzie w stanie Wam poprawić ten kod,
+pod spodem wygenerować ponownie
+07:18 i bardzo często uzyskacie o wiele lepszy wynik.
+07:21 Pamiętajcie też, że jak promptujecie,
+07:24 to bardzo ważne jest
+opisanie w promptcie pełnego kontekstu,
+07:28 persony, formatu
+i tych wszystkich elementów,
+07:32 które potrzebujecie, żeby zawęzić informacje,
+które AI będzie dla Was tworzył.
+07:37 Zrobiliśmy taki wewnętrzny research
+i ten research pokazał,
+07:41 że większość ludzi pisze prompty
+długie na około 8 słów.
+07:46 8 słów to jest niewiele.
+07:47 Gdzie okazuje się, że najbardziej
+optymalne prompty dające najlepsze wyniki,
+07:53 to są prompty na około 23 słowa.
+07:56 Więc czasami warto poświęcić parę sekund dłużej,
+08:01 opisać w tym zdaniu
+dokładnie to, czego potrzebujecie
+08:04 i uzyskać o wiele lepsze wyniki,
+08:06 niż później po napisaniu krótkiego prompta
+spędzać parę iteracji na poprawianie
+08:12 i dochodzenie do punktu,
+w którym mogliście się znaleźć od samego początku,
+08:17 gdybyście dopisali
+dwa zdania na przykład więcej.
+08:20 Zobaczmy inne zastosowania Gemini w Arkuszach.
+08:24 Wróćmy do tej głównej tabelki,
+w której byliśmy wcześniej.
+08:29 I na przykład chciałbym mieć formułę,
+08:32 która mi powie,
+jaka rasa jest rasą występującą najczęściej.
+08:40 Mogę w takim wypadku napisać prompta.
+08:43 I need…
+08:58 Potrzebuję formuły, która pokaże mi,
+jaka rasa psów jest najpopularniejszą.
+09:05 Zobaczcie,
+że automatycznie Gemini powiedziało mi,
+09:09 że wynikiem tej formuły będzie Labrador,
+09:12 a formuła, której potrzebuję,
+to jest tego typu formuła.
+09:15 Więc teraz mogę wstawić tę formułę
+do Arkusza w miejscu, którego oczekuję
+09:20 i wiem, że jeżeli nawet
+dane w przyszłości będą się zmieniały,
+09:24 to w tym momencie będę miał formułę,
+która będzie do tego podchodziła dynamicznie,
+09:29 będzie się aktualizowała
+i będzie mi te dane poprawiała.
+09:32 Inną rzeczą,
+do której możemy wykorzystać Gemini,
+09:34 jest też np. wprowadzanie zmian
+do tabelki, którą tutaj mamy,
+09:39 np. w formie formatowania warunkowego.
+09:43 Możemy powiedzieć coś takiego.
+10:04 Potrzebuję, żeby wiersze,
+10:06 w których liczba psów
+jest większa niż podana cyfra,
+10:10 były zaznaczone na zielono.
+10:12 Wciskam Enter.
+10:15 Nie muszę odwoływać się
+do panelu formatowania warunkowego,
+10:19 tworzyć tego ręcznie,
+10:20 tylko zobaczcie,
+napisałem prompta,
+10:22 Gemini zasugerowało,
+ok, tu jest plan, jak to powinno wyglądać,
+10:27 czyli będzie formatowanie warunkowe
+zaaplikowane do komórek A2 do F7
+10:31 i reguła będzie działała w taki sposób.
+10:34 Kliknij Apply.
+10:38 W tym momencie reguła została wrzucona
+10:40 i już widzimy, że te konkretne wiersze
+zostały pokolorowane na zielono.
+10:44 Możemy oczywiście
+dalej wykonywać funkcje analityczne,
+10:47 porównujące dane,
+generujące nam dodatkowe dane itd.
+10:51 Możliwości są w tym side panelu
+podobne jak i w każdych innych.
+10:55 Możemy się odwoływać do innych plików
+10:57 i generować różne rzeczy
+bazując na tamtych plikach.
+11:01 Ale zobaczmy,
+co jest jeszcze unikatowe dla Arkuszy.
+11:04 Możemy jeszcze, jak mamy taką tabelkę,
+wstawić na przykład po prawej stronie komórkę,
+11:11 wstawić całą kolumnę AI-ową.
+11:15 Klikam tu,
+pojawia mi się formuła „=AI()”
+11:20 i możemy w tym miejscu,
+11:23 w pierwszym parametrze
+podać prompta do tej formuły,
+11:26 w drugim parametrze wskazać zakres danych,
+do jakiego ten prompt ma się odwoływać.
+11:31 Czyli przykładowo możemy powiedzieć…
+11:48 Chcę mieć krótki wierszyk
+odnośnie tej rasy psów, z rymami, po polsku
+11:56 i wskazuję, że interesuje mnie ta rasa,
+czyli odwołuję się do komórki,
+12:01 wciskam Enter,
+podpowiada mi się Auto-fill, zgadzam się.
+12:06 Zostały uzupełnione wszystkie komórki, rozszerzam.
+12:11 I zobaczcie, że od razu wygenerowały nam się
+wierszyki dla poszczególnych ras psów.
+12:17 I w ten sposób możemy generować sobie teksty,
+ale też możecie analizować dane.
+12:22 Możecie wyciągać dodatkowe informacje,
+12:25 czyli jeżeli przykładowo
+mielibyście tutaj listę Waszych klientów,
+12:29 to możecie poprosić Gemini
+o uzupełnienie adresów ich stron internetowych,
+12:33 czy być może nawet numerów NIP,
+adresów fizycznych, profilów działalności,
+12:39 czy jeszcze innych elementów.
+12:40 Gemini może odnosić się do Internetu,
+12:43 jak i do Waszych danych,
+które macie zlokalizowane na Dysku Google
+12:47 i na ich bazie generować wam
+odpowiedzi do poszczególnych danych,
+12:52 o które tutaj poprosicie
+i które wspomnicie w tej formule.
+12:56 Więc to jest bardzo fajna formuła,
+warto jej używać.
+12:59 Na moment nagrywania tej lekcji
+ta formuła będzie dla was widoczna i dostępna,
+13:04 tylko wtedy, jeżeli macie cały interfejs
+Workspace'a ustawiony na angielski.
+13:10 To się zmieni w niedługiej przyszłości.
+13:12 Natomiast jeżeli jeszcze podczas oglądania
+tej lekcji nie widzicie tej formuły „=AI()”,
+13:17 to po prostu zmieńcie
+język Waszego konta na angielski.
+13:21 Formuła się dla Was pojawi,
+ale jak widzicie w prompcie możecie powiedzieć,
+13:25 żeby odpowiedź zrobiło Wam po polsku,
+13:27 ona się wtedy wyświetli,
+wygeneruje po polsku,
+13:29 tak więc efekt uzyskacie taki,
+jaki będziecie chcieć,
+13:33 a ja myślę,
+że lepiej mieć interfejs po angielsku,
+13:36 a mieć już dzisiaj
+dostępną pełną funkcjonalność Gemini,
+13:39 niż używać interfejsu po polsku
+i żeby nam tam czegoś brakowało.
+13:43 I to jest tyle,
+jeżeli chodzi o Arkusze Kalkulacyjne.
+13:46 Znowu zakres
+wielu prostych małych funkcjonalności,
+13:51 ale jak je w odpowiedni sposób ze sobą połączycie,
+13:55 to może wam ta funkcjonalność
+naprawdę w bardzo fajny sposób
+13:59 pomóc w codziennej pracy z Arkuszami.
+14:02 A teraz przejdźmy do Prezentacji.

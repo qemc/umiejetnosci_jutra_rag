@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Automatyzacja jako umiejętność jutra",
+    "video_name": "Wprowadzenie do automatyzacji bez programowania.txt",
+    "chunks_number": 2,
+    "segments_source_count": 30
+  },
+  "chunking_config": {
+    "initial_segments": 30,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Cześć, witam was bardzo serdecznie. Ja nazywam się Kamil Stanuch, a to jest lekcja, która pokaże wam, jak odzyskać najcenniejszy zasób, jaki macie, czyli wasz czas. Dzisiaj powiemy głośno i wyraźnie – koniec z nudnym kopiuj/wklej. Koniec z powtarzalną ręczną pracą, a przynajmniej w pewnych aspektach, ponieważ czas na automatyzację. Ale zanim zaczniemy budować, chcę żebyście spojrzeli na te ekrany. To codzienne narzędzia i codzienne problemy. Ktoś wypełnia formularz zapisu na Wasz webinar, musicie ręcznie wysłać mu maila z potwierdzeniem. Macie listę 10, a może 100 osób w arkuszu kalkulacyjnym i chcecie wysłać do każdej spersonalizowanego maila. Czasem są to godziny ręcznego klepania maili. Albo na przykład Wasz kalendarz pęka w szwach od spotkań i każdego ranka musicie go analizować, żeby zaplanować dzień. I teraz pewnie myślicie o zaawansowanej sztucznej inteligencji. Na pewno wielu z Was słyszało już o agentach AI i potężnych możliwościach tych systemów. W kolejnych lekcjach dowiecie się o nich więcej, natomiast warto pamiętać, że do rozwiązania właśnie takich codziennych problemów można na początek zastosować prostsze, ale niezwykle skuteczne narzędzia. Choć niektóre z nich wykorzystują modele językowe, co zaraz pokażemy, nie są to jeszcze w pełni autonomiczni agenci. To raczej inteligentne systemy, które zautomatyzują część Waszej pracy i pozwolą zaoszczędzić realne godziny. I właśnie od nich zaczniemy naszą przygodę, bo z pewnością przydadzą się w Waszym codziennym życiu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 7.0,
+          "text": "Cześć, witam was bardzo serdecznie."
+        },
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 16.0,
+          "text": "Ja nazywam się Kamil Stanuch, a to jest lekcja, która pokaże wam, jak odzyskać najcenniejszy zasób, jaki macie, czyli wasz czas."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 20.0,
+          "text": "Dzisiaj powiemy głośno i wyraźnie – koniec z nudnym kopiuj/wklej."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 25.0,
+          "text": "Koniec z powtarzalną ręczną pracą, a przynajmniej w pewnych aspektach, ponieważ czas na automatyzację."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 29.0,
+          "text": "Ale zanim zaczniemy budować, chcę żebyście spojrzeli na te ekrany."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 32.0,
+          "text": "To codzienne narzędzia i codzienne problemy."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 37.0,
+          "text": "Ktoś wypełnia formularz zapisu na Wasz webinar, musicie ręcznie wysłać mu maila z potwierdzeniem."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 44.0,
+          "text": "Macie listę 10, a może 100 osób w arkuszu kalkulacyjnym i chcecie wysłać do każdej spersonalizowanego maila."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 48.0,
+          "text": "Czasem są to godziny ręcznego klepania maili."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 55.0,
+          "text": "Albo na przykład Wasz kalendarz pęka w szwach od spotkań i każdego ranka musicie go analizować, żeby zaplanować dzień."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 59.0,
+          "text": "I teraz pewnie myślicie o zaawansowanej sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 64.0,
+          "text": "Na pewno wielu z Was słyszało już o agentach AI i potężnych możliwościach tych systemów."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 76.0,
+          "text": "W kolejnych lekcjach dowiecie się o nich więcej, natomiast warto pamiętać, że do rozwiązania właśnie takich codziennych problemów można na początek zastosować prostsze, ale niezwykle skuteczne narzędzia."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 83.0,
+          "text": "Choć niektóre z nich wykorzystują modele językowe, co zaraz pokażemy, nie są to jeszcze w pełni autonomiczni agenci."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 90.0,
+          "text": "To raczej inteligentne systemy, które zautomatyzują część Waszej pracy i pozwolą zaoszczędzić realne godziny."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 96.0,
+          "text": "I właśnie od nich zaczniemy naszą przygodę, bo z pewnością przydadzą się w Waszym codziennym życiu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 178.0,
+      "start_time": "00:01:36",
+      "end_time": "00:02:58",
+      "text": "Narzędziem, które nam w tym pomoże jest Make.com. Co to jest Make.com? Pomyślcie o tym, jak o cyfrowych klockach Lego dla aplikacji. Make to platforma, która pozwala łączyć ze sobą setki popularnych narzędzi, jak Gmail, Google Sheets, Slack, czy nawet modele językowe, bez pisania ani jednej linijki kodu. No ale jak tego używamy? Tworzymy w nim wizualne scenariusze, takie mapy, które mówią, gdy wydarzy się A, automatycznie zrób B, a potem C. No i po co to wszystko? Po to, żeby budować małych, wyspecjalizowanych cyfrowych asystentów, którzy wykonują za nas te nudne, powtarzalne zadania. 24 godziny na dobę, 7 dni w tygodniu albo wtedy, kiedy potrzebujemy. Dlaczego Make.com jest dobrym narzędziem na początek? Na rynku jest sporo narzędzi i rozwiązań pozwalających automatyzować pracę. Make.com jest jednym z prostszych, a poza tym oferuje dosyć hojny darmowy plan z aż tysiącem kredytów miesięcznie na wykonanie zadań, co w zupełności wystarczy, by przetestować jego możliwości i nauczyć się podstaw. Więc dzisiaj chciałbym, żebyście przestali być tylko użytkownikami aplikacji, a stali się początkującymi architektami procesów. Nauczycie się łączyć ze sobą te cyfrowe klocki w działające, automatyczne systemy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 100.0,
+          "text": "Narzędziem, które nam w tym pomoże jest Make.com."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 101.0,
+          "text": "Co to jest Make.com?"
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 106.0,
+          "text": "Pomyślcie o tym, jak o cyfrowych klockach Lego dla aplikacji."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 115.0,
+          "text": "Make to platforma, która pozwala łączyć ze sobą setki popularnych narzędzi, jak Gmail, Google Sheets, Slack, czy nawet modele językowe, bez pisania ani jednej linijki kodu."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 117.0,
+          "text": "No ale jak tego używamy?"
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 125.0,
+          "text": "Tworzymy w nim wizualne scenariusze, takie mapy, które mówią, gdy wydarzy się A, automatycznie zrób B, a potem C."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 127.0,
+          "text": "No i po co to wszystko?"
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 135.0,
+          "text": "Po to, żeby budować małych, wyspecjalizowanych cyfrowych asystentów, którzy wykonują za nas te nudne, powtarzalne zadania."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 140.0,
+          "text": "24 godziny na dobę, 7 dni w tygodniu albo wtedy, kiedy potrzebujemy."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 144.0,
+          "text": "Dlaczego Make.com jest dobrym narzędziem na początek?"
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 150.0,
+          "text": "Na rynku jest sporo narzędzi i rozwiązań pozwalających automatyzować pracę."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 164.0,
+          "text": "Make.com jest jednym z prostszych, a poza tym oferuje dosyć hojny darmowy plan z aż tysiącem kredytów miesięcznie na wykonanie zadań, co w zupełności wystarczy, by przetestować jego możliwości i nauczyć się podstaw."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 173.0,
+          "text": "Więc dzisiaj chciałbym, żebyście przestali być tylko użytkownikami aplikacji, a stali się początkującymi architektami procesów."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 178.0,
+          "text": "Nauczycie się łączyć ze sobą te cyfrowe klocki w działające, automatyczne systemy."
+        }
+      ]
+    }
+  ]
+}

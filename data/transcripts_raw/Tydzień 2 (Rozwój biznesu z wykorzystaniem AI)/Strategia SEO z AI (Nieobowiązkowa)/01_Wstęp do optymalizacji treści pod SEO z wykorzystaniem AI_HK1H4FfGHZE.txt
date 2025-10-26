@@ -1,0 +1,849 @@
+00:06 Cześć, bardzo miło mi Was tu widzieć.
+00:08 Będziemy dzisiaj rozmawiali o czymś,
+co jest bardzo bliskie mojemu sercu,
+00:13 czyli zastosowaniu AI w SEO,
+w pozycjonowaniu, w działaniach organicznych,
+00:17 które mają na celu to,
+żebyśmy jak najwyżej pojawiali się w Google.
+00:22 Ale żeby pojawiać się wyżej w Google,
+trzeba po prostu sobie na to zasłużyć.
+00:26 Jak?
+00:28 Jak najlepiej
+dostosowując treści pod użytkownika.
+00:31 Właśnie na tym dzisiaj skupię się,
+00:33 opowiadając Wam,
+jak wykorzystać te świetne narzędzia,
+00:37 jakie dysponują ogromną ilością danych
+00:41 i możliwościami kreowania
+dla nas pewnych treści,
+00:44 właśnie po to,
+aby otrzymać efekt końcowy w postaci widoczności,
+00:49 która przekłada się na ruch na naszej stronie,
+00:51 który znowu ten ruch
+przekłada się na sprzedaż.
+00:55 Na pewno najbardziej
+nam zależy na tym ostatnim,
+00:58 więc cała ta linia optymalizacji
+musi być spójna.
+01:02 Ja nazywam się Krzysiek Marzec,
+SEO zajmuję się od 2005 roku
+01:06 i widziałem już różne rewolucje,
+01:09 ale wydaje mi się,
+że największe możliwości
+01:12 i takie największe zmiany i potężne narzędzia,
+które trafiają w ręce specjalistów SEO,
+01:17 właśnie obserwujemy teraz
+01:19 i masz szansę być na bieżąco z nimi,
+01:22 masz szansę rozwiązywać pewne problemy,
+01:24 które wcześniej
+zajmowały nam wiele godzin pracy, momentalnie.
+01:28 Masz szansę zastosować automatyzacje,
+01:31 które pozwolą Ci się skupić na rzeczach,
+na które może wcześniej nie było czasu.
+01:37 Jednym z takich problemów jest to,
+jak chcemy przygotować treści dla użytkownika.
+01:41 Bardzo często czytając
+jakieś poradniki na temat pozycjonowania,
+01:45 dowiesz się, że treść to jeden z bardzo ważnych
+elementów całego procesu pozycjonowania,
+01:51 ale te opisy są dosyć ogólne.
+01:54 Dowiesz się na przykład,
+że trzeba tworzyć dobre treści pod użytkowników.
+01:58 Dzisiaj zadamy sobie pytanie,
+co to właściwie znaczy?
+02:02 Co to jest dobra treść dla użytkownika?
+02:04 Myślę, że łatwo pomyśleć, żeby postawić
+się w takiej sytuacji tego użytkownika.
+02:10 Ja niedawno musiałem dokonać
+wielu zakupów prezentów
+02:13 i często nie wiedziałem
+nic na temat danego produktu,
+02:18 który był wymarzonym produktem dla innej osoby.
+02:21 Aby nie popełnić błędów,
+szukam informacji na temat tego produktu.
+02:25 Zastanawiam się oczywiście
+też nad różnymi rzeczami.
+02:28 Czy to dotrze na czas?
+02:30 Czy to jest na pewno
+dobry produkt dla danej grupy wiekowej?
+02:33 Czy ta gra jest na pewno okej dla dwunastolatka?
+02:36 I poszukuję takich informacji.
+02:39 Teraz wyobraź sobie,
+że wpisujesz słowo kluczowe w Google,
+02:43 dostajesz stronę internetową
+i tam jest tylko produkt.
+02:46 Jest jego opis, nie ma tych informacji,
+szukasz informacji o tzw. PEGI,
+02:50 czyli dla kogo jest ta gra,
+dostajesz ogólną informację 16+.
+02:56 Skończy się płaczem dziecka,
+bo to jednak nie dla niego.
+02:59 A może jest tam opcja,
+03:01 która pozwoli
+na obniżenie tych wymagań wiekowych.
+03:05 Być może chodzi o mikrotransakcje,
+które da się wyłączyć.
+03:08 A być może chodzi o to,
+że jest tam przemoc,
+03:11 na którą takie dziecko
+nie powinno być w ogóle wystawione.
+03:14 Masz dodatkowe pytania.
+03:16 I teraz pytanie, czy ten opis danej gry,
+który jest w sklepie internetowym,
+03:22 był wystarczającym poradnikiem?
+03:24 Pewnie pójdziesz dalej.
+03:26 Będziesz chciała, chciał
+sprawdzić opis tej gry na YouTube,
+03:30 jakieś recenzje.
+03:31 Być może inny rodzic wypowie się,
+czy ta gra jest odpowiednia dla dziecka.
+03:35 I to jest nasze poszukiwanie.
+03:37 My teraz chcemy
+trochę skrócić tę podróż dla użytkownika
+03:41 i od razu powitać
+go na naszej stronie jak najlepszą treścią.
+03:44 Taką, która, i tu uwaga,
+rozwiązuje po prostu jego czy jej problem.
+03:51 Ale żeby od tego zacząć,
+my musimy w ogóle mieć te treści,
+03:54 bo możesz zadać sobie pytanie,
+03:56 czy treści, które posiadasz,
+Google w ogóle widzi?
+04:00 Ten proces odkrywania treści przez Google
+nazywamy crawlowaniem i indeksowaniem.
+04:05 Crawlowanie to po prostu
+przemierzanie przez roboty Google'a Internetu,
+04:10 znajdowanie stron
+i właśnie pojawia się pewna decyzja,
+04:13 czy wrzucamy to do bazy danych,
+którą mogą przeglądać użytkownicy,
+04:17 czyli indeksujemy te wyniki,
+04:19 czy jednak dana strona na to nie zasługuje.
+04:22 Powodów braku indeksacji
+może być bardzo dużo,
+04:25 ale właśnie jednym
+z najważniejszych powodów
+04:28 jest coś, co mówi o jakości tej treści.
+04:31 Czy ona coś faktycznie
+wnosi do tego indeksu Google'a,
+04:34 do tej bazy danych,
+czy ona będzie później pomagała użytkownikom.
+04:38 Google ma wiele sposobów w swoim algorytmie,
+żeby oceniać przydatność tej treści
+04:43 i wiemy np. o tym, że nawet w reklamach Google Ads
+04:46 mamy taki składnik wyniku jakości,
+który nam podpowiada,
+04:50 czy dana strona,
+jako strona docelowa w kampanii, w reklamie,
+04:54 jest dobra pod kątem jakości
+dla naszych użytkowników.
+04:57 Idąc dalej tym tropem,
+możemy pomyśleć,
+05:00 ok, ale ja nawet nie wiem,
+na jaki temat pisać treść.
+05:03 Mam kategorie, mam produkty.
+05:05 Czego właściwie jeszcze
+ode mnie wymaga Google?
+05:08 No właśnie niczego.
+05:10 Ale możesz zyskać
+znacznie więcej ruchu i widoczności,
+05:13 stosując pewne drobne zabiegi SEO,
+czyli tworząc treści poradnikowe,
+05:17 tworząc treści,
+które oprócz tego, że mają coś pokazać,
+05:22 dany produkt,
+tak jak jest to w kategorii sklepu,
+05:24 czy na przykład w jakimś opisie
+i to dotyczy wszystkich stron,
+05:28 bo przecież na stronie B2B
+też jest opisana dana usługa,
+05:31 musimy pomyśleć o krok dalej.
+05:34 Jak nasz użytkownik
+może poszukiwać naszych produktów?
+05:37 Co wpisuje w Google?
+05:38 Może nie tylko nazwę tego produktu,
+na przykład system CRM,
+05:42 ale ma jakiś problem,
+na przykład jak zarządzać przychodzącymi leadami?
+05:47 Albo jak monitorować
+jakość wykonywanej pracy przez moich pracowników?
+05:53 Czy jak zarządzać kontaktami w mojej firmie?
+05:57 I na te wszystkie pytania
+odpowiedzią jest konkretny system CRM.
+06:02 Gdybym stworzył stronę i powiedział –
+06:04 cześć, mam system CRM do sprzedaży, działa tak –
+06:06 to nie osiągnę takiego samego efektu,
+kiedy opiszę te wszystkie funkcje
+06:11 i uwaga, odpowiem na pytania moich użytkowników.
+06:14 Zobaczmy ten prosty przykład.
+06:15 Tu w Google wpisałem słowo samochód rodzinny,
+a później dodałem takie polecenie „site:”
+06:21 i podałem jedną z wielu domen,
+które znalazłem w Internecie.
+06:25 W ten sposób szukam słowa samochód rodzinny,
+06:29 tylko i wyłącznie w obrębie tej domeny.
+06:31 Zobaczmy, czy Toyota jest producentem,
+który ma w swojej ofercie samochody rodzinne?
+06:37 Jak najbardziej.
+06:38 Czy ten konkretny dealer samochodów
+pod adresem toyotakraków.pl,
+06:42 odpowiedział w swojej treści
+idealnie na to zapotrzebowanie?
+06:46 No niestety nie do końca.
+06:48 Słowa w różnym kontekście
+pojawiają się na tej stronie,
+06:51 ale ten sposób wyszukiwania pokazuje,
+że nie ma tam jednej konkretnej oferty,
+06:57 jednego konkretnego miejsca,
+które odpowiadałoby nam,
+07:00 tak, tu jest strona,
+na której znajdziesz samochody rodzinne.
+07:05 Wpiszmy to słowo po prostu w Google
+07:07 i zobaczmy, czego może spodziewać się użytkownik.
+07:09 W ten sposób zbadamy coś,
+co jeszcze do nas zaraz wróci,
+07:12 czyli pewną intencję wyszukiwania –
+zaraz to wyjaśnię.
+07:16 Zobaczmy, jest tu poradnik, 10 modeli na lata.
+07:20 To bardzo ważne, bo w przypadku
+posiadania rodziny, większej rodziny,
+07:24 będziemy bardzo ekonomicznie
+patrzyli na wiele aspektów naszego życia.
+07:28 Ranking, samochód dla rodziny,
+najciekawsze propozycje.
+07:32 Czyli mam poradniki,
+które nam mówią, że mogę coś porównać,
+07:36 mogę coś wybrać
+i dostarczają mi informacji na ten temat
+07:39 i właściwie dają mi do myślenia,
+07:42 co ja powinienem
+w tych samochodach do siebie porównywać,
+07:45 co powinienem analizować
+07:47 i odpowiadają na wiele pytań,
+których jeszcze nie zdążyłem zadać.
+07:51 To jest super ważne,
+07:53 bo w tym momencie
+Google wyświetlając takie wyniki wyszukiwania
+07:57 ma ogromną ilość danych
+na podstawie wcześniejszych interakcji
+08:01 użytkowników z wynikami wyszukiwania
+i wie, czego szukaliśmy.
+08:06 Można by bardzo, bardzo uprościć algorytm,
+08:09 który ma setki różnych zasad,
+parametrów i różnych funkcji,
+08:14 którymi możemy wpływać na to,
+kto jest wyżej, niżej,
+08:17 ale najważniejsze jest to,
+że koniec końców pojawiają się tutaj treści,
+08:21 które były wybierane przez użytkowników
+i uwaga, w pewien sposób były pomocne.
+08:26 Czyli jeśli Google pokazuje mi,
+że coś tak ma wyglądać,
+08:31 wyniki wyszukiwania na samochód rodzinny,
+powinien być takim poradnikiem,
+08:35 to jest to dla mnie bardzo duża podpowiedź,
+08:37 że teraz na mojej stronie
+powinienem stworzyć taką podstronę,
+08:42 która również na te problemy, pytania,
+08:44 czy nawet
+niezadane pytania użytkowników odpowiada.
+08:47 Czyli pomaga mi wybrać samochód rodzinny.
+08:50 To jest ogromny problem
+i teraz już możesz zatrzymać się w tym nagraniu
+08:55 i zadać sobie pytanie,
+na jak dużo słów kluczowych, tematów,
+08:59 zagadnień, problemów,
+twoja strona nie odpowiada.
+09:02 I za każdym razem, nawet jeśli
+poświęcasz temu mnóstwo energii i czasu,
+09:07 prawdopodobnie
+znajdziesz dodatkowe słowa kluczowe,
+09:11 które mogą na pewnym etapie lejka sprzedażowego
+09:14 twoje usługi, produkty sprzedawać.
+09:17 Bo jeśli patrzymy
+nawet na prostą rzecz, jaką jest zabawka,
+09:21 to nie tylko jej nazwa czy zastosowanie,
+zabawka dla dziecka,
+09:25 może być słowem kluczowym,
+które będzie to sprzedawało.
+09:28 Wrócimy do tego jeszcze za chwilę.
+09:30 Zwróć uwagę również na pytania,
+09:32 które pojawiają się
+w wynikach wyszukiwania Google.
+09:35 Te pytania nam się bardzo przydadzą.
+09:37 Te pytania również tu powstają w oparciu o AI.
+09:41 To nie jest takie AI,
+do którego jesteśmy przyzwyczajeni.
+09:44 Zaraz będziemy pracować z Gemini.
+09:47 Natomiast są to konkretne pytania,
+09:49 które zostały wygenerowane
+na podstawie analizy ogromnej ilości danych,
+09:53 big data i uczenia się maszynowego,
+09:57 ponieważ Google stara się
+rozumieć pytania, które zadajemy do niego,
+10:00 widzi ich popularność,
+stara się dopasować znaczenie
+10:03 i łączyć te pytania
+w pewne powiązania między sobą,
+10:06 bo widać, że tutaj spytałem o konkretną rzecz,
+10:09 o auto rodzinne
+i wszystkie powiązane pytania są na ten temat
+10:12 i uwaga,
+jest to dla nas ogromna podpowiedź na przyszłość,
+10:15 ponieważ być może w Twoim poradniku
+powinieneś zaadresować właśnie te pytania.
+10:22 Dlaczego?
+10:23 Ponieważ to są najlepiej powiązane pytania
+z tym, co się dzieje w Google.
+10:26 Ale spokojnie,
+mamy do tego świetne narzędzia
+10:29 i zaraz do nich przejdziemy.
+10:31 Zobaczmy pierwszy przykład.
+10:33 Przejdźmy do pierwszego narzędzia.
+10:35 Jest to planer słów kluczowych.
+10:37 Jest dostępny dla Ciebie
+za darmo w kampaniach Google Ads.
+10:41 Wystarczy wejść do zakładki narzędzia,
+10:43 a następnie planowanie
+i tam wybrać planer słów kluczowych.
+10:47 Weźmy tę pierwszą opcję,
+która pozwoli mi na to, aby zbadać potencjał,
+10:52 czyli miesięczną liczbę wyszukiwań
+dla konkretnego słowa kluczowego
+10:56 i uwaga, ta pierwsza opcja również podpowiada
+inne powiązane słowa kluczowe.
+11:00 Ja wrzuciłem słowo „prezent dla sześciolatka”.
+11:03 Zauważ, że to świetne słowo kluczowe
+11:05 dla reklamowania produktów,
+które są zabawkami.
+11:09 Czyli mieliśmy zabawkę,
+dla nich słowem kluczowym byłaby nazwa,
+11:13 czy nazwa kategorii typu puzzle,
+a mamy tu jeszcze dodatkową kategorię,
+11:17 która uwaga,
+już w sobie zawiera pewien haczyk,
+11:20 czyli jest odpowiedzią
+na rozwiązanie problemu konkretnego użytkownika,
+11:25 który szuka typowego prezentu dla sześciolatka.
+11:29 I tutaj zobaczymy
+nie tylko ten potencjał miesięczny,
+11:32 ale dane z, uwaga,
+czterech ostatnich lat,
+11:36 w postaci wykresów,
+które odpowiadają na to, jak wyglądają trendy.
+11:39 Możemy zobaczyć
+trendy indywidualnych słów kluczowych
+11:43 i nauczyć się, jak ta analiza może nam pomóc
+11:47 w nasyceniu naszej strony konkretnymi,
+kolejnymi słowami kluczowymi.
+11:51 Zwróć uwagę na to,
+że niektóre słowa mają tyle samo wyszukiwań,
+11:55 ponieważ system rozdziela je może na dwa wiersze,
+ale traktuje je jako jedno słowo,
+12:00 czyli prezent dla sześciolatka,
+prezent dla sześciolatki.
+12:04 Ta liczba tutaj będzie się zgadzała,
+będzie taka sama.
+12:07 Zabierzmy się teraz
+za nasz konkretny plan, naszą strategię.
+12:11 Po pierwsze, mamy do zbudowania treści
+w oparciu o konkretne słowo kluczowe.
+12:16 Dzięki temu te nasze działania
+są skazane na sukces.
+12:20 Dlaczego skazane na sukces?
+12:21 Ponieważ będziemy mieli sytuację,
+12:23 w której odpowiadamy na coś,
+co jest wyszukiwane
+12:26 i w miarę rośnięcia naszych pozycji,
+zwiększania się widoczności,
+12:31 faktycznie ktoś będzie tego poszukiwał,
+12:33 czyli może to znaleźć,
+12:35 może wykorzystać nasz poradnik do zakupu,
+jeżeli dobrze to zrobimy,
+12:40 ale nie będzie sytuacji,
+w której nikt danego słowa kluczowego nie szuka.
+12:44 Musimy mieć bardzo jasny cel biznesowy,
+czyli trzeba zawsze pamiętać,
+12:48 że treści, które tworzymy,
+tworzymy po to, żeby coś sprzedać,
+12:52 pokazać, rozwiązać problem,
+ale doprowadzić do sytuacji,
+12:55 która jest dla nas ważna biznesowo
+i zastanowić się na koniec,
+12:58 czy gdzieś nie popełniliśmy błędu
+w tym balansie w pisaniu pod algorytmy,
+13:02 pisaniu pod użytkownika
+versus nasz cel biznesowy.
+13:06 Zawsze musi być to spójne.
+13:09 Najlepiej, gdyby kompromis
+obejmował wszystkie trzy cele.
+13:12 Nasycenie słowami kluczowymi,
+potem ten użytkownik ma rozwiązany problem,
+13:16 a my mamy szansę na to, żeby coś sprzedać.
+13:20 Uwaga, potem podniesiemy jakość tego wszystkiego
+13:23 pod Google nasyceniem słowami kluczowymi,
+13:27 zabierzemy się za to w specjalnym narzędziu,
+które nam bardzo w tym pomoże
+13:32 i wyczerpiemy tematykę
+pod kątem odpowiedzi na intencje.
+13:36 Będziemy chcieli nasycić naszą stronę docelową,
+jak najbardziej odpowiedziami na pytania
+13:42 i rozwiązując problemy użytkownika.
+13:44 Na koniec zrobimy jeszcze jeden trik –
+13:47 poszukamy niż i pomysłów na treści.
+13:49 Bo tu łatwo znaleźliśmy kategorię
+prezent dla sześciolatka.
+13:53 Możemy ją przeskalować na inny wiek dziecka.
+13:56 Natomiast możemy się zastanowić,
+czy jakiejś treści brakuje na naszej stronie,
+14:01 jakie treści będą akurat teraz na czasie
+14:04 i uwaga,
+co wpisują właściwie w Google użytkownicy,
+14:07 żeby znaleźć moje produkty?
+14:09 Poszukamy odpowiedzi na te pytania.
+14:11 Doskonałą pomocą w napisaniu poradnika
+może okazać się narzędzie Gemini.
+14:15 Ja poprosiłem Gemini
+o przygotowanie poradnika,
+14:19 gdzie opisałem, co chcę osiągnąć
+14:21 i podałem już trzy produkty,
+które mam w sprzedaży.
+14:25 System wygeneruje dla mnie
+cały, kompletny poradnik.
+14:28 Bardzo często mógłbym powiedzieć na tym etapie,
+że można to już opublikować na stronie.
+14:33 Ale uwaga,
+zawsze jako użytkownik końcowy
+14:36 i osoba odpowiedzialna
+za swoje usługi i asortyment,
+14:40 sprawdź to, co wygenerował Gemini.
+14:42 Sprawdź, czy jest to zgodne z prawdą,
+jest to zgodne z opisami
+14:46 i uwaga, możesz to śmiało ulepszać.
+14:48 Gemini może mieć bardzo dużo informacji
+na temat danych produktów,
+14:52 ale ty jako ich sprzedawca
+możesz zawsze rozwijać to,
+14:55 co pojawia się w odpowiedzi na twoje zapytanie,
+na twój prompt.
+15:00 Istnieje jednak jeszcze więcej sposobów na to,
+aby ulepszyć te dane.
+15:03 Zobacz tutaj,
+narzędzie Google Analytics 4 posiada raport,
+15:07 szczegółowe dane demograficzne,
+w którym oprócz tego,
+15:11 z jakiego kraju pochodzą użytkownicy,
+którzy odwiedzali twoją stronę,
+15:15 możesz dowiedzieć się o przedziałach wiekowych
+i również innych elementach,
+15:19 ale zauważ,
+widać dokładnie przy dobrej konfiguracji,
+15:23 kto w twoim sklepie kupuje
+i kto kupuje najczęściej.
+15:27 W jakim przedziale wiekowym,
+czy zaraz zmieńmy to płeć,
+15:31 czy zainteresowania na koniec,
+15:33 mamy najlepszy wynik,
+współczynnik konwersji,
+15:37 czyli stosunek, ile osób odwiedziło mój sklep,
+moją stronę, kliknęło z reklamy,
+15:42 do tego ile osób faktycznie domknęło transakcję,
+15:46 czy wypełniło formularz kontaktowy,
+wysłało do mnie maila,
+15:49 jeżeli takie coś mierzę.
+15:51 I tu mogę nauczyć się czegoś,
+co jest dla mnie super ważne,
+15:55 czyli jaka jest moja persona,
+która kupuje u mnie najczęściej.
+15:59 Dzięki temu dostosuję mój poradnik
+do właśnie tej persony, mówiąc jej językiem.
+16:06 Zapytanie może wyglądać na bardzo proste,
+16:09 bo piszę tę personę,
+która wypada najlepiej
+16:13 lub te persony,
+które wypadają najlepiej właśnie do Gemini
+16:16 i poproszę o przepisanie
+całego artykułu pod te konkretne osoby.
+16:20 Zauważ, że może zmienić się tutaj
+bardzo dużo lub bardzo mało.
+16:25 Może okazać się,
+że uzupełniono o inne produkty mój opis,
+16:29 że teraz odbiorca
+będzie dostawał inne cechy produktów,
+16:34 bardziej podkreślone,
+bardziej wyeksponowane dla niego, niej,
+16:38 bo może lepiej działają.
+16:40 I pamiętaj, że zawsze możesz prosić Gemini
+o przepisanie tego artykułu w jakiś inny sposób,
+16:46 prosić o kolejne warianty.
+16:48 Pamiętaj o drobnych pułapkach,
+na które możesz się natknąć.
+16:51 Nigdy nie zakładaj z góry,
+16:53 jaka jest persona,
+jaki jest odbiorca twojego przekazu
+16:56 i nie ograniczaj też tego przekazu za bardzo,
+16:59 bo być może twoja najlepsza persona
+stanowi tylko pewien procent użytkowników,
+17:04 oczywiście konwertuje najlepiej,
+17:06 ale jest to tylko
+10-20% wszystkich twoich odbiorców.
+17:10 Google już przy wprowadzeniu
+kierowania reklam pod konkretne zainteresowania
+17:15 bardzo mocno podkreślał w raportach,
+17:18 że to nie tylko np. osoby posiadające dzieci
+kupują artykuły dla dzieci.
+17:23 Zastanów się nad tym,
+żeby pisać to również dla innych osób,
+17:27 które może mają znacznie większy problem
+17:30 przy wyborze prezentu dla swojego wnuka
+czy na przykład siostrzeńca,
+17:35 niż rodzice, którzy doskonale wiedzą,
+co swojemu dziecku mogą kupić.
+17:40 Zauważ, że mimo że mówimy tylko o treści,
+nie padły jeszcze żadne znaczniki, słowa kluczowe,
+17:45 cały czas
+jesteśmy w obrębie optymalizacji pod SEO.
+17:49 Ponieważ tworząc lepszy poradnik,
+17:52 lepiej docierając z treścią
+do użytkownika końcowego,
+17:55 cały czas zwiększasz jego jakość.
+17:58 Przejdźmy do narzędzia już typowo pod SEO,
+to również narzędzia oparte o AI, Contadu,
+18:03 które pozwoli mi stworzyć specjalny zestaw treści
+18:07 pod kątem danych słów kluczowych.
+18:10 Podałem tutaj słowo samochód rodzinny
+18:13 i wkleiłem konkretny,
+przygotowany wcześniej przez Gemini,
+18:17 poradnik na ten temat.
+18:18 Zobacz po prawej stronie,
+co już się okazało od razu.
+18:22 System Contadu
+analizuje wyniki wyszukiwania w Google,
+18:27 analizuje swoją bazę danych
+18:29 i stara się zrozumieć, jakie słowa
+kluczowe powinny pojawić się w tym artykule
+18:34 i być powiązane właśnie z moją główną tematyką,
+tutaj samochodem rodzinnym.
+18:40 Mogę ustanowić sobie tytuł artykułu,
+18:42 uwaga, pod SEO jest on niesamowicie ważny,
+18:46 ale nie tylko tworzę go na podstawie podpowiedzi,
+które zostały wygenerowane wcześniej przez AI,
+18:52 ale również system pozwala mi tutaj
+podglądać po prawej stronie,
+18:55 jak wyglądają już teraz
+najlepsze wyniki wyszukiwania w samym Google.
+19:00 Dzięki temu tworzę treści,
+które wpisują się w to,
+19:04 co już teraz pomaga użytkownikom
+i mogę to zrobić po prostu lepiej.
+19:08 Mogę zobaczyć,
+czego brakuje mojej konkurencji
+19:11 albo podglądnąć, że jednak konkurencja
+świetnie się niektórymi rzeczami wyróżnia.
+19:15 W moim tytule jest liczba pięć osób.
+19:19 W innych tytułach są liczby,
+które ciągną wynik w górę,
+19:22 na przykład top 10 i ciągną wynik w dół.
+19:25 Ranking 2022 jest już mocno nieaktualny.
+19:29 Mogę zrobić mój ranking, opisując go 2025.
+19:33 Uwaga, pod spodem jest opis description,
+19:36 jest szalenie ważny pod kątem tego,
+19:39 jak wyglądam
+w wynikach wyszukiwania z moim wynikiem.
+19:42 Ten opis będę pisał
+nie pod kątem nasycenia samymi słowami kluczowymi,
+19:46 to można też robić,
+ponieważ one będą się po prostu pogrubiać,
+19:49 ale będę pisał bardziej pod kątem reklamowym,
+19:53 po kątem zachęcenia użytkownika
+do kliknięcia właśnie w mój wynik.
+19:57 I tutaj również warto podglądać,
+jak robi to moja bezpośrednia konkurencja.
+20:03 Tu w poradniku zobaczę po prawej stronie
+mnóstwo słów kluczowych, których mi brakuje.
+20:08 Powinienem teraz
+ten poradnik poprawić pod kątem nagłówków.
+20:12 Nagłówki będą odpowiednią strukturą,
+która będzie pokazywała Google,
+20:17 co w tym artykule jest najważniejsze.
+20:20 Podtytuły – używam do nich nagłówka H2.
+20:23 Tytuł znajduje się w nagłówku H1.
+20:25 Kolejny rodzaj podtytułów
+może być w nagłówku H3.
+20:29 Po prawej stronie analizując słowa kluczowe,
+powinienem teraz po pierwsze zrozumieć,
+20:34 co w tym opisie musi być poruszone,
+żeby odpowiedzieć na intencje użytkownika.
+20:38 Na przykład rozmiary bagażnika,
+20:40 bezpieczeństwo tego samochodu,
+czy przestrzeń albo ekonomiczność jazdy,
+20:45 ale również bardzo, bardzo ważne jest to,
+20:48 żeby zrozumieć, że te słowa
+powinny być po prostu użyte w moim opisie.
+20:53 Powinienem dopisywać pewne sekcje treści,
+20:56 które będą rozszerzały ten artykuł.
+20:59 Oczywiście mogę skorzystać
+w tym celu znowu z Gemini
+21:03 i w tym celu wrócić i zadać pytanie –
+21:07 Cześć, napisz ten poradnik jeszcze raz,
+21:09 ale dodatkowo
+uwzględnij słowa kluczowe takie jak –
+21:12 i tutaj kopiuję listę słów kluczowych,
+21:15 które uważam,
+że powinny rozszerzyć kontekst mojego poradnika.
+21:19 Z ulepszaniem mamy wiele sztuczek.
+21:21 Chcę Ci pokazać kilka z nich.
+21:23 Jedną z nich jest krytyk.
+21:24 Bardzo lubię,
+kiedy tworzę jakieś odpowiedzi w Gemini,
+21:27 zapytać go o to,
+żeby skrytykował moją odpowiedź
+21:30 i na tej podstawie
+staram się trochę ulepszyć mój przekaz,
+21:36 właśnie tak,
+żeby nikt mi nic nie mógł zarzucić.
+21:40 Czyli mogę uzupełnić
+pewien kontekst, którego brakuje,
+21:43 pewne dane,
+21:45 opisać do czego się odnoszę,
+dodać przypisy,
+21:48 po prostu mój cały poradnik
+jeszcze bardziej ulepszyć,
+21:51 aby nie narazić się na niepotrzebną krytykę,
+ale również jeszcze lepiej rozwiązywać problemy.
+21:56 Nadal jesteśmy w obszarze tego SEO,
+które najbardziej pomaga użytkownikom.
+22:02 Co jeszcze możemy zrobić z naszym poradnikiem?
+22:04 Zdecydowanie możemy go ulepszyć.
+22:05 Po pierwsze, jako kontekst swojej wypowiedzi
+22:08 możesz dodać teksty swojej konkurencji
+na dany temat z wyników wyszukiwania Google,
+22:13 które powinny być uwzględnione
+również w Twoim poradniku.
+22:16 Wyobraź sobie,
+że piszesz poradnik na temat samochodu rodzinnego
+22:20 i dodajesz jako kontekst do Gemini
+22:23 właśnie artykuły, które przeczytałeś
+i uważasz, że są bardzo dobre.
+22:26 Dzięki temu Twój artykuł będzie jeszcze lepszy,
+zawiera więcej słów kluczowych
+22:32 i będzie zawierał
+więcej odpowiedzi na pytania użytkowników.
+22:35 Drugą sprawą jest content recycling.
+22:38 Nie musimy pisać wszystkiego od nowa.
+22:41 Prawdopodobnie jesteś teraz w sytuacji,
+w której już masz jakieś opisy, oferty, poradniki.
+22:46 Zastanów się, co by było,
+gdybyś przekleiła, przekleił te teksty do Gemini
+22:52 i pracowalibyśmy nad nimi od zera,
+22:55 czyli krytyka,
+nasycenie słowami kluczowymi,
+22:58 dopisanie odpowiednich akapitów,
+zapytanie nawet Gemini o to,
+23:02 czy dany artykuł jest na czasie
+i co mogło się zmienić od jego publikacji,
+23:06 co powinniśmy również uzupełnić.
+23:08 Albo wprost mogę spytać –
+23:10 tworzę content recycling,
+chcę odświeżyć ten artykuł,
+23:14 zaproponuj 2-3 akapity,
+które powinienem dodać w odpowiednich miejscach,
+23:17 aby rozszerzyć ten artykuł
+pod mojego użytkownika końcowego,
+23:22 któremu chcę sprzedać –
+23:24 i tu opisuję daną usługę, mój konkretny cel.
+23:26 Dzięki temu twoje wcześniej
+po prostu pisane przez copywritera artykuły,
+23:31 które coś opisywały,
+zmienią się w tą sprzedażową maszynkę.
+23:36 I na koniec.
+23:37 Jeśli chcesz,
+żeby Gemini lepiej odpowiadał na pytania,
+23:41 które uważasz, że tylko ty dobrze
+możesz udzielić na nie odpowiedzi,
+23:45 to zrób coś odwrotnego.
+23:47 Jeśli chcesz,
+żeby ktoś opublikował wywiad z tobą,
+23:50 to musisz odpowiedzieć na pytania w wywiadzie.
+23:53 Ale jeśli chcesz wygenerować taki wywiad,
+możesz zapytać Gemini –
+23:57 hej, zadaj mi pytanie,
+na które muszę odpowiedzieć,
+24:00 aby wygenerować właśnie taki wywiad.
+24:02 I bardzo często robię to w tych zapytaniach,
+24:05 w których wiem, że mam jakąś wiedzę,
+24:07 której niekoniecznie
+system może mieć do niej dostęp,
+24:11 albo nie było jej w Internecie,
+24:12 albo mam trochę inne podejście do tej wiedzy,
+niż jest typowe podejście w Internecie.
+24:18 Zadaję pytanie.
+24:19 Chcę napisać poradnik na dany temat.
+24:21 Na jakie pytania
+muszę Ci jeszcze dodatkowo odpowiedzieć,
+24:24 żebyś mógł napisać idealny poradnik,
+ale właśnie z mojej perspektywy?
+24:29 Zobacz, że Gemini zada Ci konkretne pytania,
+24:32 udzielisz na nie odpowiedzi,
+24:34 ten poradnik stanie się
+automatycznie lepszy dla użytkownika końcowego.
+24:38 Pamiętaj, że Gemini
+będzie służył świetnie do inspiracji.
+24:42 Ja pytam AI bardzo często o to,
+co od razu mi nie wpada do głowy.
+24:47 Na przykład nisze.
+24:48 Nisze są o tyle dobre w pozycjonowaniu,
+24:51 że musimy szukać słów kluczowych,
+które po pierwsze są niebanalne,
+24:54 po drugie sprzedają,
+a po trzecie konkurencja na te słowa jest niska.
+24:59 To znaczy, że słowo typu zabawki
+będzie tak obłożone przez inne sklepy,
+25:04 że będzie niesamowicie trudne do zdobycia,
+25:06 a jest też na tyle ogólne,
+że może w ogóle nie sprzedawać.
+25:10 Spróbuj zapytać Gemini o niszę w Twojej branży
+25:13 i poszukać takich słów kluczowych,
+w których nagle okazuje się,
+25:17 że tylko kilka stron w ogóle jest przygotowanych
+z odpowiedzią na ten temat.
+25:21 Zauważ, że większość tych tekstów
+powstała przed erą AI
+25:26 i ty możesz zrobić je znacznie lepiej
+za pomocą Gemini i np. Contadu.
+25:31 Innym aspektem jest czas.
+25:34 Warto zastanowić się,
+które produkty mogą nagle wystrzelić
+25:39 i być dużo bardziej popularne.
+25:41 Gemini ma pewne możliwości przewidzenia tego
+25:44 i podpowiada nam różne rzeczy,
+na które możemy się przygotować.
+25:47 Nie tylko w SEO,
+ale właśnie z naszą stroną główną,
+25:50 z naszymi newsletterami,
+z naszymi kampaniami.
+25:53 I tu mamy bardzo dużo możliwości,
+a podpowiem Ci również,
+25:57 że powrót do planera słów kluczowych
+25:59 może być świetnym pomysłem w tym kontekście.
+26:02 Ponieważ ta druga opcja, która pozwala nam
+poznać liczbę wyszukiwań i prognozy,
+26:07 pozwoli mi przeanalizować
+konkretne słowa kluczowe,
+26:11 na które trendy mogą się zmieniać
+bardzo mocno w konkretnych miesiącach.
+26:16 Odkrywamy,
+kiedy najbardziej popularne są żakiety,
+26:19 czy systemy ERP mają lepszą
+lub gorszą popularność w danych miesiącach
+26:23 i możemy do tego zastosować pewien prosty trik.
+26:28 Pobieramy dane o tych konkretnych prognozach,
+26:31 ja pobieram te dane do Arkusza Google
+26:34 i za pomocą tego prostego eksportu
+mam dane i ogromną tabelkę
+26:40 z podziałem wyszukiwań dla moich słów kluczowych
+na konkretne miesiące.
+26:44 Teraz tą samą tabelkę
+możesz przekleić i opisać do Gemini,
+26:49 kiedy masz do przeanalizowania
+setki słów kluczowych.
+26:52 Można również zrobić
+bardzo proste porównanie konkretnych kolumn,
+26:56 ale ja bardzo lubię dodawać te słowa kluczowe
+i dane o ich wyszukiwaniu właśnie do Gemini,
+27:03 po to, aby podpowiadał mi –
+27:05 Cześć. Jest wrzesień,
+jakie powinienem przyjąć cele,
+27:08 jeśli chodzi o tworzenie nowych treści,
+co może być dużo bardziej popularne w listopadzie?
+27:14 I widzisz, jest mnóstwo aspektów,
+przez które prosta treść może być ulepszana.
+27:19 Być może nie jest dla ciebie oczywiste od razu,
+że jest to optymalizacja pod SEO.
+27:24 Przecież nie padało za dużo H1,
+title czy jakichś przekierowań 301.
+27:28 Ale uwaga, to jest to,
+co w SEO działa najmocniej i najlepiej,
+27:32 a w powiązaniu z AI
+możemy wyjść naprawdę na dużo wyższy poziom,
+27:36 niż gdyby to tworzył tylko i wyłącznie człowiek.
+27:39 Nie tylko inspiracje,
+ale również konkretne wykonanie tej treści,
+27:43 oczywiście ze sprawdzeniem i weryfikacją faktów,
+27:46 będzie nam automatyzowało
+i znacznie przyspieszało pracę.
+27:50 Na takich działaniach
+potrafię oszczędzać wiele, wiele godzin.
+27:54 Ale to nie tylko sama oszczędność czasu.
+27:57 Nie potrafiłbym w wielu kategoriach i branżach
+stworzyć tak dobrych poradników,
+28:03 jakie już po pierwszym zapytaniu do Gemini
+system generuje dla mnie automatycznie.
+28:08 Dlatego przejdźmy jeszcze raz
+przez całą naszą strategię.
+28:11 Po pierwsze znaj swoje słowa kluczowe.
+28:14 Oprzyj wszystko o dobre założenia,
+28:17 po to, żeby treść, którą tworzysz,
+była skazana na sukces.
+28:21 Taka wstępna treść, którą wygenerujemy,
+28:23 będzie dobrym początkiem,
+nigdy na niej nie kończ.
+28:26 Przepuść ją przez analizę,
+nadaj pewien kontekst.
+28:30 Możemy stworzyć personę,
+musimy sprawdzić, co jest w wynikach wyszukiwania.
+28:34 Dobrym trikiem będzie również
+przeklejenie tego, co znaleźliśmy,
+28:38 skopiowanie z wyników wyszukiwania
+tytułów i opisów
+28:41 i na przykład zapytanie Gemini –
+28:43 ulepsz mój poradnik
+i napisz mi tytuł i opis do niego,
+28:47 tak aby wyróżniał się
+na tle innych wyników wyszukiwania.
+28:51 Jak widzisz,
+tych kontekstów jest naprawdę dużo
+28:54 i nie tylko krytyk czy persona
+może być czymś dla nas dobrym.
+28:57 I właśnie ostatnia faza, faza krytyki,
+zawsze na końcu sprawdzam.
+29:02 I tutaj to jest cała faza krytyki,
+więc nie jedno zapytanie,
+29:06 skrytykuj mój artykuł i go popraw,
+29:08 ale również pytanie, jak mogę go ulepszyć
+29:11 i również poszukiwanie pewnych błędów,
+które są typowe dla AI,
+29:16 takich jak wróżenie z fusów,
+czyli na przykład coś może nie być prawdą,
+29:20 może się nie zgadzać,
+zawsze na koniec, przed publikacją artykułu.
+29:23 Szczególnie jeżeli są to ważne tematyki
+29:26 typu tematyka medyczna,
+czy jakieś poradniki życiowe,
+29:29 sprawdź,
+czy nie ma tam jakiegoś uproszczenia,
+29:33 czy nie ma tam jakiegoś pominięcia pewnego faktu,
+29:36 które może okazać się
+wprowadzeniem użytkownika w błąd.
+29:39 Pamiętaj, rozwiązujemy problemy użytkowników
+w tym dobrym kierunku,
+29:42 nie chcemy ich wprowadzać w błąd.
+29:45 To wszystko,
+co przygotowałem w tej lekcji.
+29:48 Mam nadzieję, że już teraz masz mnóstwo pomysłów,
+jak wykorzystać swoje treści
+29:53 i pamiętaj,
+już teraz masz na stronie pewne treści.
+29:56 Zacznij od nich.
+29:57 Content recycling może być
+na samym początku bardziej czasochłonny,
+30:01 ale tak jak z każdą automatyzacją,
+30:03 zaczynając od tego,
+dojdziesz do takich rozwiązań,
+30:07 które pozwolą Ci bardzo szybko
+wykorzystać Twoje obecne zasoby do tego,
+30:12 aby już szybko zwiększać widoczność.
+30:14 A potem?
+30:15 Potem planuj, działaj
+30:17 i przeskocz swoją konkurencję
+w wynikach wyszukiwania Google.

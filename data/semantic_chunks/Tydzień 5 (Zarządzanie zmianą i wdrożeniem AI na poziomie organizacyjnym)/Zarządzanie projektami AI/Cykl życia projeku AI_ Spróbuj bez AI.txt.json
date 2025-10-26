@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Zarządzanie projektami AI",
+    "video_name": "Cykl życia projeku AI_ Spróbuj bez AI.txt",
+    "chunks_number": 2,
+    "segments_source_count": 29
+  },
+  "chunking_config": {
+    "initial_segments": 29,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 88.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:28",
+      "text": "Kiedy myślimy o wdrażaniu AI, często mamy w głowie obraz potężnych algorytmów, które w magiczny sposób rozwiązują nasze problemy. Ale zanim pójdziemy w stronę skomplikowanych modeli, jest jeden krok, który może zaoszczędzić mnóstwo czasu i pieniędzy. Spróbować rozwiązać problem bez AI. Spójrzmy na historię Amazona. Ich flagowa technologia Just Walk Out, pozwalająca klientom robić zakupy bez kas, miała działać dzięki zaawansowanemu AI. W rzeczywistości okazało się, że do obsługi systemu potrzeba było tysiąc pracowników w Indiach, którzy ręcznie sprawdzali transakcje. Technologia była, ale w praktyce to ludzie zajmowali się zadaniem, które miało być w pełni zautomatyzowane. W przeciwieństwie do naszej rodzimej Żabki. Co to pokazuje? Że zanim zaczniemy trenować model, warto sprawdzić, czy problem można rozwiązać prostszymi metodami. Budując system deterministyczny, czyli taki, który działa na konkretnych regułach, możemy zweryfikować cztery kluczowe rzeczy. Po pierwsze, czy dane w ogóle zawierają użyteczne sygnały? Jeśli chcemy przewidywać rezygnację klientów, najpierw sprawdźmy, czy w naszych danych widać jakiekolwiek wzorce. Może się okazać, że nie ma żadnych mocnych zależności i AI nie wniesie żadnej wartości. Po drugie, czy rozwiązanie rzeczywiście wpłynie na biznes?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 13.0,
+          "text": "Kiedy myślimy o wdrażaniu AI, często mamy w głowie obraz potężnych algorytmów, które w magiczny sposób rozwiązują nasze problemy."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 20.0,
+          "text": "Ale zanim pójdziemy w stronę skomplikowanych modeli, jest jeden krok, który może zaoszczędzić mnóstwo czasu i pieniędzy."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 25.0,
+          "text": "Spróbować rozwiązać problem bez AI."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 27.0,
+          "text": "Spójrzmy na historię Amazona."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 36.0,
+          "text": "Ich flagowa technologia Just Walk Out, pozwalająca klientom robić zakupy bez kas, miała działać dzięki zaawansowanemu AI."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 44.0,
+          "text": "W rzeczywistości okazało się, że do obsługi systemu potrzeba było tysiąc pracowników w Indiach, którzy ręcznie sprawdzali transakcje."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 50.0,
+          "text": "Technologia była, ale w praktyce to ludzie zajmowali się zadaniem, które miało być w pełni zautomatyzowane."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 53.0,
+          "text": "W przeciwieństwie do naszej rodzimej Żabki."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 55.0,
+          "text": "Co to pokazuje?"
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 61.0,
+          "text": "Że zanim zaczniemy trenować model, warto sprawdzić, czy problem można rozwiązać prostszymi metodami."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 69.0,
+          "text": "Budując system deterministyczny, czyli taki, który działa na konkretnych regułach, możemy zweryfikować cztery kluczowe rzeczy."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 73.0,
+          "text": "Po pierwsze, czy dane w ogóle zawierają użyteczne sygnały?"
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 79.0,
+          "text": "Jeśli chcemy przewidywać rezygnację klientów, najpierw sprawdźmy, czy w naszych danych widać jakiekolwiek wzorce."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 85.0,
+          "text": "Może się okazać, że nie ma żadnych mocnych zależności i AI nie wniesie żadnej wartości."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 88.0,
+          "text": "Po drugie, czy rozwiązanie rzeczywiście wpłynie na biznes?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 88.0,
+      "end_seconds": 171.0,
+      "start_time": "00:01:28",
+      "end_time": "00:02:51",
+      "text": "Możemy stworzyć świetny model, ale jeśli nie przełoży się on na konkretne oszczędności lub wzrost przychodów, to jego wdrożenie nie ma sensu. Po trzecie, czy organizacja jest gotowa na AI? Modele potrzebują danych, infrastruktury i kompetencji. Jeśli nie mamy kogoś, kto potrafi monitorować ich działanie, AI może bardziej zaszkodzić niż pomóc. Po czwarte, czy użytkownicy zaakceptują nowe rozwiązanie? Możemy zbudować najlepszy chatbot obsługi klienta, ale jeśli klienci będą woleli dzwonić na infolinie, projekt okaże się porażką. Zamiast od razu tworzyć skomplikowany system rekomendacji, można po prostu pokazać użytkownikom bestsellery z ich lokalizacji. Zamiast inwestować w zaawansowanego chatbota, można sprawdzić, czy prosty bot z predefiniowanymi odpowiedziami rozwiązuje problem. Zamiast budować model do wykrywania klientów, którzy chcą zrezygnować, można po prostu monitorować, kto nie logował się od ostatniego miesiąca. Zasada jest prosta. Jeśli problem można rozwiązać prostszą metodą, to AI nie jest potrzebne. Spróbowanie bez AI to najtańszy i najszybszy sposób na weryfikację, czy w ogóle warto iść w kierunku uczenia maszynowego. Zanim więc zaczniemy trenować model, zapytajmy, czy naprawdę potrzebujemy AI? Bo czasem najlepsze rozwiązania są prostsze niż nam się wydaje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 96.0,
+          "text": "Możemy stworzyć świetny model, ale jeśli nie przełoży się on na konkretne oszczędności lub wzrost przychodów, to jego wdrożenie nie ma sensu."
+        },
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 99.0,
+          "text": "Po trzecie, czy organizacja jest gotowa na AI?"
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 103.0,
+          "text": "Modele potrzebują danych, infrastruktury i kompetencji."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 109.0,
+          "text": "Jeśli nie mamy kogoś, kto potrafi monitorować ich działanie, AI może bardziej zaszkodzić niż pomóc."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 113.0,
+          "text": "Po czwarte, czy użytkownicy zaakceptują nowe rozwiązanie?"
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 123.0,
+          "text": "Możemy zbudować najlepszy chatbot obsługi klienta, ale jeśli klienci będą woleli dzwonić na infolinie, projekt okaże się porażką."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 130.0,
+          "text": "Zamiast od razu tworzyć skomplikowany system rekomendacji, można po prostu pokazać użytkownikom bestsellery z ich lokalizacji."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 138.0,
+          "text": "Zamiast inwestować w zaawansowanego chatbota, można sprawdzić, czy prosty bot z predefiniowanymi odpowiedziami rozwiązuje problem."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 147.0,
+          "text": "Zamiast budować model do wykrywania klientów, którzy chcą zrezygnować, można po prostu monitorować, kto nie logował się od ostatniego miesiąca."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 148.0,
+          "text": "Zasada jest prosta."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 152.0,
+          "text": "Jeśli problem można rozwiązać prostszą metodą, to AI nie jest potrzebne."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 160.0,
+          "text": "Spróbowanie bez AI to najtańszy i najszybszy sposób na weryfikację, czy w ogóle warto iść w kierunku uczenia maszynowego."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 166.0,
+          "text": "Zanim więc zaczniemy trenować model, zapytajmy, czy naprawdę potrzebujemy AI?"
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 171.0,
+          "text": "Bo czasem najlepsze rozwiązania są prostsze niż nam się wydaje."
+        }
+      ]
+    }
+  ]
+}

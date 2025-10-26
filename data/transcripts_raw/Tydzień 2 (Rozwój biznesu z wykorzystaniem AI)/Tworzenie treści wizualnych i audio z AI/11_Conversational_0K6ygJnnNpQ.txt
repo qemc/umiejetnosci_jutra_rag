@@ -1,0 +1,156 @@
+00:06 Czy rozmawiałeś kiedyś z chatbotem,
+który nie brzmiał jak robot?
+00:10 Nie, nie pytam Cię
+o interakcję w grze Cyberpunk.
+00:15 Po prostu już teraz, za chwilę,
+wchodzisz na swoją stronę
+00:18 i zamiast szukać zakładki kontakt,
+po prostu ktoś mówi do ciebie.
+00:23 Naturalnym głosem pyta,
+w czym może pomóc.
+00:27 Rozumie pytania,
+potrafi sięgnąć do bazy wiedzy,
+00:30 pobrać dane o zamówieniu,
+zapisać Cię na spotkanie.
+00:34  A jeśli temat jest trudniejszy,
+przekazuje rozmowę człowiekowi.
+00:39 To właśnie jest Conversational AI od Eleven Labs.
+00:42 Od nagrania tego wideo
+do startu programu minęło kilka dni,
+00:47 a my zmieniliśmy nazwę
+z Conversational AI na Eleven Labs Agents.
+00:52 Wszystko, co zobaczysz,
+działa tak samo, tylko pod nową nazwą.
+00:58 Czyli połączenie głosu z inteligencją,
+która potrafi reagować, rozmawiać i działać.
+01:05 Pewnie w kilku głowach zrodziło się teraz pytanie.
+01:08 Po co?
+01:09 Po pierwsze, skala i szybkość.
+01:12 Jeden agent
+może prowadzić setki rozmów jednocześnie,
+01:15 24 godziny na dobę,
+w takim tonie, jaki chcecie.
+01:19 Po drugie, jakość doświadczenia.
+01:22 To nie są sztywne boty z telefonii sprzed 15 lat.
+01:26 Tu macie głos,
+który potrafi brzmieć jak człowiek,
+01:29 pauzować, zmieniać intonację,
+01:32 a nawet mówić
+w różnych językach w jednej rozmowie.
+01:36 Właśnie, po trzecie, wielojęzyczność.
+01:39 Jeden agent może obsłużyć klientów
+z Polski, USA i Hiszpanii,
+01:44 bez przełączania czegokolwiek.
+01:46 Przypomnę, że obsługujemy ponad 30 języków,
+a już za chwilę ponad 70.
+01:52 No i po czwarte – kontrola.
+01:55 Zawsze możecie ustawić progi bezpieczeństwa.
+01:58 Dodać human in the loop,
+żeby człowiek przejmował rozmowę wtedy,
+02:02 kiedy AI nie jest pewne odpowiedzi.
+02:05 Opowiem pokrótce, jak to działa.
+02:08 Schemat jest naprawdę prosty.
+02:10 Mowa albo tekst trafia do systemu,
+a AI rozumie, co mówimy.
+02:16 Następnie wykonuje akcję,
+np. pobiera dane z CRM,
+02:21 generuje odpowiedź,
+a Eleven Labs zamienia to na głos i odsyła.
+02:26 Wszystko dzieje się w czasie rzeczywistym,
+z bardzo małym opóźnieniem.
+02:31 AI wie kiedy mówić, a kiedy słuchać.
+02:34 I możecie wybrać dowolny głos z biblioteki,
+02:37 stworzony w Voice Design albo sklonowany,
+jeśli macie prawa.
+02:42 I choć obsługa klienta, call center itd.
+brzmią jak gigantyczna infrastruktura,
+02:48 to nie jest to technologia tylko dla gigantów.
+02:51 Można to podłączyć do telefonii,
+do Whatsapp, do przeglądarki,
+02:56 do aplikacji mobilnej,
+do CRM jak salesforce czy HubSpot,
+03:01 do sklepów internetowych,
+kalendarzy i systemów płatności.
+03:05 Jeśli macie klucz API,
+możecie zintegrować Conversational AI
+03:09 prosto, szybko i skutecznie.
+03:12 Jak zawsze
+podam kilka przykładów z życia wziętych.
+03:16 W sprzedaży AI odzwania do leadów
+w minutę po wypełnieniu formularza.
+03:22 Efekt?
+03:23 Więcej spotkań, mniej straconych szans.
+03:26 Albo w e-commerce.
+03:28 Doradca głosowy pomoże dobrać rozmiar,
+doradzi dodatki i domknie koszyk.
+03:34 W obsłudze klienta,
+z którą po jednej czy po drugiej stronie słuchawki
+03:38 każdy z nas miał styczność,
+agent AI odpowiada na status zamówienia,
+03:43 zwroty, rezerwacje.
+03:45 I robi to nawet w nocy.
+03:47 A w edukacji?
+03:49 Możesz stworzyć mentora,
+który tłumaczy pojęcia w taki sposób,
+03:53 jak tego chcesz.
+03:54 I odpowiada na pytania studentów.
+03:57 W rozrywce, ale nie tylko,
+można pozwolić widzom, słuchaczom
+04:01 porozmawiać z bohaterem serialu, filmu,
+czy po prostu z dowolną treścią.
+04:06 Z książką, z wystąpieniem, z historią.
+04:10 Pytacie i dostajecie odpowiedź w głosie,
+który brzmi jakby naprawdę do Was ktoś mówił.
+04:16 Nie wierzysz mi?
+04:18 Wskakuj na YouTube
+i na kanale TEDx Talks odnajdź moje wystąpienie.
+04:23 Era rozmowy z treścią właśnie się zaczęła.
+04:27 A gdy już obejrzysz,
+zostaw w komentarzu tajny kod.
+04:32 Jaki?
+04:34 No właśnie, jest tajny.
+04:37 Zróbmy razem tak,
+żeby TED zobaczył nagły pik
+04:41 dzięki społeczności Umiejętności Jutra AI.
+04:44 Conversational AI jest naprawdę proste.
+04:49 Pilotaż możesz zrobić w jeden dzień.
+04:52 Ustawiasz głos,
+swój lub utworzony od zera.
+04:56 Definiujesz osobowość i zachowanie.
+05:00 Czy ma być uprzejma jak recepcjonistka,
+konkretna jak technik,
+05:06 czy entuzjastyczna jak trener personalny?
+05:09 Dodajesz bazę wiedzy,
+link lub integrujesz RAG,
+05:14 żeby AI odpowiadało
+na pytania prosto z Twoich materiałów,
+05:19 dokumentacji czy CRM-u.
+05:22 Testujesz z zespołem, poprawiasz
+05:25 i w tym samym dniu możesz odebrać
+pierwsze połączenie prowadzone przez Twoje AI.
+05:32 I to, co powtarzam
+i ręczę przy każdym narzędziu Eleven Labs –
+05:37 bezpieczeństwo
+i etyka to dla nas podstawa.
+05:40 Klonujemy tylko głosy,
+do których mamy zgodę właściciela.
+05:44 Zero szarej strefy.
+05:46 Dbamy, żeby rozmowy były czyste.
+05:49 Filtrujemy treści
+i unikamy ryzykownych tematów.
+05:53 Zawsze użytkownik może wcisnąć pauzę
+i przekazać rozmowę prawdziwej osobie.
+05:58 A jeśli chcesz,
+06:00 jako administrator
+masz pełny wgląd we vlogi i nagrania,
+06:04 żeby upewnić się,
+że AI mówi dokładnie to, co powinna.
+06:09 Conversational AI
+nie jest tylko botem do obsługi klienta.
+06:15 To narzędzie,
+które pozwala rozmawiać z treściami,
+06:18 produktami, historiami
+i robi to w naturalny, ludzki sposób.
+06:24 Warto zacząć od małego projektu
+i zobaczyć, jak to może zmienić sposób,
+06:30 w jaki Twoi odbiorcy rozmawiają z Twoją marką.

@@ -1,0 +1,652 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "Wprowadzenie – trzy etapy pisania.txt",
+    "chunks_number": 7,
+    "segments_source_count": 111
+  },
+  "chunking_config": {
+    "initial_segments": 111,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Witaj w module dotyczącym pisania tekstów za pomocą AI. Ja nazywam się Paweł Tkaczyk i jestem strategiem marki. Autorem książek o marce, storytellingu i grywalizacji. Bardzo mocno wierzę, że dobra marka to świetnie opowiedziana historia. Dlatego nie tylko pomagam moim klientom budować silne marki, ale także uczę copywriterów lepszego pisania o markach i produktach, także z użyciem AI. Ten moduł będzie łączył ze sobą trzy nurty. Po pierwsze porozmawiamy sobie o tradycyjnych modelach copywriterskich. Poznasz klasyczne narzędzia, takie jak AIDA czy PAS, ale sięgniemy też po bardziej zaawansowane struktury. Druga rzecz, którą się zajmiemy, to będzie struktura promptowania, bo prompty też trzeba umieć pisać. Będziemy budować od prostych promptów, typu zero-shot, przez bardziej zaawansowane modele, takie jak Delta, a skończymy na interaktywnych promptach. Po trzecie w końcu obie te rzeczy zestawimy z realnym marketingiem. Użyjemy AI do tworzenia opisów produktów, case studies czy wpisów na media społecznościowe. A całość zbudujemy wokół trzech etapów pisania, które każdy z nas musi przejść, żeby robić dobrą robotę. Zatem zacznijmy od wprowadzenia trzech etapów pisania. Jestem pewien, że ta historia zdarzyła się także i tobie. Termin oddania pracy na uczelnię zbliża się wielkimi krokami. Masz zatem wielki plan wzięcia się do pracy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Witaj w module dotyczącym pisania tekstów za pomocą AI."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 13.0,
+          "text": "Ja nazywam się Paweł Tkaczyk i jestem strategiem marki."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 16.0,
+          "text": "Autorem książek o marce, storytellingu i grywalizacji."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 19.0,
+          "text": "Bardzo mocno wierzę, że dobra marka to świetnie opowiedziana historia."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 29.0,
+          "text": "Dlatego nie tylko pomagam moim klientom budować silne marki, ale także uczę copywriterów lepszego pisania o markach i produktach, także z użyciem AI."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 32.0,
+          "text": "Ten moduł będzie łączył ze sobą trzy nurty."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 36.0,
+          "text": "Po pierwsze porozmawiamy sobie o tradycyjnych modelach copywriterskich."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 43.0,
+          "text": "Poznasz klasyczne narzędzia, takie jak AIDA czy PAS, ale sięgniemy też po bardziej zaawansowane struktury."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 49.0,
+          "text": "Druga rzecz, którą się zajmiemy, to będzie struktura promptowania, bo prompty też trzeba umieć pisać."
+        },
+        {
+          "start_seconds": 49.0,
+          "end_seconds": 58.0,
+          "text": "Będziemy budować od prostych promptów, typu zero-shot, przez bardziej zaawansowane modele, takie jak Delta, a skończymy na interaktywnych promptach."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 63.0,
+          "text": "Po trzecie w końcu obie te rzeczy zestawimy z realnym marketingiem."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 69.0,
+          "text": "Użyjemy AI do tworzenia opisów produktów, case studies czy wpisów na media społecznościowe."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 78.0,
+          "text": "A całość zbudujemy wokół trzech etapów pisania, które każdy z nas musi przejść, żeby robić dobrą robotę."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 82.0,
+          "text": "Zatem zacznijmy od wprowadzenia trzech etapów pisania."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 85.0,
+          "text": "Jestem pewien, że ta historia zdarzyła się także i tobie."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 89.0,
+          "text": "Termin oddania pracy na uczelnię zbliża się wielkimi krokami."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 92.0,
+          "text": "Masz zatem wielki plan wzięcia się do pracy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:32",
+      "end_time": "00:03:02",
+      "text": "Jest sobotni poranek, mieszkanie jest już wysprzątane, a seriale obejrzane. Siadasz zatem przed komputerem z mocnym postanowieniem dobrnięcia przynajmniej do połowy pracy. Otwierasz Worda i zaczynasz. Dwie godziny później masz już wybrany perfekcyjny font. Kolejne dwie godziny spędzasz na wybieraniu najbardziej doskonałych marginesów, jakie istnieją, a ilość napisanego tekstu wynosi zero. Możesz zwalić na ADHD, ale to pójście na łatwiznę. Wina, wbrew temu co usiłują Ci wmówić różnego rodzaju coachowie, nie leży w Tobie, ale w nieodpowiednim doborze narzędzi. Proces pisania można z punktu widzenia Twojego mózgu podzielić na trzy etapy, a Word czy jakikolwiek inny klasyczny edytor tekstu, jest odpowiedni dopiero do trzeciego etapu. Co zatem robimy wcześniej? Słynna blokada pisarska to nie jest kwestia braku pomysłu. Nie jest przecież tak, że kiedy siadasz przed komputerem i gapisz się w pusty ekran, w Twojej głowie nie ma pomysłów. Powiedziałbym, że jest nawet odwrotnie. Tych pomysłów jest zbyt wiele. Wiesz, co jest problemem? Klawiatura jest narzędziem, które inżynierowie określiliby mianem single input stream, czyli urządzenie pojedynczego strumienia wprowadzania. Używanie klawiatury czy też długopisu, jeśli chcesz po prostu pisać linijki tekstu, wymaga, by twój strumień myśli był już uporządkowany. Tymczasem tak nie jest.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 97.0,
+          "text": "Jest sobotni poranek, mieszkanie jest już wysprzątane, a seriale obejrzane."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 103.0,
+          "text": "Siadasz zatem przed komputerem z mocnym postanowieniem dobrnięcia przynajmniej do połowy pracy."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 106.0,
+          "text": "Otwierasz Worda i zaczynasz."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 111.0,
+          "text": "Dwie godziny później masz już wybrany perfekcyjny font."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 120.0,
+          "text": "Kolejne dwie godziny spędzasz na wybieraniu najbardziej doskonałych marginesów, jakie istnieją, a ilość napisanego tekstu wynosi zero."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 124.0,
+          "text": "Możesz zwalić na ADHD, ale to pójście na łatwiznę."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 132.0,
+          "text": "Wina, wbrew temu co usiłują Ci wmówić różnego rodzaju coachowie, nie leży w Tobie, ale w nieodpowiednim doborze narzędzi."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 144.0,
+          "text": "Proces pisania można z punktu widzenia Twojego mózgu podzielić na trzy etapy, a Word czy jakikolwiek inny klasyczny edytor tekstu, jest odpowiedni dopiero do trzeciego etapu."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 146.0,
+          "text": "Co zatem robimy wcześniej?"
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 150.0,
+          "text": "Słynna blokada pisarska to nie jest kwestia braku pomysłu."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 156.0,
+          "text": "Nie jest przecież tak, że kiedy siadasz przed komputerem i gapisz się w pusty ekran, w Twojej głowie nie ma pomysłów."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 158.0,
+          "text": "Powiedziałbym, że jest nawet odwrotnie."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 160.0,
+          "text": "Tych pomysłów jest zbyt wiele."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 163.0,
+          "text": "Wiesz, co jest problemem?"
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 172.0,
+          "text": "Klawiatura jest narzędziem, które inżynierowie określiliby mianem single input stream, czyli urządzenie pojedynczego strumienia wprowadzania."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 180.0,
+          "text": "Używanie klawiatury czy też długopisu, jeśli chcesz po prostu pisać linijki tekstu, wymaga, by twój strumień myśli był już uporządkowany."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 182.0,
+          "text": "Tymczasem tak nie jest."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 272.0,
+      "start_time": "00:03:02",
+      "end_time": "00:04:32",
+      "text": "Nasz mózg działa na zasadzie luźnych skojarzeń, przetwarza równolegle mnóstwo wątków. Praca, którą musisz na początku wykonać, to właśnie poskromienie tego chaosu. Najpierw w głowie, a potem za pomocą zewnętrznych narzędzi. Jak sobie z tym radzić? Po pierwsze, nie zaczynaj pisania od otwarcia komputera i edytora tekstu. Część koncepcyjna polega na luźnych skojarzeniach. Migający kursor, który wymaga pojedynczego strumienia myśli, tylko potęguje Twój stres. Kartka, ołówek, luźne szkice – to są Twoi przyjaciele. Luźne szkice dużo lepiej oddają naturalny styl pracy Twojego mózgu. Istnieją techniki ideacji, uporządkowanie chaosu w Twojej głowie i użyjemy AI do pomocy, bo w tym akurat jest świetny. Zanim tam pójdziemy, słowo o efekcie końcowym. Efektem tego etapu jest plan tekstu. Wygenerowane przez Ciebie czy AI pomysły, trzeba będzie podzielić na te przydatne i te, które wylądują w koszu. Aha, w czasie tego kursu będziemy pracować na dwóch przykładach. Chciałem, żeby wszystko, co mówię, natychmiast znajdowało praktyczne zastosowanie. Dlaczego dwa przykłady? Dlatego, że jeden to jest fizyczny produkt. Drewniane zabawki dla dzieci, ręcznie robione, sprzedawane w sklepie online. Drugi to usługa, trener personalny. Będzie Ci łatwiej zrozumieć i zastosować to, o czym rozmawiamy, kiedy zobaczysz, jak od razu stosujemy to w praktyce.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 187.0,
+          "text": "Nasz mózg działa na zasadzie luźnych skojarzeń, przetwarza równolegle mnóstwo wątków."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 192.0,
+          "text": "Praca, którą musisz na początku wykonać, to właśnie poskromienie tego chaosu."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 195.0,
+          "text": "Najpierw w głowie, a potem za pomocą zewnętrznych narzędzi."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 197.0,
+          "text": "Jak sobie z tym radzić?"
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 201.0,
+          "text": "Po pierwsze, nie zaczynaj pisania od otwarcia komputera i edytora tekstu."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 205.0,
+          "text": "Część koncepcyjna polega na luźnych skojarzeniach."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 210.0,
+          "text": "Migający kursor, który wymaga pojedynczego strumienia myśli, tylko potęguje Twój stres."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 214.0,
+          "text": "Kartka, ołówek, luźne szkice – to są Twoi przyjaciele."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 219.0,
+          "text": "Luźne szkice dużo lepiej oddają naturalny styl pracy Twojego mózgu."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 228.0,
+          "text": "Istnieją techniki ideacji, uporządkowanie chaosu w Twojej głowie i użyjemy AI do pomocy, bo w tym akurat jest świetny."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 231.0,
+          "text": "Zanim tam pójdziemy, słowo o efekcie końcowym."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 235.0,
+          "text": "Efektem tego etapu jest plan tekstu."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 244.0,
+          "text": "Wygenerowane przez Ciebie czy AI pomysły, trzeba będzie podzielić na te przydatne i te, które wylądują w koszu."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 248.0,
+          "text": "Aha, w czasie tego kursu będziemy pracować na dwóch przykładach."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 252.0,
+          "text": "Chciałem, żeby wszystko, co mówię, natychmiast znajdowało praktyczne zastosowanie."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 253.0,
+          "text": "Dlaczego dwa przykłady?"
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 256.0,
+          "text": "Dlatego, że jeden to jest fizyczny produkt."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 260.0,
+          "text": "Drewniane zabawki dla dzieci, ręcznie robione, sprzedawane w sklepie online."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 263.0,
+          "text": "Drugi to usługa, trener personalny."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 272.0,
+          "text": "Będzie Ci łatwiej zrozumieć i zastosować to, o czym rozmawiamy, kiedy zobaczysz, jak od razu stosujemy to w praktyce."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 272.0,
+      "end_seconds": 359.0,
+      "start_time": "00:04:32",
+      "end_time": "00:05:59",
+      "text": "SCAMPER to jedna z najbardziej praktycznych technik kreatywnego myślenia. To akronim od słów, po pierwsze substitute, czyli zastąp, combine – połącz, adapt – dostosuj, modify – zmień, put to another use – zastosuj inaczej, eliminate – usuń, reverse, rearrange – odwróć albo przestaw. Każde z tych pytań działa jak soczewka. Patrzysz na swój produkt, usługę czy problem z innej strony i znajdujesz nowe możliwości. Możesz zastosować SCAMPER do myślenia o swoim produkcie czy usłudze. Wtedy pytania będą wyglądały mniej więcej tak. Substitute – co jeśli zamiast drewna, w przypadku drewnianych klocków, użyję częściowo tkaniny? Może zabawki będą miękkie i bezpieczniejsze dla młodszych dzieci? Połączenie klocków z puzzlami. Klocki, które składają się w jakiś obrazek. Adapt. Wzorowanie się na popularnych bajkach. Zestaw figurek z własnej wersji Królewny Śnieżki, czy coś takiego. Porozmawiaj z prawnikami, zanim to zrobisz, dobrze? Modify. Powiększenie skali. Ogromne klocki podłogowe do zabawy na dywanie. Put to other use. Zabawka jako element dekoracyjny w pokoju dziecka. Eliminate. Usunięcie farby. Naturalne drewno jest dużo bardziej eco. Reverse – odwrócenie. Dzieci tworzą zabawkę dla rodziców, na przykład zestaw do wspólnego budowania jakiejś ramki na zdjęcia itd. Dla trenera osobistego zestaw pytań mógłby być taki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 276.0,
+          "text": "SCAMPER to jedna z najbardziej praktycznych technik kreatywnego myślenia."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 290.0,
+          "text": "To akronim od słów, po pierwsze substitute, czyli zastąp, combine – połącz, adapt – dostosuj, modify – zmień, put to another use – zastosuj inaczej, eliminate – usuń, reverse, rearrange – odwróć albo przestaw."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 293.0,
+          "text": "Każde z tych pytań działa jak soczewka."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 299.0,
+          "text": "Patrzysz na swój produkt, usługę czy problem z innej strony i znajdujesz nowe możliwości."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 304.0,
+          "text": "Możesz zastosować SCAMPER do myślenia o swoim produkcie czy usłudze."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 307.0,
+          "text": "Wtedy pytania będą wyglądały mniej więcej tak."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 312.0,
+          "text": "Substitute – co jeśli zamiast drewna, w przypadku drewnianych klocków, użyję częściowo tkaniny?"
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 317.0,
+          "text": "Może zabawki będą miękkie i bezpieczniejsze dla młodszych dzieci?"
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 319.0,
+          "text": "Połączenie klocków z puzzlami."
+        },
+        {
+          "start_seconds": 319.0,
+          "end_seconds": 322.0,
+          "text": "Klocki, które składają się w jakiś obrazek."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 326.0,
+          "text": "Adapt. Wzorowanie się na popularnych bajkach."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 329.0,
+          "text": "Zestaw figurek z własnej wersji Królewny Śnieżki, czy coś takiego."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 332.0,
+          "text": "Porozmawiaj z prawnikami, zanim to zrobisz, dobrze?"
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 334.0,
+          "text": "Modify. Powiększenie skali."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 337.0,
+          "text": "Ogromne klocki podłogowe do zabawy na dywanie."
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 342.0,
+          "text": "Put to other use. Zabawka jako element dekoracyjny w pokoju dziecka."
+        },
+        {
+          "start_seconds": 342.0,
+          "end_seconds": 345.0,
+          "text": "Eliminate. Usunięcie farby."
+        },
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 347.0,
+          "text": "Naturalne drewno jest dużo bardziej eco."
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 355.0,
+          "text": "Reverse – odwrócenie. Dzieci tworzą zabawkę dla rodziców, na przykład zestaw do wspólnego budowania jakiejś ramki na zdjęcia itd."
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 359.0,
+          "text": "Dla trenera osobistego zestaw pytań mógłby być taki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 359.0,
+      "end_seconds": 445.0,
+      "start_time": "00:05:59",
+      "end_time": "00:07:25",
+      "text": "Substitute. Zamiast klasycznego treningu siłowego, zajęcia w formie grywalizacji, zdobywania jakichś punktów, poziomów itd. Combine. Połączenie treningu z gotowaniem i program ćwicz i jedz zdrowo w pakiecie. Adapt. Przenieść schematy ze sportów drużynowych, czyli miniliga, jakiś fitness dla klientów. Modify. Trening 15-minutowy dla zabieganych. Put to other use. Ćwiczenia jako narzędzie integracji w firmach. Team building na siłowni – super pomysł. Eliminate. Usunięcie sprzętu. Trening tylko z ciężarem własnego ciała. Reverse. Zamiast klient przychodzi do trenera, trener idzie do klienta. Fitness w Twoim biurze albo fitness w Twoim domu. Możesz użyć techniki SCAMPER do dopracowania swojej USP, czyli unikalnej propozycji sprzedaży, jeśli czujesz, że za mało wyróżniasz się na rynku. Albo możesz jej użyć do wymyślenia nowego produktu, jeśli chcesz poszerzyć działalność. Ale chcę cię namówić do czegoś większego. Chcę cię namówić do tego, żeby użyć ich do wygenerowania całego marketingu. Przykładowy prompt do AI dla producenta zabawek może brzmieć: Jesteś ekspertem od kreatywnego marketingu. Zastosuj technikę SCAMPER do drewnianych klocków dla dzieci w wieku 3 do 6 lat. Podaj co najmniej dwa pomysły dla każdej litery akronimu i wyjaśnij, jak mogłyby zwiększyć atrakcyjność produktu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 359.0,
+          "end_seconds": 366.0,
+          "text": "Substitute. Zamiast klasycznego treningu siłowego, zajęcia w formie grywalizacji, zdobywania jakichś punktów, poziomów itd."
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 371.0,
+          "text": "Combine. Połączenie treningu z gotowaniem i program ćwicz i jedz zdrowo w pakiecie."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 377.0,
+          "text": "Adapt. Przenieść schematy ze sportów drużynowych, czyli miniliga, jakiś fitness dla klientów."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 382.0,
+          "text": "Modify. Trening 15-minutowy dla zabieganych."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 387.0,
+          "text": "Put to other use. Ćwiczenia jako narzędzie integracji w firmach."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 389.0,
+          "text": "Team building na siłowni – super pomysł."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 392.0,
+          "text": "Eliminate. Usunięcie sprzętu."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 394.0,
+          "text": "Trening tylko z ciężarem własnego ciała."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 399.0,
+          "text": "Reverse. Zamiast klient przychodzi do trenera, trener idzie do klienta."
+        },
+        {
+          "start_seconds": 399.0,
+          "end_seconds": 401.0,
+          "text": "Fitness w Twoim biurze albo fitness w Twoim domu."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 412.0,
+          "text": "Możesz użyć techniki SCAMPER do dopracowania swojej USP, czyli unikalnej propozycji sprzedaży, jeśli czujesz, że za mało wyróżniasz się na rynku."
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 417.0,
+          "text": "Albo możesz jej użyć do wymyślenia nowego produktu, jeśli chcesz poszerzyć działalność."
+        },
+        {
+          "start_seconds": 417.0,
+          "end_seconds": 421.0,
+          "text": "Ale chcę cię namówić do czegoś większego."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 426.0,
+          "text": "Chcę cię namówić do tego, żeby użyć ich do wygenerowania całego marketingu."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 432.0,
+          "text": "Przykładowy prompt do AI dla producenta zabawek może brzmieć: Jesteś ekspertem od kreatywnego marketingu."
+        },
+        {
+          "start_seconds": 432.0,
+          "end_seconds": 438.0,
+          "text": "Zastosuj technikę SCAMPER do drewnianych klocków dla dzieci w wieku 3 do 6 lat."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 445.0,
+          "text": "Podaj co najmniej dwa pomysły dla każdej litery akronimu i wyjaśnij, jak mogłyby zwiększyć atrakcyjność produktu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 445.0,
+      "end_seconds": 535.0,
+      "start_time": "00:07:25",
+      "end_time": "00:08:55",
+      "text": "Dla trenera personalnego taki prompt może wyglądać tak: Jako konsultant kreatywności w branży fitness, użyj SCAMPER, aby stworzyć nowe formy oferty treningowej. Zastosuj każdy krok. Substitute, combine, adapt, modify, put to other use, eliminate, reverse i podaj przykłady pomysłów dopasowanych do osób pracujących w korporacji, bo to jest sposób na przykład na zawężenie rynku. I teraz uważaj, nadchodzi bomba. Zamiast wrzucać w SCAMPER produkt do wygenerowania swojej USP, możesz wrzucić tam cały swój marketing. Bo umówmy się, w większości małych i średnich firm marketing jest robiony sztampowo. Strona internetowa, profil na Instagramie i to wszystko. Spróbuj czegoś takiego. Jesteś ekspertem od kreatywnego marketingu. Zastosuj technikę SCAMPER do działań marketingowych w… No i tutaj wstawiasz swoją branżę, czyli np. sprzedaż ręcznie robionych zabawek. Dla każdej litery akronimu podaj 2-3 konkretne pomysły. Substitute – zastąp jakie elementy komunikacji, kanałów, grup docelowych lub formatów można zastąpić, by przyciągnąć uwagę. Combine – jakie kanały, treści lub wydarzenia można połączyć, by powstała ciekawsza kampania marketingowa. Adapt – jak dostosować sprawdzone strategie z innych branż i trendów lub platform. Modify – co można przeskalować, uprościć albo podkręcić, żeby wyróżnić marketing.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 456.0,
+          "text": "Dla trenera personalnego taki prompt może wyglądać tak: Jako konsultant kreatywności w branży fitness, użyj SCAMPER, aby stworzyć nowe formy oferty treningowej."
+        },
+        {
+          "start_seconds": 456.0,
+          "end_seconds": 458.0,
+          "text": "Zastosuj każdy krok."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 470.0,
+          "text": "Substitute, combine, adapt, modify, put to other use, eliminate, reverse i podaj przykłady pomysłów dopasowanych do osób pracujących w korporacji, bo to jest sposób na przykład na zawężenie rynku."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 472.0,
+          "text": "I teraz uważaj, nadchodzi bomba."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 479.0,
+          "text": "Zamiast wrzucać w SCAMPER produkt do wygenerowania swojej USP, możesz wrzucić tam cały swój marketing."
+        },
+        {
+          "start_seconds": 479.0,
+          "end_seconds": 485.0,
+          "text": "Bo umówmy się, w większości małych i średnich firm marketing jest robiony sztampowo."
+        },
+        {
+          "start_seconds": 485.0,
+          "end_seconds": 488.0,
+          "text": "Strona internetowa, profil na Instagramie i to wszystko."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 491.0,
+          "text": "Spróbuj czegoś takiego."
+        },
+        {
+          "start_seconds": 491.0,
+          "end_seconds": 494.0,
+          "text": "Jesteś ekspertem od kreatywnego marketingu."
+        },
+        {
+          "start_seconds": 494.0,
+          "end_seconds": 502.0,
+          "text": "Zastosuj technikę SCAMPER do działań marketingowych w… No i tutaj wstawiasz swoją branżę, czyli np. sprzedaż ręcznie robionych zabawek."
+        },
+        {
+          "start_seconds": 502.0,
+          "end_seconds": 507.0,
+          "text": "Dla każdej litery akronimu podaj 2-3 konkretne pomysły."
+        },
+        {
+          "start_seconds": 507.0,
+          "end_seconds": 515.0,
+          "text": "Substitute – zastąp jakie elementy komunikacji, kanałów, grup docelowych lub formatów można zastąpić, by przyciągnąć uwagę."
+        },
+        {
+          "start_seconds": 515.0,
+          "end_seconds": 522.0,
+          "text": "Combine – jakie kanały, treści lub wydarzenia można połączyć, by powstała ciekawsza kampania marketingowa."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 529.0,
+          "text": "Adapt – jak dostosować sprawdzone strategie z innych branż i trendów lub platform."
+        },
+        {
+          "start_seconds": 529.0,
+          "end_seconds": 535.0,
+          "text": "Modify – co można przeskalować, uprościć albo podkręcić, żeby wyróżnić marketing."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 535.0,
+      "end_seconds": 570.0,
+      "start_time": "00:08:55",
+      "end_time": "00:09:30",
+      "text": "Put to other use – jak inaczej można wykorzystać istniejące treści, narzędzia lub społeczność. Eliminate – co można odciąć z działań marketingowych, aby uprościć przekaz i zwiększyć jego siłę? Reverse, rearrange – jak można odwrócić kolejność działań, zmienić narrację lub rolę klienta, by kampania była bardziej angażująca? Na koniec zaproponuj jedną spójną kampanię marketingową, bazując na najlepszych pomysłach z powyższej analizy. A my widzimy się w kolejnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 541.0,
+          "text": "Put to other use – jak inaczej można wykorzystać istniejące treści, narzędzia lub społeczność."
+        },
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 547.0,
+          "text": "Eliminate – co można odciąć z działań marketingowych, aby uprościć przekaz i zwiększyć jego siłę?"
+        },
+        {
+          "start_seconds": 547.0,
+          "end_seconds": 556.0,
+          "text": "Reverse, rearrange – jak można odwrócić kolejność działań, zmienić narrację lub rolę klienta, by kampania była bardziej angażująca?"
+        },
+        {
+          "start_seconds": 556.0,
+          "end_seconds": 565.0,
+          "text": "Na koniec zaproponuj jedną spójną kampanię marketingową, bazując na najlepszych pomysłach z powyższej analizy."
+        },
+        {
+          "start_seconds": 565.0,
+          "end_seconds": 570.0,
+          "text": "A my widzimy się w kolejnej lekcji."
+        }
+      ]
+    }
+  ]
+}

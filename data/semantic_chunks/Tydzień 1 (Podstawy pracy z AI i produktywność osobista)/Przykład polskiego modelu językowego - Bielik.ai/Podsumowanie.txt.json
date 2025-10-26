@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Przykład polskiego modelu językowego - Bielik.ai",
+    "video_name": "Podsumowanie.txt",
+    "chunks_number": 2,
+    "segments_source_count": 12
+  },
+  "chunking_config": {
+    "initial_segments": 12,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:35",
+      "text": "Jak widać, bez problemu korzystaliśmy zarówno z modelu w chmurze, jak i lokalnie. To daje nam większą elastyczność, szczególnie tam, gdzie obowiązują regulacje i chmura jest niedozwolona, ale nadal potrzebujemy mocy małych i dużych modeli językowych. Lokalne uruchomienie modeli pozwala pogodzić wymagania prawne, prywatność i wydajność, bez konieczności rezygnacji z zaawansowanego AI. Drugą ważną rzeczą to dostęp do zaawansowanych parametrów generowania, takich jak poznany prompt systemowy czy temperatura. I nawet jeśli wasze produkcyjne rozwiązania będą korzystać z modeli w chmurze, to przecież ćwiczenie, eksperymentowanie lokalne, bezkosztowe, na własnym komputerze, choćby już we wspomnianym pociągu, bez Internetu, to ogromna wartość. No i wreszcie kwestia kontekstu lokalnego. Lokalne modele naprawdę lepiej rozumieją nasze tradycje, dania, zwyczaje czy kontekst kulturowy. W codziennym życiu i w biznesie to często kluczowe i właśnie wtedy Bielik, Plum, mogą być niezastąpione. Oczywiście lokalnych i chmurowych modeli nie trzeba traktować jako konkurencja. Można je łączyć w całe łańcuchy, wybierając dokładnie takiego agenta, jakiego potrzebujemy w danym zadaniu. Dzięki, że zostaliście do końca i poznaliście Bielika i jego możliwości na lokalnym komputerze.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 11.0,
+          "text": "Jak widać, bez problemu korzystaliśmy zarówno z modelu w chmurze, jak i lokalnie."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 23.0,
+          "text": "To daje nam większą elastyczność, szczególnie tam, gdzie obowiązują regulacje i chmura jest niedozwolona, ale nadal potrzebujemy mocy małych i dużych modeli językowych."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 33.0,
+          "text": "Lokalne uruchomienie modeli pozwala pogodzić wymagania prawne, prywatność i wydajność, bez konieczności rezygnacji z zaawansowanego AI."
+        },
+        {
+          "start_seconds": 33.0,
+          "end_seconds": 43.0,
+          "text": "Drugą ważną rzeczą to dostęp do zaawansowanych parametrów generowania, takich jak poznany prompt systemowy czy temperatura."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 58.0,
+          "text": "I nawet jeśli wasze produkcyjne rozwiązania będą korzystać z modeli w chmurze, to przecież ćwiczenie, eksperymentowanie lokalne, bezkosztowe, na własnym komputerze, choćby już we wspomnianym pociągu, bez Internetu, to ogromna wartość."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 61.0,
+          "text": "No i wreszcie kwestia kontekstu lokalnego."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 68.0,
+          "text": "Lokalne modele naprawdę lepiej rozumieją nasze tradycje, dania, zwyczaje czy kontekst kulturowy."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 75.0,
+          "text": "W codziennym życiu i w biznesie to często kluczowe i właśnie wtedy Bielik, Plum, mogą być niezastąpione."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 79.0,
+          "text": "Oczywiście lokalnych i chmurowych modeli nie trzeba traktować jako konkurencja."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 87.0,
+          "text": "Można je łączyć w całe łańcuchy, wybierając dokładnie takiego agenta, jakiego potrzebujemy w danym zadaniu."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 95.0,
+          "text": "Dzięki, że zostaliście do końca i poznaliście Bielika i jego możliwości na lokalnym komputerze."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 100.0,
+      "start_time": "00:01:35",
+      "end_time": "00:01:40",
+      "text": "Mam nadzieję, że będziecie dużo go używać, ćwiczyć, eksperymentować i każdą uwagę prześlecie do nas, ponieważ dzięki nim możemy rozwijać go i tworzyć nowe wersje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 100.0,
+          "text": "Mam nadzieję, że będziecie dużo go używać, ćwiczyć, eksperymentować i każdą uwagę prześlecie do nas, ponieważ dzięki nim możemy rozwijać go i tworzyć nowe wersje."
+        }
+      ]
+    }
+  ]
+}

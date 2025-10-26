@@ -1,0 +1,321 @@
+00:05 Cześć!
+00:07 W poprzedniej lekcji pokazałem Ci,
+jak możemy wykorzystać AI,
+00:09 jako takiego naszego prywatnego eksperta,
+00:11 czy konsultanta interfejsu Google Analytics 4.
+00:14 Teraz jednak
+przejdźmy trochę poziom wyżej i sprawdźmy,
+00:17 jak AI może nam pomóc
+w bardziej dogłębnych analizach,
+00:20 w zależności od tego,
+czym zajmujemy się w naszej organizacji.
+00:24 Na pierwszy ogień zajmiemy się kontentem,
+czyli naszym blogiem.
+00:28 Wyobraźmy sobie, że jesteśmy copywriterem,
+tworzymy właśnie blog na stronę
+00:33 i chcemy, no cóż, tworzyć treści,
+które będą coraz lepsze dla naszych użytkowników.
+00:38 W pierwszym przykładzie,
+który przygotowałem,
+00:40 chciałbym zastanowić się,
+jakich treści brakuje na moim blogu,
+00:45 ale nie na podstawie mojej intuicji,
+czy na podstawie konkurencji,
+00:48 czy na podstawie czegokolwiek innego,
+ale na podstawie moich danych.
+00:52 Chciałbym napisać kolejne artykuły,
+które będą angażowały moich użytkowników
+00:59 i które będą osiągały coraz to lepsze wyniki.
+01:02 W tym celu poproszę oczywiście AI o pomoc
+w analizie moich danych z mojego bloga.
+01:08 Aby stworzyć takiego prompta do Gemini'a,
+potrzebuję dwóch składników.
+01:13 Pierwsza rzecz to oczywiście jest prompt.
+01:16 Druga rzecz to jest przekazanie danych
+z naszego konta Google Analytics.
+01:20 I tutaj mam dwie możliwości.
+01:21 Albo mogę pobrać dane np. do pliku CSV
+i tutaj wgrać go do mojego promptu,
+01:27 albo mogę, co jest często prostsze i szybsze,
+01:29 zrobić screen moich danych
+i też je tutaj przekazać w formie zrzutu ekranu.
+01:33 To również zadziała.
+01:35 Chciałem zwrócić jednak jeszcze jedną ważną uwagę
+01:38 a propos przekazywania naszych firmowych danych
+tutaj bezpośrednio do modelu AI.
+01:41 Zwróćcie uwagę czy model, z którego korzystacie,
+będzie wykorzystywał wasze dane do nauki, czy nie,
+01:48 czy wasze dane będą prywatne.
+01:50 Jeżeli chodzi o Gemini w wersji pro,
+01:53 zwłaszcza wersji,
+którą macie dostępną w Google Workspace,
+01:57 to po wykonaniu każdego prompta,
+na dole strony, zaraz wam to pokażę,
+02:02 jest taka adnotacja,
+gdzie mamy informację,
+02:04 że na naszych danych
+nie jest wykonywana żadna nauka,
+02:08 system się tego nie uczy i one są prywatne,
+więc właśnie akurat w przypadku Gemini'a Pro,
+02:12 bez problemu nasze dane możemy tutaj przekazać.
+02:15 Ale okej, wróćmy do naszego przykładu i promptu.
+02:18 Na samym początku podaję taki wstępny prompt
+02:20 do przygotowania tego systemu,
+czyli daję kontekst i podam też mu dane
+02:26 i zapytam,
+czy na pewno te dane rozumie
+02:28 i czy może na ich podstawie
+przygotować dla mnie odpowiednią analizę.
+02:31 Czyli jesteś analitykiem marketingu internetowego
+i ekspertem w wykorzystaniu danych.
+02:35 Bla, bla, bla, to jest cały prompt.
+02:37 Dalej, przekazuję Ci dane
+z raportu Google Analytics 4,
+02:40 który pokazuje wyniki treści na blogu,
+w tym tytuły artykułów i wskaźniki skuteczności.
+02:45 No i pytam, czy jesteś w stanie zrealizować
+dla mnie zadania dotyczące tych danych.
+02:49 Nie daję mu jeszcze żadnych zadań,
+pytam, czy on w ogóle to rozumie.
+02:53 To w tym celu
+przechodzę na moje konto Google Analytics,
+02:55 przechodzę tutaj,
+zmieniam mój wymiar na tytuły stron,
+03:01 żeby były one tutaj właśnie podane.
+03:02 Mogę zmienić też zakres dat,
+z którego korzystam,
+03:05 na przykład ostatnie 12 miesięcy,
+żeby po prostu tych danych było więcej.
+03:13 Przykładowy blog,
+tutaj dużo się nie dzieje,
+03:15 ale to nie ma znaczenia.
+03:17 Robię tak naprawdę zrzut ekranu tych moich danych,
+03:21 najważniejszych wskaźników
+i dodaję je tutaj do mojego promptu.
+03:29 No i sprawdzam,
+chcę teraz potwierdzić,
+03:31 czy na pewno Gemini będzie mógł wykonać zadania,
+o które go poproszę na podstawie tych danych.
+03:37 Dostałem potwierdzenie,
+że tak, jest gotów do analizy.
+03:40 Zrozumiał wszystkie dane
+i też dodatkowo sam zaproponował,
+03:44 w jakich zadaniach może mi pomóc.
+03:46 Ale już mam gotowy prompt,
+a mianowicie chciałbym,
+03:48 żeby wskazał mi luki w strategii treści,
+03:51 czyli tematy,
+które mogłyby zainteresować odbiorców,
+03:53 ale nie są poruszane.
+03:55 Zaproponuj mi 20 nowych tytułów artykułów,
+które wypełnią te luki.
+04:01 Specjalnie dałem taką dużą liczbę po to,
+żeby on musiał się wykazać kreatywnością
+04:05 i wykazać mi więcej tytułów.
+04:07 A konkretnie 10 tytułów,
+które prawdopodobnie wygenerują dużo ruchu
+04:11 oraz 10 tytułów, które prawdopodobnie
+wygenerują wysokie zaangażowanie.
+04:14 Na podstawie właśnie moich danych.
+04:17 Zobaczymy jakie tytuły
+mi tutaj zaproponuje do mojego bloga.
+04:21 I otrzymaliśmy odpowiedź.
+04:23 Mam na początku
+analizę i wnioski, identyfikację luk.
+04:28 Twoja obecna strategia treści skutecznie przyciąga
+osoby na początku twojej drogi zawodowej.
+04:32 Świadczą o tym najpopularniejsze artykuły.
+04:34 Zidentyfikowane luki w strategii treści,
+04:37 czyli pokazuje mi,
+czego tutaj brakuje w tych moich tematach.
+04:40 I wykonał to zadanie, czyli na początek
+zaproponował 10 tytułów nastawionych na duży ruch
+04:45 i 10 tytułów
+nastawionych na wysokie zaangażowanie.
+04:49 Super, teraz mam gotową listę,
+którą mogę sobie przejrzeć
+04:53 i na jej podstawie wybrać,
+jakie artykuły będę chciał napisać,
+04:57 na podstawie tego,
+co już mam zrobione na swoim blogu.
+05:00 Oczywiście, teraz mógłbym
+iść dalej w tych analizach,
+05:03 poprosić tutaj Gemini
+na przykład o pomoc w ich napisaniu,
+05:06 bo to też możemy zrobić
+i tego prawdopodobnie uczyłeś/uczyłaś się
+05:09 tutaj na kursie
+związanym właśnie z tworzeniem treści,
+05:12 ale tu chciałem pokazać,
+jak możemy coś podobnego zrobić,
+05:17 ale wykorzystując właśnie nasze dane,
+które mamy w Google Analytics.
+05:21 Ale to nie jedyna analiza, jaką możemy wykonać
+na podstawie naszych tutaj treści związanych,
+05:28 na podstawie informacji,
+które mamy o naszym blogu.
+05:31 Kolejną analizę,
+którą możemy wykonać z pomocą Gemini'a,
+05:35 to analiza tego, czy istnieje jakaś korelacja
+05:38 pomiędzy właśnie
+zaangażowaniem użytkowników na naszym blogu,
+05:43 a zwłaszcza jeżeli jest to strona docelowa,
+czyli wejść za stronę,
+05:46 na którą po raz pierwszy
+trafia wchodząc do naszego serwisu.
+05:50 I czy jest właśnie ta korelacja
+tego zaangażowania z naszą konwersją.
+05:54 Później z tymi współczynnikami kluczowych zdarzeń,
+które mamy ustawione na koncie Google Analytics.
+06:00 Czy to, że ktoś długo siedzi na naszym blogu,
+czyta go, jest zaangażowany,
+06:04 jakkolwiek wpływa na to,
+że później właśnie dokonuje konwersji.
+06:08 Czy w ogóle warto na te wskaźniki zwracać uwagę.
+06:10 Jak to osiągnąć?
+06:12 Przede wszystkim
+na początek podaję odpowiedni prompt,
+06:15 czyli daję tutaj kontekst.
+06:16 Znowu, jesteś analitykiem danych
+i ekspertem w analizie wyników.
+06:19 Mówię mu, co on otrzymuje,
+czyli co mu przesyłam.
+06:21 Otrzymujesz raport z Google Analytics 4,
+06:23 który zawiera dane
+o stronach docelowych z mojego bloga.
+06:26 Twoje zadanie to przeanalizowanie
+korelacji pomiędzy dwoma wskaźnikami.
+06:29 Mam tutaj dwa wskaźniki,
+współczynnik kluczowych zdarzeń w sesji,
+06:32 średni czas zaangażowania,
+no i odpowiedzenie na najważniejsze pytania.
+06:35 Czy istnieje zauważalna korelacja,
+żeby opisał tendencję,
+06:39 czy na przykład dłuższy czas zaangażowania
+prowadzi do wyższego współczynnika konwersji
+06:43 i zasugerowania, jakie strony
+warto zoptymalizować, aby poprawić oba wskaźniki.
+06:49 I w moim koncie Google Analytics
+wszedłem tutaj w sekcję zaangażowanie,
+06:54 strony docelowe.
+06:56 Zrobiłem screena tych najważniejszych wskaźników
+z moich stron docelowych.
+07:00 Konkretnie wyfiltrowałem strony bloga,
+bo na tym mi zależy.
+07:04 No i zobaczmy,
+jak teraz Gemini poradzi sobie z taką analizą.
+07:08 Po chwili otrzymałem wyniki.
+07:09 Pierwsza rzecz to nie można stwierdzić,
+że dłuższy czas zaangażowania
+07:13 systematycznie prowadzi
+do wyższego współczynnika konwersji.
+07:16 Czyli tak naprawdę nie ma wysokiej zależności.
+07:20 I dostałem też
+strony rekomendowane do optymalizacji.
+07:23 Tutaj mam wypisany problem,
+mam od razu wypisane również rekomendacje
+07:28 i na końcu podsumowanie i końcowe wnioski.
+07:32 Twoje dane pokazują,
+07:33 że czas zaangażowania nie jest
+jednoznacznym wyznacznikiem sukcesu konwersyjnego.
+07:37 Czyli chodzi o to, że być może w moich analizach
+nie powinienem patrzeć na te wskaźniki,
+07:42 jeżeli zależy mi na tworzeniu artykułów,
+które mają najwyższy współczynnik konwersji
+07:47 i to, że te wskaźniki są wysokie,
+07:50 pokazuje,
+że nie prowadzą do wyższej konwersji.
+07:53 To jest znacząca informacja, która pokazuje mi,
+na jakich wskaźnikach powinienem się opierać.
+07:58 Na koniec zróbmy sobie jeszcze
+jeden przykład związany z analizą naszego bloga,
+08:04 a mianowicie zobaczmy,
+czy istnieją jakieś zasady,
+08:08 jak powinniśmy pisać
+tytuły naszych artykułów,
+08:11 po to, żeby osiągać lepsze rezultaty.
+08:13 W tym celu napisałem taki prompt.
+08:15 Jesteś analitykiem danych
+i ekspertem w marketingu treści.
+08:18 Znowu pewien kontekst.
+08:20 Mówię, co przekazuję, czyli dane z raportu GA4
+zawierającego tytuł artykułu i wyświetlenia.
+08:25 Twoje zadanie – przeanalizuj
+tytuły artykułów i ich liczbę wyświetleń,
+08:29 aby zidentyfikować schematy
+lub cechy wspólne w tytułach,
+08:31 które generują najwięcej wyświetleń.
+08:33 Na podstawie analizy
+zaproponuj pięć praktycznych wskazówek,
+08:37 których powinienem się trzymać
+przy tworzeniu nowych tytułów artykułów,
+08:40 aby zwiększyć liczbę wyświetleń.
+08:42 W tym celu jeszcze trzeba przekazać ten raport.
+08:44 Wchodzę na moje konto Google Analytics,
+08:46 wchodzę znowu w zakładkę zaangażowanie,
+strony, ekrany, tworzę filtr.
+08:50 Tutaj z pierwszego przykładu,
+który pokazuje mi tylko strony blogowe.
+08:54 Wybieram wymiar tytuł strony,
+aby mieć to wszystko w jednym miejscu.
+08:59 No i oczywiście też mu przekażę
+od razu więcej danych, czemu nie.
+09:02 Głównie ma się skupić na wyświetleniach,
+ale przekazuję wszystkie tutaj informacje,
+09:07 przesyłam i zaraz dostanę analizę.
+09:10 Voila, po chwili mamy analizę tytułów
+i pięć tutaj praktycznych wskazówek
+09:16 dotyczących tworzenia tytułów,
+09:18 ale wcześniej otrzymaliśmy jeszcze
+analizę tytułów i wyświetleń,
+09:21 czyli jaka była największa skuteczność artykułu,
+jakie formaty są tam,
+09:25 takie podsumowanie tego, co on znalazł,
+09:28 no i pięć wskazówek,
+czyli obiecuj konkretną wartość i użyteczność.
+09:31 Mam od razu źle i dobrze jako przykład.
+09:34 Używaj liczb do tworzenia listy,
+znowu źle i dobrze.
+09:36 Odpowiadaj na podstawowe pytania,
+znowu przykład źle, dobrze itd.
+09:41 Super. Bardzo praktyczne wskazówki,
+bazujące na moich własnych danych.
+09:46 Podsumowując,
+pokazałem Ci w tej lekcji,
+09:49 jak możemy wykorzystać AI
+do analizy naszych danych,
+09:53 żeby podjąć lepsze decyzje w naszej pracy.
+09:56 Czy to, kiedy chcemy znaleźć odpowiednie dane,
+09:58 czy je przeanalizować
+tutaj bezpośrednio przy pomocy AI,
+10:03 po to, żeby wyciągnąć lepsze wnioski
+albo podjąć lepsze decyzje,
+10:07 albo tak jak znaleźć jakieś konkretne schematy,
+10:09 zastanowić się, czy jakieś dane potrzebujemy,
+10:12 żeby znaleźć
+jakieś wyjaśnienia jakichś pojęć itd. itd.
+10:14 Warto w ten sposób skorzystać właśnie z pomocy AI,
+gdzie wchodzimy w jakiś konkretny raport,
+10:19 robimy screen czy pobieramy ten raport,
+10:23 ale najłatwiej po prostu zrobić
+screen tego raportu,
+10:24 jeżeli mieści on się na ekranie,
+wklejamy go do promptu,
+10:27 piszemy prompt,
+gdzie podajemy oczywiście jakiś kontekst,
+10:30 czyli że Gemini tutaj jest
+specjalistą od tworzenia danych.
+10:34 Piszemy, co mu przekazujemy,
+żeby on wiedział, jakie dane otrzymuje
+10:37 i na końcu czego potrzebujemy,
+10:39 czyli jakie mamy pytania
+albo jakie mamy potrzeby,
+10:42 czy do czego potrzebujemy jakichś danych.
+10:44 Mam nadzieję, że było to dla ciebie inspirujące,
+10:46 zwłaszcza jeżeli zajmujesz się
+tworzeniem kontentu na stronę,
+10:49 a tymczasem przejdźmy do innych przykładów,
+10:51 już nie związanych
+bezpośrednio z treściami na stronie,
+10:54 ale innymi sekcjami danych
+dostępnych w Google Analytics 4.

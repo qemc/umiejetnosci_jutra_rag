@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Research i wizualizacja danych z AI",
+    "video_name": "Analiza biznesowa z AI.txt",
+    "chunks_number": 4,
+    "segments_source_count": 36
+  },
+  "chunking_config": {
+    "initial_segments": 36,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "Jak widzicie, w kilka minut mamy gotowy przegląd artykułów naukowych, filmów na YouTube i wartościowych stron. Sprawdźmy teraz przykład biznesowy dla małego i średniego przedsiębiorstwa. Wyobraźmy sobie, że pracuję dla polskiego producenta rusztowań, który chce rozszerzyć działalność na nowe rynki i zebrać kluczowe informacje o potencjalnych rynkach eksportowych. Przykład mi szczególnie bliski, ponieważ moje pierwsze praktyki studenckie 16 lat temu odbywałem właśnie w takiej firmie. Chcemy przeprowadzić analizę rynku rusztowań w Niemczech, Hiszpanii i Włoszech dla polskiego eksportera. Czasami możemy nie wiedzieć, jakie kluczowe elementy powinny znaleźć się w prompcie. W skomplikowanych zagadnieniach możemy nie wiedzieć, jakie są kluczowe elementy analizy. Wtedy możemy poprosić już na samym wstępie Gemini o pomoc w przygotowaniu zapytania i promptu. W tym przypadku również przygotowałem sobie już wcześniej gotowy prompt, więc rozpocznijmy wyszukiwanie. Ponownie upewniamy się, że mamy zaznaczoną w okienku funkcję Deep Research. Wpisujemy nasz prompt, w którym poprosiłem o analizę atrakcyjności rynku rusztowań w Niemczech, Hiszpanii i Włoszech dla polskiego producenta rusztowań rozważającego ekspansję.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 15.0,
+          "text": "Jak widzicie, w kilka minut mamy gotowy przegląd artykułów naukowych, filmów na YouTube i wartościowych stron."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 21.0,
+          "text": "Sprawdźmy teraz przykład biznesowy dla małego i średniego przedsiębiorstwa."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 32.0,
+          "text": "Wyobraźmy sobie, że pracuję dla polskiego producenta rusztowań, który chce rozszerzyć działalność na nowe rynki i zebrać kluczowe informacje o potencjalnych rynkach eksportowych."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 39.0,
+          "text": "Przykład mi szczególnie bliski, ponieważ moje pierwsze praktyki studenckie 16 lat temu odbywałem właśnie w takiej firmie."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 46.0,
+          "text": "Chcemy przeprowadzić analizę rynku rusztowań w Niemczech, Hiszpanii i Włoszech dla polskiego eksportera."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 51.0,
+          "text": "Czasami możemy nie wiedzieć, jakie kluczowe elementy powinny znaleźć się w prompcie."
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 57.0,
+          "text": "W skomplikowanych zagadnieniach możemy nie wiedzieć, jakie są kluczowe elementy analizy."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 63.0,
+          "text": "Wtedy możemy poprosić już na samym wstępie Gemini o pomoc w przygotowaniu zapytania i promptu."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 74.0,
+          "text": "W tym przypadku również przygotowałem sobie już wcześniej gotowy prompt, więc rozpocznijmy wyszukiwanie."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 81.0,
+          "text": "Ponownie upewniamy się, że mamy zaznaczoną w okienku funkcję Deep Research."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 94.0,
+          "text": "Wpisujemy nasz prompt, w którym poprosiłem o analizę atrakcyjności rynku rusztowań w Niemczech, Hiszpanii i Włoszech dla polskiego producenta rusztowań rozważającego ekspansję."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:01",
+      "text": "Poprosiłem o uwzględnienie wielkości i prognozowanego wzrostu rynku rusztowań, sytuację makroekonomiczną, różnicę w zachowaniach konsumentów, rynek e-commerce i logistykę w każdym z tych krajów. Poprosiłem również o wskazanie 10 największych konkurentów w każdym z krajów. System rozpoczyna przygotowanie planu naszego badania i za chwilę będziemy mogli upewnić się, że pokrył wszystkie najważniejsze dla nas źródła i plan nam odpowiada. Plan badania jest już gotowy. W tym przypadku wygląda dobrze i pozostawimy go bez zmian. Rozpocznijmy wyszukiwanie i poczekajmy na finalny efekt. Nasza analiza jest już gotowa. Spójrzmy, jak wygląda przygotowany raport na temat atrakcyjności rynków eksportowych. Na początek mamy podsumowanie kluczowych wniosków i rekomendacji strategicznych z omówieniem specyfiki każdego z rynków. Przechodzimy przez kluczowe trendy oraz możemy spojrzeć na trzy analizowane rynki w formie przystępnej tabeli, która przedstawia najważniejsze czynniki, które zostały wzięte pod uwagę. Następnie widzimy pogłębioną analizę dla każdego z rynków.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 111.0,
+          "text": "Poprosiłem o uwzględnienie wielkości i prognozowanego wzrostu rynku rusztowań, sytuację makroekonomiczną, różnicę w zachowaniach konsumentów, rynek e-commerce i logistykę w każdym z tych krajów."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 116.0,
+          "text": "Poprosiłem również o wskazanie 10 największych konkurentów w każdym z krajów."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 130.0,
+          "text": "System rozpoczyna przygotowanie planu naszego badania i za chwilę będziemy mogli upewnić się, że pokrył wszystkie najważniejsze dla nas źródła i plan nam odpowiada."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 134.0,
+          "text": "Plan badania jest już gotowy."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 138.0,
+          "text": "W tym przypadku wygląda dobrze i pozostawimy go bez zmian."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 143.0,
+          "text": "Rozpocznijmy wyszukiwanie i poczekajmy na finalny efekt."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 145.0,
+          "text": "Nasza analiza jest już gotowa."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 151.0,
+          "text": "Spójrzmy, jak wygląda przygotowany raport na temat atrakcyjności rynków eksportowych."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 161.0,
+          "text": "Na początek mamy podsumowanie kluczowych wniosków i rekomendacji strategicznych z omówieniem specyfiki każdego z rynków."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 174.0,
+          "text": "Przechodzimy przez kluczowe trendy oraz możemy spojrzeć na trzy analizowane rynki w formie przystępnej tabeli, która przedstawia najważniejsze czynniki, które zostały wzięte pod uwagę."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 181.0,
+          "text": "Następnie widzimy pogłębioną analizę dla każdego z rynków."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 271.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:31",
+      "text": "Widzimy kontekst makroekonomiczny, strukturę rynku, jak również top 10 konkurentów, o których poprosiliśmy. Zostały również omówione kanały wejścia na dany rynek oraz aspekty logistyczne z Polski. W następnej sekcji mamy omówiony rynek hiszpański oraz rynek włoski. Dla każdego z nich udało się zidentyfikować top konkurentów, najważniejsze trendy makroekonomiczne oraz aspekty logistyczne. W ostatniej sekcji mamy analizę porównawczą i finalne rekomendacje strategiczne. Widzimy również proponowane strategiczne modele wejścia na dane rynki, ocenę ryzyka dla każdego z krajów oraz potencjalną mapę wejścia na dany rynek. Finalne podsumowanie to również analiza kosztów i wykonania logistycznego z Polski dla rynków docelowych. Na koniec możemy zobaczyć źródła, które zostały wykorzystane w tym raporcie oraz pogłębić naszą wiedzę i zweryfikować rekomendacje od AI. Aby zaprezentować treści w postaci infografiki, klikamy w prawym górnym rogu raportu utwórz oraz wybieramy infografikę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 190.0,
+          "text": "Widzimy kontekst makroekonomiczny, strukturę rynku, jak również top 10 konkurentów, o których poprosiliśmy."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 199.0,
+          "text": "Zostały również omówione kanały wejścia na dany rynek oraz aspekty logistyczne z Polski."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 207.0,
+          "text": "W następnej sekcji mamy omówiony rynek hiszpański oraz rynek włoski."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 215.0,
+          "text": "Dla każdego z nich udało się zidentyfikować top konkurentów, najważniejsze trendy makroekonomiczne oraz aspekty logistyczne."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 222.0,
+          "text": "W ostatniej sekcji mamy analizę porównawczą i finalne rekomendacje strategiczne."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 238.0,
+          "text": "Widzimy również proponowane strategiczne modele wejścia na dane rynki, ocenę ryzyka dla każdego z krajów oraz potencjalną mapę wejścia na dany rynek."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 246.0,
+          "text": "Finalne podsumowanie to również analiza kosztów i wykonania logistycznego z Polski dla rynków docelowych."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 257.0,
+          "text": "Na koniec możemy zobaczyć źródła, które zostały wykorzystane w tym raporcie oraz pogłębić naszą wiedzę i zweryfikować rekomendacje od AI."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 271.0,
+          "text": "Aby zaprezentować treści w postaci infografiki, klikamy w prawym górnym rogu raportu utwórz oraz wybieramy infografikę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 271.0,
+      "end_seconds": 306.0,
+      "start_time": "00:04:31",
+      "end_time": "00:05:06",
+      "text": "Ponownie infografika zostanie zakodowana w kodzie HTML i będziemy mogli ją wyeksportować, aby udostępnić innym pracownikom w firmie lub dodać do naszej prezentacji. Nasza infografika jest już gotowa. Spójrzmy, jak wygląda. Widzimy, że w tym przypadku narzędzie skupiło się na przejrzystej wizualnej prezentacji treści oraz syntezie najważniejszych wniosków zawartych w raporcie. Taka infografika oraz jej elementy mogą być super przydatne, jeżeli chcemy zamieścić ją w mailu, załączyć do prezentacji lub udostępnić kluczową pigułkę informacji dla innych osób w naszej firmie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 284.0,
+          "text": "Ponownie infografika zostanie zakodowana w kodzie HTML i będziemy mogli ją wyeksportować, aby udostępnić innym pracownikom w firmie lub dodać do naszej prezentacji."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 286.0,
+          "text": "Nasza infografika jest już gotowa."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 289.0,
+          "text": "Spójrzmy, jak wygląda."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 301.0,
+          "text": "Widzimy, że w tym przypadku narzędzie skupiło się na przejrzystej wizualnej prezentacji treści oraz syntezie najważniejszych wniosków zawartych w raporcie."
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 306.0,
+          "text": "Taka infografika oraz jej elementy mogą być super przydatne, jeżeli chcemy zamieścić ją w mailu, załączyć do prezentacji lub udostępnić kluczową pigułkę informacji dla innych osób w naszej firmie."
+        }
+      ]
+    }
+  ]
+}

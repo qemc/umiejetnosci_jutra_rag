@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "NotebookLM - narzędzie do analizy źródeł, pozyskiwania wiedzy i rozumienia rzeczy",
+    "video_name": "Wprowadzenie_ kiedy i do czego używać NotebookLM.txt",
+    "chunks_number": 3,
+    "segments_source_count": 29
+  },
+  "chunking_config": {
+    "initial_segments": 29,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:33",
+      "text": "Cześć! Witamy w lekcji o Notebook LM, czyli narzędziu AI, które jeden z jego twórców, Steven Johnson, nazwał narzędziem do rozumienia rzeczy. Nie chatbotem AI, ale narzędziem do rozumienia. I myślę, że to doskonale oddaje jego istotę. Na początek odpowiedzmy sobie na pytanie, kiedy sięgać po Notebooka? - To narzędzie AI przyda Wam się przede wszystkim, jeśli po pierwsze chcecie pracować na własnych, unikalnych i starannie wyselekcjonowanych źródłach. Dokumentach, notatkach, materiałach wideo, plikach audio, wybranych stronach internetowych czy filmach na YouTube. - Po drugie, jeśli zależy Wam na wiarygodnej ich analizie, dokładności odpowiedzi i minimalizowaniu halucynacji. I po trzecie, chcecie przekształcać Wasze treści w różne formaty, takie jak podcasty czy prezentacje wideo i, co ważne, wchodzić z nimi w interakcje. - Zwróćcie uwagę szczególnie na możliwość pracy na wielu własnych źródłach, z jednoczesnym minimalizowaniem halucynacji. - To klucz do zrozumienia prawdziwej wartości tego narzędzia i tego, co odróżnia go od dobrze znanych Wam chatbotów AI, jak choćby Gemini. - Bo choć oba narzędzia korzystają z tego samego, dużego modelu językowego, każde z nich zostało dostrojone do zupełnie innych zadań. Notebook jest zoptymalizowany pod kątem maksymalnej precyzji odpowiedzi i wierności źródłom, które wprowadzacie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 14.0,
+          "text": "Cześć! Witamy w lekcji o Notebook LM, czyli narzędziu AI, które jeden z jego twórców, Steven Johnson, nazwał narzędziem do rozumienia rzeczy."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 18.0,
+          "text": "Nie chatbotem AI, ale narzędziem do rozumienia."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 21.0,
+          "text": "I myślę, że to doskonale oddaje jego istotę."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 25.0,
+          "text": "Na początek odpowiedzmy sobie na pytanie, kiedy sięgać po Notebooka?"
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 35.0,
+          "text": "- To narzędzie AI przyda Wam się przede wszystkim, jeśli po pierwsze chcecie pracować na własnych, unikalnych i starannie wyselekcjonowanych źródłach."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 43.0,
+          "text": "Dokumentach, notatkach, materiałach wideo, plikach audio, wybranych stronach internetowych czy filmach na YouTube."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 50.0,
+          "text": "- Po drugie, jeśli zależy Wam na wiarygodnej ich analizie, dokładności odpowiedzi i minimalizowaniu halucynacji."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 61.0,
+          "text": "I po trzecie, chcecie przekształcać Wasze treści w różne formaty, takie jak podcasty czy prezentacje wideo i, co ważne, wchodzić z nimi w interakcje."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 68.0,
+          "text": "- Zwróćcie uwagę szczególnie na możliwość pracy na wielu własnych źródłach, z jednoczesnym minimalizowaniem halucynacji."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 78.0,
+          "text": "- To klucz do zrozumienia prawdziwej wartości tego narzędzia i tego, co odróżnia go od dobrze znanych Wam chatbotów AI, jak choćby Gemini."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 86.0,
+          "text": "- Bo choć oba narzędzia korzystają z tego samego, dużego modelu językowego, każde z nich zostało dostrojone do zupełnie innych zadań."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 93.0,
+          "text": "Notebook jest zoptymalizowany pod kątem maksymalnej precyzji odpowiedzi i wierności źródłom, które wprowadzacie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:59",
+      "text": "- Ceną za to jest mniejsza kreatywność. W Gemini możemy za to liczyć na większą kreatywność odpowiedzi, ale jednocześnie ryzyko potencjalnej halucynacji. - To tak jakbyśmy wybierali pomiędzy rzetelnym analitykiem, który trzyma się faktów, a kreatywnym partnerem, który przeprowadzi z nami burzę mózgów. - Okej, a teraz zobaczcie, jak to wygląda w praktyce. W Notebook LM mamy już z Cezarym utworzone notatniki, na których będziemy pracować. Wybierzmy ten, do którego dodałem kilka obszernych źródeł o przyszłości rynku e-commerce. Widzicie dodane raporty w PDF, filmy z YouTube na ten temat, czy linki do stron internetowych i moje własne notatki, na przykład z wybranych newsletterów. - I zamiast analizować je godzinami, możemy po prostu zapytać: „podaj mi najważniejsze wnioski, jak AI wpłynie na przyszłość rynku e-commerce”. - I po chwili mamy gotową, precyzyjną odpowiedź, opartą wyłącznie na wybranych przeze mnie materiałach, z przepisami odnoszącymi do konkretnego źródła. - A co, gdybym w oparciu o tę wiedzę chciał przeprowadzić burzę mózgów nad zupełnie nową strategią dla małego sklepu e-commerce, na przykład ze stylową odzieżą męską? - W tym przypadku moim zdaniem kreatywność będzie ważniejsza niż precyzja.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 96.0,
+          "text": "- Ceną za to jest mniejsza kreatywność."
+        },
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 105.0,
+          "text": "W Gemini możemy za to liczyć na większą kreatywność odpowiedzi, ale jednocześnie ryzyko potencjalnej halucynacji."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 114.0,
+          "text": "- To tak jakbyśmy wybierali pomiędzy rzetelnym analitykiem, który trzyma się faktów, a kreatywnym partnerem, który przeprowadzi z nami burzę mózgów."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 118.0,
+          "text": "- Okej, a teraz zobaczcie, jak to wygląda w praktyce."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 125.0,
+          "text": "W Notebook LM mamy już z Cezarym utworzone notatniki, na których będziemy pracować."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 131.0,
+          "text": "Wybierzmy ten, do którego dodałem kilka obszernych źródeł o przyszłości rynku e-commerce."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 143.0,
+          "text": "Widzicie dodane raporty w PDF, filmy z YouTube na ten temat, czy linki do stron internetowych i moje własne notatki, na przykład z wybranych newsletterów."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 152.0,
+          "text": "- I zamiast analizować je godzinami, możemy po prostu zapytać: „podaj mi najważniejsze wnioski, jak AI wpłynie na przyszłość rynku e-commerce”."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 164.0,
+          "text": "- I po chwili mamy gotową, precyzyjną odpowiedź, opartą wyłącznie na wybranych przeze mnie materiałach, z przepisami odnoszącymi do konkretnego źródła."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 174.0,
+          "text": "- A co, gdybym w oparciu o tę wiedzę chciał przeprowadzić burzę mózgów nad zupełnie nową strategią dla małego sklepu e-commerce, na przykład ze stylową odzieżą męską?"
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 179.0,
+          "text": "- W tym przypadku moim zdaniem kreatywność będzie ważniejsza niż precyzja."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 221.0,
+      "start_time": "00:02:59",
+      "end_time": "00:03:41",
+      "text": "Dlatego na tym etapie zadania, zamiast Notebooka wykorzystałbym już Gemini lub ChatGPT. Dobrze jest znać różne narzędzia AI, ale jednocześnie wiedzieć z którego skorzystać lub jak je łączyć w pracy nad konkretnym zadaniem. - Co dalej? Jeśli znacie już Notebook LM i jego funkcje, sprawdźcie listę use cases, które omawiamy w kolejnych materiałach i wybierzcie te, które mogą wydać Wam się interesujące. Jeśli jednak nie znacie dobrze jeszcze tego narzędzia lub spotykacie się z nim po raz pierwszy, zostańcie z nami na pełnym dystansie tej podróży przez Notebook LM. - Naszym celem jest nie tylko pokazanie funkcjonalności narzędzia, ale też konkretnych przykładów zastosowań, które świetnie sprawdzają się u nas i u osób, z którymi pracujemy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 185.0,
+          "text": "Dlatego na tym etapie zadania, zamiast Notebooka wykorzystałbym już Gemini lub ChatGPT."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 194.0,
+          "text": "Dobrze jest znać różne narzędzia AI, ale jednocześnie wiedzieć z którego skorzystać lub jak je łączyć w pracy nad konkretnym zadaniem."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 196.0,
+          "text": "- Co dalej?"
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 206.0,
+          "text": "Jeśli znacie już Notebook LM i jego funkcje, sprawdźcie listę use cases, które omawiamy w kolejnych materiałach i wybierzcie te, które mogą wydać Wam się interesujące."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 216.0,
+          "text": "Jeśli jednak nie znacie dobrze jeszcze tego narzędzia lub spotykacie się z nim po raz pierwszy, zostańcie z nami na pełnym dystansie tej podróży przez Notebook LM."
+        },
+        {
+          "start_seconds": 216.0,
+          "end_seconds": 221.0,
+          "text": "- Naszym celem jest nie tylko pokazanie funkcjonalności narzędzia, ale też konkretnych przykładów zastosowań, które świetnie sprawdzają się u nas i u osób, z którymi pracujemy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+00:00 [Muzyka]
+00:06 Teraz przejdźmy do bardziej życiowych
+00:08 przykładów. Wyobraźmy sobie, że musimy
+00:10 wysłać ważnego maila po angielsku, ale
+00:13 ani ja, ani Michał nie jesteśmy native
+00:15 speakerami. A bardzo nie chcę popełnić
+00:17 żadnego błędu. Wklejamy więc treść
+00:20 przygotowanego przez nas maila i prosimy
+00:23 o sprawdzenie gramatyki i interpunkcji.
+00:26 Możemy też pójść krok wstecz i poprosić
+00:28 o napisanie od zera profesjonalnego
+00:31 maila do kolegi z pracy z propozycją
+00:33 omówienia strategii marketingowej albo
+00:36 na przykład maila z reklamacją telefonu.
+00:38 >> Inny świetny przykład to analiza
+00:41 sentymentu. możemy wkleić skopiowane
+00:43 opinie na temat naszej firmy, na
+00:45 przykład w Google Maps i poprosić o ich
+00:48 przeanalizowanie, co chwalą, a na co
+00:51 narzekają klienci. Mając więcej czasu,
+00:54 moglibyśmy wyeksportować wręcz wszystkie
+00:56 opinie, na przykład z profilu firmy.
+00:58 >> Ale jeśli tak będzie nam szybciej, to
+01:00 możemy szybko nagrać nasz ekran, jak
+01:02 przewijamy opinę i wrzucić to jako
+01:05 załącznik do Gemini. Działajcie tak, jak
+01:08 wam wygodnie, korzystając z
+01:09 multimodalności narzędzi AI. Jest
+01:12 jeszcze jeden z podstawowych use caseów,
+01:15 czyli AI jako nasz osobisty cierpliwy
+01:18 nauczyciel. To też jedna z moich
+01:20 ulubionych funkcjonalności. Klikamy w
+01:23 dolnym pasku nauka ze wskazówkami i
+01:26 pytamy o to, co nas akurat interesuje.
+01:29 Na przykład jeśli jesteśmy w temacie
+01:31 jaj, czym są sieci neuronowe.
+01:33 >> Model układa nam wtedy propozycje kilku
+01:36 tematów, które możemy omówić. Załóżmy,
+01:39 że z tych, które widzimy, interesuje nas
+01:41 jak wygląda proces uczenia się sieci
+01:43 neuronowych.
+01:45 >> I jak widzimy, model daje nam
+01:47 wytłumaczenie i od razu stara się
+01:49 zobrazować na czym to polega.
+01:51 >> Dodatkowo wciąga nas w dyskusję i
+01:53 zachęca do refleksji. To kluczowy
+01:56 element tej funkcjonalności,
+01:58 >> bo uczymy się przez introspekcję,
+02:00 przypominanie i próbę wyjaśnienia czegoś
+02:03 samodzielnie. To jest dokładnie to, co
+02:05 modest stara się tutaj zrobić. Zachęcić
+02:07 nas do przemyślenia zagadnienia i
+02:10 opisania tego, co zrozumieliśmy swoimi
+02:12 słowami.
+02:13 >> Wypróbujcie to teraz na wybranym przez
+02:15 was temacie. Być może coś nowego
+02:17 ostatnio przykuło waszą uwagę lub
+02:20 otrzymaliście pytanie, na które nie do
+02:22 końca znaliście odpowiedź.
+02:24 >> No to teraz wracamy do tematu
+02:26 promptowania. Wiele osób myśli, że każdy
+02:29 prąd musi być długim, skomplikowanym
+02:31 esejem. To nieprawda. Tak jest. Kiedy
+02:35 pytasz o proste rzeczy, krótki prąd jest
+02:37 w zupełności wystarczający. Polecenie
+02:40 takie jak na przykład: "Podaj pięć
+02:42 rzeczy, które muszę wziąć na kemping nad
+02:44 jeziorem, zadziałają idealnie".
+02:47 >> No ale sytuacja zmienia się, kiedy
+02:48 prosimy o coś bardziej specyficznego, co
+02:51 wymaga kontekstu.
+02:52 >> Z badań Google wynika, że średnia
+02:55 długość promptu jaki piszą użytkownicy,
+02:58 to około dziewięciu słów. Tymczasem
+03:01 optymalna długość dla bardziej złożonych
+03:03 zadań to bliżej 2021 słów.
+03:06 >> Czyli zasada jest prosta. Imsze
+03:09 polecenie, tym prostszy prąd. Im
+03:11 bardziej złożone zadanie, tym więcej
+03:13 kontekstu trzeba dodać i opisać na czym
+03:16 konkretnie nam zależy.
+03:17 >> Dokładnie tak. Na ten moment ważne jest,
+03:20 aby pamiętać, że praca z AI jest
+03:23 iteracyjna. Rzadko kiedy pierwsze
+03:26 zapytanie daje idealny rezultat i po
+03:29 drugie dobre wyniki pracy z AI wymagają
+03:31 od nas klarowności myślenia. Jakość
+03:34 twoich pomysłów i zrozumienie tego,
+03:37 czego chcesz liczy się bardziej niż
+03:39 zaawansowana konstrukcja prompta.
+03:42 >> A co jeśli chcemy sprawdzić jak modele
+03:44 doszły do swojej odpowiedzi lub w jaki
+03:47 sposób zinterpretowały nasze polecenia?
+03:50 Wości chatbotów AI możemy sprawdzić jak
+03:53 model dekoduje nasze polecenia, by
+03:56 zobaczyć proces rozumowania AI krok po
+03:58 kroku. Zobaczmy to na przykładzie, gdzie
+04:01 chcę, aby model pomógł mi zarządzić moim
+04:04 zadaniem na dzisiaj i ułożyć priorytety.
+04:07 >> W Gemini przy korzystaniu z modelu Pro
+04:09 wystarczy, że klikniemy pokaż przebieg
+04:12 rozumowania. Możemy też skorzystać z
+04:14 techniki łańcucha myśli i poprosić AI na
+04:18 końcu naszego polecenia, aby rozpisało
+04:20 swój tok rozumowania i pokazało go
+04:23 właśnie krok po kroku.
+04:25 >> To nie tylko może zaspokoić ciekawość
+04:27 części z nas, ale pomaga też zrozumieć
+04:29 logikę modelu i lepiej formułować
+04:31 polecenia w przyszłości.
+04:33 >> Spróbujcie teraz zadać AI wybrany przez
+04:36 was prompt. Być może jakiś jeden z
+04:38 ostatnich w waszej historii czatów.
+04:40 Następnie zróbcie to samo, dodając na
+04:43 końcu prompta polecenie, aby pokazał
+04:46 przebieg rozumowania krok po kroku.
+04:48 Zobaczcie na własnym przykładzie jak to
+04:51 działa.
+04:52 [Muzyka]

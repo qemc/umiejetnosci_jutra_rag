@@ -1,0 +1,129 @@
+00:05 Jeśli SCAMPER Ci się podobał,
+to następna technika Cię zachwyci.
+00:10 W latach 70. ubiegłego wieku
+00:12 opracował ją japoński specjalista
+do spraw innowacji Yasuno Matsumura.
+00:16 Technika nazywa się kwiat lotosu.
+00:19 Obił Ci się kiedyś o uszy termin mapa myśli?
+00:23 Większość ludzi o nim słyszała,
+ale niewiele osób wie dokładnie,
+00:27 jak taką mapę się robi.
+00:29 I to jest dokładnie problem,
+który rozwiązał Matsumura.
+00:32 Za pomocą kwiatu lotosu.
+00:34 Uprościł mapowanie myśli.
+00:36 Kwiat lotosu polega na tym,
+że w centrum wpisujesz sobie centralny problem.
+00:41 Na przykład marketing mojej firmy
+albo zdobywanie nowych klientów.
+00:46 A potem wokół tego problemu
+dopisujesz związane z nim zagadnienia,
+00:51 niczym płatki kwiatów wokół jego środka.
+00:54 Czyli dla naszego marketingu zagadnienia
+z nim związane to może być social media marketing,
+01:00 email marketing, współpraca z influencerami,
+01:03 plakaty na mieście i tak dalej.
+01:05 Następnie wybierasz sobie jeden z płatków
+01:08 i przekształcasz go
+w centralny problem do rozwiązania.
+01:11 Dopisujesz wokół niego kolejne płatki,
+01:14 czyli bierzesz email marketing
+i dopisujesz zdobywanie nowych subskrybentów,
+01:19 bo to jest powiązany problem,
+wybór platformy do email marketingu,
+01:23 wymyślanie treści newsletterów i tak dalej.
+01:25 Takie podejście
+pomaga Ci uporządkować myśli i procesy.
+01:29 Nie zajmujesz się wszystkim naraz,
+tylko rozwiązujesz problemy z jednego płatka,
+01:34 a potem zajmujesz się kolejnym.
+01:36 Zamiast problemów możesz
+w ten sposób generować też nowe pomysły.
+01:41 To dużo bardziej optymistyczne
+zastosowanie tej techniki.
+01:45 A teraz wchodzi AI.
+01:47 W poprzedniej lekcji użyliśmy promptu
+do wygenerowania rozwiązania
+01:51 i przeszliśmy w sumie nad tym
+do porządku dziennego.
+01:54 Ale prawdziwa siła AI tkwi
+01:56 w łańcuchowym podejściu
+do rozwiązywania problemów.
+01:59 Czyli nie musisz zakończyć na jednej interakcji.
+02:02 Zobacz ten prompt.
+02:04 Chcę wygenerować pomysły marketingowe
+za pomocą techniki kwiat lotosu.
+02:09 Po pierwsze,
+zapytaj mnie o pierwotne zagadnienie,
+02:12 centrum kwiatu lotosu.
+02:13 Po drugie,
+wygeneruj osiem głównych obszarów,
+02:16 płatków, szerokie kategorie pomysłów.
+02:18 Po trzecie,
+wyświetlaj mi te obszary jako ponumerowaną listę.
+02:22 Po czwarte, poczekaj na moją decyzję,
+którą gałąź chcę rozwinąć.
+02:26 Po piąte, gdy wybiorę numer gałęzi,
+02:29 wygeneruj kolejne osiem pomysłów
+szczegółowych w ramach tej kategorii.
+02:33 Po szóste, proces powtarzaj tak długo,
+aż zatrzymam rozwijanie kolejnych gałęzi.
+02:39 Zasady.
+02:40 Podawaj pomysły w punktach krótko i konkretnie.
+02:44 Każdy poziom ma rozszerzać poprzedni,
+a nie powtarzać te same idee.
+02:49 Używaj języka praktycznego,
+nastawionego na marketing i sprzedaż.
+02:53 Zwróć uwagę na strukturę tego promptu.
+02:56 Jest napisany, jak program komputerowy.
+02:58 Mówi modelowi językowemu,
+co dokładnie i po kolei jest do zrobienia,
+03:03 a następnie dokłada
+kilka ogólnych instrukcji dodatkowych.
+03:08 I teraz przyjrzyjmy
+się też pojedynczym instrukcjom.
+03:11 To są przykłady techniki promptowania,
+która nazywa się Zero Shot Prompt.
+03:15 Polega na tym,
+że mówimy modelowi AI, co ma zrobić,
+03:19 nie podając żadnych dodatkowych parametrów.
+03:22 Nie jestem fanem tej metody.
+03:24 Dlaczego?
+Już tłumaczę.
+03:26 Większość ludzi używa AI błędnie,
+bo przyzwyczaiła nas do tego wyszukiwarka Google.
+03:31 Pomyśl, kiedy chcesz znaleźć
+w Warszawie restaurację sushi,
+03:35 otwierasz wyszukiwarkę, ale nie próbujesz
+nawet wpisać do niej pełnego zdania.
+03:39 Wpisujesz słowa klucze.
+03:41 Restauracja, sushi, Warszawa.
+03:43 Bo wiesz doskonale,
+że wyszukiwarka zrozumie Twoją intencję
+03:47 i da Ci odpowiednie wyniki.
+03:49 Problem polega na tym, że LLM-y,
+czyli duże modele językowe,
+03:52 takie jak ChatGPT czy Gemini,
+działają inaczej,
+03:55 bo czegoś innego się od nich oczekuje.
+03:57 Od Google oczekujemy
+tych samych wyników dla wszystkich.
+04:01 Jeśli restauracja sushi jest dobra,
+powinna być rekomendowana wszystkim.
+04:05 Od LLM-ów oczekujemy kreatywności.
+04:08 Nie chcemy,
+żeby każdy dostawał te same wyniki, prawda?
+04:11 Zatem powinniśmy zmienić swoje zachowanie.
+04:14 Najkrótsza zasada.
+04:16 Im więcej słów w prompcie, tym lepsze wyniki.
+04:20 Przez lepsze rozumiem tu niewyglądające
+na pierwszy rzut oka na wygenerowane przez AI.
+04:26 Więc umówmy się, że akceptujemy zero-shot prompty
+04:29 tylko jako część dłuższej instrukcji,
+tak jak tutaj.
+04:33 O metodach promptowania
+porozmawiamy sobie jeszcze w dalszych lekcjach.
+04:37 Tymczasem mam dla Ciebie zadanie domowe.
+04:40 Odpal ten prompt i zobacz,
+co wymyśli w kwestii e-mail marketingu.
+04:45 Przyda nam się do kolejnych lekcji.

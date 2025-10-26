@@ -1,0 +1,79 @@
+00:05 Kiedy myślimy o wdrażaniu AI,
+często mamy w głowie obraz potężnych algorytmów,
+00:10 które w magiczny sposób rozwiązują nasze problemy.
+00:13 Ale zanim pójdziemy
+w stronę skomplikowanych modeli,
+00:16 jest jeden krok,
+który może zaoszczędzić mnóstwo czasu i pieniędzy.
+00:20 Spróbować rozwiązać problem bez AI.
+00:23 Brzmi dziwnie?
+00:25 Spójrzmy na historię Amazona.
+00:27 Ich flagowa technologia Just Walk Out,
+pozwalająca klientom robić zakupy bez kas,
+00:33 miała działać dzięki zaawansowanemu AI.
+00:36 W rzeczywistości okazało się,
+00:38 że do obsługi systemu
+potrzeba było tysiąc pracowników w Indiach,
+00:41 którzy ręcznie sprawdzali transakcje.
+00:44 Technologia była,
+ale w praktyce to ludzie zajmowali się zadaniem,
+00:47 które miało być w pełni zautomatyzowane.
+00:50 W przeciwieństwie do naszej rodzimej Żabki.
+00:53 Co to pokazuje?
+00:55 Że zanim zaczniemy trenować model,
+00:57 warto sprawdzić,
+czy problem można rozwiązać prostszymi metodami.
+01:01 Budując system deterministyczny,
+czyli taki, który działa na konkretnych regułach,
+01:06 możemy zweryfikować cztery kluczowe rzeczy.
+01:09 Po pierwsze,
+czy dane w ogóle zawierają użyteczne sygnały?
+01:13 Jeśli chcemy przewidywać rezygnację klientów,
+najpierw sprawdźmy,
+01:17 czy w naszych danych widać jakiekolwiek wzorce.
+01:19 Może się okazać,
+że nie ma żadnych mocnych zależności
+01:22 i AI nie wniesie żadnej wartości.
+01:25 Po drugie,
+czy rozwiązanie rzeczywiście wpłynie na biznes?
+01:28 Możemy stworzyć świetny model,
+01:30 ale jeśli nie przełoży się on
+na konkretne oszczędności lub wzrost przychodów,
+01:34 to jego wdrożenie nie ma sensu.
+01:36 Po trzecie,
+czy organizacja jest gotowa na AI?
+01:39 Modele potrzebują danych,
+infrastruktury i kompetencji.
+01:43 Jeśli nie mamy kogoś,
+kto potrafi monitorować ich działanie,
+01:46 AI może bardziej zaszkodzić niż pomóc.
+01:49 Po czwarte,
+czy użytkownicy zaakceptują nowe rozwiązanie?
+01:53 Możemy zbudować najlepszy chatbot obsługi klienta,
+01:56 ale jeśli klienci
+będą woleli dzwonić na infolinie,
+01:59 projekt okaże się porażką.
+02:02 Przykłady?
+02:03 Zamiast od razu
+tworzyć skomplikowany system rekomendacji,
+02:06 można po prostu pokazać użytkownikom
+bestsellery z ich lokalizacji.
+02:10 Zamiast inwestować w zaawansowanego chatbota,
+02:13 można sprawdzić, czy prosty bot
+z predefiniowanymi odpowiedziami
+02:16 rozwiązuje problem.
+02:18 Zamiast budować model do wykrywania klientów,
+którzy chcą zrezygnować,
+02:22 można po prostu monitorować,
+kto nie logował się od ostatniego miesiąca.
+02:27 Zasada jest prosta.
+02:28 Jeśli problem można rozwiązać prostszą metodą,
+to AI nie jest potrzebne.
+02:32 Spróbowanie bez AI to najtańszy
+i najszybszy sposób na weryfikację,
+02:37 czy w ogóle
+warto iść w kierunku uczenia maszynowego.
+02:40 Zanim więc zaczniemy trenować model,
+zapytajmy, czy naprawdę potrzebujemy AI?
+02:46 Bo czasem najlepsze rozwiązania
+są prostsze niż nam się wydaje.

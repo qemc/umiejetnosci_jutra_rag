@@ -1,0 +1,526 @@
+00:06 Budowanie produktów cyfrowych
+to wieloetapowy proces,
+00:09 który tradycyjnie wymagał
+zaangażowania różnych specjalistów.
+00:13 Od analityków biznesowych,
+przez UX designerów, aż po programistów.
+00:19 Dziś AI zmienia zasady gry,
+00:21 umożliwiając nam znacznie szybsze przetwarzanie
+i analizę danych z badań użytkowników,
+00:26 a także generowanie prototypów,
+nawet osobom bez technicznego doświadczenia.
+00:32 Celem dzisiejszej lekcji jest pokazanie,
+00:35 jak Miro może stać się Waszym głównym
+narzędziem w całym procesie produktowym.
+00:39 Od analizy wyników warsztatów z klientami,
+przez przetwarzanie transkryptów rozmów,
+00:44 aż po tworzenie prototypów aplikacji.
+00:47 Miro sprawdza się
+zarówno w pracy wewnętrznej zespołu,
+00:50 jak i podczas sesji współpracy z klientami.
+00:53 Można w nim wizualizować złożone dane,
+00:55 mapować procesy użytkowników,
+tworzyć szczegółowe schematy informacyjne,
+01:00 budować interaktywne prototypy,
+01:02 prowadzić burzę mózgów
+i warsztaty design thinking.
+01:07 Jako head of product w GOG
+regularnie z moim zespołem korzystamy z Miro
+01:11 i mogę powiedzieć, że to narzędzie
+rewolucjonizuje sposób w jaki pracujemy.
+01:16 Dzięki niemu udało nam się skrócić
+czas od zebrania feedbacku użytkowników
+01:20 do sformułowania konkretnych hipotez produktowych
+z dni do godzin.
+01:25 Regularnie przeprowadzamy warsztaty,
+na których wszyscy, od designerów i programistów
+01:30 po interesariuszy biznesowych,
+wspólnie tworzymy prototypy.
+01:35 Na jednym takim warsztacie w zaledwie 60 minut
+01:38 wygenerowaliśmy 14 różnych
+prototypów naszej strony głównej.
+01:42 To pokazuje, jak potężnym narzędziem
+może być Miro w rękach zespołu,
+01:47 który wie, jak z niego korzystać.
+01:49 Budowanie każdego produktu
+zaczyna się od jednego fundamentalnego pytania.
+01:53 Czego naprawdę potrzebują nasi użytkownicy?
+01:57 Zanim zaczniemy
+prototypować jakiekolwiek rozwiązanie,
+02:00 musimy zrozumieć problemy,
+z jakimi mierzą się nasi potencjalni klienci.
+02:04 Jak obecnie radzą sobie z tymi wyzwaniami?
+02:07 Jakich narzędzi używają i dlaczego
+ich obecne rozwiązania ich nie satysfakcjonują?
+02:13 I wreszcie, gdyby mieli magiczną różdżkę,
+jak wyglądałoby ich idealne rozwiązanie?
+02:18 Celem tego procesu jest zbudowanie
+prawdziwej empatii wobec użytkownika
+02:23 i głębokie zrozumienie
+kontekstu, w którym działają.
+02:26 W praktyce oznacza to rozmowy,
+czy to z naszymi przedstawicielami handlowymi
+02:31 i zespołem obsługi klienta,
+02:33 czy też dedykowane warsztaty prowadzone
+przez UX Researcherów lub Product Managerów.
+02:38 Bardzo często organizujemy też warsztaty,
+02:41 podczas których zbieramy
+spostrzeżenia na kolorowych karteczkach.
+02:44 Mapujemy procesy na dużych tablicach,
+czy tworzymy diagramy procesów użytkownika.
+02:49 Jeśli dobrze przeprowadziliśmy wywiady,
+dzięki narzędziom AI takim jak Gemini,
+02:54 możemy automatycznie
+wygenerować transkrypty rozmów
+02:57 i wyciągnąć kluczowe wnioski.
+03:00 Ale prawdziwy problem pojawia się po warsztatach.
+03:03 Zostajecie z tablicą pełną karteczek,
+stenogramów, zdjęć, diagramów.
+03:08 Jak to wszystko przetworzyć w użyteczne wnioski
+i konkretne kierunki działania?
+03:12 Jak uporządkować chaos kreatywności
+w strukturalną wiedzę o naszych użytkownikach?
+03:17 Jak przejść od setek różnorodnych spostrzeżeń
+do spójnego konceptu produktu?
+03:23 I właśnie tutaj wkracza Miro,
+03:25 jako narzędzie,
+które łączy najlepsze cechy fizycznych warsztatów
+03:29 z mocą cyfrowej analizy.
+03:31 Dzisiaj przejdziemy całą ścieżkę.
+03:33 Od surowych danych z transkryptów
+i fizycznych karteczek,
+03:37 po gotowy prototyp aplikacji,
+która rozwiązuje konkretny problem użytkowników.
+03:42 Zobaczycie jak w jednym narzędziu możemy przejść
+od analizy potrzeb przez syntezę spostrzeżeń,
+03:48 generowanie konceptów, aż do wizualizacji
+rozwiązania gotowego do testów z klientami.
+03:55 Co szczególnie wartościowe,
+wszystko to dzieje się w jednym miejscu,
+03:59 co oznacza, że możecie łatwo śledzić,
+skąd wzięły się poszczególne decyzje projektowe.
+04:04 Kiedy za trzy miesiące ktoś zapyta,
+dlaczego akurat ten przycisk jest tutaj,
+04:09 będziecie mogli pokazać całą ścieżkę
+od oryginalnego problemu użytkownika
+04:13 przez spostrzeżenia z badań,
+aż po rozwiązanie projektowe.
+04:17 Jeśli chodzi o koszty,
+Miro oferuje darmowy plan,
+04:21 który obejmuje jedną tablicę roboczą
+oraz 10 kredytów AI
+04:24 do wykorzystania na różne funkcje
+wspomagane sztuczną inteligencją.
+04:28 To wystarczy, żeby poznać narzędzie
+i przetestować podstawowe funkcjonalności.
+04:33 Gdy przekonacie się do narzędzia
+04:36 i będziecie potrzebować
+więcej tablic czy dodatkowych funkcji AI,
+04:40 plan płatny kosztuje ok. 20$ miesięcznie na osobę.
+04:44 Dobrze, ale wystarczy już tej teorii
+i przejdźmy do praktyki.
+04:48 Przez najbliższych kilkanaście minut pokażę Wam,
+04:52 w jaki sposób ja korzystam z Miro
+na konkretnym przykładzie aplikacji Fitness.
+04:56 Przejdziemy sobie przez feedback użytkowników,
+05:00 przetworzymy go,
+wyciągniemy z niego wnioski,
+05:03 a na koniec zbudujemy prototypy aplikacji.
+05:05 Dobra, no to zaczynamy.
+05:08 Miro, tak jak widzicie tutaj,
+05:10 jest to tak naprawdę
+jedna wielka interaktywna tablica.
+05:14 Wyobraźcie sobie,
+że to jest po prostu taki whiteboard,
+05:17 czyli biała tablica,
+jak wiele z Was zna z biura,
+05:20 na której naklejacie karteczki
+albo dokumenty, zdjęcia.
+05:24 Tylko wszystko się odbywa digitalowo.
+05:28 Po lewej stronie macie przybornik,
+w którym macie różne funkcje.
+05:33 Ta funkcja, która nas najbardziej
+będzie interesować, to oczywiście funkcja AI.
+05:37 Czyli mamy tutaj tego naszego AI-owego asystenta,
+05:40 po kliknięciu którego pojawia nam się
+kilka funkcji dotyczących sztucznej inteligencji,
+05:46 co można razem z nim zrobić
+tutaj z zawartością naszej tablicy.
+05:50 Oczywiście oprócz tego
+możemy przyklejać sobie karteczki,
+05:53 to dokładnie tak samo,
+jakbyśmy to robili na białej tablicy.
+05:58 Karteczka, jak widzicie można ich wiele naklejać
+06:01 i sobie tutaj budować tablicę z notatkami,
+06:05 Można oczywiście doklejać teksty,
+jakieś szablony, tworzyć mapy myśli,
+06:10 diagramy przepływu użytkowników
+czy przepływu informacji.
+06:15 Generalnie rzecz biorąc, wszystko,
+06:17 co jesteście w stanie
+zrobić z mazakiem i białą tablicą,
+06:19 jesteście również w stanie zrobić w Miro.
+06:22 Zaczniemy sobie od naszego case'u.
+06:25 Czyli tak jak wspominałem, będziemy próbowali
+przetworzyć feedback od użytkowników
+06:29 odnośnie aplikacji fitness, z których korzystają.
+06:33 Wyobraźmy sobie,
+że jesteśmy przedsiębiorcą,
+06:36 który chce stworzyć aplikację,
+06:38 która będzie agregować różnego rodzaju
+zajęcia sportowe w Waszym mieście.
+06:43 Więc jeżeli chcemy stworzyć taką aplikację,
+to powinniśmy zacząć od rozmów z użytkownikami.
+06:48 Jeśli zrobiliśmy to dobrze,
+mamy prawdopodobnie dwa efekty tej pracy.
+06:53 Pierwsze, jak widzicie na ekranie tutaj,
+06:55 to są karteczki
+podsumowujące główne wnioski z waszych rozmów.
+06:59 I tutaj widzicie,
+to jest faktyczne zdjęcie karteczek,
+07:02 które nakleiłem
+na białą tablicę u siebie w biurze.
+07:05 Chcę widzieć zajęcia w mojej okolicy,
+chcę zapisać się na konkretne zajęcia,
+07:09 za mały wybór zajęć, więcej zajęć z pilatesu.
+07:12 Są to konkretne wnioski
+użytkowników różnych aplikacji fitness,
+07:16 bądź też takich,
+którzy nie korzystają z żadnych aplikacji.
+07:20 Drugim efektem takich rozmów z użytkownikami
+będą transkrypty tych rozmów.
+07:24 Są różne narzędzia AI,
+które oferują opcje transkrypcji.
+07:28 To, co tutaj widzicie,
+to mamy konkretne podsumowanie
+07:31 i w zasadzie przebieg całej rozmowy.
+07:34 Mamy osobę przeprowadzającą wywiad,
+jak obecnie organizujesz swoje treningi
+07:38 i mamy Pawła, który opisuje,
+w jaki sposób korzysta z aplikacji sportowej,
+07:41 w jaki sposób uczęszcza na sport.
+07:43 Zaczniemy sobie od karteczek.
+07:45 Chciałem Wam pokazać,
+jaka jest moc tego narzędzia,
+07:48 o którym dzisiaj opowiadamy.
+07:50 Więc jeżeli mamy takie karteczki
+i chcielibyśmy sobie je szybko scyfryzować,
+07:55 oczywiście tutaj na tej tablicy
+nie jest ich jakoś specjalnie dużo,
+07:59 ale kto przeprowadzał kiedykolwiek
+warsztaty Design Thinking wie,
+08:02 że tych karteczek może być naprawdę od groma
+i zajmuje dość sporo czasu ich podsumowanie,
+08:06 możemy wykorzystać właśnie funkcję Miro AI.
+08:11 Kiedy klikniemy tutaj na tą opcję AI,
+mamy kilka różnych opcji.
+08:15 On nas pyta, jaki rodzaj dokumentu,
+jaki rodzaj artefaktu ma dla nas wygenerować.
+08:21 I tutaj w tym konkretnym przypadku
+08:24 będziemy chcieli,
+żeby wygenerował dla nas karteczki.
+08:27 Więc klikając tutaj na te karteczki,
+08:29 on nas pyta dalej:
+„z czego mam ci wygenerować te karteczki?”.
+08:33 Mamy dwie opcje.
+08:35 Pierwsze to jest prompt tekstowy,
+08:37 czyli my zasadniczo możemy mu nawet powiedzieć,
+jakie karteczki ma wygenerować.
+08:40 I tutaj mógłbym napisać mu prompt,
+wygeneruj mi karteczki z podsumowaniem wniosków,
+08:46 z rozmów z użytkownikami
+na temat aplikacji fitness.
+08:49 Ale to co my chcemy dzisiaj zrobić,
+08:51 to jest pokazać mu zdjęcie karteczek
+z prawdziwego, realnego życia.
+08:57 Więc weźmiemy to zdjęcie, które tutaj mamy.
+09:01 Ja tutaj otworzę i wgram z mojego dysku.
+09:05 I wklejam mu dokładnie to samo zdjęcie karteczek.
+09:08 On w tej chwili
+przetwarza to zdjęcie i generuje.
+09:12 I proszę bardzo,
+jak widać na żywo,
+09:15 bardzo szybko jest w stanie
+wygenerować nam podsumowanie z tych karteczek.
+09:19 Możemy nawet sobie nałożyć jedne na drugie
+09:23 i zobaczyć,
+czy zgadzają się one kolorystycznie.
+09:27 Chcę mieć swoją rutynę –
+proszę bardzo, jest zielona karteczka.
+09:33 Chcę poznać nowych ludzi –
+jest różowa karteczka.
+09:36 Za mały wybór zajęć –
+jest żółta karteczka.
+09:40 Więc jak widać,
+bardzo szybko można takie karteczki wygenerować
+09:45 bezpośrednio ze zdjęcia tego, co zrobiliście.
+09:49 Jest to gigantyczna oszczędność czasu
+09:51 dla każdego, kto kiedykolwiek
+prowadził warsztaty z karteczkami.
+09:54 Wystarczy, że zrobicie zdjęcie tablicy,
+09:57 wgracie je do Miro
+i on całą resztę wykona za Was.
+10:01 Te karteczki można później
+oczywiście również z Miro AI przetwarzać.
+10:04 Moglibyśmy przygotować podsumowanie,
+10:07 mapę myśli,
+jakieś dokumenty w oparciu o te karteczki.
+10:11 Opcji jest tutaj bardzo dużo,
+jeżeli chodzi o przetwarzanie tych informacji
+10:16 i ich ustrukturyzowanie.
+10:18 Przejdźmy natomiast do naszych transkryptów.
+10:21 Transkrypty mają
+dużo więcej kontekstu w sobie niż karteczki,
+10:26 albowiem jest to przebieg
+całej rozmowy z użytkownikiem,
+10:30 którą przeprowadziliśmy.
+10:32 I podobnie, tak jak z karteczkami,
+to co możemy tutaj zrobić,
+10:36 to możemy zaznaczyć sobie tutaj
+z shiftem te konkretne dokumenty,
+10:41 w których mamy te transkrypty
+i użyć opcji Miro AI.
+10:44 Miro może przygotować dla nas
+diagram albo mapę myśli,
+10:47 może przygotować dokument,
+czyli zadamy mu jakiś prompt,
+10:51 w którym powiemy mu na przykład –
+10:53 przygotuj podsumowanie
+kluczowych wniosków z tych transkryptów.
+10:55 Możemy poprosić go o przygotowanie
+nawet obrazka na podstawie tych wywiadów,
+11:00 prototypu aplikacji,
+o czym za chwilę sobie porozmawiamy,
+11:04 również karteczek czy tablicę.
+11:06 Zrobimy dzisiaj dwie rzeczy.
+11:08 Pierwsza – przygotujemy sobie mapę myśli,
+11:11 żeby sobie zwizualizować,
+w jaki sposób użytkownicy
+11:14 odpowiadali nam na nasze pytania
+dotyczące tej aplikacji fitness.
+11:18 A druga rzecz to od razu przejdziemy
+11:21 od nieuporządkowanych transkryptów
+rozmów z użytkownikami
+11:25 do hipotez produktowych,
+które następnie przerobimy na prototypy aplikacji.
+11:31 Więc zacznijmy od tej mapy myśli.
+11:37 Kiedy klikniemy na diagram albo mapę myśli,
+on nas pyta o konkrety,
+11:40 jaki rodzaj diagramu chcemy,
+zaznaczamy mapa myśli i napiszemy tak -
+11:43 przygotuj analizę potrzeb
+użytkowników aplikacji fitness.
+11:52 Klikamy Enter
+11:55 i AI zaczyna nam generować mapę myśli.
+11:59 To zajmuje dosłownie 10 sekund,
+mapa myśli się wygenerowała
+12:04 i widzimy tutaj główny wniosek,
+12:06 czyli analiza potrzeb
+użytkownika aplikacji fitness
+12:09 i widzimy, że AI przygotował nam
+rozwidlenie po prostu tutaj
+12:13 wszystkich kluczowych wniosków
+z tych transkryptów.
+12:16 Przesuniemy sobie tutaj to,
+żeby było lepiej widoczne.
+12:19 Aplikujemy to do Canvasu i proszę, widzimy.
+12:25 Rekomendowane funkcje.
+12:26 Rozwidlenie.
+12:27 Elastyczne rezerwacje,
+funkcje społecznościowe,
+12:30 bogaty system informacji,
+12:31 Na co rozwidla się bogaty system informacji?
+12:33 Szczegółowe profile trenerów z ocenami.
+12:36 Filmy prezentujące zajęcia.
+12:38 Oznaczenia poziomu trudności.
+12:39 Możemy do każdego
+tutaj takiego drzewka dodać dodatkowy element
+12:43 i tutaj coś napisać,
+typu filmiki instruktażowe.
+12:51 Tę mapę myśli jesteśmy w stanie rozbudowywać,
+edytować za pomocą sztucznej inteligencji
+12:55 i dokładać do niej nowe elementy.
+12:59 Widzimy tutaj segmenty użytkowników,
+użytkownicy aplikacji fitness,
+13:03 użytkownicy pojedynczego studia,
+osoby niekorzystające z aplikacji fitness.
+13:07 I po drugiej stronie
+mamy konkretne problemy obecnych rozwiązań,
+13:12 problemy z rezerwacją,
+problemy z lokalizacją
+13:14 czy oczekiwania użytkowników, elastyczność,
+personalizacja, intuicyjny interfejs.
+13:18 Jak widzicie, ta mapa myśli jest dość rozbudowana,
+13:21 a to wszystko tak naprawdę w zaledwie 10 sekund
+i jeden krótki prompt,
+13:27 który brzmiał „wykonaj analizę potrzeb
+użytkownika na podstawie transkryptów z rozmów”.
+13:32 Widzicie w jaki sposób
+to ułatwia nam tak naprawdę pracę z transkryptami
+13:37 i przejście
+od surowych danych do konkretnych wniosków,
+13:42 czy do nawet analizy raportu,
+który możemy przedstawić naszym klientom,
+13:48 interesariuszom biznesowym czy zarządowi.
+13:51 Mamy mapę myśli,
+natomiast chciałbym,
+13:54 żebyśmy na podstawie transkryptów rozmów
+13:56 przygotowali gotowe konkretne hipotezy produktowe.
+14:00 I z Miro, tak jak z każdym innym narzędziem AI,
+wszystko zależy od jakości promptu.
+14:05 Czyli w momencie, w którym ja zaznaczam sobie
+14:08 np. te transkrypty rozmów
+i piszę jednozdaniowy krótki prompt,
+14:12 właśnie przygotuj mi analizę
+albo wygeneruj pomysł na aplikację,
+14:16 on z pewnością sobie poradzi.
+14:18 Natomiast im dłuższy,
+im bardziej szczegółowy, ukontekstawiający prompt,
+14:23 który zadajemy sztucznej inteligencji,
+14:27 tym potencjalnie lepsze wyniki,
+bardziej powtarzalne,
+14:30 bardziej szczegółowe,
+lepiej dopasowane do naszych potrzeb.
+14:34 Dlatego ja zawsze,
+kiedy pracuję z takimi narzędziami,
+14:37 poświęcam sobie trochę więcej czasu na to,
+14:39 żeby przygotować sobie
+konkretne szczegółowe prompty do moich zadań
+14:44 i robię to np. z ChatemGPT, Gemini, Cloudem,
+14:47 którykolwiek LLM świetnie się w tym sprawdza.
+14:50 Więc przed naszym dzisiejszym spotkaniem
+przygotowałem sobie taki prompt
+14:54  i nazwałem go „Bezwzględny Product Lead”.
+14:57 Zadanie tego promptu jest odrzucenie wszelkiego
+rodzaju konwenansów związanych z warsztatami,
+15:03 na przykład design thinking
+15:05 i zastanawiania się
+nad różnymi metodami warsztatowymi.
+15:10 On ma wziąć surowe informacje od użytkownika
+15:13 i na ich podstawie
+wygenerować konkretne hipotezy produktowe.
+15:18 To co jest super istotne w tym prompcie,
+to na samym początku problem.
+15:22 I nasz problem
+jako twórców aplikacji fitness brzmi tak.
+15:27 Rośnie popularność
+różnorodnych narzędzi fitness,
+15:30 pilates, joga, crossfit, taniec,
+15:32 prowadzonych przez niezależnych trenerów
+w różnych studiach po mieście.
+15:35 Tradycyjne karnety do pojedynczych siłowni
+nie odpowiadają na potrzeby użytkowników,
+15:40 którzy chcą elastyczności
+i możliwości próbowania różnych aktywności.
+15:44 Obecne rozwiązania mają szereg problemów,
+tutaj wypisujemy problemy,
+15:48 no i chcemy stworzyć aplikację mobilną,
+która rozwiąże te problemy przez prostotę,
+15:53 przejrzystość i lepsze dopasowanie
+do realnych potrzeb użytkowników.
+15:56 I teraz tak, clou naszego promptu.
+16:00 Jesteś product managerem
+w dynamicznym startupie technologicznym
+16:04 specjalizującym się w aplikacjach mobilnych.
+16:06 Twoja supermoc to błyskawiczne przekształcanie
+chaotycznego feedbacku użytkowników
+16:10 w konkretne pomysły
+na przepływy użytkownika w aplikacji mobilnej,
+16:14 gotowe do zaprojektowania i prototypowania.
+16:16 Pomijasz długie analizy i teoretyzowanie.
+16:18 Twój zespół potrzebuje
+jasnych, wykonalnych pomysłów
+16:21 na kluczowe ścieżki użytkownika itd.
+16:24 Jak widzicie, cała struktura tego promptu,
+my go Wam udostępnimy,
+16:28 będziecie w stanie go sobie
+przeanalizować na spokojnie samodzielnie.
+16:32 Natomiast ten prompt
+jest ustrukturyzowany do tego,
+16:35 żeby wyciągnąć z transkryptów
+z użytkownikami kluczowe wnioski.
+16:40 Więc to, co my robimy teraz w Miro,
+zaznaczamy sobie te transkrypty.
+16:48 Najpierw kopiujemy ten prompt.
+16:51 Teraz, przepraszam,
+zaznaczamy sobie te transkrypty.
+16:59 Klikamy Create with AI
+17:01 i prosimy go o wykonanie dokumentu
+na podstawie tych czterech transkryptów.
+17:06 On nam tutaj mówi,
+że są cztery obiekty zaznaczone.
+17:09 Wklejamy nasz prompt, klikamy Enter
+17:14 i Miro zaczyna
+generować nam dokument z hipotezami.
+17:18 Proszę bardzo.
+17:20 Pomysły na Userflow aplikacji Fitness.
+17:22 Widzicie, jak on w czasie rzeczywistym
+tak naprawdę generuje te pomysły.
+17:26 Czyli mamy problem użytkownika,
+17:28 użytkownicy nie mają
+przejrzystych informacji o trenerach i zajęciach,
+17:31 co utrudnia wybór odpowiednich aktywności.
+17:33 Pomysł na Userflow aplikacji,
+czyli jak będzie przebiegała ścieżka użytkownika,
+17:37 ekran mapy listy,
+ekran szczegółów zajęć,
+17:40 profil trenera,
+ekran rezerwacji.
+17:42 W moim prompcie, ponieważ chciałbym,
+żeby AI pomógł mi wymyślać nowe pomysły
+17:47 i był dla mnie takim partnerem kreatywnym,
+17:49 zawarłem tak naprawdę informację,
+żeby on przygotował mi kilka pomysłów na Userflow.
+17:54 Więc jak widzicie,
+tutaj mamy pomysł na Userflow drugi,
+17:57 on jest trochę inny,
+ekran główny,
+18:00 ekran metod płatności,
+ekran podsumowania płatności,
+18:03 user flow 3, 4, a nawet 5.
+18:08 Więc w sumie sztuczna inteligencja
+18:10 wygenerowała nam
+na podstawie feedbacku od użytkowników
+18:13 pięć różnych hipotez,
+hipotez produktowych,
+18:16 hipotez w jaki sposób powinna wyglądać
+i działać nasza aplikacja fitness.
+18:22 Wybierzemy sobie pomysł pierwszy
+i w następnej lekcji przeprowadzę Was przez to,
+18:27 w jaki sposób Miro
+może wygenerować prototypy aplikacji
+18:32 na podstawie
+tak wygenerowanych hipotez produktowych.
+18:37 A więc podsumujmy sobie,
+co tutaj się zadziało.
+18:40 Pokazałem Wam, w jaki sposób
+możemy scyfryzować karteczki warsztatowe
+18:45 i to się tyczy nie tylko karteczek,
+ale wszelkiego rodzaju dokumentów,
+18:48 które macie i chcecie po prostu
+wrzucić na taką interaktywną tablicę.
+18:53 Stworzyliśmy sobie mapę myśli
+18:55 z transkryptów rozmów
+z użytkownikami aplikacji fitness.
+18:59 I wreszcie za pomocą konkretnego, długiego,
+19:02 ale bardzo szczegółowego prompta
+„Bezwzględny Product Lead”,
+19:06 wygenerowaliśmy sobie pięć hipotez produktowych
+19:09 bezpośrednio z transkryptów
+z rozmów z użytkownikami.
+19:12 A więc pominęliśmy
+bardzo wiele etapów warsztatowych,
+19:15 związanych z podsumowywaniem
+informacji od użytkowników,
+19:19 z generowaniem pomysłów.
+19:21 Słowem, zaoszczędziliśmy tutaj w przeciągu
+tych 15 minut, prawdopodobnie kilka godzin,
+19:27 jeśli nie dni pracy wielu osób.
+19:30 To pokazuje, jak potężnym narzędziem jest Miro,
+19:33 jeżeli chodzi o analizę i syntezę informacji,
+19:36 którą uzyskujemy
+od naszych klientów czy użytkowników.
+19:39 A to dopiero początek,
+bo w następnej lekcji pokażę Wam,
+19:43 jak przejść od informacji
+do konkretnych prototypów.

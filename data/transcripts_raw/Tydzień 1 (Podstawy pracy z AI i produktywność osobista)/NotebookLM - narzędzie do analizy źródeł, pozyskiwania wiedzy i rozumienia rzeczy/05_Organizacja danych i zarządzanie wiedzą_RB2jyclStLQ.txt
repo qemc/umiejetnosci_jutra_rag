@@ -1,0 +1,177 @@
+00:06 Wiecie już, czym jest Notebook LM.
+00:08 Jakie ma funkcje i jak dobrze z nich skorzystać.
+00:12 Teraz skupimy się już na tym,
+w jakich zadaniach może wam pomóc.
+00:16 - No właśnie.
+00:17 Tak często mówimy o tym,
+że nie wystarczy tylko poznać narzędzie AI,
+00:21 aby w pełni wykorzystać jego potencjał,
+00:23 ważne jest bowiem wiedzieć,
+do czego go używać
+00:26 i znaleźć odpowiednie dla mnie,
+dla ciebie, zastosowanie.
+00:29 - I dlatego podkręcamy nieco
+tempo pokazywanych przez nas demo,
+00:34 by podzielić się kilkoma use case'ami.
+00:37 - Na samym początku mamy do Was prośbę.
+00:39 Pomyślcie teraz o tym, jak przechowujecie
+informacje związane z Waszą pracą
+00:44 lub jakimkolwiek prywatnym projektem.
+00:46 W jaki sposób, w jakiej formie
+i gdzie je gromadzicie.
+00:50 - To mogą być notatki ze spotkań,
+00:53 zapisywane gdzieś w notatniku,
+na kartce, którą akurat macie pod ręką
+00:58 lub w Wordzie.
+00:59 Dalej różne dokumenty,
+raporty, maile i pliki na dysku.
+01:04 - U mnie to często nawet zdjęcia
+czy screenshot na telefonie.
+01:08 To wszystko stanowi zaplecze dla tego,
+co nas interesuje i co jest dla nas ważne.
+01:14 - Sięgamy po te dane,
+kiedy potrzebujemy odtworzyć coś konkretnego.
+01:18 Na przykład, co uzgodniliśmy
+z klientem pół roku temu i dlaczego.
+01:23 Pewnie zgodzicie się z nami,
+że problem pojawia się,
+01:27 gdy te informacje są rozproszone
+i trudno je znaleźć.
+01:31 Przekopywanie się przez maile, pliki,
+aplikacje, jest po prostu czasochłonne.
+01:36 - No i tutaj ponownie może pomóc nam Notebook LM,
+01:39 który pozwala zebrać te dane w jednym miejscu
+01:42 i błyskawicznie znaleźć to, czego szukacie.
+01:45 Co więcej,
+może wychwytywać wzorce i podpowiadać wnioski
+01:49 oraz przypominać o rzeczach,
+które być może sami już zapomnieliśmy.
+01:53 Zobaczmy to na przykładzie.
+01:55 - Wyobraźmy sobie, że pracujemy
+nad stroną internetową dla sklepu z obuwiem.
+02:00 Pojawił się problem z treściami na stronie,
+który wydaje się znajomy.
+02:05 Podobna sytuacja
+wydarzyła się bowiem dwa lata temu,
+02:08 ale szczegółów już nie pamiętamy.
+02:11 - Na potrzeby tej lekcji
+przygotowaliśmy symulację,
+02:14 jak mogłaby wyglądać praca nad takim projektem.
+02:17 Otwieramy notatnik, do którego załączyłem
+dokument symulujący pracę nad projektem.
+02:23 Wrzuciliśmy tam wymyślone zapiski,
+jakie mogłyby się pojawić przy tego typu pracy.
+02:28 - Docelowo byłyby to nasze stare notatki,
+02:32 maile z tamtego okresu,
+czy podsumowania spotkań z zespołem,
+02:36 prowadzonych wówczas analiz
+i generowanych raportów.
+02:40 - I zadajmy pierwsze pytanie.
+02:42 Dlaczego mieliśmy problem z tekstem na stronie?
+02:45 Na czym on polegał?
+02:47 - Jak widzicie, Notebook wskazuje,
+02:50 że problem wynikał
+z niedopasowania tonu treści do grupy docelowej
+02:54 oraz zbyt ogólnikowych opisów produktu.
+02:57 - Chcemy ten temat zgłębić dalej,
+02:59 więc pytamy się,
+co zrobiliśmy z treścią na stronie
+03:03 i jakie były tego efekty.
+03:05 I dostajemy odpowiedź z konkretnymi krokami,
+03:08 które podjęliśmy
+i jakie przyniosły rezultaty.
+03:12 - Jak wykorzystamy tę wiedzę?
+03:14 W tym przypadku to może być fundament
+pod znalezienie najlepszego rozwiązania teraz
+03:18 lub dodatkowy kontekst do dalszej analizy.
+03:21 Moglibyśmy przecież zapytać Notebooka,
+jakie kroki rekomenduje,
+03:25 aby rozwiązać istniejący problem,
+ucząc się na naszych doświadczeniach.
+03:29 Jeśli chcemy jednak
+bardziej kreatywnej odpowiedzi,
+03:32 to możemy w tym momencie przerzucić się do Gemini.
+03:35 - W ten sposób możemy odzyskać wiedzę,
+której sami mogliśmy już nie pamiętać.
+03:40 Lub co gorsza,
+dwa lata temu za projekt odpowiadała inna osoba,
+03:45 która akurat jest na dłuższym zwolnieniu
+lub zmieniła pracę.
+03:49 - I teraz ważna uwaga.
+03:50 Oczywiście,
+aby takie działanie było możliwe,
+03:53 musimy mieć notatki z danego okresu.
+03:56 Najlepiej z oznaczonymi datami.
+03:58 Widać też, że im lepiej będziemy opisywać,
+co poszło dobrze, a co źle i dlaczego,
+04:03 Notebook w przyszłości
+może nam lepiej pomóc wyszukiwać wzorce.
+04:09 - I w tym momencie możecie zastanawiać się,
+04:12 czy za każdym razem muszę dodawać,
+usuwać i ponownie dodawać źródła,
+04:17 aby informacje gromadzone na bieżąco,
+np. w dokumencie online,
+04:22 były aktualizowane w notatniku.
+04:24 - Na szczęście nie.
+04:26 Notebook nie śledzi automatycznie zmian
+w podpiętym dokumencie Google,
+04:30 ale wystarczy, że klikniesz przycisk
+„kliknij, aby zsynchronizować z dyskiem Google”
+04:35 w sekcji „przewodnik po źródłach”,
+aby go odświeżyć
+04:38 i Notebook będzie miał już dostęp
+do najnowszej wersji Twojego dokumentu.
+04:43 Dlatego polecamy mieć jeden dokument Google,
+04:46 do którego będziecie wrzucać
+informacje związane z danym tematem,
+04:50 aby łatwo go odnaleźć,
+a następnie odświeżać.
+04:54 - Wiemy jednak, Cezary, z licznych szkoleń,
+04:56 że nie zawsze będziecie dysponować
+taką bazą wiedzy, na każdy temat w firmie.
+05:02 Mimo to zachęcamy was, aby tworzyć tę bazę wiedzy
+chociaż dla tych kluczowych tematów.
+05:08 Dane w świecie AI są krytycznie ważne,
+a ich umiejętne gromadzenie i wykorzystywanie,
+05:14 to prawdziwa szansa
+na zdobycie przewagi konkurencyjnej,
+05:19 w momencie, gdy wiele narzędzi AI
+jest lub niebawem będzie,
+05:24 łatwo dostępna również dla Waszej konkurencji.
+05:27 - Dokładnie.
+05:28 Dlatego dobrym rozwinięciem tego use case'a
+jest stworzenie dedykowanego notatnika
+05:32 na przykład dla wybranego klienta.
+05:35 Spróbuj teraz dodać do niego
+notatki ze spotkań z dodatkowym kontekstem,
+05:40 na czym polega Wasza współpraca, raporty,
+05:43 artykuły prasowe
+związane z tym konkretnym klientem,
+05:46 a nawet jego publiczne wypowiedzi.
+05:48 - Następnie możesz zadawać pytania,
+np. jakie są trzy najczęściej poruszane tematy
+05:55 przez danego klienta?
+05:57 Jak można określić
+stan naszej współpracy z klientem?
+06:01 Czy jakie zmiany w komunikacji
+mogłyby dać lepsze efekty?
+06:05 - I Notebook przeanalizuje te wszystkie źródła
+06:08 i wskaże Ci kluczowe wzorce oraz wnioski,
+które pomogą Ci lepiej zrozumieć potrzebę klienta.
+06:14 Organizacja wiedzy jest tutaj kluczowa,
+06:16 zwłaszcza gdy zarządzacie
+wieloma klientami lub projektami.
+06:21 - Przetestujcie to.
+06:22 Stwórzcie roboczy notatnik.
+06:25 Jeśli nie o kliencie,
+to o wybranym projekcie, który właśnie trwa.
+06:29 Dodajcie kilka źródeł
+i po prostu zacznijcie zadawać pytania.
+06:33 - I kolejna porada.
+06:35 Jeśli na początku nie wiecie o co zapytać,
+06:37 wykorzystajcie jedną
+z automatycznie generowanych podpowiedzi,
+06:40 które znajdziecie na dole okna czatu w Notebooku.
+06:44 Przetestujcie,
+jak wiele wartości można wyciągnąć z danych,
+06:47 które już posiadacie.

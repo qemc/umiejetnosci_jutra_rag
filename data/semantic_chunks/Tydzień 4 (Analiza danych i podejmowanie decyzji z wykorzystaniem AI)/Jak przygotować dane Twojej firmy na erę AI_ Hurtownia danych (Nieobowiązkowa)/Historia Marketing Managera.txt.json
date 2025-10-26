@@ -1,0 +1,939 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Jak przygotować dane Twojej firmy na erę AI_ Hurtownia danych (Nieobowiązkowa)",
+    "video_name": "Historia Marketing Managera.txt",
+    "chunks_number": 14,
+    "segments_source_count": 153
+  },
+  "chunking_config": {
+    "initial_segments": 153,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 80.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:20",
+      "text": "Cześć, z tej strony Krzysiek Modrzewski. W tej lekcji opowiem wam historię, która pewnie dla wielu z was będzie brzmiała bardzo znajomo. To historia pewnego marketing managera. Zacznijmy od poznania pewnej firmy, a konkretnie sklepu internetowego. Nazwijmy go sklepem X. Niech to będzie sklep z akcesoriami, ubrankami i zabawkami dla niemowląt. Co ważne, działający tylko online, czyli bez żadnych stacjonarnych punktów odbioru. Od strony technicznej będzie to sklep działający na platformie Shopper. To tam będzie cała obsługa zamówień, stanu magazynowego i bazy klientów. Jako że jest to sklep internetowy, to musi prowadzić jakieś działania marketingowe, żeby w końcu pozyskiwać klientów. Więc standardowo, powiedzmy, inwestują w reklamę Google Ads, Facebook Ads oraz jakąś afiliację. Czy coś jeszcze powinniśmy wiedzieć? W sumie tak. Do monitorowania ruchu na stronie i analizowania skuteczności działań marketingowych wykorzystuje popularne narzędzie Google Analytics. Przejdźmy w takim razie do samej historii. Przez dłuższy czas firma była rozwijana głównie przez właścicieli, którzy zajmowali się niemal wszystkimi procesami w firmie, od pilnowania stanów magazynowych, czy odpowiadaniem na maile, aż po tworzenie nowych grafik i banerów na stronę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 8.0,
+          "text": "Cześć, z tej strony Krzysiek Modrzewski."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 14.0,
+          "text": "W tej lekcji opowiem wam historię, która pewnie dla wielu z was będzie brzmiała bardzo znajomo."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 17.0,
+          "text": "To historia pewnego marketing managera."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 21.0,
+          "text": "Zacznijmy od poznania pewnej firmy, a konkretnie sklepu internetowego."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 23.0,
+          "text": "Nazwijmy go sklepem X."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 27.0,
+          "text": "Niech to będzie sklep z akcesoriami, ubrankami i zabawkami dla niemowląt."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 32.0,
+          "text": "Co ważne, działający tylko online, czyli bez żadnych stacjonarnych punktów odbioru."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 36.0,
+          "text": "Od strony technicznej będzie to sklep działający na platformie Shopper."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 39.0,
+          "text": "To tam będzie cała obsługa zamówień, stanu magazynowego i bazy klientów."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 46.0,
+          "text": "Jako że jest to sklep internetowy, to musi prowadzić jakieś działania marketingowe, żeby w końcu pozyskiwać klientów."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 52.0,
+          "text": "Więc standardowo, powiedzmy, inwestują w reklamę Google Ads, Facebook Ads oraz jakąś afiliację."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 55.0,
+          "text": "Czy coś jeszcze powinniśmy wiedzieć?"
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 56.0,
+          "text": "W sumie tak."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 64.0,
+          "text": "Do monitorowania ruchu na stronie i analizowania skuteczności działań marketingowych wykorzystuje popularne narzędzie Google Analytics."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 67.0,
+          "text": "Przejdźmy w takim razie do samej historii."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 80.0,
+          "text": "Przez dłuższy czas firma była rozwijana głównie przez właścicieli, którzy zajmowali się niemal wszystkimi procesami w firmie, od pilnowania stanów magazynowych, czy odpowiadaniem na maile, aż po tworzenie nowych grafik i banerów na stronę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 80.0,
+      "end_seconds": 165.0,
+      "start_time": "00:01:20",
+      "end_time": "00:02:45",
+      "text": "Starali się również samodzielnie prowadzić działania marketingowe, ale ze względu na nadmiar obowiązków nie mogli poświęcić im wystarczająco dużo czasu, no i czuli frustrację i bezsilność, wiedząc, że powoli tracą nad tym wszystkim kontrolę, co ewidentnie zaczęło przekładać się również na sprzedaż i wyniki finansowe. W końcu stwierdzili – dobra, dość tego. Postanowili zamówić marketing managera, czyli kogoś, kto będzie odpowiedzialny za wszelkie działania reklamowe oraz również będzie ogarniał analitykę, czyli przygotowywał raporty. Podczas jednej z pierwszych rozmów z marketing managerem, już zatrudnionym, szefowie przedstawili mu swoje pierwsze marzenie, jakie mają w związku właśnie z jego zatrudnieniem, a konkretnie marzenie o raporcie, który da im upragnione poczucie spokoju i kontroli, zwłaszcza nad działaniami marketingowymi, które wiążą się z dość dużymi w końcu nakładami finansowymi. Głównie zależało im na informacjach takich jak suma wygenerowanych przychodów przez dany kanał marketingowy, suma kosztów poniesionych za reklamę w danym kanale marketingowym oraz kluczowy wskaźnik efektywności, na jakim pracowali, czyli w tym przypadku ERS, po angielsku effective revenue share, który pokazuje udział kosztów reklamowych w wygenerowanym przychodzie. To taka odwrotność ROAS-u.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 101.0,
+          "text": "Starali się również samodzielnie prowadzić działania marketingowe, ale ze względu na nadmiar obowiązków nie mogli poświęcić im wystarczająco dużo czasu, no i czuli frustrację i bezsilność, wiedząc, że powoli tracą nad tym wszystkim kontrolę, co ewidentnie zaczęło przekładać się również na sprzedaż i wyniki finansowe."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 105.0,
+          "text": "W końcu stwierdzili – dobra, dość tego."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 117.0,
+          "text": "Postanowili zamówić marketing managera, czyli kogoś, kto będzie odpowiedzialny za wszelkie działania reklamowe oraz również będzie ogarniał analitykę, czyli przygotowywał raporty."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 139.0,
+          "text": "Podczas jednej z pierwszych rozmów z marketing managerem, już zatrudnionym, szefowie przedstawili mu swoje pierwsze marzenie, jakie mają w związku właśnie z jego zatrudnieniem, a konkretnie marzenie o raporcie, który da im upragnione poczucie spokoju i kontroli, zwłaszcza nad działaniami marketingowymi, które wiążą się z dość dużymi w końcu nakładami finansowymi."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 163.0,
+          "text": "Głównie zależało im na informacjach takich jak suma wygenerowanych przychodów przez dany kanał marketingowy, suma kosztów poniesionych za reklamę w danym kanale marketingowym oraz kluczowy wskaźnik efektywności, na jakim pracowali, czyli w tym przypadku ERS, po angielsku effective revenue share, który pokazuje udział kosztów reklamowych w wygenerowanym przychodzie."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 165.0,
+          "text": "To taka odwrotność ROAS-u."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 165.0,
+      "end_seconds": 254.0,
+      "start_time": "00:02:45",
+      "end_time": "00:04:14",
+      "text": "Inaczej mówiąc, chcieli więc po prostu wiedzieć, ile wydali na reklamę i ile z tego zarobili. Ale co trzeba podkreślić, wszystko to miało być w jednym raporcie, na takim jednym widoku, aktualne i poprawne. Niby nie brzmi to zbyt skomplikowanie i wymagająco, nie wydaje się też jakoś specjalnie trudne, trudne technicznie, jednak podejrzewam, że wiele firm dalej takiego jednego spójnego raportu nie posiada. Zwłaszcza na tych swoich pierwszych etapach działalności. Wracając do naszej historii, marketing manager od razu zabrał się do pracy i ułożył plan przygotowania takiego raportu, który składał się, uwaga, aż z czterech kroków. Po pierwsze, ustalenie wymagań, aby mieć pewność, czy przygotowuje ten raport na właściwych danych. Po drugie, pobranie odpowiednich danych z odpowiednich źródeł. Trzeci krok to połączenie tych danych razem i na koniec dostarczenie wymarzonego raportu do właścicieli firmy. Idąc zgodnie z tym planem i punktem pierwszym, udało mu się otrzymać listę wymagań dla tego raportu. Dostał dokładną informację, że po pierwsze, w raporcie muszą być wszystkie przychody z panelu sklepowego, które zostały opłacone. Raport powinien być możliwy do analizowania w czasie. W końcu właściciele chcieliby analizować dzień po dniu skuteczność poszczególnych kanałów i wiedzieć, czy bieżące decyzje dotyczące optymalizacji tych działań są właściwe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 172.0,
+          "text": "Inaczej mówiąc, chcieli więc po prostu wiedzieć, ile wydali na reklamę i ile z tego zarobili."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 180.0,
+          "text": "Ale co trzeba podkreślić, wszystko to miało być w jednym raporcie, na takim jednym widoku, aktualne i poprawne."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 193.0,
+          "text": "Niby nie brzmi to zbyt skomplikowanie i wymagająco, nie wydaje się też jakoś specjalnie trudne, trudne technicznie, jednak podejrzewam, że wiele firm dalej takiego jednego spójnego raportu nie posiada."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 197.0,
+          "text": "Zwłaszcza na tych swoich pierwszych etapach działalności."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 206.0,
+          "text": "Wracając do naszej historii, marketing manager od razu zabrał się do pracy i ułożył plan przygotowania takiego raportu, który składał się, uwaga, aż z czterech kroków."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 214.0,
+          "text": "Po pierwsze, ustalenie wymagań, aby mieć pewność, czy przygotowuje ten raport na właściwych danych."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 217.0,
+          "text": "Po drugie, pobranie odpowiednich danych z odpowiednich źródeł."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 226.0,
+          "text": "Trzeci krok to połączenie tych danych razem i na koniec dostarczenie wymarzonego raportu do właścicieli firmy."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 232.0,
+          "text": "Idąc zgodnie z tym planem i punktem pierwszym, udało mu się otrzymać listę wymagań dla tego raportu."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 241.0,
+          "text": "Dostał dokładną informację, że po pierwsze, w raporcie muszą być wszystkie przychody z panelu sklepowego, które zostały opłacone."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 244.0,
+          "text": "Raport powinien być możliwy do analizowania w czasie."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 254.0,
+          "text": "W końcu właściciele chcieliby analizować dzień po dniu skuteczność poszczególnych kanałów i wiedzieć, czy bieżące decyzje dotyczące optymalizacji tych działań są właściwe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 254.0,
+      "end_seconds": 342.0,
+      "start_time": "00:04:14",
+      "end_time": "00:05:42",
+      "text": "Kolejna rzecz to do transakcji z panelu sklepowego powinny być przypisane źródła marketingowe z narzędzia Google Analytics, które na co dzień jest wykorzystywane do monitorowania ruchu. Kolejna rzecz to koszty reklamowe, które powinny uwzględniać dane ze wszystkich systemów reklamowych. Raport powinien też być możliwy do analizy przez pryzmat ich wcześniej wspomnianego kluczowego wskaźnika efektywności, czyli metryki ERS, obrazującej udział kosztów w wygenerowanych przychodach. Kolejnym krokiem według planu po ustaleniu wymagań było zebranie potrzebnych danych. Idąc po kolei, marketing manager musiał pobrać dane z panelu CRM sklepu, gdzie miał informacje o wszystkich transakcjach oraz ich statusie płatności. Po drugie, pobrać dane z Google Analytics, gdzie znajdowały się informacje o transakcjach oraz przypisanych do nich kanałach marketingowych. I po trzecie, pobrać dane kosztowe wykorzystywanych systemów, czyli Google Ads, Facebook Ads oraz afiliacji, powiedzmy na przykład niech to będzie Ceneo. Zastanówmy się, wszystkie te czynności wymagały zalogowania się do interfejsu danego narzędzia, znalezienia odpowiedniego widoku danych, ustawienia poprawnego zakresu dat i pobrania odpowiednich informacji do arkusza kalkulacyjnego. Teraz przejdźmy do tej bardziej technicznej części, żeby pokazać z jakimi problemami musiał mierzyć się nasz bohater. Taki mały off-top. Podejrzewam, że mogą być osoby, dla których będzie to trochę skomplikowane, co teraz powiem, ale mam nadzieję, że każdy zrozumie główne przesłanie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 264.0,
+          "text": "Kolejna rzecz to do transakcji z panelu sklepowego powinny być przypisane źródła marketingowe z narzędzia Google Analytics, które na co dzień jest wykorzystywane do monitorowania ruchu."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 270.0,
+          "text": "Kolejna rzecz to koszty reklamowe, które powinny uwzględniać dane ze wszystkich systemów reklamowych."
+        },
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 282.0,
+          "text": "Raport powinien też być możliwy do analizy przez pryzmat ich wcześniej wspomnianego kluczowego wskaźnika efektywności, czyli metryki ERS, obrazującej udział kosztów w wygenerowanych przychodach."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 287.0,
+          "text": "Kolejnym krokiem według planu po ustaleniu wymagań było zebranie potrzebnych danych."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 296.0,
+          "text": "Idąc po kolei, marketing manager musiał pobrać dane z panelu CRM sklepu, gdzie miał informacje o wszystkich transakcjach oraz ich statusie płatności."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 302.0,
+          "text": "Po drugie, pobrać dane z Google Analytics, gdzie znajdowały się informacje o transakcjach oraz przypisanych do nich kanałach marketingowych."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 311.0,
+          "text": "I po trzecie, pobrać dane kosztowe wykorzystywanych systemów, czyli Google Ads, Facebook Ads oraz afiliacji, powiedzmy na przykład niech to będzie Ceneo."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 326.0,
+          "text": "Zastanówmy się, wszystkie te czynności wymagały zalogowania się do interfejsu danego narzędzia, znalezienia odpowiedniego widoku danych, ustawienia poprawnego zakresu dat i pobrania odpowiednich informacji do arkusza kalkulacyjnego."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 333.0,
+          "text": "Teraz przejdźmy do tej bardziej technicznej części, żeby pokazać z jakimi problemami musiał mierzyć się nasz bohater."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 334.0,
+          "text": "Taki mały off-top."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 342.0,
+          "text": "Podejrzewam, że mogą być osoby, dla których będzie to trochę skomplikowane, co teraz powiem, ale mam nadzieję, że każdy zrozumie główne przesłanie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 342.0,
+      "end_seconds": 429.0,
+      "start_time": "00:05:42",
+      "end_time": "00:07:09",
+      "text": "A w razie jakichkolwiek pytań, po prostu zawsze możecie do mnie napisać na LinkedIn. Dobra, to co takiego dalej się wydarzyło? Najpierw marketing manager pobrał dane o sprzedaży z panelu sklepu. Pamiętał o tym, że musi pobrać dane o transakcjach z informacją o przychodzie oraz, uwaga, statusie transakcji. Przy eksporcie danych z panelu wybrał więc tylko takie najważniejsze pola, jak date, czyli data zamówienia, która będzie niezbędna do analizy danych w czasie, order ID, czyli identyfikator zamówienia, revenue, czyli wartość przychodu z zamówienia oraz order status, czyli status transakcji, który mówi nam o tym, czy zamówienie zostało opłacone, czy też nie. I dzięki temu będzie można wyfiltrować nieopłacone transakcje. Przeglądając przykładowy fragment pobranego pliku widać, że znajduje się w nim 5 transakcji sumujących się na kwotę 4750 zł przychodu. Ale tylko 4 transakcje są opłacone. Czyli tak naprawdę nie 4750 zł, a mamy 4000 zł przychodu, licząc tylko te poprawne zamówienia zakończone udaną płatnością. Nawet na takich małych liczbach to dość istotna kwestia do uwzględnienia. Kolejnym krokiem było pobranie raportu z panelu Google Analytics. Na szczęście sklep miał już wdrożoną implementację modułu rozszerzonego e-commerce zawierającego najważniejsze zdarzenia procesu zakupowego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 342.0,
+          "end_seconds": 346.0,
+          "text": "A w razie jakichkolwiek pytań, po prostu zawsze możecie do mnie napisać na LinkedIn."
+        },
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 349.0,
+          "text": "Dobra, to co takiego dalej się wydarzyło?"
+        },
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 353.0,
+          "text": "Najpierw marketing manager pobrał dane o sprzedaży z panelu sklepu."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 361.0,
+          "text": "Pamiętał o tym, że musi pobrać dane o transakcjach z informacją o przychodzie oraz, uwaga, statusie transakcji."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 382.0,
+          "text": "Przy eksporcie danych z panelu wybrał więc tylko takie najważniejsze pola, jak date, czyli data zamówienia, która będzie niezbędna do analizy danych w czasie, order ID, czyli identyfikator zamówienia, revenue, czyli wartość przychodu z zamówienia oraz order status, czyli status transakcji, który mówi nam o tym, czy zamówienie zostało opłacone, czy też nie."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 387.0,
+          "text": "I dzięki temu będzie można wyfiltrować nieopłacone transakcje."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 397.0,
+          "text": "Przeglądając przykładowy fragment pobranego pliku widać, że znajduje się w nim 5 transakcji sumujących się na kwotę 4750 zł przychodu."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 399.0,
+          "text": "Ale tylko 4 transakcje są opłacone."
+        },
+        {
+          "start_seconds": 399.0,
+          "end_seconds": 410.0,
+          "text": "Czyli tak naprawdę nie 4750 zł, a mamy 4000 zł przychodu, licząc tylko te poprawne zamówienia zakończone udaną płatnością."
+        },
+        {
+          "start_seconds": 410.0,
+          "end_seconds": 416.0,
+          "text": "Nawet na takich małych liczbach to dość istotna kwestia do uwzględnienia."
+        },
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 420.0,
+          "text": "Kolejnym krokiem było pobranie raportu z panelu Google Analytics."
+        },
+        {
+          "start_seconds": 420.0,
+          "end_seconds": 429.0,
+          "text": "Na szczęście sklep miał już wdrożoną implementację modułu rozszerzonego e-commerce zawierającego najważniejsze zdarzenia procesu zakupowego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 429.0,
+      "end_seconds": 516.0,
+      "start_time": "00:07:09",
+      "end_time": "00:08:36",
+      "text": "Dlatego przy eksporcie danych była możliwość wybrania takich pól jak date, czyli data zamówienia, order id, czyli identyfikator zamówienia, revenue, czyli wartość przychodu z zamówienia oraz channel, źródło medium, które mówi nam o kanale marketingowym, z którego przyszedł użytkownik, który właśnie dokonał zamówienia. Patrząc na te dwa źródła danych, Marketing Manager zauważył, że różnią się one dwoma kolumnami. Order status, którego nie mamy dostępnego w danych Google Analytics oraz channel, którego nie mamy dostępnego w danych znajdujących się w platformie sklepu. Poza tym te dane różnią się jeszcze liczbą zamówień. W panelu sklepu widać 5 zamówień, a w danych Google Analytics widać tylko 4 zamówienia. Brakuje tutaj zamówienia o numerze 2 i to wcale nie jest to nieopłacone zamówienie. Zastanówmy się z czego to może wynikać, dlaczego może się tak dziać. Pamiętajmy, że Google Analytics to tylko narzędzie. Narzędzie działające na zasadzie uruchamiania odpowiedniego kodu, skryptu na stronie. I taki skrypt może być czasem zablokowany przez jakieś inne narzędzie, z jakiego korzystamy lub wtyczkę w przeglądarce, jak chociażby dość popularne adblocki. Jeżeli użytkownik posiada taką wtyczkę i dokona transakcji, to ta transakcja znajdzie się oczywiście w bazie danych sklepu. Sklep nie jest traktowany jak system analityczny czy reklamowy, ale zabraknie takiego zamówienia w Google Analytics, właśnie ze względu na blokadę jego skryptu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 451.0,
+          "text": "Dlatego przy eksporcie danych była możliwość wybrania takich pól jak date, czyli data zamówienia, order id, czyli identyfikator zamówienia, revenue, czyli wartość przychodu z zamówienia oraz channel, źródło medium, które mówi nam o kanale marketingowym, z którego przyszedł użytkownik, który właśnie dokonał zamówienia."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 458.0,
+          "text": "Patrząc na te dwa źródła danych, Marketing Manager zauważył, że różnią się one dwoma kolumnami."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 467.0,
+          "text": "Order status, którego nie mamy dostępnego w danych Google Analytics oraz channel, którego nie mamy dostępnego w danych znajdujących się w platformie sklepu."
+        },
+        {
+          "start_seconds": 467.0,
+          "end_seconds": 470.0,
+          "text": "Poza tym te dane różnią się jeszcze liczbą zamówień."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 477.0,
+          "text": "W panelu sklepu widać 5 zamówień, a w danych Google Analytics widać tylko 4 zamówienia."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 482.0,
+          "text": "Brakuje tutaj zamówienia o numerze 2 i to wcale nie jest to nieopłacone zamówienie."
+        },
+        {
+          "start_seconds": 482.0,
+          "end_seconds": 486.0,
+          "text": "Zastanówmy się z czego to może wynikać, dlaczego może się tak dziać."
+        },
+        {
+          "start_seconds": 486.0,
+          "end_seconds": 488.0,
+          "text": "Pamiętajmy, że Google Analytics to tylko narzędzie."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 493.0,
+          "text": "Narzędzie działające na zasadzie uruchamiania odpowiedniego kodu, skryptu na stronie."
+        },
+        {
+          "start_seconds": 493.0,
+          "end_seconds": 502.0,
+          "text": "I taki skrypt może być czasem zablokowany przez jakieś inne narzędzie, z jakiego korzystamy lub wtyczkę w przeglądarce, jak chociażby dość popularne adblocki."
+        },
+        {
+          "start_seconds": 502.0,
+          "end_seconds": 508.0,
+          "text": "Jeżeli użytkownik posiada taką wtyczkę i dokona transakcji, to ta transakcja znajdzie się oczywiście w bazie danych sklepu."
+        },
+        {
+          "start_seconds": 508.0,
+          "end_seconds": 516.0,
+          "text": "Sklep nie jest traktowany jak system analityczny czy reklamowy, ale zabraknie takiego zamówienia w Google Analytics, właśnie ze względu na blokadę jego skryptu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 516.0,
+      "end_seconds": 605.0,
+      "start_time": "00:08:36",
+      "end_time": "00:10:05",
+      "text": "Na brak danych w Google Analytics może również wpływać błąd przy implementacji narzędzia, np. brak zaimplementowanego zdarzenia transakcji przy niektórych formach dostawy czy płatności. Myśląc więc o przygotowaniu omawianego raportu, głównym źródłem danych powinny być dane z panelu sklepu, ponieważ na pewno zawierają one wszystkie informacje o transakcjach. Dopiero do nich później możemy dołączyć to, co udało nam się zmierzyć przez inne narzędzia, czyli w naszym przypadku będą to dane pobrane z panelu Google Analytics. Połączenie naszych danych przedstawionych w tej historii, można wykonać na podstawie pola Order ID, które znajduje się w obu źródłach danych i na szczęście jest spójne. Czyli do tabeli z danymi CRM możemy dołączyć atrybut informujący nas o danym kanale marketingowym. W ten o to sposób powstaje tabela bazująca na dwóch źródłach danych. Brakujące transakcje marketing manager może oznaczyć informacyjnie, np. jako kanał marketingowy typu Adblock. Będą to takie transakcje, których nie znaleźliśmy w Google Analytics i nie udało się ich połączyć z danymi z panelu sklepu. Kolejnym krokiem jest zalogowanie się do każdego systemu reklamowego i wyeksportowanie arkuszy z danymi o kosztach na dany dzień. Marketing Manager musi wejść po kolei do systemów Google Ads, Facebook Ads, Ceneo i pobrać dane z polami takimi jak data oraz wydatki marketingowe. Pobierając każdy plik, dopisuje dodatkowo informacje, z jakiego systemu reklamowego te dane zostały pobrane w taki sposób, aby te dane były spójne z nazwami kanałów Google Analytics.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 516.0,
+          "end_seconds": 526.0,
+          "text": "Na brak danych w Google Analytics może również wpływać błąd przy implementacji narzędzia, np. brak zaimplementowanego zdarzenia transakcji przy niektórych formach dostawy czy płatności."
+        },
+        {
+          "start_seconds": 526.0,
+          "end_seconds": 536.0,
+          "text": "Myśląc więc o przygotowaniu omawianego raportu, głównym źródłem danych powinny być dane z panelu sklepu, ponieważ na pewno zawierają one wszystkie informacje o transakcjach."
+        },
+        {
+          "start_seconds": 536.0,
+          "end_seconds": 545.0,
+          "text": "Dopiero do nich później możemy dołączyć to, co udało nam się zmierzyć przez inne narzędzia, czyli w naszym przypadku będą to dane pobrane z panelu Google Analytics."
+        },
+        {
+          "start_seconds": 545.0,
+          "end_seconds": 554.0,
+          "text": "Połączenie naszych danych przedstawionych w tej historii, można wykonać na podstawie pola Order ID, które znajduje się w obu źródłach danych i na szczęście jest spójne."
+        },
+        {
+          "start_seconds": 554.0,
+          "end_seconds": 561.0,
+          "text": "Czyli do tabeli z danymi CRM możemy dołączyć atrybut informujący nas o danym kanale marketingowym."
+        },
+        {
+          "start_seconds": 561.0,
+          "end_seconds": 565.0,
+          "text": "W ten o to sposób powstaje tabela bazująca na dwóch źródłach danych."
+        },
+        {
+          "start_seconds": 565.0,
+          "end_seconds": 571.0,
+          "text": "Brakujące transakcje marketing manager może oznaczyć informacyjnie, np. jako kanał marketingowy typu Adblock."
+        },
+        {
+          "start_seconds": 571.0,
+          "end_seconds": 578.0,
+          "text": "Będą to takie transakcje, których nie znaleźliśmy w Google Analytics i nie udało się ich połączyć z danymi z panelu sklepu."
+        },
+        {
+          "start_seconds": 578.0,
+          "end_seconds": 586.0,
+          "text": "Kolejnym krokiem jest zalogowanie się do każdego systemu reklamowego i wyeksportowanie arkuszy z danymi o kosztach na dany dzień."
+        },
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 595.0,
+          "text": "Marketing Manager musi wejść po kolei do systemów Google Ads, Facebook Ads, Ceneo i pobrać dane z polami takimi jak data oraz wydatki marketingowe."
+        },
+        {
+          "start_seconds": 595.0,
+          "end_seconds": 605.0,
+          "text": "Pobierając każdy plik, dopisuje dodatkowo informacje, z jakiego systemu reklamowego te dane zostały pobrane w taki sposób, aby te dane były spójne z nazwami kanałów Google Analytics."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 605.0,
+      "end_seconds": 692.0,
+      "start_time": "00:10:05",
+      "end_time": "00:11:32",
+      "text": "Ostatnim etapem będzie połączenie danych kosztowych z transakcjami. Tutaj pojawia się kolejne wyzwanie, gdyż dane na poziomie zamówień i dane na poziomie transakcji mają inny poziom agregacji. Brzmi skomplikowanie, ale już tłumaczę o co chodzi. W tabeli z zamówieniami, gdzie do zamówienia jest przypisane źródło ruchu, Google Ads występuje kilka razy, a my w tabeli z kosztami mamy jedną informację, ile na to wszystko wydaliśmy danego dnia. Dodając wartość kosztu do każdej transakcji zobaczylibyśmy, że doprowadziliśmy po prostu do multiplikacji danych. W takiej sytuacji bardzo łatwo o błąd i trzeba na to uważać. Chyba, że chcemy później poczuć zimny dreszcz, kiedy przeglądając gotowy raport zorientujemy się, że coś zrobiliśmy nie tak. Nie polecam, tak nawiasem mówiąc, nikomu tego uczucia. W związku z tym marketing manager musi najpierw pogrupować dane w tabeli z transakcjami w taki sposób, aby zsumować wartość dla danej daty i kanału marketingowego. Ze względu na różne statusy oraz identyfikatory występujące przy transakcjach, najlepszym sposobem w tym przypadku jest stworzenie nowej metryki bazującej na polach revenue oraz order status, którą możemy nazwać w tym przypadku revenue paid. W docelowej tabeli pomijamy również kolumnę order ID, gdyż wartość dla wszystkich zamówień została już wcześniej zsumowana. Wtedy te dane możemy pogrupować po dacie oraz danym kanale marketingowym. I zobacz, dopiero w tym momencie można połączyć dane o kosztach reklamowych z danymi transakcjami i uzyskać finalny wkład danych dla raportu dla jednego dnia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 605.0,
+          "end_seconds": 609.0,
+          "text": "Ostatnim etapem będzie połączenie danych kosztowych z transakcjami."
+        },
+        {
+          "start_seconds": 609.0,
+          "end_seconds": 615.0,
+          "text": "Tutaj pojawia się kolejne wyzwanie, gdyż dane na poziomie zamówień i dane na poziomie transakcji mają inny poziom agregacji."
+        },
+        {
+          "start_seconds": 615.0,
+          "end_seconds": 618.0,
+          "text": "Brzmi skomplikowanie, ale już tłumaczę o co chodzi."
+        },
+        {
+          "start_seconds": 618.0,
+          "end_seconds": 628.0,
+          "text": "W tabeli z zamówieniami, gdzie do zamówienia jest przypisane źródło ruchu, Google Ads występuje kilka razy, a my w tabeli z kosztami mamy jedną informację, ile na to wszystko wydaliśmy danego dnia."
+        },
+        {
+          "start_seconds": 628.0,
+          "end_seconds": 634.0,
+          "text": "Dodając wartość kosztu do każdej transakcji zobaczylibyśmy, że doprowadziliśmy po prostu do multiplikacji danych."
+        },
+        {
+          "start_seconds": 634.0,
+          "end_seconds": 637.0,
+          "text": "W takiej sytuacji bardzo łatwo o błąd i trzeba na to uważać."
+        },
+        {
+          "start_seconds": 637.0,
+          "end_seconds": 645.0,
+          "text": "Chyba, że chcemy później poczuć zimny dreszcz, kiedy przeglądając gotowy raport zorientujemy się, że coś zrobiliśmy nie tak."
+        },
+        {
+          "start_seconds": 645.0,
+          "end_seconds": 648.0,
+          "text": "Nie polecam, tak nawiasem mówiąc, nikomu tego uczucia."
+        },
+        {
+          "start_seconds": 648.0,
+          "end_seconds": 657.0,
+          "text": "W związku z tym marketing manager musi najpierw pogrupować dane w tabeli z transakcjami w taki sposób, aby zsumować wartość dla danej daty i kanału marketingowego."
+        },
+        {
+          "start_seconds": 657.0,
+          "end_seconds": 671.0,
+          "text": "Ze względu na różne statusy oraz identyfikatory występujące przy transakcjach, najlepszym sposobem w tym przypadku jest stworzenie nowej metryki bazującej na polach revenue oraz order status, którą możemy nazwać w tym przypadku revenue paid."
+        },
+        {
+          "start_seconds": 671.0,
+          "end_seconds": 678.0,
+          "text": "W docelowej tabeli pomijamy również kolumnę order ID, gdyż wartość dla wszystkich zamówień została już wcześniej zsumowana."
+        },
+        {
+          "start_seconds": 678.0,
+          "end_seconds": 682.0,
+          "text": "Wtedy te dane możemy pogrupować po dacie oraz danym kanale marketingowym."
+        },
+        {
+          "start_seconds": 682.0,
+          "end_seconds": 692.0,
+          "text": "I zobacz, dopiero w tym momencie można połączyć dane o kosztach reklamowych z danymi transakcjami i uzyskać finalny wkład danych dla raportu dla jednego dnia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 692.0,
+      "end_seconds": 779.0,
+      "start_time": "00:11:32",
+      "end_time": "00:12:59",
+      "text": "Ale co najważniejsze, raport jest już praktycznie gotowy. Ostatnim wymaganiem było jeszcze obliczenie wskaźnika RS, czyli znowu przypominam, z angielskiego effective revenue share. Aby to osiągnąć trzeba dodać kolejną kolumnę, taką metrykę do tabeli i obliczając ją dzieląc koszty przez przychody i przekształcić ją do procentów. Na przykładowych danych z raportu widać, że w kanale marketingowym Facebook Ads firma wydała 150 zł i wygenerowała 1000 zł, oczywiście licząc tylko zamówienia opłacone, co przełożyło się na ERS wynoszący 15%. Patrząc na cały biznes, widzimy, że nasze wydatki marketingowe wniosły 450 zł, a suma przychodu tego opłaconego wynosi 4000 zł. W związku z tym ERS wynosi trochę ponad 11% dla całego sklepu. Sklepy internetowe bardzo często posługują się tą metryką, wyznaczając sobie konkretny cel. Np. ustalają, że maksymalny ERS dla całej sprzedaży nie powinien przekroczyć 15%. Przypominam, że im niższy ERS, tym lepiej. Jeżeli marketing manager miałby taki cel, to mógłby się mocniej teraz przyjrzeć działaniom w afiliacji i wykonać jakieś kroki optymalizacyjne, która właśnie ta afiliacja ma ERS na poziomie 20%. Warto dodać, że ustalenie odpowiedniej czy maksymalnej wartości współczynnika ERS do optymalizacji, jest indywidualne dla każdego sklepu, gdyż jest to oczywiście zależne od marżowości i branży sprzedawanych produktów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 692.0,
+          "end_seconds": 697.0,
+          "text": "Ale co najważniejsze, raport jest już praktycznie gotowy."
+        },
+        {
+          "start_seconds": 697.0,
+          "end_seconds": 703.0,
+          "text": "Ostatnim wymaganiem było jeszcze obliczenie wskaźnika RS, czyli znowu przypominam, z angielskiego effective revenue share."
+        },
+        {
+          "start_seconds": 703.0,
+          "end_seconds": 713.0,
+          "text": "Aby to osiągnąć trzeba dodać kolejną kolumnę, taką metrykę do tabeli i obliczając ją dzieląc koszty przez przychody i przekształcić ją do procentów."
+        },
+        {
+          "start_seconds": 713.0,
+          "end_seconds": 727.0,
+          "text": "Na przykładowych danych z raportu widać, że w kanale marketingowym Facebook Ads firma wydała 150 zł i wygenerowała 1000 zł, oczywiście licząc tylko zamówienia opłacone, co przełożyło się na ERS wynoszący 15%."
+        },
+        {
+          "start_seconds": 727.0,
+          "end_seconds": 736.0,
+          "text": "Patrząc na cały biznes, widzimy, że nasze wydatki marketingowe wniosły 450 zł, a suma przychodu tego opłaconego wynosi 4000 zł."
+        },
+        {
+          "start_seconds": 736.0,
+          "end_seconds": 740.0,
+          "text": "W związku z tym ERS wynosi trochę ponad 11% dla całego sklepu."
+        },
+        {
+          "start_seconds": 740.0,
+          "end_seconds": 745.0,
+          "text": "Sklepy internetowe bardzo często posługują się tą metryką, wyznaczając sobie konkretny cel."
+        },
+        {
+          "start_seconds": 745.0,
+          "end_seconds": 751.0,
+          "text": "Np. ustalają, że maksymalny ERS dla całej sprzedaży nie powinien przekroczyć 15%."
+        },
+        {
+          "start_seconds": 751.0,
+          "end_seconds": 754.0,
+          "text": "Przypominam, że im niższy ERS, tym lepiej."
+        },
+        {
+          "start_seconds": 754.0,
+          "end_seconds": 765.0,
+          "text": "Jeżeli marketing manager miałby taki cel, to mógłby się mocniej teraz przyjrzeć działaniom w afiliacji i wykonać jakieś kroki optymalizacyjne, która właśnie ta afiliacja ma ERS na poziomie 20%."
+        },
+        {
+          "start_seconds": 765.0,
+          "end_seconds": 779.0,
+          "text": "Warto dodać, że ustalenie odpowiedniej czy maksymalnej wartości współczynnika ERS do optymalizacji, jest indywidualne dla każdego sklepu, gdyż jest to oczywiście zależne od marżowości i branży sprzedawanych produktów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 779.0,
+      "end_seconds": 867.0,
+      "start_time": "00:12:59",
+      "end_time": "00:14:27",
+      "text": "Podsumujmy to, co do tej pory powiedzieliśmy i spójrzmy jeszcze raz na drogę do przygotowania tego, jakby nie patrzeć, dość prostego raportu, zwłaszcza z punktu widzenia informacji, które się tam znajdują. Marketing manager musiał pobrać dane ze wszystkich systemów do osobnych plików, potem to wszystko ze sobą połączyć, mierząc się z wyzwaniami, chociażby takimi jak łączenie niepełnych danych Google Analytics z danymi CRM, czy agregacje i grupowanie danych na różnym poziomie. Na szczęście jednak mimo tych wszystkich trudności udało mu się. Raport jest gotowy i nasz marketing manager dostarczył go do swoich szefów. I na samym końcu usłyszał najgorsze. Pochwałę od szefa, który uznał, że wykonał świetną robotę i informację, że chciałby mieć taki raport codziennie na spotkaniu o godzinie 11. Marketing manager doskonale zdawał sobie sprawę, że będzie musiał teraz poświęcać nawet godzinę każdego dnia na przygotowanie raport raportów, a przecież wraz z rozwojem sklepu pojawi się w końcu więcej kanałów marketingowych i narzędzi, które będzie musiał w swoim raporcie uwzględniać. Perspektywa pracy w ten sposób wydawała mu się nie tylko monotonna, ale budziła w nim wręcz lęk przed utratą czasu na jakieś lepsze, kreatywne zadania. Marketing manager wpadł więc na pomysł, aby spotkać się z kolegą, który pracuje na podobnym stanowisku, ale w innym, trochę większym sklepie internetowym, żeby dopytać i dowiedzieć się, jak oni radzą sobie z takimi problemami dotyczącymi raportowania. Po krótkiej rozmowie dowiedział się, że firma, w której pracuje jego znajomy, rozrosła się i działa na siedmiu różnych rynkach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 779.0,
+          "end_seconds": 788.0,
+          "text": "Podsumujmy to, co do tej pory powiedzieliśmy i spójrzmy jeszcze raz na drogę do przygotowania tego, jakby nie patrzeć, dość prostego raportu, zwłaszcza z punktu widzenia informacji, które się tam znajdują."
+        },
+        {
+          "start_seconds": 788.0,
+          "end_seconds": 802.0,
+          "text": "Marketing manager musiał pobrać dane ze wszystkich systemów do osobnych plików, potem to wszystko ze sobą połączyć, mierząc się z wyzwaniami, chociażby takimi jak łączenie niepełnych danych Google Analytics z danymi CRM, czy agregacje i grupowanie danych na różnym poziomie."
+        },
+        {
+          "start_seconds": 802.0,
+          "end_seconds": 806.0,
+          "text": "Na szczęście jednak mimo tych wszystkich trudności udało mu się."
+        },
+        {
+          "start_seconds": 806.0,
+          "end_seconds": 810.0,
+          "text": "Raport jest gotowy i nasz marketing manager dostarczył go do swoich szefów."
+        },
+        {
+          "start_seconds": 810.0,
+          "end_seconds": 815.0,
+          "text": "I na samym końcu usłyszał najgorsze."
+        },
+        {
+          "start_seconds": 815.0,
+          "end_seconds": 823.0,
+          "text": "Pochwałę od szefa, który uznał, że wykonał świetną robotę i informację, że chciałby mieć taki raport codziennie na spotkaniu o godzinie 11."
+        },
+        {
+          "start_seconds": 823.0,
+          "end_seconds": 837.0,
+          "text": "Marketing manager doskonale zdawał sobie sprawę, że będzie musiał teraz poświęcać nawet godzinę każdego dnia na przygotowanie raport raportów, a przecież wraz z rozwojem sklepu pojawi się w końcu więcej kanałów marketingowych i narzędzi, które będzie musiał w swoim raporcie uwzględniać."
+        },
+        {
+          "start_seconds": 837.0,
+          "end_seconds": 846.0,
+          "text": "Perspektywa pracy w ten sposób wydawała mu się nie tylko monotonna, ale budziła w nim wręcz lęk przed utratą czasu na jakieś lepsze, kreatywne zadania."
+        },
+        {
+          "start_seconds": 846.0,
+          "end_seconds": 859.0,
+          "text": "Marketing manager wpadł więc na pomysł, aby spotkać się z kolegą, który pracuje na podobnym stanowisku, ale w innym, trochę większym sklepie internetowym, żeby dopytać i dowiedzieć się, jak oni radzą sobie z takimi problemami dotyczącymi raportowania."
+        },
+        {
+          "start_seconds": 859.0,
+          "end_seconds": 867.0,
+          "text": "Po krótkiej rozmowie dowiedział się, że firma, w której pracuje jego znajomy, rozrosła się i działa na siedmiu różnych rynkach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 867.0,
+      "end_seconds": 948.0,
+      "start_time": "00:14:27",
+      "end_time": "00:15:48",
+      "text": "Dla każdego takiego rynku mają osobne platformy sklepowe, osobne konta reklamowe i osobne usługi Google Analytics. Gdyby przyjąć model działający w firmie marketing menadżera, to w celu przygotowania takiego raportu na codzienne spotkanie musiałby on ściągać dane z co najmniej 35 różnych źródeł i na ich podstawie przygotować raport. Szybko zrozumiał, że tworzenie takich raportów zajęłoby za dużo czasu. Zapytał więc tego kolegę, czy mają oni kilka osób albo może wręcz cały dział do przygotowania samych raportów w firmie, bo on sobie na tą chwilę tego nie wyobraża. Kolega jednak go zaskoczył, ponieważ odpowiedział, że raporty u niego w firmie nie bazują na ręcznym pobieraniu danych do arkusza kalkulacyjnego, gdyż, jak słusznie zauważył, przy takiej skali musiałby zatrudniać kilka osób do przygotowania samych raportów. A dodatkowo byłyby one podatne na błędy. Przy pobieraniu tylu danych i przeklejaniu ich do Excela bardzo łatwo się pomylić. Marketing Manager spytał się więc, jak oni to wszystko robią. W odpowiedzi usłyszał coś takiego. Wszystkie niezbędne dane są co godzinę pobierane automatycznie do jednego miejsca, naszej hurtowni danych w chmurze. Następnie przetwarzamy te dane na raporty, a do wizualizacji tych danych korzystamy z narzędzia Google Looker Studio. Dzięki temu łatwo udostępniamy te raporty w chmurze i segmentujemy dane w zależności od tego, czy dany odbiorca raportu może mieć dostęp do konkretnych informacji. Poza tym nasza firma potrzebuje wielu różnych raportów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 867.0,
+          "end_seconds": 873.0,
+          "text": "Dla każdego takiego rynku mają osobne platformy sklepowe, osobne konta reklamowe i osobne usługi Google Analytics."
+        },
+        {
+          "start_seconds": 873.0,
+          "end_seconds": 885.0,
+          "text": "Gdyby przyjąć model działający w firmie marketing menadżera, to w celu przygotowania takiego raportu na codzienne spotkanie musiałby on ściągać dane z co najmniej 35 różnych źródeł i na ich podstawie przygotować raport."
+        },
+        {
+          "start_seconds": 885.0,
+          "end_seconds": 889.0,
+          "text": "Szybko zrozumiał, że tworzenie takich raportów zajęłoby za dużo czasu."
+        },
+        {
+          "start_seconds": 889.0,
+          "end_seconds": 898.0,
+          "text": "Zapytał więc tego kolegę, czy mają oni kilka osób albo może wręcz cały dział do przygotowania samych raportów w firmie, bo on sobie na tą chwilę tego nie wyobraża."
+        },
+        {
+          "start_seconds": 898.0,
+          "end_seconds": 912.0,
+          "text": "Kolega jednak go zaskoczył, ponieważ odpowiedział, że raporty u niego w firmie nie bazują na ręcznym pobieraniu danych do arkusza kalkulacyjnego, gdyż, jak słusznie zauważył, przy takiej skali musiałby zatrudniać kilka osób do przygotowania samych raportów."
+        },
+        {
+          "start_seconds": 912.0,
+          "end_seconds": 914.0,
+          "text": "A dodatkowo byłyby one podatne na błędy."
+        },
+        {
+          "start_seconds": 914.0,
+          "end_seconds": 918.0,
+          "text": "Przy pobieraniu tylu danych i przeklejaniu ich do Excela bardzo łatwo się pomylić."
+        },
+        {
+          "start_seconds": 918.0,
+          "end_seconds": 921.0,
+          "text": "Marketing Manager spytał się więc, jak oni to wszystko robią."
+        },
+        {
+          "start_seconds": 921.0,
+          "end_seconds": 924.0,
+          "text": "W odpowiedzi usłyszał coś takiego."
+        },
+        {
+          "start_seconds": 924.0,
+          "end_seconds": 930.0,
+          "text": "Wszystkie niezbędne dane są co godzinę pobierane automatycznie do jednego miejsca, naszej hurtowni danych w chmurze."
+        },
+        {
+          "start_seconds": 930.0,
+          "end_seconds": 936.0,
+          "text": "Następnie przetwarzamy te dane na raporty, a do wizualizacji tych danych korzystamy z narzędzia Google Looker Studio."
+        },
+        {
+          "start_seconds": 936.0,
+          "end_seconds": 944.0,
+          "text": "Dzięki temu łatwo udostępniamy te raporty w chmurze i segmentujemy dane w zależności od tego, czy dany odbiorca raportu może mieć dostęp do konkretnych informacji."
+        },
+        {
+          "start_seconds": 944.0,
+          "end_seconds": 948.0,
+          "text": "Poza tym nasza firma potrzebuje wielu różnych raportów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 948.0,
+      "end_seconds": 1024.0,
+      "start_time": "00:15:48",
+      "end_time": "00:17:04",
+      "text": "Mamy więc ich kilka, m.in. taki jak raport mówiący o efektywności kanałów, czyli podobnego, co Wy robicie, raport analizujący kanały przez pryzmat produktów, aby wiedzieć, gdzie powinniśmy reklamować jakie produkty, raport segmentujący klientów, ponieważ są u nas klienci, co wydali 100 zł, a są tacy, co wydali już ponad 5000, czyli czasem jeden klient jest 50 razy bardziej wartościowy od innego i to trzeba stale analizować. Poza tym bardzo ważnym raportem jest też raport realizacji budżetów i celów, który musimy na bieżąco monitorować i sprawdzać. Jeżeli wydamy za mało, nie uda nam się ściągnąć na stronę odpowiednio dużego ruchu i wygenerujemy mniejsze przychody. Z drugiej strony, jeżeli wydamy za dużo, to może to być kompletnie nieopłacalne. Takie raporty pozwalają nam to dokładnie kontrolować. Poza samymi raportami, dużo działamy z wykorzystaniem danych w akcji. Automatyzuje nam to pracę. Dzięki integracji danych z innymi platformami możemy szukać nowych klientów, którzy są podobni do tych, którzy u nas najwięcej kupują i wydają. Wykorzystujemy też sztuczną inteligencję, która pomaga nam analizować i przetwarzać nasze dane. AI pomaga nam wyciągać wnioski, ale też tworzyć predykcje na przyszłość. Jak widzisz, wykorzystujemy dane w działaniu, ale robimy to mądrze – pochwalił się na końcu kolega z tej większej firmy. Porównajmy sobie teraz te dwie przedstawione sytuacje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 948.0,
+          "end_seconds": 972.0,
+          "text": "Mamy więc ich kilka, m.in. taki jak raport mówiący o efektywności kanałów, czyli podobnego, co Wy robicie, raport analizujący kanały przez pryzmat produktów, aby wiedzieć, gdzie powinniśmy reklamować jakie produkty, raport segmentujący klientów, ponieważ są u nas klienci, co wydali 100 zł, a są tacy, co wydali już ponad 5000, czyli czasem jeden klient jest 50 razy bardziej wartościowy od innego i to trzeba stale analizować."
+        },
+        {
+          "start_seconds": 972.0,
+          "end_seconds": 978.0,
+          "text": "Poza tym bardzo ważnym raportem jest też raport realizacji budżetów i celów, który musimy na bieżąco monitorować i sprawdzać."
+        },
+        {
+          "start_seconds": 978.0,
+          "end_seconds": 984.0,
+          "text": "Jeżeli wydamy za mało, nie uda nam się ściągnąć na stronę odpowiednio dużego ruchu i wygenerujemy mniejsze przychody."
+        },
+        {
+          "start_seconds": 984.0,
+          "end_seconds": 988.0,
+          "text": "Z drugiej strony, jeżeli wydamy za dużo, to może to być kompletnie nieopłacalne."
+        },
+        {
+          "start_seconds": 988.0,
+          "end_seconds": 992.0,
+          "text": "Takie raporty pozwalają nam to dokładnie kontrolować."
+        },
+        {
+          "start_seconds": 992.0,
+          "end_seconds": 995.0,
+          "text": "Poza samymi raportami, dużo działamy z wykorzystaniem danych w akcji."
+        },
+        {
+          "start_seconds": 995.0,
+          "end_seconds": 997.0,
+          "text": "Automatyzuje nam to pracę."
+        },
+        {
+          "start_seconds": 997.0,
+          "end_seconds": 1004.0,
+          "text": "Dzięki integracji danych z innymi platformami możemy szukać nowych klientów, którzy są podobni do tych, którzy u nas najwięcej kupują i wydają."
+        },
+        {
+          "start_seconds": 1004.0,
+          "end_seconds": 1009.0,
+          "text": "Wykorzystujemy też sztuczną inteligencję, która pomaga nam analizować i przetwarzać nasze dane."
+        },
+        {
+          "start_seconds": 1009.0,
+          "end_seconds": 1013.0,
+          "text": "AI pomaga nam wyciągać wnioski, ale też tworzyć predykcje na przyszłość."
+        },
+        {
+          "start_seconds": 1013.0,
+          "end_seconds": 1021.0,
+          "text": "Jak widzisz, wykorzystujemy dane w działaniu, ale robimy to mądrze – pochwalił się na końcu kolega z tej większej firmy."
+        },
+        {
+          "start_seconds": 1021.0,
+          "end_seconds": 1024.0,
+          "text": "Porównajmy sobie teraz te dwie przedstawione sytuacje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1024.0,
+      "end_seconds": 1109.0,
+      "start_time": "00:17:04",
+      "end_time": "00:18:29",
+      "text": "Firma X, która ma duże ambicje, musi mierzyć się każdego dnia z wyzwaniami takimi jak ręczne pobieranie danych ze wszystkich źródeł, ręczne przygotowanie raportów w arkuszach kalkulacyjnych, brak stałej kontroli nad biznesem, zwłaszcza jeżeli pojawi się więcej źródeł danych lub market manager będzie po prostu na urlopie i nie będzie w stanie przygotować raportu oraz wykonywanie powtarzających się zadań bez automatyzacji. Patrząc na tą drugą przedstawioną firmę, to posiada ona procesy i technologie, które pozwalają na automatyzację większości zadań wykonywanych w firmie X. Dane z różnych systemów pobierają się automatycznie i są dostępne w jednym miejscu, dzięki czemu mogą sprawnie automatyzować raporty, przeprowadzać zaawansowane analizy i segmentować klientów. Mogą wykorzystywać możliwości AI oraz przeprowadzać zaawansowaną integrację danych z partnerami zewnętrznymi, np. systemami reklamowymi typu Google Ads, Facebook Ads, czy też jakimiś systemami marketing automation. Porównując te dwie firmy, możemy więc powiedzieć, że firma X jest jak ślimak. Nie tylko porusza się wolno, ale każdego dnia ryzykuje, że zostanie zdeptana przez pędzących konkurentów, takich jak firma Y, która niczym pędzący gepard działający na siedmiu rynkach, zostawia wszystkich daleko w tyle. Można więc śmiało powiedzieć, że firma Y jest tak zwaną firmą data driven, czyli opartą na danych. I tak doszedłem do końca historii. Miało być krótko, ale trochę się przeciągnęło. Mam jednak nadzieję, że teraz rozumiesz, jaką przewagę konkurencyjną daje dobrze zbudowana i zarządzana hurtownia danych. Ale to jeszcze nie koniec historii marketing managera.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1024.0,
+          "end_seconds": 1044.0,
+          "text": "Firma X, która ma duże ambicje, musi mierzyć się każdego dnia z wyzwaniami takimi jak ręczne pobieranie danych ze wszystkich źródeł, ręczne przygotowanie raportów w arkuszach kalkulacyjnych, brak stałej kontroli nad biznesem, zwłaszcza jeżeli pojawi się więcej źródeł danych lub market manager będzie po prostu na urlopie i nie będzie w stanie przygotować raportu oraz wykonywanie powtarzających się zadań bez automatyzacji."
+        },
+        {
+          "start_seconds": 1044.0,
+          "end_seconds": 1053.0,
+          "text": "Patrząc na tą drugą przedstawioną firmę, to posiada ona procesy i technologie, które pozwalają na automatyzację większości zadań wykonywanych w firmie X."
+        },
+        {
+          "start_seconds": 1053.0,
+          "end_seconds": 1063.0,
+          "text": "Dane z różnych systemów pobierają się automatycznie i są dostępne w jednym miejscu, dzięki czemu mogą sprawnie automatyzować raporty, przeprowadzać zaawansowane analizy i segmentować klientów."
+        },
+        {
+          "start_seconds": 1063.0,
+          "end_seconds": 1074.0,
+          "text": "Mogą wykorzystywać możliwości AI oraz przeprowadzać zaawansowaną integrację danych z partnerami zewnętrznymi, np. systemami reklamowymi typu Google Ads, Facebook Ads, czy też jakimiś systemami marketing automation."
+        },
+        {
+          "start_seconds": 1074.0,
+          "end_seconds": 1079.0,
+          "text": "Porównując te dwie firmy, możemy więc powiedzieć, że firma X jest jak ślimak."
+        },
+        {
+          "start_seconds": 1079.0,
+          "end_seconds": 1091.0,
+          "text": "Nie tylko porusza się wolno, ale każdego dnia ryzykuje, że zostanie zdeptana przez pędzących konkurentów, takich jak firma Y, która niczym pędzący gepard działający na siedmiu rynkach, zostawia wszystkich daleko w tyle."
+        },
+        {
+          "start_seconds": 1091.0,
+          "end_seconds": 1097.0,
+          "text": "Można więc śmiało powiedzieć, że firma Y jest tak zwaną firmą data driven, czyli opartą na danych."
+        },
+        {
+          "start_seconds": 1097.0,
+          "end_seconds": 1099.0,
+          "text": "I tak doszedłem do końca historii."
+        },
+        {
+          "start_seconds": 1099.0,
+          "end_seconds": 1101.0,
+          "text": "Miało być krótko, ale trochę się przeciągnęło."
+        },
+        {
+          "start_seconds": 1101.0,
+          "end_seconds": 1107.0,
+          "text": "Mam jednak nadzieję, że teraz rozumiesz, jaką przewagę konkurencyjną daje dobrze zbudowana i zarządzana hurtownia danych."
+        },
+        {
+          "start_seconds": 1107.0,
+          "end_seconds": 1109.0,
+          "text": "Ale to jeszcze nie koniec historii marketing managera."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1109.0,
+      "end_seconds": 1139.0,
+      "start_time": "00:18:29",
+      "end_time": "00:18:59",
+      "text": "Marketing manager rozmarzył się, myśląc o zautomatyzowanych raportach w Looker Studio, o braku konieczności łączenia wszystkiego ręcznie w Excelu, rozmarzył się o przechowywaniu danych w chmurze oraz osiąganiu wzrostu w sprzedaży w firmie. Jeżeli ty również rozmarzyłeś czy rozmarzyłaś się nad możliwościami takiego rozwiązania, to zapraszam do całego kursu, w którym po kolei omawiamy sobie najważniejsze kwestie związane właśnie z tworzeniem własnej hurtowni danych. Zapraszam do następnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1109.0,
+          "end_seconds": 1122.0,
+          "text": "Marketing manager rozmarzył się, myśląc o zautomatyzowanych raportach w Looker Studio, o braku konieczności łączenia wszystkiego ręcznie w Excelu, rozmarzył się o przechowywaniu danych w chmurze oraz osiąganiu wzrostu w sprzedaży w firmie."
+        },
+        {
+          "start_seconds": 1122.0,
+          "end_seconds": 1134.0,
+          "text": "Jeżeli ty również rozmarzyłeś czy rozmarzyłaś się nad możliwościami takiego rozwiązania, to zapraszam do całego kursu, w którym po kolei omawiamy sobie najważniejsze kwestie związane właśnie z tworzeniem własnej hurtowni danych."
+        },
+        {
+          "start_seconds": 1134.0,
+          "end_seconds": 1139.0,
+          "text": "Zapraszam do następnej lekcji."
+        }
+      ]
+    }
+  ]
+}

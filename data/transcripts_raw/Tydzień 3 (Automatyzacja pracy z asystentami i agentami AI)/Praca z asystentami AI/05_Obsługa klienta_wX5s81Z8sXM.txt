@@ -1,0 +1,387 @@
+00:06 Przed nami kolejna lekcja,
+a to oznacza, że zanurkujemy w CustomerOS,
+00:10 czyli przestrzeń,
+na której z kolei nasz dział obsługi klienta,
+00:14 customer success, delivery,
+różnie to się w firmach nazywa,
+00:17 ale wspomaga się w kontaktach z naszymi klientami.
+00:22 Jak być może zdajecie sobie sprawę,
+w firmach, szczególnie pracujących jako B2B,
+00:28 to jakość tych analiz,
+przewidywania kolejnych kroków,
+00:33 informowania o swojej pracy
+00:35 i w ogóle zbudowanej relacji z klientem,
+jest absolutnym kluczem do sukcesu
+00:39 i dla nas jest bardzo ważne,
+żeby uszczelniać to przy pomocy właśnie AI.
+00:45 I tutaj możecie zobaczyć
+00:48 również jeszcze taką nieuczesaną,
+że tak powiem, przestrzeń,
+00:51 w której powstało dużo różnego rodzaju Gemów,
+których wykorzystujemy po to,
+00:57 by właśnie poradzić sobie
+w różnego rodzaju sytuacjach.
+01:03 Jakie to są sytuacje?
+01:04 No to wyobraźmy sobie konkretną sytuację.
+01:06 Chciałbym jako menedżer zespołu Customer Success
+01:09 dowiedzieć się, jak przebiegały
+albo spotkania z konkretnym klientem,
+01:14 albo jak na ostatnich spotkaniach
+radziła sobie na przykład nowa osoba.
+01:19 I tutaj właśnie za zgodą jednej z tych osób,
+01:22 czyli Marty, uzyskałem zgodę na to,
+01:25 żeby przeanalizować
+jej spotkania ze stycznia 2025.
+01:29 To był bardzo intensywny, ważny czas.
+01:31 I tutaj jest pewnego rodzaju specyficzny prompt,
+który musi spełniać konkretne wytyczne.
+01:37 No bo zwróćcie uwagę,
+wybieram sobie prompt
+01:39 i żeby upewnić się,
+że on dobrze działa
+01:41 i że automatyzacja, którą zbudowaliśmy,
+żeby przeszukiwać bazę spotkań dobrze działała,
+01:47 muszę wskazać,
+której firmy w naszym holdingu to się tyczy,
+01:51 jaki to był typ spotkań,
+jaki to był zakres dat
+01:55 i jakie jest moje pytanie,
+01:57 co chcę konkretnie
+w tych notatkach przeanalizować.
+02:00 Ogólnie jest to związane z tym,
+że przeszukiwanie przez AI
+02:03 bardzo dużej bazy danych
+z ogromną ilością tekstu jest nieskuteczne
+02:06 i drogie przede wszystkim.
+02:07 Nieskuteczne dlaczego?
+02:09 Bo taki ogrom danych powoduje ryzyko halucynacji,
+02:12 a drogie dlatego, że przetwarzanie dużej ilości
+danych przy pomocy właśnie tego modelu po API,
+02:18 który wam opisywałem w pierwszej lekcji,
+jest po prostu dość kosztowne.
+02:21 No i teraz, żeby to ograniczyć,
+ja właśnie wskazuję, której firmy,
+02:26 jaki typ spotkań,
+jakiej osoby być może,
+02:28 w jakim zakresie dat
+mamy przeszukać podsumowania spotkań
+02:33 i automatyzacja jest skonstruowana tak,
+02:35 że jak znajdzie
+relewantne spotkanie na podstawie podsumowania,
+02:38 to już nie analizuje tylko podsumowania,
+tylko wchodzi do środka
+02:42 i analizuje całe spotkanie.
+02:44 Wypełniony taki prompt wygląda w taki sposób,
+02:46 czyli w takiej firmie,
+czyli mojej agencji Tigers,
+02:50 spotkania zewnętrzne w styczniu 2025,
+02:53 jak na bazie notatek ze spotkań oceniasz
+performance Marty na spotkaniach z klientami.
+03:00 I tu, żeby to zadziałało,
+ja muszę wybrać toola,
+03:03 czyli taką integrację,
+którą w Gemini po prostu wybieracie integrację.
+03:09 To jest customowa integracja,
+więc ona działa troszeczkę inaczej,
+03:12 ale mechanizm działania jest podobny.
+03:14 I wrzucę sobie to.
+03:16 W sumie nigdy nie robiłem tego z GPT-4.
+03:19 O, zobaczmy, czy sobie poradzi.
+03:21 Tutaj ten fragment
+prawdopodobnie zostanie skrócony,
+03:24 ale ogólnie wykorzystywanie
+różnego rodzaju integracji zazwyczaj trochę trwa,
+03:28 więc znowu minie jeszcze trochę czasu,
+upłynie trochę wody w Wiśle,
+03:34 zanim te rzeczy będą dostępne ot tak
+na wyciągnięcie ręki w sekundy,
+03:40 ale udało się wygenerować odpowiedzi.
+03:42 Zatem jest jasna ocena,
+03:45 jest wysoki poziom efektywności
+podczas spotkań z klientami.
+03:49 Oto kluczowe aspekty tego performance'u.
+03:51 Dobre przygotowanie organizacja,
+zaangażowanie i budowanie relacji,
+03:55 umiejętność komunikacji.
+03:56 Jest to bardzo jasno opisane,
+w jaki sposób to jest ocenione.
+03:59 I teraz, żeby wam zobrazować,
+w jaki sposób to działa,
+04:02 to wy tutaj nie widzicie ani wybranego Gema,
+04:06 ani wiedzy, jak oceniać te rozmowy.
+04:09 Bo to jest już zaszyte w promptach,
+04:13 które oceniają te rozmowy
+i tworzą ich podsumowania.
+04:15 Czyli tak naprawdę goły AI
+przeanalizował podsumowania rozmów,
+04:22 które już są według naszej metodologii,
+04:25 według czegoś, co my nazywamy Customer OS,
+czyli sposób obsługi klienta,
+04:29 co jest ważne,
+zgodne z wartościami firmowymi,
+04:31 jak to ma wyglądać,
+jakie to są postawy.
+04:33 I tutaj ta ocena jest jednoznacznie pozytywna.
+04:38 No dobrze, to teraz było bardzo pozytywnie,
+więc zmieńmy przykład na bardziej negatywny.
+04:44 Wyobraźmy sobie sytuację,
+gdzie hipotetycznie,
+04:46 co nie jest prawdą,
+naszym klientem byłby zespół Google Cloud
+04:50 i byłby, co jest praktycznie niemożliwe,
+04:53 niezadowolony ze współpracy z Automation House.
+04:57 W związku z tym wklejam tutaj
+maila od fikcyjnej dyrektorki Anny Kowalskiej,
+05:02 która pisze,
+że narastają jakieś problemy,
+05:05 że to jakość rozwiązań i integracja
+z BigQuery i Lookerem są nieakceptowalne.
+05:14 Nie dotrzymujemy terminów.
+05:16 Komunikacja w ogóle nie działa.
+05:18 Są jasne prośby.
+05:20 Proszę o dostarczenie planu naprawczego,
+wyznaczenie dedykowanego zespołu wsparcia.
+05:26 Tutaj dziękuję za pomoc.
+05:29 No i teraz,
+gdybym poprosił gołego Gemini,
+05:33 czy nie wiem,
+model z dowolnej gdzieś tam rodziny,
+05:36 to pewnie dostałbym
+jakąś w miarę niezłą odpowiedź,
+05:39 jak odpowiedzieć na tego maila.
+05:41 I to by było całkiem okej
+i korzystajcie tak z tego.
+05:43  Ale z racji tego, że staramy się,
+by nasze rozwiązania odnosiły się do tego,
+05:49 jak działają procesy w naszej firmie,
+05:52 jak chcemy, żeby adresować takie tematy
+i mamy opisane te standardy,
+05:56 to wykorzystam tutaj tak zwanego CX Asystenta.
+06:01 Tu widzę, że są dwa rozwiązania w ogóle,
+odkąd ostatni raz tutaj patrzyłem,
+06:05 to widzę,
+że Martyna stworzyła z jednej strony asystenta,
+06:08 który skupia się na odpowiedzi klientom,
+06:11 a drugi z tego, co widzę,
+odnosi się do identyfikacji
+06:14 ich profilu psychologicznego
+na podstawie odpowiedzi w metodologii DISC,
+06:19 czyli znowu wracamy do tego,
+jak ważne są metodologie.
+06:21 No i wtedy może przeanalizować ten styl odpowiedzi
+06:25 i dostosować go do klienta.
+06:27 Szczerze?
+06:28 Pozwólmy sobie na eksperyment
+i skorzystajmy z obydwu.
+06:31 No właśnie, i teraz porównajmy sobie
+jakość tych dwóch odpowiedzi,
+06:35 no bo tutaj mam odpowiedź,
+która zaraz ją zreferuję,
+06:40 ale jest dużo wyższej jakości.
+06:42 A tutaj mamy odpowiedź,
+ta z analizą stylu psychologicznego,
+06:47 gdzie, no umówmy się,
+jeśli ktoś pisze tak formalnym tonem
+06:52 i używa list punktowych
+i samego ostrego, wojowniczego języka,
+06:57 no okej, można uznać,
+że jest bardzo wściekły,
+07:01 ale jednak mocno to świadczy o tym stylu,
+07:03 który jest takim typowym,
+dominująco-analitycznym stylem myślenia po prostu.
+07:10 Ale jednak zaadaptowanie się tutaj
+bezmyślnie do tego stylu,
+07:14 czyli po prostu
+rozumiem plan naprawczy, krótkie informacje.
+07:20 Intencja jest dobra, ale AI tutaj
+zbyt precyzyjnie trzyma się instrukcji.
+07:25 No ja bym nie wysłał czegoś takiego do klienta.
+07:29 I teraz płyną z tego dwie lekcje.
+07:31 Pierwsza jest taka,
+że AI nie ma inteligencji.
+07:36 To jest tylko mechaniczne ramię.
+07:39 I jeśli wy poinstruujecie, że ma
+np. znaleźć słabe strony w waszym planie,
+07:45 to może to być najlepszy plan na świecie
+i tak znajdzie w nim luki.
+07:51 I w naukach humanistycznych
+jest to ciężko zidentyfikować,
+07:55 czy w jakichś relacjach, tego typu rzeczach.
+07:57 Ale wyobraźcie sobie to może
+na wysyłaniu rakiety w kosmos.
+08:00 No jest to rakieta,
+która poleci w kosmos.
+08:02 Ale jak zapytacie AI,
+dlaczego ten silnik nie poleci w kosmos,
+08:07 no to on wam odpowie,
+no dlatego, że coś tam, coś tam.
+08:12 Nawet jeżeli by poleciał.
+08:14 I musicie mieć to na uwadze,
+że za każdym razem, kiedy prosicie o krytykę,
+08:17 dostaniecie krytykę.
+08:19 Jak prosicie o pochwałę,
+dostaniecie pochwałę.
+08:22 Dlatego ważne jest, żeby zadawać pytania
+z otwartym takim zakończeniem,
+08:27 w którym zostawiamy AI przestrzeń
+08:30 na odpowiedź pozytywną lub negatywną.
+08:35 Jeśli zależy nam na tym,
+żeby nas nie tutaj cukierkował, nie przygładzał,
+08:39 to również musimy to bardzo jasno powiedzieć
+i tego się nauczycie tylko przez głęboką praktykę,
+08:45 dzień po dniu, dzień po dniu,
+cierpliwie, konsekwentnie, skutecznie.
+08:50 I zobaczcie,
+porównajcie sobie tę jakość odpowiedzi.
+08:53 Z czego ona w ogóle wynika?
+08:55 Bo drugim wnioskiem z tej sytuacji jest to,
+że opisany tutaj proces,
+08:59 czyli jakieś
+standardy customer success, które są wgrane,
+09:03 prezentacja z pierwszymi 100 dniami klienta,
+czyli naszym takim procesem obsługi klienta.
+09:08 Jakimś poradnikiem budowania relacji,
+09:10 pewnie po jednym z naszych szkoleń wewnętrznych
+czy onboardingów do firmy.
+09:14 No tu już mamy przygotowaną odpowiedź.
+09:17 Strategia opiera się na dwóch krokach.
+09:19 Natychmiastowa odpowiedź pokazująca,
+że traktujemy sprawę z najwyższym priorytetem
+09:24 i wewnętrzny plan działania,
+09:26 kiedy już klient wie,
+że zabraliśmy się do tej pracy.
+09:29 To są w ogóle niby podstawy obsługi klienta,
+09:32 ale powiem wam szczerze, że nie zliczę,
+09:34 ile razy czekałem wkurzony
+na odpowiedź od podwykonawcy
+09:38 i on tam może nawet coś robił,
+ale ja tego nie wiedziałem.
+09:41 I z każdą sekundą
+zwiększały się kary umowne w mojej głowie,
+09:45 które im po prostu wlepię i moja złość.
+09:47 Szczególnie, że ja również mam
+ten charakter dominująco-analityczny
+09:51 i po prostu bardzo mnie interesuje
+taki język faktów.
+09:56 Więc jaka jest proponowana odpowiedź
+do pani Anny Kowalskiej?
+10:00 Odpowiadamy – dziękujemy, przepraszamy.
+10:05 To jest poniżej standardów,
+zakładając oczywiście, że klient ma rację,
+10:09 co tutaj jest założone.
+10:11 Traktujemy to z najwyższym priorytetem.
+10:14 Podjęliśmy już następujące kroki.
+10:17 Jest plan naprawczy,
+10:19 ja osobiście zobowiązuję się bez rozmycia
+10:22 do dostarczenia tego planu w ciągu 48 godzin.
+10:27 Dedykowany zespół działań –
+10:31 wpisujemy konkretne osoby.
+10:33 Jak najbardziej zgadzamy się
+na codzienne stand-upy o określonej porze,
+10:38 by była pełna transparentność.
+10:40 Rozumiem, że słowa to za mało.
+10:42 Chcemy pokazać
+nasze zaangażowanie przez działania.
+10:44 Czy byłaby pani dostępna na krótką rozmowę?
+10:47 Chciałbym osobiście tam przedstawić… itd.
+10:50 Jeszcze raz przepraszam,
+zapewniam, że zrobimy wszystko.
+10:54 Krok drugi –
+wewnętrzny plan działania.
+10:59 No i tu jest jasno powiedziane,
+11:00 kto ma tam być,
+jaki jest cel spotkania,
+11:05 kto musi zidentyfikować,
+jakie problemy techniczne.
+11:09 Agresywny, ale realistyczny harmonogram.
+11:16 Na rozmowy musicie iść z konkretami.
+11:19 Musimy już wiedzieć,
+co zidentyfikowaliśmy
+11:21 i że pokażcie, że instalujecie też
+system przeciwpożarowy na przyszłość.
+11:27 Podsumowując, działamy dwutorowo.
+11:29 Na zewnątrz pełna odpowiedzialność,
+empatia i proaktywna komunikacja.
+11:32 Wewnątrz bezwzględna mobilizacja,
+analiza przyczyn i egzekucja planu naprawczego.
+11:36 Pamiętajcie, że firmy usługowe służą po to,
+11:39 żeby realizować cele klientów
+i to jest bardzo ważna prokliencka postawa,
+11:44 która staramy się
+tutaj ją w ten sposób egzekwować.
+11:48 To jest jakaś wyjątkowo kryzysowa sytuacja,
+11:50 są wyjątkowo
+takie dynamiczne, zdecydowane działania
+11:55 i to wszystko
+jest zabezpieczone przez asystentów AI.
+11:58 Pamiętajcie,
+że być może ten kontekst jest niewystarczający.
+12:01 Przecież tu również mógłbym wgrać,
+nie wiem, scope projektu.
+12:06 Jeśli go tylko gdzieś mam.
+12:09 Tu mógłbym wgrać
+notatki z ostatnich trzech spotkań.
+12:14 Tu mógłbym wgrać postępy prac.
+12:17 Tu mógłbym skomentować na wstępie,
+że klientka na przykład nie mówi prawdy,
+12:22 bo coś tam dostała.
+12:23 I teraz ten asystent pomógłby mi się zastanowić,
+czemu w sumie nie zdaje sobie z tego sprawy,
+12:29 że mówi nieprawdę.
+12:30 To znaczy,
+że nie ma jakiejś informacji i tego typu rzeczy.
+12:33 Czyli znowu AI nie zastąpi naszej inteligencji.
+12:36 Jak widać, może przyspieszać, może doradzać,
+12:38 ale w ramach tego, że ktoś z odpowiednim poziomem
+doświadczenia, inteligencji, czutki,
+12:43 przygotował ku temu odpowiednie rozwiązania.
+12:46 I teraz zobaczcie,
+jak powoli łączą nam się kropki.
+12:49 Mówiliśmy o inżynierii kontekstu,
+w kolejnych lekcjach o pierwszych integracjach.
+12:53 Tu widzieliśmy kolejne integracje w akcji,
+coraz bardziej zaawansowane automatyzacje.
+12:58 Ponownie w kolejnych sytuacjach
+wychodzi nam sytuacja,
+13:01 w której zasilenie AI odpowiednimi danymi,
+daje nam dużo wyższej jakości odpowiedź.
+13:06 Czyli opisanie tego, jak działacie,
+świadomość tego, jak działacie,
+13:10 sprawia, że firmy
+działają coraz bardziej jak fabryki,
+13:14 które muszą znać swój proces,
+udoskonalać go, uszczelniać, opisywać,
+13:19 opomiarowywać i moim zdaniem
+w tę stronę zmierza tak zwany knowledge work,
+13:24 czyli praca intelektualna.
+13:26 Jako małe przedsiębiorstwa, jako freelancerzy,
+również możecie wykorzystać tę wiedzę,
+13:32 jeśli powtarzalnie robicie dowolny proces,
+czy to strategie marketingowe,
+13:37 czy to cokolwiek, wyceny dla klientów,
+13:41 to wszystko aż się prosi o to,
+żeby utrwalić te kryteria,
+13:45 budować swoje AI workflows krok po kroku,
+co trzeba zrobić, żeby zrobić dobrą wycenę.
+13:50 Zastępujcie siebie w tej pracy
+takim mechanicznym ramieniem
+13:54 i uwolnijcie czas na to, by mieć
+więcej bezpośredniego kontaktu z klientami,
+13:58 którzy w dobie tych czasów
+będą oczekiwać większej szybkości,
+14:02 a jeśli jej nie dostarczycie,
+to prędzej czy później oni zobaczą,
+14:07 że jak to jest,
+że w firmie Grzesia to ja czekam 5 dni na wycenę,
+14:12 a w firmie Ani dostaję wycenę 30 minut po rozmowie
+i ona jest jeszcze wyższej jakości
+14:17 i mamy czas,
+żeby sobie porozmawiać, co tam u naszych dzieci,
+14:22 czy gdzie planujemy pojechać na wakacje.
+14:25 Ja już obserwuję pierwsze takie ślady,
+14:28 a teraz wyobraźcie sobie,
+jaką przewagę możecie uzyskać,
+14:31 jak zaczniecie wdrażać te wszystkie rozwiązania,
+nawet punktowo w jednym wybranym miejscu.
+14:36 Tyle na teraz,
+przechodzimy do kolejnej lekcji.

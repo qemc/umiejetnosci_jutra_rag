@@ -1,0 +1,823 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Strategia AI w firmach",
+    "video_name": "Kiedy AI się opłaca - mierzenie sukcesu.txt",
+    "chunks_number": 8,
+    "segments_source_count": 143
+  },
+  "chunking_config": {
+    "initial_segments": 143,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:32",
+      "text": "Zacznijmy od najważniejszego pytania. Kiedy wdrożenie sztucznej inteligencji rzeczywiście się opłaca? AI to potężne narzędzie, ale nie każdy projekt jest wart realizacji. Decydując się na wdrożenie musimy odpowiedzieć sobie na kilka pluszowych pytań. Odpowiedzi na nie nie tylko ułatwią podjęcie decyzji, ale także pozwolą na lepsze zaplanowanie projektu. Wyobraźmy to sobie jako trzy etapy. Rozpoznanie problemu, identyfikacja celu oraz mierzenie efektów. Zanim przejdziemy do konkretnych przypadków, zadajmy sobie właśnie te pytania. Ile czasu lub pieniędzy tracimy obecnie? Bez określenia jakie mamy obecnie straty, trudno będzie ocenić czy wdrożenie się opłaci. Możemy na przykład zadać sobie pytania. Jak dużo czasu zajmują powtarzalne zadania? Jakie są koszty błędów w naszych procesach? A może, ile tracimy na niezadowolonych klientach, którzy rezygnują z naszych usług, bo obsługa nie działa wystarczająco szybko? Drugie pytanie to, co dokładnie chcemy poprawić? AI nie rozwiązuje wszystkiego naraz. Dobrze zaplanowane wdrożenie koncentruje się na jednym lub kilku precyzyjnie określonych celach. Na przykład, czy chcemy skrócić czas odpowiedzi klientom, czy może zależy nam na poprawie jakości obsługi. A może celem jest zwiększenie konwersji w kampaniach marketingowych? I wreszcie pytanie trzecie – po czym poznamy, że się udało?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 6.0,
+          "text": "Zacznijmy od najważniejszego pytania."
+        },
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Kiedy wdrożenie sztucznej inteligencji rzeczywiście się opłaca?"
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 15.0,
+          "text": "AI to potężne narzędzie, ale nie każdy projekt jest wart realizacji."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 20.0,
+          "text": "Decydując się na wdrożenie musimy odpowiedzieć sobie na kilka pluszowych pytań."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 26.0,
+          "text": "Odpowiedzi na nie nie tylko ułatwią podjęcie decyzji, ale także pozwolą na lepsze zaplanowanie projektu."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 28.0,
+          "text": "Wyobraźmy to sobie jako trzy etapy."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 33.0,
+          "text": "Rozpoznanie problemu, identyfikacja celu oraz mierzenie efektów."
+        },
+        {
+          "start_seconds": 33.0,
+          "end_seconds": 40.0,
+          "text": "Zanim przejdziemy do konkretnych przypadków, zadajmy sobie właśnie te pytania."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 42.0,
+          "text": "Ile czasu lub pieniędzy tracimy obecnie?"
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 48.0,
+          "text": "Bez określenia jakie mamy obecnie straty, trudno będzie ocenić czy wdrożenie się opłaci."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 50.0,
+          "text": "Możemy na przykład zadać sobie pytania."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 52.0,
+          "text": "Jak dużo czasu zajmują powtarzalne zadania?"
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 55.0,
+          "text": "Jakie są koszty błędów w naszych procesach?"
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 64.0,
+          "text": "A może, ile tracimy na niezadowolonych klientach, którzy rezygnują z naszych usług, bo obsługa nie działa wystarczająco szybko?"
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 68.0,
+          "text": "Drugie pytanie to, co dokładnie chcemy poprawić?"
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 71.0,
+          "text": "AI nie rozwiązuje wszystkiego naraz."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 76.0,
+          "text": "Dobrze zaplanowane wdrożenie koncentruje się na jednym lub kilku precyzyjnie określonych celach."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 83.0,
+          "text": "Na przykład, czy chcemy skrócić czas odpowiedzi klientom, czy może zależy nam na poprawie jakości obsługi."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 88.0,
+          "text": "A może celem jest zwiększenie konwersji w kampaniach marketingowych?"
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 92.0,
+          "text": "I wreszcie pytanie trzecie – po czym poznamy, że się udało?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 176.0,
+      "start_time": "00:01:32",
+      "end_time": "00:02:56",
+      "text": "To niezwykle ważne, bo bez wskaźników sukcesu nie będziemy wiedzieć, czy nasze wdrożenie przyniosło oczekiwane rezultaty. Mogą to być wskaźniki finansowe, takie jak ROI, oszczędność czasu pracy w godzinach tygodniowo, wzrost konwersji czy poprawa satysfakcji klientów. Ważne jest, by były one mierzalne. Wyobraźmy sobie sklep internetowy, który oferuje szeroki asortyment. Od ubrań, przez akcesoria, aż po dodatki do domu. Na pierwszy rzut oka wszystko działa świetnie. Duża liczba produktów, stały ruch na stronie, zamówienia płyną. Ale w rzeczywistości zespół operacyjny zmaga się z problemem, który wymaga nie tylko czasu, ale też powoduje błędy wpływające na doświadczenia klientów. Mówię o procesie przypisywania tagów do produktów, który ma kluczowe znaczenie w każdym e-commerce. Każdy produkt w sklepie musi być dokładnie opisany. Kategorie, kolory, materiały, style, aby klienci mogli łatwo je znaleźć w wyszukiwarce. Wydaje się to proste. W praktyce jednak przy setkach nowych produktów każdego tygodnia, ręczne przypisywanie tagów staje się koszmarem. Zespoły muszą poświęcać godziny na analizowanie każdego produktu, jego zdjęć i specyfikacji, aby przypisać odpowiednie tagi. W rezultacie średnio 20 minut zajmuje oznaczenie jednego produktu. Przy dużej liczbie produktów to tygodnie pracy. Co więcej, dochodzi do błędów. W natłoku zadań tagi często są przypisywane nieprawidłowo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 98.0,
+          "text": "To niezwykle ważne, bo bez wskaźników sukcesu nie będziemy wiedzieć, czy nasze wdrożenie przyniosło oczekiwane rezultaty."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 107.0,
+          "text": "Mogą to być wskaźniki finansowe, takie jak ROI, oszczędność czasu pracy w godzinach tygodniowo, wzrost konwersji czy poprawa satysfakcji klientów."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 110.0,
+          "text": "Ważne jest, by były one mierzalne."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 114.0,
+          "text": "Wyobraźmy sobie sklep internetowy, który oferuje szeroki asortyment."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 117.0,
+          "text": "Od ubrań, przez akcesoria, aż po dodatki do domu."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 120.0,
+          "text": "Na pierwszy rzut oka wszystko działa świetnie."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 123.0,
+          "text": "Duża liczba produktów, stały ruch na stronie, zamówienia płyną."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 132.0,
+          "text": "Ale w rzeczywistości zespół operacyjny zmaga się z problemem, który wymaga nie tylko czasu, ale też powoduje błędy wpływające na doświadczenia klientów."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 138.0,
+          "text": "Mówię o procesie przypisywania tagów do produktów, który ma kluczowe znaczenie w każdym e-commerce."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 141.0,
+          "text": "Każdy produkt w sklepie musi być dokładnie opisany."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 147.0,
+          "text": "Kategorie, kolory, materiały, style, aby klienci mogli łatwo je znaleźć w wyszukiwarce."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 149.0,
+          "text": "Wydaje się to proste."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 156.0,
+          "text": "W praktyce jednak przy setkach nowych produktów każdego tygodnia, ręczne przypisywanie tagów staje się koszmarem."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 162.0,
+          "text": "Zespoły muszą poświęcać godziny na analizowanie każdego produktu, jego zdjęć i specyfikacji, aby przypisać odpowiednie tagi."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 167.0,
+          "text": "W rezultacie średnio 20 minut zajmuje oznaczenie jednego produktu."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 170.0,
+          "text": "Przy dużej liczbie produktów to tygodnie pracy."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 172.0,
+          "text": "Co więcej, dochodzi do błędów."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 176.0,
+          "text": "W natłoku zadań tagi często są przypisywane nieprawidłowo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 176.0,
+      "end_seconds": 257.0,
+      "start_time": "00:02:56",
+      "end_time": "00:04:17",
+      "text": "Na przykład produkt, o kroju oversize trafia do kategorii slim fit albo czerwony sweter zostaje oznaczony jako bordowy. Klienci nie znajdują produktów, których szukają, co prowadzi do frustracji i opuszczenia sklepu bez zakupu. Z danych firmy wynika, że aż 40% produktów było niepoprawnie oznaczonych. Jakby tego było mało, dwie osoby w pełnym wymiarze czasu pracy były odpowiedzialne wyłącznie za tagowanie produktów. To ogromny koszt dla firmy, zarówno w postaci czasu, jak i wynagrodzeń. I wtedy firma postanowiła wprowadzić AI. Co się zmieniło? Zamiast ręcznego przypisywania tagów, wdrożono system oparty na sztucznej inteligencji, który analizuje zdjęcia, opisy i specyfikacje produktów, a następnie automatycznie przypisuje odpowiednie tagi. W praktyce wygląda to tak. AI przetwarza zdjęcie produktu i rozpoznaje kluczowe cechy takie jak kolor, materiał, długość rękawa czy krój. Na przykład w przypadku sukienki AI potrafi zidentyfikować, że jest to sukienka wieczorowa w kolorze czarnym z dekoltem V i długością midi. Następnie system automatycznie przypisuje odpowiednie tagi. Co najważniejsze, cały proces trwa zaledwie 30 sekund na produkt, w porównaniu do 20 minut wcześniej. Dokładność tagu wzrosła z 60 do 90%. Dzięki temu klienci łatwiej znajdują to, czego szukają, co bezpośrednio przekłada się na wyższą konwersję w sklepie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 183.0,
+          "text": "Na przykład produkt, o kroju oversize trafia do kategorii slim fit albo czerwony sweter zostaje oznaczony jako bordowy."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 189.0,
+          "text": "Klienci nie znajdują produktów, których szukają, co prowadzi do frustracji i opuszczenia sklepu bez zakupu."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 193.0,
+          "text": "Z danych firmy wynika, że aż 40% produktów było niepoprawnie oznaczonych."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 199.0,
+          "text": "Jakby tego było mało, dwie osoby w pełnym wymiarze czasu pracy były odpowiedzialne wyłącznie za tagowanie produktów."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 203.0,
+          "text": "To ogromny koszt dla firmy, zarówno w postaci czasu, jak i wynagrodzeń."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 206.0,
+          "text": "I wtedy firma postanowiła wprowadzić AI."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 207.0,
+          "text": "Co się zmieniło?"
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 219.0,
+          "text": "Zamiast ręcznego przypisywania tagów, wdrożono system oparty na sztucznej inteligencji, który analizuje zdjęcia, opisy i specyfikacje produktów, a następnie automatycznie przypisuje odpowiednie tagi."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 221.0,
+          "text": "W praktyce wygląda to tak."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 227.0,
+          "text": "AI przetwarza zdjęcie produktu i rozpoznaje kluczowe cechy takie jak kolor, materiał, długość rękawa czy krój."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 236.0,
+          "text": "Na przykład w przypadku sukienki AI potrafi zidentyfikować, że jest to sukienka wieczorowa w kolorze czarnym z dekoltem V i długością midi."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 240.0,
+          "text": "Następnie system automatycznie przypisuje odpowiednie tagi."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 247.0,
+          "text": "Co najważniejsze, cały proces trwa zaledwie 30 sekund na produkt, w porównaniu do 20 minut wcześniej."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 250.0,
+          "text": "Dokładność tagu wzrosła z 60 do 90%."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 257.0,
+          "text": "Dzięki temu klienci łatwiej znajdują to, czego szukają, co bezpośrednio przekłada się na wyższą konwersję w sklepie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 257.0,
+      "end_seconds": 345.0,
+      "start_time": "00:04:17",
+      "end_time": "00:05:45",
+      "text": "Zespół, który wcześniej pracował nad tagowaniem, teraz może skupić się na innych zadaniach, a całość pracy nad tagowaniem produktów ogranicza się do jednej osoby, która weryfikuje wyniki generowane przez AI. Warto wspomnieć o kosztach. Subskrypcja narzędzia AI, które umożliwia takie automatyczne tagowanie wynosi 200 dolarów miesięcznie. W zamian firma oszczędza czas dwóch etatów, co przynosi natychmiastowy zwrot z inwestycji. Ale nie chodzi tylko o koszty. Dzięki poprawie jakości tagów klienci są bardziej zadowoleni, a sprzedaż rośnie. To pokazuje, jak zastosowanie AI może rozwiązać realne, biznesowe problemy w sposób szybki i efektywny. Ten przykład doskonale ilustruje, że AI nie musi być skomplikowane, aby przyniosło wymierne korzyści. Wdrożenie nie wymagało wielomiesięcznych przygotowań czy skomplikowanego kodowania. Wystarczyły odpowiednie dane, zrozumienie problemu i prosty system AI, który przejął powtarzalne zadania. Firma zyskała czas, poprawiła jakość swojej obsługi i zrobiła krok w stronę nowoczesności. Wszystko to za koszt niższy niż pensja jednego pracownika. To jest właśnie siła automatyzacji z wykorzystaniem sztucznej inteligencji. Zamiana żmudnej pracy na szybkie, precyzyjne i skalowalne rozwiązania, które pozwalają firmom skupić się na tym, co naprawdę ważne – obsłudze klientów i rozwoju biznesu. Kolejny przykład. Sklep meblowy, który działa głównie online. Codziennie mierzy się z klasycznym problemem w marketingu – jak przyciągnąć klientów do powrotu i zakupu kolejnych produktów? Ich głównym narzędziem komunikacji z klientami jest newsletter.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 270.0,
+          "text": "Zespół, który wcześniej pracował nad tagowaniem, teraz może skupić się na innych zadaniach, a całość pracy nad tagowaniem produktów ogranicza się do jednej osoby, która weryfikuje wyniki generowane przez AI."
+        },
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 272.0,
+          "text": "Warto wspomnieć o kosztach."
+        },
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 277.0,
+          "text": "Subskrypcja narzędzia AI, które umożliwia takie automatyczne tagowanie wynosi 200 dolarów miesięcznie."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 282.0,
+          "text": "W zamian firma oszczędza czas dwóch etatów, co przynosi natychmiastowy zwrot z inwestycji."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 284.0,
+          "text": "Ale nie chodzi tylko o koszty."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 288.0,
+          "text": "Dzięki poprawie jakości tagów klienci są bardziej zadowoleni, a sprzedaż rośnie."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 295.0,
+          "text": "To pokazuje, jak zastosowanie AI może rozwiązać realne, biznesowe problemy w sposób szybki i efektywny."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 300.0,
+          "text": "Ten przykład doskonale ilustruje, że AI nie musi być skomplikowane, aby przyniosło wymierne korzyści."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 304.0,
+          "text": "Wdrożenie nie wymagało wielomiesięcznych przygotowań czy skomplikowanego kodowania."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 309.0,
+          "text": "Wystarczyły odpowiednie dane, zrozumienie problemu i prosty system AI, który przejął powtarzalne zadania."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 315.0,
+          "text": "Firma zyskała czas, poprawiła jakość swojej obsługi i zrobiła krok w stronę nowoczesności."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 318.0,
+          "text": "Wszystko to za koszt niższy niż pensja jednego pracownika."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 322.0,
+          "text": "To jest właśnie siła automatyzacji z wykorzystaniem sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 331.0,
+          "text": "Zamiana żmudnej pracy na szybkie, precyzyjne i skalowalne rozwiązania, które pozwalają firmom skupić się na tym, co naprawdę ważne – obsłudze klientów i rozwoju biznesu."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 334.0,
+          "text": "Kolejny przykład. Sklep meblowy, który działa głównie online."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 341.0,
+          "text": "Codziennie mierzy się z klasycznym problemem w marketingu – jak przyciągnąć klientów do powrotu i zakupu kolejnych produktów?"
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 345.0,
+          "text": "Ich głównym narzędziem komunikacji z klientami jest newsletter."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 345.0,
+      "end_seconds": 430.0,
+      "start_time": "00:05:45",
+      "end_time": "00:07:10",
+      "text": "I choć regularnie go wysyłają, efekty są mizerne. Dlaczego? Każdy klient dostaje tę samą wiadomość. Bez względu na to, czy ostatnio kupił stół jadalniany, sofę czy dekorację do salonu, wszyscy otrzymują tę samą ofertę. Właściciele sklepu spędzają godzinę tygodniowo na przygotowywaniu treści, które nikogo szczególnie nie interesują. Konwersja na zakup wynosi 1%. Innymi słowy, jeden na stu odbiorców otwiera newsletter i faktycznie coś kupuje. Frustracja jest ogromna, bo przecież wysyłają te maile, ale nic się nie dzieje. I wtedy postanawiają wypróbować AI. Zamiast jednego uniwersalnego maila, AI generuje trzy różne wersje newslettera. Jak to działa? Sklep wykorzystuje dane o historii zakupów swoich klientów. Wiemy na przykład, że Ania kupiła sofę, Michał zestaw ogrodowy, a Kasia interesuje się dodatkami do kuchni. AI analizuje te dane i przygotowuje wiadomości dopasowane do ich preferencji. Ania otrzymuje propozycje poduszek i koców pasujących do nowej sofy. Michał widzi promocję na parasole ogrodowe, a Kasia dostaje ofertę eleganckich kubków i akcesoriów do gotowania. I co się dzieje? Przygotowanie tych wiadomości zajmuje teraz 15 minut, znacznie mniej niż wcześniej. Ale co najważniejsze, konwersja rośnie do 4%. To czterokrotny wzrost sprzedaży przy tej samej liczbie wysłanych maili. Efekt jest oszałamiający. Sklep nie tylko oszczędza czas, ale także zauważa znaczący wzrost przychodów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 348.0,
+          "text": "I choć regularnie go wysyłają, efekty są mizerne."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 352.0,
+          "text": "Dlaczego? Każdy klient dostaje tę samą wiadomość."
+        },
+        {
+          "start_seconds": 352.0,
+          "end_seconds": 360.0,
+          "text": "Bez względu na to, czy ostatnio kupił stół jadalniany, sofę czy dekorację do salonu, wszyscy otrzymują tę samą ofertę."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 367.0,
+          "text": "Właściciele sklepu spędzają godzinę tygodniowo na przygotowywaniu treści, które nikogo szczególnie nie interesują."
+        },
+        {
+          "start_seconds": 367.0,
+          "end_seconds": 369.0,
+          "text": "Konwersja na zakup wynosi 1%."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 375.0,
+          "text": "Innymi słowy, jeden na stu odbiorców otwiera newsletter i faktycznie coś kupuje."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 380.0,
+          "text": "Frustracja jest ogromna, bo przecież wysyłają te maile, ale nic się nie dzieje."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 382.0,
+          "text": "I wtedy postanawiają wypróbować AI."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 388.0,
+          "text": "Zamiast jednego uniwersalnego maila, AI generuje trzy różne wersje newslettera."
+        },
+        {
+          "start_seconds": 388.0,
+          "end_seconds": 389.0,
+          "text": "Jak to działa?"
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 392.0,
+          "text": "Sklep wykorzystuje dane o historii zakupów swoich klientów."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 399.0,
+          "text": "Wiemy na przykład, że Ania kupiła sofę, Michał zestaw ogrodowy, a Kasia interesuje się dodatkami do kuchni."
+        },
+        {
+          "start_seconds": 399.0,
+          "end_seconds": 403.0,
+          "text": "AI analizuje te dane i przygotowuje wiadomości dopasowane do ich preferencji."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 407.0,
+          "text": "Ania otrzymuje propozycje poduszek i koców pasujących do nowej sofy."
+        },
+        {
+          "start_seconds": 407.0,
+          "end_seconds": 413.0,
+          "text": "Michał widzi promocję na parasole ogrodowe, a Kasia dostaje ofertę eleganckich kubków i akcesoriów do gotowania."
+        },
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 415.0,
+          "text": "I co się dzieje?"
+        },
+        {
+          "start_seconds": 415.0,
+          "end_seconds": 419.0,
+          "text": "Przygotowanie tych wiadomości zajmuje teraz 15 minut, znacznie mniej niż wcześniej."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 422.0,
+          "text": "Ale co najważniejsze, konwersja rośnie do 4%."
+        },
+        {
+          "start_seconds": 422.0,
+          "end_seconds": 425.0,
+          "text": "To czterokrotny wzrost sprzedaży przy tej samej liczbie wysłanych maili."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 427.0,
+          "text": "Efekt jest oszałamiający."
+        },
+        {
+          "start_seconds": 427.0,
+          "end_seconds": 430.0,
+          "text": "Sklep nie tylko oszczędza czas, ale także zauważa znaczący wzrost przychodów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 430.0,
+      "end_seconds": 519.0,
+      "start_time": "00:07:10",
+      "end_time": "00:08:39",
+      "text": "Klienci są zadowoleni, bo otrzymują oferty, które naprawdę ich interesują, a sklep widzi, że personalizacja opłaca się nie tylko w teorii. Brzmi świetnie, ale jak to działa? Jak takie wdrożenie mogłoby wyglądać w mojej firmie? Pozwólcie, że wyjaśnię krok po kroku. Pierwszym krokiem jest przygotowanie bazy danych klientów. To oznacza analizę ich historii zakupów. Na przykład, które produkty kupowali, jakie kategorie ich interesują, kiedy dokonali ostatniego zakupu. Na tej podstawie możemy podzielić klientów na grupy o podobnych zainteresowaniach. To trochę jak organizowanie imprezy. Najpierw musimy zrozumieć, kto lubi jazz, a kto techno, żeby każdy dobrze się bawił. Następnie tworzymy prosty szablon newslettera. To szablon, który AI będzie modyfikować w zależności od grupy odbiorców. Powinien on zawierać powitanie, nawiązanie do poprzednich zakupów, rekomendacje kilku produktów oraz jasne wezwanie do działania, na przykład sprawdź naszą ofertę. Ale kluczem jest tu personalizacja. Klient musi poczuć, że ten mail został napisany właśnie dla niego. Kiedy mamy już dane i szablon, prosimy AI o wygenerowanie różnych wersji newslettera. Możemy na przykład powiedzieć – stwórz trzy warianty dla klientów zainteresowanych salonem, ogrodem i kuchnią. AI szybko wygeneruje te wersje bazując na dostarczonych danych. Naszym zadaniem jest jedynie sprawdzenie, czy wszystko wygląda dobrze i dopracowanie szczegółów. Na końcu wysyłamy newsletter i obserwujemy wyniki. Co było najbardziej skuteczne?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 440.0,
+          "text": "Klienci są zadowoleni, bo otrzymują oferty, które naprawdę ich interesują, a sklep widzi, że personalizacja opłaca się nie tylko w teorii."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 442.0,
+          "text": "Brzmi świetnie, ale jak to działa?"
+        },
+        {
+          "start_seconds": 442.0,
+          "end_seconds": 445.0,
+          "text": "Jak takie wdrożenie mogłoby wyglądać w mojej firmie?"
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 447.0,
+          "text": "Pozwólcie, że wyjaśnię krok po kroku."
+        },
+        {
+          "start_seconds": 447.0,
+          "end_seconds": 450.0,
+          "text": "Pierwszym krokiem jest przygotowanie bazy danych klientów."
+        },
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 452.0,
+          "text": "To oznacza analizę ich historii zakupów."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 458.0,
+          "text": "Na przykład, które produkty kupowali, jakie kategorie ich interesują, kiedy dokonali ostatniego zakupu."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 463.0,
+          "text": "Na tej podstawie możemy podzielić klientów na grupy o podobnych zainteresowaniach."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 465.0,
+          "text": "To trochę jak organizowanie imprezy."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 469.0,
+          "text": "Najpierw musimy zrozumieć, kto lubi jazz, a kto techno, żeby każdy dobrze się bawił."
+        },
+        {
+          "start_seconds": 469.0,
+          "end_seconds": 472.0,
+          "text": "Następnie tworzymy prosty szablon newslettera."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 476.0,
+          "text": "To szablon, który AI będzie modyfikować w zależności od grupy odbiorców."
+        },
+        {
+          "start_seconds": 476.0,
+          "end_seconds": 485.0,
+          "text": "Powinien on zawierać powitanie, nawiązanie do poprzednich zakupów, rekomendacje kilku produktów oraz jasne wezwanie do działania, na przykład sprawdź naszą ofertę."
+        },
+        {
+          "start_seconds": 485.0,
+          "end_seconds": 488.0,
+          "text": "Ale kluczem jest tu personalizacja."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 492.0,
+          "text": "Klient musi poczuć, że ten mail został napisany właśnie dla niego."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 498.0,
+          "text": "Kiedy mamy już dane i szablon, prosimy AI o wygenerowanie różnych wersji newslettera."
+        },
+        {
+          "start_seconds": 498.0,
+          "end_seconds": 505.0,
+          "text": "Możemy na przykład powiedzieć – stwórz trzy warianty dla klientów zainteresowanych salonem, ogrodem i kuchnią."
+        },
+        {
+          "start_seconds": 505.0,
+          "end_seconds": 508.0,
+          "text": "AI szybko wygeneruje te wersje bazując na dostarczonych danych."
+        },
+        {
+          "start_seconds": 508.0,
+          "end_seconds": 514.0,
+          "text": "Naszym zadaniem jest jedynie sprawdzenie, czy wszystko wygląda dobrze i dopracowanie szczegółów."
+        },
+        {
+          "start_seconds": 514.0,
+          "end_seconds": 517.0,
+          "text": "Na końcu wysyłamy newsletter i obserwujemy wyniki."
+        },
+        {
+          "start_seconds": 517.0,
+          "end_seconds": 519.0,
+          "text": "Co było najbardziej skuteczne?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 519.0,
+      "end_seconds": 608.0,
+      "start_time": "00:08:39",
+      "end_time": "00:10:08",
+      "text": "Jakie wersje przyciągnęły największą uwagę? To nie jest jednorazowa akcja. Za każdym razem uczymy się czegoś nowego, co pozwala jeszcze bardziej dopasować komunikację do klientów. Prosty proces, a rezultaty mogą być spektakularne. Kolejny przykład pokazuje, jak AI może pomóc firmom przekroczyć bariery językowe. Wyobraźcie sobie sklep internetowy, który zaczyna przyciągać klientów z Chin. Problem w tym, że obsługa klienta działa tylko po polsku i angielsku. Co się dzieje? Klienci próbują pisać po angielsku, co dla wielu z nich nie jest wygodne, a czasem wręcz niemożliwe. Przez co 30% zapytań w ogóle nie jest realizowanych, a klienci rezygnują z zakupów. Dodatkowo czas odpowiedzi wynosi ponad 24 godziny, bo zapytania trzeba tłumaczyć ręcznie. Tutaj wkracza AI. Firma wdraża system, który automatycznie tłumaczy pytania klientów z chińskiego na angielski, generuje odpowiedzi i tłumaczy je z powrotem na chiński. Dzięki temu cały proces trwa kilka minut, a klient otrzymuje odpowiedź w swoim języku. Liczba klientów, którzy rezygnują z kontaktu, spada z 30 do 5%, satysfakcja klientów wzrasta o 60%, a czas odpowiedzi skraca się z jednego dnia do kilku minut. Firma nie tylko zwiększa sprzedaż, ale także buduje zaufanie na nowym rynku. Znikome w porównaniu do korzyści. To pokazuje, jak AI może otwierać nowe możliwości, których wcześniej nawet nie braliśmy pod uwagę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 521.0,
+          "text": "Jakie wersje przyciągnęły największą uwagę?"
+        },
+        {
+          "start_seconds": 521.0,
+          "end_seconds": 523.0,
+          "text": "To nie jest jednorazowa akcja."
+        },
+        {
+          "start_seconds": 523.0,
+          "end_seconds": 529.0,
+          "text": "Za każdym razem uczymy się czegoś nowego, co pozwala jeszcze bardziej dopasować komunikację do klientów."
+        },
+        {
+          "start_seconds": 529.0,
+          "end_seconds": 535.0,
+          "text": "Prosty proces, a rezultaty mogą być spektakularne."
+        },
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 539.0,
+          "text": "Kolejny przykład pokazuje, jak AI może pomóc firmom przekroczyć bariery językowe."
+        },
+        {
+          "start_seconds": 539.0,
+          "end_seconds": 544.0,
+          "text": "Wyobraźcie sobie sklep internetowy, który zaczyna przyciągać klientów z Chin."
+        },
+        {
+          "start_seconds": 544.0,
+          "end_seconds": 547.0,
+          "text": "Problem w tym, że obsługa klienta działa tylko po polsku i angielsku."
+        },
+        {
+          "start_seconds": 547.0,
+          "end_seconds": 548.0,
+          "text": "Co się dzieje?"
+        },
+        {
+          "start_seconds": 548.0,
+          "end_seconds": 554.0,
+          "text": "Klienci próbują pisać po angielsku, co dla wielu z nich nie jest wygodne, a czasem wręcz niemożliwe."
+        },
+        {
+          "start_seconds": 554.0,
+          "end_seconds": 559.0,
+          "text": "Przez co 30% zapytań w ogóle nie jest realizowanych, a klienci rezygnują z zakupów."
+        },
+        {
+          "start_seconds": 559.0,
+          "end_seconds": 565.0,
+          "text": "Dodatkowo czas odpowiedzi wynosi ponad 24 godziny, bo zapytania trzeba tłumaczyć ręcznie."
+        },
+        {
+          "start_seconds": 565.0,
+          "end_seconds": 567.0,
+          "text": "Tutaj wkracza AI."
+        },
+        {
+          "start_seconds": 567.0,
+          "end_seconds": 576.0,
+          "text": "Firma wdraża system, który automatycznie tłumaczy pytania klientów z chińskiego na angielski, generuje odpowiedzi i tłumaczy je z powrotem na chiński."
+        },
+        {
+          "start_seconds": 576.0,
+          "end_seconds": 582.0,
+          "text": "Dzięki temu cały proces trwa kilka minut, a klient otrzymuje odpowiedź w swoim języku."
+        },
+        {
+          "start_seconds": 582.0,
+          "end_seconds": 592.0,
+          "text": "Liczba klientów, którzy rezygnują z kontaktu, spada z 30 do 5%, satysfakcja klientów wzrasta o 60%, a czas odpowiedzi skraca się z jednego dnia do kilku minut."
+        },
+        {
+          "start_seconds": 592.0,
+          "end_seconds": 598.0,
+          "text": "Firma nie tylko zwiększa sprzedaż, ale także buduje zaufanie na nowym rynku."
+        },
+        {
+          "start_seconds": 598.0,
+          "end_seconds": 600.0,
+          "text": "Znikome w porównaniu do korzyści."
+        },
+        {
+          "start_seconds": 600.0,
+          "end_seconds": 608.0,
+          "text": "To pokazuje, jak AI może otwierać nowe możliwości, których wcześniej nawet nie braliśmy pod uwagę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 608.0,
+      "end_seconds": 664.0,
+      "start_time": "00:10:08",
+      "end_time": "00:11:04",
+      "text": "Na koniec musimy odpowiedzieć na pytanie, które spina te wszystkie przykłady. Kiedy AI naprawdę się opłaca? Klucz tkwi w prostym równaniu. Mały efekt pomnożony przez dużą skalę musi przewyższać koszt wdrożenia. Wyobraźcie sobie sytuację, w której odpowiedź na maila klienta trwa 5 minut krócej dzięki AI. To niewiele, prawda? Ale jeśli odpowiadacie na 100 maili tygodniowo, oszczędzacie w ten sposób 500 minut, czyli ponad 8 godzin pracy. A co, jeśli ta oszczędność kosztuje Was zaledwie 20 dolarów miesięcznie za subskrypcję? To się po prostu opłaca. Dlatego nie szukajmy AI, który zrobi wszystko. Szukajmy takich narzędzi, które zrobią jedną prostą rzecz, ale tysiąc razy lepiej. Skupmy się na konkretnych problemach i systematycznie je rozwiązujmy. To podejście, które pozwala każdej firmie, niezależnie od jej wielkości, wykorzystać potencjał sztucznej inteligencji w praktyczny i opłacalny sposób.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 608.0,
+          "end_seconds": 612.0,
+          "text": "Na koniec musimy odpowiedzieć na pytanie, które spina te wszystkie przykłady."
+        },
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 616.0,
+          "text": "Kiedy AI naprawdę się opłaca?"
+        },
+        {
+          "start_seconds": 616.0,
+          "end_seconds": 618.0,
+          "text": "Klucz tkwi w prostym równaniu."
+        },
+        {
+          "start_seconds": 618.0,
+          "end_seconds": 623.0,
+          "text": "Mały efekt pomnożony przez dużą skalę musi przewyższać koszt wdrożenia."
+        },
+        {
+          "start_seconds": 623.0,
+          "end_seconds": 629.0,
+          "text": "Wyobraźcie sobie sytuację, w której odpowiedź na maila klienta trwa 5 minut krócej dzięki AI."
+        },
+        {
+          "start_seconds": 629.0,
+          "end_seconds": 631.0,
+          "text": "To niewiele, prawda?"
+        },
+        {
+          "start_seconds": 631.0,
+          "end_seconds": 638.0,
+          "text": "Ale jeśli odpowiadacie na 100 maili tygodniowo, oszczędzacie w ten sposób 500 minut, czyli ponad 8 godzin pracy."
+        },
+        {
+          "start_seconds": 638.0,
+          "end_seconds": 644.0,
+          "text": "A co, jeśli ta oszczędność kosztuje Was zaledwie 20 dolarów miesięcznie za subskrypcję?"
+        },
+        {
+          "start_seconds": 644.0,
+          "end_seconds": 646.0,
+          "text": "To się po prostu opłaca."
+        },
+        {
+          "start_seconds": 646.0,
+          "end_seconds": 649.0,
+          "text": "Dlatego nie szukajmy AI, który zrobi wszystko."
+        },
+        {
+          "start_seconds": 649.0,
+          "end_seconds": 654.0,
+          "text": "Szukajmy takich narzędzi, które zrobią jedną prostą rzecz, ale tysiąc razy lepiej."
+        },
+        {
+          "start_seconds": 654.0,
+          "end_seconds": 659.0,
+          "text": "Skupmy się na konkretnych problemach i systematycznie je rozwiązujmy."
+        },
+        {
+          "start_seconds": 659.0,
+          "end_seconds": 664.0,
+          "text": "To podejście, które pozwala każdej firmie, niezależnie od jej wielkości, wykorzystać potencjał sztucznej inteligencji w praktyczny i opłacalny sposób."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Podsumowanie i następne kroki.txt",
+    "chunks_number": 2,
+    "segments_source_count": 23
+  },
+  "chunking_config": {
+    "initial_segments": 23,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Podsumujmy, czego dziś dokonaliśmy. W ciągu tej lekcji przeszliśmy niesamowitą drogę. Zaczęliśmy od zera, a teraz mamy działający, wielostronicowy prototyp aplikacji AI. Nauczyliście się, jak za pomocą frameworku FRAME zbudować kompletny landing page, a potem wykorzystując te same zasady stworzyliście zaawansowane interaktywne narzędzia jak kalkulator i w pełni funkcjonalny chatbot oparty o Gemini. Najważniejsze jest to, że bariera wejścia do stworzenia produktów cyfrowych i opartych o LLM-y, myślę, że została właśnie nie tyle zburzona, co obniżona. Widzieliście na własne oczy, że język angielski faktycznie staje się nowym językiem prototypowania. Musimy jednak być realistami. To, co zbudowaliśmy, to fantastyczny prototyp. Może nawet potężny MVP. Ale to dopiero początek drogi do pełnoprawnego produktu. Czego tutaj brakuje? Brakuje wielu małych, ale kluczowych detali. Na przykład po zapisaniu się na listę beta użytkownik powinien otrzymać automatycznego maila z potwierdzeniem. Albo byłoby to mile widziane. Nasz chatbot jest prosty. Nie ma jeszcze pamięci długoterminowej ani możliwości logowania i zapisywania historii rozmów dla konkretnego użytkownika. Nie zintegrowaliśmy też oczywiście płatności, analityki ani zaawansowanego systemu do zarządzania użytkownikami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Podsumujmy, czego dziś dokonaliśmy."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 12.0,
+          "text": "W ciągu tej lekcji przeszliśmy niesamowitą drogę."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 18.0,
+          "text": "Zaczęliśmy od zera, a teraz mamy działający, wielostronicowy prototyp aplikacji AI."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 32.0,
+          "text": "Nauczyliście się, jak za pomocą frameworku FRAME zbudować kompletny landing page, a potem wykorzystując te same zasady stworzyliście zaawansowane interaktywne narzędzia jak kalkulator i w pełni funkcjonalny chatbot oparty o Gemini."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 45.0,
+          "text": "Najważniejsze jest to, że bariera wejścia do stworzenia produktów cyfrowych i opartych o LLM-y, myślę, że została właśnie nie tyle zburzona, co obniżona."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 52.0,
+          "text": "Widzieliście na własne oczy, że język angielski faktycznie staje się nowym językiem prototypowania."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 54.0,
+          "text": "Musimy jednak być realistami."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 56.0,
+          "text": "To, co zbudowaliśmy, to fantastyczny prototyp."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 59.0,
+          "text": "Może nawet potężny MVP."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 63.0,
+          "text": "Ale to dopiero początek drogi do pełnoprawnego produktu."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 64.0,
+          "text": "Czego tutaj brakuje?"
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 67.0,
+          "text": "Brakuje wielu małych, ale kluczowych detali."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 73.0,
+          "text": "Na przykład po zapisaniu się na listę beta użytkownik powinien otrzymać automatycznego maila z potwierdzeniem."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 75.0,
+          "text": "Albo byłoby to mile widziane."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 77.0,
+          "text": "Nasz chatbot jest prosty."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 85.0,
+          "text": "Nie ma jeszcze pamięci długoterminowej ani możliwości logowania i zapisywania historii rozmów dla konkretnego użytkownika."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 92.0,
+          "text": "Nie zintegrowaliśmy też oczywiście płatności, analityki ani zaawansowanego systemu do zarządzania użytkownikami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 145.0,
+      "start_time": "00:01:32",
+      "end_time": "00:02:25",
+      "text": "Pamiętajcie, że w realnym świecie developmentu właśnie takie detale, a także intensywne testowanie, wyłapywanie błędów i ciągłe poprawki stanowią często ponad połowę całej pracy. Narzędzia takie jak Lovable dają nam niesamowitą przewagę na starcie, ale droga do gotowego produktu skalowalnego, wciąż wymaga pracy i uwagi. Mimo to chcę, żebyście wyszli z tej lekcji z jednym ważnym przekonaniem. Takim manifestem na dziś byłoby – już nigdy więcej nie powiem, nie umiem, bo nie jestem programistą, programistką. Teraz macie narzędzia i wiedzę, żeby swoje pomysły błyskawicznie zamieniać w działające prototypy, testować je z prawdziwymi użytkownikami i podejmować decyzje w oparciu o dane, a nie tylko przeczucia. I to jest wasza nowa supermoc.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 103.0,
+          "text": "Pamiętajcie, że w realnym świecie developmentu właśnie takie detale, a także intensywne testowanie, wyłapywanie błędów i ciągłe poprawki stanowią często ponad połowę całej pracy."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 113.0,
+          "text": "Narzędzia takie jak Lovable dają nam niesamowitą przewagę na starcie, ale droga do gotowego produktu skalowalnego, wciąż wymaga pracy i uwagi."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 118.0,
+          "text": "Mimo to chcę, żebyście wyszli z tej lekcji z jednym ważnym przekonaniem."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 126.0,
+          "text": "Takim manifestem na dziś byłoby – już nigdy więcej nie powiem, nie umiem, bo nie jestem programistą, programistką."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 140.0,
+          "text": "Teraz macie narzędzia i wiedzę, żeby swoje pomysły błyskawicznie zamieniać w działające prototypy, testować je z prawdziwymi użytkownikami i podejmować decyzje w oparciu o dane, a nie tylko przeczucia."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 145.0,
+          "text": "I to jest wasza nowa supermoc."
+        }
+      ]
+    }
+  ]
+}

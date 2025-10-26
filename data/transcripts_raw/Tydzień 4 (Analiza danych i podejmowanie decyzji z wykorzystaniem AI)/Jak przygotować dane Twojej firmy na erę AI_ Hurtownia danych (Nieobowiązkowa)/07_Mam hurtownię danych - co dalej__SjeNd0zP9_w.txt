@@ -1,0 +1,151 @@
+00:06 Cześć! Gratulacje!
+00:08 Przeszedłeś/przeszłaś przez cały proces.
+00:10 Od zrozumienia chaosu, przez projektowanie,
+00:13 aż po budowę fundamentów
+twoich zjednoczonych, połączonych danych.
+00:18 Twoja hurtownia danych istnieje.
+00:20 Zwłaszcza jeżeli przeszedłeś,
+przeszłaś dwie poprzednie lekcje.
+00:24 Wszystko działa.
+00:25 Zautomatyzowane dane są dostarczane
+do Twojej bazy danych ze wszystkich źródeł,
+00:31 jakie Twoja firma posiada.
+00:33 To ogromne osiągnięcie.
+00:35 Ale tak naprawdę prawdziwa przygoda
+00:37 i największe korzyści
+zaczynają się właśnie teraz.
+00:40 W tej lekcji opowiem Ci, co dalej.
+00:43 Co tak naprawdę zyskałeś, zyskałaś
+00:45 i jakie supermoce
+są teraz na wyciągnięcie Twojej ręki.
+00:48 Zacznijmy od nowej rzeczywistości,
+którą cechuje spokój i porządek.
+00:54 Pierwsza i być może najważniejsza zmiana,
+jaką odczujesz, to właśnie spokój.
+00:59 Z Twoich barków spada ogromny ciężar
+technicznych i operacyjnych zadań.
+01:04 Nie musisz już też martwić się codziennym
+ręcznym pobieraniem i łączeniem danych.
+01:10 Twoja infrastruktura działa automatycznie w tle,
+zapewniając Ci stały dopływ świeżych informacji.
+01:16 Co więcej, dane w Twojej hurtowni
+są już wstępnie uporządkowane.
+01:20 Dzięki procesom, które poznałeś/poznałaś,
+masz już przygotowane specjalne tabele,
+01:25 tak zwane data marty.
+Takie mniejsze tabele.
+01:28 To tak jakbyś w swojej bibliotece
+miał nie tylko wszystkie książki,
+01:32 ale także mądrego bibliotekarza,
+01:33 który przygotował dla ciebie
+gotowe streszczenie na najważniejsze tematy.
+01:37 Wszystko po to, abyś mógł/mogła jeszcze szybciej
+i prościej dotrzeć do potrzebnych odpowiedzi.
+01:41 Zamiast być, jak się mówi, strażnikiem chaosu,
+01:44 stajesz się strategiem,
+który ma czas na myślenie i analizę.
+01:47 Do tej pory byłeś czy byłaś prawdopodobnie,
+01:50 skazany/skazana na raporty
+wbudowane w poszczególne narzędzia.
+01:55 Google Ads, Google Analytics, systemy CRM.
+01:57 Każdy z nich pokazywał taki
+tylko swój mały fragment rzeczywistości
+02:03 i narzucał Ci z góry zaprogramowany wygląd
+i ograniczone możliwości.
+02:07 To była era szablonów.
+02:09 I ta era właśnie się skończyła.
+02:12 Twoja hurtownia danych
+to Twoje centrum dowodzenia.
+02:16 Możesz teraz podłączyć te przygotowane, czyste,
+uporządkowane dane, do narzędzi wizualizacyjnych,
+02:23 takich jak np. już wspomniane kilka razy
+Google Looker Studio
+02:26 i stworzyć raporty
+idealnie dopasowane do Twojej organizacji.
+02:31 To Ty decydujesz,
+jakie metryki są dla Ciebie ważne,
+02:34 jak chcesz je zestawić razem
+i jak finalnie ma to wszystko wyglądać.
+02:40 Chcesz połączyć dane o zwrotach z magazynu
+z kosztami kampanii na Facebooku,
+02:44 która promowała te produkty?
+Proszę bardzo.
+02:46 Chcesz zobaczyć jacy klienci pozyskani
+przez Google Ads mają najwyższą wartość życiową,
+02:50 czyli lifetime value?
+Nie ma problemu.
+02:52 Odzyskujesz pełną kontrolę i elastyczność.
+02:55 Tworzysz własną mapę swojego biznesu
+zamiast korzystać z gotowych,
+02:58 nie zawsze pasujących do twojego terenu planów.
+03:03 Jeszcze jedna rzecz.
+03:03 To tutaj zaczyna
+się prawdziwa magia.
+03:06 Twoja hurtownia danych
+w Google BigQuery to nie tylko magazyn.
+03:08 To inteligentne środowisko, które daje Ci
+dostęp do mocy sztucznej inteligencji.
+03:13 Możesz używać modeli AI bezpośrednio w miejscu,
+gdzie są Twoje dane,
+03:17 aby tworzyć prognozy ze sprzedaży,
+03:18 segmentować klientów
+na podstawie ich zachowań zakupowych,
+03:21 czy przewidywać,
+którzy z nich są najbardziej narażeni na odejście.
+03:25 To jak mieć w swoim zespole
+niezwykle bystrego analityka,
+03:28 który pracuje dla ciebie 24 godziny na 7.
+03:31 A to dopiero początek.
+03:33 Mając dane w jednym miejscu, uporządkowane,
+otwierasz sobie drzwi
+03:37 do najbardziej zaawansowanych rozwiązań,
+takich jak np. BigQuery Canvas,
+03:41 agentów analitycznych,
+czy analityki konwersacyjnej.
+03:44 Wyobraź sobie, że zamiast budować raport,
+po prostu zadajesz pytanie w języku naturalnym.
+03:49 Na przykład, pokaż mi kampanie,
+które przyniosły nam w zeszłym kwartale
+03:53 najbardziej dochodowych klientów w Niemczech.
+03:55 A system sam generuje dla Ciebie odpowiedź.
+03:58 To jest przyszłość, a Ty właśnie
+zbudowałeś/zbudowałaś pod nią fundament.
+04:02 O tych zaawansowanych możliwościach
+uczymy się w naszym osobnym,
+04:06 dedykowanym kursie o AI w SQLu i BigQuery.
+04:08 Jeszcze jedna rzecz.
+04:09 Twoja firma się rozwija.
+04:10 Pojawiają się nowe kanały marketingowe,
+nowe rynki, nowe narzędzia.
+04:14 Co to oznacza dla Twojej hurtowni danych?
+04:16 Absolutnie żaden problem.
+04:18 Zbudowana przez Ciebie infrastruktura
+jest elastyczna.
+04:20 Dodanie nowego źródła danych nie jest już
+budowaniem kolejnego, odizolowanego budynku.
+04:24 To po prostu dobudowanie jednej takiej nowej drogi
+do takiego twojego centralnego placu.
+04:31 System jest zaprojektowany z myślą o wzroście,
+04:33 dzięki czemu twoje centrum analityczne
+04:35 będzie rozwijać się
+razem z twoją firmą i razem z tobą.
+04:39 Spójrzmy na drogę, którą przebyliśmy.
+04:41 Nasz marketing manager z pierwszej lekcji
+nie jest już sfrustrowanym posłańcem
+04:46 biegającym z raportami między różnymi działami.
+04:48 Jest strategiem,
+który ze swojego centrum dowodzenia patrzy
+04:51 na pełną, zjednoczoną mapę,
+swojego królestwa, tego swojego biznesu.
+04:57 Dzięki hurtowni danych ty również
+zyskałeś coś więcej niż tylko narzędzie.
+05:01 Zyskałeś/zyskałaś spokój dzięki automatyzacji.
+05:04 Przejrzystość danych
+dzięki raportom właśnie szytym na miarę.
+05:08 Wiedzę dzięki możliwościom AI.
+05:10 Czy skalowalność dzięki elastycznej architekturze.
+05:13 To jest Twoja nagroda.
+05:15 Twoje nowe, potężne możliwości.
+05:17 Teraz czas zacząć z nich korzystać.
+05:21 Gratuluję ukończenia tego kursu
+i zapraszam do odkrywania potęgi Twoich danych.

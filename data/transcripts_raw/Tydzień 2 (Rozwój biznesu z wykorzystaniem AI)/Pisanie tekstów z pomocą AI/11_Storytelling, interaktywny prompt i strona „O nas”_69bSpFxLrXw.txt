@@ -1,0 +1,201 @@
+00:06 Strona „O nas” w większości marek
+00:08 jest najnudniejszą
+częścią komunikacji marketingowej.
+00:12 Nasza firma powstała w roku…
+00:14 Nikogo to nie obchodzi.
+00:16 Nie potrafisz powiedzieć, w którym roku 
+powstały Victoria's Secret czy Ikea,
+00:20 prawda?
+00:20 Dlaczego tak jest?
+00:22 Bo nie wiemy, co tam pisać.
+00:24 Zmieńmy to.
+00:26 Przekształćmy stronę o nas w ciekawą opowieść.
+00:28 Za przewodnika
+posłuży nam schemat storytellingowy,
+00:31 który nazywa się Podróżą Bohatera.
+00:34 Autorem oryginału jest Joseph Campbell,
+00:36 który opisał go
+w doskonałej książce "Bohater o tysiącu twarzach".
+00:40 Podróż Bohatera, zwana też Monomitem,
+jest podstawą niezliczonych opowieści,
+00:46 które znamy i lubimy –
+od Kopciuszka po Gwiezdne Wojny.
+00:48 W każdej z nich jest bohater lub bohaterka,
+00:52 którzy zaczynają swój żywot
+w tak zwanym zwyczajnym świecie.
+00:55 Potem ktoś lub coś wytrąca ich z równowagi.
+00:58 Kopciuszek dostaje zaproszenie na bal,
+Harry Potter dostaje list z Hogwartu,
+01:03 a Luke Skywalker
+widzi tajemniczą wiadomość od księżniczki.
+01:07 Kolejnym punktem jest spotkanie z mentorem,
+01:10 który wprowadza bohatera
+ze znanego świata wprost w nieznane.
+01:14 Tam bohater doświadcza prób,
+upada, doznaje olśnienia,
+01:17 by w końcu powrócić do znanego świata
+01:20 z trofeum, eliksirem,
+czy w przypadku Kopciuszka z księciem.
+01:24 Ale umówmy się,
+pełna wersja podróży bohatera,
+01:28 która zawiera ponad 20 obowiązkowych punktów,
+jest zbyt wielką armatą na nasze potrzeby.
+01:34 Ograniczymy się do pięciu
+01:35 i zaprzęgniemy AI
+do ułożenia ich w porządną historię.
+01:40 Jakich punktów potrzebujemy?
+01:42 Po pierwsze zwyczajny świat.
+01:44 Jak wyglądał Twój świat przed założeniem firmy?
+01:47 Kim byłeś?
+01:48 Co robiłaś?
+01:49 Ludzie mówią, że pracowali w korpo,
+dietetyk może powiedzieć,
+01:53 że żył nie przejmując się tym, co je itd.
+01:56 Po drugie wezwanie do przygody.
+01:58 Co Cię sfrustrowało?
+02:00 Co sprawiło, że zmieniłeś swoje zachowanie?
+02:02 Jaka iskra zmieniła Twój życiowy kierunek?
+02:06 Ludzie mówią tu
+o urodzeniu dziecka, wypaleniu zawodowym,
+02:10 jakimś traumatycznym przeżyciu,
+które dotknęło ich albo ich bliskich.
+02:14 Spotkanie z mentorem,
+punkt trzeci albo olśnienie.
+02:17 Co było przełomowym momentem na twojej drodze?
+02:20 Zakładam, że na początku
+nowej drogi nie było ci łatwo.
+02:24 Jaka idea, wiedza lub inspiracja
+dały Ci narzędzia do rozwiązania problemu?
+02:29 Ludzie mówią tu
+o przełomowych książkach, ważnej rozmowie,
+02:33 czy olśnieniu
+doznanym w nieoczekiwanym momencie.
+02:36 Próby i upadek.
+02:38 Jak wyglądała Twoja droga?
+02:39 W którym miejscu upadłeś?
+02:41 Co Ci się nie udało?
+02:42 Jak wyglądało podniesienie się po upadku?
+02:46 Pamiętaj, że nikt nie chce
+słuchać o rzeczach, które były łatwe.
+02:51 W storytellingu to się nazywa błądzenie.
+02:53 Musisz pokazać,
+że wybrałeś kilka błędnych dróg,
+02:56 zanim poszedłeś tą właściwą.
+02:58 Ludzie mówią o błędnych decyzjach biznesowych,
+03:00 złych partnerach,
+porażkach spowodowanych niewiedzą itd.
+03:04 Piąty, ostatni punkt to zwycięstwo
+i powrót z eliksirem.
+03:08 Gdzie jesteś dziś?
+03:10 Czym się chcesz pochwalić?
+03:11 Z czego jesteś dumna?
+03:13 Ludzie mówią tu o sukcesach sprzedaży,
+zaproszeniach na wywiady, konferencje
+03:17 albo zdobytych nagrodach.
+03:19 Mając powyższe,
+jesteśmy w stanie zaprojektować coś,
+03:22 co nazywa się interaktywnym promptem.
+03:25 Czyli taki,
+który nie tylko będzie Cię prowadził za rękę,
+03:29 ale potem ułoży w całość odpowiednią historię.
+03:33 Pracowaliśmy nad czymś takim,
+kiedy tworzyliśmy personę.
+03:37 Wzbogaćmy ten prompt
+o kilka technik storytellingowych,
+03:40 dzięki którym wygenerowana
+opowieść o Twojej firmie, będzie barwniejsza.
+03:46 Po pierwsze,
+spróbujmy znaleźć pętlę w opowieści.
+03:49 Pętla to zaawansowana technika narracyjna,
+03:52 w której opowieść zaczyna się
+i kończy dokładnie w tym samym punkcie.
+03:56 Bohater wychodzi i wraca.
+03:58 Jak Shrek, który zaczyna się na bagnie
+i kończy się na bagnie.
+04:03 AI będzie o wiele lepszy od nas
+w znalezieniu takich szczegółów,
+04:06 w tej całości, którą mu podamy.
+04:09 Retrospektywa i dialogi.
+04:11 Dobre opowieści nie są chronologiczne.
+04:14 Ujawniają czytelnikowi szczegóły
+w zaskakujących momentach.
+04:17 Dobre opowieści też nie ciągną się akapitami.
+04:21 Mają dialogi,
+które przyspieszają tempo narracji.
+04:24 No i w końcu sensoryczny język i zmienny rytm.
+04:27 Dobra opowieść zwraca uwagę na styl.
+04:30 Wpływają na niego porównania,
+ale także onomatopeje,
+04:35 czyli wyrazy dźwiękonaśladowcze.
+04:37 AI nie będzie ich domyślnie używać,
+jeśli o to nie poprosisz.
+04:42 I teraz spróbujmy skonstruować taki prompt.
+04:44 Na początku wklej
+pięć storytellingowych punktów z naszej lekcji,
+04:49 a potem napisz tak:
+04:51 Chcę, żebyś wcielił się
+w rolę mistrza storytellingu i biografa.
+04:54 Twoim zadaniem jest pomóc mi
+stworzyć porywającą, barwną historię mojej marki
+05:00 lub moją osobistą historię założycielską
+na stronę „O nas”.
+05:04 Twój styl pisania nie jest suchy i korporacyjny,
+05:07 ale przypomina
+angażujący reportaż w dobrym magazynie.
+05:11 Będziesz działać
+jako mój interaktywny biograf.
+05:14 Oznacza to, że zadasz mi pięć kluczowych pytań
+opartych na strukturze podróży bohatera.
+05:20 Oto zasady naszej współpracy.
+05:22 Zadawaj jedno pytanie naraz
+i czekaj na moją odpowiedź.
+05:26 Po każdej mojej odpowiedzi potwierdź otrzymanie
+krótkim, angażującym komentarzem,
+05:31 np. rozumiem
+albo to daje nam świetny punkt wyjścia.
+05:34 Po trzecie, po zebraniu
+odpowiedzi na wszystkie pięć pytań,
+05:39 poświęć chwilę na analizę,
+a następnie stwórz kompletną, gotową historię.
+05:44 I teraz idą instrukcje
+dotyczące finalnej historii.
+05:48 Struktura.
+05:49 Podziel historię na trzy, cztery rozdziały
+z wciągającymi, kreatywnymi tytułami.
+05:54 Styl.
+05:55 Napisz barwnym, plastycznym językiem.
+05:58 Używaj metafor, porównań i sensorycznych detali,
+06:00 dźwięki, zapachy, obrazy.
+06:02 Dbaj o zróżnicowany rytm.
+06:05 Mieszaj zdania krótkie
+i dynamiczne z dłuższymi refleksyjnymi.
+06:09 Techniki narracyjne.
+06:10 Wpleć w opowieść
+zaawansowane techniki storytellingowe,
+06:13 czyli pętla narracyjna.
+06:15 Postaraj się rozpocząć
+i zakończyć historię w podobnym miejscu,
+06:19 scenie lub z podobnym rekwizytem,
+np. filiżanka kawy albo widok z okna,
+06:23 aby pokazać transformację bohatera.
+06:26 Pokaż, ale nie mów.
+06:27 Po angielsku to się nazywa show, don't tell.
+06:30 Zamiast pisać byłem zdeterminowany,
+06:32 opisz scenę, która to pokazuje.
+06:34 Na przykład zarywanie nocy,
+praca mimo trudności itd.
+06:38 Retrospekcje i dialogi.
+06:40 Jeśli to pasuje do moich odpowiedzi,
+06:42 możesz wpleść
+krótkie wspomnienia lub cytaty w formie dialogu.
+06:45 To wszystko.
+06:46 Możesz zadać pierwsze pytanie.
+06:48 Sprawdzamy?
+06:50 To jest coś,
+co będzie od Was wymagało pracy,
+06:52 więc potraktujcie to jak zadanie domowe.
+06:54 Zanim przejdziemy do kolejnej lekcji,
+odpowiedzcie na wszystkie pytania,
+06:59 które ten prompt Wam zada
+07:00 i zobaczcie, jaka historia
+powstania waszej firmy zostanie wygenerowana.

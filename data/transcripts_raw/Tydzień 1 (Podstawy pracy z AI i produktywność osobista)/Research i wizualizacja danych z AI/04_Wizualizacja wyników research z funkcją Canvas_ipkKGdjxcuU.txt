@@ -1,0 +1,136 @@
+00:06 Pokażę Wam teraz,
+co możemy zrobić z takim gotowym raportem,
+00:09 wykorzystując narzędzie Google Canvas.
+00:14 Chciałbym zweryfikowaną analizę
+zaprezentować do zarządu.
+00:18 Raport udostępnić w przejrzystej formie
+całej mojej firmie,
+00:22 w postaci wewnętrznej strony internetowej.
+00:24 Jednym kliknięciem mogę
+w tej chwili przejść do narzędzia Canvas,
+00:28 w którym w kilka minut automatycznie
+stworzę infografikę z podsumowaniem dokumentu
+00:33 i stroną internetową.
+00:38 Canvas w Gemini to taka cyfrowa tablica,
+na której możecie tworzyć i edytować tekst,
+00:44 strony internetowe, aplikacje czy infografiki
+za pomocą prostych poleceń tekstowych.
+00:50 Spójrzcie, jak działa to w praktyce.
+00:55 Nasza strona jest już gotowa.
+00:59 Gemini w Canvas
+napisał dla nas kod strony w HTML-u
+01:04 oraz możemy zobaczyć podgląd,
+jak wygląda ona na żywo.
+01:12 W ramach strony mamy kilka zakładek
+podsumowujących najważniejsze wnioski z raportu.
+01:17 Na początek rekomendacja strategiczna,
+01:20 następnie interaktywne porównanie
+atrakcyjności rynków,
+01:23 zarówno wzrost, jak i perspektywę budownictwa.
+01:31 Następnie podsumowanie
+głównych motorów napędowych,
+01:34 głównych wyzwań rynkowych
+01:36 oraz szczegółową interaktywną analizę
+dla każdego z rynków.
+01:41 Taka strona świetnie przyda się
+jako przejrzyste podsumowanie informacji,
+01:46 które możemy zamieścić
+na wewnętrznych serwerach w swojej firmie,
+01:50 aby każdy miał dostęp
+do przeglądu najważniejszych informacji.
+01:55 Narzędzie samo zaprojektowało strukturę strony,
+01:59 rozmieściło treści
+i zakodowało całość w HTML-u.
+02:03 Także możemy bezpośrednio zamieścić stronę
+na naszym serwerze, pobierając plik HTML.
+02:09 Możemy również dokonać zmiany w wyglądzie
+i funkcjonalności strony
+02:13 za pomocą poleceń tekstowych.
+02:16 Spróbujmy dodać asystenta Gemini,
+02:19 z którym będziemy mogli porozmawiać
+na temat treści zawartych na stronie.
+02:24 Wpiszę proste polecenie.
+02:27 Dodaj asystenta Gemini na stronie,
+02:31 z którym mogę porozmawiać
+o treściach zawartych na stronie.
+02:35 Widzę, że już na stronie
+pojawił się nasz interaktywny asystent.
+02:40 Zobaczmy, jak działa w praktyce.
+02:44 Klikając na chmurkę w prawym górnym rogu mogę
+zapytać asystenta o treści zawarte na stronie.
+02:52 Spytajmy, który rynek jest najbardziej stabilny.
+03:01 Widzę, że asystent działa,
+odpowiada na moje pytania.
+03:05 Jak widzicie, posługując się
+wyłącznie prostymi poleceniami tekstowymi,
+03:09 możemy edytować kod strony
+i tworzyć proste strony internetowe.
+03:14 Kilka praktycznych porad na podsumowanie lekcji.
+03:18 Po utworzeniu raportu pamiętajcie,
+aby zawsze sprawdzić podlinkowane źródła
+03:23 i zweryfikować kluczowe informacje.
+03:25 Podobny głęboki research możecie przeprowadzić
+dla dowolnego wyzwania biznesowego, zawodowego,
+03:31 akademickiego czy osobistego.
+03:33 Z Deep Research sprawnie stworzycie,
+03:36 na przykład
+analizę konkurencji swojego potencjalnego klienta,
+03:40 którą możecie załączyć do przygotowanej oferty.
+03:43 Porównanie modeli samochodów,
+które najlepiej spełnią
+03:47 indywidualne wymagania Waszej floty,
+03:49 wraz z podsumowaniem wszystkich testów
+i opinii użytkowników.
+03:53 Przegląd dostępnej wiedzy do stworzenia raportu,
+03:56 napisania artykułu
+czy pogłębienia wiedzy na dowolny temat.
+04:01 Ja sam obecnie planuję wszystkie wakacje
+korzystając z Deep Research,
+04:05 który pomaga mi odkryć
+wszystkie atrakcje danego regionu
+04:09 i zaplanować całą logistykę.
+04:13 Narzędzie najlepiej sprawdza się również wtedy,
+04:16 kiedy wyniki, które otrzymujecie
+korzystając ze zwykłego czatu AI
+04:20 są dla Was zbyt powierzchowne lub ogólne.
+04:23 Podsumowując, cztery tipy na koniec.
+04:27 Pamiętajcie o dobrym prompcie,
+nadajcie rolę, określcie jasny cel
+04:31 i zawrzyjcie jak najszerszy kontekst.
+04:34 2. Dostosujcie badanie do własnych potrzeb.
+04:38 Poproście narzędzie o dodanie brakujących źródeł
+lub załączcie swoje własne dane lub raporty.
+04:45 3. Nie poprzestawajcie na pierwszej wersji,
+która może być daleka od ideału.
+04:50 Zadawajcie kolejne pytania
+i polecenia, aby osiągnąć pożądany efekt.
+04:55 4. Zawsze pamiętajcie o weryfikacji źródeł.
+04:59 Jeśli chodzi o pozostałe narzędzia,
+o których wspomniałem na początku,
+05:03 do szybkiego researchu
+polecam również wypróbowanie Perplexity,
+05:07 a do zastosowań akademickich eksperymentalnego
+Storm z Uniwersytetu Stanforda.
+05:12 Co po lekcji?
+05:14 Zachęcam już teraz
+do uruchomienia Gemini Deep Research
+05:18 i przetestowania go dla wyzwania,
+z którym obecnie mierzycie się w pracy.
+05:22 Lub które od zawsze chcieliście zgłębić,
+ale brakowało Wam czasu.
+05:26 Po wygenerowaniu raportu
+spróbujcie wygenerować podsumowanie audio
+05:31 i stworzyć swoją własną stronę lub infografikę.
+05:35 Gemini 2.5 Pro z funkcją Deep Research
+możecie przetestować bezpłatnie
+05:41 przez pierwszy miesiąc
+w ramach subskrypcji Google AI Pro.
+05:45 W opisie szkolenia
+znajdziecie również przykłady raportów
+05:49 wygenerowane z wykorzystaniem
+wszystkich czterech wspomnianych narzędzi,
+05:54 dla tych samych zapytań.
+05:56 Dzięki temu możecie łatwo prześledzić
+różnice w wygenerowanych treściach.
+06:00 Ja już Wam dziękuję
+i życzę powodzenia w poskramianiu AI.

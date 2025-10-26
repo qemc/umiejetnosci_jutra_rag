@@ -1,0 +1,602 @@
+00:06 - Cześć, jestem Paulina Kowalska.
+00:08 - Ja jestem Agata Sacharuk.
+00:09 Pracujemy w zespole prawnym Google, zajmującym się
+regionem Europy Środkowej i Wschodniej.
+00:14 - Zapraszamy na lekcję,
+której celem jest pomoc w zrozumieniu ram prawnych
+00:17 korzystania ze sztucznej inteligencji
+w Twojej firmie.
+00:20 Pewnie liczycie na to, że podamy Wam listę
+00:23 pięciu najlepszych narzędzi opartych
+na sztucznej inteligencji
+00:25 i powiemy,
+z których możecie korzystać, a których unikać.
+00:29 Albo że damy Wam gotowy wzór
+polityki wdrożenia sztucznej inteligencji,
+00:32 którą możecie wprowadzić w swojej firmie.
+00:34 Cel tej lekcji jest inny.
+00:36 Zamiast gotowych recept,
+chcemy pokazać, jak nawigować w nowym świecie.
+00:40 Dlaczego?
+00:41 Bo w dziedzinie sztucznej inteligencji
+nie ma prostych odpowiedzi.
+00:43 To obszar,
+który zmienia się z dnia na dzień.
+00:46 - Tempo jest zawrotne.
+00:47 Pomyślcie, jeszcze niedawno generowanie obrazów
+z tekstu było domeną filmów science fiction.
+00:52 Dziś może zrobić to każdy z nas w kilka sekund.
+00:55 Modele, które jeszcze niedawno
+popełniały proste błędy,
+00:58 dziś piszą skomplikowany kod programistyczny.
+01:00 - Prawo, które próbuje to wszystko uregulować,
+biegnie za technologią, a nie przed nią.
+01:05 Nie ma żadnej prostej ustawy
+o sztucznej inteligencji,
+01:08 która odpowiada na wszystkie pytania.
+01:09 Zamiast tego mamy do czynienia z mozaiką.
+01:11 Z jednej strony są przepisy,
+01:13 które powstały na długo
+przed erą generatywnej sztucznej inteligencji,
+01:16 jak rozporządzenie o ochronie danych osobowych,
+prawo autorskie czy prawo konkurencji.
+01:21 Dziś prawnicy i sądy na całym świecie
+próbują je na nowo interpretować
+01:25 i dostosowywać do rzeczywistości,
+w której tworzą modele.
+01:27 - A z drugiej strony
+powstają zupełnie nowe regulacje,
+01:31 pisane już z myślą o sztucznej inteligencji.
+01:33 W tym Europejski Akt o Sztucznej Inteligencji.
+01:36 Pierwsza na świecie kompleksowa próba
+uregulowania tej dziedziny.
+01:40 To wszystko tworzy skomplikowany obraz prawny,
+w którym uczymy się poruszać.
+01:44 Nie będziemy tutaj
+odwoływać się do konkretnych przepisów.
+01:47 W tak szybko zmieniającym się środowisku,
+pomiędzy dniem nagrania tej lekcji,
+01:51 a momentem, w którym ją oglądasz,
+regulacje mogłyby już się zmienić.
+01:55 Dlatego skupimy się na przekazaniu Wam
+jednej uniwersalnej umiejętności –
+01:59 sztuki zadawania właściwych pytań.
+02:01 To kompetencja,
+która pozwoli Wam analizować sytuację
+02:04 i podejmować świadome decyzje.
+02:06 Niezależnie od tego,
+w jakiej przyszłości zmienią się regulacje.
+02:09 - Dokładnie.
+02:10 W świecie,
+gdzie krajobraz zmienia się z dnia na dzień,
+02:13 każda mapa szybko staje się nieaktualna.
+02:15 Dlatego ta lekcja nie będzie o tym,
+co robić, ale jak myśleć.
+02:19 Zamiast mapy damy Wam kompas.
+02:21 A konkretnie powiemy Wam,
+jakie zadawać pytania,
+02:23 aby samodzielnie ocenić
+każde narzędzie oparte na sztucznej inteligencji.
+02:27 Dziś, jutro i za rok.
+02:29 - Nasza obietnica jest prosta.
+02:31 Po tej lekcji będziecie wiedzieli,
+na jakie pytania poszukiwać odpowiedzi,
+02:34 aby podejmować bardziej świadome decyzje.
+02:36 Pamiętajcie, bezpieczne wdrażanie rozwiązań
+opartych na sztucznej inteligencji
+02:41 to niekoniecznie znajomość wszystkich przepisów,
+02:43 ale umiejętność zadawania
+kilku kluczowych pytań we właściwym momencie.
+02:47 W ramach tej lekcji
+przejdziemy przez nie wspólnie.
+02:50 - W czterech rozdziałach omówimy,
+02:52 jak zidentyfikować
+i zminimalizować ryzyko prawne
+02:54 korzystania z narzędzi
+opartych na sztucznej inteligencji.
+02:56 Przyjrzymy się wyborowi wiarygodnego dostawcy,
+ochronie wrażliwych danych,
+03:00 prawom autorskim
+do treści generowanych przez sztuczną inteligencję
+03:04 oraz zasadom pracy zespołowej.
+03:06 Na koniec każdego z rozdziałów,
+a także na koniec lekcji,
+03:09 przedstawimy Wam listę kontrolną z pytaniami,
+które należy zadać,
+03:13 by bezpiecznie rozwijać biznes
+z wykorzystaniem sztucznej inteligencji.
+03:16 - Zanim założycie konto,
+zanim napiszecie pierwszy prompt,
+03:19 musicie zrobić krok w tył
+i ocenić, z kim macie do czynienia.
+03:22 Wyobraźcie sobie,
+że zatrudniacie nowego pracownika.
+03:25 Albo zlecacie zadanie podwykonawcy.
+03:27 Nie robicie tego w ciemno.
+03:29 Sprawdzacie go, weryfikujecie.
+03:31 Tak samo musicie potraktować
+narzędzie oparte o sztuczną inteligencję.
+03:35 To Wasz nowy cyfrowy podwykonawca.
+03:37 - Właśnie.
+03:39 A skoro to podwykonawca,
+to potrzebujecie umowy.
+03:41 I tym jest regulamin, który akceptujecie.
+03:43 Pamiętajcie, regulamin to nic innego jak umowa,
+która prawnie wiąże Was z dostawcą.
+03:48 To tam są wszystkie zasady gry,
+a każdy dostawca formułuje je nieco inaczej.
+03:53 Dlatego zanim zwiążecie się umową,
+zadajcie sobie kilka pytań.
+03:56 - Po pierwsze, kto za tym stoi?
+03:59 Czy to znana firma technologiczna,
+04:01 która inwestuje w bezpieczeństwo
+i zgodność z przepisami?
+04:03 Czy może spółka,
+która powstała miesiąc temu,
+04:05 bez jasnej struktury i adresu?
+04:07 Sprawdźcie zakładkę O NAS,
+poszukajcie informacji o firmie w sieci.
+04:11 Transparentność to podstawa.
+04:13 Brak jasnej informacji o tym,
+kto jest dostawcą usługi,
+04:15 to pierwsza czerwona flaga.
+04:17 - Następnie, gdzie będą przetwarzane moje dane?
+04:20 To kluczowe
+z punktu widzenia ochrony danych osobowych.
+04:23 Przetwarzanie danych osobowych obywateli
+Unii Europejskiej jest ściśle uregulowane.
+04:27 Sprawdźcie w polityce prywatności,
+04:29 czy dane są przetwarzane
+na terenie Unii Europejskiej.
+04:32 Jeśli tak, sprawa jest prostsza.
+04:34 A jeśli są transferowane poza Unię,
+np. do Stanów Zjednoczonych,
+04:37 wtedy dostawca musi zapewnić
+odpowiednie mechanizmy legalizujące taki transfer.
+04:42 Szukajcie w dokumentach takich terminów
+jak standardowe klauzule umowne.
+04:46 To Wasz dowód,
+że dostawca podchodzi do tematu poważnie.
+04:48 - Kolejne pytanie.
+Co dostawca mówi o bezpieczeństwie?
+04:52 Poszukajcie w dokumentacji
+lub na stronie internetowej dostawcy
+04:55 haseł takich jak szyfrowanie danych,
+zarządzanie tożsamością i dostępem,
+04:59 czy bezpieczeństwo i zgodność.
+05:01 Renomowani dostawcy
+regularnie przechodzą niezależne audyty
+05:04 i chwalą się certyfikatami.
+05:06 To dla Was sygnał, że dostawca dba
+o techniczne aspekty ochrony Waszych informacji.
+05:10 I na koniec,
+czy mogę odzyskać i usunąć swoje dane?
+05:14 To Wasze prawo.
+05:15 Sprawdźcie, czy polityka prywatności
+gwarantuje Wam prawo do usunięcia konta
+05:19 i powiązanych z nim danych.
+05:21 Czy ten proces jest prosty i intuicyjny?
+05:23 Na przykład w Gemini
+możecie przejrzeć swoją aktywność
+05:27 i ją usunąć,
+a także ustawić automatyczne usuwanie danych
+05:30 po 3, 18 lub 36 miesiącach.
+05:33 Możecie też całkowicie
+wyłączyć zapisywanie aktywności.
+05:36 To daje Wam realną kontrolę nad tym,
+jak długo Wasze dane są przechowywane.
+05:40 Sprawdźcie, czy narzędzie,
+z którego chcecie korzystać,
+05:43 daje Wam podobne możliwości.
+05:45 Jeśli regulamin milczy na ten temat
+lub proces jest niejasny,
+05:49 zapala się kolejna czerwona lampka.
+05:51 - Ważna różnica, o której będziemy jeszcze mówić.
+05:53 W wersji darmowej, dostępnej dla każdego,
+05:56 to indywidualni użytkownicy mają kontrolę
+05:58 nad ustawieniami
+dotyczącymi prywatności swoich danych.
+06:00 Ale w wersjach biznesowych kontrolę nad tym,
+czy aktywność jest zapisywana,
+06:05 przejmuje administrator Waszej firmy.
+06:07 To on centralnie może zarządzać
+ustawieniami dla wszystkich pracowników,
+06:11 co daje firmie znacznie większą pewność,
+że dane są przetwarzane zgodnie z jej polityką.
+06:16 Pamiętajcie, wybierając dostawcę
+narzędzia opartego na sztucznej inteligencji,
+06:19 wybieracie partnera,
+któremu powierzacie swoje dane.
+06:22 Upewnijcie się, że jest godny zaufania.
+06:25 To, że korzystacie z narzędzia
+stworzonego przez renomowanego dostawcę,
+06:29 nie zwalnia Was z odpowiedzialności.
+06:31 To Wy jako przedsiębiorcy
+jesteście administratorem danych Waszych klientów
+06:35 i to na Was spoczywa obowiązek weryfikacji,
+06:37 czy narzędzie, z którego korzystacie,
+jest zgodne z prawem i bezpieczne.
+06:42 - Dostawca.
+06:43 Zanim zaufasz, zweryfikuj.
+06:45 Sprawdzam, kto jest dostawcą usługi,
+czy jest to wiarygodna firma.
+06:50 Wiem, gdzie fizycznie będą przetwarzane moje dane.
+06:53 Znajduję informacje o zabezpieczeniach.
+06:56 Potwierdzam, że mam kontrolę nad moimi danymi.
+06:59 Macie już wybrane narzędzie.
+07:01 Kuszące jest, żeby od razu uzupełnić prompt
+załącznikiem w postaci umowy z klientem
+07:05 i poproście o jej streszczenie.
+07:07 Chwila.
+07:08 Zanim to zrobicie, musicie wiedzieć,
+07:09 czego absolutnie
+nie powinniście do niego wprowadzać.
+07:12 Każda firma, nawet najmniejsza,
+ma swoje dane wrażliwe.
+07:16 I nie mówimy tu tylko o danych osobowych.
+07:18 Zróbmy szybki audyt myślowy.
+07:20 Pomyślcie o swojej firmie
+i odpowiedzcie na te pytania.
+07:23 Po pierwsze,
+jakie informacje to moje serce firmy?
+07:27 Gdyby te informacje wyciekły,
+co naraziłoby Waszą firmę na największe straty?
+07:31 Finansowe, reputacyjne, prawne?
+07:33 Pomyślcie konkretnie.
+07:35 Może to być Wasza baza klientów,
+unikalna receptura produktu,
+07:39 strategia marketingowa na kolejny kwartał.
+07:41 Stwórzcie w głowie taką listę.
+07:43 Jeśli prowadzicie małą agencję marketingową,
+sercem Waszej agencji może być lista
+07:48 potencjalnych klientów wraz z notatkami ze spotkań
+i proponowanymi stawkami.
+07:53 Jeśli macie cukiernię, może to być unikalny,
+sekretny przepis na sernik,
+07:57 który wyróżnia Was na rynku.
+Tych informacji nie wklejajcie
+08:01 do publicznego okna czatu.
+08:03 Po drugie, czy pracują z danymi osobowymi?
+08:05 Imiona, nazwiska, adresy e-mail Waszych klientów
+to wszystko przykłady danych osobowych.
+08:10 To Wy jesteście administratorem tych danych
+i odpowiadacie za ich bezpieczeństwo.
+08:14 Nie możecie ich od tak
+wklejać do zewnętrznego narzędzia,
+08:18 jeśli nie macie pewności, jak będą przetwarzane.
+08:20 To tak, jakbyście zostawili segregator
+z danymi klientów w przypadkowej kawiarni.
+08:24 - I po trzecie, kluczowa kwestia –
+08:26 co regulamin dostawcy mówi o Waszych danych?
+08:30 Musicie na chwilę stać się detektywami
+i znaleźć w regulaminie odpowiedzi na dwa pytania.
+08:34 Szukajcie sekcji o nazwach Twoje dane,
+czy dlaczego zbieramy dane.
+08:39 I po trzecie, kluczowa kwestia –
+08:41 co regulamin dostawcy mówi o Waszych danych?
+08:43 Musicie na chwilę stać się detektywami
+i znaleźć w regulaminie odpowiedzi na dwa pytania.
+08:48 szukajcie sekcji o nazwach Twoje dane,
+czy dlaczego zbieramy dane.
+08:52 Pierwsze z pytań to,
+czy moje dane, prompty i załączniki
+08:55 są używane do trenowania modelu?
+08:57 Innymi słowy,
+czy to co wpisuję staje się częścią wiedzy modelu?
+09:01 - I to jest absolutnie fundamentalna różnica
+09:04 między usługami konsumenckimi
+a biznesowymi wersjami,
+09:07 o czym już wiecie
+z pierwszego rozdziału tej lekcji.
+09:09 W darmowych,
+ogólnodostępnych wersjach wielu narzędzi,
+09:12 domyślnie Wasze rozmowy po anonimizacji
+09:14 mogą być wykorzystywane
+do trenowania i ulepszania modeli.
+09:18 Najczęściej możecie to wyłączyć
+w ustawieniach prywatności,
+09:21 ale musicie to zrobić proaktywnie.
+09:23 Zazwyczaj znajdziecie tę opcję
+w ustawieniach prywatności lub ustawieniach konta.
+09:26 Szukajcie przełącznika z napisem
+„Ulepszaj model na podstawie moich danych”
+09:29 lub „zapisuj historię aktywności”.
+09:31 I upewnijcie się, że jest wyłączony,
+09:33 jeśli pracujecie na danych,
+których nie chcecie udostępniać.
+09:36 Zazwyczaj w płatnych wersjach zasada jest odwrotna
+i znacznie bezpieczniejsza dla firmy.
+09:41 W swoich planach komercyjnych
+dostawcy często jasno gwarantują,
+09:44 że dane klienta nie są wykorzystywane
+do trenowania ich modeli.
+09:48 Wasze strategie,
+dane klientów czy analizy pozostają Wasze
+09:52 i nie trafiają do bazy danych treningowych modelu.
+09:54 - Dokładnie. To jedna z głównych wartości,
+za którą płacicie w subskrypcji.
+09:58 Za gwarancję poufności danych na tym poziomie.
+10:01 - Dlatego tak ważne jest,
+byście świadomie wybrali plan usługi.
+10:04 Jeśli pracownicy w Waszej firmie
+10:06 korzystają z darmowych wersji
+popularnych narzędzi do celów służbowych,
+10:10 istnieje ryzyko, że wrażliwe informacje firmowe
+10:13 mogą być przetwarzane w sposób,
+nad którym nie macie kontroli.
+10:17 - Drugie pytanie brzmi,
+kto ma dostęp do moich danych?
+10:20 Czy pracownicy dostawcy narzędzia
+mogą je przeglądać,
+10:23 m.in. w celu moderacji treści?
+10:25 Dla przykładu w Centrum Prywatności Aplikacji
+Gemini znajdziemy postanowienie mówiące,
+10:30 że dane mogą być przeglądane
+przez upoważnionych pracowników,
+10:34 w konkretnych, ograniczonych przypadkach
+i zawsze z zachowaniem ścisłej poufności.
+10:39 - Stwórzcie jedną, prostą zasadę w firmie,
+właściwą dla Waszego podejścia i standardów.
+10:44 Dla przykładu może to być, poufnych danych
+klientów, danych finansowych i naszych strategii,
+10:49 nigdy nie wprowadzamy do publicznych narzędzi
+opartych na sztucznej inteligencji.
+10:53 Upewnijcie się, że wszyscy ją znają.
+10:55 - Dane.
+Zanim użyjesz, postaw granicę.
+10:59 Identyfikuję,
+jakie informacje są sercem mojej firmy.
+11:03 Sprawdzam w regulaminie,
+czy moje dane będą używane do trenowania modelu
+11:08 i wiem, jak ewentualnie to wyłączyć.
+11:10 Wiem, kto może mieć wgląd w moje dane.
+11:13 Ustalam z zespołem zasadę, jakich danych
+nigdy nie wprowadzamy do publicznego AI.
+11:19 Użyliście narzędzia opartego
+na sztucznej inteligencji,
+11:21 by stworzyć genialny tekst marketingowy,
+11:23 grafikę na stronę internetową
+albo kod do nowej aplikacji.
+11:26 Efekt jest świetny.
+11:28 Ale czy jest wasz?
+11:29 Czy możecie na nim zarabiać?
+11:31 - Dokładnie.
+Pytanie brzmi, do kogo należą wygenerowane treści?
+11:35 Do was czy do dostawcy narzędzia?
+11:37 W tej kwestii warto postawić sprawę jasno.
+11:40 Poruszamy się w bardzo nowej
+i niepewnej rzeczywistości prawnej.
+11:44 Dotychczas utwór co do zasady uznawany był
+jako przejaw działalności twórczej człowieka.
+11:50 Przez lata było to proste.
+11:51 Dziś, gdy tworzy model,
+sądy i prawnicy na całym świecie
+11:55 stoją przed wyzwaniem
+ukształtowania nowego prawa w tym zakresie.
+11:59 Trwają pierwsze spory sądowe,
+ale na wiążące rozstrzygnięcia sądów
+12:02 i konkretne przepisy jeszcze poczekamy.
+12:05 - Co więc macie zrobić w obecnej sytuacji?
+12:08 Sprawdźcie regulamin.
+12:09 Tam na ten moment powinna być odpowiedź.
+12:12 Jak już mówiłyśmy,
+regulamin to umowa, którą zawieracie z dostawcą.
+12:17 Skoro prawo milczy bądź jest niejasne,
+to właśnie ta umowa określa zasady gry.
+12:23 Szukajcie sekcji o nazwach własność,
+prawo własności intelektualnej lub Twoje treści.
+12:29 - W tych sekcjach
+dostawca powinien jasno określić,
+12:32 co dzieje się z treściami,
+które generujecie za pomocą modelu.
+12:35 Czy przenosi na Was wszystkie prawa?
+12:37 Czy może udziela Wam licencji?
+12:39 Czy możecie ich używać komercyjnie?
+12:41 Każdy dostawca może mieć inne zasady.
+12:44 Dlatego ten punkt
+musicie sprawdzić za każdym razem,
+12:47 gdy korzystacie z nowego narzędzia.
+12:49 I wreszcie zasada trzecia,
+być może najważniejsza.
+12:52 Pamiętajcie,
+że każda sytuacja jest inna i indywidualna.
+12:57 Czym innym jest wykorzystanie grafiki
+wygenerowanej przy Waszym udziale przez model
+13:02 w wewnętrznej prezentacji dla zespołu,
+13:04 a czym innym oparcie na niej
+brandingu Waszej nowej marki.
+13:08 Ryzyko jest zupełnie inne,
+więc i poziom Waszej ostrożności musi być wyższy.
+13:13 - Dokładnie.
+13:14 Ocena danego przypadku
+może zacząć się już na etapie promptu,
+13:18 dlatego warto przeznaczyć mu więcej uwagi.
+13:20 Zamiast logo dla firmy budowlanej,
+13:23 spróbujcie precyzyjnego
+i kreatywnego promptu.
+13:26 Na przykład, stwórz minimalistyczne logo
+dla ekologicznej firmy budowlanej XYZ.
+13:31 Użyj palety barw ziemi.
+13:33 Połącz kształt liścia
+z konturem domu w tej technice Line Art.
+13:37 Logo ma wywoływać poczucie zaufania
+i bliskości z naturą.
+13:40 Taki prompt zwiększa szansę na stworzenie czegoś,
+co odzwierciedla bezpośrednio Waszą wizję.
+13:45 - Stworzenie takiego logo
+to jednak dopiero połowa pracy.
+13:48 Drugą połową jest upewnienie się,
+że nie narusza ono praw innych.
+13:53 Dlatego gdy macie już gotowy projekt,
+zróbcie prosty test.
+13:56 Sprawdźcie,
+czy na rynku nie ma już czegoś podobnego.
+14:00 Czasem wystarczy zwykłe wyszukiwanie obrazem,
+by uniknąć kosztownych problemów.
+14:04 - A jeśli macie jakiekolwiek wątpliwości,
+14:07 zwłaszcza jeśli wygenerowana treść
+ma mieć dla Waszego biznesu kluczowe znaczenie,
+14:11 skonsultujcie ten konkretny przypadek
+z ekspertem, prawnikiem.
+14:14 - Podsumowując,
+w kwestii własności prawo wciąż szuka odpowiedzi.
+14:19 Na dziś Waszym
+głównym przewodnikiem jest regulamin.
+14:23 A w razie kluczowych wątpliwości
+bezpieczeństwo zapewni Wam kontakt z ekspertem.
+14:28 - Treści.
+Zweryfikuj własność, potwierdź zakres.
+14:32 Sprawdzam w regulaminie,
+kto jest właścicielem wygenerowanych treści.
+14:36 Sprawdzam w regulaminie
+postanowienia na temat licencji.
+14:40 Potwierdzam, że licencja pozwala
+na komercyjne wykorzystanie treści.
+14:44 Nawet najlepsze narzędzia
+oparte o sztuczną inteligencję nie pomogą,
+14:48 jeśli Wasz zespół będzie korzystał z nich
+w sposób zupełnie dowolny i niezorganizowany.
+14:53 Nie chodzi o tworzenie wielostronicowej polityki,
+której nikt nie przeczyta.
+14:56 Chodzi o kulturę, zdrowy rozsądek
+i kilka prostych zasad.
+15:00 Odpowiadacie za narzędzia,
+których dostarczacie pracownikom,
+15:03 tak samo jak za to, by służbowy samochód
+miał ważne badania techniczne.
+15:07 Zastanówcie się wspólnie,
+jakie są nasze zasady gry.
+15:10 Na przykład zasada numer 1.
+15:13 Nie wprowadzamy
+do publicznych modeli danych klientów,
+15:17 danych finansowych ani wewnętrznych strategii.
+15:19 Zasada numer 2.
+15:21 Każdą treść wygenerowaną przez model,
+która ma być opublikowana na zewnątrz,
+15:25 musi najpierw przeczytać
+i zatwierdzić człowiek.
+15:29 Zasada numer trzy.
+15:30 Do tworzenia grafik na stronę
+używamy tylko narzędzia X,
+15:34 bo jego licencja nam na to pozwala.
+15:36 - Pomyślcie też,
+jak podchodzicie do transparentności.
+15:39 Ustalcie w zespole,
+czy i jak będziecie oznaczać takie materiały.
+15:43 Prosta notka „ten tekst został przygotowany
+przy wsparciu AI” buduje zaufanie.
+15:47 - Kolejna sprawa.
+Kto odpowiada za błędy?
+15:50 Generatywna sztuczna inteligencja może się mylić,
+15:53 generować nieprawdziwe informacje,
+czyli halucynacje.
+15:56 Zasada jest prosta.
+15:58 Sztuczna inteligencja to asystent, nie ekspert.
+16:01 Zawsze weryfikujcie
+zgodnie z zasadą human in the loop.
+16:05 - Pamiętajcie też
+o fundamentalnej zasadzie informatyki,
+16:07 która w świecie sztucznej inteligencji
+jest ważniejsza niż kiedykolwiek.
+16:10 Garbage in, garbage out.
+16:12 Jakość tego, co otrzymujecie od narzędzia
+opartego na sztucznej inteligencji,
+16:16 zależy bezpośrednio od jakości danych,
+które mu dostarczycie.
+16:19 - Dokładnie. Wyobraźcie sobie,
+że prowadzicie sklep internetowy z elektroniką
+16:24 i wykorzystujecie model sztucznej inteligencji
+do stworzenia opisów produktów na stronę.
+16:30 Jeśli Wasza wewnętrzna baza danych,
+z której model czerpie informacje, zawiera błędy,
+16:35 np. złą pojemność baterii w smartfonie
+albo nieaktualną cenę,
+16:39 model wygeneruje piękny marketingowy opis,
+ale z tymi właśnie błędnymi danymi.
+16:44 To nie tylko wprowadza klientów w błąd,
+16:46 co może prowadzić do zwrotów
+i negatywnych opinii,
+16:49 ale w skrajnych przypadkach
+może Was narazić na zarzuty
+16:52 o stosowanie nieuczciwych praktyk rynkowych.
+16:55 Dbanie o jakość i poprawność danych wejściowych
+to też część Waszej odpowiedzialności.
+17:00 - I na koniec,
+jak dbacie o rozwój i świadomość?
+17:04 To nie jest jednorazowe zadanie.
+17:06 Technologia pędzi.
+17:08 Kluczowe jest,
+żebyście Wy i Wasz zespół stale się szkolili.
+17:11 Organizujcie krótkie spotkania,
+dzielcie się wiedzą.
+17:14 Możecie wprowadzić prosty zwyczaj,
+np. piątek z AI,
+17:18 gdzie przez 15 minut na spotkaniu zespołu
+każdy dzieli się jednym nowym narzędziem,
+17:23 które odkrył lub jednym ciekawym zastosowaniem,
+które przetestował w tym tygodniu.
+17:26 To buduje kulturę ciekawości,
+ale też odpowiedzialności.
+17:30 - Zespół.
+17:31 Wprowadź zasady i dbaj o rozwój.
+17:34 Ustalam kilka prostych
+i zrozumiałych zasad korzystania z AI.
+17:38 Mam zasady weryfikacji przez człowieka
+17:40 wszystkich kluczowych informacji
+wygenerowanych przez sztuczną inteligencję.
+17:44 Dbam o rozwój kompetencji w zakresie AI w zespole
+i wprowadzam praktyki dzielenia się wiedzą.
+17:49 - Przeszłyśmy przez cztery filary
+myślenia o sztucznej inteligencji w Waszej firmie.
+17:53 Od oceny dostawcy przez kwestie danych wrażliwych,
+17:56 zagadnienia własności,
+aż po kulturę w zespole.
+17:59 - Jak widzicie, nie ma tu
+gotowych odpowiedzi, ale są właściwe pytania.
+18:03 A umiejętność ich zadawania
+to Wasza największa przewaga w świecie,
+18:06 który tak szybko się zmienia.
+18:08 - Oczywiście nie na wszystkie pytania
+da się znaleźć odpowiedź w prosty sposób.
+18:11 I to jest moment,
+żeby zwrócić się do eksperta.
+18:15 - Na koniec przygotowałyśmy dla Was
+krótką listę kontrolną.
+18:18 To Wasza ściągawka.
+18:20 Zanim Wy lub Wasz zespół zaczniecie korzystać
+18:22 z nowego narzędzia
+opartego na sztucznej inteligencji,
+18:25 przejdźcie przez te punkty.
+18:27 - Dostawca.
+Zanim zaufasz, zweryfikuj.
+18:30 Sprawdź dostawcę, jego regulamin,
+politykę prywatności i bezpieczeństwa.
+18:34 Traktuj go jak kluczowego partnera biznesowego.
+18:38 - Dane.
+Zanim użyjesz, postaw granicę.
+18:42 Zidentyfikuj najcenniejsze informacje
+18:44 i zweryfikuj, czy polityka dostawcy
+zapewnia odpowiednią ochronę.
+18:47 - Treści.
+Zweryfikuj własność, potwierdź zakres.
+18:51 Potwierdź w regulaminie,
+kto jest właścicielem wygenerowanej treści
+18:55 lub czy dostawca udzielił licencji.
+W jakim zakresie.
+18:58 Następnie zweryfikuj wynik.
+19:00 Sprawdź fakty i otoczenie.
+19:02 - Zespół.
+Wprowadź zasady i dbaj o rozwój.
+19:05 Spisz zasady w prostym dokumencie,
+ale pamiętaj, że technologia stale się zmienia.
+19:10 Zapewnij regularne szkolenia, by Twój zespół
+był zawsze na bieżąco z nowymi narzędziami
+19:14 i potrafił z nich mądrze i bezpiecznie korzystać.
+19:18 - Dziękujemy Wam za poświęcony czas.
+19:20 Mamy nadzieję, że ta lekcja pomoże Wam
+19:22 bezpiecznie i odpowiedzialnie
+korzystać z niesamowitych możliwości,
+19:25 jakie daje sztuczna inteligencja.
+19:28 - Pytajcie, analizujcie
+i podejmujcie świadome decyzje.
+19:31 Powodzenia!

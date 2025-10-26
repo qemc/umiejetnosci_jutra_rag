@@ -1,0 +1,169 @@
+00:06 Trenujemy model,
+wdrażamy go do systemu i co dalej?
+00:10 Czy może już uznać, że AI działa poprawnie?
+00:13 Oczywiście, że nie.
+00:14 Samo wdrożenie to dopiero początek.
+00:17 Teraz kluczowe jest monitorowanie,
+00:19 sprawdzanie,
+czy model działa zgodnie z oczekiwaniami
+00:22 i czy faktycznie generuje wartość biznesową.
+00:25 Załóżmy, że dla firmy e-commerce
+wytrenowaliśmy model,
+00:28 który ma przewidywać
+prawdopodobieństwo zwrotu zamówionego produktu.
+00:31 Średnia stopa zwrotu wynosi 10%.
+00:34 Naszym celem jest stworzenie modelu,
+który podpowie nam,
+00:37 które zamówienia są zagrożone zwrotem,
+zanim to się stanie,
+00:40 co pozwoli firmie
+lepiej zarządzać logistyką i obniżyć koszty.
+00:45 Po wdrożeniu modelu sprawdzamy jego skuteczność
+i okazuje się, że ma 90% accuracy.
+00:50 Brzmi świetnie, prawda?
+00:52 Problem w tym, że po wdrożeniu
+nie widzimy żadnej poprawy wskaźnika zwrotów.
+00:56 Co poszło nie tak?
+00:59 Nasz model przewiduje
+brak zwrotu w 100% przypadków,
+01:03 co oznacza, że myli się w 10%,
+01:05 czyli dokładnie tyle,
+ile wynosi średnia stopa zwrotów.
+01:08 Czyli tak naprawdę
+nie robi nic poza powielaniem statystyki.
+01:11 Nie wyłapuje ryzykownych zamówień,
+01:13 tylko zakłada,
+że każdy klient zatrzyma swój produkt.
+01:16 To świetny przykład tego,
+dlaczego accuracy nie jest zawsze
+01:20 dobrą metryką oceny skuteczności modelu.
+01:22 Accuracy mierzy, ile procent
+wszystkich przewidywań było poprawnych,
+01:26 ale nie mówi nam nic o tym,
+czy model dobrze identyfikuje istotne przypadki.
+01:31 Dlatego w praktyce
+często ważniejsze są precision i recall.
+01:35 Precyzja, precision, mówi nam,
+01:37 jak bardzo możemy ufać
+pozytywnym predykcjom modelu.
+01:40 Jeśli model przewidział,
+że dany klient zwróci produkt,
+01:43 to jak często miał rację?
+01:46 Czułość, czyli recall, mówi, ile rzeczywistych
+zwrotów model był w stanie poprawnie przewidzieć.
+01:51 Czy rzeczywiście wykrywa
+większość problematycznych zamówień?
+01:54 W naszym przypadku
+dużo bardziej istotna jest czułość.
+01:57 Chcemy, aby model
+rzeczywiście wykrywał zagrożone zamówienia.
+02:00 Jeśli czułość jest niska,
+to model ignoruje zwroty,
+02:03 a my nie jesteśmy w stanie
+podjąć żadnych działań zapobiegawczych.
+02:07 To która metryka ma większe znaczenie,
+zależy od zastosowania.
+02:10 W modelach antyfraudowych dla banków
+precyzja jest kluczowa.
+02:14 Lepiej oznaczyć mniej transakcji jako podejrzane,
+02:17 ale mieć pewność,
+że są to faktycznie próby oszustwa.
+02:20 Natomiast w diagnostyce medycznej
+liczy się czułość.
+02:23 Lepiej wysłać
+kilka zdrowych osób na dodatkowe badania
+02:26 niż przeoczyć pacjenta z poważną chorobą.
+02:29 Podsumowując, accuracy to jedna z najczęściej
+nadużywanych metryk przez dostawców AI.
+02:33 Może brzmieć dobrze w prezentacjach,
+02:35 ale w rzeczywistości nie zawsze mówi nam,
+czy model spełnia swoje zadanie.
+02:38 Dlatego warto patrzeć szerzej i analizować,
+czy model naprawdę przynosi wartość biznesową,
+02:43 czy tylko wygląda dobrze w statystykach.
+02:45 Precision i recall mogą wydawać się
+nieintuicyjne na pierwszy rzut oka,
+02:49 ale są niezwykle istotne
+w ocenie skuteczności modeli AI.
+02:51 Zachęcam do samodzielnego zgłębienia tych metryk,
+02:54 ponieważ ich zrozumienie
+pozwala lepiej interpretować wyniki modeli
+02:57 i podejmować świadome decyzje o ich optymalizacji.
+03:01 Warto pytać o precision i recall,
+ale to nie one decydują o sukcesie modelu.
+03:06 Czy system rekomendacji
+faktycznie zwiększa sprzedaż?
+03:09 Czy model oceny ryzyka kredytowego
+rzeczywiście pozwala podejmować lepsze decyzje?
+03:14 Czy chatbot obsługi klienta
+oszczędza czas i poprawia jakość obsługi?
+03:18 Czy może sprawia,
+że klienci częściej dzwonią na infolinie?
+03:21 Monitorowanie AI to ciągły proces.
+03:23 Dane się zmieniają,
+zachowania użytkowników się zmieniają,
+03:26 więc jeśli nie będziemy stale analizować wyników,
+możemy skończyć z systemem,
+03:30 który działa poprawnie pod względem technicznym,
+03:33 ale jest całkowicie bezużyteczny
+z biznesowego punktu widzenia.
+03:38 Monitorowanie modelu to nie koniec.
+03:40 To dopiero początek kolejnej iteracji,
+ale AI nie jest systemem,
+03:44 który budujemy raz i zapominamy.
+03:46 Dane się zmieniają,
+użytkownicy się zmieniają,
+03:48 a nasz model musi się do tego dostosowywać.
+03:52 Po analizie wyników na produkcji
+wracamy do definicji problemu.
+03:56 Czy model faktycznie
+rozwiązuje pierwotnie założony problem?
+03:59 Czy może zmieniły się potrzeby biznesowe?
+04:02 Może odkryliśmy nowe wzorce w danych
+04:04 albo zauważyliśmy, że użytkownicy
+inaczej korzystają z systemu niż zakładaliśmy.
+04:09 To moment, w którym uczymy się na błędach
+i udoskonalamy nasz model.
+04:14 Możemy poprawić dane wejściowe,
+dostroić hiper parametry,
+04:17 zmodyfikować funkcje kosztu
+lub nawet zmienić całe podejście do problemu.
+04:22 Cykl życia projektu AI to proces iteracyjny,
+niekończąca się pętla testowania,
+04:27 poprawiania i dostosowywania do rzeczywistości.
+04:31 Im szybciej przechodzimy przez ten cykl,
+tym lepiej.
+04:34 AI działa najlepiej wtedy, gdy nie traktujemy go
+jako statycznego rozwiązania,
+04:38 ale jako dynamiczny system uczący się wraz z nami.
+04:41 Bo na końcu dnia nie chodzi o to,
+by mieć dobry model,
+04:45 ale o to, by dostarczać realną wartość biznesową
+i podejmować coraz lepsze decyzje.
+04:52 Na koniec chciałbym zostawić Was
+z jedną kluczową myślą.
+04:55 Bądźcie kreatywni.
+04:56 Sztuczna inteligencja
+to nie tylko matematyka, modele i kod.
+04:59 AI to przede wszystkim
+narzędzie do rozwiązywania problemów –
+05:03 w biznesie, w nauce, w codziennym życiu.
+05:06 Nie trzeba znać się na matematyce,
+by pracować z AI.
+05:09 Trzeba rozumieć, jakie pytania zadawać
+i jakie problemy warto rozwiązywać.
+05:13 Najlepsze projekty AI powstają nie tam,
+gdzie ludzie perfekcyjnie znają algorytmy,
+05:18 ale tam, gdzie potrafią połączyć
+wiedzę techniczną z biznesową intuicją
+05:22 i kreatywnym myśleniem.
+05:24 Eksperymentujcie, uczcie się,
+kwestionujcie wyniki, iterujcie.
+05:28 AI to nie magia.
+05:30 To narzędzie, które działa najlepiej,
+05:32 kiedy dobrze rozumiemy
+jego możliwości i ograniczenia.
+05:36 To, co naprawdę ma znaczenie, to umiejętność
+mądrego korzystania z tej technologii.
+05:41 Dzięki za wspólną podróż.
+05:43 Teraz czas wykorzystać to w praktyce.

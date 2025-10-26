@@ -1,0 +1,211 @@
+00:06 W tej lekcji przejdziemy do Google Meet
+00:08 i zobaczymy, jak Gemini może nam pomagać
+podczas naszych wideorozmów.
+00:13 Podepnijmy się do spotkania testowego.
+00:21 Jesteśmy w pokoju,
+w którym możemy się przygotować na nasze spotkanie
+00:25 i już z tej pozycji
+możecie Gemini wykorzystać na parę sposobów,
+00:31 nawet bez wchodzenia głęboko w spotkanie.
+00:33 Zobaczmy tak.
+00:35 Pierwsza rzecz,
+mamy możliwość zastosowania tła i efektów.
+00:40 Wybierając tę opcję
+pojawi nam się po prawej stronie zakładka,
+00:43 w której mamy do dyspozycji tła,
+filtry i różnego typu zmienne,
+00:50 które poprawią jakość naszej kamery,
+oświetlenia lub innych elementów.
+00:55 W pierwszym okienku
+oczywiście możemy zmienić sobie tło
+00:59 zgodnie z pełną funkcjonalnością Meet
+01:01 na różne tła,
+które są już dla nas przygotowane,
+01:05 ale możemy też kliknąć wygeneruj tło,
+01:09 wpisać naszego prompta.
+01:27 Możemy wybrać typ generowania,
+jaki nas interesuje,
+01:32 czyli przykładowo mamy jakieś gotowe sceny,
+ale ja w tym wypadku pozostanę bez sceny
+01:38 i zostawię tylko mojego prompta.
+01:40 Wybiorę Create Samples.
+01:44 Przez około 20 najbliższych sekund
+wygeneruje się kilka propozycji
+01:49 i będę za chwilę mógł wybrać
+jedno z wygenerowanych specjalnie dla mnie.
+01:53 Zobaczcie, mamy opcje dostępne.
+02:01 I teraz moje tło jest jeszcze bardziej
+futurystyczne niż było dotychczasowe.
+02:06 To jest pierwsza rzecz,
+w której użyjemy Gemini'a dzisiaj.
+02:10 Druga,
+możemy wejść w zakładkę Appearance
+02:14 i tutaj zobaczcie,
+że mamy dostępnych kilka różnych funkcjonalności,
+02:19 które są właśnie wspierane przez naszego AI.
+02:22 Mamy na przykład Portrait touch-up.
+02:25 To jest opcja,
+która pozwala nam poprawić jakość naszej skóry.
+02:29 Czyli możemy tutaj wybrać,
+czy chcemy, żeby nasza skóra była smooth.
+02:33 Zobaczcie,
+nie mam zmarszczek prawie.
+02:35 Mogę wybrać opcję Subtle,
+czyli taką delikatną
+02:39 i w tym momencie
+zostaną usunięte jakieś nierówności,
+02:42 niedoskonałości z mojej skóry.
+02:44 Lub po prostu to wyłączyć
+i mam wtedy skórę dokładnie taką,
+02:48 jaką kamera ją odbiera.
+02:49 Mogę też uruchomić Studio lighting,
+czyli oświetlenie studyjne.
+02:55 Mamy tutaj możliwość wybrania
+albo opcji automatycznej
+02:59 i w tym momencie
+zostanie dostosowana opcja w sposób taki,
+03:03 żeby oświetlenie
+pasowało do mojego tła i wyglądu.
+03:06 Albo mogę wejść w Custom
+03:08 i zobaczcie, że teraz w tej opcji Custom
+mam tutaj takie wirtualne kontrolki,
+03:13 gdzie ma się znajdować światło numer 1,
+gdzie ma się znajdować światło numer 2.
+03:18 Mam możliwość zmiany nasycenia tego światła,
+czy ma być jaśniejsze, czy ciemniejsze.
+03:23 Mogę też zmienić kolor,
+że przykładowo tu chciałbym mieć fioletowy,
+03:28 tu chciałbym mieć niebieski
+i w tym momencie zobaczcie,
+03:31 że to będzie lepiej wyglądało
+z perspektywy tego tła i miasta,
+03:35 które tam się za mną pojawiło.
+03:37 I mogę to też przestawić w taki sposób,
+03:40 żeby w odpowiednich punktach mojej twarzy
+odpowiednie podświetlenie się pojawiło
+03:46 i zobaczcie, że jest to
+rozprowadzone po twarzy w taki sposób,
+03:50 jak normalnie światło by się odbiło
+na trójwymiarowej czaszce w tym wypadku.
+03:55 Mogę też odpalić Studio look.
+03:58 Studio look powoduje, że jeżeli przykładowo
+używacie albo kamerki słabej jakości,
+04:04 albo siedzicie w ciemniejszym pomieszczeniu,
+to w tym momencie
+04:09 wyrówna wszystkie niedoskonałości
+waszej kamery w laptopie czy w telefonie
+04:15 i spowoduje,
+że ten obraz będzie o wiele lepszy.
+04:18 Ja teraz jestem w studio,
+więc niewiele tu jest do poprawy.
+04:21 I ostatnia rzecz,
+która została, to jest opcja framingu.
+04:24 Jeżeli przykładowo
+przestawiłbym mojego laptopa tak,
+04:28 że ja jestem na skraju danej klatki,
+mogę wykorzystać opcję framing do tego,
+04:35 żebym został przycięty
+i umieszczony ponownie w samym centrum obrazu.
+04:40 Dzięki temu osoby,
+które będą po drugiej stronie,
+04:43 będą dokładnie widziały mnie w takim kafelku,
+w takim miejscu, w jakim powinny widzieć.
+04:48 Wyłączę tę opcję.
+04:50 Wrócę do punktu,
+w którym byłem wcześniej.
+04:56 Zamknijmy to.
+04:58 Zobaczcie, że kolejna rzecz,
+05:00 którą możemy zrobić
+przed dołączeniem do spotkania,
+05:03 to jest odpalenie notatek.
+05:05 Klikając tutaj Start możemy zezwolić Geminiowi
+na nasłuchiwanie wszystkiego,
+05:13 co wszyscy po kolei
+na tym spotkaniu będą opowiadać
+05:16 i w ten sposób
+przeanalizowanie treści tego spotkania,
+05:21 zrobienie transkrypcji,
+zebranie wszystkiego w jedną piękną notatkę
+05:26 i uzupełnienie tej notatki
+nawet o wypisane zadania,
+05:30 do których ludzie się
+zobowiązali podczas tego spotkania.
+05:35 Na dzień dzisiejszy
+funkcjonalność Take Notes with Gemini
+05:40 działa natomiast w kilku językach.
+05:42 Mamy tutaj do wyboru język angielski,
+francuski, niemiecki, włoski, japoński,
+05:47 koreański, portugalski i hiszpański.
+05:49 Kolejne języki
+będą się pojawiały w niedalekiej przyszłości.
+05:53 I klikając confirm
+odpaliliśmy automatyczne robienie notatek.
+05:58 Dołączając do spotkania podepniemy się
+06:04 i będziemy już
+w pełni przesłuchiwani przez Gemini,
+06:09 teraz to robienie notatek
+nie ma akurat żadnego znaczenia,
+06:13 bo tak jak wspomniałem
+musiałbym mówić po angielsku, żeby to zagrało,
+06:17 natomiast na anglojęzycznych spotkaniach,
+06:19 właśnie w tym miejscu pojawi Wam się
+06:22 podsumowanie tego, co na spotkaniu
+dotychczasowo zostało opowiedziane,
+06:26 więc jeżeli mieliście moment,
+kiedy nie do końca słuchaliście,
+06:29 to możecie w tym momencie cofnąć się z powrotem,
+zobaczyć w to miejsce
+06:34 i w tym miejscu przejrzeć
+podsumowanie tego, co już zostało omówione.
+06:40 Lub macie też drugą możliwość.
+06:42 Jeżeli byście chcieli, to możecie tutaj kliknąć
+po prawej stronie na opcję „Zapytaj Gemini”.
+06:48 Możecie odpalić panel boczny
+06:51 i w ramach tego panelu bocznego
+możecie zadawać dowolne pytania odnośnie tego,
+06:56 co na tym spotkaniu się działo.
+06:58 Więc możecie przykładowo powiedzieć,
+czy dany temat był już omawiany i przez kogo,
+07:04 a jeżeli tak,
+to jaki był wynik tego omówienia.
+07:08 I w tym momencie zostanie tutaj
+dla Was przygotowane podsumowanie.
+07:11 Wspomniałem, że na dzień dzisiejszy
+robienie notatek ze spotkań
+07:16 jest możliwe w tych siedmiu językach,
+które Wam wymieniłem.
+07:20 Natomiast jeżeli dzisiaj
+chcielibyście trochę oszukać system
+07:23 i tak czy inaczej przygotować sobie
+w miarę automatyczną notatkę ze spotkania,
+07:28 możecie to zrobić w trochę inny sposób.
+07:31 Pamiętajcie, że każde spotkanie
+prowadzone na Meet możecie nagrywać.
+07:36 Możecie wejść tutaj w kropki na dole,
+07:38 wybrać recording,
+07:41 z tej pozycji odpalić nagrywanie.
+07:48 Spotkanie od tego momentu będzie nagrywane,
+07:52 a po zakończeniu spotkania
+zostanie Wam umieszczony na Waszym Dysku Google
+07:58 plik z nagraniem.
+07:59 I teraz, pomimo tego, że notatek
+np. po polsku dzisiaj bezpośrednio nie zrobicie,
+08:04 to możecie wejść na Dysk Google,
+możecie odszukać to nagranie
+08:08 i na dysku Google
+możecie wykorzystać side panel do tego,
+08:12 żeby przeanalizować nagranie
+i wyciągnąć z niego kluczowe wnioski,
+08:17 elementy takie jak zadania
+lub wykorzystać jakiś prompt,
+08:22 który sami sobie stworzycie, napiszecie,
+08:24 do tego, żeby to spotkanie
+automatycznie Wam się podsumowało.
+08:28 Więc to jest dobry workaround
+w oczekiwaniu na to,
+08:32 aż oficjalna funkcjonalność
+będzie dla Was dostępna po polsku.
+08:35 To tyle z Meeta,
+a teraz przejdźmy do Dysku Google
+08:38 i zobaczmy,
+jak faktycznie możemy analizować pliki na dysku.

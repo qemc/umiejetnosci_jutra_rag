@@ -1,0 +1,119 @@
+00:06 Większość osób z waszej branży,
+otoczenia czy nawet miejsca pracy,
+00:11 może nawet nie słyszało o GEN AI.
+00:13 Wiele z nich spróbowało napisać jakiegoś prompta
+00:17 i użyć tego do maila.
+00:20 Bardzo mało osób jednak
+jeszcze używa AI regularnie w pracy,
+00:25 a jeszcze mniej stosuje
+zaawansowane techniki promptowania,
+00:30 o których zaraz opowiem.
+00:32 Jeśli chcecie być najlepsi w korzystaniu z AI,
+to teraz warto się skupić.
+00:36 Jedną z technik jest wykorzystanie
+wyniku jednego prompta,
+00:41 jako kontekst w kolejnym poleceniu dla modelu.
+00:45 Nazywamy to prompt chainingiem –
+inaczej ciągiem podpowiedzi.
+00:50 Prompt chaining prowadzi narzędzie AI
+przez serię połączonych ze sobą promptów,
+00:57 dodając kolejne zadania i warstwy kontekstowe.
+01:02 Połączone prompty sprawiają,
+że pomagamy modelowi
+01:06 rozwiązać skomplikowane problemy,
+rozbijając je na mniejsze części
+01:12 i rozwiązując je później krok po kroku.
+01:15 Taki ciąg podpowiedzi
+tworzy się w trzech krokach.
+01:21 Zacznij od podzielenia
+złożonego zadania na logiczne kroki.
+01:25 Skonstruuj prompt do każdego kroku
+i użyj danych wyjściowych z jednego promptu
+01:32 jako danych wejściowych do następnego,
+01:35 iterując po drodze aż do ukończenia zadania.
+01:39 Chain prompting to świetna technika
+na bardziej zaawansowane problemy.
+01:45 Oto parę podpowiedzi ode mnie na temat tego,
+jak wycisnąć z chain promptingu więcej.
+01:52 Po pierwsze, zdefiniuj sobie punkty kontrolne,
+01:56 czyli okresowo proś model o krótkie podsumowanie
+ogólnego celu Twojego pytania.
+02:04 Po drugie, praca z podzadaniami.
+02:07 Podziel bardzo złożone zadania
+na jeszcze mniejsze podzadania.
+02:14 Po trzecie, podsumowanie i przekierowanie.
+02:18 Jeśli zauważysz, że model odbiega
+od pierwotnego celu Twojego pytania,
+02:24 podsumuj najważniejsze informacje,
+które model zebrał do tej pory
+02:28 i przekieruj je w kolejnym prompcie
+z powrotem do głównego celu.
+02:35 Istnieje również technika promptowania
+Chain of Thought, łańcuch myśli,
+02:41 w której sekwencja,
+którą przed chwilą przeszliśmy,
+02:45 jest obsłużona jednym,
+bardziej rozbudowanym promptem.
+02:51 W prompcie tym podajemy kroki
+02:54 i pewien tok rozumowania
+potrzebny do rozwiązania podobnego problemu.
+03:01 Rozwiązanie tego podobnego problemu
+03:04 również polegało będzie
+na przejściu sekwencji logicznych kroków,
+03:10 które w poprzedniej technice
+wykonywaliśmy jako osobne prompty.
+03:17 W technice Chain of Thought zakładamy,
+że model zastosuje podobny tok rozumowania
+03:24 i obsłuży wszystkie kroki jednym promptem.
+03:29 Stosując te sposoby
+zwiększamy szansę na prawidłową odpowiedź
+03:35 w przypadku zadań
+wymagających większego wysiłku intelektualnego.
+03:40 Na koniec zostawiłem dla Was coś specjalnego,
+czyli obrazy,
+03:45 a dokładniej generowanie obrazów, ilustracji,
+czy też zdjęć do dowolnego zastosowania.
+03:52 W materiałach na stronę, do prezentacji,
+w kampaniach czy do mediów społecznościowych.
+04:00 Dobry prompt pod obrazek
+zawiera to wszystko, co już wiecie,
+04:05 czyli precyzyjny opis czego oczekujemy.
+04:08 Plus cztery dodatkowe rzeczy.
+04:11 Styl obrazka.
+04:13 Np. chcemy, żeby nasze zdjęcie
+było wygenerowane jako fotorealistyczne.
+04:18 Drugie to preferowana kolorystyka.
+04:22 Np. chcemy,
+żeby nasze zdjęcie było czarno-białe.
+04:26 Trzecie to dodatkowe parametry.
+04:28 Jak na przykład chcemy,
+żeby zdjęcie było w proporcjach 16 na 9.
+04:33 I czwarte – perspektywa.
+04:36 Chcemy, żeby nasze zdjęcie było z lotu ptaka.
+04:41 Generatywna AI może wygenerować
+oczywiście o wiele, wiele więcej.
+04:47 Mowa tutaj m.in. o tabelach,
+prezentacjach, mailach oraz arkuszach.
+04:55 Więcej o nich i innych kreatywnych elementach,
+dowiecie się w dalszej części programu.
+05:02 Gratulacje! Dotarliście do końca.
+05:05 Zdaję sobie sprawę, że niektórym mogą
+głowy parować od ilości wiedzy i nowych pojęć.
+05:11 Dlatego gdy już ochłoniecie
+i będziecie chcieli poeksperymentować z Gen AI,
+05:16 to możecie zajrzeć do przygotowanego dla Was
+pięcioetapowego schematu promptowania.
+05:23 Możecie go teraz pobrać na swoje telefony,
+komputery, tablety, by mieć go pod ręką.
+05:30 Możecie też wrócić
+do tej lekcji w dowolnym czasie.
+05:34 Generatywna sztuczna inteligencja
+może zrobić dla Was bardzo wiele rzeczy,
+05:39 ale jednej na pewno nie zrobi.
+05:41 Nie zrobi pierwszego kroku.
+05:43 Nie napisze pierwszego prompta.
+05:46 Tutaj piłka jest po Waszej stronie.
+05:49 Dziękuję za Waszą uwagę
+i życzę jak najwięcej frajdy z odkrywania,
+05:54 eksperymentowania i iterowania
+z generatywną sztuczną inteligencją.

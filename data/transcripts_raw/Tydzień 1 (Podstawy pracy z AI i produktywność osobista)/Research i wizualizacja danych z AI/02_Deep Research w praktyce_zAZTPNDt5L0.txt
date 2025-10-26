@@ -1,0 +1,219 @@
+00:06 Zacznijmy od przykładu osobistego,
+w którym wykorzystałem deep research.
+00:10 Na kolejny rok zaplanowałem zrealizowanie
+jednego z najbardziej wymagających wyzwań
+00:16 dla amatorów kolarstwa.
+00:18 Supermaratona des Dolomites.
+00:20 Ponad 8 tysięcy przewyższenia
+na dużych wysokościach w Dolomitach.
+00:26 To będzie bardzo duże wyzwanie
+dla niedzielnego amatora jak ja.
+00:30 Dlatego chciałbym
+podejść do tematu profesjonalnie,
+00:33 dać sobie jakąkolwiek szansę
+i uzbroić się w całą dostępną teorię
+00:37 oraz najświeższe wskazówki od zawodowców,
+00:40 dotyczące stricte treningu
+pod kolarstwo górskie na dużych wysokościach.
+00:45 Sprawdźmy, jak jako laik mogę w kilka minut
+zbudować profesjonalny przegląd
+00:51 ustrukturyzowanej,
+najświeższej wiedzy w tym temacie.
+00:54 Przechodzimy do Gemini
+i z górnego menu wybieramy model 2.5 Pro.
+01:03 Następnie w okienku czatu
+zaznaczamy funkcję Deep Research.
+01:09 Teraz stworzymy prompt
+zawierający wszystkie kluczowe elementy:
+01:13 rolę, cel, kontekst oraz format i ograniczenia.
+01:18 Prompt przygotowałem już wcześniej,
+więc teraz go wkleję.
+01:22 Jak widzicie, rozpoczynam mój prompt
+od zadania roli dla narzędzia.
+01:29 Jako naukowiec specjalizujący się
+w treningu kolarskim i profesjonalny trener,
+01:34 następnie określam cel analizy,
+01:37 przygotuj kompleksowy
+przegląd literatury naukowej w języku angielskim
+01:42 na temat metod treningowych do wyścigów szosowych
+w wysokich górach z ekstremalnymi przewyższeniami.
+01:49 Warto zwrócić uwagę, że już tutaj wskazuję,
+01:51 które źródła
+będą dla mnie najbardziej wartościowe.
+01:55 Mówię o literaturze naukowej
+dostępnej na całym świecie w języku angielskim.
+02:00 Następnie określamy kontekst zadania.
+02:03 Przegląd ten posłuży do przygotowania
+do Supermaratona des Dolomites,
+02:08 amatorskiego wyzwania kolarskiego w Dolomitach.
+02:12 Następnie możemy dać wskazówki
+dotyczące formatu oraz ograniczenia.
+02:18 Dołącz praktyczny 6-miesięczny plan treningowy
+02:22 skierowany do kolarza
+na poziomie średnio zaawansowanym.
+02:25 Uwzględnij najnowsze,
+to znaczy z ostatnich dwóch lat,
+02:29 rekomendacje treningowe od profesjonalnych
+kolarzy i trenerów z całego świata,
+02:34 dostępne na YouTube,
+w mediach społecznościowych
+02:37 i w profesjonalnych blogach.
+02:38 W przypadku Deep Research bardzo ważne jest,
+02:42 aby wskazać źródła informacji,
+na których nam najbardziej zależy.
+02:46 Dla mnie wiem, że ogromną skarbnicą wiedzy
+są materiały na YouTube,
+02:53 których obejrzenie zajęłoby wiele godzin.
+02:55 Chcę, żeby narzędzie przejrzało je dla mnie
+i podsumowało w formie raportu.
+03:01 Przygotowując wasze raporty, pamiętajcie,
+03:05 żeby już na etapie promptu wskazać
+najbardziej wartościowe źródła informacji,
+03:09 na których Wam zależy.
+03:11 Mogą to być opinie innych
+na temat danego produktu,
+03:14 artykuły stricte naukowe,
+czy raporty branżowe.
+03:19 Prompt jest gotowy,
+więc rozpoczynamy wyszukiwanie.
+03:25 W tej chwili system
+przygotuje dla nas plan badania i analizy,
+03:32 którą będzie chciał przeprowadzić.
+03:34 Ten plan możemy zatwierdzić lub zmodyfikować.
+03:39 Poczekajmy na propozycję narzędzia.
+03:43 Widzimy już gotowy plan badania.
+03:45 Pokażę Wam, jak go zmodyfikować,
+aby osiągnąć jak najlepsze rezultaty.
+03:50 Poświęćmy temu chwilę,
+03:51 aby uzyskać jak najlepszy wynik
+już w pierwszym podejściu.
+03:56 W zaproponowanym badaniu widzę,
+że narzędzie uwzględniło wszystkie moje wskazówki,
+04:04 więc bierze pod uwagę zarówno
+analizę anglojęzycznej literatury naukowej,
+04:10 jak również przeszukuje
+popularne platformy YouTube, blogi,
+04:15 media społecznościowe,
+w poszukiwaniu najnowszych porad od trenerów.
+04:21 Analizuje specyfikę
+stricte tego wyścigu, jego charakterystykę,
+04:26 aby dobrać wiedzę oraz trening
+w jak najlepszy sposób pod to konkretne wyzwanie.
+04:34 Widzę, że również przygotował
+strategie żywieniowe na sam dzień wyścigu.
+04:40 Mając cały plan,
+chętnie chciałbym rozbudować tę część,
+04:45 aby również otrzymać rekomendacje
+dotyczące żywienia na cały okres treningu.
+04:51 Poproszę na tym etapie Gemini o to,
+aby dodał ten punkt do przeprowadzonej analizy.
+05:02 W tej chwili Gemini uwzględnia moją uwagę
+i do planu badania doda punkt, którego brakowało.
+05:13 OK, mam już gotowy plan badania.
+05:19 Zostały ujęte moje dodatkowe wskazówki.
+05:24 W tej chwili możemy rozpocząć
+wyszukiwanie i przygotowywanie analizy.
+05:31 W zależności od złożoności tematu
+oraz liczby przeszukiwanych źródeł
+05:35 przygotowanie tego raportu może zająć od kilku,
+maksymalnie do kilkunastu minut,
+05:42 w zależności od narzędzia, z którego korzystamy.
+05:45 Uruchomiliśmy wyszukiwanie.
+05:47 W tej chwili system
+przeszuka wszystkie nasze źródła,
+05:50 co zajmie mu od kilku do kilkunastu minut,
+05:52 w zależności od tego,
+jak wiele źródeł zidentyfikował
+05:56 oraz jak złożona jest analiza.
+05:59 Widzimy już, że badanie się rozpoczęło
+i narzędzie zaczęło przeszukiwanie źródeł,
+06:07 które zaplanowało.
+06:10 Podczas pracy możemy na bieżąco obserwować,
+jakie zadania wykonuje dla nas system.
+06:16 Po rozpoczęciu badania
+przeszedł przez kluczowe obszary badawcze,
+06:20 zdefiniował plan badania,
+zebrał wstępną wiedzę na zadany temat,
+06:27 zaczął zbierać szczegóły dotyczące kontekstu,
+który mu zadałem i Supermaratony des Dolomites
+06:35 oraz następnie przeszedł
+do dalszych kroków badawczych,
+06:38 czyli już pogłębienia wiedzy podstawowej,
+którą udało mu się zebrać w danym temacie.
+06:45 W tej chwili analizuje
+postęp w badaniach naukowych,
+06:49 szczegóły trasy Supermaratony
+06:52 oraz szuka jakich jeszcze informacji
+brakuje mu do przygotowania finalnego raportu.
+06:58 Widzimy, że na tym etapie przechodzi
+przez wszystkie strony stricte kolarskie
+07:05 dotyczące zarówno charakterystyki trasy,
+jak i wskazówek treningowych.
+07:10 Jak widzimy, poziom szczegółowości analizy
+jest naprawdę głęboki.
+07:17 System w tej chwili analizuje profile podjazdów
+dla całej trasy Supermaratona des Dolomites,
+07:25 aby na podstawie ich wyciągnąć wnioski
+dla ustrukturyzowania najlepszego treningu.
+07:33 Po kilku minutach raport jest już gotowy.
+07:36 Spójrzmy, co narzędzie dla nas przygotowało.
+07:39 Widzimy wprowadzenie do tematu
+oraz bardzo dogłębne przeanalizowanie
+07:45 całej trasy supermaratony,
+łącznie ze wszystkimi podjazdami, przełęczami,
+07:49 średnim nachyleniem i kluczowymi informacjami,
+07:53 zarówno do pokonania tego dystansu,
+07:56 jak również do przygotowania
+specyficznego treningu pod to wyzwanie.
+07:59 Następnie system przeszedł
+przez fundamentalne zasady treningu,
+08:05 analizując wszystkie podejścia
+i rekomendując metodę treningową
+08:10 najlepiej dopasowaną do tego wyzwania.
+08:12 Widzimy również całe uzasadnienie naukowe
+wraz z podaniem źródeł oraz wyników badań.
+08:19 Mamy praktyczne zastosowanie,
+08:21 jak przekuć tę teorię
+na praktykę i konkretny trening.
+08:27 Widzę tutaj również deep dive
+na dostosowanie treningu do przygotowania
+08:35 do jazdy na dużych wysokościach
+08:38 oraz bardzo dokładne
+omówienie strategii żywieniowej na wyścig.
+08:45 Spójrzmy również,
+czy mamy sześciomiesięczny plan treningowy,
+08:49 o który prosiłem.
+08:51 Widzę tutaj rozpisane fazy treningowe
+oraz rozbicie na konkretne miesiące,
+08:59 jak również konkretne dni w tygodniu.
+09:03 Wydaje się,
+że narzędzie o niczym nie zapomniało
+09:06 i mamy wszystkie elementy, o które prosiliśmy.
+09:09 O, i na sam koniec widzę również
+dodaną strategię żywieniową na okres treningu,
+09:15 o którą specyficznie poprosiłem
+na fazie modyfikowania planu badania.
+09:20 Teraz możemy sprawdzić źródła
+i pogłębić dany temat
+09:24 lub wyeksportować gotowy raport
+do Dokumentów Google.
+09:28 Dla takiego przeglądu
+mogę również wygenerować podsumowanie audio
+09:33 do odsłuchania np. w drodze do pracy.
+09:36 To bardzo obszerny dokument, więc zobaczmy
+jak mogę stworzyć podsumowanie audio,
+09:43 które będę mógł odsłuchać w dowolnym momencie.
+09:47 Widzę, że nasze podsumowanie audio
+jest już gotowe.
+09:51 Odtwórzmy fragment,
+żeby zobaczyć jak brzmi.
+09:57 - Badania pokazują, że to zwłaszcza
+u wytrenowanych osób daje lepsze efekty
+10:02 niż takie ciągłe męczenie się w okolicach progu.
+10:04 Poprawia się moc,
+próg mleczanowy, ogólnie wydolność.
+10:08 - Rozumiem.
+10:10 - Widzę,
+że podsumowanie audio zadziałało całkiem nieźle.
+10:13 Mam już gotowy plik,
+który odsłucham jutro w drodze do pracy.

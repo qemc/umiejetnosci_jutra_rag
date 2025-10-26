@@ -1,0 +1,182 @@
+00:05 Cześć.
+00:06 Poznaliście już teoretyczne podstawy
+generatywnej AI i promptowania.
+00:11 Teraz przechodzimy do praktyki.
+00:14 - Zanim jednak zaczniemy,
+ważna informacja organizacyjna.
+00:18 Ta lekcja ma charakter podstawowy.
+00:20 Skupimy się w niej
+na wprowadzeniu do interfejsu chatbotów AI
+00:24 i ich podstawowych funkcji.
+00:25 - Jeśli w tej materii czujecie się już pewnie,
+00:29 wiecie jak pracować z tymi narzędziami
+i personalizować ich ustawienia,
+00:33 śmiało przejdźcie do kolejnych,
+bardziej zaawansowanych lekcji.
+00:38 Ale jeśli jednak chcecie usystematyzować swoją
+wiedzę lub dopiero zaczynacie swoją przygodę z AI,
+00:44 jesteście w idealnym miejscu.
+00:46 - Wspólnie z Cezarym
+będziemy pracować na przykładzie Gemini,
+00:50 ale pamiętajcie,
+że zasady są uniwersalne.
+00:53 Niezależnie od tego, czy używacie
+ChatGPT, Claude czy innego narzędzia,
+00:58 ich logika działania jest bardzo podobna.
+01:01 - No więc zaczniemy od interfejsu czatu.
+01:04 - To, co widzicie,
+jest naszym centrum dowodzenia.
+01:09 Na dole mamy pole do wpisywania poleceń,
+czyli promptów.
+01:13 Powyżej znajduje się okno, w którym już za moment
+będzie się toczyć cała nasza rozmowa z AI.
+01:19 Po lewej stronie zaś mamy panel z historią
+wszystkich naszych dotychczasowych rozmów.
+01:25 I ta historia po kilku dniach
+potrafi się mocno zapełnić.
+01:30 Co z tym zrobić?
+01:31 - Te ważniejsze konwersacje
+możemy przypiąć na górze listy,
+01:35 żeby mieć je zawsze pod ręką.
+01:37 Jak widzicie w menu,
+możemy też edytować ich nazwy
+01:40 dla łatwiejszej organizacji w przyszłości.
+01:42 Ja osobiście często z tego korzystam.
+01:44 Gdy robi nam się już naprawdę dużo konwersacji,
+wtedy niezbędna staje się wyszukiwarka.
+01:50 W przypadku ChatGPT
+możecie natomiast porządkować swoje czaty,
+01:54 ale też pliki czy instrukcje
+w tak zwanych projektach.
+01:58 - No dobrze, czyli wiemy już,
+gdzie prowadzić i jak porządkować nasze rozmowy.
+02:04 Porozmawiajmy teraz o silniku,
+który za tym wszystkim stoi.
+02:08 A czy zawsze rozmawiamy z tym samym modelem AI?
+02:12 - Nie zawsze.
+02:13 Mamy wybór i warto go znać.
+02:15 Zazwyczaj możemy przełączać się
+między co najmniej dwoma modelami.
+02:19 W Gemini, jak widzicie klikając
+w lewym górnym rogu, jest to model Flash…
+02:23 - Czyli sprinter do prostych i szybkich zadań,
+02:27 jak przekształcenie notatek ze spotkania
+w przejrzystą listę zadań.
+02:30 - Oraz model Pro…
+02:32 - Czyli analityk do bardziej złożonych problemów,
+02:35 jak na przykład stworzenie
+strategii marketingowej na kolejny rok.
+02:38 - Co ważne, mocniejszy model Pro
+jest dostępny również w wersji bezpłatnej,
+02:42 choć może mieć
+pewne ograniczenia w liczbie zapytań.
+02:45 - Przy wyborze modelu możecie też
+zobaczyć oznaczenia np. 2,5.
+02:50 To oznaczenia wersji modelu.
+02:52 Im wyższa liczba, tym nowsza wersja.
+02:55 - I to już jest pewien standard rynkowy.
+02:57 Zarówno Claude, jak i ChatGPT
+również oferują użytkownikom podobny wybór
+03:01 między szybszym, podstawowym modelem,
+a tym mocniejszym, bardziej analitycznym.
+03:06 - A co jeśli chcemy, żeby model
+odpowiadał nam zawsze w konkretnym tonie?
+03:11 Albo pamiętał ważne dla nas informacje,
+03:14 bez potrzeby przypominania mu o tym
+za każdym razem w nowym czacie?
+03:18 - Jedną z opcji jest dodanie informacji o sobie,
+swoich preferencjach i oczekiwaniach względem AI,
+03:25 w ustawieniach narzędzia.
+03:26 W Gemini możecie to zrobić
+w sekcji „zapisane informacje”.
+03:31 W ChatGPT w sekcji „dostosuj chatbota”.
+03:34 Dodawanie kontekstu narzędziom AI,
+aby lepiej rozumiało nasze potrzeby,
+03:39 to właśnie jedna z tych rzeczy,
+które zmieniają amatorskie użycie w profesjonalne.
+03:44 W tej sekcji możemy wpisać
+np. informacje o stanowisku,
+03:48 jestem menadżerem marketingu
+w startupie technologicznym
+03:51 lub zarządzam trzyosobowym zespołem sprzedaży
+firmy produkcyjnej z sektora MŚP.
+03:57 - Ja często skupiam się w instrukcjach dla AI
+na stylu komunikacji.
+04:01 Dodałbym np. informację,
+zwracaj się do mnie zwięźle i profesjonalnie.
+04:06 Albo gdy tworzysz podsumowania,
+zawsze używaj wypunktowań.
+04:10 - A jedna z moich ostatnich aktualizacji dotyczyła
+zainteresowań i prowadzonych projektów.
+04:15 Pisałem – interesuję się produktywnością osobistą
+04:18 oraz w wolnym czasie prowadzę kanał
+na YouTubie poświęcony tematyce AI.
+04:23 - Dzięki zapisanym informacjom,
+04:25 każda odpowiedź modelu
+będzie dopasowana do tych wytycznych.
+04:29 To może zaoszczędzić Wam sporo czasu.
+04:31 - Okej, czyli model może zapamiętać
+kluczowe dla nas informacje,
+04:35 a co z dostarczaniem mu
+konkretnych materiałów do pracy,
+04:38 na przykład raportu,
+który mamy przeanalizować,
+04:41 albo zdjęcia, które chcemy opisać?
+04:43 - Możecie to zrobić
+dzięki funkcji „Dodaj pliki” na dole okna czatu.
+04:47 Zazwyczaj możecie dołączać do rozmowy
+pliki z własnego urządzenia,
+04:52 jak np. PDF-y, obrazki, filmy
+czy po prostu screenshoty
+04:57 oraz dokumenty z dysku Google.
+04:59 Może się to jednak różnić
+w zależności od posiadanej subskrypcji narzędzia.
+05:04 - Dzięki temu
+możemy zadać bardzo konkretne pytania.
+05:07 Na przykład podsumuj mi
+ten raport w pięciu punktach.
+05:11 Albo opisz co widzisz na tym zdjęciu
+i wyciągnij tekst ze slajdów.
+05:15 To podstawowa metoda
+dodawania kontekstu do zadania.
+05:19 - Taki prosty przykład,
+do którego ja odnoszę się bardzo często
+05:23 w trakcie prowadzonych szkoleń z AI dla firm,
+dotyczy skutecznej komunikacji w biznesie.
+05:29 Wrzucamy do Gemini np. wybrany PDF
+05:32 opisujący sposoby
+na poprawę umiejętności komunikacji,
+05:36 z prośbą o wyciągnięcie najważniejszych wniosków
+w prosty i przystępny sposób.
+05:42 Następnie dodajemy ofertę wybranego produktu firmy
+05:46 z promptem: „W oparciu o wskazane wnioski
+zaproponuj konkretne rekomendacje,
+05:51 jak skutecznie zaprezentować załączoną ofertę,
+05:54 podczas pierwszego spotkania
+z potencjalnym klientem”.
+05:58 - W ten sposób możemy wykorzystać dowolne źródła
+do zdobycia praktycznych wskazówek,
+06:03 dla zadania, które przed nami.
+06:05 - No dobrze, opanowaliśmy interfejs.
+06:08 Czas na kolejne use case'y.
+06:11 - Zróbmy sobie może taką szybką rozgrzewkę,
+abyście sami poczuli możliwości chatbotów AI.
+06:15 - Dokładnie.
+06:16 Przetestujcie teraz
+wybrane przez Was narzędzie AI.
+06:20 Poproście, żeby np. napisało tekst
+krótkiej, zabawnej piosenki urodzinowej,
+06:26 dla kogoś Wam bliskiego
+lub z kim współpracujecie.
+06:29 - Albo żeby podało Wam przepis na smaczne,
+tradycyjne danie kuchni polskiej
+06:34 lub plan trzydniowej wycieczki do Krakowa
+lub innego wybranego przez Was miasta,
+06:40 dla dwóch osób,
+z propozycją pięciu darmowych atrakcji.
+06:43 - Albo przygotowało agendę na spotkanie
+dotyczące planu marketingowego na kolejny kwartał.
+06:50 I tutaj koniecznie
+dodajcie dodatkowy kontekst o waszej firmie.
+06:55 - To świetny sposób, żeby zobaczyć
+kreatywność i wszechstronność modeli AI.

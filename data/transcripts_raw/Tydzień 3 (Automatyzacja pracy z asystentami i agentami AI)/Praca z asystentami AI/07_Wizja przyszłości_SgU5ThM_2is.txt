@@ -1,0 +1,206 @@
+00:06 No dobrze moi drodzy,
+zatem czas na podsumowanie
+00:08 i trochę na taką wizję przyszłości.
+00:11 Co wyrośnie na tych fundamentach,
+00:13 które budujecie
+w programie Umiejętności Jutra 2.0 od Google?
+00:18 Przeszliśmy sobie w tym materiale przez to,
+00:23 jak można korzystać z AI
+w ramach modelu subskrypcyjnego
+00:29 oraz korzystając z niego po API,
+00:32 tworząc sobie swój własny interfejs
+i łącząc się z tymi modelami.
+00:37 Oprócz integracji natywnych w Gemini
+pokazałem Wam,
+00:41 że możecie również tworzyć swoje
+własne integracje ze swoimi własnymi narzędziami,
+00:48 tak jak miało to miejsce
+z wysyłaniem zadań do ClickUp,
+00:53 rozmową z notatkami ze spotkań,
+00:55 które my akurat
+aktualnie robimy chyba na Firefiles.
+01:00 I to pokazuje,
+że możemy kleić ze sobą różne aplikacje
+01:04 i ten LLM, to AI zaczyna się pokazywać
+w różnych dziedzinach naszego życia
+01:09 jako taki mały wtręt.
+01:12 Nie myślcie o automatyzacji wszystkiego,
+01:14 o tym, że AI się wszystkiego domyśli,
+01:17 że jednym promptem wygenerujecie coś idealnego,
+01:20 bo jest to raczej cierpliwa praca budowniczego,
+by zbudować coś dużego.
+01:26 Jak mawia moje ulubione przysłowie
+średniowiecznych kamieniarzy,
+01:30 codziennie będziecie kłaść kamienie,
+01:33 ale przed oczami musicie widzieć katedry,
+01:36 bo powstanie w wyniku tego coś naprawdę fajnego.
+01:39 Nawet jeżeli systemy, które Wam pokazałem,
+01:42 typu Marketing OS, Sales OS, Customer OS,
+czyli to jak nazywamy to u mnie w firmie,
+01:47 te armie Gemów, asystentów,
+których wykorzystujemy
+01:50 do zdobywania przewagi konkurencyjnej
+na bardzo konkurencyjnym rynku,
+01:56 one jeszcze nie są doskonałe,
+01:58 one jeszcze nie są opatrzone
+pięknymi obrazkami, pięknymi nazwami.
+02:02 Aplikacja, z której korzystam,
+02:04 nie jest idealna,
+tak jak nie jest idealne żadne narzędzie AI.
+02:07 To jednak czujemy, dokąd zmierzamy.
+02:10 Czujemy, dokąd zmierzamy
+i o tym chciałbym Wam właśnie powiedzieć.
+02:15 No bo zobaczcie, jeśli moc obliczeniowa komputerów
+cały czas rośnie,
+02:20 to jest niesamowity wzrost, potężny wzrost,
+02:24 ponieważ jak widzicie, to nie jest
+skala liniowa od tysiąca do stu miliardów,
+02:29 tak, to jest skala.
+02:31 Czyli tak naprawdę ten wykres
+to jest taki tak zwany hockey stick,
+02:34 czyli moc obliczeniowa
+rośnie bardzo, bardzo drastycznie szybko.
+02:37 To jest tak jakby jakiś pływak,
+02:40 zamiast pobić rekord świata
+na Igrzyskach Olimpijskich o dwie sekundy,
+02:45 co jest przełomem,
+02:46 nagle pływał z prędkością światła.
+02:48 To jest mniej więcej taki przełom, prawda?
+02:51 Nieosiągalny dla człowieka samego w sobie,
+02:53 ale osiągalny dla narzędzia,
+02:55 które w rękach człowieka
+może być po prostu potężnym wzmocnieniem
+03:00 i przedłużeniem naszej inteligencji.
+03:03 Możemy się spodziewać
+wzrostu tej mocy obliczeniowej,
+03:06 o tym mówi prawo Moore’a i idąc dalej,
+możemy się też spodziewać
+03:10 wzrostu inteligencji modeli.
+03:13 I teraz niezależnie od tego,
+kto ma rację w tej debacie,
+03:16 czy osoby, które mówią,
+że tam nie ma prawdziwej inteligencji,
+03:19 czy osoby,
+które wręcz próbują wywołać inteligencję,
+03:22 czy też świadomość w tych modelach,
+co jest moim zdaniem troszeczkę jednak naciągane,
+03:27 to musimy sobie zdawać sprawę,
+że w większości dobrze sprecyzowanych zadań
+03:32 sztuczna inteligencja
+już dzisiaj przebiła barierę,
+03:35 gdzie będzie te zadania robić
+03:37 z wyższą inteligencją
+i skutecznością niż przeciętny człowiek.
+03:40 Nie robiłem dawno testu IQ,
+03:42 ale jestem przekonany,
+że w większości zadań,
+03:45 większość dostępnych dziś na rynku modeli,
+03:47 jeśli dostanie bardzo dobrą,
+precyzyjną instrukcję,
+03:50 będzie wykonywać precyzyjnie te zadania
+03:53 szybciej i lepiej ode mnie,
+wielokrotnie szybciej, wielokrotnie lepiej.
+03:58 I jeszcze trzeba to ukierunkować,
+bo AI nie pomyśli samo za siebie.
+04:01 I to jest właśnie nasze zadanie jako ludzi.
+04:03 Jeśli chodzi
+o koszty zużycia sztucznej inteligencji,
+04:06 to również obserwujemy, że one spadają.
+04:10 Jeśli płacicie za tokeny,
+to zobaczycie,
+04:13 że bardzo inteligentne modele,
+na przykład Gemini 2.5 Flash,
+04:17 on jest bardzo tani, jest bardzo szybki,
+04:20 a jest inteligentniejszy niż,
+nie wiem, pierwsze modele GPT,
+04:25 których wykorzystanie na start
+kosztowało dużo więcej.
+04:28 Tu jest jakieś tam szczegół,
+jak już mamy wejść w jakąś zaawansowaną wiedzę,
+04:32 że te nowe modele,
+nawet jeżeli mają tanie tokeny,
+04:35 to często zużywają ich więcej
+w ramach tego procesu chain of thought,
+04:38 tego procesu myślenia,
+ale to są jakby szczegóły.
+04:41 To teraz nie jest tak bardzo istotne.
+04:43 Bardziej chodzi o to,
+że te koszty, jest predykcja, że będą spadać.
+04:46 A jak weźmiecie pod uwagę,
+że całkiem inteligentny model
+04:48 można zainstalować lokalnie na swoim komputerze
+i nie płacić za jego użycie w ogóle,
+04:54 to, czego ja na przykład osobiście nie robię,
+bo te koszty mnie nie przerażają absolutnie,
+04:58 chcę mieć dostęp do najlepszych modeli
+i nie stać mnie na komputer za 400 tysięcy,
+05:03 żeby hostować tam,
+wiecie, Gemini 2.5 Pro Deep Think,
+05:07 ale wierzę, że kiedyś taka inteligencja
+będzie dostępna na lokalnych urządzeniach.
+05:12 To pokazuje nam to,
+że AI jest taką nową elektrycznością,
+05:17 że to w pewnym momencie
+mówienie o AI będzie obciachowe.
+05:20 To jest tak jakbym mówił –
+05:22 ty, a wiesz,
+że mój telefon się ładuje na prąd?
+05:24 A wiesz,
+że ten mikrofon działa na prąd?
+05:27 A wiesz,
+że ten komputer działa na prąd?
+05:28 Jakby to jest dla nas już tak oczywiste,
+05:31 że przynajmniej do czasu jakiegoś blackoutu,
+05:34 nie będziemy się spodziewać,
+że coś nie będzie miało sztucznej inteligencji.
+05:39 Ona będzie w lodówce zmieniać naszą temperaturę,
+05:43 będzie być może zamawiać nasze zakupy
+05:46 i im bardziej zaawansowane,
+nowoczesne, zamożne społeczeństwa,
+05:50 tym większa szansa,
+że tak faktycznie będzie.
+05:53 I teraz patrząc na to,
+patrząc na to wszystko, zobaczcie,
+06:00 kładziecie pojedynczych asystentów
+na poszczególne etapy procesu,
+06:04 łączycie je z pojedynczymi aplikacjami,
+06:08 wysyłając coś do nich
+albo odczytując z nich firmy.
+06:12 Czyli wyślij zadanie do mojego narzędzia,
+06:14 proszę zleć to Ewie,
+żeby sprawdziła to i tamto.
+06:18 Versus proszę sprawdź,
+co jest na przykład w naszej analityce,
+06:26 czy wyniki sprzedażowe
+w sklepie internetowym spadają/rosną,
+06:31 chcę szybko poznać tę informację.
+06:33 Czyli podpinanie stopniowo tych asystentów,
+06:36 żeby byli lepsi, żeby przedłużali
+nasze możliwości jeszcze bardziej,
+06:39 przez integrację z różnego rodzaju narzędziami.
+06:41 Coraz szybciej, coraz sprawniejsze,
+coraz łatwiejsze do osiągnięcia.
+06:45 Zobaczcie na listę integracji w Gemini,
+która jest naprawdę spora.
+06:51 Teraz wychodzą takie rzeczy jak serwery MCP,
+które pozwalają nam jeszcze łatwiej się łączyć
+06:56 z jeszcze większą ilością narzędzi,
+06:58 tylko są jeszcze
+troszeczkę zawodne, troszeczkę wolne,
+07:01 ale to jest tylko kwestia czasu,
+aż te wszystkie technologie dojrzeją.
+07:05 I z tą pozytywną myślą chciałbym Was zostawić.
+07:07 Mam nadzieję,
+że te lekcje Wam się podobały.
+07:10 Pamiętajcie, że mnóstwo contentu na ten temat
+znajdziecie w moich kanałach social media,
+07:15 a ja dziękuję jeszcze raz
+za możliwość podzielenia się z tak fajnymi ludźmi,
+07:19 tak zaangażowanymi,
+07:20 bo mam świetne wspomnienia
+z pierwszej edycji Umiejętności Jutra.
+07:24 Dziesiątki ludzi pisało do mnie.
+07:26 Nie krępujcie się z tym.
+07:28 Postaram się też Wam pomóc, skierować Was.
+07:30 Trzymajcie się,
+dzięki za uwagę i do zobaczenia.

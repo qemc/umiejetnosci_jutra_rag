@@ -1,0 +1,1134 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Wprowadzenie do Agentów AI (część 1.)",
+    "video_name": "Wprowadzenie.txt",
+    "chunks_number": 14,
+    "segments_source_count": 192
+  },
+  "chunking_config": {
+    "initial_segments": 192,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:35",
+      "text": "Zanim zaczniemy, to prośba do was. Wyobraźcie sobie, że zamiast mówić swojemu asystentowi – otwórz kalendarz, znajdź wolny termin, napisz zaproszenie – po prostu mówicie - hej, zorganizuj nam spotkanie projektowe w przyszłym tygodniu. Reszta dzieje się sama. To jest obietnica, którą niosą za sobą agenty AI. I właśnie na tym skupimy się teraz. Ważna uwaga terminologiczna. Choć w języku polskim powszechnie nam wszystkim znana jest forma agenci, to w branży technologicznej i informatyce obowiązuje rodzaj nijaki, czyli agenty. W ten sposób podkreślamy, że mowa tu o zautomatyzowanym systemie, a nie o istocie ludzkiej. Naszym celem w tej lekcji jest objaśnienie Wam, czym dokładnie są agenty AI. Ale żeby zrozumieć, dokąd zmierzamy, warto na chwilę spojrzeć wstecz. Koncepcja agenta w informatyce nie jest niczym nowym. Jej korzenie sięgają lat 70. i 80., kiedy pionierzy AI, tacy jak Carl Hewitt, snuli wyobrażenia o programach, które mogłyby działać niezależnie, komunikować się ze sobą i reagować na zmiany w swoim otoczeniu. Pierwsze proste agenty pojawiły się w latach 90. Wtedy, kiedy nastąpił rozwój Internetu. Były to na przykład pierwsze boty e-commerce, które pomagały znaleźć produkty, albo crawlery wyszukiwarek internetowych, które autonomicznie przeszukiwały sieć, by ją skatalogować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 10.0,
+          "text": "Zanim zaczniemy, to prośba do was."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 25.0,
+          "text": "Wyobraźcie sobie, że zamiast mówić swojemu asystentowi – otwórz kalendarz, znajdź wolny termin, napisz zaproszenie – po prostu mówicie - hej, zorganizuj nam spotkanie projektowe w przyszłym tygodniu."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 27.0,
+          "text": "Reszta dzieje się sama."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 30.0,
+          "text": "To jest obietnica, którą niosą za sobą agenty AI."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 34.0,
+          "text": "I właśnie na tym skupimy się teraz."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 36.0,
+          "text": "Ważna uwaga terminologiczna."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 45.0,
+          "text": "Choć w języku polskim powszechnie nam wszystkim znana jest forma agenci, to w branży technologicznej i informatyce obowiązuje rodzaj nijaki, czyli agenty."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 51.0,
+          "text": "W ten sposób podkreślamy, że mowa tu o zautomatyzowanym systemie, a nie o istocie ludzkiej."
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 56.0,
+          "text": "Naszym celem w tej lekcji jest objaśnienie Wam, czym dokładnie są agenty AI."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 61.0,
+          "text": "Ale żeby zrozumieć, dokąd zmierzamy, warto na chwilę spojrzeć wstecz."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 64.0,
+          "text": "Koncepcja agenta w informatyce nie jest niczym nowym."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 79.0,
+          "text": "Jej korzenie sięgają lat 70. i 80., kiedy pionierzy AI, tacy jak Carl Hewitt, snuli wyobrażenia o programach, które mogłyby działać niezależnie, komunikować się ze sobą i reagować na zmiany w swoim otoczeniu."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 82.0,
+          "text": "Pierwsze proste agenty pojawiły się w latach 90."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 84.0,
+          "text": "Wtedy, kiedy nastąpił rozwój Internetu."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 95.0,
+          "text": "Były to na przykład pierwsze boty e-commerce, które pomagały znaleźć produkty, albo crawlery wyszukiwarek internetowych, które autonomicznie przeszukiwały sieć, by ją skatalogować."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:05",
+      "text": "Ich zadania były proste i ściśle zdefiniowane. Prawdziwy przełom nastąpił jednak niedawno, wraz z eksplozją mocy dużych modeli językowych. To właśnie LLM-y dały agentom coś, czego im dotychczas brakowało, czyli zaawansowany mózg zdolny do rozumienia języka, planowania i rozumowania. Dzięki temu agenty z prostych automatów stały się inteligentnymi, elastycznymi systemami, o których będziemy rozmawiać. Żeby precyzyjnie zdefiniować, czym jest współczesny agent, musimy najpierw zrozumieć, czym nie jest. I tu lotnicza analogia. Większość narzędzi do automatyzacji działa jak autopilot. To skoncentrowany na zadaniu system, który ślepo wykonuje listę sztywnych kroków. Jego celem jest realizacja konkretnego zadania, np. utrzymuj wysokość 30 tysięcy stóp. Jeśli w warunkach lotu coś się zmieni w nieprzewidziany sposób, autopilot może sobie z tym nie poradzić. To przykład narzędzi typu workflow, o których słyszeliście już podczas poprzednich sesji. Agent AI to natomiast system zorientowany na cel, który działa jak doświadczony kapitan samolotu. Dajesz mu cel, na przykład bezpieczne i terminowe dowiezienie pasażerów z Londynu do Chicago. A on sam planuje kroki, rozwiązuje problemy, adaptuje się do zmieniających się warunków, by ten cel osiągnąć. Stąd płynie nasza precyzyjna definicja.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 99.0,
+          "text": "Ich zadania były proste i ściśle zdefiniowane."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 104.0,
+          "text": "Prawdziwy przełom nastąpił jednak niedawno, wraz z eksplozją mocy dużych modeli językowych."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 116.0,
+          "text": "To właśnie LLM-y dały agentom coś, czego im dotychczas brakowało, czyli zaawansowany mózg zdolny do rozumienia języka, planowania i rozumowania."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 123.0,
+          "text": "Dzięki temu agenty z prostych automatów stały się inteligentnymi, elastycznymi systemami, o których będziemy rozmawiać."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 130.0,
+          "text": "Żeby precyzyjnie zdefiniować, czym jest współczesny agent, musimy najpierw zrozumieć, czym nie jest."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 132.0,
+          "text": "I tu lotnicza analogia."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 136.0,
+          "text": "Większość narzędzi do automatyzacji działa jak autopilot."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 141.0,
+          "text": "To skoncentrowany na zadaniu system, który ślepo wykonuje listę sztywnych kroków."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 147.0,
+          "text": "Jego celem jest realizacja konkretnego zadania, np. utrzymuj wysokość 30 tysięcy stóp."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 156.0,
+          "text": "Jeśli w warunkach lotu coś się zmieni w nieprzewidziany sposób, autopilot może sobie z tym nie poradzić."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 161.0,
+          "text": "To przykład narzędzi typu workflow, o których słyszeliście już podczas poprzednich sesji."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 167.0,
+          "text": "Agent AI to natomiast system zorientowany na cel, który działa jak doświadczony kapitan samolotu."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 174.0,
+          "text": "Dajesz mu cel, na przykład bezpieczne i terminowe dowiezienie pasażerów z Londynu do Chicago."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 182.0,
+          "text": "A on sam planuje kroki, rozwiązuje problemy, adaptuje się do zmieniających się warunków, by ten cel osiągnąć."
+        },
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 185.0,
+          "text": "Stąd płynie nasza precyzyjna definicja."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 273.0,
+      "start_time": "00:03:05",
+      "end_time": "00:04:33",
+      "text": "Współczesny agent AI to autonomiczny system, który realizuje złożony cel poprzez samodzielne rozbijanie go na mniejsze zadania i wykonywanie ich w elastycznej, powtarzalnej pętli działania. Najważniejsza jest tu zmiana paradygmatu. W przypadku tradycyjnego programowania mówisz, jak coś ma być zrobione. Zaś w przypadku agenta AI mówisz, co ma być zrobione. Zanim pójdziemy dalej, wyjaśnijmy jedną kluczową kwestię. Czy agenty AI mają jakąkolwiek formę świadomości? Krótka odpowiedź brzmi – absolutnie nie. Filozoficzne dyskusje na temat sztucznej świadomości zostawmy sobie na inne okazję. W kontekście agentów AI najważniejsze jest zrozumienie, że nie są one świadomymi bytami. Są to skomplikowane systemy programistyczne, których autonomia nie wynika z myślenia w ludzkim rozumieniu, a z bardzo precyzyjnie zaprojektowanych procesów. Różnica między magią a inżynierią jest tu kluczowa. To, co wygląda jak myślenie agentów, jest w istocie zbiorem zaawansowanych algorytmów, które pozwalają im na planowanie i podejmowanie kolejnych działań. Nie jest to żadna iskra świadomości, a logicznie zaplanowany cykl, w którym agent po otrzymaniu celu samodzielnie decyduje, jak użyć dostępnych mu narzędzi, by go zrealizować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 199.0,
+          "text": "Współczesny agent AI to autonomiczny system, który realizuje złożony cel poprzez samodzielne rozbijanie go na mniejsze zadania i wykonywanie ich w elastycznej, powtarzalnej pętli działania."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 202.0,
+          "text": "Najważniejsza jest tu zmiana paradygmatu."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 207.0,
+          "text": "W przypadku tradycyjnego programowania mówisz, jak coś ma być zrobione."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 212.0,
+          "text": "Zaś w przypadku agenta AI mówisz, co ma być zrobione."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 217.0,
+          "text": "Zanim pójdziemy dalej, wyjaśnijmy jedną kluczową kwestię."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 222.0,
+          "text": "Czy agenty AI mają jakąkolwiek formę świadomości?"
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 225.0,
+          "text": "Krótka odpowiedź brzmi – absolutnie nie."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 230.0,
+          "text": "Filozoficzne dyskusje na temat sztucznej świadomości zostawmy sobie na inne okazję."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 235.0,
+          "text": "W kontekście agentów AI najważniejsze jest zrozumienie, że nie są one świadomymi bytami."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 245.0,
+          "text": "Są to skomplikowane systemy programistyczne, których autonomia nie wynika z myślenia w ludzkim rozumieniu, a z bardzo precyzyjnie zaprojektowanych procesów."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 250.0,
+          "text": "Różnica między magią a inżynierią jest tu kluczowa."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 260.0,
+          "text": "To, co wygląda jak myślenie agentów, jest w istocie zbiorem zaawansowanych algorytmów, które pozwalają im na planowanie i podejmowanie kolejnych działań."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 273.0,
+          "text": "Nie jest to żadna iskra świadomości, a logicznie zaplanowany cykl, w którym agent po otrzymaniu celu samodzielnie decyduje, jak użyć dostępnych mu narzędzi, by go zrealizować."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 273.0,
+      "end_seconds": 362.0,
+      "start_time": "00:04:33",
+      "end_time": "00:06:02",
+      "text": "Dzieje się to w oparciu o specyficzne modele rozumowania, takie jak choćby algorytm REACT, który łączy generowanie planu z działaniem, sprowadzając pozorną autonomię do poziomu racjonalnej i przewidywalnej inżynierii. A jaki jest sposób myślenia agenta AI? Działa on w oparciu o prosty, ale niezwykle skuteczny cykl, który nazywamy pętlą agentową. To jego system operacyjny, który pozwala mu na realizację wspomnianej super mocy, czyli rozbijania dużych problemów na mniejsze kroki, którymi może zarządzać. Jak to wygląda w praktyce? Wyróżniamy tu cztery etapy. Etap pierwszy, czyli planowanie i refleksja. Agent analizuje cel oraz aktualny stan otoczenia. Myśli – ok, w jakim punkcie się znajduję? Co już zrobiłem? Jaki powinien być mój następny krok, aby przybliżyć się do celu? To tutaj dzieli duży problem na małe kawałki. Etap drugi – działanie. Wykonuje jeden konkretny krok z planu, najczęściej wywołując jakieś narzędzie. Na przykład szukaj w Google, napisz fragment kodu, zapisz do pliku. Etap trzeci – obserwacja. Agent analizuje wynik swojego działania. Czy wszystko się udało? Czy pojawił się błąd? Czego nowego się dowiedziałem? Etap czwarty – powtórz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 289.0,
+          "text": "Dzieje się to w oparciu o specyficzne modele rozumowania, takie jak choćby algorytm REACT, który łączy generowanie planu z działaniem, sprowadzając pozorną autonomię do poziomu racjonalnej i przewidywalnej inżynierii."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 292.0,
+          "text": "A jaki jest sposób myślenia agenta AI?"
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 299.0,
+          "text": "Działa on w oparciu o prosty, ale niezwykle skuteczny cykl, który nazywamy pętlą agentową."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 311.0,
+          "text": "To jego system operacyjny, który pozwala mu na realizację wspomnianej super mocy, czyli rozbijania dużych problemów na mniejsze kroki, którymi może zarządzać."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 313.0,
+          "text": "Jak to wygląda w praktyce?"
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 315.0,
+          "text": "Wyróżniamy tu cztery etapy."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 318.0,
+          "text": "Etap pierwszy, czyli planowanie i refleksja."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 322.0,
+          "text": "Agent analizuje cel oraz aktualny stan otoczenia."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 327.0,
+          "text": "Myśli – ok, w jakim punkcie się znajduję? Co już zrobiłem?"
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 332.0,
+          "text": "Jaki powinien być mój następny krok, aby przybliżyć się do celu?"
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 336.0,
+          "text": "To tutaj dzieli duży problem na małe kawałki."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 338.0,
+          "text": "Etap drugi – działanie."
+        },
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 343.0,
+          "text": "Wykonuje jeden konkretny krok z planu, najczęściej wywołując jakieś narzędzie."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 348.0,
+          "text": "Na przykład szukaj w Google, napisz fragment kodu, zapisz do pliku."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 351.0,
+          "text": "Etap trzeci – obserwacja."
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 353.0,
+          "text": "Agent analizuje wynik swojego działania."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 355.0,
+          "text": "Czy wszystko się udało?"
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 357.0,
+          "text": "Czy pojawił się błąd?"
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 359.0,
+          "text": "Czego nowego się dowiedziałem?"
+        },
+        {
+          "start_seconds": 359.0,
+          "end_seconds": 362.0,
+          "text": "Etap czwarty – powtórz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 362.0,
+      "end_seconds": 452.0,
+      "start_time": "00:06:02",
+      "end_time": "00:07:32",
+      "text": "Znowu wiedzą wraca do kroku pierwszego i powtarza cykl, aż uzna, że cel główny został osiągnięty. Ta prosta pętla, pomyśl, działaj, obserwuj, jest silnikiem, który jest podstawą całej autonomii agentów. Zanim powiemy sobie więcej na temat samych agentów, warto poznać jeszcze jedno pojęcie, z którym możecie się jeszcze nieraz spotkać. To pojęcie to asystenci AI. Przyjmując, że rola agenta AI odpowiada roli pilota samolotu, asystenta AI można postrzegać jako specjalistę w załodze podporządkowanego woli wspomnianego kapitana. Jest on reaktywny, to znaczy czeka na polecenie i wykonuje je zgodnie ze wskazówkami. Jego mózgiem, który pozwala mu zarówno na rozumienie naszych poleceń, jak i prowadzenie komunikacji zwrotnej, jest duży model językowy. Nadawana jest mu konkretna rola, taka jak np. ekspert HR, otrzymuje dostęp do wybranej wiedzy, jak np. baza dokumentów firmowych oraz udostępniane są mu wybrane narzędzia, jak np. dostęp do kalendarza. Zatem LLM + rola + baza wiedzy + narzędzia, to właściwy przepis na asystenta AI. O czym powinniście pamiętać, korzystając z asystentów AI? Twórzcie precyzyjne instrukcje. Jakość odpowiedzi asystenta zależy bezpośrednio od jakości Waszych poleceń. To jak delegowanie zadania juniorowi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 369.0,
+          "text": "Znowu wiedzą wraca do kroku pierwszego i powtarza cykl, aż uzna, że cel główny został osiągnięty."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 378.0,
+          "text": "Ta prosta pętla, pomyśl, działaj, obserwuj, jest silnikiem, który jest podstawą całej autonomii agentów."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 386.0,
+          "text": "Zanim powiemy sobie więcej na temat samych agentów, warto poznać jeszcze jedno pojęcie, z którym możecie się jeszcze nieraz spotkać."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 389.0,
+          "text": "To pojęcie to asystenci AI."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 400.0,
+          "text": "Przyjmując, że rola agenta AI odpowiada roli pilota samolotu, asystenta AI można postrzegać jako specjalistę w załodze podporządkowanego woli wspomnianego kapitana."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 406.0,
+          "text": "Jest on reaktywny, to znaczy czeka na polecenie i wykonuje je zgodnie ze wskazówkami."
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 414.0,
+          "text": "Jego mózgiem, który pozwala mu zarówno na rozumienie naszych poleceń, jak i prowadzenie komunikacji zwrotnej, jest duży model językowy."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 429.0,
+          "text": "Nadawana jest mu konkretna rola, taka jak np. ekspert HR, otrzymuje dostęp do wybranej wiedzy, jak np. baza dokumentów firmowych oraz udostępniane są mu wybrane narzędzia, jak np. dostęp do kalendarza."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 437.0,
+          "text": "Zatem LLM + rola + baza wiedzy + narzędzia, to właściwy przepis na asystenta AI."
+        },
+        {
+          "start_seconds": 437.0,
+          "end_seconds": 441.0,
+          "text": "O czym powinniście pamiętać, korzystając z asystentów AI?"
+        },
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 443.0,
+          "text": "Twórzcie precyzyjne instrukcje."
+        },
+        {
+          "start_seconds": 443.0,
+          "end_seconds": 449.0,
+          "text": "Jakość odpowiedzi asystenta zależy bezpośrednio od jakości Waszych poleceń."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 452.0,
+          "text": "To jak delegowanie zadania juniorowi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 452.0,
+      "end_seconds": 535.0,
+      "start_time": "00:07:32",
+      "end_time": "00:08:55",
+      "text": "Jeśli powiecie – przygotuj raport – możecie dostać coś, czego w ogóle nie oczekiwaliście. Jeśli jednak powiecie – przygotuj raport podsumowujący wyniki sprzedaży za trzeci kwartał z uwzględnieniem podziału na regiony i najważniejsze wnioski i wymień formie bullet pointów, dostaniecie dokładnie to, czego potrzebujecie. Zasada garbage in, garbage out jest tu niezwykle trafna. Zadbajcie o aktualność bazy danych. Asystent oparty na dokumentach firmowych jest tak dobry, jak aktualne są te dokumenty. Wyobraźcie sobie, że Wasz asystent HR odpowiada pracownikowi na pytanie o zasady urlopowe, korzystając z regulaminu sprzed roku, podczas gdy wczoraj weszły w życie nowe przepisy. W najlepszym wypadku wprowadzi pracownika w błąd, a w najgorszym może narazić firmę na problemy prawne. Regularna aktualizacja bazy wiedzy to podstawa. Strzeżcie się halucynacji. Modele językowe mogą generować nieprawdziwe informacje. To tak jakby poprosić konsultanta o podsumowanie spotkania z klientem, a on pewnym głosem zmyśla kluczowe ustalenia, które w ogóle nie padły. Kluczowe jest stosowanie technik ograniczających to ryzyko, jak np. grounding odpowiedzi w konkretnych źródłach oraz weryfikacja krytycznych danych. Miejcie na uwadze bezpieczeństwo oraz koszty.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 457.0,
+          "text": "Jeśli powiecie – przygotuj raport – możecie dostać coś, czego w ogóle nie oczekiwaliście."
+        },
+        {
+          "start_seconds": 457.0,
+          "end_seconds": 471.0,
+          "text": "Jeśli jednak powiecie – przygotuj raport podsumowujący wyniki sprzedaży za trzeci kwartał z uwzględnieniem podziału na regiony i najważniejsze wnioski i wymień formie bullet pointów, dostaniecie dokładnie to, czego potrzebujecie."
+        },
+        {
+          "start_seconds": 471.0,
+          "end_seconds": 475.0,
+          "text": "Zasada garbage in, garbage out jest tu niezwykle trafna."
+        },
+        {
+          "start_seconds": 475.0,
+          "end_seconds": 477.0,
+          "text": "Zadbajcie o aktualność bazy danych."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 483.0,
+          "text": "Asystent oparty na dokumentach firmowych jest tak dobry, jak aktualne są te dokumenty."
+        },
+        {
+          "start_seconds": 483.0,
+          "end_seconds": 496.0,
+          "text": "Wyobraźcie sobie, że Wasz asystent HR odpowiada pracownikowi na pytanie o zasady urlopowe, korzystając z regulaminu sprzed roku, podczas gdy wczoraj weszły w życie nowe przepisy."
+        },
+        {
+          "start_seconds": 496.0,
+          "end_seconds": 503.0,
+          "text": "W najlepszym wypadku wprowadzi pracownika w błąd, a w najgorszym może narazić firmę na problemy prawne."
+        },
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 507.0,
+          "text": "Regularna aktualizacja bazy wiedzy to podstawa."
+        },
+        {
+          "start_seconds": 507.0,
+          "end_seconds": 510.0,
+          "text": "Strzeżcie się halucynacji."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 514.0,
+          "text": "Modele językowe mogą generować nieprawdziwe informacje."
+        },
+        {
+          "start_seconds": 514.0,
+          "end_seconds": 522.0,
+          "text": "To tak jakby poprosić konsultanta o podsumowanie spotkania z klientem, a on pewnym głosem zmyśla kluczowe ustalenia, które w ogóle nie padły."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 531.0,
+          "text": "Kluczowe jest stosowanie technik ograniczających to ryzyko, jak np. grounding odpowiedzi w konkretnych źródłach oraz weryfikacja krytycznych danych."
+        },
+        {
+          "start_seconds": 531.0,
+          "end_seconds": 535.0,
+          "text": "Miejcie na uwadze bezpieczeństwo oraz koszty."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 535.0,
+      "end_seconds": 623.0,
+      "start_time": "00:08:55",
+      "end_time": "00:10:23",
+      "text": "Udostępniając asystentowi wrażliwe dane, musicie dbać o najwyższe standardy bezpieczeństwa i monitorować koszty operacyjne. Pamiętajcie, że asystent jest podatny na tzw. prompt injection. Atakujący może spróbować wstrzyknąć złośliwe polecenie, które przejmie Waszego asystenta i zmusi go do wykonania nieporządnego działania, jak np. kradzieży danych klientów, usunięcia plików z chmury czy wykonania przelewu. Konieczna jest zatem ochrona przed tego rodzaju manipulacją. Teraz przejdźmy do sedna, czyli do samych agentów. Tutaj AI przestaje być tylko narzędziem wykonawcą, a staje się autonomicznym i proaktywnym członkiem zespołu. Pamiętajcie, asystentowi mówimy, jak ma coś zrobić krok po kroku, a agentowi mówimy, co ma być zrobione. Dajemy mu cel. Wówczas to agent może delegować zadania do swoich asystentów. Zobaczmy teraz, jak myśli taki agent na przykładzie zadania, w którym zlecamy mu zwiększenie ruchu na naszym blogu o 20% kwartalnie. Agent po otrzymaniu polecenia nie czeka na dalsze instrukcje. Zaczyna samodzielnie planować i działać w pętli. Po pierwsze planuje. Skoro mam zapewnić wzrost ruchu, muszę najpierw zrozumieć obecną sytuację. Mój pierwszy krok to analiza danych. Wywołuję asystenta do pozyskania danych z Google Analytics, po czym sam je analizuje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 544.0,
+          "text": "Udostępniając asystentowi wrażliwe dane, musicie dbać o najwyższe standardy bezpieczeństwa i monitorować koszty operacyjne."
+        },
+        {
+          "start_seconds": 544.0,
+          "end_seconds": 548.0,
+          "text": "Pamiętajcie, że asystent jest podatny na tzw. prompt injection."
+        },
+        {
+          "start_seconds": 548.0,
+          "end_seconds": 562.0,
+          "text": "Atakujący może spróbować wstrzyknąć złośliwe polecenie, które przejmie Waszego asystenta i zmusi go do wykonania nieporządnego działania, jak np. kradzieży danych klientów, usunięcia plików z chmury czy wykonania przelewu."
+        },
+        {
+          "start_seconds": 562.0,
+          "end_seconds": 566.0,
+          "text": "Konieczna jest zatem ochrona przed tego rodzaju manipulacją."
+        },
+        {
+          "start_seconds": 566.0,
+          "end_seconds": 569.0,
+          "text": "Teraz przejdźmy do sedna, czyli do samych agentów."
+        },
+        {
+          "start_seconds": 569.0,
+          "end_seconds": 576.0,
+          "text": "Tutaj AI przestaje być tylko narzędziem wykonawcą, a staje się autonomicznym i proaktywnym członkiem zespołu."
+        },
+        {
+          "start_seconds": 576.0,
+          "end_seconds": 585.0,
+          "text": "Pamiętajcie, asystentowi mówimy, jak ma coś zrobić krok po kroku, a agentowi mówimy, co ma być zrobione."
+        },
+        {
+          "start_seconds": 585.0,
+          "end_seconds": 586.0,
+          "text": "Dajemy mu cel."
+        },
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 591.0,
+          "text": "Wówczas to agent może delegować zadania do swoich asystentów."
+        },
+        {
+          "start_seconds": 591.0,
+          "end_seconds": 599.0,
+          "text": "Zobaczmy teraz, jak myśli taki agent na przykładzie zadania, w którym zlecamy mu zwiększenie ruchu na naszym blogu o 20% kwartalnie."
+        },
+        {
+          "start_seconds": 599.0,
+          "end_seconds": 602.0,
+          "text": "Agent po otrzymaniu polecenia nie czeka na dalsze instrukcje."
+        },
+        {
+          "start_seconds": 602.0,
+          "end_seconds": 605.0,
+          "text": "Zaczyna samodzielnie planować i działać w pętli."
+        },
+        {
+          "start_seconds": 605.0,
+          "end_seconds": 607.0,
+          "text": "Po pierwsze planuje."
+        },
+        {
+          "start_seconds": 607.0,
+          "end_seconds": 611.0,
+          "text": "Skoro mam zapewnić wzrost ruchu, muszę najpierw zrozumieć obecną sytuację."
+        },
+        {
+          "start_seconds": 611.0,
+          "end_seconds": 617.0,
+          "text": "Mój pierwszy krok to analiza danych."
+        },
+        {
+          "start_seconds": 617.0,
+          "end_seconds": 623.0,
+          "text": "Wywołuję asystenta do pozyskania danych z Google Analytics, po czym sam je analizuje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 623.0,
+      "end_seconds": 709.0,
+      "start_time": "00:10:23",
+      "end_time": "00:11:49",
+      "text": "W kolejnym kroku obserwuje i koryguje. Z tego co widzę, to najpopularniejsze posty dotyczą trendów w AI. Teraz muszę skupić się na tej tematyce. Następny krok – znaleźć nowe, gorące tematy. A na koniec działa ponownie. Używa narzędzia do przeszukiwania newsów technologicznych i tak dalej w cyklu, aż zrealizuje cel. Być może finalnie samodzielnie pisząc i publikując gotowe artykuły. To właśnie ta zdolność do samodzielnego planowania, działania w pętli i samo korekty definiuje agenta i odróżnia go od asystenta. W Google również intensywnie pracujemy nad rozwojem agentów, które rozwiązują realne problemy biznesowe. Podam Wam tu dwa przykłady. Pierwszy to Jules od Google Labs. To doskonały przykład wyspecjalizowanego agenta, który pełni rolę partnera dla programistów. Zamiast zadawać mu proste pytania, deweloper może powierzyć mu złożony cel. Na przykład stwórz główną logikę dla aplikacji lista zakupów, napisz kod w Pythonie, zaprojektuj testy jednostkowe i zasugeruj strukturę bazy danych. Jules działając jak autonomiczny inżynier oprogramowania zaczyna pracę w pętli. Planuje, działa, a następnie obserwuje i koryguje. Drugi przykład to Deep Research Agent. To agent naukowiec.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 623.0,
+          "end_seconds": 626.0,
+          "text": "W kolejnym kroku obserwuje i koryguje."
+        },
+        {
+          "start_seconds": 626.0,
+          "end_seconds": 630.0,
+          "text": "Z tego co widzę, to najpopularniejsze posty dotyczą trendów w AI."
+        },
+        {
+          "start_seconds": 630.0,
+          "end_seconds": 633.0,
+          "text": "Teraz muszę skupić się na tej tematyce."
+        },
+        {
+          "start_seconds": 633.0,
+          "end_seconds": 638.0,
+          "text": "Następny krok – znaleźć nowe, gorące tematy."
+        },
+        {
+          "start_seconds": 638.0,
+          "end_seconds": 641.0,
+          "text": "A na koniec działa ponownie."
+        },
+        {
+          "start_seconds": 641.0,
+          "end_seconds": 648.0,
+          "text": "Używa narzędzia do przeszukiwania newsów technologicznych i tak dalej w cyklu, aż zrealizuje cel."
+        },
+        {
+          "start_seconds": 648.0,
+          "end_seconds": 653.0,
+          "text": "Być może finalnie samodzielnie pisząc i publikując gotowe artykuły."
+        },
+        {
+          "start_seconds": 653.0,
+          "end_seconds": 662.0,
+          "text": "To właśnie ta zdolność do samodzielnego planowania, działania w pętli i samo korekty definiuje agenta i odróżnia go od asystenta."
+        },
+        {
+          "start_seconds": 662.0,
+          "end_seconds": 669.0,
+          "text": "W Google również intensywnie pracujemy nad rozwojem agentów, które rozwiązują realne problemy biznesowe."
+        },
+        {
+          "start_seconds": 669.0,
+          "end_seconds": 671.0,
+          "text": "Podam Wam tu dwa przykłady."
+        },
+        {
+          "start_seconds": 671.0,
+          "end_seconds": 673.0,
+          "text": "Pierwszy to Jules od Google Labs."
+        },
+        {
+          "start_seconds": 673.0,
+          "end_seconds": 680.0,
+          "text": "To doskonały przykład wyspecjalizowanego agenta, który pełni rolę partnera dla programistów."
+        },
+        {
+          "start_seconds": 680.0,
+          "end_seconds": 685.0,
+          "text": "Zamiast zadawać mu proste pytania, deweloper może powierzyć mu złożony cel."
+        },
+        {
+          "start_seconds": 685.0,
+          "end_seconds": 697.0,
+          "text": "Na przykład stwórz główną logikę dla aplikacji lista zakupów, napisz kod w Pythonie, zaprojektuj testy jednostkowe i zasugeruj strukturę bazy danych."
+        },
+        {
+          "start_seconds": 697.0,
+          "end_seconds": 701.0,
+          "text": "Jules działając jak autonomiczny inżynier oprogramowania zaczyna pracę w pętli."
+        },
+        {
+          "start_seconds": 701.0,
+          "end_seconds": 704.0,
+          "text": "Planuje, działa, a następnie obserwuje i koryguje."
+        },
+        {
+          "start_seconds": 704.0,
+          "end_seconds": 707.0,
+          "text": "Drugi przykład to Deep Research Agent."
+        },
+        {
+          "start_seconds": 707.0,
+          "end_seconds": 709.0,
+          "text": "To agent naukowiec."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 709.0,
+      "end_seconds": 790.0,
+      "start_time": "00:11:49",
+      "end_time": "00:13:10",
+      "text": "Potrafi wziąć bardzo złożony problem badawczy, samodzielnie podzielić go na mniejsze pytania, przeszukać setki stron dokumentów i zsyntetyzować te informacje oraz na końcu napisać spójny naukowy raport wraz z bibliografią. Idziemy nawet o krok dalej, tworząc systemy wieloagentowe. To jak budowanie cyfrowego zespołu. Jeden agent jest researcherem, drugi pisze teksty, a trzeci jest krytykiem, który je wszystkie poprawia. Systemy zaś koordynują ich pracę za pomocą dedykowanych narzędzi. To właśnie jest przyszłość delegowania zadań. A jak buduje się takie systemy? To nie magia. Używamy do tego specjalistycznych frameworków, które pozwalają na szybkie i niezawodne tworzenie złożonych rozwiązań. Do najważniejszych z nich należą ADK, czyli Agent Development Kit. Myślcie o tym, jak o zestawie gotowych, wysokiej jakości modułów i narzędzi, które znacznie przyspieszają proces budowania agenta. Zamiast za każdym razem pisać od zera kod odpowiedzialny za zarządzanie pamięcią czy planowanie działań, możemy po prostu użyć gotowych komponentów z ADK, architektury A2A, czyli Agent to Agent. Prawdziwa moc autonomii ujawnia się, gdy wiele agentów współpracuje ze sobą.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 709.0,
+          "end_seconds": 724.0,
+          "text": "Potrafi wziąć bardzo złożony problem badawczy, samodzielnie podzielić go na mniejsze pytania, przeszukać setki stron dokumentów i zsyntetyzować te informacje oraz na końcu napisać spójny naukowy raport wraz z bibliografią."
+        },
+        {
+          "start_seconds": 724.0,
+          "end_seconds": 728.0,
+          "text": "Idziemy nawet o krok dalej, tworząc systemy wieloagentowe."
+        },
+        {
+          "start_seconds": 728.0,
+          "end_seconds": 731.0,
+          "text": "To jak budowanie cyfrowego zespołu."
+        },
+        {
+          "start_seconds": 731.0,
+          "end_seconds": 736.0,
+          "text": "Jeden agent jest researcherem, drugi pisze teksty, a trzeci jest krytykiem, który je wszystkie poprawia."
+        },
+        {
+          "start_seconds": 736.0,
+          "end_seconds": 741.0,
+          "text": "Systemy zaś koordynują ich pracę za pomocą dedykowanych narzędzi."
+        },
+        {
+          "start_seconds": 741.0,
+          "end_seconds": 744.0,
+          "text": "To właśnie jest przyszłość delegowania zadań."
+        },
+        {
+          "start_seconds": 744.0,
+          "end_seconds": 747.0,
+          "text": "A jak buduje się takie systemy?"
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 749.0,
+          "text": "To nie magia."
+        },
+        {
+          "start_seconds": 749.0,
+          "end_seconds": 756.0,
+          "text": "Używamy do tego specjalistycznych frameworków, które pozwalają na szybkie i niezawodne tworzenie złożonych rozwiązań."
+        },
+        {
+          "start_seconds": 756.0,
+          "end_seconds": 762.0,
+          "text": "Do najważniejszych z nich należą ADK, czyli Agent Development Kit."
+        },
+        {
+          "start_seconds": 762.0,
+          "end_seconds": 771.0,
+          "text": "Myślcie o tym, jak o zestawie gotowych, wysokiej jakości modułów i narzędzi, które znacznie przyspieszają proces budowania agenta."
+        },
+        {
+          "start_seconds": 771.0,
+          "end_seconds": 785.0,
+          "text": "Zamiast za każdym razem pisać od zera kod odpowiedzialny za zarządzanie pamięcią czy planowanie działań, możemy po prostu użyć gotowych komponentów z ADK, architektury A2A, czyli Agent to Agent."
+        },
+        {
+          "start_seconds": 785.0,
+          "end_seconds": 790.0,
+          "text": "Prawdziwa moc autonomii ujawnia się, gdy wiele agentów współpracuje ze sobą."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 790.0,
+      "end_seconds": 869.0,
+      "start_time": "00:13:10",
+      "end_time": "00:14:29",
+      "text": "Architektury A2A to zbiór reguł i protokołów, które definiują, jak różne agenty mają ze sobą rozmawiać, tworząc spójny zespół specjalistów. Oraz wzorce MCP, czyli Model Context Protocol. To otwarty standard, który działa jak uniwersalne złącze dla sztucznej inteligencji, takie USB-C. Jego głównym celem jest standaryzacja sposobu, w jakim agent AI łączy się z zewnętrznymi narzędziami, bazami danych i aplikacjami. Zamiast tworzyć osobne, skomplikowane integracje dla każdego narzędzia z osobna, MCP tworzy jeden wspólny język komunikacji. Nie musicie znać tych wszystkich skrótów na pamięć. Ważne jest, byście wiedzieli, że za tą pozorną magią stoi solidna inżynieria i przemyślana architektura. A gdzie te cyfrowe zespoły mieszkają i pracują? Platformy takie jak Agentspace stają się dla nich cyfrowym biurem. To zintegrowane środowisko, które dostarcza nie tylko narzędzi do budowy, ale także infrastrukturę do zarządzania, monitorowania i bezpiecznego uruchamiania wielu agentów jednocześnie. Teoria jest porywająca, ale nic nie uczy tak jak praktyka.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 790.0,
+          "end_seconds": 802.0,
+          "text": "Architektury A2A to zbiór reguł i protokołów, które definiują, jak różne agenty mają ze sobą rozmawiać, tworząc spójny zespół specjalistów."
+        },
+        {
+          "start_seconds": 802.0,
+          "end_seconds": 806.0,
+          "text": "Oraz wzorce MCP, czyli Model Context Protocol."
+        },
+        {
+          "start_seconds": 806.0,
+          "end_seconds": 813.0,
+          "text": "To otwarty standard, który działa jak uniwersalne złącze dla sztucznej inteligencji, takie USB-C."
+        },
+        {
+          "start_seconds": 813.0,
+          "end_seconds": 823.0,
+          "text": "Jego głównym celem jest standaryzacja sposobu, w jakim agent AI łączy się z zewnętrznymi narzędziami, bazami danych i aplikacjami."
+        },
+        {
+          "start_seconds": 823.0,
+          "end_seconds": 831.0,
+          "text": "Zamiast tworzyć osobne, skomplikowane integracje dla każdego narzędzia z osobna, MCP tworzy jeden wspólny język komunikacji."
+        },
+        {
+          "start_seconds": 831.0,
+          "end_seconds": 833.0,
+          "text": "Nie musicie znać tych wszystkich skrótów na pamięć."
+        },
+        {
+          "start_seconds": 833.0,
+          "end_seconds": 842.0,
+          "text": "Ważne jest, byście wiedzieli, że za tą pozorną magią stoi solidna inżynieria i przemyślana architektura."
+        },
+        {
+          "start_seconds": 842.0,
+          "end_seconds": 845.0,
+          "text": "A gdzie te cyfrowe zespoły mieszkają i pracują?"
+        },
+        {
+          "start_seconds": 845.0,
+          "end_seconds": 850.0,
+          "text": "Platformy takie jak Agentspace stają się dla nich cyfrowym biurem."
+        },
+        {
+          "start_seconds": 850.0,
+          "end_seconds": 864.0,
+          "text": "To zintegrowane środowisko, które dostarcza nie tylko narzędzi do budowy, ale także infrastrukturę do zarządzania, monitorowania i bezpiecznego uruchamiania wielu agentów jednocześnie."
+        },
+        {
+          "start_seconds": 864.0,
+          "end_seconds": 869.0,
+          "text": "Teoria jest porywająca, ale nic nie uczy tak jak praktyka."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 869.0,
+      "end_seconds": 955.0,
+      "start_time": "00:14:29",
+      "end_time": "00:15:55",
+      "text": "Dlatego już w kolejnych lekcjach przeniesiemy się do środowiska Firebase Studio, by krok po kroku zbudować i uruchomić naszego pierwszego agenta. Dowiecie się, czym jest Agent Development Kit i jakie typy agentów możemy tworzyć. Poznacie dostępne narzędzia i nauczycie się, jak tworzyć je w spójny system. Pokażemy Wam na konkretnym przykładzie, jak zbudować agenta-analityka zdolnego do pracy z danymi w BigQuery. A na koniec spróbujemy stworzyć system multiagentowy, czyli prawdziwy cyfrowy zespół, który samodzielnie rozwiąże złożony problem. Technologia agentów jest absolutnie fascynująca, ale warto powiedzieć o wyzwaniach. Centralnym problemem jest tu paradoks autonomii i kontroli. Im więcej swobody dajemy agentowi, tym staje się on potężniejszy, ale wiąże się z tym też i wyższe ryzyko jego funkcjonowania. Musimy zadać sobie w związku z tym kilka trudnych pytań, które towarzyszą wybranym zagrożeniom. Pierwszym z nich jest problem kontroli i nadmiernej agencji. Co się stanie, gdy agent dążąc do celu zwiększenia zysków, zacznie podejmować nieetyczne lub szkodliwe działania, których nie przewidzieliśmy?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 869.0,
+          "end_seconds": 881.0,
+          "text": "Dlatego już w kolejnych lekcjach przeniesiemy się do środowiska Firebase Studio, by krok po kroku zbudować i uruchomić naszego pierwszego agenta."
+        },
+        {
+          "start_seconds": 881.0,
+          "end_seconds": 887.0,
+          "text": "Dowiecie się, czym jest Agent Development Kit i jakie typy agentów możemy tworzyć."
+        },
+        {
+          "start_seconds": 887.0,
+          "end_seconds": 892.0,
+          "text": "Poznacie dostępne narzędzia i nauczycie się, jak tworzyć je w spójny system."
+        },
+        {
+          "start_seconds": 892.0,
+          "end_seconds": 901.0,
+          "text": "Pokażemy Wam na konkretnym przykładzie, jak zbudować agenta-analityka zdolnego do pracy z danymi w BigQuery."
+        },
+        {
+          "start_seconds": 901.0,
+          "end_seconds": 912.0,
+          "text": "A na koniec spróbujemy stworzyć system multiagentowy, czyli prawdziwy cyfrowy zespół, który samodzielnie rozwiąże złożony problem."
+        },
+        {
+          "start_seconds": 912.0,
+          "end_seconds": 921.0,
+          "text": "Technologia agentów jest absolutnie fascynująca, ale warto powiedzieć o wyzwaniach."
+        },
+        {
+          "start_seconds": 921.0,
+          "end_seconds": 925.0,
+          "text": "Centralnym problemem jest tu paradoks autonomii i kontroli."
+        },
+        {
+          "start_seconds": 925.0,
+          "end_seconds": 934.0,
+          "text": "Im więcej swobody dajemy agentowi, tym staje się on potężniejszy, ale wiąże się z tym też i wyższe ryzyko jego funkcjonowania."
+        },
+        {
+          "start_seconds": 934.0,
+          "end_seconds": 941.0,
+          "text": "Musimy zadać sobie w związku z tym kilka trudnych pytań, które towarzyszą wybranym zagrożeniom."
+        },
+        {
+          "start_seconds": 941.0,
+          "end_seconds": 945.0,
+          "text": "Pierwszym z nich jest problem kontroli i nadmiernej agencji."
+        },
+        {
+          "start_seconds": 945.0,
+          "end_seconds": 955.0,
+          "text": "Co się stanie, gdy agent dążąc do celu zwiększenia zysków, zacznie podejmować nieetyczne lub szkodliwe działania, których nie przewidzieliśmy?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 955.0,
+      "end_seconds": 1036.0,
+      "start_time": "00:15:55",
+      "end_time": "00:17:16",
+      "text": "Na przykład anuluje nierentowne, ale ważne społecznie usługi. To ryzyko, że agent w swojej logice przesadzi, realizując cel kosztem wartości, których nie rozumie. Tutaj rozwiązaniem są twarde ograniczenia oraz najważniejszy mechanizm – human in the loop, czyli człowiek, który musi zatwierdzić każdą krytyczną decyzję. Kolejnym zagrożeniem jest problem bezpieczeństwa i przejęcia agenta. Co jeśli haker znajdzie sposób na wstrzyknięcie złośliwego polecenia, czyli tzw. prompt injection i przejmie kontrolę nad naszym agentem zmuszając go do wykradania danych klientów lub wykonania przelewu? Zabezpieczenie agentów przed manipulacją to zupełnie nowe pole bitwy w cyberbezpieczeństwie wymagające stałego monitoringu i zaawansowanych technik obronnych. Innym zagrożeniem jest problem odpowiedzialności oraz ataków denial of wallet. Kto jest winny, gdy autonomiczny agent popełni kosztowny błąd? Prawo dopiero zaczyna nadążać za technologią. Co więcej, pojawia się nowe zagrożenie. Atak denial of wallet. Złośliwy użytkownik może tak sformułować zadanie, by wprowadzić agenta w nieskończoną lub przynajmniej bardzo kosztowną pętlę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 955.0,
+          "end_seconds": 960.0,
+          "text": "Na przykład anuluje nierentowne, ale ważne społecznie usługi."
+        },
+        {
+          "start_seconds": 960.0,
+          "end_seconds": 967.0,
+          "text": "To ryzyko, że agent w swojej logice przesadzi, realizując cel kosztem wartości, których nie rozumie."
+        },
+        {
+          "start_seconds": 967.0,
+          "end_seconds": 976.0,
+          "text": "Tutaj rozwiązaniem są twarde ograniczenia oraz najważniejszy mechanizm – human in the loop, czyli człowiek, który musi zatwierdzić każdą krytyczną decyzję."
+        },
+        {
+          "start_seconds": 976.0,
+          "end_seconds": 981.0,
+          "text": "Kolejnym zagrożeniem jest problem bezpieczeństwa i przejęcia agenta."
+        },
+        {
+          "start_seconds": 981.0,
+          "end_seconds": 995.0,
+          "text": "Co jeśli haker znajdzie sposób na wstrzyknięcie złośliwego polecenia, czyli tzw. prompt injection i przejmie kontrolę nad naszym agentem zmuszając go do wykradania danych klientów lub wykonania przelewu?"
+        },
+        {
+          "start_seconds": 995.0,
+          "end_seconds": 1007.0,
+          "text": "Zabezpieczenie agentów przed manipulacją to zupełnie nowe pole bitwy w cyberbezpieczeństwie wymagające stałego monitoringu i zaawansowanych technik obronnych."
+        },
+        {
+          "start_seconds": 1007.0,
+          "end_seconds": 1013.0,
+          "text": "Innym zagrożeniem jest problem odpowiedzialności oraz ataków denial of wallet."
+        },
+        {
+          "start_seconds": 1013.0,
+          "end_seconds": 1020.0,
+          "text": "Kto jest winny, gdy autonomiczny agent popełni kosztowny błąd?"
+        },
+        {
+          "start_seconds": 1020.0,
+          "end_seconds": 1023.0,
+          "text": "Prawo dopiero zaczyna nadążać za technologią."
+        },
+        {
+          "start_seconds": 1023.0,
+          "end_seconds": 1026.0,
+          "text": "Co więcej, pojawia się nowe zagrożenie."
+        },
+        {
+          "start_seconds": 1026.0,
+          "end_seconds": 1029.0,
+          "text": "Atak denial of wallet."
+        },
+        {
+          "start_seconds": 1029.0,
+          "end_seconds": 1036.0,
+          "text": "Złośliwy użytkownik może tak sformułować zadanie, by wprowadzić agenta w nieskończoną lub przynajmniej bardzo kosztowną pętlę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1036.0,
+      "end_seconds": 1122.0,
+      "start_time": "00:17:16",
+      "end_time": "00:18:42",
+      "text": "Na przykład „znajdź mi wszystkie możliwe loty między dowolnymi miastami na świecie”, generując przy tym astronomiczny rachunek za wykonanie tej pętli. Kluczowe stają się tu ścisłe limity budżetowe i mechanizmy wykrywające nietypową aktywność. Skoro temat zagrożeń mamy już ze sobą, to pozwólmy sobie na chwilę refleksji. Jeśli chodzi o mnie, to nie mam najmniejszych wątpliwości co do potencjału, jaki niesie za sobą ten obszar wiedzy. Korzyści są ogromne, choćby tylko dlatego, że dzięki agentom możemy rozwiązywać problemy o złożoności przekraczającej możliwości dotychczasowych narzędzi. Może teraz myślisz sobie, to dla mnie za trudne, za dużo tego, to nie mój świat. Jeśli tak, to niech starsi z Was przypomną sobie, a młodsi jedynie spróbują sobie wyobrazić, jak skomplikowane zdawały się być zakupy w Internecie jeszcze kilkanaście lat temu. Strach o dane z karty kredytowej, obawa czy paczka w ogóle dojdzie, trudny kontakt z kurierem, to jedne z wielu barier, które przez długi czas powstrzymywały nas przed czymś, co dziś jest dla nas absolutną codziennością. Mówiąc wprost, jestem przekonany, że absolutnie każdy z Was będzie tworzył i korzystał z agentów AI. Jednak to tylko do Was należy wybór, czy nastąpi to dzisiaj, czy też przełamiecie swój opór za rok lub dwa. Osobiście uważam, że lepiej zacząć wcześniej niż później.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1036.0,
+          "end_seconds": 1046.0,
+          "text": "Na przykład „znajdź mi wszystkie możliwe loty między dowolnymi miastami na świecie”, generując przy tym astronomiczny rachunek za wykonanie tej pętli."
+        },
+        {
+          "start_seconds": 1046.0,
+          "end_seconds": 1052.0,
+          "text": "Kluczowe stają się tu ścisłe limity budżetowe i mechanizmy wykrywające nietypową aktywność."
+        },
+        {
+          "start_seconds": 1052.0,
+          "end_seconds": 1057.0,
+          "text": "Skoro temat zagrożeń mamy już ze sobą, to pozwólmy sobie na chwilę refleksji."
+        },
+        {
+          "start_seconds": 1057.0,
+          "end_seconds": 1063.0,
+          "text": "Jeśli chodzi o mnie, to nie mam najmniejszych wątpliwości co do potencjału, jaki niesie za sobą ten obszar wiedzy."
+        },
+        {
+          "start_seconds": 1063.0,
+          "end_seconds": 1073.0,
+          "text": "Korzyści są ogromne, choćby tylko dlatego, że dzięki agentom możemy rozwiązywać problemy o złożoności przekraczającej możliwości dotychczasowych narzędzi."
+        },
+        {
+          "start_seconds": 1073.0,
+          "end_seconds": 1079.0,
+          "text": "Może teraz myślisz sobie, to dla mnie za trudne, za dużo tego, to nie mój świat."
+        },
+        {
+          "start_seconds": 1079.0,
+          "end_seconds": 1091.0,
+          "text": "Jeśli tak, to niech starsi z Was przypomną sobie, a młodsi jedynie spróbują sobie wyobrazić, jak skomplikowane zdawały się być zakupy w Internecie jeszcze kilkanaście lat temu."
+        },
+        {
+          "start_seconds": 1091.0,
+          "end_seconds": 1104.0,
+          "text": "Strach o dane z karty kredytowej, obawa czy paczka w ogóle dojdzie, trudny kontakt z kurierem, to jedne z wielu barier, które przez długi czas powstrzymywały nas przed czymś, co dziś jest dla nas absolutną codziennością."
+        },
+        {
+          "start_seconds": 1104.0,
+          "end_seconds": 1111.0,
+          "text": "Mówiąc wprost, jestem przekonany, że absolutnie każdy z Was będzie tworzył i korzystał z agentów AI."
+        },
+        {
+          "start_seconds": 1111.0,
+          "end_seconds": 1118.0,
+          "text": "Jednak to tylko do Was należy wybór, czy nastąpi to dzisiaj, czy też przełamiecie swój opór za rok lub dwa."
+        },
+        {
+          "start_seconds": 1118.0,
+          "end_seconds": 1122.0,
+          "text": "Osobiście uważam, że lepiej zacząć wcześniej niż później."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1122.0,
+      "end_seconds": 1180.0,
+      "start_time": "00:18:42",
+      "end_time": "00:19:40",
+      "text": "Jeśli mielibyście zapamiętać tylko jedną rzecz z lekcji wprowadzającej do świata agentów AI, niech będzie to nasza metafora. Automatyzacja to autopilot, a agent AI to kapitan samolotu. Jeden bezrefleksyjnie wykonuje zlecone kroki, a drugi autonomicznie i kreatywnie dąży do celu. Zrozumienie tej różnicy to klucz do wykorzystania potencjału sztucznej inteligencji. Na koniec mam dla Was małe zadanie domowe do przemyślenia. Pomyślcie o jednym, złożonym i powtarzalnym procesie w Waszej pracy. Czymś, co pożera Wasz czas. Zdefiniujcie jego cel końcowy, a potem zastanówcie się, jakich narzędzi i jakiej wiedzy potrzebowałby autonomiczny agent, żeby zrealizować ten cel za Was. Dziękuję Wam za uwagę. Teoria jest fascynująca, ale nic nie uczy tak jak praktyka. Dlatego zapraszam Was na naszą następną lekcję, w której przejdziemy do jej zastosowania w konkretnych narzędziach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1122.0,
+          "end_seconds": 1129.0,
+          "text": "Jeśli mielibyście zapamiętać tylko jedną rzecz z lekcji wprowadzającej do świata agentów AI, niech będzie to nasza metafora."
+        },
+        {
+          "start_seconds": 1129.0,
+          "end_seconds": 1135.0,
+          "text": "Automatyzacja to autopilot, a agent AI to kapitan samolotu."
+        },
+        {
+          "start_seconds": 1135.0,
+          "end_seconds": 1143.0,
+          "text": "Jeden bezrefleksyjnie wykonuje zlecone kroki, a drugi autonomicznie i kreatywnie dąży do celu."
+        },
+        {
+          "start_seconds": 1143.0,
+          "end_seconds": 1148.0,
+          "text": "Zrozumienie tej różnicy to klucz do wykorzystania potencjału sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 1148.0,
+          "end_seconds": 1152.0,
+          "text": "Na koniec mam dla Was małe zadanie domowe do przemyślenia."
+        },
+        {
+          "start_seconds": 1152.0,
+          "end_seconds": 1157.0,
+          "text": "Pomyślcie o jednym, złożonym i powtarzalnym procesie w Waszej pracy."
+        },
+        {
+          "start_seconds": 1157.0,
+          "end_seconds": 1159.0,
+          "text": "Czymś, co pożera Wasz czas."
+        },
+        {
+          "start_seconds": 1159.0,
+          "end_seconds": 1169.0,
+          "text": "Zdefiniujcie jego cel końcowy, a potem zastanówcie się, jakich narzędzi i jakiej wiedzy potrzebowałby autonomiczny agent, żeby zrealizować ten cel za Was."
+        },
+        {
+          "start_seconds": 1169.0,
+          "end_seconds": 1171.0,
+          "text": "Dziękuję Wam za uwagę."
+        },
+        {
+          "start_seconds": 1171.0,
+          "end_seconds": 1175.0,
+          "text": "Teoria jest fascynująca, ale nic nie uczy tak jak praktyka."
+        },
+        {
+          "start_seconds": 1175.0,
+          "end_seconds": 1180.0,
+          "text": "Dlatego zapraszam Was na naszą następną lekcję, w której przejdziemy do jej zastosowania w konkretnych narzędziach."
+        }
+      ]
+    }
+  ]
+}

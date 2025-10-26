@@ -1,0 +1,272 @@
+00:05 Cześć!
+00:06 Witam Cię w kolejnej lekcji,
+w której pokazuję Ci,
+00:09 jak wykorzystać AI w Google Analytics 4.
+00:12 Do tej pory powiedziałem Ci,
+że AI może być Twoim takim prywatnym ekspertem
+00:17 w korzystaniu z interfejsu.
+00:19 Zobaczyliśmy też, w jakich analizach
+możemy wykorzystać sztuczną inteligencję
+00:23 w przypadku treści na naszej stronie.
+00:25 Teraz przejdźmy do dużego działu
+związanego z Google Analytics 4,
+00:29 czyli danymi e-commerce i zobaczmy,
+jak tutaj możemy skorzystać właśnie z pomocy AI.
+00:36 Na samym początku chciałem Ci pokazać
+00:38 taki prosty przykład,
+ale który może przyspieszyć trochę naszą pracę.
+00:42 AI, czy tutaj model, z którego korzystamy,
+może pomóc nam w takim szybkim przeliczeniu danych
+00:48 i pokazaniu tego, co potrzebujemy,
+00:51 nawet jeżeli nie mamy gotowych metryk
+i nie mamy czasu na przykład na ich tworzenie,
+00:56 czy to bezpośrednio w Google Analytics 4,
+czy pobieraniu raportu do Excela
+01:00 i tam tworzeniu formuły
+i przeliczaniu tych informacji.
+01:03 Zobacz, jesteśmy w raporcie zakupów e-commerce
+i mamy tu informacje np. o kupionych produktach.
+01:11 Mamy informacje,
+ile razy dany produkt był wyświetlony,
+01:13 ile razy dany produkt był dodany do koszyka
+i ile razy był kupiony.
+01:16 Jednak, żeby lepiej porównać te dane między sobą,
+powinniśmy mieć współczynniki.
+01:21 Powinniśmy mieć możliwość zobaczenia,
+01:23 jaki jest procent tutaj dodania do koszyka
+versus wyświetlenia produktu
+01:29 i procent kupienia do tych dodanych do koszyka.
+Dzięki temu dużo łatwiej
+01:34 będzie nam zlokalizować czy zobaczyć produkty,
+które są takimi gwiazdami,
+01:38 na przykład często są oglądane,
+ale mało dodawane do koszyka,
+01:40 albo takie, które są naszymi,
+nazwijmy to dojnymi krowami,
+01:43 które są bardzo często kupowane,
+01:45 ale z jednej strony
+na przykład może mało promowane,
+01:47 bo mało razy wyświetlane
+i tam powinniśmy podkręcić,
+01:50 bardziej je pokazać
+na naszej stronie internetowej.
+01:53 I tak jak powiedziałem,
+oczywiście możemy pobrać ten raport,
+01:55 możemy sobie to przeliczyć
+01:57 tworząc nowe kolumny obliczeniowe
+w Arkuszach Kalkulacyjnych,
+02:00 ale możemy też skorzystać z pomocy AI.
+02:02 W tym celu oczywiście mogę pobrać ten raport
+02:05 i wysłać też do przeliczenia,
+żeby mi to AI przeliczyło,
+02:08 zwłaszcza jeżeli nie wiem,
+z jakich formuł skorzystać,
+02:11 ale jeżeli interesuje mnie
+mniejszy zakres informacji,
+02:15 to mogę po prostu zrobić screena
+z tego, co mi się mieści na ekranie,
+02:19 przejść bezpośrednio tutaj do Gemini'a
+i wpisać odpowiedni prompt tutaj,
+02:24 który obliczy dla mnie te informacje.
+02:28 Ten prompt będzie teraz
+bardziej rozbudowany od tych promptów,
+02:31 z których korzystaliśmy do tej pory,
+02:32 ponieważ oczywiście
+na początku znowu jest kontekst
+02:34 i mówię, jakie informacje przekazuję
+i jakie jest zadanie.
+02:37 Chodzi o identyfikację produktów
+chętniej oglądanych, ale rzadko kupowanych.
+02:41 Produkty z dużą liczbą wyświetleń,
+ale niską liczbą kupionych produktów.
+02:45 Dodatkowo, proszę go o obliczenie właśnie
+tych wspomnianych wcześniej współczynników,
+02:49 przedstawienie wyników w formie tabeli,
+która jest zbudowana w ten konkretny sposób.
+02:55 Więc cały dokładny prompt,
+który tłumaczy, co i jak potrzebuję.
+03:00 No i publikując coś takiego
+zaraz otrzymam wyniki.
+03:04 Voilà.
+03:05 Po chwili otrzymałem wynik, gdzie mam informację
+o produktach o niskiej skuteczności sprzedaży.
+03:11 Poniższa tabela przedstawia produkty
+03:13 z najniższym współczynnikiem zakupów
+w stosunku do ich wyświetleń.
+03:16 To właśnie one
+wymagają uwagi w pierwszej kolejności.
+03:18 Czyli widzę tutaj,
+AI wskazał mi produkty
+03:23 o tutaj wielu wyświetleniach,
+ale bardzo małej ilości zakupów,
+03:27 jaki jest też współczynnik
+kupionych do wyświetlonych,
+03:30 czyli od razu mam wynik, którymi produktami
+powinienem się zająć w pierwszej kolejności.
+03:34 Mam również przedstawione wnioski tutaj
+i rekomendacje działania.
+03:38 Czyli nie tylko dostałem wynik
+w postaci raportu i gotowych liczb,
+03:43 które mogę sobie samodzielnie przeanalizować,
+03:45 ale Gemini od razu wykonał tą analizę za mnie
+i przedstawiał mi rekomendacje.
+03:49 W związku z tym mam od razu gotowe,
+gotową instrukcję działania,
+03:53 z której mogę skorzystać,
+co również znacznie przyspiesza moją pracę.
+03:58 A to nie jedyna rzecz, do której możemy
+wykorzystać Gemini w związku z danymi e-commerce,
+04:03 które mamy w Google Analytics 4.
+04:04 Kolejnym przykładem, do którego możemy wykorzystać
+Gemini w przypadku analizy danych e-commerce,
+04:09 to na przykład sprawdzenie, czy istnieje
+korelacja pomiędzy ilością wyświetleń produktów,
+04:13 a tym, że użytkownicy
+go często kupują albo nie kupują.
+04:16 Być może ja dużo inwestuję
+w wyświetlenie jakiegoś produktu, w promocję,
+04:19 a ta korelacja sprzedaży jest niska.
+04:22 A może w innych produktach
+ta korelacja jest wysoka
+04:24 i powinniśmy tam więcej ruchu napędzać,
+bo to będzie korelowało z większą sprzedażą.
+04:29 W tym celu napisałem taki krótki,
+prosty prompt na początku,
+04:33 dający oczywiście kontekst,
+czyli jesteś analitykiem e-commerce.
+04:35 I co przekazuję, czyli dane z Google Analytics 4
+i co te dane zawierają.
+04:39 A tak naprawdę znowu zrobiłem screen
+w moich wyników, z raportu Google Analytics.
+04:45 No i jakie jest jego zadanie?
+04:47 Analiza korelacji dla każdego produktu,
+04:49 oblicz korelacje pomiędzy liczbą wyświetleń,
+a liczbą sprzedanych produktów.
+04:53 Wskaż, które produkty mają wysoką korelację,
+04:56 a te, które odstają od tej korelacji.
+04:59 No i zobaczmy, jaki wynik tutaj dostanę
+i jakie rekomendacje i analizy od AI.
+05:07 I po chwili dostałem wynik.
+05:08 Mamy analizę korelacji,
+mamy produkty, które się wyróżniają,
+05:12 czyli konwertują znacznie lepiej
+niż sugerowałaby to liczba ich wyświetleń
+05:17 i stanowią one największą szansę
+na szybkie zwiększenie przychodów.
+05:20 Mam tu wskazane produkty
+z tej nawet krótkiej listy
+05:23 i opisane rekomendacje.
+05:25 Mam produkty zgodne z trendem,
+05:27 czyli ich sprzedaż jest przewidywalna
+i zgodna z ogólnym trendem.
+05:31 I mam produkty,
+które są poniżej tej linii trendu,
+05:35 czyli generują wyświetlenia,
+ale nie przekładają się na sprzedaż
+05:38 i też rekomendacje,
+bo należy zbadać przyczynę tej niższej konwersji
+05:42 i dlaczego one
+są takie popularne, a nie są kupowane.
+05:45 Czyli znowu dostałem od razu
+wnioski, raport i gotowe akcje,
+05:50 które mogę podjąć na podstawie
+po prostu zwykłego jednego wycinka mojego raportu.
+05:55 Oczywiście mogę przesłać mu więcej danych,
+05:58 czyli pobrać dane do CSV-ki
+z mojego konta Google Analytics
+06:03 i zaimportować je tutaj,
+żeby system miał więcej danych,
+06:06 nie tylko ten jeden wycinek kilku produktów,
+które mu teraz przykładowo przekazałem.
+06:11 Zobaczmy jeszcze jeden przykład tego,
+06:13 jak możemy przeanalizować
+skuteczność naszych produktów,
+06:16 ale przez pryzmat kampanii marketingowej.
+06:19 Mam przygotowany taki prompt,
+mianowicie znowu jest kontekst,
+06:24 znowu jest cel i dane, jakie przekazuję,
+a konkretnie tym razem chcę przekazać raport,
+06:28 który zawiera liczbę wyświetleń produktów,
+dodania do koszyka zakupów,
+06:33 ale bezpośrednio z ruchu,
+tylko z ruchu Google Ads.
+06:36 Jakie jest zadanie?
+06:37 Identyfikacja produktów
+do intensywniejszej reklamy
+06:42 i tutaj proszę go o zidentyfikowanie produktów,
+06:44 które mają
+wysoki współczynnik zakupów do wyświetleń
+06:46 oraz generują wysoki przychód.
+06:48 Te produkty
+są dobrze dopasowane do działań reklamowych
+06:51 i warto je promować bardziej intensywnie.
+06:53 Proszę go o identyfikację produktów
+do ograniczenia reklamy
+06:56 i tutaj jaki mam warunek
+06:58 i proszę go o to,
+żeby przedstawił mi wyniki w dwóch grupach.
+07:01 Produkty, które warto bardziej promować
+i produkty, które warto bardziej ograniczyć.
+07:06 Dodatkowo wnioski i rekomendacje.
+07:08 Proszę go, żeby podał mi
+wnioski dla każdej grupy
+07:10 i zaproponował działania optymalizacyjne.
+07:13 Żeby przygotować mu takie dane,
+wchodzę do zakładki raport sprzedaży
+07:20 i tutaj wystarczy, że dodam dodatkowy wymiar.
+07:23 W tym przypadku wymiar sesja źródło medium,
+07:27 żeby wiedzieć skąd ci użytkownicy tutaj przyszli
+07:31 i dokonali zakupu konkretnego produktu,
+07:33 czy tam dodania do koszyka
+i w ogóle wszystkich czynności z produktem
+07:36 i tylko tutaj muszę wykonać filtr
+i przefiltrować wyłącznie dane z Google CPC.
+07:45 Oczywiście mógłbym tutaj
+sobie te dane troszeczkę zwiększyć,
+07:49 tą ilość tych danych
+07:51 i na przykład wybiorę sobie taki zrzut ekranu
+07:54 zawierający więcej informacji niż poprzednio,
+07:57 żeby AI miał
+na podstawie jakich danych tutaj pracować.
+08:02 I zobaczmy zaraz, jakie wyniki otrzymam.
+08:04 I co tutaj Gemini mi dał w odpowiedzi?
+08:06 Przede wszystkim
+najpierw dostałem tutaj wyjaśnienie tego,
+08:09 jakie działania będzie podejmował,
+czyli brakowało mu jednej ważnej informacji,
+08:13 a mianowicie współczynnika konwersji,
+który wyliczył sobie na podstawie liczby zakupów
+08:17 i liczby wyświetleń produktów.
+08:19 No i tutaj już bezpośrednio na mojej stronie,
+ale z ruchu Google Ads.
+08:23 No i mam tutaj
+analizę skuteczności produktów w kampaniach,
+08:26 produkty, które warto bardziej promować,
+które mają wysoki ten współczynnik konwersji
+08:29 i uzasadnienie takiego, a nie innego wyboru
+i dodatkowe wnioski dla tej grupy.
+08:34 Dostałem również informacje o produktach,
+których promocję warto ograniczyć
+08:38 i też uzasadnienie i wnioski.
+08:41 Więc dokładnie to, czego potrzebowałem.
+08:43 I na podstawie teraz takiej krótkiej analizy
+mogę usiąść do moich kampanii Google Ads
+08:47 i zastanowić się, jak te rekomendacje
+wdrożyć bezpośrednio w moich kampaniach.
+08:50 Podsumowując, to właśnie były trzy przykłady tego,
+08:53 jak możemy wykorzystać pomoc AI
+w analizie naszych danych e-commerce'owych,
+08:58 ale oczywiście mam nadzieję,
+że to była tylko inspiracja,
+09:01 ponieważ sky is the limit
+i śmiało możesz dalej eksplorować tutaj to,
+09:06 jakie dane i jakie wnioski
+może dla Ciebie wyciągać AI,
+09:10 po prostu odpowiednio dopasowując prompt
+do tego, co potrzebujesz wyciągnąć.
+09:15 I czasami też dalej prowadzić konwersacje
+na podstawie tutaj otrzymanych odpowiedzi.
+09:20 Mam nadzieję, że to Ci się przyda,
+ale to jeszcze nie koniec tego,
+09:24 jak AI może nam pomóc
+w analizie danych w Google Analytics 4.

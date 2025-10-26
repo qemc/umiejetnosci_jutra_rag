@@ -1,0 +1,151 @@
+00:06 Cześć.
+00:07 Wiesz już czym jest hurtownia danych
+00:08 i jaką może przynieść przewagę
+w podejmowaniu decyzji w firmie.
+00:12 Ale może też
+pojawiła się Ci się w głowie taka wątpliwość,
+00:15 czy to na pewno jest dla ciebie?
+00:19 Bo może to jest tylko dla dużych firm.
+00:20 Może ty akurat tego nie potrzebujesz,
+00:22 bo przecież stworzenie czegoś takiego
+musi być szalenie skomplikowane.
+00:26 A jak skomplikowane,
+to z pewnością drogie.
+00:28 O tych ostatnich kwestiach
+porozmawiamy sobie w następnej lekcji,
+00:32 a teraz przyjrzyjmy się,
+kto i kiedy powinien zacząć zastanawiać się
+00:35 nad hurtownią danych.
+00:37 Jeżeli dopiero co założyłeś, założyłaś firmę
+00:39 albo pracujesz w firmie,
+gdzie jest kilka lub kilkanaście osób,
+00:42 dopiero szlifujecie swój produkt,
+ustawiacie procesy,
+00:45 a wydatki marketingowe są bardzo małe
+lub w ogóle jeszcze ich nie ma,
+00:48 to faktycznie, zgodzę się, myślenie
+o hurtowni danych możesz odłożyć na później.
+00:53 Zdecydowanie masz teraz
+ważniejsze rzeczy na głowie,
+00:56 a większość decyzji
+i tak nie opierasz na danych z jakichś systemów,
+00:59 w końcu nawet tych systemów pewnie nie ma.
+01:01 Ale jeżeli coś konkretnego
+byś potrzebował czy potrzebowała,
+01:04 no to raz czy dwa możesz
+zalogować się do odpowiedniego interfejsu
+01:07 i to sobie sprawdzić.
+01:09 Ale to jest pierwszy scenariusz.
+01:10 Taki, który mam nadzieję szybko się skończy,
+01:13 a firma się rozrośnie.
+01:14 W takiej sytuacji z pewnością pojawi się
+więcej wydatków marketingowych do optymalizacji,
+01:19 jak i zdecydowanie więcej narzędzi,
+z których będziemy korzystać.
+01:24 Twoja baza użytkowników
+i klientów też będzie rosła, prawda?
+01:28 I nagle okaże się,
+że warto byłoby coś więcej o nich wiedzieć.
+01:31 To już jest ta sytuacja
+z historii marketing managera.
+01:34 I to są już sygnały,
+że warto zacząć myśleć o hurtowni danych.
+01:38 Jest to też dobry moment,
+bo łatwiej zintegrować mniejszą ilość systemów,
+01:42 a szybkość podejmowania decyzji może być kluczowa,
+01:45 aby prześcignąć konkurencję,
+zwłaszcza na tym etapie.
+01:47 Dlatego jeżeli korzystasz z Google Ads,
+robisz reklamę w social media
+01:51 na Facebooku, Instagramie czy TikToku,
+współpracujesz z afiliacjami
+01:54 i korzystasz z Google Analyticsa,
+01:56 a już wiesz, jakby widzisz,
+że wyciąganie danych czy raportowanie
+01:59 zajmuje zdecydowanie więcej czasu
+niż wypicie jednej kawy,
+02:02 to jest to właściwy moment.
+02:04 Ale przejdźmy jeszcze do trzeciego scenariusza.
+02:07 Firmy działającej na kilku rynkach.
+02:09 W takiej sytuacji
+zazwyczaj każdy rynek to kolejne systemy,
+02:12 kolejne konta,
+kolejne interfejsy z danymi.
+02:14 To już nie jest pytanie czy, tylko kiedy.
+02:17 Posiadanie hurtowni danych
+w takiej organizacji jest wręcz krytyczne.
+02:21 Nie wyobrażam sobie
+podejmowania decyzji biznesowych,
+02:23 kiedy nie jestem w stanie na jednym obrazku
+zobaczyć wszystkich wyników kampanii,
+02:27 porównać poszczególnych działań między sobą,
+zastanowić się nad zatowarowaniem
+02:32 czy podejmowaniem jakichkolwiek innych decyzji.
+02:35 Przy takiej skali biznesu
+wydatki marketingowe są też zdecydowanie większe
+02:39 i dobre decyzje oparte na danych
+mogą przynieść nam albo milionowe zyski,
+02:43 albo błędne lub opóźnione akcje,
+spowodować duże straty.
+02:47 Czy tam przynajmniej wyrzucaniem
+tych pieniędzy w błoto, jak to się mówi.
+02:51 Pamiętaj jeszcze, że to, że kiedyś
+ktoś zrobił Ci „dobry raport”
+02:55 albo „przecież widzę to w takim
+i takim narzędziu”, nie rozwiązuje sprawy.
+03:01 Nie chodzi o jakieś obejście na gazomierzu,
+jak to się dawniej robiło,
+03:05 tylko o profesjonalne podejście do zbierania,
+przechowywania i wykorzystania Twoich danych,
+03:09 co ma prowadzić do lepszych decyzji biznesowych
+i na końcu większych zysków.
+03:13 Tu chodzi o Twoją firmę.
+03:16 Ale to jeszcze nie wszystko.
+03:17 Pamiętaj też,
+że to nie tylko Ty czy Twoi współpracownicy
+03:20 mogą korzystać z zebranych danych.
+03:23 Są jeszcze systemy marketingowe.
+03:26 Mając połączone dane ze sprzedaży i magazynu,
+możesz tworzyć inteligentne feedy produktowe.
+03:33 To tak, jakby Twój Google Ads dokładnie wiedział,
+które produkty cieszą się większą popularnością,
+03:38 a które zalegają na magazynie.
+03:40 Z kolei łącząc dane o klientach z CRM
+z danymi o ich zachowaniu,
+03:45 systemy marketingowe
+mogą docierać do nowych klientów,
+03:48 którzy są bliźniaczo podobni
+03:50 do Twoich najlepszych,
+najbardziej lojalnych klientów.
+03:54 Dane w hurtowni
+to nie tylko archiwa do przeglądania,
+03:57 to żyjący zasób, który może automatyzować
+i usprawniać pracę całej firmy.
+04:02 I wreszcie najważniejszy powód
+w kontekście tego kursu.
+04:05 AI.
+04:06 Wiele firm już teraz stara się wdrożyć
+04:09 różne narzędzia
+i rozwiązania AI do swojej rzeczywistości.
+04:12 Ale trzeba pamiętać,
+że AI też działa i uczy się na podstawie danych,
+04:18 jakie mu dostarczamy.
+04:19 A hurtownia danych to idealnie przygotowane,
+aktualne i zintegrowane dane,
+04:24 na podstawie których AI
+może nie tylko odpowiadać na Twoje pytania,
+04:28 ale nawet już samodzielnie działać.
+04:30 Bez hurtowni danych AI będzie czymś,
+czym będzie można się jedynie, wiecie,
+04:34 pochwalić na statusach czy zebraniach firmowych,
+04:37 a to już trochę za mało.
+04:38 Podsumowując, czas na Twoją decyzję.
+04:41 Zrób rachunek sumienia.
+04:43 Spójrz na swoją firmę,
+spójrz na swoje procesy,
+04:46 na to jak wygląda
+raportowanie i podejmowanie decyzji.
+04:49 Sprawdź na podstawie jakich danych
+działają systemy marketingowe
+04:52 i zdecyduj, czy jesteś gotowy
+i gotowa na swoją hurtownię danych.

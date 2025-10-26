@@ -1,0 +1,213 @@
+00:06 Cześć.
+00:07 Zrobiliśmy poszczególne analizy RFM.
+00:09 Z jednej strony dzięki temu wiesz już,
+00:11 ile dni minęło
+od ostatnich transakcji Twoich klientów,
+00:14 wiesz, ile transakcji wykonali
+i wiesz, ile na nich zarobiłeś/zarobiłaś.
+00:18 Ale oprócz tego
+każdemu użytkownikowi w tych trzech obszarach
+00:23 przypisaliśmy wartość od 1 do 5
+w celu późniejszej segmentacji.
+00:28 Przypominam, że w recency 5 to bardzo niedawno,
+a 1 bardzo, bardzo dawno.
+00:35 We frequency 5 to bardzo często, czy bardzo dużo
+zakupów, skorzystań z naszej oferty,
+00:41 a 1 bardzo mało.
+00:42 A w monetary 5 to bardzo duże wydatki,
+a jeden bardzo małe wydatki.
+00:48 Skoro teraz mamy te wartości,
+to możemy przejść do samej segmentacji RFM
+00:53 i sprawdzić,
+ilu mamy klientów w poszczególnych segmentach.
+00:57 Takie podstawowe grupowanie RFM
+wyróżnia 10 segmentów.
+01:02 Najlepsi klienci, lojalni klienci,
+potencjalni klienci, nowi klienci,
+01:07 obiecujący klienci, tacy,
+którzy potrzebują uwagi,
+01:10 zagrożeni odejściem,
+nieaktywni, mniej zaangażowani
+01:15 oraz klienci VIP.
+01:16 Nie będę tutaj omawiał konkretniej
+charakterystyki każdego segmentu,
+01:21 ale w materiałach dodatkowych przygotuję
+taką dokładną rozpiskę tych wszystkich segmentów,
+01:26 którą mam nadzieję, że Ci się przyda.
+01:28 Ale wracając do samego tematu.
+01:29 Skoro mamy te wartości,
+wiemy jakie są segmenty,
+01:33 to teraz niech sztuczna inteligencja
+zrobi nam analizę
+01:37 i przypisze każdemu klientowi
+wartości R, F i M
+01:41 i następnie podsumuje nam jaki rozkład
+jest naszych klientów w poszczególnych segmentach.
+01:47 To co?
+01:48 Przejdźmy od teorii do praktyki.
+01:50 Połączmy teraz wszystko, co do tej pory
+zrobiliśmy w jedną wielką segmentację.
+01:55 W naszym colabie mamy załadowane trzy pliki CSV
+01:58 zawierające informacje o segmencie
+naszych klientów w Recency, Frequency i Monetary.
+02:02 Poprośmy w takim razie teraz Gemini o to,
+żeby wygenerował nam kod Pythona,
+02:06 który połączy nam informacje o danym użytkowniku
+02:09 i przypisze mu właśnie informacje
+z tych trzech plików, łącząc nam te dane,
+02:14 tak żebyśmy mieli
+w kolumnie informację o ID użytkownika,
+02:17 jego segmencie w recency,
+jego segmencie w frequency
+02:20 i jego segmencie w monetary.
+02:21 Przechodzę więc do Gemini'a,
+wklejam przygotowany prompt
+02:24 i on mówi tak –
+przygotuj mi pełny kod Pythona
+02:27 do skopiowania i wklejania do Google Colab,
+który wykona poniższą instrukcję.
+02:30 Wykorzystaj trzy pliki
+i podaję dokładnie te trzy pliki,
+02:33 które wygenerował mi Colab.
+02:35 Chodzi o to, że ta nazwa może być różna,
+bo czasami on różne tutaj nazwy podaje,
+02:39 więc trzeba się upewnić,
+że to są odpowiednie nazwy tych plików.
+02:42 Każdy z plików zawiera dane RFM
+dla klientów z kolumny ID klienta.
+02:45 Połącz dane z tych plików po kolumnie ID klienta
+02:48 i wygeneruj pełne wartości RFM dla każdego
+unikalnego klienta według następujących zasad.
+02:52 I tutaj dokładne są zasady.
+02:54 No i na końcu wygeneruj plik CSV
+o nazwie RFM wyniki.
+02:57 No i taki kod mam nadzieję Pythona zaraz otrzymam,
+03:01 wkleję do Colabu
+i dzięki temu dostanę plik z ID klienta
+03:04 i jego konkretnymi
+poziomami segmentu w tych trzech obszarach.
+03:09 Dostałem gotowy tutaj plik Pythona,
+kopiuję go, przechodzę do mojego Colabu,
+03:14 wklejam go i uruchamiam.
+03:17 Jak widzisz, mamy już wynik RFM,
+analizy RFM segmenty tutaj gotowy
+03:23 i teraz w tym pliku mamy ID użytkownika
+03:25 i właśnie przypisane
+te wartości w poszczególnych tych segmentach.
+03:28 I co mogę teraz zrobić?
+03:29 Mogę teraz przesłać ten plik bezpośrednio do czatu
+i poprosić go o wygenerowanie mi kodu Pythona
+03:37 albo jeżeli czat będzie to potrafił,
+wygenerowanie mi też pliku,
+03:40 który przypisze użytkowników
+do poszczególnych segmentów.
+03:44 Ale ważne jest to, że musimy uwzględnić
+w tym naszym tutaj promptcie informacje,
+03:49 jakie są instrukcje do konkretnego segmentu.
+03:54 Czyli na przykład mogę wykorzystać taki prompt.
+03:58 Załaduj plik CSV nazwę RFM wyniki CSV,
+albo przygotuj mi kod do Colabu,
+04:03 który mi wygeneruje
+taki plik CSV później w wyniku.
+04:07 Plik zawiera kolumnę ID klienta,
+recency, frequency, monetary
+04:11 i na podstawie tych danych
+przypisz nową kolumnę segment,
+04:13 przypisując klientów
+do segmentów RFM według następujących zasad.
+04:17 No i tutaj jest konkretnie zasady,
+kto ma być przypisany do jakiego segmentu.
+04:21 Najlepszy nasz klient, czyli champion,
+to powinien mieć recency większe bądź równe 4,
+04:27 frequency większe bądź równe 4,
+monetary większe bądź równe 4 i tak dalej.
+04:30 Jak widzisz, w każdym tym segmencie
+są tutaj konkretne instrukcje,
+04:34 jakie muszą być te wartości,
+04:36 żeby mój klient
+zaliczył się do konkretnego segmentu
+04:39 i na końcu zlicz
+liczbę klientów w każdym segmencie
+04:43 i wygeneruj mi wykres słupkowy
+przedstawiający liczbę klientów w danym segmencie.
+04:46 I taki prom właśnie mogę wykorzystać do tego,
+żeby wykonał za mnie taką analizę
+04:52 albo poprosić go
+np. o przygotowanie kodu Pythona do Colaba,
+04:56 który wykona sami ten plik i taką analizę,
+z której będę mógł sobie później skorzystać.
+05:00 W każdym razie podsumowując to
+co sobie do tej pory powiedzieliśmy,
+05:04 zobacz, na podstawie Twojego pliku,
+z Twojego na przykład sklepu internetowego,
+05:09 czy z Twojej firmy, udało nam się zrobić
+analizę klientów na podstawie tego,
+05:14 jak dawno oni zrobili u nas zamówienie,
+05:16 ile w sumie, jak często,
+ile razy skorzystali z naszej oferty,
+05:21 na przykład, ile zrobili zakupów
+i na końcu, ile zostawili u nas pieniędzy.
+05:24 I na tej podstawie posegmentować,
+poukładać tych użytkowników
+05:27 od tych, którzy są najlepsi,
+najbardziej wartościowi,
+05:31 do tych, którzy są najmniej wartościowi.
+05:33 Dodatkowo w materiałach
+jeszcze załączam taką krótką instrukcję tego,
+05:38 jakie działania marketingowe można zastosować
+właśnie dla tych kilku przykładowych segmentów
+05:44 tutaj wskazanych chociażby
+w tej analizie RFM czy w tym kursie,
+05:47 po to, żebyś zobaczył, zobaczyła,
+że faktycznie posiadając takie dane
+05:50 i posiadając takie informacje,
+możemy zacząć działać
+05:53 i tak naprawdę dużo bardziej dokładnie
+05:57 docierać z konkretnymi
+działaniami marketingowymi do naszych klientów
+06:01 i dzięki temu być może
+na końcu zarobić więcej pieniędzy.
+06:04 Mam nadzieję, że ten cały kurs
+był dla Ciebie inspirujący,
+06:09 dowiedziałeś/aś się czegoś nowego
+i że teraz inaczej spojrzysz na swoich klientów,
+06:14 inaczej również spojrzysz na swoją bazę danych.
+06:16 A jeżeli przerabiałeś czy przerabiałaś
+kursy związane z hurtownią danych,
+06:21 to oczywiście wszystkie dane o klientach
+powinny znajdować się na Twoim koncie,
+06:25 w Twojej chmurze,
+czyli na przykład na Twoim koncie Google BigQuery
+06:29 i dzięki wykorzystaniu z kolei AI w SQL-u,
+również o tym był oddzielny kurs,
+06:34 takie analizy tutaj powiedzieliśmy,
+nie musisz wykonywać ich bezpośrednio w czacie,
+06:38 ale właśnie możesz zrobić je
+od razu na Google BigQuery
+06:42 i tam już bez wykorzystania,
+tutaj bez korzystania z dodatkowego Colaba
+06:47 czy bez korzystania z pomocy czata,
+06:49 możemy bezpośrednio od razu stworzyć
+konkretne kody SQL które takie analizy
+06:54 i takie wyniki
+wykonają na danych które posiadasz,
+06:56 np. bezpośrednio już na swoim koncie
+przesłane na konto Google BigQuery.
+07:01 Dzięki czemu taka analiza,
+jeżeli umiesz już poruszać się
+07:04 w tym obszarach chmurowych
+i umiesz, możesz, wiesz, jak wejść do BigQuery
+07:09 i ten kurs o wykorzystaniu jej
+w SQLu i BigQuery Ci się spodobał,
+07:13 będzie zdecydowanie prostsza
+i tam również mając te wszystkie połączone dane,
+07:19 możesz to później wejść w głębsze analizy
+i tutaj już sky is the limit,
+07:23 jak to się ładnie mówi, do działania.
+07:25 Dobra, to tyle na dzisiaj.
+07:26 Jakbyś miał/miała jakieś pytania,
+to śmiało możesz do mnie pisać na Linkedinie
+07:29 albo na Discordzie, chętnie pomogę.
+07:31 Trzymam za Ciebie kciuki w Twoich analizach.
+07:34 Do zobaczenia.
+Cześć.

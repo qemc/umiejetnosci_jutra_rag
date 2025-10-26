@@ -1,0 +1,507 @@
+00:05 Cześć wszystkim.
+00:07 Zanim zaczniemy, to prośba do was.
+00:10 Wyobraźcie sobie,
+że zamiast mówić swojemu asystentowi –
+00:13 otwórz kalendarz, znajdź wolny termin,
+napisz zaproszenie –
+00:17 po prostu mówicie -
+hej, zorganizuj nam spotkanie projektowe
+00:22 w przyszłym tygodniu.
+00:24 I tyle.
+00:25 Reszta dzieje się sama.
+00:27 To jest obietnica,
+którą niosą za sobą agenty AI.
+00:30 I właśnie na tym skupimy się teraz.
+00:34 Ważna uwaga terminologiczna.
+00:36 Choć w języku polskim powszechnie nam
+wszystkim znana jest forma agenci,
+00:39 to w branży technologicznej
+i informatyce obowiązuje rodzaj nijaki,
+00:44 czyli agenty.
+00:45 W ten sposób podkreślamy,
+że mowa tu o zautomatyzowanym systemie,
+00:49 a nie o istocie ludzkiej.
+00:51 Naszym celem w tej lekcji jest objaśnienie Wam,
+czym dokładnie są agenty AI.
+00:56 Ale żeby zrozumieć, dokąd zmierzamy,
+warto na chwilę spojrzeć wstecz.
+01:01 Koncepcja agenta w informatyce
+nie jest niczym nowym.
+01:04 Jej korzenie sięgają lat 70. i 80.,
+01:08 kiedy pionierzy AI, tacy jak Carl Hewitt,
+snuli wyobrażenia o programach,
+01:12 które mogłyby działać niezależnie,
+komunikować się ze sobą
+01:16 i reagować na zmiany w swoim otoczeniu.
+01:19 Pierwsze proste agenty pojawiły się w latach 90.
+01:22 Wtedy, kiedy nastąpił rozwój Internetu.
+01:24 Były to na przykład pierwsze boty e-commerce,
+które pomagały znaleźć produkty,
+01:29 albo crawlery wyszukiwarek internetowych,
+01:31 które autonomicznie przeszukiwały sieć,
+by ją skatalogować.
+01:35 Ich zadania były proste i ściśle zdefiniowane.
+01:39 Prawdziwy przełom nastąpił jednak niedawno,
+wraz z eksplozją mocy dużych modeli językowych.
+01:44 To właśnie LLM-y dały agentom coś,
+czego im dotychczas brakowało,
+01:49 czyli zaawansowany mózg zdolny do
+rozumienia języka, planowania i rozumowania.
+01:56 Dzięki temu agenty z prostych automatów
+stały się inteligentnymi, elastycznymi systemami,
+02:02 o których będziemy rozmawiać.
+02:03 Żeby precyzyjnie zdefiniować,
+czym jest współczesny agent,
+02:07 musimy najpierw zrozumieć, czym nie jest.
+02:10 I tu lotnicza analogia.
+02:12 Większość narzędzi do automatyzacji
+działa jak autopilot.
+02:16 To skoncentrowany na zadaniu system,
+który ślepo wykonuje listę sztywnych kroków.
+02:21 Jego celem jest realizacja konkretnego zadania,
+02:24 np. utrzymuj wysokość 30 tysięcy stóp.
+02:27 Jeśli w warunkach lotu
+coś się zmieni w nieprzewidziany sposób,
+02:31 autopilot może sobie z tym nie poradzić.
+02:34 Brzmi znajomo?
+02:35 Tak jest.
+02:36 To przykład narzędzi typu workflow,
+02:38 o których słyszeliście już
+podczas poprzednich sesji.
+02:41 Agent AI to natomiast system zorientowany na cel,
+który działa jak doświadczony kapitan samolotu.
+02:47 Dajesz mu cel,
+na przykład bezpieczne i terminowe
+02:51 dowiezienie pasażerów z Londynu do Chicago.
+02:54 A on sam planuje kroki,
+rozwiązuje problemy,
+02:58 adaptuje się do zmieniających się warunków,
+by ten cel osiągnąć.
+03:02 Stąd płynie nasza precyzyjna definicja.
+03:05 Współczesny agent AI to autonomiczny system,
+03:09 który realizuje złożony cel poprzez
+samodzielne rozbijanie go na mniejsze zadania
+03:16 i wykonywanie ich w elastycznej,
+powtarzalnej pętli działania.
+03:19 Najważniejsza jest tu zmiana paradygmatu.
+03:22 W przypadku tradycyjnego programowania
+mówisz, jak coś ma być zrobione.
+03:27 Zaś w przypadku agenta AI mówisz,
+co ma być zrobione.
+03:32 Zanim pójdziemy dalej,
+wyjaśnijmy jedną kluczową kwestię.
+03:37 Czy agenty AI
+mają jakąkolwiek formę świadomości?
+03:42 Krótka odpowiedź brzmi – absolutnie nie.
+03:45 Filozoficzne dyskusje na temat sztucznej
+świadomości zostawmy sobie na inne okazję.
+03:50 W kontekście agentów AI
+03:52 najważniejsze jest zrozumienie,
+że nie są one świadomymi bytami.
+03:55 Są to skomplikowane systemy programistyczne,
+03:58 których autonomia
+nie wynika z myślenia w ludzkim rozumieniu,
+04:02 a z bardzo precyzyjnie zaprojektowanych procesów.
+04:05 Różnica między magią
+a inżynierią jest tu kluczowa.
+04:10 To, co wygląda jak myślenie agentów,
+jest w istocie zbiorem zaawansowanych algorytmów,
+04:15 które pozwalają im na planowanie
+i podejmowanie kolejnych działań.
+04:20 Nie jest to żadna iskra świadomości,
+a logicznie zaplanowany cykl,
+04:25 w którym agent po otrzymaniu celu
+samodzielnie decyduje,
+04:29 jak użyć dostępnych mu narzędzi,
+by go zrealizować.
+04:33 Dzieje się to w oparciu
+o specyficzne modele rozumowania,
+04:36 takie jak choćby algorytm REACT,
+który łączy generowanie planu z działaniem,
+04:42 sprowadzając pozorną autonomię
+04:44 do poziomu racjonalnej
+i przewidywalnej inżynierii.
+04:49 A jaki jest sposób myślenia agenta AI?
+04:52 Działa on w oparciu o prosty,
+ale niezwykle skuteczny cykl,
+04:56 który nazywamy pętlą agentową.
+04:59 To jego system operacyjny,
+05:00 który pozwala mu
+na realizację wspomnianej super mocy,
+05:04 czyli rozbijania
+dużych problemów na mniejsze kroki,
+05:08 którymi może zarządzać.
+05:11 Jak to wygląda w praktyce?
+05:13 Wyróżniamy tu cztery etapy.
+05:15 Etap pierwszy, czyli planowanie i refleksja.
+05:18 Agent analizuje cel
+oraz aktualny stan otoczenia.
+05:22 Myśli – ok, w jakim punkcie się znajduję?
+Co już zrobiłem?
+05:27 Jaki powinien być mój następny krok,
+aby przybliżyć się do celu?
+05:32 To tutaj dzieli duży problem na małe kawałki.
+05:36 Etap drugi – działanie.
+05:38 Wykonuje jeden konkretny krok z planu,
+najczęściej wywołując jakieś narzędzie.
+05:43 Na przykład szukaj w Google,
+napisz fragment kodu, zapisz do pliku.
+05:48 Etap trzeci – obserwacja.
+05:51 Agent analizuje wynik swojego działania.
+05:53 Czy wszystko się udało?
+05:55 Czy pojawił się błąd?
+05:57 Czego nowego się dowiedziałem?
+05:59 Etap czwarty – powtórz.
+06:02 Znowu wiedzą wraca do kroku pierwszego
+06:05 i powtarza cykl,
+aż uzna, że cel główny został osiągnięty.
+06:09 Ta prosta pętla,
+pomyśl, działaj, obserwuj,
+06:13 jest silnikiem,
+który jest podstawą całej autonomii agentów.
+06:18 Zanim powiemy sobie więcej
+na temat samych agentów,
+06:21 warto poznać jeszcze jedno pojęcie,
+z którym możecie się jeszcze nieraz spotkać.
+06:26 To pojęcie to asystenci AI.
+06:29 Przyjmując, że rola agenta AI
+odpowiada roli pilota samolotu,
+06:33 asystenta AI można postrzegać
+jako specjalistę w załodze
+06:37 podporządkowanego woli wspomnianego kapitana.
+06:40 Jest on reaktywny,
+to znaczy czeka na polecenie
+06:44 i wykonuje je zgodnie ze wskazówkami.
+06:46 Jego mózgiem, który pozwala mu
+zarówno na rozumienie naszych poleceń,
+06:51 jak i prowadzenie komunikacji zwrotnej,
+jest duży model językowy.
+06:54 Nadawana jest mu konkretna rola,
+taka jak np. ekspert HR,
+06:58 otrzymuje dostęp do wybranej wiedzy,
+jak np. baza dokumentów firmowych
+07:03 oraz udostępniane są mu wybrane narzędzia,
+jak np. dostęp do kalendarza.
+07:09 Zatem LLM + rola + baza wiedzy + narzędzia,
+to właściwy przepis na asystenta AI.
+07:17 O czym powinniście pamiętać,
+korzystając z asystentów AI?
+07:21 Twórzcie precyzyjne instrukcje.
+07:23 Jakość odpowiedzi asystenta
+zależy bezpośrednio od jakości Waszych poleceń.
+07:29 To jak delegowanie zadania juniorowi.
+07:32 Jeśli powiecie – przygotuj raport –
+07:34 możecie dostać coś,
+czego w ogóle nie oczekiwaliście.
+07:37 Jeśli jednak powiecie –
+07:38 przygotuj raport
+podsumowujący wyniki sprzedaży za trzeci kwartał
+07:42 z uwzględnieniem podziału na regiony
+07:45 i najważniejsze wnioski
+i wymień formie bullet pointów,
+07:48 dostaniecie dokładnie to,
+czego potrzebujecie.
+07:51 Zasada garbage in, garbage out
+jest tu niezwykle trafna.
+07:55 Zadbajcie o aktualność bazy danych.
+07:57 Asystent oparty na dokumentach firmowych
+08:00 jest tak dobry,
+jak aktualne są te dokumenty.
+08:03 Wyobraźcie sobie, że Wasz asystent HR
+08:07 odpowiada pracownikowi
+na pytanie o zasady urlopowe,
+08:10 korzystając z regulaminu sprzed roku,
+podczas gdy wczoraj weszły w życie nowe przepisy.
+08:16 W najlepszym wypadku wprowadzi pracownika w błąd,
+08:20 a w najgorszym
+może narazić firmę na problemy prawne.
+08:23 Regularna aktualizacja bazy wiedzy to podstawa.
+08:27 Strzeżcie się halucynacji.
+08:30 Modele językowe
+mogą generować nieprawdziwe informacje.
+08:34 To tak jakby poprosić konsultanta
+o podsumowanie spotkania z klientem,
+08:38 a on pewnym głosem zmyśla kluczowe ustalenia,
+które w ogóle nie padły.
+08:42 Kluczowe jest stosowanie
+technik ograniczających to ryzyko,
+08:46 jak np. grounding odpowiedzi
+w konkretnych źródłach
+08:49 oraz weryfikacja krytycznych danych.
+08:51 Miejcie na uwadze bezpieczeństwo oraz koszty.
+08:55 Udostępniając asystentowi wrażliwe dane,
+musicie dbać o najwyższe standardy bezpieczeństwa
+09:01 i monitorować koszty operacyjne.
+09:04 Pamiętajcie, że asystent
+jest podatny na tzw. prompt injection.
+09:08 Atakujący może spróbować
+wstrzyknąć złośliwe polecenie,
+09:11 które przejmie Waszego asystenta
+i zmusi go do wykonania nieporządnego działania,
+09:16 jak np. kradzieży danych klientów,
+usunięcia plików z chmury czy wykonania przelewu.
+09:22 Konieczna jest zatem ochrona
+przed tego rodzaju manipulacją.
+09:26 Teraz przejdźmy do sedna,
+czyli do samych agentów.
+09:29 Tutaj AI przestaje być
+tylko narzędziem wykonawcą,
+09:32 a staje się autonomicznym
+i proaktywnym członkiem zespołu.
+09:36 Pamiętajcie, asystentowi mówimy,
+jak ma coś zrobić krok po kroku,
+09:42 a agentowi mówimy, co ma być zrobione.
+09:45 Dajemy mu cel.
+09:46 Wówczas to agent
+może delegować zadania do swoich asystentów.
+09:51 Zobaczmy teraz,
+jak myśli taki agent na przykładzie zadania,
+09:54 w którym zlecamy mu zwiększenie ruchu
+na naszym blogu o 20% kwartalnie.
+09:59 Agent po otrzymaniu polecenia
+nie czeka na dalsze instrukcje.
+10:02 Zaczyna samodzielnie planować
+i działać w pętli.
+10:05 Po pierwsze planuje.
+10:07 Skoro mam zapewnić wzrost ruchu,
+muszę najpierw zrozumieć obecną sytuację.
+10:11 Mój pierwszy krok to analiza danych.
+10:15 Następnie działa.
+10:17 Wywołuję asystenta
+do pozyskania danych z Google Analytics,
+10:21 po czym sam je analizuje.
+10:23 W kolejnym kroku obserwuje i koryguje.
+10:26 Z tego co widzę,
+to najpopularniejsze posty dotyczą trendów w AI.
+10:30 Teraz muszę skupić się na tej tematyce.
+10:33 Następny krok – znaleźć nowe, gorące tematy.
+10:38 A na koniec działa ponownie.
+10:41 Używa narzędzia
+do przeszukiwania newsów technologicznych
+10:45 i tak dalej w cyklu, aż zrealizuje cel.
+10:48 Być może finalnie samodzielnie pisząc
+i publikując gotowe artykuły.
+10:53 To właśnie ta zdolność
+do samodzielnego planowania,
+10:56 działania w pętli
+i samo korekty definiuje agenta
+11:00 i odróżnia go od asystenta.
+11:02 W Google również intensywnie
+pracujemy nad rozwojem agentów,
+11:06 które rozwiązują realne problemy biznesowe.
+11:09 Podam Wam tu dwa przykłady.
+11:11 Pierwszy to Jules od Google Labs.
+11:13 To doskonały przykład wyspecjalizowanego agenta,
+który pełni rolę partnera dla programistów.
+11:20 Zamiast zadawać mu proste pytania,
+deweloper może powierzyć mu złożony cel.
+11:25 Na przykład stwórz główną logikę
+dla aplikacji lista zakupów,
+11:29 napisz kod w Pythonie,
+zaprojektuj testy jednostkowe
+11:32 i zasugeruj strukturę bazy danych.
+11:37 Jules działając jak autonomiczny inżynier
+oprogramowania zaczyna pracę w pętli.
+11:41 Planuje, działa,
+a następnie obserwuje i koryguje.
+11:44 Drugi przykład to Deep Research Agent.
+11:47 To agent naukowiec.
+11:49 Potrafi wziąć bardzo złożony problem badawczy,
+samodzielnie podzielić go na mniejsze pytania,
+11:54 przeszukać setki stron dokumentów
+11:57 i zsyntetyzować te informacje
+oraz na końcu napisać spójny naukowy raport
+12:02 wraz z bibliografią.
+12:04 Idziemy nawet o krok dalej,
+tworząc systemy wieloagentowe.
+12:08 To jak budowanie cyfrowego zespołu.
+12:11 Jeden agent jest researcherem,
+drugi pisze teksty,
+12:14 a trzeci jest krytykiem,
+który je wszystkie poprawia.
+12:16 Systemy zaś koordynują ich pracę
+za pomocą dedykowanych narzędzi.
+12:21 To właśnie jest przyszłość delegowania zadań.
+12:24 A jak buduje się takie systemy?
+12:27 To nie magia.
+12:29 Używamy do tego specjalistycznych frameworków,
+12:31 które pozwalają na szybkie
+i niezawodne tworzenie złożonych rozwiązań.
+12:36 Do najważniejszych z nich należą ADK,
+12:40 czyli Agent Development Kit.
+12:42 Myślcie o tym, jak o zestawie gotowych,
+wysokiej jakości modułów i narzędzi,
+12:47 które znacznie przyspieszają
+proces budowania agenta.
+12:51 Zamiast za każdym razem
+pisać od zera kod odpowiedzialny
+12:55 za zarządzanie pamięcią czy planowanie działań,
+12:58 możemy po prostu użyć gotowych komponentów z ADK,
+architektury A2A, czyli Agent to Agent.
+13:05 Prawdziwa moc autonomii ujawnia się,
+gdy wiele agentów współpracuje ze sobą.
+13:10 Architektury A2A to zbiór reguł i protokołów,
+13:15 które definiują,
+jak różne agenty mają ze sobą rozmawiać,
+13:19 tworząc spójny zespół specjalistów.
+13:22 Oraz wzorce MCP,
+czyli Model Context Protocol.
+13:26 To otwarty standard, który działa
+jak uniwersalne złącze dla sztucznej inteligencji,
+13:31 takie USB-C.
+13:33 Jego głównym celem jest standaryzacja sposobu,
+13:37 w jakim agent AI
+łączy się z zewnętrznymi narzędziami,
+13:40 bazami danych i aplikacjami.
+13:43 Zamiast tworzyć osobne, skomplikowane integracje
+dla każdego narzędzia z osobna,
+13:47 MCP tworzy jeden wspólny język komunikacji.
+13:51 Nie musicie znać
+tych wszystkich skrótów na pamięć.
+13:53 Ważne jest, byście wiedzieli,
+że za tą pozorną magią stoi solidna inżynieria
+13:59 i przemyślana architektura.
+14:02 A gdzie te cyfrowe zespoły mieszkają i pracują?
+14:05 Platformy takie jak Agentspace
+stają się dla nich cyfrowym biurem.
+14:10 To zintegrowane środowisko,
+które dostarcza nie tylko narzędzi do budowy,
+14:15 ale także infrastrukturę do zarządzania,
+14:17 monitorowania i bezpiecznego uruchamiania
+wielu agentów jednocześnie.
+14:24 Teoria jest porywająca,
+ale nic nie uczy tak jak praktyka.
+14:29 Dlatego już w kolejnych lekcjach
+przeniesiemy się do środowiska Firebase Studio,
+14:34 by krok po kroku zbudować
+i uruchomić naszego pierwszego agenta.
+14:41 Dowiecie się,
+czym jest Agent Development Kit
+14:44 i jakie typy agentów możemy tworzyć.
+14:47 Poznacie dostępne narzędzia i nauczycie się,
+jak tworzyć je w spójny system.
+14:52 Pokażemy Wam na konkretnym przykładzie,
+14:55 jak zbudować agenta-analityka
+zdolnego do pracy z danymi w BigQuery.
+15:01 A na koniec spróbujemy
+stworzyć system multiagentowy,
+15:05 czyli prawdziwy cyfrowy zespół,
+który samodzielnie rozwiąże złożony problem.
+15:12 Technologia agentów jest absolutnie fascynująca,
+ale warto powiedzieć o wyzwaniach.
+15:21 Centralnym problemem
+jest tu paradoks autonomii i kontroli.
+15:25 Im więcej swobody dajemy agentowi,
+tym staje się on potężniejszy,
+15:30 ale wiąże się z tym też
+i wyższe ryzyko jego funkcjonowania.
+15:34 Musimy zadać sobie w związku z tym
+15:37 kilka trudnych pytań,
+które towarzyszą wybranym zagrożeniom.
+15:41 Pierwszym z nich jest problem
+kontroli i nadmiernej agencji.
+15:45 Co się stanie,
+gdy agent dążąc do celu zwiększenia zysków,
+15:49 zacznie podejmować
+nieetyczne lub szkodliwe działania,
+15:53 których nie przewidzieliśmy?
+15:55 Na przykład anuluje nierentowne,
+ale ważne społecznie usługi.
+16:00 To ryzyko,
+że agent w swojej logice przesadzi,
+16:03 realizując cel kosztem wartości,
+których nie rozumie.
+16:07 Tutaj rozwiązaniem są twarde ograniczenia
+16:09 oraz najważniejszy mechanizm – human in the loop,
+16:13 czyli człowiek,
+który musi zatwierdzić każdą krytyczną decyzję.
+16:16 Kolejnym zagrożeniem
+jest problem bezpieczeństwa i przejęcia agenta.
+16:21 Co jeśli haker znajdzie sposób
+na wstrzyknięcie złośliwego polecenia,
+16:26 czyli tzw. prompt injection
+16:28 i przejmie kontrolę nad naszym agentem
+16:30 zmuszając go do wykradania danych klientów
+lub wykonania przelewu?
+16:35 Zabezpieczenie agentów przed manipulacją
+16:37 to zupełnie nowe pole bitwy w cyberbezpieczeństwie
+16:41 wymagające stałego monitoringu
+i zaawansowanych technik obronnych.
+16:47 Innym zagrożeniem jest problem odpowiedzialności
+16:50 oraz ataków denial of wallet.
+16:53 Kto jest winny,
+gdy autonomiczny agent popełni kosztowny błąd?
+16:58 Użytkownik?
+16:59 Twórca platformy?
+17:00 Prawo dopiero zaczyna nadążać za technologią.
+17:03 Co więcej,
+pojawia się nowe zagrożenie.
+17:06 Atak denial of wallet.
+17:09 Złośliwy użytkownik może tak sformułować zadanie,
+17:12 by wprowadzić agenta w nieskończoną
+lub przynajmniej bardzo kosztowną pętlę.
+17:16 Na przykład „znajdź mi wszystkie możliwe loty
+między dowolnymi miastami na świecie”,
+17:21 generując przy tym astronomiczny rachunek
+za wykonanie tej pętli.
+17:26 Kluczowe stają się tu ścisłe limity budżetowe
+i mechanizmy wykrywające nietypową aktywność.
+17:32 Skoro temat zagrożeń mamy już ze sobą,
+to pozwólmy sobie na chwilę refleksji.
+17:37 Jeśli chodzi o mnie, to nie mam
+17:39 najmniejszych wątpliwości co do potencjału,
+jaki niesie za sobą ten obszar wiedzy.
+17:43 Korzyści są ogromne, choćby tylko dlatego,
+17:47 że dzięki agentom możemy rozwiązywać problemy
+17:49 o złożoności przekraczającej
+możliwości dotychczasowych narzędzi.
+17:53 Może teraz myślisz sobie,
+to dla mnie za trudne,
+17:56 za dużo tego, to nie mój świat.
+17:59 Jeśli tak,
+to niech starsi z Was przypomną sobie,
+18:02 a młodsi jedynie spróbują sobie wyobrazić,
+18:06 jak skomplikowane
+zdawały się być zakupy w Internecie
+18:09 jeszcze kilkanaście lat temu.
+18:11 Strach o dane z karty kredytowej,
+obawa czy paczka w ogóle dojdzie,
+18:15 trudny kontakt z kurierem,
+18:17 to jedne z wielu barier, które przez długi czas
+18:20 powstrzymywały nas przed czymś,
+co dziś jest dla nas absolutną codziennością.
+18:24 Mówiąc wprost, jestem przekonany,
+18:26 że absolutnie każdy z Was
+będzie tworzył i korzystał z agentów AI.
+18:31 Jednak to tylko do Was należy wybór,
+czy nastąpi to dzisiaj,
+18:35 czy też przełamiecie swój opór za rok lub dwa.
+18:38 Osobiście uważam,
+że lepiej zacząć wcześniej niż później.
+18:42 Jeśli mielibyście zapamiętać tylko jedną rzecz
+z lekcji wprowadzającej do świata agentów AI,
+18:47 niech będzie to nasza metafora.
+18:49 Automatyzacja to autopilot,
+a agent AI to kapitan samolotu.
+18:55 Jeden bezrefleksyjnie wykonuje zlecone kroki,
+18:58 a drugi autonomicznie
+i kreatywnie dąży do celu.
+19:03 Zrozumienie tej różnicy to klucz do
+wykorzystania potencjału sztucznej inteligencji.
+19:08 Na koniec mam dla Was
+małe zadanie domowe do przemyślenia.
+19:12 Pomyślcie o jednym, złożonym
+i powtarzalnym procesie w Waszej pracy.
+19:17 Czymś, co pożera Wasz czas.
+19:19 Zdefiniujcie jego cel końcowy,
+a potem zastanówcie się,
+19:23 jakich narzędzi
+i jakiej wiedzy potrzebowałby autonomiczny agent,
+19:27 żeby zrealizować ten cel za Was.
+19:29 Dziękuję Wam za uwagę.
+19:31 Teoria jest fascynująca,
+ale nic nie uczy tak jak praktyka.
+19:35 Dlatego zapraszam Was na naszą następną lekcję,
+19:38 w której przejdziemy do jej zastosowania
+w konkretnych narzędziach.
+19:42 Do zobaczenia!

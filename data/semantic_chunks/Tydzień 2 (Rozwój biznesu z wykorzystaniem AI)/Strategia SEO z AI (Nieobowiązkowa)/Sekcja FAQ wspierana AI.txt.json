@@ -1,0 +1,930 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Strategia SEO z AI (Nieobowiązkowa)",
+    "video_name": "Sekcja FAQ wspierana AI.txt",
+    "chunks_number": 15,
+    "segments_source_count": 149
+  },
+  "chunking_config": {
+    "initial_segments": 149,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Cześć, witajcie w kolejnej lekcji, gdzie zgłębiamy zagadnienia z SEO, ale z użyciem AI. Dzisiaj będziemy dalej pozostawać w obszarze tworzenia treści lepszej pod Google, ale w trochę inny sposób niż ostatnio. Dla tych, z którymi widzę się pierwszy raz, nazywam się Krzysiek Marzec, mam przyjemność zajmować się działaniami w Google, jeżeli chodzi o pozycjonowanie i reklamę od 2005 roku i uwielbiam dzielić się swoją wiedzą z innymi, tak żebyśmy wszyscy mogli korzystać z lepszych wyników naszych kampanii. O czym będę dzisiaj mówił? Będę mówił o jakości treści na stronach i będziemy w pewien sposób próbowali tą jakość jeszcze bardziej podnieść. Tworzyliśmy już poradnik, tworzyliśmy już treści i wiemy jak używać promptów po to, żeby treść była bardziej przyjazna zarówno pod użytkownika, ale też trochę trzeba dać się najeść robotom Google'a, czyli miała więcej nasycenia odpowiednich, kontekstowo dobranych słów kluczowych. Dziś odpowiemy sobie na pytanie, w którym… Właściwie będziemy cały czas odpowiadać na pewne pytania. Chodzi o to, żeby zrozumieć, że proces zakupowy to bardzo często pewna rozmowa w głowie naszego użytkownika lub najgorzej, kiedy przeniesie się właśnie na inne strony, naszej konkurencji, gdzie szuka informacji o produktach czy usługach, lub zadzwoni do nas, ponieważ wtedy bardzo często nasza sprzedaż nie mogłaby się skalować. Wyobraźcie sobie, że każdy zakup na Allegro musiałby być potwierdzany jakimiś pytaniami telefonicznie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Cześć, witajcie w kolejnej lekcji, gdzie zgłębiamy zagadnienia z SEO, ale z użyciem AI."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 20.0,
+          "text": "Dzisiaj będziemy dalej pozostawać w obszarze tworzenia treści lepszej pod Google, ale w trochę inny sposób niż ostatnio."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 38.0,
+          "text": "Dla tych, z którymi widzę się pierwszy raz, nazywam się Krzysiek Marzec, mam przyjemność zajmować się działaniami w Google, jeżeli chodzi o pozycjonowanie i reklamę od 2005 roku i uwielbiam dzielić się swoją wiedzą z innymi, tak żebyśmy wszyscy mogli korzystać z lepszych wyników naszych kampanii."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 40.0,
+          "text": "O czym będę dzisiaj mówił?"
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 47.0,
+          "text": "Będę mówił o jakości treści na stronach i będziemy w pewien sposób próbowali tą jakość jeszcze bardziej podnieść."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 63.0,
+          "text": "Tworzyliśmy już poradnik, tworzyliśmy już treści i wiemy jak używać promptów po to, żeby treść była bardziej przyjazna zarówno pod użytkownika, ale też trochę trzeba dać się najeść robotom Google'a, czyli miała więcej nasycenia odpowiednich, kontekstowo dobranych słów kluczowych."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 69.0,
+          "text": "Dziś odpowiemy sobie na pytanie, w którym… Właściwie będziemy cały czas odpowiadać na pewne pytania."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 89.0,
+          "text": "Chodzi o to, żeby zrozumieć, że proces zakupowy to bardzo często pewna rozmowa w głowie naszego użytkownika lub najgorzej, kiedy przeniesie się właśnie na inne strony, naszej konkurencji, gdzie szuka informacji o produktach czy usługach, lub zadzwoni do nas, ponieważ wtedy bardzo często nasza sprzedaż nie mogłaby się skalować."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 95.0,
+          "text": "Wyobraźcie sobie, że każdy zakup na Allegro musiałby być potwierdzany jakimiś pytaniami telefonicznie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:35",
+      "end_time": "00:02:57",
+      "text": "Nie ma szans osiągnięcia dużej skali. Kiedy to się odbywa automatycznie bez nas, jest znacznie, znacznie lepiej. I uwaga, treść na stronie może tego użytkownika przyciągnąć lub go odrzucić, szczególnie wtedy, kiedy tej treści brakuje. Czyli nasza strona musi odpowiadać na pytania użytkownika, ale również będzie pojawiało się coś jeszcze, coś ciekawego. Z punktu widzenia psychologii marketingu, my możemy użytkownikowi dać punkty, w których ten użytkownik będzie porównywał produkty od tej chwili i będzie na podstawie tych punktów wybierał odpowiednio dla siebie ofertę. Kiedy szukam np. odkurzacza, mogę nie mieć zupełnie pojęcia o tym, jaka jest różnica w mocy ssącej odkurzacza. Mogę poznać to przy czytaniu opisów produktów. Ale uwaga, za chwilę dowiem się, że istnieje coś takiego jak filtr HEPA. Następnie, szybko kojarząc fakty, np. posiadania alergika w domu, zacznę szukać odkurzaczy tylko i wyłącznie z filtrami HEPA. Ten opis dostarczył mi informację albo porównanie dwóch odkurzaczy, albo wyróżnienie tej cechy dostarczyło mi informację, która od teraz będzie bardzo ważną dla mnie przy wyborze tego konkretnego produktu. I właśnie to zadanie może spełniać sekcja FAQ – Frequently Asked Questions, najczęściej zadawane pytania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 98.0,
+          "text": "Nie ma szans osiągnięcia dużej skali."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 102.0,
+          "text": "Kiedy to się odbywa automatycznie bez nas, jest znacznie, znacznie lepiej."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 109.0,
+          "text": "I uwaga, treść na stronie może tego użytkownika przyciągnąć lub go odrzucić, szczególnie wtedy, kiedy tej treści brakuje."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 116.0,
+          "text": "Czyli nasza strona musi odpowiadać na pytania użytkownika, ale również będzie pojawiało się coś jeszcze, coś ciekawego."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 131.0,
+          "text": "Z punktu widzenia psychologii marketingu, my możemy użytkownikowi dać punkty, w których ten użytkownik będzie porównywał produkty od tej chwili i będzie na podstawie tych punktów wybierał odpowiednio dla siebie ofertę."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 139.0,
+          "text": "Kiedy szukam np. odkurzacza, mogę nie mieć zupełnie pojęcia o tym, jaka jest różnica w mocy ssącej odkurzacza."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 142.0,
+          "text": "Mogę poznać to przy czytaniu opisów produktów."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 146.0,
+          "text": "Ale uwaga, za chwilę dowiem się, że istnieje coś takiego jak filtr HEPA."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 155.0,
+          "text": "Następnie, szybko kojarząc fakty, np. posiadania alergika w domu, zacznę szukać odkurzaczy tylko i wyłącznie z filtrami HEPA."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 168.0,
+          "text": "Ten opis dostarczył mi informację albo porównanie dwóch odkurzaczy, albo wyróżnienie tej cechy dostarczyło mi informację, która od teraz będzie bardzo ważną dla mnie przy wyborze tego konkretnego produktu."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 177.0,
+          "text": "I właśnie to zadanie może spełniać sekcja FAQ – Frequently Asked Questions, najczęściej zadawane pytania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 267.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:27",
+      "text": "Dlatego na tym etapie warto zadać sobie pytanie i poszukamy na nie odpowiedzi, jak szukać pytań dookoła naszych produktów, zagadnień, na które my musimy odpowiedzieć jako twórcy strony, jako osoby, które próbują sprzedać daną usługę czy produkt. Sekcja, o której będę dzisiaj mówił, czyli FAQ, jest bardzo różnie wkomponowana na stronach internetowych, ale jest super ważna. Niektórzy dochodzą do takich majstersztyków, posiadając dużą społeczność, że pytania i odpowiedzi są udzielane właśnie przez tę społeczność. Tak by było najlepiej, ale bardzo często nie mamy możliwości wpuścić użytkowników, żeby odpowiadali o naszych produktach albo mamy ich za mało. Dlatego sami będziemy musieli stworzyć własną sekcję. Bardzo ważne, żeby rozumieć, że te pytania będą rozwiązywały wiele problemów użytkownika, np. o wymiary, wagę, o elementy dodatkowe, które niekoniecznie są dobrze opisane na stronie. Chociaż tutaj bardzo często polecam krok wstecz i zastanowić się, czy właśnie opis nie powinien zawierać tych parametrów, które są dla użytkownika najważniejsze. Żyjemy w czasach, w których większość opisów produktów dostarczana jest bardzo szeroko przez producenta, ze wszystkimi parametrami, wymiarami itd. Pamiętajmy, że tworząc jakąś usługę, niekoniecznie tak samo od razu odpowiadamy na te pytania. Warto to rozwijać. Warto się mocno zastanowić, czego w tym opisie naszej usługi brakuje i to nam też podpowie trochę AI, zaraz do tego wrócimy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 192.0,
+          "text": "Dlatego na tym etapie warto zadać sobie pytanie i poszukamy na nie odpowiedzi, jak szukać pytań dookoła naszych produktów, zagadnień, na które my musimy odpowiedzieć jako twórcy strony, jako osoby, które próbują sprzedać daną usługę czy produkt."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 200.0,
+          "text": "Sekcja, o której będę dzisiaj mówił, czyli FAQ, jest bardzo różnie wkomponowana na stronach internetowych, ale jest super ważna."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 209.0,
+          "text": "Niektórzy dochodzą do takich majstersztyków, posiadając dużą społeczność, że pytania i odpowiedzi są udzielane właśnie przez tę społeczność."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 218.0,
+          "text": "Tak by było najlepiej, ale bardzo często nie mamy możliwości wpuścić użytkowników, żeby odpowiadali o naszych produktach albo mamy ich za mało."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 222.0,
+          "text": "Dlatego sami będziemy musieli stworzyć własną sekcję."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 234.0,
+          "text": "Bardzo ważne, żeby rozumieć, że te pytania będą rozwiązywały wiele problemów użytkownika, np. o wymiary, wagę, o elementy dodatkowe, które niekoniecznie są dobrze opisane na stronie."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 244.0,
+          "text": "Chociaż tutaj bardzo często polecam krok wstecz i zastanowić się, czy właśnie opis nie powinien zawierać tych parametrów, które są dla użytkownika najważniejsze."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 252.0,
+          "text": "Żyjemy w czasach, w których większość opisów produktów dostarczana jest bardzo szeroko przez producenta, ze wszystkimi parametrami, wymiarami itd."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 258.0,
+          "text": "Pamiętajmy, że tworząc jakąś usługę, niekoniecznie tak samo od razu odpowiadamy na te pytania."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 260.0,
+          "text": "Warto to rozwijać."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 267.0,
+          "text": "Warto się mocno zastanowić, czego w tym opisie naszej usługi brakuje i to nam też podpowie trochę AI, zaraz do tego wrócimy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 267.0,
+      "end_seconds": 355.0,
+      "start_time": "00:04:27",
+      "end_time": "00:05:55",
+      "text": "Natomiast jeśli chodzi o całą sekcję FAQ, rozwiązuje ona szereg problemów. Od tych, o których najbardziej nam dziś zależy, czyli optymalizacji pod kątem wyszukiwarki, po takie, które będą ułatwiały życie całej firmie, czyli wpływ i uproszczenie procesu sprzedaży. Może się okazać, że dobrze zadane i odpowiedziane pytanie będzie powodowało wzrost konwersji. To jest super ważne, żebyśmy wiedzieli po co to robimy, że nie tylko chcemy mieć większą widoczność, odpowiadać na więcej słów kluczowych w Google, ale również rozwiązać problem użytkownika i prowadzić częściej do zakupu tego, co oferujemy. Pierwsze, co będziemy chcieli zrobić, to będziemy analizowali wyniki wyszukiwania Google i będziemy używać do tego również AI. Przede wszystkim Google to ogromna ilość danych. Te dane są przetwarzane w taki sposób, żeby wyświetlać nam jak najlepsze odpowiedzi na nasze pytanie. Dlatego pytania, które znajdziesz w wynikach wyszukiwania Google na konkretne słowa kluczowe, już są w niejaki sposób skazane na sukces, bo są mocno z tym słowem powiązane. Być może są zadawane przez użytkowników, którzy również takiego słowa szukają w kontekście Twojego produktu i Twojej usługi. Pamiętaj, że wyniki wyszukiwania Google odpowiadają na wszystkie pytania wszystkich użytkowników, a Twoja strona powinna skupiać się właśnie na Twoim produkcie. Ale nie bój się analizować i brać pod uwagę tego, co jest w wynikach wyszukiwania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 273.0,
+          "text": "Natomiast jeśli chodzi o całą sekcję FAQ, rozwiązuje ona szereg problemów."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 285.0,
+          "text": "Od tych, o których najbardziej nam dziś zależy, czyli optymalizacji pod kątem wyszukiwarki, po takie, które będą ułatwiały życie całej firmie, czyli wpływ i uproszczenie procesu sprzedaży."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 291.0,
+          "text": "Może się okazać, że dobrze zadane i odpowiedziane pytanie będzie powodowało wzrost konwersji."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 305.0,
+          "text": "To jest super ważne, żebyśmy wiedzieli po co to robimy, że nie tylko chcemy mieć większą widoczność, odpowiadać na więcej słów kluczowych w Google, ale również rozwiązać problem użytkownika i prowadzić częściej do zakupu tego, co oferujemy."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 314.0,
+          "text": "Pierwsze, co będziemy chcieli zrobić, to będziemy analizowali wyniki wyszukiwania Google i będziemy używać do tego również AI."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 317.0,
+          "text": "Przede wszystkim Google to ogromna ilość danych."
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 323.0,
+          "text": "Te dane są przetwarzane w taki sposób, żeby wyświetlać nam jak najlepsze odpowiedzi na nasze pytanie."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 334.0,
+          "text": "Dlatego pytania, które znajdziesz w wynikach wyszukiwania Google na konkretne słowa kluczowe, już są w niejaki sposób skazane na sukces, bo są mocno z tym słowem powiązane."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 341.0,
+          "text": "Być może są zadawane przez użytkowników, którzy również takiego słowa szukają w kontekście Twojego produktu i Twojej usługi."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 350.0,
+          "text": "Pamiętaj, że wyniki wyszukiwania Google odpowiadają na wszystkie pytania wszystkich użytkowników, a Twoja strona powinna skupiać się właśnie na Twoim produkcie."
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 355.0,
+          "text": "Ale nie bój się analizować i brać pod uwagę tego, co jest w wynikach wyszukiwania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 355.0,
+      "end_seconds": 445.0,
+      "start_time": "00:05:55",
+      "end_time": "00:07:25",
+      "text": "Potem będziemy wspierać się Gemini i jeszcze Notebook LM. Dodatkowe narzędzia mogą nam pomóc w poszukiwaniu pytań. Są tu dwa poziomy narzędzi, bardzo podstawowe, takie jak Keyword Tool i dużo bardziej zaawansowane, takie jak na przykład Contadu. Pokażę konkretne przykłady, z których skorzystamy i z tych narzędzi również korzystają specjaliści SEO. Na koniec pamiętajmy o czynniku ludzkim. Wydaje mi się, że ten proces nie jest dobrym procesem, jeśli zapomnimy o tym, że osoba odpowiedzialna za sprzedaż danego produktu powinna zbierać te pytania i wypowiedzieć się koniecznie, jak same pytania i odpowiedzi powinny być na przykład na stronie uszeregowane, co powinny obejmować i właśnie odejmować powinny tej osobie pracy, czyli powinny automatycznie załatwiać wiele problemów, które wcześniej były mailem, telefonem, czymś, co musiało doprecyzować ofertę. Jeśli popatrzymy na pytania, zauważymy, że są to różne typy pytań. Zwróćmy uwagę na przykład na te. Po poszukiwaniu laptopa do nauki zauważę bardzo ogólne pytania i na te pytania np. Komputronik czy euro.com.pl odpowiadają konkretnym poradnikiem lub rankingiem. Jeśli chcę zrobić analizę do konkretnego produktu, w tym przypadku konkretny laptop, pytania będą zupełnie inne. Powinniśmy teraz to rozumieć, bo pytań będzie kilka różnych poziomów czy typów, ale wyróżnijmy sobie trzy najważniejsze.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 360.0,
+          "text": "Potem będziemy wspierać się Gemini i jeszcze Notebook LM."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 363.0,
+          "text": "Dodatkowe narzędzia mogą nam pomóc w poszukiwaniu pytań."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 371.0,
+          "text": "Są tu dwa poziomy narzędzi, bardzo podstawowe, takie jak Keyword Tool i dużo bardziej zaawansowane, takie jak na przykład Contadu."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 377.0,
+          "text": "Pokażę konkretne przykłady, z których skorzystamy i z tych narzędzi również korzystają specjaliści SEO."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 381.0,
+          "text": "Na koniec pamiętajmy o czynniku ludzkim."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 411.0,
+          "text": "Wydaje mi się, że ten proces nie jest dobrym procesem, jeśli zapomnimy o tym, że osoba odpowiedzialna za sprzedaż danego produktu powinna zbierać te pytania i wypowiedzieć się koniecznie, jak same pytania i odpowiedzi powinny być na przykład na stronie uszeregowane, co powinny obejmować i właśnie odejmować powinny tej osobie pracy, czyli powinny automatycznie załatwiać wiele problemów, które wcześniej były mailem, telefonem, czymś, co musiało doprecyzować ofertę."
+        },
+        {
+          "start_seconds": 411.0,
+          "end_seconds": 416.0,
+          "text": "Jeśli popatrzymy na pytania, zauważymy, że są to różne typy pytań."
+        },
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 418.0,
+          "text": "Zwróćmy uwagę na przykład na te."
+        },
+        {
+          "start_seconds": 418.0,
+          "end_seconds": 428.0,
+          "text": "Po poszukiwaniu laptopa do nauki zauważę bardzo ogólne pytania i na te pytania np. Komputronik czy euro.com.pl odpowiadają konkretnym poradnikiem lub rankingiem."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 436.0,
+          "text": "Jeśli chcę zrobić analizę do konkretnego produktu, w tym przypadku konkretny laptop, pytania będą zupełnie inne."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 445.0,
+          "text": "Powinniśmy teraz to rozumieć, bo pytań będzie kilka różnych poziomów czy typów, ale wyróżnijmy sobie trzy najważniejsze."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 445.0,
+      "end_seconds": 528.0,
+      "start_time": "00:07:25",
+      "end_time": "00:08:48",
+      "text": "Pierwszy z nich to będą pytania, które wymagają komponowania w ofertę. Będą po prostu elementem opisu produktu czy konkretnej usługi i powinny znaleźć się koniecznie tam. Drugi typ pytań to właśnie poradniki. Bardzo często pytanie jest tak mocne, że trzeba napisać cały artykuł na ten temat lub całą sekcję w ofercie. Trzeci typ to właśnie te pytania, które będą idealnie nadawały się do naszej sekcji FAQ. Zacznijmy od tego prostego przykładu. Tutaj zapytałem Gemini o wygenerowanie 10 pytań do mojego działu FAQ na temat konkretnego produktu. Zwróć uwagę, że poprosiłem, żeby nastąpiła optymalizacja pod kątem SEO, ale również chcę udzielać wyczerpujących odpowiedzi i pomagać użytkownikowi. Zadaję konkretne pytania o cechy tego produktu. Możesz pomyśleć, że odpowiedzi na niektóre pytania są kompletnie bez sensu, ponieważ będziemy poruszać się w obrębie tego, że już jest to w opisie. Już jest tam tabelka w opisie tego konkretnego produktu, która mówi o tych cechach, które tu widzimy. Natomiast powielenie tego w sekcji FAQ powoduje, że użytkownik, który ma czas zapoznać się z opisem, ma większą szansę, żeby znaleźć to czego szuka, w postaci odpowiedzi na jego pytanie oraz, uwaga, powtarzamy słowa kluczowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 449.0,
+          "text": "Pierwszy z nich to będą pytania, które wymagają komponowania w ofertę."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 455.0,
+          "text": "Będą po prostu elementem opisu produktu czy konkretnej usługi i powinny znaleźć się koniecznie tam."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 458.0,
+          "text": "Drugi typ pytań to właśnie poradniki."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 465.0,
+          "text": "Bardzo często pytanie jest tak mocne, że trzeba napisać cały artykuł na ten temat lub całą sekcję w ofercie."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 471.0,
+          "text": "Trzeci typ to właśnie te pytania, które będą idealnie nadawały się do naszej sekcji FAQ."
+        },
+        {
+          "start_seconds": 471.0,
+          "end_seconds": 474.0,
+          "text": "Zacznijmy od tego prostego przykładu."
+        },
+        {
+          "start_seconds": 474.0,
+          "end_seconds": 481.0,
+          "text": "Tutaj zapytałem Gemini o wygenerowanie 10 pytań do mojego działu FAQ na temat konkretnego produktu."
+        },
+        {
+          "start_seconds": 481.0,
+          "end_seconds": 492.0,
+          "text": "Zwróć uwagę, że poprosiłem, żeby nastąpiła optymalizacja pod kątem SEO, ale również chcę udzielać wyczerpujących odpowiedzi i pomagać użytkownikowi."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 495.0,
+          "text": "Zadaję konkretne pytania o cechy tego produktu."
+        },
+        {
+          "start_seconds": 495.0,
+          "end_seconds": 506.0,
+          "text": "Możesz pomyśleć, że odpowiedzi na niektóre pytania są kompletnie bez sensu, ponieważ będziemy poruszać się w obrębie tego, że już jest to w opisie."
+        },
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 512.0,
+          "text": "Już jest tam tabelka w opisie tego konkretnego produktu, która mówi o tych cechach, które tu widzimy."
+        },
+        {
+          "start_seconds": 512.0,
+          "end_seconds": 528.0,
+          "text": "Natomiast powielenie tego w sekcji FAQ powoduje, że użytkownik, który ma czas zapoznać się z opisem, ma większą szansę, żeby znaleźć to czego szuka, w postaci odpowiedzi na jego pytanie oraz, uwaga, powtarzamy słowa kluczowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 528.0,
+      "end_seconds": 617.0,
+      "start_time": "00:08:48",
+      "end_time": "00:10:17",
+      "text": "Zwróć uwagę, że wielu użytkowników może poszukiwać tego modelu przez pryzmat konkretnego elementu, konkretnej cechy, np. wpisywać w Google ten model i gwarancja. Wyobraź sobie, jaką przewagę ma Twoja strona, opisując dodatkowo gwarancję na ten model, versus strony, które w ogóle nie poruszają tego zagadnienia, mają napisane tylko gwarancja, a obok 24 miesiące. Być może kontekst kolejnych słów, długiego ogona, czyli bardziej precyzyjnych zapytań, będzie jeszcze bardziej zaadresowany. Pamiętaj, że odpowiadamy tutaj również na słowa kluczowe, które mogą być pytaniami albo nawet wyszukiwaniami głosowymi. Adresujemy znacznie szerszą chmurę słów dookoła danego produktu niż wcześniej konkretna tabelka, którą wkleiłem tutaj do wygenerowania tego działu FAQ. Spróbujmy zadać drugie pytanie do Gemini. Pójdziemy troszkę dalej z naszym zagadnieniem. Poprosiłem Gemini o wygenerowanie trzech dodatkowych pytań, ale uwaga, w kontekście zastosowania tego laptopa. Czy on jest do nauki, czy do grania? Bardzo często tworząc bazę swoich produktów, warto zastanowić się nad tym, jakie parametry stale będą obsługiwać nasze produkty lub konkretne kategorie produktów. Dany laptop może być wybierany do konkretnych zastosowań. To jest jeden z parametrów, które muszę po prostu pamiętać przy generowaniu opisów i treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 528.0,
+          "end_seconds": 541.0,
+          "text": "Zwróć uwagę, że wielu użytkowników może poszukiwać tego modelu przez pryzmat konkretnego elementu, konkretnej cechy, np. wpisywać w Google ten model i gwarancja."
+        },
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 553.0,
+          "text": "Wyobraź sobie, jaką przewagę ma Twoja strona, opisując dodatkowo gwarancję na ten model, versus strony, które w ogóle nie poruszają tego zagadnienia, mają napisane tylko gwarancja, a obok 24 miesiące."
+        },
+        {
+          "start_seconds": 553.0,
+          "end_seconds": 561.0,
+          "text": "Być może kontekst kolejnych słów, długiego ogona, czyli bardziej precyzyjnych zapytań, będzie jeszcze bardziej zaadresowany."
+        },
+        {
+          "start_seconds": 561.0,
+          "end_seconds": 569.0,
+          "text": "Pamiętaj, że odpowiadamy tutaj również na słowa kluczowe, które mogą być pytaniami albo nawet wyszukiwaniami głosowymi."
+        },
+        {
+          "start_seconds": 569.0,
+          "end_seconds": 581.0,
+          "text": "Adresujemy znacznie szerszą chmurę słów dookoła danego produktu niż wcześniej konkretna tabelka, którą wkleiłem tutaj do wygenerowania tego działu FAQ."
+        },
+        {
+          "start_seconds": 581.0,
+          "end_seconds": 584.0,
+          "text": "Spróbujmy zadać drugie pytanie do Gemini."
+        },
+        {
+          "start_seconds": 584.0,
+          "end_seconds": 586.0,
+          "text": "Pójdziemy troszkę dalej z naszym zagadnieniem."
+        },
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 595.0,
+          "text": "Poprosiłem Gemini o wygenerowanie trzech dodatkowych pytań, ale uwaga, w kontekście zastosowania tego laptopa."
+        },
+        {
+          "start_seconds": 595.0,
+          "end_seconds": 596.0,
+          "text": "Czy on jest do nauki, czy do grania?"
+        },
+        {
+          "start_seconds": 596.0,
+          "end_seconds": 607.0,
+          "text": "Bardzo często tworząc bazę swoich produktów, warto zastanowić się nad tym, jakie parametry stale będą obsługiwać nasze produkty lub konkretne kategorie produktów."
+        },
+        {
+          "start_seconds": 607.0,
+          "end_seconds": 611.0,
+          "text": "Dany laptop może być wybierany do konkretnych zastosowań."
+        },
+        {
+          "start_seconds": 611.0,
+          "end_seconds": 617.0,
+          "text": "To jest jeden z parametrów, które muszę po prostu pamiętać przy generowaniu opisów i treści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 617.0,
+      "end_seconds": 703.0,
+      "start_time": "00:10:17",
+      "end_time": "00:11:43",
+      "text": "Na tym etapie super ważne jest również uwzględnienie pytań, które podpowiada Google. Dlatego poprosimy jeszcze o wygenerowanie przez Gemini odpowiedzi na te pytania, które pojawiły się w wynikach wyszukiwania. Pamiętaj, że jeśli w wynikach wyszukiwania pojawia się pytanie, użytkownik wybiera Twoją stronę, trafia na nią, to to pytanie dalej może być zasadne. Twoja strona odpowiada na to pytanie, więc zostanę na niej. Nie wrócę do wyniku wyszukiwania Google. Zwróć uwagę na to, że doskonałym narzędziem do wygenerowania takiego FAQ w takiej podstawowej postaci jest Notebook LM. Tutaj przesłałem konkretny plik, który stanowi opis mojego kursu programowania dla dzieci i na podstawie tego generuję notatkę i wybieram opcję „generowanie najczęściej zadawanych pytań”. Mam informację od razu. W przypadku dużej ilości danych na wstępie lepiej jest wygenerować proste odpowiedzi i posiadać je na stronie niż ich nie mieć wcale. Ale uwaga, będę podkreślał to kilkukrotnie, zawsze staraj się sprawdzić, co system podpowiedział. Pamiętaj, musisz zawsze weryfikować to, co zwracają ci wyniki sztucznej inteligencji. Pomyślmy o tym jeszcze, jak możemy zadać te pytania, aby nasza sekcja FAQ była skierowana w odpowiednim kierunku. np. może odpowiadać na potrzeby użytkowników. Mogę zadać takie pytania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 617.0,
+          "end_seconds": 622.0,
+          "text": "Na tym etapie super ważne jest również uwzględnienie pytań, które podpowiada Google."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 630.0,
+          "text": "Dlatego poprosimy jeszcze o wygenerowanie przez Gemini odpowiedzi na te pytania, które pojawiły się w wynikach wyszukiwania."
+        },
+        {
+          "start_seconds": 630.0,
+          "end_seconds": 639.0,
+          "text": "Pamiętaj, że jeśli w wynikach wyszukiwania pojawia się pytanie, użytkownik wybiera Twoją stronę, trafia na nią, to to pytanie dalej może być zasadne."
+        },
+        {
+          "start_seconds": 639.0,
+          "end_seconds": 643.0,
+          "text": "Twoja strona odpowiada na to pytanie, więc zostanę na niej."
+        },
+        {
+          "start_seconds": 643.0,
+          "end_seconds": 645.0,
+          "text": "Nie wrócę do wyniku wyszukiwania Google."
+        },
+        {
+          "start_seconds": 645.0,
+          "end_seconds": 653.0,
+          "text": "Zwróć uwagę na to, że doskonałym narzędziem do wygenerowania takiego FAQ w takiej podstawowej postaci jest Notebook LM."
+        },
+        {
+          "start_seconds": 653.0,
+          "end_seconds": 665.0,
+          "text": "Tutaj przesłałem konkretny plik, który stanowi opis mojego kursu programowania dla dzieci i na podstawie tego generuję notatkę i wybieram opcję „generowanie najczęściej zadawanych pytań”."
+        },
+        {
+          "start_seconds": 665.0,
+          "end_seconds": 667.0,
+          "text": "Mam informację od razu."
+        },
+        {
+          "start_seconds": 667.0,
+          "end_seconds": 677.0,
+          "text": "W przypadku dużej ilości danych na wstępie lepiej jest wygenerować proste odpowiedzi i posiadać je na stronie niż ich nie mieć wcale."
+        },
+        {
+          "start_seconds": 677.0,
+          "end_seconds": 683.0,
+          "text": "Ale uwaga, będę podkreślał to kilkukrotnie, zawsze staraj się sprawdzić, co system podpowiedział."
+        },
+        {
+          "start_seconds": 683.0,
+          "end_seconds": 690.0,
+          "text": "Pamiętaj, musisz zawsze weryfikować to, co zwracają ci wyniki sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 690.0,
+          "end_seconds": 698.0,
+          "text": "Pomyślmy o tym jeszcze, jak możemy zadać te pytania, aby nasza sekcja FAQ była skierowana w odpowiednim kierunku."
+        },
+        {
+          "start_seconds": 698.0,
+          "end_seconds": 701.0,
+          "text": "np. może odpowiadać na potrzeby użytkowników."
+        },
+        {
+          "start_seconds": 701.0,
+          "end_seconds": 703.0,
+          "text": "Mogę zadać takie pytania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 703.0,
+      "end_seconds": 786.0,
+      "start_time": "00:11:43",
+      "end_time": "00:13:06",
+      "text": "Zwróć uwagę, że mówię o korzyściach, czyli posługuję się, czy chciałbym, aby AI posługiwało się językiem korzyści i definiuje personę, czyli kto jest odbiorcą. Rodzice mogą zadać te pytania podczas wyboru takiego kursu. Kurs jest przeznaczony dla dzieci w wieku 7-12 lat. Wyniki będą inne, jeżeli poprosimy o kurs dla młodzieży czy opis FAQ dla kursu dla dorosłych. Możemy zastanowić się nad tym, że chcemy odpowiedzieć na pytania, które będą pojawiały się w procesie zapisu dziecka na taki kurs albo optymalizować to pod słowa kluczowe. Te przykłady są napisane w trochę inny sposób, dlatego będą zwracać inne efekty. Możemy też zastanowić się nad tym, co jest największym blokerem, taką blokadą zapisania dziecka na taki kurs, czyli chcemy znaleźć pytania i odpowiedzi na te pytania, które rozwijają wszelkie obawy. Na przykład powiedzą o tym, że łatwo będzie wycofać się, pierwsza lekcja jest za darmo, można odrabiać lekcję, kiedy dziecko jest na przykład chore itd. Możemy też podkreślić unikalne cechy. Pamiętaj, że USP, Unique Selling Proposition to super ważny element w budowaniu reklamy, oferty, tak że warto odnosić się do niego, jeżeli mamy taki USP wypracowany, właśnie w tej sekcji FAQ.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 703.0,
+          "end_seconds": 714.0,
+          "text": "Zwróć uwagę, że mówię o korzyściach, czyli posługuję się, czy chciałbym, aby AI posługiwało się językiem korzyści i definiuje personę, czyli kto jest odbiorcą."
+        },
+        {
+          "start_seconds": 714.0,
+          "end_seconds": 719.0,
+          "text": "Rodzice mogą zadać te pytania podczas wyboru takiego kursu."
+        },
+        {
+          "start_seconds": 719.0,
+          "end_seconds": 723.0,
+          "text": "Kurs jest przeznaczony dla dzieci w wieku 7-12 lat."
+        },
+        {
+          "start_seconds": 723.0,
+          "end_seconds": 730.0,
+          "text": "Wyniki będą inne, jeżeli poprosimy o kurs dla młodzieży czy opis FAQ dla kursu dla dorosłych."
+        },
+        {
+          "start_seconds": 730.0,
+          "end_seconds": 741.0,
+          "text": "Możemy zastanowić się nad tym, że chcemy odpowiedzieć na pytania, które będą pojawiały się w procesie zapisu dziecka na taki kurs albo optymalizować to pod słowa kluczowe."
+        },
+        {
+          "start_seconds": 741.0,
+          "end_seconds": 748.0,
+          "text": "Te przykłady są napisane w trochę inny sposób, dlatego będą zwracać inne efekty."
+        },
+        {
+          "start_seconds": 748.0,
+          "end_seconds": 761.0,
+          "text": "Możemy też zastanowić się nad tym, co jest największym blokerem, taką blokadą zapisania dziecka na taki kurs, czyli chcemy znaleźć pytania i odpowiedzi na te pytania, które rozwijają wszelkie obawy."
+        },
+        {
+          "start_seconds": 761.0,
+          "end_seconds": 770.0,
+          "text": "Na przykład powiedzą o tym, że łatwo będzie wycofać się, pierwsza lekcja jest za darmo, można odrabiać lekcję, kiedy dziecko jest na przykład chore itd."
+        },
+        {
+          "start_seconds": 770.0,
+          "end_seconds": 773.0,
+          "text": "Możemy też podkreślić unikalne cechy."
+        },
+        {
+          "start_seconds": 773.0,
+          "end_seconds": 786.0,
+          "text": "Pamiętaj, że USP, Unique Selling Proposition to super ważny element w budowaniu reklamy, oferty, tak że warto odnosić się do niego, jeżeli mamy taki USP wypracowany, właśnie w tej sekcji FAQ."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 786.0,
+      "end_seconds": 872.0,
+      "start_time": "00:13:06",
+      "end_time": "00:14:32",
+      "text": "A idąc tym tropem, po prostu zastanów się i zadaj takie pytanie, co musisz wiedzieć, Gemini, żeby lepiej odpowiadać na moje pytania. Śmiało możesz zadać takie pytanie do Gemini po to, żeby uzupełnić dane i dzięki temu zrozumieć również na tym etapie, jakich elementów na Twojej stronie brakuje. Tu wracamy trochę, bo niektóre z nich będą do wkomponowania w samą ofertę, inne do FAQ, a inne z kolei powinny być doprecyzowane nawet na poziomie biznesowym, bo być może jeszcze nikt nie przemyślał odpowiedzi na te konkretne elementy, które przydałyby się do stworzenia tej sekcji. Przejdźmy teraz do poszukiwania pytań, na które chcemy odpowiadać. Świetnym narzędziem będzie Keyword Tool IO, gdzie po wybraniu odpowiedniego języka i kraju możemy wpisać konkretne słowo kluczowe. Niestety będzie tutaj dużo zapytań, które nie będą w ogóle dla nas wartościowe. Kopiujemy wszystkie te słowa, które system nam zwraca i przechodzimy do planera słów kluczowych, który dostępny jest na koncie Google Ads w sekcji planowanie i właśnie w sekcji poznaj liczbę wyszukiwań i prognozy, pozwala na analizę dużej ilości słów kluczowych. Na podstawie tej całej listy znajdę słowa kluczowe, mogę to posortować po średniej miesięcznej liczbie wyszukiwań, które faktycznie warto zaadresować. Tu znowu mówimy sobie stop.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 786.0,
+          "end_seconds": 795.0,
+          "text": "A idąc tym tropem, po prostu zastanów się i zadaj takie pytanie, co musisz wiedzieć, Gemini, żeby lepiej odpowiadać na moje pytania."
+        },
+        {
+          "start_seconds": 795.0,
+          "end_seconds": 807.0,
+          "text": "Śmiało możesz zadać takie pytanie do Gemini po to, żeby uzupełnić dane i dzięki temu zrozumieć również na tym etapie, jakich elementów na Twojej stronie brakuje."
+        },
+        {
+          "start_seconds": 807.0,
+          "end_seconds": 827.0,
+          "text": "Tu wracamy trochę, bo niektóre z nich będą do wkomponowania w samą ofertę, inne do FAQ, a inne z kolei powinny być doprecyzowane nawet na poziomie biznesowym, bo być może jeszcze nikt nie przemyślał odpowiedzi na te konkretne elementy, które przydałyby się do stworzenia tej sekcji."
+        },
+        {
+          "start_seconds": 827.0,
+          "end_seconds": 831.0,
+          "text": "Przejdźmy teraz do poszukiwania pytań, na które chcemy odpowiadać."
+        },
+        {
+          "start_seconds": 831.0,
+          "end_seconds": 838.0,
+          "text": "Świetnym narzędziem będzie Keyword Tool IO, gdzie po wybraniu odpowiedniego języka i kraju możemy wpisać konkretne słowo kluczowe."
+        },
+        {
+          "start_seconds": 838.0,
+          "end_seconds": 844.0,
+          "text": "Niestety będzie tutaj dużo zapytań, które nie będą w ogóle dla nas wartościowe."
+        },
+        {
+          "start_seconds": 844.0,
+          "end_seconds": 860.0,
+          "text": "Kopiujemy wszystkie te słowa, które system nam zwraca i przechodzimy do planera słów kluczowych, który dostępny jest na koncie Google Ads w sekcji planowanie i właśnie w sekcji poznaj liczbę wyszukiwań i prognozy, pozwala na analizę dużej ilości słów kluczowych."
+        },
+        {
+          "start_seconds": 860.0,
+          "end_seconds": 870.0,
+          "text": "Na podstawie tej całej listy znajdę słowa kluczowe, mogę to posortować po średniej miesięcznej liczbie wyszukiwań, które faktycznie warto zaadresować."
+        },
+        {
+          "start_seconds": 870.0,
+          "end_seconds": 872.0,
+          "text": "Tu znowu mówimy sobie stop."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 872.0,
+      "end_seconds": 955.0,
+      "start_time": "00:14:32",
+      "end_time": "00:15:55",
+      "text": "Część z tych słów będzie świetna do wykorzystania w sekcji FAQ, ale niektóre z nich zupełnie nie nadają się na naszą stronę, nie pomagają nam biznesowo. Inne z kolei będą oznaczały kategorie lub znowu całe poradniki. Pamiętaj, nie zawsze do konkretnego opisu produktu trzeba używać wszystkich pytań. Bardzo dobrze zastanowić się, czy one nie powinny trafić do innych sekcji Twojej strony. Bardzo dobrym narzędziem w budowaniu takiej bazy pytań i odpowiedzi będzie Contadu. Wychodzi ono trochę dalej niż Keyword Tool. Keyword Tool swoje pytania generuje na podstawie mechanizmu people also ask, czyli podobne zadawane pytania, oraz mechanizmu, który uzupełnia i stara się za nas dokończyć wyszukiwane słowo kluczowe. Tutaj mogę tworząc konkretny projekt wybrać słowo kluczowe, a następnie konkretną konkurencję. Ja wybrałem top 10 wyników na słowo catering Kraków. System analizuje te wyniki wyszukiwania i również analizuje strony mojej konkurencji, dlatego teraz tu po prawej stronie w zakładce outline, mogę wybrać kolejną zakładkę questions, pytania i znaleźć pytania, które nie tylko pochodzą z mechanizmu People Also Asked, czy mechanizmu Google Suggest, ale również ze strony mojej konkurencji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 872.0,
+          "end_seconds": 883.0,
+          "text": "Część z tych słów będzie świetna do wykorzystania w sekcji FAQ, ale niektóre z nich zupełnie nie nadają się na naszą stronę, nie pomagają nam biznesowo."
+        },
+        {
+          "start_seconds": 883.0,
+          "end_seconds": 887.0,
+          "text": "Inne z kolei będą oznaczały kategorie lub znowu całe poradniki."
+        },
+        {
+          "start_seconds": 887.0,
+          "end_seconds": 894.0,
+          "text": "Pamiętaj, nie zawsze do konkretnego opisu produktu trzeba używać wszystkich pytań."
+        },
+        {
+          "start_seconds": 894.0,
+          "end_seconds": 899.0,
+          "text": "Bardzo dobrze zastanowić się, czy one nie powinny trafić do innych sekcji Twojej strony."
+        },
+        {
+          "start_seconds": 899.0,
+          "end_seconds": 905.0,
+          "text": "Bardzo dobrym narzędziem w budowaniu takiej bazy pytań i odpowiedzi będzie Contadu."
+        },
+        {
+          "start_seconds": 905.0,
+          "end_seconds": 908.0,
+          "text": "Wychodzi ono trochę dalej niż Keyword Tool."
+        },
+        {
+          "start_seconds": 908.0,
+          "end_seconds": 921.0,
+          "text": "Keyword Tool swoje pytania generuje na podstawie mechanizmu people also ask, czyli podobne zadawane pytania, oraz mechanizmu, który uzupełnia i stara się za nas dokończyć wyszukiwane słowo kluczowe."
+        },
+        {
+          "start_seconds": 921.0,
+          "end_seconds": 928.0,
+          "text": "Tutaj mogę tworząc konkretny projekt wybrać słowo kluczowe, a następnie konkretną konkurencję."
+        },
+        {
+          "start_seconds": 928.0,
+          "end_seconds": 933.0,
+          "text": "Ja wybrałem top 10 wyników na słowo catering Kraków."
+        },
+        {
+          "start_seconds": 933.0,
+          "end_seconds": 955.0,
+          "text": "System analizuje te wyniki wyszukiwania i również analizuje strony mojej konkurencji, dlatego teraz tu po prawej stronie w zakładce outline, mogę wybrać kolejną zakładkę questions, pytania i znaleźć pytania, które nie tylko pochodzą z mechanizmu People Also Asked, czy mechanizmu Google Suggest, ale również ze strony mojej konkurencji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 955.0,
+      "end_seconds": 1045.0,
+      "start_time": "00:15:55",
+      "end_time": "00:17:25",
+      "text": "Gorąco polecam Ci przeanalizować te pytania i również wrzuć je do Gemini, po to, żeby system podpowiedział Ci najważniejsze z nich, albo na bazie tych pytań spróbował je połączyć ze sobą i zbudował dla Ciebie listę tych najbardziej kluczowych, które powinniśmy zaadresować. Pamiętaj, że bez czynnika ludzkiego cała ta analiza nie miałaby większego sensu. Możemy spróbować symulować takim zapytaniem w Gemini to, co powinno paść na takim spotkaniu i próbować uzupełniać oferty, akurat tutaj sprzedaży samochodów, o odpowiedzi na te pytania. Przy czym gwarantuję Ci, że jeżeli zaangażujemy w proces osoby związane ze sprzedażą, to na pewno tych pytań będzie więcej i na pewno docenią to, że sama nasza strona będzie rozwiązywała ich problemy. Pamiętaj, że to nie koniec tej strategii. Sekcja FAQ trafia na twoją stronę, ale również może zostać stworzona w postaci filmów wideo i trafiać na przykład na YouTube'a, drugą największą wyszukiwarkę w Polsce. W tym przypadku nie tylko odpowiadamy na pytania użytkowników, zdobywamy jeszcze większą widoczność i zasięgi w Google, ale również możemy pokazać konkretne rozwiązania, produkty, odpowiadając na proste pytania, a nie mamy takiej możliwości w postaci tekstowej. Zsumujmy zatem pełen proces, który może służyć Ci do optymalizacji FAQ. Po pierwsze, musisz posiadać szeroką bazę pytań.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 955.0,
+          "end_seconds": 972.0,
+          "text": "Gorąco polecam Ci przeanalizować te pytania i również wrzuć je do Gemini, po to, żeby system podpowiedział Ci najważniejsze z nich, albo na bazie tych pytań spróbował je połączyć ze sobą i zbudował dla Ciebie listę tych najbardziej kluczowych, które powinniśmy zaadresować."
+        },
+        {
+          "start_seconds": 972.0,
+          "end_seconds": 977.0,
+          "text": "Pamiętaj, że bez czynnika ludzkiego cała ta analiza nie miałaby większego sensu."
+        },
+        {
+          "start_seconds": 977.0,
+          "end_seconds": 991.0,
+          "text": "Możemy spróbować symulować takim zapytaniem w Gemini to, co powinno paść na takim spotkaniu i próbować uzupełniać oferty, akurat tutaj sprzedaży samochodów, o odpowiedzi na te pytania."
+        },
+        {
+          "start_seconds": 991.0,
+          "end_seconds": 1005.0,
+          "text": "Przy czym gwarantuję Ci, że jeżeli zaangażujemy w proces osoby związane ze sprzedażą, to na pewno tych pytań będzie więcej i na pewno docenią to, że sama nasza strona będzie rozwiązywała ich problemy."
+        },
+        {
+          "start_seconds": 1005.0,
+          "end_seconds": 1007.0,
+          "text": "Pamiętaj, że to nie koniec tej strategii."
+        },
+        {
+          "start_seconds": 1007.0,
+          "end_seconds": 1020.0,
+          "text": "Sekcja FAQ trafia na twoją stronę, ale również może zostać stworzona w postaci filmów wideo i trafiać na przykład na YouTube'a, drugą największą wyszukiwarkę w Polsce."
+        },
+        {
+          "start_seconds": 1020.0,
+          "end_seconds": 1036.0,
+          "text": "W tym przypadku nie tylko odpowiadamy na pytania użytkowników, zdobywamy jeszcze większą widoczność i zasięgi w Google, ale również możemy pokazać konkretne rozwiązania, produkty, odpowiadając na proste pytania, a nie mamy takiej możliwości w postaci tekstowej."
+        },
+        {
+          "start_seconds": 1036.0,
+          "end_seconds": 1041.0,
+          "text": "Zsumujmy zatem pełen proces, który może służyć Ci do optymalizacji FAQ."
+        },
+        {
+          "start_seconds": 1041.0,
+          "end_seconds": 1045.0,
+          "text": "Po pierwsze, musisz posiadać szeroką bazę pytań."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1045.0,
+      "end_seconds": 1135.0,
+      "start_time": "00:17:25",
+      "end_time": "00:18:55",
+      "text": "Przede wszystkim pytania pochodzące z wyników wyszukiwania plus dodatkowe narzędzia, takie jak wspomniany Keyword Tool czy Contadu, ale również czynnik ludzki, czyli te pytania, które faktycznie padają podczas sprzedaży Twoich produktów czy ofert. Potem tworzymy odpowiedzi dla użytkownika, ale musimy pamiętać, żeby tworzyć je w danym kontekście, pod konkretną personę. Jeżeli to jest kurs dla dzieci, to opisujemy cechy, korzyści przez pryzmat dziecka, ale kierujemy wszystko do rodziców tych dzieci. Zastanawiamy się, jakie mają konkretne obawy, ale też jakie mają potrzeby. Może ich celem jest to, żeby dziecko lepiej radziło sobie na lekcjach informatyki, ale może ich celem jest nauczenie konkretnego języka programowania, bo już planują karierę tego dziecka. A może chcą, żeby po prostu dobrze się bawiło. Warto zaadresować wszystkie aspekty, które dana persona może mieć w stosunku do naszego produktu, usługi. Warto również zakotwiczyć u użytkownika te konkretne punkty porównań, o których mówiłem, czyli wymienić te cechy, na podstawie których porównujemy swoje produkty. Możemy zrobić krok wstecz i zastanowić się, jak budowalibyśmy ranking danych produktów, jak można by porównać do siebie dwa kursy, czy pod względem ilości lekcji, doświadczenia prowadzącego i odpowiadając na zadawane sobie właściwie pytania możemy podkreślać te cechy – kim jest prowadzący?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1045.0,
+          "end_seconds": 1061.0,
+          "text": "Przede wszystkim pytania pochodzące z wyników wyszukiwania plus dodatkowe narzędzia, takie jak wspomniany Keyword Tool czy Contadu, ale również czynnik ludzki, czyli te pytania, które faktycznie padają podczas sprzedaży Twoich produktów czy ofert."
+        },
+        {
+          "start_seconds": 1061.0,
+          "end_seconds": 1070.0,
+          "text": "Potem tworzymy odpowiedzi dla użytkownika, ale musimy pamiętać, żeby tworzyć je w danym kontekście, pod konkretną personę."
+        },
+        {
+          "start_seconds": 1070.0,
+          "end_seconds": 1079.0,
+          "text": "Jeżeli to jest kurs dla dzieci, to opisujemy cechy, korzyści przez pryzmat dziecka, ale kierujemy wszystko do rodziców tych dzieci."
+        },
+        {
+          "start_seconds": 1079.0,
+          "end_seconds": 1084.0,
+          "text": "Zastanawiamy się, jakie mają konkretne obawy, ale też jakie mają potrzeby."
+        },
+        {
+          "start_seconds": 1084.0,
+          "end_seconds": 1094.0,
+          "text": "Może ich celem jest to, żeby dziecko lepiej radziło sobie na lekcjach informatyki, ale może ich celem jest nauczenie konkretnego języka programowania, bo już planują karierę tego dziecka."
+        },
+        {
+          "start_seconds": 1094.0,
+          "end_seconds": 1097.0,
+          "text": "A może chcą, żeby po prostu dobrze się bawiło."
+        },
+        {
+          "start_seconds": 1097.0,
+          "end_seconds": 1105.0,
+          "text": "Warto zaadresować wszystkie aspekty, które dana persona może mieć w stosunku do naszego produktu, usługi."
+        },
+        {
+          "start_seconds": 1105.0,
+          "end_seconds": 1116.0,
+          "text": "Warto również zakotwiczyć u użytkownika te konkretne punkty porównań, o których mówiłem, czyli wymienić te cechy, na podstawie których porównujemy swoje produkty."
+        },
+        {
+          "start_seconds": 1116.0,
+          "end_seconds": 1135.0,
+          "text": "Możemy zrobić krok wstecz i zastanowić się, jak budowalibyśmy ranking danych produktów, jak można by porównać do siebie dwa kursy, czy pod względem ilości lekcji, doświadczenia prowadzącego i odpowiadając na zadawane sobie właściwie pytania możemy podkreślać te cechy – kim jest prowadzący?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1135.0,
+      "end_seconds": 1223.0,
+      "start_time": "00:18:55",
+      "end_time": "00:20:23",
+      "text": "To osoba z doświadczeniem pedagogicznym i x latami w branży, czy x latami doświadczenia w uczeniu dzieci. Na tym etapie również warto odnieść się do emocji, takich prostych emocji jak rozwianie obaw albo na przykład przekonanie, że dokonujesz świetnego wyboru. No i na koniec coś, co zawsze musi zamykać dany proces w SEO, czyli analiza wyników. Po pierwsze, implementując sekcję FAQ, musimy sprawdzić szereg parametrów technicznych, czy treści, które trafiają na stronę, indeksują się. Część stron wykorzystuje technologię JavaScript, aby ukrywać treści i dopiero po kliknięciu na pytanie, treść się rozwija, pojawia się odpowiedź. Musimy tak zakodować tę treść, aby nawet ta ukryta forma trafiała do bazy danych Google, czyli indeksowała się, czyli była dostępna dla robota. Po sprawdzeniu tego musimy sprawdzić również różnicę, czy te działania powodują wzrost widoczności, czy może jednak uszkadzamy swoją stronę. I na koniec analiza, czy to sprzedaje, czy rośnie nam współczynnik konwersji, czy maleje, czy coś poszło nie tak. Widziałem strony, które ulepszano na siłę, dodawano za dużo treści, zaczynało to przygniatać użytkownika końcowego, niestety wpływało to negatywnie na sam wynik kampanii i współczynnik konwersji. Dlatego zawsze na koniec procesu mówię sprawdzam i analizuję, czy idę w dobrym kierunku czy złym.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1135.0,
+          "end_seconds": 1142.0,
+          "text": "To osoba z doświadczeniem pedagogicznym i x latami w branży, czy x latami doświadczenia w uczeniu dzieci."
+        },
+        {
+          "start_seconds": 1142.0,
+          "end_seconds": 1152.0,
+          "text": "Na tym etapie również warto odnieść się do emocji, takich prostych emocji jak rozwianie obaw albo na przykład przekonanie, że dokonujesz świetnego wyboru."
+        },
+        {
+          "start_seconds": 1152.0,
+          "end_seconds": 1158.0,
+          "text": "No i na koniec coś, co zawsze musi zamykać dany proces w SEO, czyli analiza wyników."
+        },
+        {
+          "start_seconds": 1158.0,
+          "end_seconds": 1168.0,
+          "text": "Po pierwsze, implementując sekcję FAQ, musimy sprawdzić szereg parametrów technicznych, czy treści, które trafiają na stronę, indeksują się."
+        },
+        {
+          "start_seconds": 1168.0,
+          "end_seconds": 1177.0,
+          "text": "Część stron wykorzystuje technologię JavaScript, aby ukrywać treści i dopiero po kliknięciu na pytanie, treść się rozwija, pojawia się odpowiedź."
+        },
+        {
+          "start_seconds": 1177.0,
+          "end_seconds": 1187.0,
+          "text": "Musimy tak zakodować tę treść, aby nawet ta ukryta forma trafiała do bazy danych Google, czyli indeksowała się, czyli była dostępna dla robota."
+        },
+        {
+          "start_seconds": 1187.0,
+          "end_seconds": 1196.0,
+          "text": "Po sprawdzeniu tego musimy sprawdzić również różnicę, czy te działania powodują wzrost widoczności, czy może jednak uszkadzamy swoją stronę."
+        },
+        {
+          "start_seconds": 1196.0,
+          "end_seconds": 1204.0,
+          "text": "I na koniec analiza, czy to sprzedaje, czy rośnie nam współczynnik konwersji, czy maleje, czy coś poszło nie tak."
+        },
+        {
+          "start_seconds": 1204.0,
+          "end_seconds": 1217.0,
+          "text": "Widziałem strony, które ulepszano na siłę, dodawano za dużo treści, zaczynało to przygniatać użytkownika końcowego, niestety wpływało to negatywnie na sam wynik kampanii i współczynnik konwersji."
+        },
+        {
+          "start_seconds": 1217.0,
+          "end_seconds": 1223.0,
+          "text": "Dlatego zawsze na koniec procesu mówię sprawdzam i analizuję, czy idę w dobrym kierunku czy złym."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1223.0,
+      "end_seconds": 1228.0,
+      "start_time": "00:20:23",
+      "end_time": "00:20:28",
+      "text": "Powodzenia w budowaniu Twojej sekcji FAQ razem z AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1223.0,
+          "end_seconds": 1228.0,
+          "text": "Powodzenia w budowaniu Twojej sekcji FAQ razem z AI."
+        }
+      ]
+    }
+  ]
+}

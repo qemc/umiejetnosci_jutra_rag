@@ -1,0 +1,6 @@
+Markdown==3.9
+numpy==2.3.4
+openai==2.6.1
+playwright==1.55.0
+python-dotenv==1.1.1
+qdrant_client==1.15.1

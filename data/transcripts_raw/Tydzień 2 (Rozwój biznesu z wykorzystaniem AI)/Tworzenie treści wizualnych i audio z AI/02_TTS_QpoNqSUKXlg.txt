@@ -1,0 +1,103 @@
+00:06 Text to speech,
+czyli tekst na mowę,
+00:09 to podstawowe narzędzie Eleven Labs.
+00:11 W uproszczeniu,
+wpisujesz tekst,
+00:14 a sztuczna inteligencja czyta go na głos.
+00:17 Ale nie jak robot z lat dwutysięcznych.
+00:20 Nasze modele generują realistyczne,
+naturalnie brzmiące głosy,
+00:24 które potrafią intonować,
+00:27 akcentować, modulować emocje,
+00:30 a nawet śmiać się lub szeptać.
+00:32 To coś więcej niż syntezator mowy.
+00:34 To wirtualny lektor klasy premium,
+00:37 dostępny natychmiast
+w ponad 70 różnych językach i akcentach.
+00:43 A oto narzędzia i funkcje,
+które musisz znać na naszej stronie.
+00:47 Biblioteka gotowych głosów od ręki.
+00:50 Znajdziesz tu tysiące gotowych głosów.
+00:53 Męskich, żeńskich, naturalnych,
+w różnych językach.
+00:56 Możesz filtrować je po stylu,
+języku, akcentach i emocjach.
+01:01 Chcesz praktyczny tip?
+01:02 Zacznij od eksperymentów z gotowymi głosami,
+01:05 zanim przejdziesz do klonowania własnego głosu.
+01:08 Voice Design.
+01:10 Możesz zbudować nowy głos,
+01:12 pisząc jak go słyszysz uszami wyobraźni.
+01:15 Wpisz po prostu wiek.
+01:16 Młody, dorosły, może starszy.
+01:18 Podaj po przecinku płeć,
+akcent, no i styl.
+01:22 Czy chcesz dramatyczny głos, filmowy,
+a może spokojny?
+01:25 Voice Design to kreator,
+01:27 który pozwala Ci stworzyć
+unikalną tożsamość głosową.
+01:30 A kiedy warto z tego korzystać?
+01:32 Gdy potrzebujesz głosu,
+na który masz bardzo konkretny brief.
+01:37 Lub gdy chcesz stworzyć fikcyjnego bohatera,
+01:40 postać do narracji
+lub własnego, wirtualnego asystenta.
+01:45 Voice cloning,
+czyli to, co tygryski lubią najbardziej.
+01:50 Sklonuj swój lub inny,
+jeśli masz do tego prawo, głos.
+01:54 Instant voice cloning.
+01:56 Uproszczony głos, ale działa od ręki
+i wystarczy kilka sekund próbki audio.
+02:02 Professional voice cloning.
+02:04 Wyższa jakość,
+ale potrzebne minimum 30 minut czystego audio.
+02:08 W każdym z tych klonów twój głos
+zachowuje barwę, intonację, styl mówienia.
+02:14 Ale obawiasz się, że to zbyt proste
+i ktoś może bez twojej wiedzy sklonować twój głos?
+02:19 W Eleven Labs można klonować tylko własny głos
+02:23 lub głos,
+do którego masz prawa.
+02:25 Każdy użytkownik przechodzi tzw. voice captcha.
+02:29 Mechanizm, w którym użytkownik
+musi nagrać próbkę własnej mowy,
+02:33 by potwierdzić swoją tożsamość
+przed utworzeniem klonu głosu.
+02:37 Co zapobiega nadużyciom.
+02:39 Ale o bezpieczeństwie w Eleven Labs
+obiecuję opowiedzieć więcej później.
+02:44 A teraz, jak z rękawa,
+podam przykładowe zastosowania i inspiracje,
+02:49 jak możesz wykorzystać generatywne głosy.
+02:52 Tworzysz profesjonalne prezentacje?
+02:55 Dodaj narrację głosową,
+bez mikrofonu i bez studia.
+02:59 Chcesz, by Twoja oferta
+mówiła do klientów w kilku językach?
+03:02 Zrób swój głos angielski,
+hiszpański, chiński, a może szwedzki.
+03:08 Bez aktorów i bez montażu.
+03:10 A czy wysyłasz powiadomienia ze swojego sklepu?
+03:12 Zamień je w ciepły głos.
+03:14 Twoje zamówienie zostało zrealizowane.
+03:18 A może publikujesz wideo na TikToku?
+03:21 Wygeneruj głos lektora w trzech stylach
+03:24 i sprawdź, który działa najlepiej.
+03:26 Na pewno jest z nami ktoś,
+kto pisze bloga lub posty na LinkedIn.
+03:30 Dodaj audio.
+03:31 Ludzie słuchają więcej niż czytają.
+03:33 A może robisz kampanię w pięciu krajach?
+03:36 No to przemów do każdego w jego języku.
+03:39 Ale jeśli jesteś studentem
+i tworzysz prezentację,
+03:42 zamień tekst w narrację, którą każdy zapamięta.
+03:46 Ale na pewno uczysz się czegoś na pamięć.
+03:48 Wygeneruj wersję audio
+i słuchaj w zapętleniu.
+03:52 Ja tak robię.
+03:53 Na pewno budujesz markę osobistą.
+03:55 Twój głos, twój podpis –
+niech cię usłyszą!

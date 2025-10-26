@@ -1,0 +1,631 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Praca z asystentami AI",
+    "video_name": "Zarządzanie.txt",
+    "chunks_number": 11,
+    "segments_source_count": 98
+  },
+  "chunking_config": {
+    "initial_segments": 98,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Na pewno wiele z was pamięta serial Black Mirror, w którym dystopijna wizja przyszłości, po prostu wgniatała nas w fotel, powodując wiele naprawdę mrocznych myśli. Tymczasem jesteśmy blisko 10 lat później i okazuje się, że rzeczy, które oglądaliśmy w tym serialu, nie tylko są już między nami w wielu przypadkach, ale nie tylko nie stwarzają dla nas zagrożenia, ale przede wszystkim sprawiają, że nasze życie jako managerów, przedsiębiorców, staje się lepsze. I teraz zamiast zastanawiać się, czy to jest tam koniec hype’u na AI, co akurat teraz, kiedy to nagrywam, jest jedną z głównych narracji, czy tutaj nasze oczekiwania nie były zbyt wygórowane, to gdybyście powiedzieli, że kilka lat temu ktoś by nam powiedział, że będziemy robić takie magiczne rzeczy, jakie dzisiaj wam pokażę, przy pomocy dosłownie paru zdań, dzięki temu, że odzwierciedliliśmy swój proces myślowy w procesach sztucznej inteligencji, która nie myśli za nas, a jest co-inteligencją, którą wykorzystujemy dzięki swojemu intelektowi, doświadczeniu i kreatywności, to nikt by w to naprawdę nie uwierzył. Ja nazywam się Franciszek Georgiew, jestem właścicielem kilku firm, firm głównie położonych w Polsce, ale także w Hongkongu czy w Dubaju, gdzie dzięki uprzejmości Google mam okazję znowu dla Was nagrywać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 17.0,
+          "text": "Na pewno wiele z was pamięta serial Black Mirror, w którym dystopijna wizja przyszłości, po prostu wgniatała nas w fotel, powodując wiele naprawdę mrocznych myśli."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 39.0,
+          "text": "Tymczasem jesteśmy blisko 10 lat później i okazuje się, że rzeczy, które oglądaliśmy w tym serialu, nie tylko są już między nami w wielu przypadkach, ale nie tylko nie stwarzają dla nas zagrożenia, ale przede wszystkim sprawiają, że nasze życie jako managerów, przedsiębiorców, staje się lepsze."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 77.0,
+          "text": "I teraz zamiast zastanawiać się, czy to jest tam koniec hype’u na AI, co akurat teraz, kiedy to nagrywam, jest jedną z głównych narracji, czy tutaj nasze oczekiwania nie były zbyt wygórowane, to gdybyście powiedzieli, że kilka lat temu ktoś by nam powiedział, że będziemy robić takie magiczne rzeczy, jakie dzisiaj wam pokażę, przy pomocy dosłownie paru zdań, dzięki temu, że odzwierciedliliśmy swój proces myślowy w procesach sztucznej inteligencji, która nie myśli za nas, a jest co-inteligencją, którą wykorzystujemy dzięki swojemu intelektowi, doświadczeniu i kreatywności, to nikt by w to naprawdę nie uwierzył."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 91.0,
+          "text": "Ja nazywam się Franciszek Georgiew, jestem właścicielem kilku firm, firm głównie położonych w Polsce, ale także w Hongkongu czy w Dubaju, gdzie dzięki uprzejmości Google mam okazję znowu dla Was nagrywać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:31",
+      "end_time": "00:02:57",
+      "text": "I mnie możliwości sztucznej inteligencji absolutnie zafascynowały i sprawiły, że dzisiaj chciałbym się podzielić z Wami kilkoma kwestiami, które wykorzystuję w swojej codziennej pracy, jako właśnie przedsiębiorca, menedżer, często wizjoner produktu, przeróżne, przeróżne role, w które muszę dynamicznie wchodzić, pod natłokiem ogromnej liczby bodźców, w ramach osobnych przestrzeni, które stworzyłem sobie ze sztuczną inteligencją, korzystając z różnego rodzaju modeli językowych, po to, by rozwiązywać problemy marketingowe, sprzedażowe, obsługi klienta, administracji firmy, przeróżne, przeróżne rzeczy, dzięki którym moje zespoły są szybsze, bardziej zwinne i bardziej efektywne. I zanim przejdę do fundamentów sztucznej inteligencji, na których staram się budować, pokażę wam szybkie demo, które jest autentyczną sytuacją, która wydarzyła mi się przy pierwszym programie Umiejętności Jutra, który tak entuzjastycznie odebraliście. To była sytuacja z rana, w której okazało się, że mój zespół pokazał jakieś bardzo źle, zaforcastował wyniki. Czyli przewidywanie wyników w biznesie jest bardzo ważne. Ja potrzebowałem wiarygodnych informacji na temat finansów. Zaczynamy nowy rok, pewne systemy się nie przełączyły na nowy rok. Ja potrzebuję wiedzieć, czy my generujemy duże zyski, czy może straty, jaka jest sytuacja. I potrzebowałem tej informacji szybko.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 134.0,
+          "text": "I mnie możliwości sztucznej inteligencji absolutnie zafascynowały i sprawiły, że dzisiaj chciałbym się podzielić z Wami kilkoma kwestiami, które wykorzystuję w swojej codziennej pracy, jako właśnie przedsiębiorca, menedżer, często wizjoner produktu, przeróżne, przeróżne role, w które muszę dynamicznie wchodzić, pod natłokiem ogromnej liczby bodźców, w ramach osobnych przestrzeni, które stworzyłem sobie ze sztuczną inteligencją, korzystając z różnego rodzaju modeli językowych, po to, by rozwiązywać problemy marketingowe, sprzedażowe, obsługi klienta, administracji firmy, przeróżne, przeróżne rzeczy, dzięki którym moje zespoły są szybsze, bardziej zwinne i bardziej efektywne."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 148.0,
+          "text": "I zanim przejdę do fundamentów sztucznej inteligencji, na których staram się budować, pokażę wam szybkie demo, które jest autentyczną sytuacją, która wydarzyła mi się przy pierwszym programie Umiejętności Jutra, który tak entuzjastycznie odebraliście."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 160.0,
+          "text": "To była sytuacja z rana, w której okazało się, że mój zespół pokazał jakieś bardzo źle, zaforcastował wyniki."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 163.0,
+          "text": "Czyli przewidywanie wyników w biznesie jest bardzo ważne."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 167.0,
+          "text": "Ja potrzebowałem wiarygodnych informacji na temat finansów."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 170.0,
+          "text": "Zaczynamy nowy rok, pewne systemy się nie przełączyły na nowy rok."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 175.0,
+          "text": "Ja potrzebuję wiedzieć, czy my generujemy duże zyski, czy może straty, jaka jest sytuacja."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 177.0,
+          "text": "I potrzebowałem tej informacji szybko."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 256.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:16",
+      "text": "I zwróć uwagę, że tutaj w aplikacji, w której korzystam z modeli Google w trochę inny sposób, o czym opowiem później, mam po prostu wpisany szybki prompt, który równie dobrze mogłem przedyktować tutaj wiadomością głosową, mogłem sobie opowiadać, opowiadać o tym czego teraz nie robię i cały problem, który tutaj opisuję dotyczy tego, że właśnie nie wiemy, gdzie jesteśmy finansowo. Proszę AI o ustalenie planu do działania, by wyjść tutaj na prostą. Tłumaczę trochę potencjalne przyczyny tego, dlaczego to się stało, czyli właśnie przepinanie się na nowe narzędzia. No i mówię, że mam dzisiaj nagrania dla Umiejętności Jutra, dla Google, że zależy mi na tym, żeby przekazać jak najbardziej wartościową wiedzę, ale muszę szybko zlecić zespołowi właściwe działania, we właściwy sposób, w klarowny sposób. No a troszeczkę jestem w biegu, tak? I w jaki sposób mogę to zrobić? Tutaj jest to dosyć ładnie sformatowane, ale wtedy w rzeczywistości przedyktowałem tę wiadomość po prostu szybką głosówką i wykorzystałem stworzonego wcześniej Gema czy też asystenta, będę tych nazw używać zamiennie. I żeby wykorzystać tutaj jeszcze większe przyspieszenie swojej pracy, zawczasu miałem przygotowanych asystentów do różnego rodzaju właśnie sytuacji, które często mnie spotykają.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 202.0,
+          "text": "I zwróć uwagę, że tutaj w aplikacji, w której korzystam z modeli Google w trochę inny sposób, o czym opowiem później, mam po prostu wpisany szybki prompt, który równie dobrze mogłem przedyktować tutaj wiadomością głosową, mogłem sobie opowiadać, opowiadać o tym czego teraz nie robię i cały problem, który tutaj opisuję dotyczy tego, że właśnie nie wiemy, gdzie jesteśmy finansowo."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 206.0,
+          "text": "Proszę AI o ustalenie planu do działania, by wyjść tutaj na prostą."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 211.0,
+          "text": "Tłumaczę trochę potencjalne przyczyny tego, dlaczego to się stało, czyli właśnie przepinanie się na nowe narzędzia."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 227.0,
+          "text": "No i mówię, że mam dzisiaj nagrania dla Umiejętności Jutra, dla Google, że zależy mi na tym, żeby przekazać jak najbardziej wartościową wiedzę, ale muszę szybko zlecić zespołowi właściwe działania, we właściwy sposób, w klarowny sposób."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 229.0,
+          "text": "No a troszeczkę jestem w biegu, tak?"
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 230.0,
+          "text": "I w jaki sposób mogę to zrobić?"
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 244.0,
+          "text": "Tutaj jest to dosyć ładnie sformatowane, ale wtedy w rzeczywistości przedyktowałem tę wiadomość po prostu szybką głosówką i wykorzystałem stworzonego wcześniej Gema czy też asystenta, będę tych nazw używać zamiennie."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 256.0,
+          "text": "I żeby wykorzystać tutaj jeszcze większe przyspieszenie swojej pracy, zawczasu miałem przygotowanych asystentów do różnego rodzaju właśnie sytuacji, które często mnie spotykają."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 256.0,
+      "end_seconds": 338.0,
+      "start_time": "00:04:16",
+      "end_time": "00:05:38",
+      "text": "I tutaj wywołuję swojego doradcę biznesowego i wysyłam, czy masz jakiś pomysł, jak uruchomić pracę zespołu w trakcie naprawy tej sytuacji, bez odciągania mnie na dłużej niż 15 minut od przygotowań materiału wideo, który jest dla mnie priorytetem. Tu jak widać automatycznie załączyły się różnego rodzaju informacje o moich firmach, budowanie kontekstu jest niesłychanie istotne i o tym sobie osobno porozmawiamy. Na razie pokażę Wam tylko szybkie demo. Moim zdaniem dobrym wyborem do tego typu pracy będzie model Gemini 2.5 Flash, bo jest szybki. Gdybym wszedł w dłuższą dyskusję z modelem Gemini 2.5 Pro, który obecnie jest moim zdaniem najmocniejszym modelem na rynku i moim personalnie ulubionym, nie zmienia to faktu, że nie używam modeli tzw. Chain of Thought do tego, żeby rozwiązywać szybkie problemy, które nie są tak skomplikowane, bo to nie jest jakieś wielkie równanie matematyczne, to jest prosta prośba o radę. Zatem wysyłam tę wiadomość do szybkiego modelu. On przeszukuje teraz moje pliki po to, żeby udzielić mi porady w sprawie, która bardzo mnie pali. No i teraz zwróćcie uwagę. Zostało uwzględnione, że mam 15 minut, więc działamy chirurgicznie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 273.0,
+          "text": "I tutaj wywołuję swojego doradcę biznesowego i wysyłam, czy masz jakiś pomysł, jak uruchomić pracę zespołu w trakcie naprawy tej sytuacji, bez odciągania mnie na dłużej niż 15 minut od przygotowań materiału wideo, który jest dla mnie priorytetem."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 283.0,
+          "text": "Tu jak widać automatycznie załączyły się różnego rodzaju informacje o moich firmach, budowanie kontekstu jest niesłychanie istotne i o tym sobie osobno porozmawiamy."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 285.0,
+          "text": "Na razie pokażę Wam tylko szybkie demo."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 293.0,
+          "text": "Moim zdaniem dobrym wyborem do tego typu pracy będzie model Gemini 2.5 Flash, bo jest szybki."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 314.0,
+          "text": "Gdybym wszedł w dłuższą dyskusję z modelem Gemini 2.5 Pro, który obecnie jest moim zdaniem najmocniejszym modelem na rynku i moim personalnie ulubionym, nie zmienia to faktu, że nie używam modeli tzw. Chain of Thought do tego, żeby rozwiązywać szybkie problemy, które nie są tak skomplikowane, bo to nie jest jakieś wielkie równanie matematyczne, to jest prosta prośba o radę."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 319.0,
+          "text": "Zatem wysyłam tę wiadomość do szybkiego modelu."
+        },
+        {
+          "start_seconds": 319.0,
+          "end_seconds": 331.0,
+          "text": "On przeszukuje teraz moje pliki po to, żeby udzielić mi porady w sprawie, która bardzo mnie pali."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 334.0,
+          "text": "No i teraz zwróćcie uwagę."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 338.0,
+          "text": "Zostało uwzględnione, że mam 15 minut, więc działamy chirurgicznie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 338.0,
+      "end_seconds": 426.0,
+      "start_time": "00:05:38",
+      "end_time": "00:07:06",
+      "text": "Tutaj Ewa, która jest u nas Head of Operations, mówiąc najprościej, to jest osoba, która ogarnia finanse. I jest tutaj informacja, że potrzebuje wszystkich wyników. To jest absolutny priorytet. Jest jasno wytłumaczone, dlaczego to ona powinna za to odpowiadać i tego typu rzeczy. Sugerowane jest to, żeby inne osoby, które odpowiadają na przykład za sprzedaż, również, jeśli to konieczne, dostarczyły swoje prognozy, a rzeczywiście AI zwraca uwagę na to, że nie zrobię prognozy naprzód w firmie, jeżeli nie zbiorę danych sprzedażowych. To co jest dla mnie bardzo ważne to jest to, że ja wiedząc, że zdarza mi się mówić do zespołu w taki ogólny sposób, czasem brakuje w tym takiej specyficzności, konkretu, bo często robię wiele rzeczy naraz, w wielu firmach i tak dalej, AI zawsze mnie pilnuję, bo tak je zaprogramowałem, żeby jasno podawać definition of done. Czyli jest dla mnie jasna definicja, czego ja oczekuję, czyli przychody i koszty za styczeń, stan cashflow na koniec stycznia, kluczowe metryki, realistyczny forecast na luty itd. Tutaj narzędzie Aion zostało uwzględnione przez AI, czyli w ogóle aplikacja, z której właśnie korzystam, bo korzystamy z niej w firmie. No i tutaj jest jasne wskazanie narzędzi w firmie, ponieważ AI również wie, na jakich narzędziach pracujemy u nas w firmie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 347.0,
+          "text": "Tutaj Ewa, która jest u nas Head of Operations, mówiąc najprościej, to jest osoba, która ogarnia finanse."
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 351.0,
+          "text": "I jest tutaj informacja, że potrzebuje wszystkich wyników."
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 353.0,
+          "text": "To jest absolutny priorytet."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 360.0,
+          "text": "Jest jasno wytłumaczone, dlaczego to ona powinna za to odpowiadać i tego typu rzeczy."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 374.0,
+          "text": "Sugerowane jest to, żeby inne osoby, które odpowiadają na przykład za sprzedaż, również, jeśli to konieczne, dostarczyły swoje prognozy, a rzeczywiście AI zwraca uwagę na to, że nie zrobię prognozy naprzód w firmie, jeżeli nie zbiorę danych sprzedażowych."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 394.0,
+          "text": "To co jest dla mnie bardzo ważne to jest to, że ja wiedząc, że zdarza mi się mówić do zespołu w taki ogólny sposób, czasem brakuje w tym takiej specyficzności, konkretu, bo często robię wiele rzeczy naraz, w wielu firmach i tak dalej, AI zawsze mnie pilnuję, bo tak je zaprogramowałem, żeby jasno podawać definition of done."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 410.0,
+          "text": "Czyli jest dla mnie jasna definicja, czego ja oczekuję, czyli przychody i koszty za styczeń, stan cashflow na koniec stycznia, kluczowe metryki, realistyczny forecast na luty itd."
+        },
+        {
+          "start_seconds": 410.0,
+          "end_seconds": 418.0,
+          "text": "Tutaj narzędzie Aion zostało uwzględnione przez AI, czyli w ogóle aplikacja, z której właśnie korzystam, bo korzystamy z niej w firmie."
+        },
+        {
+          "start_seconds": 418.0,
+          "end_seconds": 426.0,
+          "text": "No i tutaj jest jasne wskazanie narzędzi w firmie, ponieważ AI również wie, na jakich narzędziach pracujemy u nas w firmie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 426.0,
+      "end_seconds": 514.0,
+      "start_time": "00:07:06",
+      "end_time": "00:08:34",
+      "text": "No i jasne określenie kryteriów. Bardzo mi się to podoba. Uważam, że jest to dokładnie to, czego bym oczekiwał od zespołu. Przy czym wysłanie np. takiej szybkiej głosówki do zespołu bez tej obróbki niestarannie, mogłoby wprowadzić nerwowość, niezrozumienie, co jest naprawdę do zrobienia, pewnego rodzaju skróty myślowe. Dlatego zwróćcie uwagę, że wywołałem sobie tutaj drugiego asystenta do delegowania zadań. Ja mu piszę – pomóż mi zatem delegować to zadanie w ClickUp, czyli naszym narzędziu do zarządzania zadaniami, zgodnie z naszymi dobrymi standardami. I teraz zwróćcie uwagę, ja znowu nie muszę opowiadać, jakie są standardy. Tutaj, jeżeli już dostałem poradę od mojego doradcy biznesowego, który ma myśleć właśnie zdecydowanie, mocno, szybko, do celu, konkretnie, konkretne role, konkretne odpowiedzialności, zero wymówek, zero jakiejś przesadnej poprawności politycznej, to teraz trzeba to ładnie opakować. I tutaj jest asystent do delegowania zadań, który pilnuje mnie, żeby mnie nie poniosło. Czyli że ma być klarownie, ma być non-violent communication, ma być odpowiednie standardy delegowania zadań i po prostu naciskam Enter. No i zwróćcie uwagę, mam wszystko. Jasny tytuł zadania, jasny cel biznesowy, czyli tłumaczę po co to jest.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 430.0,
+          "text": "No i jasne określenie kryteriów."
+        },
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 431.0,
+          "text": "Bardzo mi się to podoba."
+        },
+        {
+          "start_seconds": 431.0,
+          "end_seconds": 436.0,
+          "text": "Uważam, że jest to dokładnie to, czego bym oczekiwał od zespołu."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 449.0,
+          "text": "Przy czym wysłanie np. takiej szybkiej głosówki do zespołu bez tej obróbki niestarannie, mogłoby wprowadzić nerwowość, niezrozumienie, co jest naprawdę do zrobienia, pewnego rodzaju skróty myślowe."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 455.0,
+          "text": "Dlatego zwróćcie uwagę, że wywołałem sobie tutaj drugiego asystenta do delegowania zadań."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 463.0,
+          "text": "Ja mu piszę – pomóż mi zatem delegować to zadanie w ClickUp, czyli naszym narzędziu do zarządzania zadaniami, zgodnie z naszymi dobrymi standardami."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 466.0,
+          "text": "I teraz zwróćcie uwagę, ja znowu nie muszę opowiadać, jakie są standardy."
+        },
+        {
+          "start_seconds": 466.0,
+          "end_seconds": 483.0,
+          "text": "Tutaj, jeżeli już dostałem poradę od mojego doradcy biznesowego, który ma myśleć właśnie zdecydowanie, mocno, szybko, do celu, konkretnie, konkretne role, konkretne odpowiedzialności, zero wymówek, zero jakiejś przesadnej poprawności politycznej, to teraz trzeba to ładnie opakować."
+        },
+        {
+          "start_seconds": 483.0,
+          "end_seconds": 489.0,
+          "text": "I tutaj jest asystent do delegowania zadań, który pilnuje mnie, żeby mnie nie poniosło."
+        },
+        {
+          "start_seconds": 489.0,
+          "end_seconds": 506.0,
+          "text": "Czyli że ma być klarownie, ma być non-violent communication, ma być odpowiednie standardy delegowania zadań i po prostu naciskam Enter."
+        },
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 509.0,
+          "text": "No i zwróćcie uwagę, mam wszystko."
+        },
+        {
+          "start_seconds": 509.0,
+          "end_seconds": 514.0,
+          "text": "Jasny tytuł zadania, jasny cel biznesowy, czyli tłumaczę po co to jest."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 514.0,
+      "end_seconds": 592.0,
+      "start_time": "00:08:34",
+      "end_time": "00:09:52",
+      "text": "Zwróćcie uwagę, że często liderzy wrzucają jakieś zadania i ktoś nie rozumie większego obrazka, po co robi te rzeczy. Jest to niepotrzebne zabijanie motywacji ludzi. Krótka wzmianka o tym, po co coś robimy jest tutaj bardzo istotna. Idąc dalej jest jasno opisany kontekst. Szczerze pewnie jakbym się nie spieszył, a udawajmy, że się bardzo spieszę, to jeszcze bym wysłał do niego wiadomość, że wiesz co, ten cel biznesowy i kontekst to możesz w sumie upchnąć do jednego i skrócić. Ale okej, niech będzie. Tu są wypisane te wszystkie rzeczy, do której godziny potrzebuję update'u, w jaki sposób to ma być zrobione, które godziny, jakie dane, czyli to wszystko, co potwierdziliśmy sobie wyżej. Faktycznie jest wskazane, gdzie przechowujemy dane w firmie, więc to jest kolejne trafione spostrzeżenie. Są tutaj słowa zachęty, czyli miłe słowa, które mówią, że zależy mi na tym. Pewnie dzisiaj, jakbym z tego korzystał bardzo często, gdybym na przykład miał dużo ludzi, którzy do mnie raportują, to pewnie bym jeszcze dokręcał, żeby to było coraz bardziej moim tonem. Na przykład wgrałbym próbkę moich wiadomości, żeby ten ton brzmiał jak najbardziej jak ja, co jest po prostu fajne. To jest bardzo prosty patent.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 514.0,
+          "end_seconds": 521.0,
+          "text": "Zwróćcie uwagę, że często liderzy wrzucają jakieś zadania i ktoś nie rozumie większego obrazka, po co robi te rzeczy."
+        },
+        {
+          "start_seconds": 521.0,
+          "end_seconds": 524.0,
+          "text": "Jest to niepotrzebne zabijanie motywacji ludzi."
+        },
+        {
+          "start_seconds": 524.0,
+          "end_seconds": 528.0,
+          "text": "Krótka wzmianka o tym, po co coś robimy jest tutaj bardzo istotna."
+        },
+        {
+          "start_seconds": 528.0,
+          "end_seconds": 531.0,
+          "text": "Idąc dalej jest jasno opisany kontekst."
+        },
+        {
+          "start_seconds": 531.0,
+          "end_seconds": 542.0,
+          "text": "Szczerze pewnie jakbym się nie spieszył, a udawajmy, że się bardzo spieszę, to jeszcze bym wysłał do niego wiadomość, że wiesz co, ten cel biznesowy i kontekst to możesz w sumie upchnąć do jednego i skrócić."
+        },
+        {
+          "start_seconds": 542.0,
+          "end_seconds": 544.0,
+          "text": "Ale okej, niech będzie."
+        },
+        {
+          "start_seconds": 544.0,
+          "end_seconds": 557.0,
+          "text": "Tu są wypisane te wszystkie rzeczy, do której godziny potrzebuję update'u, w jaki sposób to ma być zrobione, które godziny, jakie dane, czyli to wszystko, co potwierdziliśmy sobie wyżej."
+        },
+        {
+          "start_seconds": 557.0,
+          "end_seconds": 566.0,
+          "text": "Faktycznie jest wskazane, gdzie przechowujemy dane w firmie, więc to jest kolejne trafione spostrzeżenie."
+        },
+        {
+          "start_seconds": 566.0,
+          "end_seconds": 571.0,
+          "text": "Są tutaj słowa zachęty, czyli miłe słowa, które mówią, że zależy mi na tym."
+        },
+        {
+          "start_seconds": 571.0,
+          "end_seconds": 582.0,
+          "text": "Pewnie dzisiaj, jakbym z tego korzystał bardzo często, gdybym na przykład miał dużo ludzi, którzy do mnie raportują, to pewnie bym jeszcze dokręcał, żeby to było coraz bardziej moim tonem."
+        },
+        {
+          "start_seconds": 582.0,
+          "end_seconds": 589.0,
+          "text": "Na przykład wgrałbym próbkę moich wiadomości, żeby ten ton brzmiał jak najbardziej jak ja, co jest po prostu fajne."
+        },
+        {
+          "start_seconds": 589.0,
+          "end_seconds": 592.0,
+          "text": "To jest bardzo prosty patent."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 592.0,
+      "end_seconds": 678.0,
+      "start_time": "00:09:52",
+      "end_time": "00:11:18",
+      "text": "Wystarczy sobie wgrać do swojego Gema czy też asystenta plik z próbkami swoich tekstów i w instrukcji tego asystenta, Gema, wrzucić informacje o tym, żeby korzystał z tego stylu. Nie z zawartości, pamiętajcie, nie z zawartości tej treści, bo AI może mieć taką tendencję. Potrzebne są precyzyjne instrukcje, żeby wykorzystywać styl tych wypowiedzi, strukturę wypowiedzi, składnię. Im bardziej jesteście precyzyjni, tym bardziej precyzyjnie dostaniecie to, co chcecie. No i tutaj to jest zrobione. Ja mogę stąd sobie wywołać toola, czyli narzędzie. Zwróćcie uwagę, że tu już zaczynamy wchodzić w integrację waszego, czy też Gemini, czy innych narzędzi AI z waszym toolstackiem w firmie, z waszą siecią narzędzi, z których korzystacie. No i ja na przykład mogę wysłać od razu to zadanie do ClickUp'a. Wystarczy, że napiszę „wyślij do ClickUp'a” i nacisnę Enter i wtedy odpali się ta integracja. Ale to, co chciałem zrobić, to chciałbym jeszcze zwizualizować to zadanie, ponieważ wiele osób zauważyłem, że dużo łatwiej jest im zrozumieć, wczuć się w zadanie, zrozumieć jego konkretne kolejne kroki, kiedy ma wizualizację zadania przed swoimi oczami. Teraz wywołam sobie asystenta do mapowania procesów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 592.0,
+          "end_seconds": 606.0,
+          "text": "Wystarczy sobie wgrać do swojego Gema czy też asystenta plik z próbkami swoich tekstów i w instrukcji tego asystenta, Gema, wrzucić informacje o tym, żeby korzystał z tego stylu."
+        },
+        {
+          "start_seconds": 606.0,
+          "end_seconds": 612.0,
+          "text": "Nie z zawartości, pamiętajcie, nie z zawartości tej treści, bo AI może mieć taką tendencję."
+        },
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 620.0,
+          "text": "Potrzebne są precyzyjne instrukcje, żeby wykorzystywać styl tych wypowiedzi, strukturę wypowiedzi, składnię."
+        },
+        {
+          "start_seconds": 620.0,
+          "end_seconds": 625.0,
+          "text": "Im bardziej jesteście precyzyjni, tym bardziej precyzyjnie dostaniecie to, co chcecie."
+        },
+        {
+          "start_seconds": 625.0,
+          "end_seconds": 628.0,
+          "text": "No i tutaj to jest zrobione."
+        },
+        {
+          "start_seconds": 628.0,
+          "end_seconds": 632.0,
+          "text": "Ja mogę stąd sobie wywołać toola, czyli narzędzie."
+        },
+        {
+          "start_seconds": 632.0,
+          "end_seconds": 643.0,
+          "text": "Zwróćcie uwagę, że tu już zaczynamy wchodzić w integrację waszego, czy też Gemini, czy innych narzędzi AI z waszym toolstackiem w firmie, z waszą siecią narzędzi, z których korzystacie."
+        },
+        {
+          "start_seconds": 643.0,
+          "end_seconds": 648.0,
+          "text": "No i ja na przykład mogę wysłać od razu to zadanie do ClickUp'a."
+        },
+        {
+          "start_seconds": 648.0,
+          "end_seconds": 656.0,
+          "text": "Wystarczy, że napiszę „wyślij do ClickUp'a” i nacisnę Enter i wtedy odpali się ta integracja."
+        },
+        {
+          "start_seconds": 656.0,
+          "end_seconds": 674.0,
+          "text": "Ale to, co chciałem zrobić, to chciałbym jeszcze zwizualizować to zadanie, ponieważ wiele osób zauważyłem, że dużo łatwiej jest im zrozumieć, wczuć się w zadanie, zrozumieć jego konkretne kolejne kroki, kiedy ma wizualizację zadania przed swoimi oczami."
+        },
+        {
+          "start_seconds": 674.0,
+          "end_seconds": 678.0,
+          "text": "Teraz wywołam sobie asystenta do mapowania procesów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 678.0,
+      "end_seconds": 767.0,
+      "start_time": "00:11:18",
+      "end_time": "00:12:47",
+      "text": "Jednego z moich ulubionych, ponieważ on pozwala mi właśnie przedstawić wizualnie rzeczy, które wydawały się wcześniej skomplikowane. Ja opowiadam o tym procesie i to jest moja wiedza, przy czym wiedza, która dopóki jej nie rozrysuję, nie napiszę, nie przedstawię wizualnie, ona jest ciężko dostępna dla innych, a nawet w mojej własnej głowie wydaje się to być bardziej chaotyczne. I teraz zobaczcie, jeżeli ja do niego napiszę, że przełóż to zadanie teraz na mapę w Mermaid, pamiętaj, że on nie akceptuje polskich znaków i uważaj na składnię. Chodzi o to, że teraz użyjemy sobie specjalnej notacji do tego, żeby wizualizować takie procesy, kto, co, na kiedy. Tylko tam się zdarza, że AI generuje niepoprawny kod, na przykład wrzucając polskie znaki, których ta notacja nie respektuje. Więc tutaj AI jeszcze potrafi tego nie wyłapać. Zwróćcie w ogóle uwagę, że domyślnie ten asystent nie tylko generuje to, ale też proponuje mi taki cykl, że gdybym nie był z tego zadowolony, albo chciałbym to zrobić jeszcze lepiej, to od razu dostaję kolejne pytania, na które jak odpowiem, to dostanę jeszcze bardziej zaktualizowaną, jeszcze bardziej szczelną mapę tego procesu. No ale teraz spieszymy się, tak jak mówiłem. Więc wchodzę sobie na stronę Mermaid Live, Wchodzę sobie tutaj, wrzucam.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 678.0,
+          "end_seconds": 687.0,
+          "text": "Jednego z moich ulubionych, ponieważ on pozwala mi właśnie przedstawić wizualnie rzeczy, które wydawały się wcześniej skomplikowane."
+        },
+        {
+          "start_seconds": 687.0,
+          "end_seconds": 702.0,
+          "text": "Ja opowiadam o tym procesie i to jest moja wiedza, przy czym wiedza, która dopóki jej nie rozrysuję, nie napiszę, nie przedstawię wizualnie, ona jest ciężko dostępna dla innych, a nawet w mojej własnej głowie wydaje się to być bardziej chaotyczne."
+        },
+        {
+          "start_seconds": 702.0,
+          "end_seconds": 715.0,
+          "text": "I teraz zobaczcie, jeżeli ja do niego napiszę, że przełóż to zadanie teraz na mapę w Mermaid, pamiętaj, że on nie akceptuje polskich znaków i uważaj na składnię."
+        },
+        {
+          "start_seconds": 715.0,
+          "end_seconds": 723.0,
+          "text": "Chodzi o to, że teraz użyjemy sobie specjalnej notacji do tego, żeby wizualizować takie procesy, kto, co, na kiedy."
+        },
+        {
+          "start_seconds": 723.0,
+          "end_seconds": 734.0,
+          "text": "Tylko tam się zdarza, że AI generuje niepoprawny kod, na przykład wrzucając polskie znaki, których ta notacja nie respektuje."
+        },
+        {
+          "start_seconds": 734.0,
+          "end_seconds": 738.0,
+          "text": "Więc tutaj AI jeszcze potrafi tego nie wyłapać."
+        },
+        {
+          "start_seconds": 738.0,
+          "end_seconds": 758.0,
+          "text": "Zwróćcie w ogóle uwagę, że domyślnie ten asystent nie tylko generuje to, ale też proponuje mi taki cykl, że gdybym nie był z tego zadowolony, albo chciałbym to zrobić jeszcze lepiej, to od razu dostaję kolejne pytania, na które jak odpowiem, to dostanę jeszcze bardziej zaktualizowaną, jeszcze bardziej szczelną mapę tego procesu."
+        },
+        {
+          "start_seconds": 758.0,
+          "end_seconds": 761.0,
+          "text": "No ale teraz spieszymy się, tak jak mówiłem."
+        },
+        {
+          "start_seconds": 761.0,
+          "end_seconds": 767.0,
+          "text": "Więc wchodzę sobie na stronę Mermaid Live, Wchodzę sobie tutaj, wrzucam."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 767.0,
+      "end_seconds": 849.0,
+      "start_time": "00:12:47",
+      "end_time": "00:14:09",
+      "text": "Okej, udało mi się to poprawnie zwizualizować. No i przyjrzyjmy się, co tutaj zaproponował. Mamy zatem problem z forecastingiem, delegowanie zadań. Wykorzystujemy Aion, czyli mówiąc w skrócie AI do analizy. Jeśli dane są kompletne, to Ewa przygotowuje raport. Jeśli nie, to do szefa sprzedaży uderza po dane sprzedażowe. Następnie po przygotowaniu raportu rachunku zysków i strat analizujemy cash flow. Wyliczamy ekonomię jednostkową, czyli takie wskaźniki jak koszt pozyskania klienta, lifetime value klienta, to nie jest materiał biznesowy, więc w skrócie tylko to są wskaźniki, które monitorujemy u mnie w firmach i rzeczywiście są dla mnie bardzo ważne w mojej strategii, żeby zwracać właśnie na to uwagę jak największą i wy też możecie customizować swoich asystentów, swoje Gemy po to, żeby dostarczali wam to, co jest ważne u was w firmach. Być może macie e-commerce i musicie śledzić codziennie liczbę zamówień, zmianę trendu w waszych reklamach, wrzucając tam eksporty. Mam nadzieję, że już wam iskrzą takie inspiracje, w jaki sposób możemy z tego wszystkiego korzystać. No i jeśli raport, który mam dostać jutro o 8 rano spełnia wymagania, no to podejmujemy decyzję, co tam jest do ewentualnego poprawienia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 767.0,
+          "end_seconds": 769.0,
+          "text": "Okej, udało mi się to poprawnie zwizualizować."
+        },
+        {
+          "start_seconds": 769.0,
+          "end_seconds": 775.0,
+          "text": "No i przyjrzyjmy się, co tutaj zaproponował."
+        },
+        {
+          "start_seconds": 775.0,
+          "end_seconds": 780.0,
+          "text": "Mamy zatem problem z forecastingiem, delegowanie zadań."
+        },
+        {
+          "start_seconds": 780.0,
+          "end_seconds": 785.0,
+          "text": "Wykorzystujemy Aion, czyli mówiąc w skrócie AI do analizy."
+        },
+        {
+          "start_seconds": 785.0,
+          "end_seconds": 789.0,
+          "text": "Jeśli dane są kompletne, to Ewa przygotowuje raport."
+        },
+        {
+          "start_seconds": 789.0,
+          "end_seconds": 793.0,
+          "text": "Jeśli nie, to do szefa sprzedaży uderza po dane sprzedażowe."
+        },
+        {
+          "start_seconds": 793.0,
+          "end_seconds": 800.0,
+          "text": "Następnie po przygotowaniu raportu rachunku zysków i strat analizujemy cash flow."
+        },
+        {
+          "start_seconds": 800.0,
+          "end_seconds": 826.0,
+          "text": "Wyliczamy ekonomię jednostkową, czyli takie wskaźniki jak koszt pozyskania klienta, lifetime value klienta, to nie jest materiał biznesowy, więc w skrócie tylko to są wskaźniki, które monitorujemy u mnie w firmach i rzeczywiście są dla mnie bardzo ważne w mojej strategii, żeby zwracać właśnie na to uwagę jak największą i wy też możecie customizować swoich asystentów, swoje Gemy po to, żeby dostarczali wam to, co jest ważne u was w firmach."
+        },
+        {
+          "start_seconds": 826.0,
+          "end_seconds": 834.0,
+          "text": "Być może macie e-commerce i musicie śledzić codziennie liczbę zamówień, zmianę trendu w waszych reklamach, wrzucając tam eksporty."
+        },
+        {
+          "start_seconds": 834.0,
+          "end_seconds": 840.0,
+          "text": "Mam nadzieję, że już wam iskrzą takie inspiracje, w jaki sposób możemy z tego wszystkiego korzystać."
+        },
+        {
+          "start_seconds": 840.0,
+          "end_seconds": 849.0,
+          "text": "No i jeśli raport, który mam dostać jutro o 8 rano spełnia wymagania, no to podejmujemy decyzję, co tam jest do ewentualnego poprawienia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 849.0,
+      "end_seconds": 883.0,
+      "start_time": "00:14:09",
+      "end_time": "00:14:43",
+      "text": "Jeśli nie, to wracamy do rewizji raportu, ale już jesteśmy na pewno dużo dalej po takim dniu, gdzie mamy te dane, widzimy co mamy, widzimy czego nie mamy. No łącznie tak szczerze zwróćcie uwagę, jak błyskawiczne to było. Tak naprawdę to były dwie, trzy wiadomości głosowe, niektóre po dwa, trzy zdania, a mam zwizualizowane bardzo skomplikowane zadanie, które wymaga zaangażowania więcej niż jednej osoby. Jest jasno rozpisane kto co, jest wrzucone do ClickUpa, jest zwizualizowane. Zatem bardzo duża pomoc w bardzo gorącej sytuacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 849.0,
+          "end_seconds": 858.0,
+          "text": "Jeśli nie, to wracamy do rewizji raportu, ale już jesteśmy na pewno dużo dalej po takim dniu, gdzie mamy te dane, widzimy co mamy, widzimy czego nie mamy."
+        },
+        {
+          "start_seconds": 858.0,
+          "end_seconds": 862.0,
+          "text": "No łącznie tak szczerze zwróćcie uwagę, jak błyskawiczne to było."
+        },
+        {
+          "start_seconds": 862.0,
+          "end_seconds": 873.0,
+          "text": "Tak naprawdę to były dwie, trzy wiadomości głosowe, niektóre po dwa, trzy zdania, a mam zwizualizowane bardzo skomplikowane zadanie, które wymaga zaangażowania więcej niż jednej osoby."
+        },
+        {
+          "start_seconds": 873.0,
+          "end_seconds": 878.0,
+          "text": "Jest jasno rozpisane kto co, jest wrzucone do ClickUpa, jest zwizualizowane."
+        },
+        {
+          "start_seconds": 878.0,
+          "end_seconds": 883.0,
+          "text": "Zatem bardzo duża pomoc w bardzo gorącej sytuacji."
+        }
+      ]
+    }
+  ]
+}

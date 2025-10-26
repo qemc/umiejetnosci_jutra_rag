@@ -1,0 +1,121 @@
+00:06 Teraz, wspólnie z Michałem,
+przejdziemy przez szybki przegląd
+00:10 bardziej biznesowych use case’ów dla Notebook LM.
+00:13 Mam nadzieję,
+że będzie to dla Was ciekawa inspiracja,
+00:17 która pomoże Wam znaleźć
+najlepsze zastosowania dla tego narzędzia.
+00:21 - Skupimy się na pięciu głównych obszarach,
+aby każdy znalazł coś dla siebie.
+00:27 Te obszary to sprzedaż,
+marketing, obsługa klienta,
+00:31 rozwijanie produktów oraz HR i onboarding.
+00:35 - I zaczniemy od sprzedaży,
+00:37 jako jednego z najważniejszych
+aspektów prowadzenia biznesu.
+00:40 - W jaki sposób Notebook LM może Wam w nim pomóc?
+00:44 Wystarczy, że dodacie do narzędzia
+np. harmonogram rozwoju produktu
+00:49 i specyfikację jego funkcji,
+00:51 analizę porównawczą konkurencji
+czy nagrania audio z wywiadów z klientami
+00:57 oraz badania rynku.
+00:58 - Notebook może w jednej chwili
+utworzyć wspólną bazę wiedzy,
+01:02 która pomoże Waszemu zespołowi sprzedaży
+szybciej znajdować informacje,
+01:06 a dzięki temu
+poświęcać więcej czasu na to, co ważne,
+01:10 jak na przykład kontakt z klientami.
+01:12 Ale sprzedaży tak naprawdę nie ma bez marketingu.
+01:16 - I Notebook w tym też może Wam pomóc.
+01:19 Na przykład w analizie trendów
+i zachowań konkurencji
+01:22 oraz w tworzeniu roboczych wersji komunikatów
+i podsumowań kampanii.
+01:26 W jaki sposób?
+01:27 - Dodajcie po prostu wyniki badań rynkowych,
+analizę podziału klientów na segmenty
+01:33 oraz plany rozwoju produktów
+i działań marketingowych.
+01:36 - Dzięki temu
+możecie znacznie sprawniej opracować
+01:39 nawet całą
+strategię marketingową dla swojej firmy.
+01:42 - Wspomnieliśmy już o sprzedaży i marketingu.
+01:46 Dlatego warto poruszyć teraz obszar
+będący w pewnym sensie na ich styku,
+01:51 czyli obsługę klienta.
+01:52 - Notebook może pomóc Waszym klientom
+szybko znaleźć odpowiedzi na typowe pytania
+01:58 i zwiększyć ich poziom zadowolenia
+z Waszego produktu czy usługi.
+02:02 - Wystarczy, że dodacie do narzędzia
+artykuły z Centrum Pomocy,
+02:07 sekcję najczęściej zadawanych pytań
+i dokumentację produktową.
+02:11 A Notebook, jak wirtualny asystent,
+02:14 może pomóc udzielić
+Wam natychmiastowej i precyzyjnej odpowiedzi
+02:19 na pojawiające się pytania klientów,
+z odniesieniem do konkretnych źródeł.
+02:24 - A co jeśli chcecie usprawnić
+proces szkolenia nowych pracowników?
+02:28 - Dodajcie swoje podręczniki szkoleniowe,
+najnowsze prezentacje dla zespołów,
+02:33 czy dokumenty dotyczące podziału ról i obowiązków.
+02:37 Narzędzie może pomóc
+nowo zatrudnionym osobom
+02:40 szybko i skutecznie
+wdrożyć się w ich nowe obowiązki.
+02:45 No i teraz czas na piąty
+i ostatni obszar, czyli rozwijanie produktów.
+02:49 - Notebook LM może pomóc zespołom produktowym
+w scentralizowaniu ich wiedzy,
+02:54 podejmowaniu świadomych decyzji
+oraz przyspieszeniu rozwoju produktów.
+02:59 Dodajcie specyfikacje produktów,
+03:01 dokumenty projektowe
+i raporty z opiniami użytkowników,
+03:05 aby stworzyć swego rodzaju repozytorium,
+taką bazę wiedzy zespołu produktowego.
+03:10 - W tej lekcji skupiliśmy się
+na możliwościach wykorzystania tego narzędzia
+03:15 w różnych obszarach biznesowych.
+03:17 I warto wspomnieć,
+że istnieje też wyższa wersja narzędzia,
+03:21 która daje dodatkowe możliwości.
+03:23 - To m.in. możliwość generowania
+większej liczby podsumowań audio i video,
+03:29 dostosowywania czatu,
+03:31 a w końcu tworzenia
+większej liczby notatników,
+03:34 obsługujących nie 50, a nawet 300 źródeł.
+03:38 - Co w tym miejscu warto naszym zdaniem
+jeszcze pokazać z funkcji premium,
+03:43 to wspomniane zaawansowane ustawienia czatu.
+03:46 Zobaczcie, jak to wygląda.
+03:48 - Dzięki temu możecie dostosować notatnik,
+wybierając preferowany styl odpowiedzi.
+03:54 Na przykład przewodnik, analityk
+lub utworzyć własny styl, jakiego potrzebujecie.
+04:01 - Przykładowo, z analityka skorzystamy
+w przypadku analizy strategii biznesowych
+04:05 czy przy podejmowaniu decyzji.
+04:07 Przewodnik to natomiast dobry wybór,
+04:10 gdy chcecie udostępnić ten notatnik
+jako grupową bazę wiedzy w firmie
+04:14 albo centrum pomocy.
+04:16 - A na koniec możecie też wybrać
+długość wygenerowanej odpowiedzi,
+04:20 np. dłuższa lub krótsza.
+04:23 Przypomina to nieco tworzenie własnych Gemów,
+ale tym razem w Notebook LM.
+04:28 - A teraz zastanówcie się,
+jaki może być Wasz killer use case Notebook LM.
+04:33 - I gdzie już dziś
+wykorzystać to narzędzie w swojej organizacji,
+04:38 aby pracować sprawniej, a nie ciężej,
+04:41 wykorzystując 100% wiedzy dostępnej w firmie.
+04:45 - Dzięki.
+- Dzięki.

@@ -1,0 +1,167 @@
+00:06 Mam nadzieję, że dzięki tej analizie dowiedziałeś,
+dowiedziałaś się czegoś nowego o swoich klientach
+00:11 i już teraz planujesz nowe działania marketingowe.
+00:14 Trzymam kciuki za Twój sukces
+w przywracaniu i utrzymaniu klientów,
+00:17 a teraz przejdźmy
+do drugiego elementu, czyli frequency,
+00:20 po polsku częstotliwością,
+00:22 czyli w przykładzie naszego sklepu internetowego
+to jak często nasi klienci dokonali u nas zakupów.
+00:27 W sumie może lepszym określeniem zamiast
+00:31 jak często będzie tutaj,
+ile razy dokonali zakupów.
+00:34 Tak, ile razy dany użytkownik
+dokonał u nas zakupów, to dobrze brzmi.
+00:37 Ale dlaczego to takie ważne?
+00:39 Jeżeli zgodziliśmy się,
+że świeższy klient jest klientem,
+00:42 który z większym prawdopodobieństwem
+zrobił u nas zakupy,
+00:45 to możemy też zgodzić się,
+00:47 że ktoś, kto częściej
+czy więcej razy dokona u nas zakupów,
+00:50 z większym prawdopodobieństwem
+dokona u nas kolejnych zakupów,
+00:53 niż ktoś,
+kto złożył tylko jedno zamówienie.
+00:57 Jeżeli ktoś już cztery razy kupił u nas,
+00:59 to znaczy, że nasz sklep mu się podoba,
+01:02 mamy dobrą ofertę,
+mamy dobrą obsługę klienta.
+01:05 Być może taki klient już ma u nas konto,
+ma swoją listę życzeń,
+01:09 nie musi wpisywać danych
+podczas procesu zakupowego.
+01:11 Ogólnie jest mu łatwiej niż komuś,
+kto dokonuje swojej pierwszej transakcji.
+01:16 Mam nadzieję,
+że tutaj możemy się zgodzić.
+01:18 Ale, uwaga,
+działa to nie tylko w sklepach internetowych.
+01:22 Fryzjer, do którego klient przyszedł
+już pięć razy w ciągu kilku miesięcy,
+01:26 może spodziewać się,
+że ta osoba niedługo pojawi się ponownie,
+01:29 w przeciwieństwie do klienta,
+który przyszedł po raz pierwszy.
+01:33 Tak właśnie działa Frequency.
+01:36 Im ktoś więcej razy skorzystał z naszej oferty,
+tym jest bardziej lojalnym klientem
+01:41 i ma dla nas większą wartość w przyszłości.
+01:45 Dobra, tyle z teorii.
+01:47 Przejdźmy w takim razie do praktyki
+01:50 i kolejnych analiz
+ze sztuczną inteligencją w analizie RFM.
+01:54 Tym razem Frequency.
+01:55 Powiedzieliśmy sobie czym jest Frequency.
+01:58 To teraz zróbmy analizę.
+02:00 Znowu wykorzystamy ten sam plik,
+który wykorzystaliśmy w analizie recency,
+02:04 ponieważ mamy tam informacje
+o ID transakcji i ID naszego klienta,
+02:09 więc teraz możemy poprosić AI o to,
+02:12 żeby połączył nam
+dane o transakcjach naszych klientów
+02:16 i zobaczył,
+ile transakcji wykonał konkretny klient,
+02:20 wypisał nam listę tych klientów,
+przypisał ilość transakcji,
+02:24 a na końcu posegmentował ich właśnie,
+przypisując im wartość od 1 do 5,
+02:30 w zależności od tego, ile mamy klientów
+i ile transakcji oni wykonali.
+02:35 W tym celu znowu przechodzę do Gemini'a
+02:38 i tak jak poprzednio tutaj dodaję mu plik
+02:41 z moimi transakcjami
+z mojego sklepu internetowego.
+02:49 I wklejam dokładny prompt, co ma zrobić.
+02:52 Przeanalizuj dostarczone
+dane transakcyjne ze sklepu internetowego,
+02:55 przeprowadź analizę frequency z modelu RFM.
+02:57 Daję mu ten kontekst,
+to jest bardzo istotne,
+03:00 bo być może AI, z którego korzystam,
+wie co to jest RFM, zna się na niej
+03:05 i jest w stanie też podpowiedzieć mi
+i pewną pracę wykonać za mnie,
+03:07 albo czegoś zapomnę też tutaj np. dorobić,
+03:10 bo wie, o jaką analizę mi tutaj chodzi.
+03:12 Przygotuj mi kod Pythona,
+bym mógł go skopiować i wkleić w Google Colab.
+03:15 Mówię mu, czego oczekuję
+i gdzie chcę go skorzystać,
+03:18 żeby dopasował ten wynik do tego narzędzia.
+03:20 I wygenerować nowy plik CSV
+zawierając ID klienta, ilość transakcji
+03:24 oraz segment tego frequency.
+03:27 No i tu mam po kolei kroki wykonania,
+co ma tutaj zrobić.
+03:31 No i przesyłam taki prompt
+i zaraz powinienem otrzymać dokładny kod Pythona,
+03:35 który mogę wkleić do Colaba,
+03:37 tego samego,
+którego wykorzystywaliśmy zresztą poprzednio,
+03:40 żeby dostać nowy plik,
+tym razem z segmentacją frequency.
+03:44 Gotowe.
+03:45 Mamy cały kod naszego Pythona,
+możemy go skopiować,
+03:49 przejść do naszego notatnika,
+tutaj wkleić go, uruchomić.
+03:54 O, tutaj widzę,
+że wyskoczył mi błąd.
+03:58 O, teraz powinno być w porządku.
+04:02 OK, mam gotowy mój kod Pythona.
+04:05 Wystarczy, że go teraz skopiuję,
+przejdę do mojego notatnika,
+04:08 wkleję go i uruchomię.
+04:12 Analiza frequency została zakończona pomyślnie.
+04:15 Dostałem nowy plik analiza frequency,
+plik, w którym mam poukładanych klientów
+04:20 z ilością w sumie ich transakcji
+i segmencie frequency.
+04:26 No i oczywiście w dalszej części
+mogę teraz wykonać analizę tego pliku,
+04:30 wgrać go do systemu AI
+i poprosić o przeanalizowanie tych danych,
+04:35 o stworzenie dla mnie jakiejś wizualizacji,
+o pokazanie mi, ile miałem użytkowników,
+04:38 którzy zrobili tylko jedno zamówienie,
+04:40 ilu mam użytkowników,
+którzy zrobili więcej niż jedno zamówienie.
+04:43 I oczywiście
+o sugestie konkretnych działań marketingowych,
+04:47 bo po to jest cała ta analityka,
+04:48 żeby te nasze dane
+przełożyć na jakieś konkretne działanie.
+04:52 I tak dzięki temu mamy gotową analizę frequency,
+04:55 czyli mamy gotowy plik,
+w którym widzimy wszystkich naszych klientów
+04:59 z informacją, ile w sumie
+oni wykonali u nas zamówień
+05:02 i w jakim segmencie tego frequency
+tutaj oni się znaleźli,
+05:07 czyli po prostu jak system ich tutaj podzielił.
+05:10 Będziemy mogli to oczywiście wykorzystać
+później do pełnej analizy segmentacji.
+05:15 Warto teraz ten plik
+wrzucić sobie do naszego czata
+05:19 i na przykład poprosić go o analizę tych danych,
+o stworzenie na przykład wizualizacji,
+05:23 żebyśmy mogli zobaczyć,
+ilu klientów wykonało tylko jedno zamówienie,
+05:26 jak duży jest procent tych klientów,
+ilu klientów wykonało więcej niż jedno zamówienie,
+05:29 jak to ma wpływ na nasz biznes.
+05:31 Dodatkowo możemy też poprosić go
+o przygotowanie dla nas analizy, wniosków
+05:36 i co najważniejsze,
+konkretnych działań marketingowych,
+05:39 które sugeruje nam zrobić
+na podstawie naszych danych,
+05:41 bo o to w całej tej analityce chodzi,
+żeby na podstawie danych,
+05:45 tego co mamy, raportów,
+przejść do konkretnego działania.
+05:49 Powodzenia.

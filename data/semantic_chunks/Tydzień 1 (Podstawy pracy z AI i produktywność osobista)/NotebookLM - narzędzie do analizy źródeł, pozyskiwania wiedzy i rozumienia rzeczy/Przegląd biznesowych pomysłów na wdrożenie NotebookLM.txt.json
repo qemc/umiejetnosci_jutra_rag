@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "NotebookLM - narzędzie do analizy źródeł, pozyskiwania wiedzy i rozumienia rzeczy",
+    "video_name": "Przegląd biznesowych pomysłów na wdrożenie NotebookLM.txt",
+    "chunks_number": 4,
+    "segments_source_count": 39
+  },
+  "chunking_config": {
+    "initial_segments": 39,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Teraz, wspólnie z Michałem, przejdziemy przez szybki przegląd bardziej biznesowych use case’ów dla Notebook LM. Mam nadzieję, że będzie to dla Was ciekawa inspiracja, która pomoże Wam znaleźć najlepsze zastosowania dla tego narzędzia. - Skupimy się na pięciu głównych obszarach, aby każdy znalazł coś dla siebie. Te obszary to sprzedaż, marketing, obsługa klienta, rozwijanie produktów oraz HR i onboarding. - I zaczniemy od sprzedaży, jako jednego z najważniejszych aspektów prowadzenia biznesu. - W jaki sposób Notebook LM może Wam w nim pomóc? Wystarczy, że dodacie do narzędzia np. harmonogram rozwoju produktu i specyfikację jego funkcji, analizę porównawczą konkurencji czy nagrania audio z wywiadów z klientami oraz badania rynku. - Notebook może w jednej chwili utworzyć wspólną bazę wiedzy, która pomoże Waszemu zespołowi sprzedaży szybciej znajdować informacje, a dzięki temu poświęcać więcej czasu na to, co ważne, jak na przykład kontakt z klientami. Ale sprzedaży tak naprawdę nie ma bez marketingu. - I Notebook w tym też może Wam pomóc. Na przykład w analizie trendów i zachowań konkurencji oraz w tworzeniu roboczych wersji komunikatów i podsumowań kampanii. W jaki sposób? - Dodajcie po prostu wyniki badań rynkowych, analizę podziału klientów na segmenty oraz plany rozwoju produktów i działań marketingowych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "Teraz, wspólnie z Michałem, przejdziemy przez szybki przegląd bardziej biznesowych use case’ów dla Notebook LM."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 21.0,
+          "text": "Mam nadzieję, że będzie to dla Was ciekawa inspiracja, która pomoże Wam znaleźć najlepsze zastosowania dla tego narzędzia."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 27.0,
+          "text": "- Skupimy się na pięciu głównych obszarach, aby każdy znalazł coś dla siebie."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 35.0,
+          "text": "Te obszary to sprzedaż, marketing, obsługa klienta, rozwijanie produktów oraz HR i onboarding."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 40.0,
+          "text": "- I zaczniemy od sprzedaży, jako jednego z najważniejszych aspektów prowadzenia biznesu."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 44.0,
+          "text": "- W jaki sposób Notebook LM może Wam w nim pomóc?"
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 58.0,
+          "text": "Wystarczy, że dodacie do narzędzia np. harmonogram rozwoju produktu i specyfikację jego funkcji, analizę porównawczą konkurencji czy nagrania audio z wywiadów z klientami oraz badania rynku."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 72.0,
+          "text": "- Notebook może w jednej chwili utworzyć wspólną bazę wiedzy, która pomoże Waszemu zespołowi sprzedaży szybciej znajdować informacje, a dzięki temu poświęcać więcej czasu na to, co ważne, jak na przykład kontakt z klientami."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 76.0,
+          "text": "Ale sprzedaży tak naprawdę nie ma bez marketingu."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 79.0,
+          "text": "- I Notebook w tym też może Wam pomóc."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 86.0,
+          "text": "Na przykład w analizie trendów i zachowań konkurencji oraz w tworzeniu roboczych wersji komunikatów i podsumowań kampanii."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 87.0,
+          "text": "W jaki sposób?"
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 96.0,
+          "text": "- Dodajcie po prostu wyniki badań rynkowych, analizę podziału klientów na segmenty oraz plany rozwoju produktów i działań marketingowych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:36",
+      "end_time": "00:02:59",
+      "text": "- Dzięki temu możecie znacznie sprawniej opracować nawet całą strategię marketingową dla swojej firmy. - Wspomnieliśmy już o sprzedaży i marketingu. Dlatego warto poruszyć teraz obszar będący w pewnym sensie na ich styku, czyli obsługę klienta. - Notebook może pomóc Waszym klientom szybko znaleźć odpowiedzi na typowe pytania i zwiększyć ich poziom zadowolenia z Waszego produktu czy usługi. - Wystarczy, że dodacie do narzędzia artykuły z Centrum Pomocy, sekcję najczęściej zadawanych pytań i dokumentację produktową. A Notebook, jak wirtualny asystent, może pomóc udzielić Wam natychmiastowej i precyzyjnej odpowiedzi na pojawiające się pytania klientów, z odniesieniem do konkretnych źródeł. - A co jeśli chcecie usprawnić proces szkolenia nowych pracowników? - Dodajcie swoje podręczniki szkoleniowe, najnowsze prezentacje dla zespołów, czy dokumenty dotyczące podziału ról i obowiązków. Narzędzie może pomóc nowo zatrudnionym osobom szybko i skutecznie wdrożyć się w ich nowe obowiązki. No i teraz czas na piąty i ostatni obszar, czyli rozwijanie produktów. - Notebook LM może pomóc zespołom produktowym w scentralizowaniu ich wiedzy, podejmowaniu świadomych decyzji oraz przyspieszeniu rozwoju produktów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 102.0,
+          "text": "- Dzięki temu możecie znacznie sprawniej opracować nawet całą strategię marketingową dla swojej firmy."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 106.0,
+          "text": "- Wspomnieliśmy już o sprzedaży i marketingu."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 112.0,
+          "text": "Dlatego warto poruszyć teraz obszar będący w pewnym sensie na ich styku, czyli obsługę klienta."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 122.0,
+          "text": "- Notebook może pomóc Waszym klientom szybko znaleźć odpowiedzi na typowe pytania i zwiększyć ich poziom zadowolenia z Waszego produktu czy usługi."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 131.0,
+          "text": "- Wystarczy, że dodacie do narzędzia artykuły z Centrum Pomocy, sekcję najczęściej zadawanych pytań i dokumentację produktową."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 144.0,
+          "text": "A Notebook, jak wirtualny asystent, może pomóc udzielić Wam natychmiastowej i precyzyjnej odpowiedzi na pojawiające się pytania klientów, z odniesieniem do konkretnych źródeł."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 148.0,
+          "text": "- A co jeśli chcecie usprawnić proces szkolenia nowych pracowników?"
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 157.0,
+          "text": "- Dodajcie swoje podręczniki szkoleniowe, najnowsze prezentacje dla zespołów, czy dokumenty dotyczące podziału ról i obowiązków."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 165.0,
+          "text": "Narzędzie może pomóc nowo zatrudnionym osobom szybko i skutecznie wdrożyć się w ich nowe obowiązki."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 169.0,
+          "text": "No i teraz czas na piąty i ostatni obszar, czyli rozwijanie produktów."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 179.0,
+          "text": "- Notebook LM może pomóc zespołom produktowym w scentralizowaniu ich wiedzy, podejmowaniu świadomych decyzji oraz przyspieszeniu rozwoju produktów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 268.0,
+      "start_time": "00:02:59",
+      "end_time": "00:04:28",
+      "text": "Dodajcie specyfikacje produktów, dokumenty projektowe i raporty z opiniami użytkowników, aby stworzyć swego rodzaju repozytorium, taką bazę wiedzy zespołu produktowego. - W tej lekcji skupiliśmy się na możliwościach wykorzystania tego narzędzia w różnych obszarach biznesowych. I warto wspomnieć, że istnieje też wyższa wersja narzędzia, która daje dodatkowe możliwości. - To m.in. możliwość generowania większej liczby podsumowań audio i video, dostosowywania czatu, a w końcu tworzenia większej liczby notatników, obsługujących nie 50, a nawet 300 źródeł. - Co w tym miejscu warto naszym zdaniem jeszcze pokazać z funkcji premium, to wspomniane zaawansowane ustawienia czatu. Zobaczcie, jak to wygląda. - Dzięki temu możecie dostosować notatnik, wybierając preferowany styl odpowiedzi. Na przykład przewodnik, analityk lub utworzyć własny styl, jakiego potrzebujecie. - Przykładowo, z analityka skorzystamy w przypadku analizy strategii biznesowych czy przy podejmowaniu decyzji. Przewodnik to natomiast dobry wybór, gdy chcecie udostępnić ten notatnik jako grupową bazę wiedzy w firmie albo centrum pomocy. - A na koniec możecie też wybrać długość wygenerowanej odpowiedzi, np. dłuższa lub krótsza. Przypomina to nieco tworzenie własnych Gemów, ale tym razem w Notebook LM.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 190.0,
+          "text": "Dodajcie specyfikacje produktów, dokumenty projektowe i raporty z opiniami użytkowników, aby stworzyć swego rodzaju repozytorium, taką bazę wiedzy zespołu produktowego."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 197.0,
+          "text": "- W tej lekcji skupiliśmy się na możliwościach wykorzystania tego narzędzia w różnych obszarach biznesowych."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 203.0,
+          "text": "I warto wspomnieć, że istnieje też wyższa wersja narzędzia, która daje dodatkowe możliwości."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 218.0,
+          "text": "- To m.in. możliwość generowania większej liczby podsumowań audio i video, dostosowywania czatu, a w końcu tworzenia większej liczby notatników, obsługujących nie 50, a nawet 300 źródeł."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 226.0,
+          "text": "- Co w tym miejscu warto naszym zdaniem jeszcze pokazać z funkcji premium, to wspomniane zaawansowane ustawienia czatu."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 228.0,
+          "text": "Zobaczcie, jak to wygląda."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 234.0,
+          "text": "- Dzięki temu możecie dostosować notatnik, wybierając preferowany styl odpowiedzi."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 241.0,
+          "text": "Na przykład przewodnik, analityk lub utworzyć własny styl, jakiego potrzebujecie."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 247.0,
+          "text": "- Przykładowo, z analityka skorzystamy w przypadku analizy strategii biznesowych czy przy podejmowaniu decyzji."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 256.0,
+          "text": "Przewodnik to natomiast dobry wybór, gdy chcecie udostępnić ten notatnik jako grupową bazę wiedzy w firmie albo centrum pomocy."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 263.0,
+          "text": "- A na koniec możecie też wybrać długość wygenerowanej odpowiedzi, np. dłuższa lub krótsza."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 268.0,
+          "text": "Przypomina to nieco tworzenie własnych Gemów, ale tym razem w Notebook LM."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 268.0,
+      "end_seconds": 290.0,
+      "start_time": "00:04:28",
+      "end_time": "00:04:50",
+      "text": "- A teraz zastanówcie się, jaki może być Wasz killer use case Notebook LM. - I gdzie już dziś wykorzystać to narzędzie w swojej organizacji, aby pracować sprawniej, a nie ciężej, wykorzystując 100% wiedzy dostępnej w firmie. - Dzięki. - Dzięki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 273.0,
+          "text": "- A teraz zastanówcie się, jaki może być Wasz killer use case Notebook LM."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 285.0,
+          "text": "- I gdzie już dziś wykorzystać to narzędzie w swojej organizacji, aby pracować sprawniej, a nie ciężej, wykorzystując 100% wiedzy dostępnej w firmie."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 290.0,
+          "text": "- Dzięki. - Dzięki."
+        }
+      ]
+    }
+  ]
+}

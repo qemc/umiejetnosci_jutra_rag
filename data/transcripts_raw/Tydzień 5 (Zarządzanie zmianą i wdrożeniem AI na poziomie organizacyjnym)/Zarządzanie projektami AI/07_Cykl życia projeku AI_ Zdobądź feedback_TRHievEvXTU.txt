@@ -1,0 +1,64 @@
+00:05 Kiedy już mamy nasz model,
+pora na moment próby.
+00:09 Trzeba go pokazać użytkownikom
+i zdobyć od nich feedback.
+00:12 Ale skąd właściwie wiemy,
+czy nasz model faktycznie działa?
+00:16 I nie chodzi tylko o metryki
+jak accuracy i precision,
+00:20 ale o coś bardziej fundamentalnego –
+00:21 czy ludzie faktycznie korzystają z wyników modelu
+i czy te wyniki mają sens.
+00:26 Na koniec dnia liczy się interakcja użytkownika.
+00:28 Jeśli mamy model wspierający
+agentów obsługi klienta,
+00:31 ale nikt nie korzysta z jego rekomendacji,
+to znaczy, że coś poszło nie tak.
+00:35 Może model generuje nietrafione odpowiedzi?
+00:37 Może agentom wygodniej jest działać po staremu?
+00:40 Samo wdrożenie AI nie gwarantuje,
+że ludzie będą chcieli z niego korzystać.
+00:44 Weźmy przykład Netflixa.
+00:46 Model rekomendacji działa świetnie,
+ale czy na pewno?
+00:50 Możemy analizować statystyki,
+ale najprostszy test to po prostu sprawdzenie,
+00:53 czy użytkownicy klikają w proponowane filmy.
+00:56 Jeśli rekomendacje
+w danej kategorii są nietrafione,
+00:59 użytkownik je ignoruje
+albo szuka czegoś ręcznie.
+01:02 A jeśli użytkownik przewija długą listę
+i nie wybiera nic, to oznacza,
+01:06 że model nie dostarcza wartości,
+a w efekcie nie uczy się preferencji użytkownika.
+01:11 Jeszcze bardziej dynamiczny przykład to TikTok.
+01:13 Model AI decyduje,
+co użytkownik zobaczy jako następne.
+01:17 I nie da się tutaj oszukać.
+01:18 Jeśli film jest nietrafiony,
+użytkownik szybko przesuwa dalej lub,
+01:22 co gorsza, wychodzi z aplikacji.
+01:24 To jest najważniejsza informacja zwrotna,
+01:27 czy AI rzeczywiście
+przyciąga uwagę i angażuje odbiorców.
+01:31 Ale feedback to nie tylko dane ilościowe.
+01:34 Jest jeszcze coś,
+co nazywamy interfejsem białkowym,
+01:37 czyli ludzką oceną wyników AI.
+01:39 Warto spojrzeć na predykcję modelu własnym okiem
+i sprawdzić, czy mają sens.
+01:44 Jeśli model rekomenduje absurdalne filmy,
+jeśli chatbot proponuje dziwne odpowiedzi,
+01:50 jeśli algorytm scoringowy
+faworyzuje niewłaściwe osoby,
+01:53 ktoś musi to zauważyć i powiedzieć stop.
+01:56 Podsumowując,
+zbieranie feedbacku to nie tylko analiza metryk,
+02:00 ale realna ocena,
+czy użytkownicy wchodzą w interakcję z modelem
+02:04 i czy jego wyniki mają wartość.
+02:06 AI nie istnieje w próżni.
+02:08 Jeśli jego predykcje są ignorowane,
+02:10 to znaczy, że mamy problem,
+który trzeba rozwiązać.

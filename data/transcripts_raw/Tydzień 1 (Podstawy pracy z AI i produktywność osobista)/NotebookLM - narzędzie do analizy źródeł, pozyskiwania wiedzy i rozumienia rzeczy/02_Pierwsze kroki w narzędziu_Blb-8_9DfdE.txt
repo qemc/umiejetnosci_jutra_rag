@@ -1,0 +1,90 @@
+00:05 Zacznijmy naszą pracę z Notebookiem.
+00:08 Co musimy zrobić?
+00:09 - Otwieramy wyszukiwarkę
+i wpisujemy Notebook LM.
+00:16 Otwieramy stronę
+i jeśli mamy konto Google, logujemy się,
+00:21 a jeśli nie,
+po prostu je zakładamy.
+00:23 To zajmuje dosłownie chwilę.
+00:26 Po zalogowaniu się trafiamy na stronę główną,
+00:30 gdzie możemy tworzyć
+własne notatniki tematyczne.
+00:34 Ale zanim zrobimy kolejny krok,
+00:36 może wyjaśnijmy jeszcze,
+czym jest ten notatnik.
+00:40 - Jasne.
+00:41 W skrócie to po prostu
+przestrzeń robocza w Notebooku LM,
+00:45 w której gromadzimy nasze materiały
+00:48 związane z zagadnieniem, nad którym pracujemy.
+00:51 Notatniki przypominają
+trochę foldery z plikami na komputerze.
+00:55 - Wracając już
+do strony głównej naszego narzędzia,
+00:58 możecie zobaczyć tak zwane polecane notatniki.
+01:02 - To taka kolekcja gotowych baz wiedzy
+na różne tematy tworzone przez ekspertów,
+01:07 które możecie eksplorować
+bez konieczności wgrywania własnych materiałów.
+01:12 Zróbmy teraz małą rozgrzewkę,
+abyście od razu mogli zobaczyć Notebooka w akcji.
+01:17 - Wybierzmy na start coś uniwersalnie ciekawego.
+01:21 Skorzystamy z jednego z polecanych notatników
+o długowieczności i zdrowiu.
+01:26 Otwieramy go
+01:29 i widzimy cały interfejs narzędzia,
+w którym będziemy pracować.
+01:34 Po lewej mamy listę wszystkich materiałów,
+na których pracuje nasz notatnik.
+01:39 W tym przypadku to liczne publikacje
+i książka autora.
+01:43 Na środku jest serce Notebooka,
+czyli panel czatu.
+01:48 To tak naprawdę główne pole naszej interakcji.
+01:52 No i wprowadźmy do okna czatu
+nasz pierwszy prompt.
+01:56 Załóżmy, że interesuje nas,
+jak sen wpływa na nasze zdrowie.
+02:01 Wymień najważniejsze zalecenia.
+02:04 I mamy kompleksową odpowiedź,
+która jak widzicie
+02:07 zawiera dokładne odniesienie do źródeł
+dla każdego stwierdzenia.
+02:11 To bardzo ważne, bo dzięki temu wiemy
+skąd pochodzi każda informacja.
+02:15 Możemy podejrzeć fragment,
+na którym opiera się odpowiedź lub przenieść się,
+02:20 klikając w przypis,
+do konkretnego miejsca w pliku źródłowym.
+02:24 - Na dole okna czatu widzimy też
+dodatkowe podpowiedzi od Notebooka,
+02:29 o co moglibyśmy go zapytać
+na podstawie jego analizy.
+02:33 To świetna sprawa, na przykład,
+gdy chcemy oswoić się z jakimś nowym tematem,
+02:39 ale nie wiemy od czego zacząć.
+02:41 - Zwróćcie uwagę, że pomimo
+wykorzystywanych źródeł w języku angielskim,
+02:45 dostajemy odpowiedzi po polsku.
+02:48 Dlaczego?
+02:49 - I to wynika z ustawionego przez nas języka,
+w jakim ma generować treści.
+02:53 Możecie go zmienić, klikając w ustawieniach
+język wygenerowanych treści.
+02:59 - A skoro już mowa o prawej stronie interfejsu,
+to widzimy tu sekcję o nazwie Studio.
+03:04 Czym to jest?
+03:06 - Studio to miejsce, w którym znajdziecie
+pełen przegląd funkcji Notebooka.
+03:10 Podcasty na bazie waszych treści,
+podsumowania wideo,
+03:14 czy mapy myśli tworzone
+w oparciu o dodane źródła.
+03:17 - I teraz wasza kolej.
+03:19 Wejdźcie na stronę Notebook LM,
+otwórzcie jeden z polecanych notatników
+03:24 i sprawdźcie, jak działa narzędzia.
+03:26 A w kolejnym materiale przejdziemy
+przez wszystkie funkcjonalności Notebooka
+03:31 i stworzymy swój własny notatnik.

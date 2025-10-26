@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Slides.txt",
+    "chunks_number": 5,
+    "segments_source_count": 48
+  },
+  "chunking_config": {
+    "initial_segments": 48,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "W Prezentacjach Google, Gemini będzie w stanie nas wesprzeć zarówno w generowaniu slajdów, jak i obrazów, jak i oczywiście ekstrakcji różnego typu rodzaju treści z innych dokumentów, wyszukiwaniu w Internecie, więc jak najbardziej będzie wspomagał Waszą kreatywną pracę. Mamy tutaj dostępny oczywiście side panel po prawej stronie. Klikamy na ikonkę, wyświetla nam się. Możemy teraz z tej perspektywy przykładowo w promptcie powiedzieć… wygeneruj slajd odnośnie pudli toy. Moglibyśmy też oczywiście wstawić małpkę i odwołać się do jakiegoś naszego dokumentu i powiedzieć, żeby wygenerowało nam slajd bazując na jakimś Arkuszu Kalkulacyjnym, Dokumencie Google czy innej treści, którą już mamy na swoim dysku dostępną. Zobaczcie, że w międzyczasie wygenerował mi się slajd odnośnie tej rasy. Mamy podsumowanie rasy. Mamy obrazek dogenerowany pokazujący tego konkretnego pudla. Możemy wcisnąć „retry” i w tym momencie zostanie ponowiona próba wygenerowania slajdu. Za każdym kliknięciem ten slajd może wyglądać zupełnie inaczej. Może zawierać, na pewno będzie zawierał inny obrazek, inną treść. Może być tutaj zawarty kompletnie inny szablon.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 24.0,
+          "text": "W Prezentacjach Google, Gemini będzie w stanie nas wesprzeć zarówno w generowaniu slajdów, jak i obrazów, jak i oczywiście ekstrakcji różnego typu rodzaju treści z innych dokumentów, wyszukiwaniu w Internecie, więc jak najbardziej będzie wspomagał Waszą kreatywną pracę."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 29.0,
+          "text": "Mamy tutaj dostępny oczywiście side panel po prawej stronie."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 31.0,
+          "text": "Klikamy na ikonkę, wyświetla nam się."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 47.0,
+          "text": "Możemy teraz z tej perspektywy przykładowo w promptcie powiedzieć… wygeneruj slajd odnośnie pudli toy."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 61.0,
+          "text": "Moglibyśmy też oczywiście wstawić małpkę i odwołać się do jakiegoś naszego dokumentu i powiedzieć, żeby wygenerowało nam slajd bazując na jakimś Arkuszu Kalkulacyjnym, Dokumencie Google czy innej treści, którą już mamy na swoim dysku dostępną."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 65.0,
+          "text": "Zobaczcie, że w międzyczasie wygenerował mi się slajd odnośnie tej rasy."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 68.0,
+          "text": "Mamy podsumowanie rasy."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 73.0,
+          "text": "Mamy obrazek dogenerowany pokazujący tego konkretnego pudla."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 81.0,
+          "text": "Możemy wcisnąć „retry” i w tym momencie zostanie ponowiona próba wygenerowania slajdu."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 85.0,
+          "text": "Za każdym kliknięciem ten slajd może wyglądać zupełnie inaczej."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 90.0,
+          "text": "Może zawierać, na pewno będzie zawierał inny obrazek, inną treść."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 94.0,
+          "text": "Może być tutaj zawarty kompletnie inny szablon."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:34",
+      "end_time": "00:02:59",
+      "text": "Tak jak teraz widzicie, mamy pudla pośrodku i mamy elementy rozrzucone dookoła. Za każdym jednym odpaleniem będziemy widzieli innego rodzaju slajdy, które możemy generować. Jeżeli to nam się podoba, możemy wcisnąć Insert. Mamy slajd wstawiony. Jeżeli przykładowo chcielibyśmy teraz do tego slajdu generować inny obrazek, zastąpić być może ten, który tutaj mamy, możemy albo na niego najechać i kliknąć „Replace Image with Gemini”, czyli w tym momencie zastąpimy ten obraz innym, albo możemy wejść przykładowo w Insert i tutaj z funkcji Image wygenerować obrazek. Albo możemy tu po prawej stronie kliknąć „Generate an Image” i z tej perspektywy też sobie coś wygenerować. Ja na przykład lubię ten format slajdu i jak on wygląda. Chciałbym tylko mieć innego pieska, więc kliknę w tej pozycji, że chciałbym zastąpić. I mogę tutaj powiedzieć happy toy poodle, idący wzdłuż ulicy. Mogę wybrać w jakim formacie to zdjęcie ma być wygenerowane, czy ma być kwadratem, czy ma być bardziej podłużne, czy bardziej wysokie. Mogę też wybrać styl. Dzisiaj jesteśmy w tym stylu bardzo nowoczesnym, więc wybieramy oczywiście Cyberpunk z listy, klikamy Create.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 98.0,
+          "text": "Tak jak teraz widzicie, mamy pudla pośrodku i mamy elementy rozrzucone dookoła."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 105.0,
+          "text": "Za każdym jednym odpaleniem będziemy widzieli innego rodzaju slajdy, które możemy generować."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 108.0,
+          "text": "Jeżeli to nam się podoba, możemy wcisnąć Insert."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 110.0,
+          "text": "Mamy slajd wstawiony."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 131.0,
+          "text": "Jeżeli przykładowo chcielibyśmy teraz do tego slajdu generować inny obrazek, zastąpić być może ten, który tutaj mamy, możemy albo na niego najechać i kliknąć „Replace Image with Gemini”, czyli w tym momencie zastąpimy ten obraz innym, albo możemy wejść przykładowo w Insert i tutaj z funkcji Image wygenerować obrazek."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 138.0,
+          "text": "Albo możemy tu po prawej stronie kliknąć „Generate an Image” i z tej perspektywy też sobie coś wygenerować."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 142.0,
+          "text": "Ja na przykład lubię ten format slajdu i jak on wygląda."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 148.0,
+          "text": "Chciałbym tylko mieć innego pieska, więc kliknę w tej pozycji, że chciałbym zastąpić."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 161.0,
+          "text": "I mogę tutaj powiedzieć happy toy poodle, idący wzdłuż ulicy."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 169.0,
+          "text": "Mogę wybrać w jakim formacie to zdjęcie ma być wygenerowane, czy ma być kwadratem, czy ma być bardziej podłużne, czy bardziej wysokie."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 171.0,
+          "text": "Mogę też wybrać styl."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 179.0,
+          "text": "Dzisiaj jesteśmy w tym stylu bardzo nowoczesnym, więc wybieramy oczywiście Cyberpunk z listy, klikamy Create."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 269.0,
+      "start_time": "00:02:59",
+      "end_time": "00:04:29",
+      "text": "I po około 10-20 sekundach będziemy mieć wygenerowanych parę obrazków pokazujących nam te cyberpunkowe pieski. Załóżmy, że ten podoba mi się najbardziej. Mogę przejść przez te obrazki, żeby zobaczyć jakie mam do dyspozycji. Może nawet ten będzie lepszy. I zobaczcie, że obrazek został podmieniony, jest dokładnie w tym samym miejscu, z tym samym przycięciem, podobnym lookiem. Dodatkowa opcja, którą mogę tutaj wykonać, to jest kliknięcie tego przycisku Remove background. Jeżeli przykładowo chcielibyście się pozbyć tła z danego obrazku i zrobić to w taki sposób, żeby ewentualnie wyglądało albo jako sam piesek umieszczony na zdjęciu, albo być może zrobić coś bardziej przestrzennego, to możecie wykorzystać przycisk, kliknąć Remove. I zobaczcie, że mamy już tego samego pudelka, ale bez tła. Ja natomiast tę funkcję wykorzystuję często w trochę inny sposób. Cofnę, żebyśmy mieli to tło z powrotem. Zobaczcie, co możecie zrobić. Możemy skopiować to zdjęcie, wkleić, tak żebyśmy mieli dwa. Mamy jedno zdjęcie i mamy drugie zdjęcie pod spodem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 192.0,
+          "text": "I po około 10-20 sekundach będziemy mieć wygenerowanych parę obrazków pokazujących nam te cyberpunkowe pieski."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 196.0,
+          "text": "Załóżmy, że ten podoba mi się najbardziej."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 201.0,
+          "text": "Mogę przejść przez te obrazki, żeby zobaczyć jakie mam do dyspozycji."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 205.0,
+          "text": "Może nawet ten będzie lepszy."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 212.0,
+          "text": "I zobaczcie, że obrazek został podmieniony, jest dokładnie w tym samym miejscu, z tym samym przycięciem, podobnym lookiem."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 219.0,
+          "text": "Dodatkowa opcja, którą mogę tutaj wykonać, to jest kliknięcie tego przycisku Remove background."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 248.0,
+          "text": "Jeżeli przykładowo chcielibyście się pozbyć tła z danego obrazku i zrobić to w taki sposób, żeby ewentualnie wyglądało albo jako sam piesek umieszczony na zdjęciu, albo być może zrobić coś bardziej przestrzennego, to możecie wykorzystać przycisk, kliknąć Remove."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 252.0,
+          "text": "I zobaczcie, że mamy już tego samego pudelka, ale bez tła."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 256.0,
+          "text": "Ja natomiast tę funkcję wykorzystuję często w trochę inny sposób."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 259.0,
+          "text": "Cofnę, żebyśmy mieli to tło z powrotem."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 261.0,
+          "text": "Zobaczcie, co możecie zrobić."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 265.0,
+          "text": "Możemy skopiować to zdjęcie, wkleić, tak żebyśmy mieli dwa."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 269.0,
+          "text": "Mamy jedno zdjęcie i mamy drugie zdjęcie pod spodem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 269.0,
+      "end_seconds": 337.0,
+      "start_time": "00:04:29",
+      "end_time": "00:05:37",
+      "text": "Nakładam teraz te dwa obiekty na siebie, równiutko, tak żeby były w tym samym miejscu. Teraz klikam Remove Background na tym zdjęciu, które mam u góry. To spowoduje, że zdjęcie u góry będzie tylko i wyłącznie zdjęciem wyciętego pieska, a to zdjęcie pod spodem ma pełne tło. Jak na razie nie widzimy wielkiej zmiany, ale wielka zmiana nadejdzie w momencie, kiedy zrobimy tak. Zmodyfikujemy ten napis, żeby był dwulinijkowy, żeby był o wiele większy i żeby nie był tak daleko w tle, ale na przykład klikając na niego, prawy myszki, order, przesuńmy go na sam początek i teraz przesuńmy go trochę do tyłu. Teraz zobaczcie, że jak zjadę tym tekstem w dół, to mogę go częściowo schować za tymi pudelkami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 275.0,
+          "text": "Nakładam teraz te dwa obiekty na siebie, równiutko, tak żeby były w tym samym miejscu."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 281.0,
+          "text": "Teraz klikam Remove Background na tym zdjęciu, które mam u góry."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 291.0,
+          "text": "To spowoduje, że zdjęcie u góry będzie tylko i wyłącznie zdjęciem wyciętego pieska, a to zdjęcie pod spodem ma pełne tło."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 297.0,
+          "text": "Jak na razie nie widzimy wielkiej zmiany, ale wielka zmiana nadejdzie w momencie, kiedy zrobimy tak."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 329.0,
+          "text": "Zmodyfikujemy ten napis, żeby był dwulinijkowy, żeby był o wiele większy i żeby nie był tak daleko w tle, ale na przykład klikając na niego, prawy myszki, order, przesuńmy go na sam początek i teraz przesuńmy go trochę do tyłu."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 337.0,
+          "text": "Teraz zobaczcie, że jak zjadę tym tekstem w dół, to mogę go częściowo schować za tymi pudelkami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 337.0,
+      "end_seconds": 391.0,
+      "start_time": "00:05:37",
+      "end_time": "00:06:31",
+      "text": "Czyli może akurat przesadziłem tutaj z wielkością, ale jeżeli zrobiłbym to w taki sposób, umieścił za pudelkami i ten fragment tutaj zrobiłbym załóżmy innym kolorem, żeby to było na przykład białe, to zobaczcie, że możemy mieć już fajny efekt trójwymiarowości, że coś nam wychodzi spod pieska, coś nam się chowa pod pieskiem i w ten sposób możecie tworzyć sobie obrazy, które będą bardziej przestrzenne. Więcej co do edycji zdjęć też ma się niedługo pojawić. Czyli ponownie możemy wykorzystać albo side panel do analizy danych i wstawiania tutaj treści. Możemy generować sobie slajdy, generować obrazki i usuwać tła z obrazków. A teraz przejdźmy do Google Vids, czyli do zupełnie nowej aplikacji, która pojawiła się chyba rok temu w naszym pakiecie i pozwala Wam na tworzenie, edycję i generowanie wideo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 369.0,
+          "text": "Czyli może akurat przesadziłem tutaj z wielkością, ale jeżeli zrobiłbym to w taki sposób, umieścił za pudelkami i ten fragment tutaj zrobiłbym załóżmy innym kolorem, żeby to było na przykład białe, to zobaczcie, że możemy mieć już fajny efekt trójwymiarowości, że coś nam wychodzi spod pieska, coś nam się chowa pod pieskiem i w ten sposób możecie tworzyć sobie obrazy, które będą bardziej przestrzenne."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 374.0,
+          "text": "Więcej co do edycji zdjęć też ma się niedługo pojawić."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 379.0,
+          "text": "Czyli ponownie możemy wykorzystać albo side panel do analizy danych i wstawiania tutaj treści."
+        },
+        {
+          "start_seconds": 379.0,
+          "end_seconds": 386.0,
+          "text": "Możemy generować sobie slajdy, generować obrazki i usuwać tła z obrazków."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 391.0,
+          "text": "A teraz przejdźmy do Google Vids, czyli do zupełnie nowej aplikacji, która pojawiła się chyba rok temu w naszym pakiecie i pozwala Wam na tworzenie, edycję i generowanie wideo."
+        }
+      ]
+    }
+  ]
+}

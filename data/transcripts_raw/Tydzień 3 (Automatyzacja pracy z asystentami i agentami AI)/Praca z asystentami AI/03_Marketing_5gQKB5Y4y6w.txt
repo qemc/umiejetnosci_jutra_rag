@@ -1,0 +1,516 @@
+00:06 No dobrze, to przechodzimy do marketingu.
+00:08 I słuchajcie,
+póki mam was na świeżości,
+00:11 chciałbym żebyśmy skupili się
+właśnie na inżynierii kontekstu.
+00:14 Czymś, co uważam za absolutnie najważniejsze.
+00:17 Piszę o tym mniej więcej od co najmniej roku.
+00:21 I mam wrażenie, że cały czas jakoś
+00:25 nie przebiłem się jeszcze tak, jak bym chciał,
+00:30 więc jeśli miałbym wam powiedzieć o czymś,
+co jest absolutnie najważniejsze,
+00:33 to wysilcie tutaj się na maxa,
+00:35 bo to jest wiedza,
+która znacznie zwiększy jakość tego,
+00:40 co robicie ze sztuczną inteligencją.
+00:43 I jak widzicie,
+ja tu jestem już teraz w przestrzeni,
+00:46 która nazywa się Marketing OS,
+00:49 czyli nasz system, na którym pracujemy
+w agencji, której jestem właścicielem,
+00:54 jednej z największych
+agencji marketingowych w Polsce.
+00:58 I cały zespół
+stworzył sobie wiele różnego rodzaju asystentów.
+01:03 Tak wiele,
+że postarałem się sobie wyróżnić tych,
+01:06 z których sam korzystam najczęściej,
+w których naprawdę wierzę,
+01:12 po to,
+by bardzo szybko tworzyć właśnie treści,
+01:15 artykuły, scenariusze wystąpień,
+prezentacje, przeróżne, przeróżne rzeczy,
+01:20 czy też odbijać myśli strategicznie.
+01:23 I teraz, żeby ci wszyscy asystenci działali
+i żeby nie tworzyli rzeczy, które są słabe,
+01:28 to bardzo mocno tutaj zwróciłem uwagę na to,
+by zasilić ich odpowiednim kontekstem.
+01:34 Czyli kiedy wchodzicie do swojego Gema w Gemini,
+01:37 to to jakie Google Docs tam podepniecie,
+to jakie pliki tam wrzucicie,
+01:42 to będzie w dużo większym stopniu
+decydować o jakości tego, co wam zwróci,
+01:48 niż to, czy użyjecie
+takiego czy innego prompta z Internetu.
+01:52 Ogólnie kolekcjonowanie tych promptów,
+które mają magicznie coś tam zrobić,
+01:57 typu jesteś tam konsultantem McKinsey,
+01:59 zrób mi tam, nie wiem,
+jakiś super research pod taki plan biznesowy,
+02:05 wymieniasz trzy cele
+i wychodzi coś nawet jakościowego.
+02:09 Przyznam szczerze,
+że to wszystko fajnie brzmi,
+02:12 ale rzadko kiedy jest tak bardzo użyteczne,
+ponieważ nie jest tak spersonalizowane,
+02:15 nie ma tych informacji o Was.
+02:17 Ja uważam,
+że kontekst jest tak ważny,
+02:19 że stworzyłem sobie asystenta
+do przeprowadzania wywiadu ze mną,
+02:22 po to, by wypełnić taką kartę projektu,
+którą później dołączam do takiego Gema,
+02:26 ponieważ to dzięki temu
+wszystkie te odpowiedzi są tak spersonalizowane.
+02:31 I to jest przykład
+właśnie po takim wywiadzie ze mną,
+02:34 który przeprowadził Herodotus
+na cześć greckiego historyka,
+02:41 który notabene trochę zmyślał,
+tak jak AI potrafi halucynować,
+02:45 więc jest to taka dosyć przewrotna,
+fajna uważam nazwa.
+02:49 No i tu zwróćcie uwagę,
+że mamy fundamenty strategiczne,
+02:51 czyli jaka jest nazwa kampanii,
+którą chcę przeprowadzić,
+02:55 jaki jest cel biznesowy,
+problem rynkowy, rozwiązanie,
+02:58 propozycja wartości, przewagi konkurencyjne
+03:00 i tak naprawdę możecie sobie
+praktycznie wziąć ten szablon po to,
+03:07 by poprosić tylko AI, wysyłając wiadomość,
+03:11 nawet do takiego gołego Gemini,
+bez żadnych asystentów, bez żadnych Gemów,
+03:15 po to, żeby zadał wam pytania,
+które pozwolą wyłonić taką kartę projektu.
+03:20 Następnie grupa docelowa,
+idealny profil klienta, decydenci,
+03:24 charakterystyka
+i segmentacja tychże klientów,
+03:28 czyli de facto mini strategia marketingowa.
+03:30 Następnie główne rezultaty, mierzalne cele.
+03:35 Tu asystent sugeruje mi, że jeszcze
+powinienem uzupełnić niektóre informacje.
+03:40 Zespół projektowy,
+zasoby i interesariusze,
+03:43 czyli kto jest sponsorem projektu,
+project managerem, głównym wykonawcą,
+03:47 dostępne zasoby i kanały dystrybucji.
+03:50 Kluczowe ryzyka i ograniczenia,
+komunikacja i raportowanie.
+03:56 No i tyle.
+03:58 Sporo informacji, prawda?
+03:59 Dodam, że to nie jest
+jedyny kontekst, który załączam,
+04:02 by AI tworzyło fajne kampanie na mój temat.
+04:06 I tu chciałbym wam dać
+bardzo fajny, praktyczny protip,
+04:08 w jaki sposób zrobić to w przyspieszonym tempie.
+04:11 Mianowicie, po pierwsze,
+możecie wziąć sobie ten szablon i wkleić go,
+04:15 mówiąc sztucznej inteligencji,
+żeby pomogła wam go wyłonić, zadając wam pytania.
+04:22 Jak chcecie oszczędzić jeszcze więcej czasu,
+to wejdźcie na swoją stronę internetową.
+04:26 Dajmy na to,
+że wejdę na stronę internetową dowolnej firmy.
+04:34 Biorę sobie Command+A czy też Control+A,
+żeby zaznaczyć cały tekst strony,
+04:39 nawet nieobrobiony,
+łącznie z jakimiś komunikatami.
+04:43 I możecie sobie wkleić do swojego Gemini.
+04:47 I teraz zobaczcie,
+wchodzę sobie z tym tekstem ze strony.
+04:52 Mogę sobie poszukać w swoich plikach
+czy na swoim Google Drive jakieś informacje.
+04:57 Ja mam pitch decka akurat mojego startupu.
+04:59 Mam jakieś inne tutaj wstępne informacje.
+05:04 Wrzucam te informacje znalezione w Internecie,
+może to być deep research na własny temat,
+05:11 deep research na poziomie swojej własnej firmy.
+05:13 Zbieracie te wszystkie informacje,
+możecie szybko wywalić to, co jest niepoprawne
+05:18 i powiedzieć AI –
+to weź teraz ten szablon o moim projekcie,
+05:24 ta propozycja wartości, KPI i wszystko
+05:26 i zadaj mi brakujące pytania,
+żeby go uzupełnić,
+05:30 a poniżej masz surowe dane,
+które być może są częściowo nieaktualne,
+05:35 być może są częściowo nieprawdziwe,
+05:37 ale wykorzystaj je,
+żeby wypełnić ten szablon.
+05:40 I w ten sposób stworzycie kawałek
+niesamowicie mięsistego kontekstu,
+05:45 który sprawi, że każda kolejna wiadomość,
+którą tworzycie, każdy post, każda strategia
+05:51 będzie dziesięć razy bardziej
+osadzona w waszym kontekście.
+05:56 A to, że AI sobie to wydestyluje
+do takiej karty projektu,
+05:59 usuwając duble informacji,
+czy dopytując was o informacje,
+06:03 które wydają się być na przykład sprzeczne
+w tym, co dostarczyliście,
+06:07 w jakichś strategiach,
+pitch deckach, innych takich,
+06:10 to sprawi, że będzie to bardziej skondensowane,
+06:14 dzięki czemu będziecie mogli wykorzystać,
+w uproszczeniu mówiąc, całą pamięć podręczną AI,
+06:20 po to, by generowały wam bardzo proste,
+bardzo jakościowe informacje.
+06:27 Czyli parafrazując najprościej,
+szablon do wypełnienia strategii,
+06:31 surowe informacje, prośba do AI,
+żeby zadało wam pytania,
+06:36 żeby uzupełnić te brakujące informacje
+i kończycie z uzupełnionym fajnym szablonem,
+06:43 który zapisujecie sobie
+jako plik tekstowy albo jako Google Doc,
+06:48 podpinacie na stałe do swojego Gema
+06:50 i już nigdy więcej w życiu nie dostaniecie
+nietrafionej wiadomości marketingowej.
+06:55 No dobrze, i co mogę zrobić
+np. z taką kartą projektu,
+06:58 którą sobie teraz starannie wydystylowałem.
+07:02 To może być w ogóle świetny moment,
+żeby zapauzować i przygotować coś takiego,
+07:05 bo naprawdę jeszcze parę niespodzianek przed wami,
+07:08 a nie chciałbym,
+żeby wam to umknęło,
+07:10 bo jest to jedna z najbardziej wartościowych
+czynności, którą można zrobić.
+07:14 Możemy na przykład wygenerować sobie
+cały szkic harmonogramu treści na dany miesiąc,
+07:18 marketingowego, w zasadzie za jednym zamachem.
+07:21 I pokażę wam,
+w jaki sposób to zrobiłem,
+07:23 ale najpierw pokażę wam system prompt,
+07:26 czyli instrukcję mojego Gema,
+który to wygenerował.
+07:29 Zatem jest jasno określona rola.
+07:31 Tworzysz rozbudowane
+harmonogramy treści marketingowych,
+07:35 selekcją głównych assetów i tabelą publikacji,
+07:40 tak by były gotowe do użycia w generatorze treści.
+07:42 Generator treści to kolejny Gem,
+z którego zaraz będziemy korzystać.
+07:45 Tu jest jak ma się asystent przywitać,
+07:49 ponieważ ja chcę, żeby wszyscy u mnie w firmie
+wiedzieli jak korzystać z asystentów.
+07:52 W związku z tym każdy z nich
+ma taką powitalną wiadomość.
+07:58 Można do każdego gema,
+którego stworzyłem,
+08:01 wysłać wiadomość cześć
+08:03 i on powie, co można z nim zrobić.
+08:07 To jest dla mnie bardzo ważne
+w kontekście szerszego wdrożenia AI w organizacji.
+08:11 Zwróćcie uwagę jeszcze na zasady działania.
+08:13 Jest prośba o wykorzystanie kanałów,
+które są podane w całości,
+08:20 wszystkich z nich
+i korzystanie z tych, które ja podaję,
+08:23 bo z założenia na tym etapie
+ja mam ten opis projektu.
+08:26 Ja mam opis projektu,
+który pozwala mi właśnie wskazać,
+08:30 że to ma być tam na LinkedIn i YouTube,
+a innych kanałów na przykład nie mam,
+08:36 więc on wtedy tego nie proponuje,
+ponieważ jego rolą jest stworzenie harmonogramu,
+08:38 a nie doradzanie mi w tym, jak robić marketing.
+08:42 To też jest ważne.
+08:43 Każdy gem, którego tworzycie,
+przynajmniej na początku,
+08:47 powinien służyć do jednego zadania naraz.
+08:50 Dzięki temu będą dużo precyzyjniejsi,
+08:52 dużo łatwiej zobaczycie,
+jak on się sprawdza w tym waszym wycinku pracy.
+08:57 Główne assety kampanii,
+czyli krótki opis każdego i tabela micro contentu.
+09:03 Łatwiej będzie to pokazać w praktyce.
+09:05 Znowu, historia z życia,
+09:07 bo chodzi o to,
+żeby to było jak najbardziej życiowe.
+09:10 Skończył mi się Internet,
+bo zapomniałem przedłużyć kartę tutaj za granicą
+09:15 i byłem na siłowni.
+09:16 I zacząłem sobie na tej siłowni
+zrzucać przemyślenia,
+09:20 co ja będę chciał wygenerować.
+09:22 Czyli zacząłem pisać prompt
+nawet w trybie offline.
+09:24 I mówię, jaki jest mój cel.
+09:26 No i tym opisuję swój cel.
+09:29 Następnie pokazuję
+preteksty komunikacyjne w tym miesiącu,
+09:32 które zaczynają się
+właśnie od mojego wystąpienia tutaj,
+09:36 a kończą na zupełnie jakichś innych rzeczach.
+09:39 Potem opisuję, co mam przygotowane.
+09:41 Pokrótce.
+09:42 Tu nie ma jakiegoś formatu.
+09:44 To wszystko jest na inteligencję.
+09:46 To wszystko jest na zdrowy rozsądek.
+09:48 Ja tu się nie zastanawiam,
+jak to strasznie napisać,
+09:50 żeby AI to zrozumiało.
+09:52 Więc zaufajcie sobie,
+że potraficie to zrobić.
+09:54 No i zasoby wsparcia,
+czyli kto może mnie wesprzeć w tworzeniu czego,
+09:58 żeby to zostało uwzględnione.
+10:00 Opowiadam, że mam jakiś tam konkretny budżet,
+że rozważam jakąś tam dużą kampanię i tak dalej.
+10:06 I tu wklejam mu mnóstwo surowych przemyśleń,
+10:09 już wygenerowanych
+tam przy innych okazjach przez AI.
+10:12 Czyli to jest ten surowy kontekst,
+który powstał przy innych okazjach.
+10:17 Typu deep research,
+tekst ze strony internetowej,
+10:20 jakaś prezentacja tego typu rzeczy,
+więc zasiliłem go tym.
+10:22 No i zwróćcie uwagę,
+co on mi tutaj proponuje.
+10:24 Maraton z finishem sprinterskim,
+10:26 czyli połączenie celów ongoingowej komunikacji
+z jednorazowymi strzałami sprzedażowymi,
+10:31 ponieważ o to prosiłem sztuczną inteligencję.
+10:34 Wspomina mi jaki jest główny lead magnet,
+wokół którego ogniskujemy całą komunikację.
+10:40 Proponuje mi tutaj wykorzystanie video long form,
+10:45 które nawet nie wpisują się idealnie w tematykę,
+10:48 ale tam w notatkach poinformowałem,
+że nie mam czasu na nagrywanie nowych filmów
+10:52 i musimy ewentualnie wykorzystać te, jeśli pasują,
+10:55 bo i tak będą się pojawiać.
+10:57 No i teraz zobaczcie,
+ja zauważyłem, że AI trochę popłynął.
+11:01 Tam były jakieś moje notatki prywatne,
+w których ja się interesuję historią starożytną,
+11:05 używam jakichś tam metafor
+do różnego rodzaju sytuacji.
+11:08 No i on troszeczkę za bardzo się wczuł w klimat
+11:10 i zaczął mi proponować jakieś takie bardzo
+starożytne metafory do wpisów na LinkedIn.
+11:14 Więc ja napisałem wprost,
+że troszeczkę tutaj popłynąłeś
+11:18 i poprosiłem, zadaj mi mnóstwo pytań,
+z których potem skleimy taki harmonogram.
+11:23 I tu prośba o chwilę skupienia.
+11:26 Jesteśmy w tworzeniu harmonogramu.
+11:28 Daliśmy surowe dane,
+poinstruowaliśmy, jakie są cele kampanii,
+11:33 poprosiliśmy o konkretny
+harmonogram treści na miesiąc.
+11:37 I teraz, jeżeli chcemy, żeby AI
+dało nam jak najbardziej precyzyjną odpowiedź,
+11:43 to używamy bardzo często promptu –
+zadaj mi mnóstwo pytań albo dużo pytań,
+11:50 które pozwolą ci na przykład
+albo rozstrzygnąć jakiś dylemat,
+11:55 albo przygotować coś jakościowo,
+zgodnie z waszymi potrzebami.
+11:58 Będzie to lepsze
+niż przekazywanie po prostu surowych uwag.
+12:01 To AI zastanowi się, co warto pogłębić,
+12:06 żeby uzyskać cel, dojść do celu,
+który wy potrzebujecie.
+12:11 I w ten sposób
+ja dostaję sesję pytań strategicznych.
+12:17 Amunicja do ofensywy contentowej.
+12:19 Ofensywa to jedno z moich ulubionych sformułowań,
+więc tu widać właśnie,
+12:23 jak bardzo spersonalizowany
+staje się AI z odpowiednim kontekstem.
+12:27 No i tu jest szereg pytań,
+na które odpowiedziałem
+12:30 i na tej podstawie
+zostanie wypełniony harmonogram.
+12:33 Tu jak widać jest dłuższa głosówka, którą nagrałem
+12:37 i dostaję tabelę micro contentu.
+12:40 No i teraz zobaczcie,
+tu jest pewnego rodzaju format,
+12:43 który przyda mi się zaraz w kolejnym kroku.
+12:46 Ten format to z jednej strony temat wpisu
+i one są wzorowane na moich najlepszych treściach,
+12:54 czyli mocne, krótkie, emocjonalne otwarcia,
+12:58 żeby złapać uwagę odbiorcy, tak zwane hooki.
+13:01 Następnie rekomendacja kanału
+na podstawie opisu, który został przygotowany.
+13:09 Jak wykorzystuję, który kanał.
+13:12 Następnie cel i call to action,
+czyli tutaj jest celem zaangażowanie,
+13:17 bo też mówiłem, że świadomość i zaangażowanie
+są dla mnie ważne w tym miesiącu,
+13:21 żeby poszerzać grupę docelową.
+13:23 I wskazany budżet na promocję wpisu.
+13:26 Bardzo odważny zresztą.
+13:28 Nie wiem, czy się zastosuję do tej rekomendacji.
+13:31 No i tu jest propozycja
+właśnie bardzo konkretnego tego hooka
+13:36 i nawet takie rekomendacje.
+13:37 Zdefiniuj wroga, pasywność, miałkość,
+13:40 ponieważ znowu,
+nmówiłem o wykorzystywaniu modelu DeepThink
+13:46 i on jest dostępny w wersji Ultra Gemini,
+13:50 w której mogę wrzucić mu bardzo duże dylematy
+i włączam to sobie tryb DeepThink.
+13:56 On miele kilka, czasem kilkanaście minut,
+nawet zdarzało się, że dłużej
+14:01 i wykorzystuję maksimum mocy obliczeniowej,
+14:04 by rozwikłać najbardziej złożone zadania.
+14:08 I to, co kiedyś zrobiłem,
+w sumie z tydzień temu,
+14:11 to wrzuciłem do AI wszystkie moje wpisy,
+14:14 pytając, dlaczego pozornie bardzo podobne wpisy,
+14:18 ponieważ mój sposób pisania
+nie zmienił się przez wiele lat,
+14:21 to jest wypracowana jakaś tam metoda,
+która mi się sprawdza,
+14:24 potrafię mieć takie różnice w zasięgu,
+zaangażowaniu innych.
+14:28 I niesamowicie trafnie ten AI model
+14:34 Gemini 2.5 Pro w trybie DeepThink zidentyfikował,
+14:40 że te wpisy,
+które budowały największe zainteresowanie,
+14:44 miały takiego podskórnego,
+podświadomego jakby wroga,
+14:49 że z czymś walczymy,
+że stajemy w kontrze do czegoś, są kontrariańskie.
+14:53 I tutaj stąd ja zasiliłem AI tą informacją,
+że ma mnie pilnować.
+14:58 Jest to właśnie
+w wiedzy o moich najlepszych wpisach.
+15:01 Tu widzicie podłączone moje wpisy,
+czyli do tego Gema są podpisane moje wpisy.
+15:06 Po prostu surowo wrzucone
+i komentarz, co jest najlepsze.
+15:10 No i tu dostaję bardzo fajne propozycje wpisów,
+15:12 oparte naprawdę na prawdziwych doświadczeniach,
+które opisałem,
+15:16 czyli znowu zasiliłem odpowiednim kontekstem.
+15:19 No bo zobaczcie, miesiąc bez żony
+prawie spalił mi korę przedczołową.
+15:22 No nie przeczytalibyście tego.
+15:24 Ja sam się uśmiechnąłem,
+jak przeczytałem ten tytuł.
+15:27 Jest to po prostu doświadczenie
+z miesiąca ciężkiej pracy w odosobnieniu.
+15:32 Czy też wasz framework do wdrażania AI,
+zanim zrobi to konkurencja.
+15:35 Bardzo konkretne rekomendacje do różnych formatów.
+15:38 I teraz zobaczcie.
+15:40 Przejdziemy sobie teraz do tworzenia treści,
+w której wykorzystuję harmonogram,
+15:45 który powstał wcześniej w tej rozmowie
+15:47 i cały czas te same techniki promptowania.
+15:49 To są bardzo ważne techniki promptowania,
+15:51 najważniejsze,
+dlatego są tak wcześnie w tym materiale.
+15:54 No bo z jednej strony wykorzystuję kontekst,
+który wygrałem,
+15:57 z drugiej strony wypracowany przez AI harmonogram,
+16:00 czyli AI widzi
+jakąś tam taktyczną całość tego wszystkiego.
+16:03 Daję mu jasne wskazówki,
+połącz dwa pierwsze wpisy,
+16:06 o czym mniej więcej chcę, żeby ten wpis był.
+16:09 Czyli, że ludzie spekulowali,
+co to będzie, jak nie będzie w ogóle pracy.
+16:12 Teraz mówią, że to koniec AI
+16:14 i w ogóle
+praktycznie żadne wdrożenia nie są udane.
+16:17 A ja mówię,
+że jest pięć razy efektywność do odblokowania,
+16:20 bez żadnych bajerów
+i bez wszystkich tych filozoficznych dylematów
+16:24 i że ludzie z tym po prostu zamulają.
+16:26 I mówię, że potrzebujemy tutaj konkretów
+i zwróćcie uwagę na to –
+16:35 zadaj mi pytania,
+by przygotować głęboki draft takiej treści.
+16:40 Fajną strukturę tego wpisu,
+którą później sobie wygenerujemy.
+16:46 Wszystkie argumenty wspierające moją tezę.
+16:48 Rozpiszmy to sobie,
+żeby to było szczelne,
+16:50 żeby to nie było takie tylko buńczuczne,
+16:53 ale jednak potrzebne jest tam value
+16:57 i potrzebny jest tam konkret.
+16:59 Nawiązywałbym do stylu moich wpisów.
+17:01 I to jest znowu prompt, który mówi –
+nie, masz tutaj jedno zdanie o wpisie
+17:07 i wygeneruj mi wpis,
+bo tak nie powstanie nic wartościowego.
+17:12 To jest znowu technika,
+w której dostarczam kontekst,
+17:16 mówię – dopytaj mnie o to, czego ci brakuje,
+żeby przygotować dokładną rozpiskę tego wpisu,
+17:21 ja na to spojrzę,
+powiem, co mi się podoba, co nie podoba
+17:25 i dopiero wtedy wygenerujesz go,
+nawiązując do stylu moich wpisów.
+17:29 No i teraz okej,
+za pierwszym razem to może być nawet dłuższe
+17:33 niż zwykłe napisanie tego wpisu,
+bo musicie przygotować tyle czasu,
+17:36 żeby ten system zaczął działać.
+17:38 Ale później…
+17:39 Później robicie to na spacerkach,
+bez problemu, szybko, sprawnie.
+17:45 No i ja informuję, czego mu brakuje,
+ale już mi proponuje jakiś tam konkretny draft,
+17:51 proponuje kilka propozycji hooków,
+17:54 struktura wpisu,
+trzy kroki do tego wpisu
+17:59 i ostatnie pytanie, proszę o amunicję.
+18:01 No i tu jest jakaś tam tura moich uwag.
+18:03 Jeszcze jedna uwaga.
+18:06 Jeszcze jakaś jedna kosmetyczna uwaga.
+18:10 Wszystko mi się podoba w tym wpisie.
+18:13 To jest w ogóle wpis,
+który dzisiaj pójdzie na mojego LinkedIn.
+18:16 Możecie sprawdzić, zajrzeć,
+bo jest to autentycznie coś, co mi się podoba,
+18:22 tylko nie podoba mi się hook.
+18:24 Więc mówię, daj mi 10 różnych huków.
+18:26 Też bardzo fajna technika dla marketerów.
+18:28 Podoba wam się cały wpis,
+ale brakuje wam na przykład,
+18:31 nie wiem, fajnego zakończenia, fajnego otwarcia.
+18:32 Weźcie sobie tylko ten fragment.
+18:34 Powiedzcie, to jest cały wpis.
+18:36 Zaproponuj mi do niego 10 fajnych otwarć.
+18:38 10 fajnych zamknięć.
+18:40 To bardzo wam pomoże.
+18:41 No i tu jest 10 propozycji.
+18:46 Zatem w tej lekcji powiedzieliśmy sobie,
+jak ważny jest kontekst,
+18:51 w jaki sposób można w przyspieszonym trybie
+stworzyć jakościowy kontekst o waszej firmie,
+18:57 jak można wykorzystać AI
+do tworzenia harmonogramów całych treści,
+19:01 a także jak generować pojedyncze treści,
+19:04 nie oczekując,
+że treść powstanie w sekundę sama magicznie,
+19:09 tylko przygotowując system kolejnych elementów
+i ewentualnie wykorzystać pojedyncze szczegóły,
+19:15 żeby doszlifować z AI,
+kiedy jesteśmy zblokowani
+19:18 i w ten sposób
+powstają prawdziwe, jakościowe treści,
+19:21 które odzwierciedlają waszą inteligencję,
+waszą wiedzę, wasze przemyślenia,
+19:27 a wy po prostu nie spędzacie tyle czasu
+na żmudnej pracy przy wklepywaniu tego do tabelek,
+19:33 czy po prostu klepania tak zwanej wierszówki.
+19:36 Zatem ponownie jesteśmy odblokowani z naszymi
+możliwościami jako marki osobiste, jako firmy,
+19:42 a to jest tylko wierzchołek
+góry lodowej w marketingu,
+19:45 ale powoli
+będziemy przechodzić do kolejnego tematu.

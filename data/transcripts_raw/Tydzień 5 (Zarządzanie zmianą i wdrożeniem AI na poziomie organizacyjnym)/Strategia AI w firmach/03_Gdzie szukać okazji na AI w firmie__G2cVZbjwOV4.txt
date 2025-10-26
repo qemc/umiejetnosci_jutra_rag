@@ -1,0 +1,185 @@
+00:06 Skoro już wiemy, jak podejść do wdrożenia AI,
+00:09 skupmy się na tym,
+gdzie szukać największych okazji
+00:12 w naszych organizacjach.
+00:13 To kluczowy moment.
+00:15 Musimy znaleźć te miejsca,
+gdzie AI da nam największą wartość
+00:19 przy najmniejszym ryzyku.
+00:21 Jest kilka obszarów,
+które powinniśmy przeanalizować
+00:24 i zadać sobie kilka podstawowych pytań.
+00:27 Po pierwsze, gdzie w naszej organizacji
+powtarzają się te same zadania?
+00:32 Po drugie, gdzie personalizacja
+może przynieść największą wartość?
+00:36 Gdzie potrzebujemy lepszej jakości treści?
+00:39 I wreszcie, gdzie lepsza analiza danych
+pomoże nam podejmować lepsze decyzje?
+00:44 Przyjrzyjmy się dokładniej tym obszarom.
+00:48 Pierwszy obszar,
+w którym warto szukać okazji do AI,
+00:51 to zadania powtarzalne.
+00:52 Wyobraźmy sobie dwie sytuacje z życia wzięte.
+00:55 Z jednej strony mamy małą księgarnię,
+00:57 gdzie właściciel każdego dnia odpowiada na te
+same pytania o dostępność książek i czas dostawy.
+01:02 Wdrożył proste rozwiązanie z Gemini.
+01:05 Stworzył bazę odpowiedzi
+i pozwolił AI na ich obsługę.
+01:08 Całkowity koszt –
+miesięczna subskrypcja,
+01:11 a odzyskał 2-3 godziny dziennie.
+01:14 Z drugiej strony
+duży sklep internetowy poszedł krok dalej.
+01:18 Zintegrowali AI z całym systemem obsługi klienta.
+01:21 Ich rozwiązanie nie tylko odpowiada na pytania,
+ale łączy się z magazynem,
+01:26 samo sprawdza dostępność produktów
+i aktywnie informuje o statusie zamówień.
+01:31 Jasne, potrzebowali do tego programistów
+i sporo pracy nad integracją,
+01:35 ale teraz 90% komunikacji
+dzieje się bez udziału człowieka.
+01:40 Reguła kciuka?
+01:42 Jeśli łapiesz się na tym, że Ty lub Twój zespół
+01:45 spędzacie więcej niż kilka godzin dziennie
+na powtarzaniu tych samych czynności,
+01:48 to pierwszy sygnał, że warto pomyśleć o AI.
+01:53 Drugi obszar to personalizacja.
+01:56 Znów zobaczmy to na dwóch przykładach.
+01:58 Mały sklep z kawą zaczął od prostego rozwiązania.
+02:01 Używają AI
+do tworzenia spersonalizowanych newsletterów.
+02:05 Patrzą, kto co kupuje.
+02:07 Dzielą klientów na kilka grup.
+02:09 Miłośników espresso, fanów kaw bezkofeinowych
+02:11 i wysyłają im różne wersje maili.
+02:14 Proste?
+Tak.
+02:15 Skuteczne?
+02:17 Ich maile otwiera o 25% więcej osób.
+02:21 Tymczasem duża sieć spożywcza online poszła dalej.
+02:24 Ich system analizuje nie tylko co kupujesz,
+02:27 ale kiedy to robisz,
+jak poruszasz się po stronie,
+02:30 jakie produkty przeglądasz.
+02:32 Na tej podstawie AI układa stronę główną
+pod każdego użytkownika osobno.
+02:37 Rano pokazują Ci
+inne produkty niż wieczorem,
+02:39 latem inne niż zimą.
+02:42 Więc jeśli Twoi klienci często mówią –
+02:44 szkoda, że wcześniej
+nie wiedziałem o tym produkcie
+02:47 albo gdybym wiedział,
+że to macie, to na pewno bym kupił –
+02:50 to znak,
+że personalizacja mogłaby Wam pomóc.
+02:53 Kolejny obszar to generowanie
+i optymalizacja treści.
+02:57 Na poziomie podstawowym
+mamy np. właściciela salonu,
+03:01 który używa AI do tworzenia
+postów w mediach społecznościowych.
+03:05 Zamiast spędzać godziny na wymyślaniu treści,
+03:08 opisuje AI swoje usługi
+i pozwala jej generować różne warianty postów.
+03:13 Każdy post zajmuje mu teraz 5 minut zamiast 30,
+03:17 a co więcej,
+może szybko przetestować różne wersje
+03:20 i sprawdzić, co działa najlepiej.
+03:23 Na drugim końcu spektrum
+mamy platformę e-commerce,
+03:26 która używa AI
+do kompleksowej optymalizacji wszystkich treści.
+03:30 System nie tylko tworzy opisy produktów,
+03:33 ale też analizuje, które sformułowania
+prowadzą do większej sprzedaży.
+03:37 Automatycznie testuje różne warianty
+tytułów, opisów i wezwań do działania,
+03:42 ucząc się na bieżąco wyników.
+03:44 Zatem jeśli tworzenie treści
+zajmuje więcej niż 20% czasu Twojego zespołu
+03:49 albo nie masz czasu
+na testowanie różnych wariantów,
+03:53 to znak, że AI mogłoby tu pomóc.
+03:55 Ostatni obszar to analiza danych.
+03:58 Na poziomie podstawowym spotykam firmy,
+które używają AI do automatycznego raportowania.
+04:03 Zamiast ręcznie
+analizować arkusze i tworzyć wykresy,
+04:06 pozwalają AI wyciągnąć kluczowe wnioski
+z danych sprzedażowych czy marketingowych.
+04:11 To oszczędza kilka godzin tygodniowo
+i pomaga zauważyć trendy, które łatwo przeoczyć.
+04:17 Na poziomie zaawansowanym widzimy systemy,
+które łączą dane z różnych źródeł –
+04:22 sprzedaży, marketingu,
+obsługi klienta, mediów społecznościowych
+04:26 i tworzą kompleksowy obraz sytuacji.
+04:29 AI nie tylko analizuje, co się stało,
+04:31 ale przewiduje trendy
+i proponuje konkretne działania.
+04:35 Jeśli Twój zespół spędza więcej czasu
+04:38 na przygotowywaniu raportów
+niż na wyciąganiu z nich wniosków
+04:41 albo często odkrywacie ważne trendy zbyt późno,
+04:45 to sygnał,
+że warto rozważyć AI w analizie danych.
+04:49 Jak więc praktycznie podejść
+do szukania okazji AI w swojej organizacji?
+04:54 Proponuję pięć konkretnych kroków.
+04:56 Po pierwsze,
+zacznij od produktu, który najlepiej znasz.
+05:00 To nie przypadek, że to pierwszy krok.
+05:02 Kiedy znasz produkt na wylot,
+natychmiast widzisz,
+05:05 które problemy są realne, a które wydumane.
+05:08 Wiesz, co faktycznie przeszkadza użytkownikom,
+a co jest tylko małą niedogodnością.
+05:12 Ta wiedza jest bezcenna przy ocenie potencjału AI.
+05:16 Drugi to zmapowanie głównych procesów.
+05:19 Weź kartkę papieru i narysuj,
+jak wygląda typowa ścieżka użytkownika
+05:24 albo proces obsługi zamówienia.
+05:26 Gdzie są punkty styku z klientem?
+05:28 Jakie decyzje podejmujemy po drodze?
+05:30 Ile czasu zajmuje każdy etap?
+05:33 To da Ci szerszy obraz sytuacji.
+05:36 Trzeci krok to znalezienie punktów bólu.
+05:39 I tu ważna uwaga.
+05:40 Szukaj miejsc,
+gdzie coś ewidentnie nie działa, jak powinno.
+05:44 Nie chodzi o teoretyczne usprawnienia,
+tylko o realne problemy.
+05:48 Gdzie tracisz najwięcej czasu?
+05:50 Gdzie popełniacie najwięcej błędów?
+05:53 Gdzie klienci najczęściej się frustrują?
+05:56 Te miejsca
+to Twoje złote szanse na usprawnienia.
+06:01 Czwarty krok to dopasowanie
+możliwości AI do tych problemów.
+06:05 I tu ciekawa rzecz.
+06:07 Często okazuje się, że najprostsze rozwiązanie AI
+może przynieść największe korzyści.
+06:12 Nie zawsze potrzebujesz zaawansowanego systemu.
+06:15 Czasem prosty chatbot
+albo automatyczne kategoryzowanie maili
+06:19 rozwiąże większość problemów.
+06:21 I wreszcie piąty, kluczowy krok.
+06:24 Zacznij od małego testu.
+06:26 Wybierz jeden konkretny problem
+i rozwiąż go najprostszym możliwym sposobem.
+06:30 Może to być nawet wykorzystanie
+gotowego narzędzia jak Gemini czy Cloud
+06:34 do automatyzacji odpowiedzi na maile.
+06:37 Ważne, żeby szybko zobaczyć realne rezultaty.
+06:40 Co ciekawe,
+często podczas takiego procesu odkrywasz,
+06:43 że największe możliwości AI
+leżą nie tam, gdzie początkowo myślałeś.
+06:48 Dlatego tak ważne jest,
+żeby zacząć od małych kroków
+06:51 i uczyć się po drodze,
+zamiast od razu planować wielką transformację.

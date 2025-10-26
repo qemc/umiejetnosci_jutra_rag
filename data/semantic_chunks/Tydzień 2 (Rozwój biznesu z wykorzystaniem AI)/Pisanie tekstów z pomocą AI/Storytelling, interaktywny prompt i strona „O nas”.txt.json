@@ -1,0 +1,520 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "Storytelling, interaktywny prompt i strona „O nas”.txt",
+    "chunks_number": 5,
+    "segments_source_count": 89
+  },
+  "chunking_config": {
+    "initial_segments": 89,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "Strona „O nas” w większości marek jest najnudniejszą częścią komunikacji marketingowej. Nasza firma powstała w roku… Nikogo to nie obchodzi. Nie potrafisz powiedzieć, w którym roku powstały Victoria's Secret czy Ikea, prawda? Dlaczego tak jest? Bo nie wiemy, co tam pisać. Przekształćmy stronę o nas w ciekawą opowieść. Za przewodnika posłuży nam schemat storytellingowy, który nazywa się Podróżą Bohatera. Autorem oryginału jest Joseph Campbell, który opisał go w doskonałej książce \"Bohater o tysiącu twarzach\". Podróż Bohatera, zwana też Monomitem, jest podstawą niezliczonych opowieści, które znamy i lubimy – od Kopciuszka po Gwiezdne Wojny. W każdej z nich jest bohater lub bohaterka, którzy zaczynają swój żywot w tak zwanym zwyczajnym świecie. Potem ktoś lub coś wytrąca ich z równowagi. Kopciuszek dostaje zaproszenie na bal, Harry Potter dostaje list z Hogwartu, a Luke Skywalker widzi tajemniczą wiadomość od księżniczki. Kolejnym punktem jest spotkanie z mentorem, który wprowadza bohatera ze znanego świata wprost w nieznane. Tam bohater doświadcza prób, upada, doznaje olśnienia, by w końcu powrócić do znanego świata z trofeum, eliksirem, czy w przypadku Kopciuszka z księciem. Ale umówmy się, pełna wersja podróży bohatera, która zawiera ponad 20 obowiązkowych punktów, jest zbyt wielką armatą na nasze potrzeby.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Strona „O nas” w większości marek jest najnudniejszą częścią komunikacji marketingowej."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 16.0,
+          "text": "Nasza firma powstała w roku… Nikogo to nie obchodzi."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 20.0,
+          "text": "Nie potrafisz powiedzieć, w którym roku powstały Victoria's Secret czy Ikea, prawda?"
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 22.0,
+          "text": "Dlaczego tak jest?"
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 26.0,
+          "text": "Bo nie wiemy, co tam pisać."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 28.0,
+          "text": "Przekształćmy stronę o nas w ciekawą opowieść."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 34.0,
+          "text": "Za przewodnika posłuży nam schemat storytellingowy, który nazywa się Podróżą Bohatera."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 40.0,
+          "text": "Autorem oryginału jest Joseph Campbell, który opisał go w doskonałej książce \"Bohater o tysiącu twarzach\"."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 48.0,
+          "text": "Podróż Bohatera, zwana też Monomitem, jest podstawą niezliczonych opowieści, które znamy i lubimy – od Kopciuszka po Gwiezdne Wojny."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 55.0,
+          "text": "W każdej z nich jest bohater lub bohaterka, którzy zaczynają swój żywot w tak zwanym zwyczajnym świecie."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 58.0,
+          "text": "Potem ktoś lub coś wytrąca ich z równowagi."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 67.0,
+          "text": "Kopciuszek dostaje zaproszenie na bal, Harry Potter dostaje list z Hogwartu, a Luke Skywalker widzi tajemniczą wiadomość od księżniczki."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 74.0,
+          "text": "Kolejnym punktem jest spotkanie z mentorem, który wprowadza bohatera ze znanego świata wprost w nieznane."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 84.0,
+          "text": "Tam bohater doświadcza prób, upada, doznaje olśnienia, by w końcu powrócić do znanego świata z trofeum, eliksirem, czy w przypadku Kopciuszka z księciem."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 94.0,
+          "text": "Ale umówmy się, pełna wersja podróży bohatera, która zawiera ponad 20 obowiązkowych punktów, jest zbyt wielką armatą na nasze potrzeby."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 184.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:04",
+      "text": "Ograniczymy się do pięciu i zaprzęgniemy AI do ułożenia ich w porządną historię. Jakich punktów potrzebujemy? Po pierwsze zwyczajny świat. Jak wyglądał Twój świat przed założeniem firmy? Ludzie mówią, że pracowali w korpo, dietetyk może powiedzieć, że żył nie przejmując się tym, co je itd. Po drugie wezwanie do przygody. Co Cię sfrustrowało? Co sprawiło, że zmieniłeś swoje zachowanie? Jaka iskra zmieniła Twój życiowy kierunek? Ludzie mówią tu o urodzeniu dziecka, wypaleniu zawodowym, jakimś traumatycznym przeżyciu, które dotknęło ich albo ich bliskich. Spotkanie z mentorem, punkt trzeci albo olśnienie. Co było przełomowym momentem na twojej drodze? Zakładam, że na początku nowej drogi nie było ci łatwo. Jaka idea, wiedza lub inspiracja dały Ci narzędzia do rozwiązania problemu? Ludzie mówią tu o przełomowych książkach, ważnej rozmowie, czy olśnieniu doznanym w nieoczekiwanym momencie. Próby i upadek. Jak wyglądała Twoja droga? W którym miejscu upadłeś? Co Ci się nie udało? Jak wyglądało podniesienie się po upadku? Pamiętaj, że nikt nie chce słuchać o rzeczach, które były łatwe. W storytellingu to się nazywa błądzenie. Musisz pokazać, że wybrałeś kilka błędnych dróg, zanim poszedłeś tą właściwą. Ludzie mówią o błędnych decyzjach biznesowych, złych partnerach, porażkach spowodowanych niewiedzą itd.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 100.0,
+          "text": "Ograniczymy się do pięciu i zaprzęgniemy AI do ułożenia ich w porządną historię."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 102.0,
+          "text": "Jakich punktów potrzebujemy?"
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 104.0,
+          "text": "Po pierwsze zwyczajny świat."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 109.0,
+          "text": "Jak wyglądał Twój świat przed założeniem firmy?"
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 116.0,
+          "text": "Ludzie mówią, że pracowali w korpo, dietetyk może powiedzieć, że żył nie przejmując się tym, co je itd."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 118.0,
+          "text": "Po drugie wezwanie do przygody."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 120.0,
+          "text": "Co Cię sfrustrowało?"
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 122.0,
+          "text": "Co sprawiło, że zmieniłeś swoje zachowanie?"
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 126.0,
+          "text": "Jaka iskra zmieniła Twój życiowy kierunek?"
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 134.0,
+          "text": "Ludzie mówią tu o urodzeniu dziecka, wypaleniu zawodowym, jakimś traumatycznym przeżyciu, które dotknęło ich albo ich bliskich."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 137.0,
+          "text": "Spotkanie z mentorem, punkt trzeci albo olśnienie."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 140.0,
+          "text": "Co było przełomowym momentem na twojej drodze?"
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 144.0,
+          "text": "Zakładam, że na początku nowej drogi nie było ci łatwo."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 149.0,
+          "text": "Jaka idea, wiedza lub inspiracja dały Ci narzędzia do rozwiązania problemu?"
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 156.0,
+          "text": "Ludzie mówią tu o przełomowych książkach, ważnej rozmowie, czy olśnieniu doznanym w nieoczekiwanym momencie."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 158.0,
+          "text": "Próby i upadek."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 159.0,
+          "text": "Jak wyglądała Twoja droga?"
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 161.0,
+          "text": "W którym miejscu upadłeś?"
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 162.0,
+          "text": "Co Ci się nie udało?"
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 166.0,
+          "text": "Jak wyglądało podniesienie się po upadku?"
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 171.0,
+          "text": "Pamiętaj, że nikt nie chce słuchać o rzeczach, które były łatwe."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 173.0,
+          "text": "W storytellingu to się nazywa błądzenie."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 178.0,
+          "text": "Musisz pokazać, że wybrałeś kilka błędnych dróg, zanim poszedłeś tą właściwą."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 184.0,
+          "text": "Ludzie mówią o błędnych decyzjach biznesowych, złych partnerach, porażkach spowodowanych niewiedzą itd."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 184.0,
+      "end_seconds": 270.0,
+      "start_time": "00:03:04",
+      "end_time": "00:04:30",
+      "text": "Piąty, ostatni punkt to zwycięstwo i powrót z eliksirem. Gdzie jesteś dziś? Czym się chcesz pochwalić? Z czego jesteś dumna? Ludzie mówią tu o sukcesach sprzedaży, zaproszeniach na wywiady, konferencje albo zdobytych nagrodach. Mając powyższe, jesteśmy w stanie zaprojektować coś, co nazywa się interaktywnym promptem. Czyli taki, który nie tylko będzie Cię prowadził za rękę, ale potem ułoży w całość odpowiednią historię. Pracowaliśmy nad czymś takim, kiedy tworzyliśmy personę. Wzbogaćmy ten prompt o kilka technik storytellingowych, dzięki którym wygenerowana opowieść o Twojej firmie, będzie barwniejsza. Po pierwsze, spróbujmy znaleźć pętlę w opowieści. Pętla to zaawansowana technika narracyjna, w której opowieść zaczyna się i kończy dokładnie w tym samym punkcie. Bohater wychodzi i wraca. Jak Shrek, który zaczyna się na bagnie i kończy się na bagnie. AI będzie o wiele lepszy od nas w znalezieniu takich szczegółów, w tej całości, którą mu podamy. Retrospektywa i dialogi. Dobre opowieści nie są chronologiczne. Ujawniają czytelnikowi szczegóły w zaskakujących momentach. Dobre opowieści też nie ciągną się akapitami. Mają dialogi, które przyspieszają tempo narracji. No i w końcu sensoryczny język i zmienny rytm. Dobra opowieść zwraca uwagę na styl.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 188.0,
+          "text": "Piąty, ostatni punkt to zwycięstwo i powrót z eliksirem."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 190.0,
+          "text": "Gdzie jesteś dziś?"
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 191.0,
+          "text": "Czym się chcesz pochwalić?"
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 193.0,
+          "text": "Z czego jesteś dumna?"
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 199.0,
+          "text": "Ludzie mówią tu o sukcesach sprzedaży, zaproszeniach na wywiady, konferencje albo zdobytych nagrodach."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 205.0,
+          "text": "Mając powyższe, jesteśmy w stanie zaprojektować coś, co nazywa się interaktywnym promptem."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 213.0,
+          "text": "Czyli taki, który nie tylko będzie Cię prowadził za rękę, ale potem ułoży w całość odpowiednią historię."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 217.0,
+          "text": "Pracowaliśmy nad czymś takim, kiedy tworzyliśmy personę."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 226.0,
+          "text": "Wzbogaćmy ten prompt o kilka technik storytellingowych, dzięki którym wygenerowana opowieść o Twojej firmie, będzie barwniejsza."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 229.0,
+          "text": "Po pierwsze, spróbujmy znaleźć pętlę w opowieści."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 236.0,
+          "text": "Pętla to zaawansowana technika narracyjna, w której opowieść zaczyna się i kończy dokładnie w tym samym punkcie."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 238.0,
+          "text": "Bohater wychodzi i wraca."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 243.0,
+          "text": "Jak Shrek, który zaczyna się na bagnie i kończy się na bagnie."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 249.0,
+          "text": "AI będzie o wiele lepszy od nas w znalezieniu takich szczegółów, w tej całości, którą mu podamy."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 251.0,
+          "text": "Retrospektywa i dialogi."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 254.0,
+          "text": "Dobre opowieści nie są chronologiczne."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 257.0,
+          "text": "Ujawniają czytelnikowi szczegóły w zaskakujących momentach."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 261.0,
+          "text": "Dobre opowieści też nie ciągną się akapitami."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "Mają dialogi, które przyspieszają tempo narracji."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 267.0,
+          "text": "No i w końcu sensoryczny język i zmienny rytm."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 270.0,
+          "text": "Dobra opowieść zwraca uwagę na styl."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 270.0,
+      "end_seconds": 358.0,
+      "start_time": "00:04:30",
+      "end_time": "00:05:58",
+      "text": "Wpływają na niego porównania, ale także onomatopeje, czyli wyrazy dźwiękonaśladowcze. AI nie będzie ich domyślnie używać, jeśli o to nie poprosisz. I teraz spróbujmy skonstruować taki prompt. Na początku wklej pięć storytellingowych punktów z naszej lekcji, a potem napisz tak: Chcę, żebyś wcielił się w rolę mistrza storytellingu i biografa. Twoim zadaniem jest pomóc mi stworzyć porywającą, barwną historię mojej marki lub moją osobistą historię założycielską na stronę „O nas”. Twój styl pisania nie jest suchy i korporacyjny, ale przypomina angażujący reportaż w dobrym magazynie. Będziesz działać jako mój interaktywny biograf. Oznacza to, że zadasz mi pięć kluczowych pytań opartych na strukturze podróży bohatera. Oto zasady naszej współpracy. Zadawaj jedno pytanie naraz i czekaj na moją odpowiedź. Po każdej mojej odpowiedzi potwierdź otrzymanie krótkim, angażującym komentarzem, np. rozumiem albo to daje nam świetny punkt wyjścia. Po trzecie, po zebraniu odpowiedzi na wszystkie pięć pytań, poświęć chwilę na analizę, a następnie stwórz kompletną, gotową historię. I teraz idą instrukcje dotyczące finalnej historii. Podziel historię na trzy, cztery rozdziały z wciągającymi, kreatywnymi tytułami. Napisz barwnym, plastycznym językiem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 277.0,
+          "text": "Wpływają na niego porównania, ale także onomatopeje, czyli wyrazy dźwiękonaśladowcze."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 282.0,
+          "text": "AI nie będzie ich domyślnie używać, jeśli o to nie poprosisz."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 284.0,
+          "text": "I teraz spróbujmy skonstruować taki prompt."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 294.0,
+          "text": "Na początku wklej pięć storytellingowych punktów z naszej lekcji, a potem napisz tak: Chcę, żebyś wcielił się w rolę mistrza storytellingu i biografa."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 304.0,
+          "text": "Twoim zadaniem jest pomóc mi stworzyć porywającą, barwną historię mojej marki lub moją osobistą historię założycielską na stronę „O nas”."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 311.0,
+          "text": "Twój styl pisania nie jest suchy i korporacyjny, ale przypomina angażujący reportaż w dobrym magazynie."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 314.0,
+          "text": "Będziesz działać jako mój interaktywny biograf."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 320.0,
+          "text": "Oznacza to, że zadasz mi pięć kluczowych pytań opartych na strukturze podróży bohatera."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 322.0,
+          "text": "Oto zasady naszej współpracy."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 326.0,
+          "text": "Zadawaj jedno pytanie naraz i czekaj na moją odpowiedź."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 334.0,
+          "text": "Po każdej mojej odpowiedzi potwierdź otrzymanie krótkim, angażującym komentarzem, np. rozumiem albo to daje nam świetny punkt wyjścia."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 344.0,
+          "text": "Po trzecie, po zebraniu odpowiedzi na wszystkie pięć pytań, poświęć chwilę na analizę, a następnie stwórz kompletną, gotową historię."
+        },
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 349.0,
+          "text": "I teraz idą instrukcje dotyczące finalnej historii."
+        },
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 355.0,
+          "text": "Podziel historię na trzy, cztery rozdziały z wciągającymi, kreatywnymi tytułami."
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 358.0,
+          "text": "Napisz barwnym, plastycznym językiem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 358.0,
+      "end_seconds": 419.0,
+      "start_time": "00:05:58",
+      "end_time": "00:06:59",
+      "text": "Używaj metafor, porównań i sensorycznych detali, dźwięki, zapachy, obrazy. Dbaj o zróżnicowany rytm. Mieszaj zdania krótkie i dynamiczne z dłuższymi refleksyjnymi. Wpleć w opowieść zaawansowane techniki storytellingowe, czyli pętla narracyjna. Postaraj się rozpocząć i zakończyć historię w podobnym miejscu, scenie lub z podobnym rekwizytem, np. filiżanka kawy albo widok z okna, aby pokazać transformację bohatera. Pokaż, ale nie mów. Po angielsku to się nazywa show, don't tell. Zamiast pisać byłem zdeterminowany, opisz scenę, która to pokazuje. Na przykład zarywanie nocy, praca mimo trudności itd. Retrospekcje i dialogi. Jeśli to pasuje do moich odpowiedzi, możesz wpleść krótkie wspomnienia lub cytaty w formie dialogu. Możesz zadać pierwsze pytanie. To jest coś, co będzie od Was wymagało pracy, więc potraktujcie to jak zadanie domowe. Zanim przejdziemy do kolejnej lekcji, odpowiedzcie na wszystkie pytania, które ten prompt Wam zada i zobaczcie, jaka historia powstania waszej firmy zostanie wygenerowana.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 362.0,
+          "text": "Używaj metafor, porównań i sensorycznych detali, dźwięki, zapachy, obrazy."
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 365.0,
+          "text": "Dbaj o zróżnicowany rytm."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 370.0,
+          "text": "Mieszaj zdania krótkie i dynamiczne z dłuższymi refleksyjnymi."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 375.0,
+          "text": "Wpleć w opowieść zaawansowane techniki storytellingowe, czyli pętla narracyjna."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 386.0,
+          "text": "Postaraj się rozpocząć i zakończyć historię w podobnym miejscu, scenie lub z podobnym rekwizytem, np. filiżanka kawy albo widok z okna, aby pokazać transformację bohatera."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 387.0,
+          "text": "Pokaż, ale nie mów."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 390.0,
+          "text": "Po angielsku to się nazywa show, don't tell."
+        },
+        {
+          "start_seconds": 390.0,
+          "end_seconds": 394.0,
+          "text": "Zamiast pisać byłem zdeterminowany, opisz scenę, która to pokazuje."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 398.0,
+          "text": "Na przykład zarywanie nocy, praca mimo trudności itd."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 400.0,
+          "text": "Retrospekcje i dialogi."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 406.0,
+          "text": "Jeśli to pasuje do moich odpowiedzi, możesz wpleść krótkie wspomnienia lub cytaty w formie dialogu."
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 410.0,
+          "text": "Możesz zadać pierwsze pytanie."
+        },
+        {
+          "start_seconds": 410.0,
+          "end_seconds": 414.0,
+          "text": "To jest coś, co będzie od Was wymagało pracy, więc potraktujcie to jak zadanie domowe."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 419.0,
+          "text": "Zanim przejdziemy do kolejnej lekcji, odpowiedzcie na wszystkie pytania, które ten prompt Wam zada i zobaczcie, jaka historia powstania waszej firmy zostanie wygenerowana."
+        }
+      ]
+    }
+  ]
+}

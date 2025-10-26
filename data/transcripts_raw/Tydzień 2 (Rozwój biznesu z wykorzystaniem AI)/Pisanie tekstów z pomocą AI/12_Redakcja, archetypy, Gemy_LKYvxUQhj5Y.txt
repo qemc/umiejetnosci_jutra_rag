@@ -1,0 +1,266 @@
+00:06 Trzecim i ostatnim etapem procesu pisania,
+o którym rozmawialiśmy na początku, jest redakcja.
+00:11 Bo po tym jak już wymyślisz
+i napiszesz, trzeba to zredagować.
+00:16 Redakcja, wbrew pozorom,
+00:18 to nie jest tylko poprawianie literówek
+czy wstawianie przecinków we właściwych miejscach.
+00:22 Copywriter w roli redaktora
+dba na przykład o spójność marki,
+00:27 o to, żeby powtarzać kluczowe słowa i frazy,
+00:30 czy na przykład o to,
+żeby teksty pasowały do archetypu marki.
+00:34 I takie przepisywanie też warto powierzyć AI.
+00:38 Ale żeby to zrobić,
+musimy najpierw dowiedzieć się, czym są archetypy,
+00:42 a potem odpowiednio
+zaprogramować nasz model językowy.
+00:46 Archetyp to połączenie dwóch greckich słów.
+00:49 Arche, czyli greckiego
+oznaczającego pierwotny albo źródłowy,
+00:54 oraz typos, czyli obrys albo wizerunek.
+00:57 Archetyp to zatem szablon albo pierwotna forma.
+01:00 Pierwotna forma czego?
+01:02 W dużym uproszczeniu, motywacji.
+01:04 Kiedy widzę, jak ktoś coś robi,
+przypisuję tej czynności przyczynę.
+01:09 A archetypy są uproszczonym
+katalogiem takich przyczyn.
+01:13 Pomagają nam w zrozumieniu świata.
+01:15 Dzięki nim to, co robi marka lub firma,
+01:18 staje się bardziej zrozumiałe,
+a przez to bliższe nam.
+01:22 O archetypach we współczesnej psychologii
+mówił najpierw Jung,
+01:26 ale nie będziemy używać jego modelu.
+01:28 Spróbujemy bardziej storytellingowego podejścia,
+opisanego w książce „The Hero and the Outlaw”,
+01:33 autorstwa Margaret Mark i Carol S. Pearson.
+01:37 Umówmy się również, że w tej krótkiej lekcji
+nie będę cię raczył całą teorią archetypów.
+01:42 Podejdziemy do sprawy praktycznie.
+01:45 Archetypy to uproszczone motywacje.
+01:47 Da się je sprowadzić do jednego słowa.
+01:50 Mark i Pearson wyróżniają 12 archetypów.
+01:54 Oto zatem lista,
+01:56 pojedyncze słowa z nimi związane oraz krótki opis.
+02:00 Niewinny.
+02:01 Słowo z nimi związane to jest szczęście.
+02:04 Komunikacja tej marki powinna opierać się
+na prostocie, optymizmie i bezpieczeństwie.
+02:09 Słowo szczęście reprezentuje obietnicę powrotu
+02:12 do prostego, dobrego świata,
+w którym wszystko jest w porządku,
+02:16 dlatego że idealizujemy przeszłość
+i obiecujemy sobie, że ją przywrócimy.
+02:20 Odkrywca.
+The Explorer.
+02:22 Jego słowo to wolność.
+02:24 To słowo jest fundamentem dla odkrywcy,
+bo marka komunikuje niezależność,
+02:29 pragnienie odkrycia nowych ścieżek
+i przekraczania granic.
+02:33 Chodzi o wolność od ograniczeń,
+zarówno fizycznych, jak i społecznych.
+02:37 Wiatr we włosach,
+kiedy jedziesz Harleyem.
+02:40 Dla mędrca słowem kluczem jest prawda.
+02:43 Mędrzec dąży do zrozumienia świata
+poprzez wiedzę i analizę.
+02:48 Jego komunikacja opiera się na faktach,
+danych, ekspertyzie i obiektywizmie.
+02:53 Prawda jest ostatecznym celem
+i obietnicą dla jego odbiorców.
+02:56 Dlatego mówi o produktach
+przez pryzmat badań i faktów.
+03:00 Bohater z kolei i jego słowo to zwycięstwo.
+03:04 Bohater istnieje po to, żeby pokonywać
+wyzwania, przeszkody i osiągać cele.
+03:09 Słowo zwycięstwo symbolizuje
+determinację, siłę, mistrzostwo
+03:13 i ostateczny triumf nad przeciwnościami.
+03:16 Czy to w sporcie, biznesie,
+czy w walce z własnymi słabościami.
+03:21 Dla Nike bycie drugim nie wchodzi w grę.
+03:24 Potem mamy buntownika,
+a jego słowo to rewolucja.
+03:29 Buntownik chce burzyć status quo.
+03:32 Zmiana to jest jego paliwo.
+03:34 Marka buntownik kwestionuje zasady,
+03:36 walczy z konformizmem
+i proponuje radykalnie nowe podejście.
+03:41 Robisz to źle,
+cokolwiek do tej pory robiłeś było źle,
+03:45 większość się myli, spróbuj z nami.
+03:48 Mamy czarodzieja,
+jego słowo to transformacja.
+03:51 Czarodziej obiecuje fundamentalną przemianę.
+03:54 Jego komunikacja
+jest pełna wizji, marzeń i momentów olśnienia.
+03:58 Transformacja oznacza zmianę zwykłego w niezwykłe,
+04:02 problemu w rozwiązanie, marzenia w rzeczywistość.
+04:05 Czy wiesz, że… - to jest jego paliwo,
+a wow jest efektem.
+04:08 Zwykły człowiek, towarzysz,
+po angielsku everyman.
+04:12 Jego słowo to przynależność.
+04:14 Ten archetyp rezonuje z głęboką ludzką
+potrzebą bycia częścią jakiejś wspólnoty.
+04:20 Komunikacja jest szczera, przyziemna
+04:23 i buduje poczucie,
+że wszyscy jesteśmy tacy sami.
+04:26 Przynależność
+to obietnica akceptacji i zrozumienia.
+04:30 Ikea na przykład to są meble
+na każdy dzień i dla każdego z nas.
+04:33 Kochanek z kolei to jest archetyp,
+którego słowem kluczem jest piękno albo pasja.
+04:39 Piękno jest kluczowe,
+dlatego że kochanek celebruje
+04:42 zmysłowość, intymność i estetykę.
+04:45 Komunikacja jest pełna pasji
+i skupia się na budowaniu głębokiej,
+04:49 emocjonalnej relacji z odbiorcą,
+obiecując wyjątkowe doznania.
+04:53 Język jest barwny,
+pełen zmysłowych doznań,
+04:57 wyrazów dźwiękonaśladowczych,
+smaków, kolorów i kształtów.
+05:00 To najbardziej
+sensoryczne ze wszystkich archetypów.
+05:03 Błazen.
+05:04 Jego słowo to radość.
+05:05 Dlatego, że błazen żyje chwilą
+i chce, żeby inni robili to samo.
+05:09 Radość to jego dar dla świata.
+05:11 Komunikacja jest pełna
+humoru, zabawy i spontaniczności,
+05:16 pozwalając ludziom
+na chwilę zapomnienia i beztroski.
+05:19 Jest Crunchips, jest impreza.
+05:21 Kolejnym archetypem jest opiekun.
+05:24 Jego słowo to troska.
+05:26 Rdzeniem tego archetypu jest ochrona i wsparcie.
+05:30 Komunikacja jest pełna empatii,
+ciepła i poczucia bezpieczeństwa.
+05:34 Troska to obietnica,
+że marka zaopiekuje się klientem i jego bliskimi.
+05:38 Empatyczny język jest pełen zrozumienia.
+05:41 Następny archetyp to władca.
+05:43 Jego słowo to kontrola,
+dlatego że władca obiecuje,
+05:47 że poprzez jego produkty albo usługi
+klient przejmie kontrolę nad swoim życiem,
+05:51 finansami, statusem społecznym, otoczeniem.
+05:54 Kontrola symbolizuje porządek, władzę,
+przywództwo i ostateczny sukces.
+05:59 Władca też bardzo ceni sobie brak zmiany.
+06:03 To jest komunikacja dla liderów rynku.
+06:05 Po co zmieniać to, co już jest najlepsze?
+06:08 Ostatnim archetypem na naszej liście jest twórca.
+06:11 Jego słowo to kreatywność.
+06:14 Twórca jest napędzany potrzebą
+tworzenia rzeczy o trwałej wartości dla świata.
+06:19 Jego komunikacja skupia się
+na innowacji, wyobraźni, procesie tworzenia.
+06:24 Kreatywność to obietnica narzędzi
+i inspiracji do wyrażania siebie.
+06:28 Mając tę listę,
+którą absolutnie powinniśmy skopiować na prompt,
+06:33 możesz zrobić dwie rzeczy.
+06:35 Po pierwsze,
+absolutnie powinieneś nakarmić nią LLM
+06:38 i poprosić o wybranie archetypu dla Twojej marki.
+06:42 Ale zróbmy coś innego.
+06:44 Oto prompt.
+06:45 Wcielasz się w rolę stratega marki
+i eksperta od komunikacji archetypowej.
+06:49 Twoim zadaniem
+jest przeanalizowanie dostarczonego tekstu
+06:53 i przepisanie go na dwa sposoby,
+aby idealnie pasował do wybranego archetypu marki.
+06:59 Pierwszy krok – twoja baza wiedzy.
+07:02 Poniżej znajduje się 12 archetypów marki
+wraz z ich charakterystyką.
+07:06 To jest twoja Biblia
+na potrzeby tego zadania.
+07:09 Będziesz się jej trzymać w 100%.
+07:11 No i tu idzie lista z tej lekcji.
+07:14 Krok drugi, dane wejściowe od użytkownika.
+07:18 Wybrany archetyp marki.
+07:19 Tutaj tak naprawdę wrzucamy nazwę archetypu.
+07:22 Oryginalny tekst do adaptacji.
+07:25 Tutaj wklejamy tekst,
+który chcemy przepisać.
+07:28 Trzecie pytanie to główny cel tekstu.
+07:31 Tutaj chcemy wrzucić opis tego,
+co chcielibyśmy osiągnąć.
+07:35 Na przykład
+sprzedać nowy kurs online o marketingu,
+07:37 poinformować o otwarciu nowego sklepu,
+zachęcić do zapisania się na newsletter.
+07:41 Instrukcje dotyczące wygenerowania odpowiedzi.
+07:44 Po przeanalizowaniu powyższych danych
+wygeneruj dwie wersje przepisanego tekstu.
+07:49 Oznacz je wyraźnie.
+07:51 Wersja pierwsza, subtelny retusz.
+07:53 Bo umówmy się, chciałbym,
+żeby ten prompt ufał temu, co wygenerowaliście.
+07:58 Zachowaj oryginalną strukturę tekstu
+i jego kluczowe informacje.
+08:01 Skup się na dodaniu słów kluczy
+i fraz charakterystycznych dla danego archetypu,
+08:06 np. wolność dla odkrywcy
+czy zwycięstwo dla bohatera.
+08:10 Delikatnie zmodyfikuj ton,
+aby był bardziej spójny z archetypem,
+08:15 ale nie zmieniaj głównego przekazu.
+08:16 Zmiany mają być ewolucyjne, ale nie rewolucyjne.
+08:20 No i wersja 2.
+08:22 Pełna transformacja.
+08:23 Możesz całkowicie zmienić strukturę,
+styl i formę oryginalnego tekstu.
+08:29 Zachowaj jedynie główny cel tekstu
+podany w kroku dwa.
+08:32 Napisz tekst od nowa, tak jakby pisała go marka
+będąca ucieleśnieniem wybranego archetypu.
+08:39 Wykorzystaj w pełni wiedzę o archetypie,
+jego motywację, język wartości
+08:43 i sposób patrzenia na świat.
+08:45 Użyj jego unikalnego głosu.
+08:48 Po przeanalizowaniu danych wejściowych
+wygeneruj obie wersje.
+08:52 Tak przygotowany prompt możesz wrzucić do Gema.
+08:55 Dzięki temu masz na stałe
+redaktora wielokrotnego użytku.
+09:00 Jeśli za każdym razem
+zamierzasz używać tego samego archetypu,
+09:04 możesz nawet zmodyfikować prompt o archetyp,
+a nawet wrzucić tam personę.
+09:09 Gemów jako takich warto używać we wszystkich
+powtarzalnych aspektach procesu pisarskiego.
+09:15 Zatem jeśli tworzysz materiały dla własnej firmy,
+09:18 raczej nie będziesz
+zmieniać persony dla każdego tekstu.
+09:22 Dlatego tworzenie persony można robić raz
+i nie musisz tego zapisywać w postaci Gema.
+09:27 Ale jeśli jesteś copywriterem,
+09:29 który co kilka dni
+musi tworzyć personę dla nowego klienta,
+09:33 Gemy ułatwią Ci pracę.
+09:35 Z kolei procesy wymyślania
+nowych postów na media społecznościowe,
+09:39 tworzenia nowych opisów produktów,
+09:41 jeśli masz pewność,
+że będziesz to robić więcej niż raz,
+09:44 warto stworzyć Gem,
+który ma zaprogramowane podstawowe instrukcje.
+09:49 Ja mam Gemy do tworzenia treści na social media,
+09:51 do wymyślania tematów, czy nawet do rozpisywania
+postu na mówiony scenariusz do rolki.
+09:57 No i oczywiście takie,
+które skracają i redagują teksty,
+10:01 bo uważam, że teksty
+zawsze muszą przejść przez jakąś redakcję.
+10:06 Stwórz takiego Gema i powiedz sobie,
+jak Ci się podoba posiadanie własnego redaktora.

@@ -1,0 +1,133 @@
+00:05 Interfejs Make jest niezwykle prosty.
+00:08 Cała magia dzieje się
+na tej dużej, pustej przestrzeni,
+00:12 którą nazywamy scenariuszem.
+00:14 To tutaj będziemy budować nasze automatyzacje.
+00:17 Zaczniemy od czegoś bardzo prostego,
+żebyście poczuli jego moc.
+00:21 Zbudujmy system,
+który automatycznie wyśle maila
+00:25 po wypełnieniu formularza Google Forms.
+00:28 Zaczynamy od stworzenia nowego scenariusza.
+00:31 Pierwszą rzeczą,
+którą musimy zdefiniować jest tak zwany trigger,
+00:35 czyli zdarzenie,
+które uruchomi całą naszą automatyzację.
+00:40 W naszym przypadku będzie to
+nowe zgłoszenie w formularzu Google.
+00:45 Wybieramy więc Watch Responses.
+00:53 Make teraz poprosi nas
+o połączenie z kontem Google
+00:56 i wybranie konkretnego formularza.
+00:58 W tym celu klikam po prostu
+przycisk Create a connections.
+01:22 Ja mam już przygotowany
+prosty formularz „Zapis na webinar”.
+01:40 Make znalazł mój formularz
+i zidentyfikował jego numer ID.
+01:46 Klikam Save.
+01:50 Świetnie.
+01:51 Trigger jest już gotowy.
+01:53 Teraz musimy dodać akcję,
+01:55 czyli to,
+co ma się wydarzyć po otrzymaniu zgłoszenia.
+01:59 Przez zgłoszenie rozumiemy
+nowy wypełniony formularz,
+02:04 który pojawił się w naszym Google Forms.
+02:13 W tym celu
+dodajemy kolejny klocek naszego scenariusza,
+02:17 czyli Gmail z akcją Send Email.
+02:26 I teraz najważniejsza część.
+02:28 Musimy połączyć dane z formularza
+z treścią naszego maila.
+02:32 I to nazywa się mapowaniem.
+02:35 W polu odbiorcy
+zamiast wpisywać adres ręcznie,
+02:39 wybieramy dynamiczną wartość z naszego formularza.
+02:49 W temacie wpisujemy
+„Dziękujemy za dołączenie na webinar”.
+03:00 A w polu Content możemy wpisać dowolną treść
+i możemy ją spersonalizować.
+03:07 Podam Wam przykład.
+03:25 Przygotowując temat czy treść maila,
+znowu sięgamy po dane z formularza
+03:32 i wstawiamy poszczególne bąbelki,
+po to żeby operować zmiennymi.
+03:38 I w tak przygotowanym scenariuszu
+mamy następujący flow.
+03:43 W momencie,
+kiedy pojawi się nowa odpowiedź w formularzu,
+03:47 zostanie uruchomiony następny klocek,
+czyli wysyłka e-maila z mojego konta,
+03:54 do osoby, która się zapisała,
+lekko spersonalizowana.
+03:58 Mamy ten sam temat,
+natomiast w treści zwracamy się po imieniu,
+04:04 o ile w formularzu, tak jak tu widzicie,
+04:06 poprosiłem również
+o wskazanie imienia i nazwiska.
+04:10 Przetestujmy więc teraz ten prosty scenariusz.
+04:14 W pierwszej kolejności wypełnię formularz.
+04:18 Wchodzę więc w Formularz Google.
+04:27 Wypełniam formularz i zapisuje się.
+04:36 Widzicie, że odpowiedź spłynęła do formularza.
+04:41 Make wykonał cały scenariusz.
+04:44 Możecie w każdym momencie
+podglądnąć poszczególny klocek,
+04:48 czy wykonał dane zadanie.
+04:50 W przypadku Google Forms
+miał pobrać najnowszy rekord.
+04:55 Tu możecie
+zawsze podejrzeć poszczególne wartości.
+05:00 Możemy zawsze przetestować
+i odpalić pojedynczy moduł.
+05:04 Nie musimy
+całego scenariusza testować od razu.
+05:08 W podglądzie widzimy,
+czy wysłał maila, jakie parametry użył.
+05:14 Widzimy tutaj, że poprawnie
+zastosował adresata, stworzył treść maila.
+05:23 Podglądnijmy więc teraz,
+05:25 czy w mojej skrzynce
+faktycznie czeka potwierdzenie.
+05:29 W tym wypadku wypełniłem to swoimi danymi,
+swoim mailem, więc wysłałem maila do siebie.
+05:37 Ale pamiętajcie,
+to jest na potrzeby testu.
+05:40 Przechodzę więc do skrzynki i proszę.
+05:43 W mojej skrzynce
+czeka już automatycznie wygenerowany,
+05:47 spersonalizowany mail.
+05:49 Zobaczyliście, że w niecałe 3 minuty
+zbudowaliśmy w pełni działającą,
+05:54 prostą, ale wciąż automatyzację,
+05:57 która potrafi zaoszczędzić trochę czasu.
+06:00 I teraz na koniec najważniejsze,
+zapisujemy naszą automatyzację.
+06:17 Ona wyświetla się w naszej liście scenariuszy
+i możemy ją aktywować.
+06:24 Oraz ustalić interwał.
+06:28 Wspominam o tym,
+ponieważ Make ma swoje ograniczenia.
+06:32 Prawdopodobnie do webinaru, zapisów na webinar,
+06:36 być może lepszym rozwiązaniem
+byłoby użyć dedykowanego rozwiązania pod to.
+06:41 Mówię o tym dlatego,
+że Make działa na zasadzie interwałów.
+06:46 To znaczy minimalny interwał,
+kiedy Make uruchamia się i sprawdza,
+06:52 czy w naszym Google Forms, czy w innej aplikacji
+nie pojawił się wspomniany trigger,
+06:57 to jest 15 minut.
+07:00 Co to oznacza?
+07:01 To oznacza, że w najlepszym scenariuszu,
+co 15 minut próbkowany jest nasz Google Forms,
+07:10 czy nie pojawiła się tam nowa odpowiedź.
+07:12 Nie ma więc gwarancji,
+że będzie to system,
+07:15 w którym od razu uczestnik czy ktoś
+kto zapisuje się, otrzymuje takiego maila.
+07:21 Więc przypominam znów, że w tym module
+chcemy Wam pokazać pewne możliwości Make'a
+07:29 oraz zainspirować Was do tworzenia
+własnych automatyzacji i eksperymentowania.

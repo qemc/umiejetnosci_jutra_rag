@@ -1,0 +1,141 @@
+00:06 Cześć, z tej strony Krzysiek Modrzewski.
+00:08 Zanim przejdziemy do konkretów i nauki tego,
+jak AI może pomóc nam w analizie danych,
+00:13 chciałbym podzielić się z tobą pewną historią
+i to na dodatek prawdziwą historią.
+00:18 Analityka internetowa
+leży w samym centrum moich zainteresowań
+00:22 i to jest to,
+czym najwięcej zajmuję się na co dzień w pracy.
+00:25 Więc bardzo ucieszyłem się, jak zostałem
+zaproszony do udziału w projekcie edukacyjnym,
+00:29 w którym mógłbym pokazać,
+jak z tej analityki efektywnie korzystać
+00:32 i to przy wsparciu AI.
+00:34 Brzmi to super.
+00:35 Zwłaszcza, że sam codziennie korzystam
+z wielu różnych narzędzi
+00:38 i modeli sztucznej inteligencji.
+00:40 Tylko po chwili okazało się,
+że mam pewną zagwozdkę.
+00:45 A mianowicie,
+o czym właściwie mam opowiedzieć.
+00:48 Zacząłem się zastanawiać,
+00:50 jak AI może faktycznie
+wesprzeć Ciebie w korzystaniu z danych.
+00:55 Z czym tak naprawdę możesz mieć problem?
+00:59 Tak się składa, że szkolenia i warsztaty
+01:01 z analityki internetowej
+z wykorzystaniem Google Analytics
+01:03 prowadzę już chyba przynajmniej 8 lat,
+może nawet 10, nie wiem.
+01:08 Wiecie, czas szybko leci, mniejsza o to.
+01:10 Chodzi o to, że zazwyczaj wygląda to tak,
+01:13 że na takie zajęcia przychodzą osoby
+piastujące bardzo różne stanowiska w firmach,
+01:17 mające różne obowiązki,
+których praca wygląda zupełnie inaczej.
+01:21 Są to na przykład specjaliści od marketingu,
+specjaliści od sprzedaży, copywriterzy,
+01:26 ale też menadżerowie produktu, deweloperzy,
+01:29 nawet ludzie od social mediów,
+01:31 czy dział prawny,
+czy ludzie z działu księgowości.
+01:35 A najmniej jest faktycznych analityków.
+01:38 No dobra, do brzegu.
+01:39 Przeważnie na takie szkolenia
+te osoby są wysyłane z firmy.
+01:43 Bardzo rzadko jest tak,
+że to jest jakaś ich wewnętrzna decyzja.
+01:45 Po prostu szef każe
+i trzeba nauczyć się korzystać z Google Analytics.
+01:49 Ale nawet jeżeli mają gdzieś
+tą własną wewnętrzną motywację do nauki,
+01:53 to dalej pozostaje nam jeden,
+ale bardzo duży problem.
+01:57 Te wszystkie osoby
+nie nudzą się na co dzień w pracy.
+02:00 Albo inaczej,
+mają mnóstwo zadań do wykonania
+02:03 i tak naprawdę cały ich dzień pracy
+już jest wypełniony wieloma obowiązkami.
+02:08 A tutaj nagle przychodzą na szkolenie,
+gdzie ktoś opowiada im o zupełnie nowym narzędziu,
+02:12 do którego trzeba się logować,
+trzeba nauczyć się z niego korzystać,
+02:16 przejrzeć ten cały skomplikowany interfejs,
+zrozumieć te dane, tworzyć raporty.
+02:21 To nie jest coś,
+czego można nauczyć się w jeden czy dwa dni.
+02:25 To jest coś, co trzeba ćwiczyć
+poprzez jak najczęstsze korzystanie.
+02:29 A rzeczywistość wygląda tak,
+że po takich dwóch dniach zajęć
+02:33 tacy uczestnicy wracają do firmy,
+odgrzebują się zaległych maili i zadań,
+02:37 później jeszcze nadchodzi weekend
+i okazuje się, że pierwszy raz już samodzielnie
+02:41 logują się do Google Analytics
+po tygodniu albo nawet po miesiącu.
+02:45 I wyobraź sobie ten moment.
+02:46 Poniedziałek, dziewiąta rano.
+02:48 Kawa paruje na biurku.
+02:50 Otwierasz zaległe maile, a potem
+z lekkim westchnieniem włączasz Google Analytics.
+02:55 Patrzysz na ten ekran i czujesz pustkę.
+02:59 Te wszystkie wykresy,
+niezrozumiałe nazwy, dziesiątki filtrów.
+03:03 To jak patrzenie
+na taką deskę rozdzielczą statku kosmicznego.
+03:06 Gdzieś tam jest ten jeden guzik,
+którego potrzebujesz,
+03:09 ale ty już nawet nie wiesz od czego zacząć.
+03:11 Ogarnia cię frustracja i zniechęcenie.
+03:15 Zamykasz kartę w przeglądarce i obiecujesz sobie,
+03:18 że tak, wrócę do tego później.
+03:20 Ale to później nigdy nie nadchodzi.
+03:23 I niestety bardzo nad tym ubolewam,
+ponieważ taką moją małą wewnętrzną misją jest to,
+03:28 aby każdy podejmował w swojej pracy
+decyzje oparte na danych.
+03:31 Żeby każdy mógł zweryfikować,
+czy podjęte decyzje są poprawne
+03:35 i czy przynoszą oczekiwane rezultaty.
+03:37 Właśnie poprzez analizę odpowiednich raportów.
+03:41 Tak jak wspomniałem,
+rzeczywistość jest jednak inna.
+03:44 Ale przecież ta rzeczywistość
+cały czas się zmienia
+03:47 i teraz żyjemy już w świecie ogarniętym przez AI.
+03:51 I to nam bardzo może pomóc.
+03:53 Jak?
+03:54 Sztuczna inteligencja w tym przypadku
+może stać się takim naszym przewodnikiem,
+03:58 nauczycielem w analityce internetowej.
+04:00 Może nam pomóc znaleźć odpowiednie dane
+i pomóc wyciągać wnioski,
+04:04 a nawet zaplanować
+konkretne działania na ich podstawie.
+04:08 Jeżeli nie zajmujemy się analityką,
+nie mamy w stanowisku słowa data,
+04:12 to przestańmy wreszcie zadręczać się
+nauką skomplikowanych narzędzi analitycznych.
+04:17 Mamy inną robotę do wykonania, a niech AI
+pomoże nam znaleźć dane, których potrzebujemy.
+04:23 Na koniec chciałbym zawrzeć z Tobą
+taką małą umowę na czas trwania tego kursu.
+04:30 Nie musisz znać Google Analytics.
+04:32 Nie musisz być analitykiem.
+04:34 Nie musisz nawet lubić liczb.
+04:36 Ale oczekuję od Ciebie jednego.
+04:38 Twojej otwartości i chęci podejmowania
+mądrzejszych decyzji opartych na danych.
+04:44 W obszarze, w którym to ty jesteś ekspertem.
+04:48 Jeżeli zgadasz się na takie warunki,
+to zapraszam cię w podróż.
+04:51 Pokażę ci krok po kroku,
+jak zaprząc AI do pracy i sprawić,
+04:55 by dane stały się twoim sojusznikiem,
+a nie wrogiem.
+04:58 To co?
+Zaczynajmy.

@@ -1,0 +1,387 @@
+00:06 Witam na kolejnej lekcji poświęconej wdrażaniu
+sztucznej inteligencji w Waszych firmach.
+00:11 Celem lekcji jest nauczenie Was
+identyfikowania potencjalnych wyzwań i ryzyka
+00:17 związanych z wdrożeniem AI w Waszych firmach
+00:20 oraz opracowywania konkretnych planów zaradczych
+dostosowanych do realiów małych przedsiębiorstw.
+00:26 Proszę pamiętać, że sukces wdrożenia AI
+zależy od przygotowania i zarządzania zmianą,
+00:32 a nie tylko od technologii.
+00:34 Warto tu wspomnieć
+model ADKAR z poprzedniej lekcji.
+00:38 ADKAR to akronim opisujący kolejne kroki
+przejścia ludzi przez zmianę –
+00:43 świadomość, chęć,
+wiedza, umiejętności, utrwalenie –
+00:47 a wykorzystanie jego mechanizmu jest kluczowe
+dla zrozumienia i zarządzania zmianą.
+00:53 Należy też podkreślić,
+że identyfikacja wyzwań i ryzyka to nie pesymizm,
+00:59 ale proaktywne podejście,
+które pozwala uniknąć problemów
+01:03 i zwiększa szanse na sukces.
+01:06 Jeszcze jedna bardzo istotna kwestia.
+01:08 Dla większości pracowników
+każda zmiana wywołuje emocje.
+01:12 Takie jak niepewność, obawa przed nieznanym.
+01:16 Naturalną reakcją obronną ludzi jest opór,
+01:19 który trzeba zaakceptować, zrozumieć
+01:22 i metodycznie rozpracować.
+01:25 Jak już to wcześniej wspominaliśmy,
+przystępując do wdrożenia AI,
+01:29 musimy posiadać
+jasną wizję wdrożenia sztucznej inteligencji
+01:33 dostosowaną do specyfiki firmy.
+01:36 Przypomnijmy jeszcze raz kluczowe pytania
+ułatwiające sformułowanie wizji.
+01:42 Czy wiesz, co chcesz osiągnąć dzięki AI?
+01:45 Czy to ma być obniżenie kosztów, poprawa jakości,
+01:49 a może stworzenie nowych możliwości biznesowych?
+01:53 Czy potrafisz wytłumaczyć swoim pracownikom
+i współpracownikom, dlaczego to robisz?
+01:59 Jakie konkretne problemy w firmie
+może rozwiązać AI?
+02:03 Czy to na przykład
+zbyt długi czas obsługi klienta,
+02:06 powtarzalne zadania,
+które zabierają cenny czas,
+02:10 czy trudności z pozyskiwaniem nowych klientów?
+02:14 Co się stanie, jeśli nie wprowadzimy zmian?
+02:17 Czy stracimy klientów?
+02:18 Zostaniemy w tyle za konkurencją?
+02:21 A może po prostu będziemy pracować
+mniej efektywnie niż moglibyśmy.
+02:28 Ważne jest też
+zrozumienie zmiany z perspektywy pracownika.
+02:32 Jak wdrożenie AI
+wpłynie na ich codzienne obowiązki?
+02:36 Czy będą musieli nauczyć się nowych umiejętności,
+02:40 zmienić sposób pracy,
+czego mogą się obawiać?
+02:44 Czy wiesz ilu pracowników i w jakim stopniu
+musi zmienić swój dotychczasowy sposób pracy?
+02:50 Czy możesz jednoznacznie określić,
+kogo zmiana dotknie w największym stopniu?
+02:55 Czy widzisz potencjalne,
+kompetencyjne bariery wdrożenia narzędzi AI?
+03:01 Jak szacujesz ryzyko niepowodzenia?
+03:05 Aby właściwie przygotować się
+do komunikacji, wizji,
+03:09 spróbuj przygotować krótką prezentację,
+03:11 maksimum na 5 slajdów,
+w której odpowiesz na powyższe pytania.
+03:16 Użyj konkretnych przykładów z Twojej firmy.
+03:19 Pamiętaj, aby nie zaniechać tego etapu prac.
+03:24 Spójrzcie, jak może wyglądać
+taka prezentacja na przykładzie firmy eBlink,
+03:29 który omawialiśmy wspólnie na poprzedniej lekcji.
+03:33 Tworzymy prezentację dla firmy eBlink.
+03:36 W miejscu eBlink
+możesz wstawić nazwę swojej firmy.
+03:41 Pierwszy slajd to slajd tytułowy.
+03:44 Nasz tytuł to „Wdrożenie chatbota w eBlinku:
+Analiza wpływu na pracowników i ocena ryzyka”.
+03:51 Dodajemy też podtytuł
+„Studium przypadku dla zespołu obsługi klienta”.
+03:56 Teraz drugi slajd.
+03:58 Zatytułujemy go „Wpływ na codzienne obowiązki”.
+04:02 Dodajemy nagłówek „Jak zmieni się praca zespołu?”
+i umieszczamy przykładowe komunikaty.
+04:09 Proszę zwrócić uwagę na wyróżnione słowa.
+04:13 Wdrożenie chatbota wspomaga,
+a nie zastępuje Waszą pracę.
+04:18 Chatbot przejmie obsługę rutynowych zadań,
+04:22 np. status zamówienia,
+dostępność rozmiarów, informacja o wysyłce.
+04:27 Wasza rola przesunie się
+w kierunku bardziej złożonych spraw,
+04:32 wymagających indywidualnego podejścia,
+empatii i kreatywności.
+04:37 Na przykład nietypowe reklamacje,
+doradztwo w doborze produktów
+04:42 czy budowanie relacji z kluczowymi klientami.
+04:46 Jakie będą wymagane nowe umiejętności?
+04:50 Po pierwsze obsługa
+panelu administracyjnego chatbota.
+04:54 Dodawanie i modyfikowanie scenariuszy rozmów,
+monitorowanie działania.
+04:59 Ponadto efektywne przejmowanie rozmów od chatbota
+05:03 i analiza danych z chatbota
+w celu identyfikacji obszarów do poprawy.
+05:09 Jakie mogą być potencjalne obawy?
+05:13 Utrata pracy – niesłuszna.
+05:15 Chatbot ma wspierać, a nie zastępować.
+05:19 Trudności w nauce obsługi nowego narzędzia.
+05:22 Zapewnimy kompleksowe szkolenia i wsparcie.
+05:25 Zmniejszenie kontaktu z klientami,
+możliwość skupienia się na jakości,
+05:30 a nie na ilości interakcji.
+05:32 Jak się zmieni ich sposób pracy?
+05:35 Przejście od ilościowej
+do jakościowej obsługi klienta.
+05:40 Większy nacisk
+na rozwiązywanie problemów i budowanie relacji.
+05:45 Teraz slajd trzeci.
+05:47 Zatytułujemy „Zakres zmiany”
+i dodamy nagłówek „Kogo dotyczy zmiana?”.
+05:53 Warto wskazać,
+na kogo zmiana będzie miała bezpośredni wpływ.
+05:59 Wszyscy pracownicy działu obsługi klienta,
+to jest około 8 do 10 osób.
+06:04 Ich dotychczasowy sposób pracy
+zmieni się w największym stopniu.
+06:09 Będzie też pośredni wpływ
+na pracowników działu marketingu,
+06:14 potencjalnie wykorzystywanie danych z chatbota
+do personalizacji komunikacji
+06:19 czy pracowników działu logistyki,
+06:22 potencjalne usprawnianie
+procesu obsługi zwrotów i reklamacji,
+06:26 także kierownictwo.
+06:28 Konieczność monitorowania wyników
+i wprowadzania ewentualnych korekt.
+06:32 Jaka to będzie liczba pracowników?
+06:35 Wdrożenie bezpośrednio dotknie
+06:38 znaczną część zespołu obsługi klienta.
+06:40 Zmiana wpłynie pośrednio na niemal całą firmę.
+06:45 Slajd czwarty zatytułujemy „Kompetencyjne bariery”
+06:48 i dodamy nagłówek
+„Potencjalne bariery kompetencyjne”.
+06:53 Wskazane bariery
+będą wynikały z naszej wcześniejszej analizy.
+06:58 Możemy tu wyróżnić
+np. brak doświadczenia w obsłudze narzędzi AI.
+07:03 Większość pracowników obsługi klienta
+07:06 prawdopodobnie nie miała
+wcześniej do czynienia z chatbotami.
+07:10 Ponadto mają
+niewystarczające umiejętności analityczne.
+07:14 Interpretacja danych z chatbota
+i wyciąganie wniosków może być dla nich wyzwaniem.
+07:20 Na pewno pojawi się opór przed zmianą.
+07:23 Jest to naturalna obawa przed nowym i nieznanym,
+07:26 szczególnie w sytuacji
+braku wcześniejszej komunikacji i zaangażowania.
+07:32 Zabraknie też umiejętności miękkich.
+07:35 Obsługa bardziej złożonych spraw będzie wymagała
+rozwiniętych umiejętności komunikacyjnych,
+07:41 empatii i rozwiązywania problemów.
+07:45 Na koniec pojawi się
+brak zrozumienia celów wdrożenia.
+07:49 Jeśli pracownicy nie rozumieją,
+dlaczego wprowadzana jest zmiana,
+07:53 nie będą w stanie
+efektywnie wykorzystać nowego narzędzia.
+07:58 Możliwy jest też brak zaufania do technologii.
+08:01 Trzeba budować zaufanie
+poprzez szkolenia i komunikację.
+08:07 Ostatni slajd, piąty, będzie miał tytuł
+„Ryzyko niepowodzenia i podsumowanie”.
+08:14 Dodajmy też nagłówek
+„Szacowane ryzyko niepowodzenia”.
+08:18 W treści wskazujemy zidentyfikowane ryzyko
+i sposób radzenia sobie z nim.
+08:23 Na ryzyko niepowodzenia
+we wcześniej przedstawionym przypadku
+08:28 wpływają brak
+jasno zdefiniowanych celów i planów wdrożenia,
+08:31 brak komunikacji i zaangażowania pracowników,
+08:34 brak szkoleń i wsparcia,
+negatywne nastawienie pracowników i klientów.
+08:40 Jaka jest nasza rekomendacja?
+08:42 Ryzyko będzie mniejsze,
+jeśli zostaną wprowadzone – jasna komunikacja,
+08:48 kompleksowe szkolenia, ciągłe wsparcie
+08:52 oraz otwartość na opinie
+i sugestie pracowników.
+08:56 To tylko przykład.
+08:58 Pamiętaj,
+aby do zadania podejść bardzo konkretnie,
+09:01 aby rozważyć realne przykłady z Twojej firmy,
+a nie tylko ogólne stwierdzenia.
+09:06 To pomoże Ci lepiej zrozumieć sytuację
+i przygotować się do dalszych kroków.
+09:12 Dobrze sformułowana wizja
+będzie bardziej porywająca,
+09:15 kiedy wcześniej zidentyfikujemy wyzwania
+oraz ryzyko związane z jej wdrażaniem.
+09:21 Wyzwania to zadanie lub problem,
+który wymaga wysiłku, kreatywności
+09:26 i determinacji do rozwiązania
+lub do jego pokonania.
+09:30 Ryzyko to możliwość
+wystąpienia niepożądanego zdarzenia,
+09:34 które może wpłynąć na osiągnięcie celu.
+09:38 Aby ułatwić Ci ten krok,
+podsuwam kilka propozycji
+09:41 w podziale na wyzwania techniczne,
+organizacyjne i ryzyko biznesowe.
+09:46 Jakie są wyzwania techniczne
+specyficzne dla małych firm?
+09:50 To na pewno brak specjalistów IT na etacie.
+09:53 Tu trzeba sobie odpowiedzieć na takie pytania,
+jak zapewnić wsparcie techniczne?
+09:58 Czy zatrudnić zewnętrznego konsultanta,
+czy może przeszkolić obecnych pracowników?
+10:03 Kolejne wyzwanie to integracja AI
+z prostymi systemami IT w firmie.
+10:08 Czy wybrane narzędzie AI
+będzie kompatybilne z używanym oprogramowaniem?
+10:14 Nie bez znaczenia jest też dostępność
+i jakość danych w małej firmie.
+10:19 Czy mamy wystarczająco dużo danych,
+aby AI mogła nauczyć się działać?
+10:25 Czy dane są uporządkowane i czyste?
+10:28 I jeszcze jedno istotne wyzwanie –
+ograniczone zasoby finansowe.
+10:32 Jak znaleźć niedrogie,
+ale skuteczne rozwiązania AI?
+10:36 Jak sfinansować wdrożenie?
+10:40 Drugą grupę wyzwań stanowią organizacyjne,
+te związane z ludźmi.
+10:46 Z pewnością pojawi się
+opór pracowników przed zmianą.
+10:49 Jak przekonać pracowników,
+że AI to szansa, a nie zagrożenie.
+10:54 Jak zmotywować ich do nauki nowych umiejętności?
+10:58 Presja konkurencji sprawia,
+że mamy brak czasu na szkolenia i wdrożenie.
+11:04 Jak zorganizować pracę,
+aby pracownicy mogli uczestniczyć w szkoleniach
+11:08 i wdrażać nowe narzędzia?
+11:11 Istotne wyzwanie organizacyjne
+to komunikacja w małym zespole.
+11:15 Jak skutecznie informować o postępach we wdrażaniu
+i odpowiadać na pytania i obawy pracowników?
+11:22 Bardzo ważne wyzwanie związane jest
+11:25 z ograniczonymi możliwościami
+przekwalifikowania pracowników.
+11:29 Co zrobić, jeśli niektórzy pracownicy nie będą
+w stanie przystosować się do nowych warunków?
+11:35 Warto zdawać sobie sprawę
+z wyżej wymienionych wyzwań
+11:39 i włożyć wysiłek w ich pokonaniu.
+11:42 Wdrażając narzędzia AI
+też trzeba pamiętać o ryzykach biznesowych.
+11:48 Przypomnijmy, ryzyko to możliwość
+wystąpienia niepożądanego zdarzenia,
+11:52 które może wpłynąć na osiągnięcie celów.
+11:55 Jako pierwsze ryzyko
+należy wymienić wpływ na kontakt z klientem.
+12:00 Jak AI może wpłynąć na relacje z klientami?
+12:04 Jak zachować indywidualne podejście?
+12:07 Kolejne ryzyko
+to jak zmierzyć efektywność wdrożenia AI.
+12:11 Jak szybko zobaczymy korzyści albo niekorzyści?
+12:15 Ostatnie ryzyko, które proponuję,
+związane jest z kwestiami etycznymi i prawnymi,
+12:20 związanymi z wykorzystaniem danych klientów.
+12:23 Jak zapewnić bezpieczeństwo danych?
+12:26 Jak uzyskać zgodę na ich wykorzystywanie?
+12:30 Identyfikacja wyzwań i ryzyka
+pozwala stworzyć plany zaradcze,
+12:35 które wdrożone w życie przyczyniają się
+do efektywnej implementacji narzędzi AI.
+12:40 Teraz postaram się pokazać przykładowe
+odpowiedzi na zidentyfikowane problemy.
+12:48 Po pierwsze,
+jak radzić sobie z wyzwaniami technicznymi?
+12:51 Należy wybierać proste,
+intuicyjne narzędzia AI.
+12:56 Szukać rozwiązań, które są łatwe w obsłudze
+13:00 i nie wymagają
+specjalistycznej wiedzy informatycznej.
+13:03 Po drugie, skorzystaj
+z bezpłatnych lub tanich narzędzi AI.
+13:07 Wykorzystaj okresy próbne,
+darmowe wersje lub pakietowe.
+13:12 Pamiętaj o przeszkoleniu obecnych pracowników.
+13:15 Wybierz jednego lub dwóch pracowników,
+którzy zostaną ekspertami od AI
+13:20 i będą wspierać resztę zespołu.
+13:23 Najlepiej stopniowo wdrażaj AI.
+13:25 Zacznij od prostych zadań,
+a następnie rozszerzaj zakres wdrożenia.
+13:32 Wyzwania organizacyjne
+związane są z postawami i zachowaniem ludzi.
+13:37 Pamiętaj, że otwarta komunikacja
+i edukacja zawsze pomaga.
+13:42 Wyjaśniaj pracownikom, dlaczego wdrażasz AI,
+13:45 jakie korzyści to przyniesie
+firmie i im osobiście.
+13:49 Organizuj spotkania,
+na których będą mogli zadawać pytania
+13:53 i wyrażać swoje obawy.
+13:55 Planuj i realizuj szkolenia i warsztaty.
+13:59 Zorganizuj praktyczne szkolenia,
+14:02 na których pracownicy
+nauczą się obsługiwać nowe narzędzia AI.
+14:05 Dostosuj tempo i poziom trudności
+do indywidualnych potrzeb pracowników.
+14:10 Zawsze włączaj pracowników w proces wdrożenia.
+14:14 Pozwól pracownikom testować nowe narzędzia
+i zgłaszać swoje uwagi.
+14:19 Uwzględnij ich sugestie
+przy wyborze i wdrażaniu rozwiązań AI.
+14:24 Koniecznie motywuj i nagradzaj.
+14:26 Doceniaj zaangażowanie
+pracowników w proces wdrożenia,
+14:30 nagradzaj tych,
+którzy szybko opanują nowe umiejętności
+14:34 i będą efektywnie wykorzystywać AI w swojej pracy.
+14:41 Z ryzykiem biznesowym
+też możesz sobie poradzić.
+14:44 Stałe, regularne monitorowanie satysfakcji
+klientów, pozwala mieć rękę na pulsie zmian.
+14:51 Pytaj klientów o ich opinie
+na temat zmian wprowadzonych dzięki AI.
+14:55 Szybko reaguj na wszystkie problemy.
+14:58 Dokonuj analizy konkurencji.
+15:01 Obserwuj jak inne firmy wykorzystują AI
+i jak osiągają dzięki niej korzyści.
+15:08 Zawsze mierz efekty wdrożenia.
+15:10 Określ konkretne wskaźniki,
+które pozwolą ocenić,
+15:14 czy wdrożenie AI przynosi oczekiwane rezultaty,
+15:17 np. wzrost sprzedaży, obniżenie kosztów,
+poprawa jakości obsługi klienta.
+15:23 W przypadku dużego ryzyka
+opracuj strategię zarządzania ryzykiem.
+15:28 Zidentyfikuj potencjalne zagrożenia
+i przygotuj plan działania na wypadek,
+15:33 gdyby coś poszło nie tak.
+15:36 Nasze rozważania miały na celu pokazać,
+jak ważna jest wizja
+15:40 w komunikowaniu i wdrażaniu zmian
+15:42 oraz jaką korzyść
+przynosi identyfikacja wyzwań i ryzyka
+15:46 oraz czemu służy opracowanie planów zaradczych.
+15:50 Należy też pamiętać,
+że wdrożenie AI to proces ciągły,
+15:54 który wymaga elastyczności i gotowości do zmian.
+15:58 Tym bardziej zachęcam
+do dzielenia się swoimi doświadczeniami
+16:01 i zadawania pytań na forum dyskusyjnym.
+16:04 To mogą być naprawdę cenne wskazówki.
+16:08 Nawet małe kroki w kierunku AI
+mogą przynieść duże korzyści
+16:12 dla firmy i jej pracowników.
+16:14 Tylko trzeba je wykonać.
+16:17 Pamiętaj, że wdrożenie narzędzia AI w firmie
+16:21 podlega określonym zasadom,
+których przestrzeganie pozwoli uniknąć
+16:25 bolesnych i nieprzyjemnych niespodzianek.
+16:28 Kluczowe jest przygotowanie się do wdrożenia,
+identyfikacja przewidywanych punktów oporu
+16:34 i opracowanie działań ułatwiających przyjęcie AI.
+16:38 Nie można pominąć faktu, że każdy pracownik
+ma inne tempo przyswajania wiedzy
+16:44 i opanowania umiejętności.
+16:46 Ważne jest, aby przed rozmową z kierownictwem
+mieć przygotowane odpowiedzi na pytania.
+16:52 Dlaczego chcemy uruchomić
+projekt wdrożenia narzędzi AI?
+16:56 Jakie będą wymierne efekty wdrożenia?
+16:59 Kto odniesie korzyści z wdrożenia projektu?
+17:02 I w jaki sposób pokonacie wyzwania?

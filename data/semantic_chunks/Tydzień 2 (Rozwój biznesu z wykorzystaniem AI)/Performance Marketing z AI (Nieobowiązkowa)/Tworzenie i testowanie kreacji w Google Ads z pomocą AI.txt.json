@@ -1,0 +1,739 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Performance Marketing z AI (Nieobowiązkowa)",
+    "video_name": "Tworzenie i testowanie kreacji w Google Ads z pomocą AI.txt",
+    "chunks_number": 9,
+    "segments_source_count": 124
+  },
+  "chunking_config": {
+    "initial_segments": 124,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 89.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:29",
+      "text": "Cześć! Witajcie w kolejnej lekcji, w której skupimy się na wykorzystaniu AI do skutecznego tworzenia kampanii. W poprzednich lekcjach omówiliśmy, jak sztuczna inteligencja może wspierać nas w pisaniu tekstów, analizie wyników i optymalizacji działań performance marketingowych. Teraz przejdziemy do kolejnego, kluczowego elementu, który bardzo często decyduje o sukcesie kampanii – Do warstwy wizualnej. Pomyślcie o tym w ten sposób. W morzu codziennych reklam, to właśnie obraz, grafika czy wideo jako pierwsze zatrzymują wzrok potencjalnego klienta. Dobre kreacje wizualne mogą znacząco podnieść CTR, czyli współczynnik klikalności, a w efekcie także konwersję. Dzięki tej lekcji poznacie konkretne narzędzia i techniki, które pozwolą Wam tworzyć profesjonalne grafiki produktowe i wizualizacje, wykorzystując AI. To zaoszczędzi Wasz czas i pieniądze na sesje zdjęciowe czy pracę grafika. Tworzenie wizualizacji do reklam, zwłaszcza w dużej skali, bywa kosztowne i przede wszystkim czasochłonne. Wymaga pomysłów, sesji zdjęciowych, często też wielogodzinnej pracy grafika.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "Cześć! Witajcie w kolejnej lekcji, w której skupimy się na wykorzystaniu AI do skutecznego tworzenia kampanii."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 24.0,
+          "text": "W poprzednich lekcjach omówiliśmy, jak sztuczna inteligencja może wspierać nas w pisaniu tekstów, analizie wyników i optymalizacji działań performance marketingowych."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 34.0,
+          "text": "Teraz przejdziemy do kolejnego, kluczowego elementu, który bardzo często decyduje o sukcesie kampanii – Do warstwy wizualnej."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 37.0,
+          "text": "Pomyślcie o tym w ten sposób."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 46.0,
+          "text": "W morzu codziennych reklam, to właśnie obraz, grafika czy wideo jako pierwsze zatrzymują wzrok potencjalnego klienta."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 55.0,
+          "text": "Dobre kreacje wizualne mogą znacząco podnieść CTR, czyli współczynnik klikalności, a w efekcie także konwersję."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 67.0,
+          "text": "Dzięki tej lekcji poznacie konkretne narzędzia i techniki, które pozwolą Wam tworzyć profesjonalne grafiki produktowe i wizualizacje, wykorzystując AI."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 74.0,
+          "text": "To zaoszczędzi Wasz czas i pieniądze na sesje zdjęciowe czy pracę grafika."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 82.0,
+          "text": "Tworzenie wizualizacji do reklam, zwłaszcza w dużej skali, bywa kosztowne i przede wszystkim czasochłonne."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 89.0,
+          "text": "Wymaga pomysłów, sesji zdjęciowych, często też wielogodzinnej pracy grafika."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 89.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:29",
+      "end_time": "00:02:57",
+      "text": "Wyobraźcie sobie jednak, że możecie mieć narzędzie, które w kilka sekund wygeneruje wysokiej jakości tła, sceny lub warianty produktu dostosowane do potrzeb Waszej firmy. I to bez wychodzenia z panelu Google Ads. Możemy generować wiele kreacji graficznych i to bez robienia żadnych dodatkowych zdjęć. A to otwiera przed nami niesamowite możliwości. Po pierwsze, szybkiego testowania. Możemy tworzyć dziesiątki wariantów kreacji w kilka minut i testować, które z nich działają najlepiej. Łatwo dostosujemy wizualizację do konkretnych segmentów odbiorców. I też przede wszystkim oszczędność kosztów. Możecie zapomnieć o drogich sesjach zdjęciowych, zwłaszcza jeśli w ofercie macie wiele produktów. Na przykład, jeśli sprzedajemy butelkę wody, AI może umieścić ją w zupełnie różnych kontekstach. Na siłowni, w plecaku, podczas górskiej wycieczki, na pikniku albo nawet w lodówce. I to wszystko z tego samego jednego zdjęcia produktowego. Brzmi świetnie, prawda? Przejdźmy teraz do praktycznego przykładu. Wyobraźcie sobie, że prowadzę sklep meblowy i właśnie wprowadzam do oferty nowe krzesło.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 102.0,
+          "text": "Wyobraźcie sobie jednak, że możecie mieć narzędzie, które w kilka sekund wygeneruje wysokiej jakości tła, sceny lub warianty produktu dostosowane do potrzeb Waszej firmy."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 105.0,
+          "text": "I to bez wychodzenia z panelu Google Ads."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 112.0,
+          "text": "Możemy generować wiele kreacji graficznych i to bez robienia żadnych dodatkowych zdjęć."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 116.0,
+          "text": "A to otwiera przed nami niesamowite możliwości."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 119.0,
+          "text": "Po pierwsze, szybkiego testowania."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 129.0,
+          "text": "Możemy tworzyć dziesiątki wariantów kreacji w kilka minut i testować, które z nich działają najlepiej."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 135.0,
+          "text": "Łatwo dostosujemy wizualizację do konkretnych segmentów odbiorców."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 138.0,
+          "text": "I też przede wszystkim oszczędność kosztów."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 146.0,
+          "text": "Możecie zapomnieć o drogich sesjach zdjęciowych, zwłaszcza jeśli w ofercie macie wiele produktów."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 152.0,
+          "text": "Na przykład, jeśli sprzedajemy butelkę wody, AI może umieścić ją w zupełnie różnych kontekstach."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 160.0,
+          "text": "Na siłowni, w plecaku, podczas górskiej wycieczki, na pikniku albo nawet w lodówce."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 164.0,
+          "text": "I to wszystko z tego samego jednego zdjęcia produktowego."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 167.0,
+          "text": "Brzmi świetnie, prawda?"
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 171.0,
+          "text": "Przejdźmy teraz do praktycznego przykładu."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 177.0,
+          "text": "Wyobraźcie sobie, że prowadzę sklep meblowy i właśnie wprowadzam do oferty nowe krzesło."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 267.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:27",
+      "text": "Chciałabym je wypromować, ale mam problem. Do dyspozycji mam tylko jedno zdjęcie tego produktu na białym tle. Normalnie byłoby to dla mnie bardzo duże ograniczenie, ale tutaj właśnie wchodzi AI i zaraz pokażę Wam krok po kroku, jak z tego prostego materiału można stworzyć pełnoprawne kreacje reklamowe. Zaczynamy od kliknięcia w panelu w Google Ads w „Narzędzia”. Następnie przechodzimy do sekcji „Biblioteka zasobów” i tam klikamy „nowy” i wybieramy z listy „Wygeneruj przez AI”. Jeśli nie masz jeszcze dostępnej tej opcji, to możesz skorzystać z Gemini lub innego narzędzia do generowania grafik i następnie po prostu dodać je do panelu Google Ads do zasobów. Teraz czas na prompt, czyli nasze polecenie do AI. Możecie skorzystać z prostej, ale bardzo efektywnej struktury do tego typu zadań. Mamy produkt, mamy miejsce, styl, klimat i na sam koniec dodatkowe elementy. W naszym przypadku, aby umieścić krzesło w nowoczesnym salonie, wpisuję taki prompt. Nowoczesne krzesło ustawione w minimalistycznym salonie z dużymi oknami. W dziennym świetle. I może dodajmy jeszcze do tego zielone rośliny w tle. AI wygeneruje teraz kilka wersji wizualnych. Po chwili możemy już zobaczyć gotowe propozycje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 180.0,
+          "text": "Chciałabym je wypromować, ale mam problem."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 186.0,
+          "text": "Do dyspozycji mam tylko jedno zdjęcie tego produktu na białym tle."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 199.0,
+          "text": "Normalnie byłoby to dla mnie bardzo duże ograniczenie, ale tutaj właśnie wchodzi AI i zaraz pokażę Wam krok po kroku, jak z tego prostego materiału można stworzyć pełnoprawne kreacje reklamowe."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 203.0,
+          "text": "Zaczynamy od kliknięcia w panelu w Google Ads w „Narzędzia”."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 211.0,
+          "text": "Następnie przechodzimy do sekcji „Biblioteka zasobów” i tam klikamy „nowy” i wybieramy z listy „Wygeneruj przez AI”."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 223.0,
+          "text": "Jeśli nie masz jeszcze dostępnej tej opcji, to możesz skorzystać z Gemini lub innego narzędzia do generowania grafik i następnie po prostu dodać je do panelu Google Ads do zasobów."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 227.0,
+          "text": "Teraz czas na prompt, czyli nasze polecenie do AI."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 233.0,
+          "text": "Możecie skorzystać z prostej, ale bardzo efektywnej struktury do tego typu zadań."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 240.0,
+          "text": "Mamy produkt, mamy miejsce, styl, klimat i na sam koniec dodatkowe elementy."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 246.0,
+          "text": "W naszym przypadku, aby umieścić krzesło w nowoczesnym salonie, wpisuję taki prompt."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 252.0,
+          "text": "Nowoczesne krzesło ustawione w minimalistycznym salonie z dużymi oknami."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 253.0,
+          "text": "W dziennym świetle."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 257.0,
+          "text": "I może dodajmy jeszcze do tego zielone rośliny w tle."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 262.0,
+          "text": "AI wygeneruje teraz kilka wersji wizualnych."
+        },
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 267.0,
+          "text": "Po chwili możemy już zobaczyć gotowe propozycje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 267.0,
+      "end_seconds": 353.0,
+      "start_time": "00:04:27",
+      "end_time": "00:05:53",
+      "text": "A co jeśli chcemy więcej? Możemy dodać kolejne warianty wpisując nowe prompty. Na przykład zmień tło na nowoczesne biuro, zmień kolor ścian na żółty, albo dodaj kota na krześle, bo dlaczego nie? Dzięki temu szybciej stworzymy kilka wersji tej samej reklamy, którą możemy testować w kampanii, sprawdzając, które działa najlepiej. Ale pamiętajcie, że nigdy nie robimy tego na wyczucie, tylko opieramy się na danych. Co więc warto wziąć pod uwagę? Pierwszy wskaźnik to współczynnik klikalności, czyli CTR. Pokazuje on, ile osób kliknęło w reklamę po jej obejrzeniu. Na przykład jeśli wersja z kotem na krześle ma wyższy CTR niż pozostałe, oznacza to, że bardziej przyciąga uwagę. Drugi wskaźnik to koszt pozyskania, czyli CPA. To koszt zdobycia jednego klienta. Reklama z najniższym CPA jest zazwyczaj najbardziej opłacalna. Co to oznacza w praktyce? Załóżmy, że testy pokazują, że reklama z krzesłem w minimalistycznym salonie ma najwyższy współczynnik konwersji, a ta z kotem, choć zabawna i częściej klikana, przynosi mniej sprzedaży. W takiej sytuacji większą część budżetu przeznaczymy na kampanię, która generuje najlepsze wyniki sprzedażowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 269.0,
+          "text": "A co jeśli chcemy więcej?"
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 273.0,
+          "text": "Możemy dodać kolejne warianty wpisując nowe prompty."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 284.0,
+          "text": "Na przykład zmień tło na nowoczesne biuro, zmień kolor ścian na żółty, albo dodaj kota na krześle, bo dlaczego nie?"
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 292.0,
+          "text": "Dzięki temu szybciej stworzymy kilka wersji tej samej reklamy, którą możemy testować w kampanii, sprawdzając, które działa najlepiej."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 298.0,
+          "text": "Ale pamiętajcie, że nigdy nie robimy tego na wyczucie, tylko opieramy się na danych."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 301.0,
+          "text": "Co więc warto wziąć pod uwagę?"
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 305.0,
+          "text": "Pierwszy wskaźnik to współczynnik klikalności, czyli CTR."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 310.0,
+          "text": "Pokazuje on, ile osób kliknęło w reklamę po jej obejrzeniu."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 318.0,
+          "text": "Na przykład jeśli wersja z kotem na krześle ma wyższy CTR niż pozostałe, oznacza to, że bardziej przyciąga uwagę."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 322.0,
+          "text": "Drugi wskaźnik to koszt pozyskania, czyli CPA."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 324.0,
+          "text": "To koszt zdobycia jednego klienta."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 329.0,
+          "text": "Reklama z najniższym CPA jest zazwyczaj najbardziej opłacalna."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 331.0,
+          "text": "Co to oznacza w praktyce?"
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 345.0,
+          "text": "Załóżmy, że testy pokazują, że reklama z krzesłem w minimalistycznym salonie ma najwyższy współczynnik konwersji, a ta z kotem, choć zabawna i częściej klikana, przynosi mniej sprzedaży."
+        },
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 353.0,
+          "text": "W takiej sytuacji większą część budżetu przeznaczymy na kampanię, która generuje najlepsze wyniki sprzedażowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 353.0,
+      "end_seconds": 441.0,
+      "start_time": "00:05:53",
+      "end_time": "00:07:21",
+      "text": "Pamiętaj jednak, że testowanie nie kończy się na jednej kampanii. Warto regularnie sprawdzać różne obszary, tła i komunikaty, aby stale podnosić skuteczność działań. AI pozwala bardzo szybko tworzyć kampanie dopasowane do różnych grup odbiorców. Na przykład dla rodzin, dla projektantów wnętrz, fanów minimalizmu czy dla osób pracujących z domu. Dzięki temu po prostu łatwiej osiągamy lepsze wyniki. Personalizacja reklam to dziś klucz do sukcesu. AI daje nam możliwość robienia tego na niespotykaną wcześniej skalę. Wystarczy połączyć ją z danymi, które już zbieramy, na przykład w Google Analytics 4. Wiem, że wielu z Was zbiera dane o demografii, zainteresowaniach, a nawet o tym, jakie strony przeglądają Wasi klienci. Warto to wykorzystać. Załóżmy teraz, że wiemy, że nasz produkt najczęściej kupują kobiety w wieku od 25 do 35 lat, mieszkające w dużych miastach i zainteresowane zdrowym stylem życia. Możemy poprosić AI o wygenerowanie grafiki dopasowanej do tego profilu. Weźmy na przykład taki prompt. Nowoczesne krzesło ustawione w kąciku do relaksu w minimalistycznym mieszkaniu. W stylu magazynowym, w dziennym świetle. Atmosfera spokoju i harmonii.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 358.0,
+          "text": "Pamiętaj jednak, że testowanie nie kończy się na jednej kampanii."
+        },
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 365.0,
+          "text": "Warto regularnie sprawdzać różne obszary, tła i komunikaty, aby stale podnosić skuteczność działań."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 371.0,
+          "text": "AI pozwala bardzo szybko tworzyć kampanie dopasowane do różnych grup odbiorców."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 378.0,
+          "text": "Na przykład dla rodzin, dla projektantów wnętrz, fanów minimalizmu czy dla osób pracujących z domu."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 382.0,
+          "text": "Dzięki temu po prostu łatwiej osiągamy lepsze wyniki."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 385.0,
+          "text": "Personalizacja reklam to dziś klucz do sukcesu."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 391.0,
+          "text": "AI daje nam możliwość robienia tego na niespotykaną wcześniej skalę."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 397.0,
+          "text": "Wystarczy połączyć ją z danymi, które już zbieramy, na przykład w Google Analytics 4."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 406.0,
+          "text": "Wiem, że wielu z Was zbiera dane o demografii, zainteresowaniach, a nawet o tym, jakie strony przeglądają Wasi klienci."
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 409.0,
+          "text": "Warto to wykorzystać."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 421.0,
+          "text": "Załóżmy teraz, że wiemy, że nasz produkt najczęściej kupują kobiety w wieku od 25 do 35 lat, mieszkające w dużych miastach i zainteresowane zdrowym stylem życia."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 427.0,
+          "text": "Możemy poprosić AI o wygenerowanie grafiki dopasowanej do tego profilu."
+        },
+        {
+          "start_seconds": 427.0,
+          "end_seconds": 429.0,
+          "text": "Weźmy na przykład taki prompt."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 435.0,
+          "text": "Nowoczesne krzesło ustawione w kąciku do relaksu w minimalistycznym mieszkaniu."
+        },
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 438.0,
+          "text": "W stylu magazynowym, w dziennym świetle."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 441.0,
+          "text": "Atmosfera spokoju i harmonii."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 441.0,
+      "end_seconds": 527.0,
+      "start_time": "00:07:21",
+      "end_time": "00:08:47",
+      "text": "A obok zwinięta mata do jogi, filiżanka ciepłej herbaty na małym stoliku i zielone rośliny doniczkowe. Taka grafika świetnie sprawdzi się w reklamach skierowanych do kobiet, które cenią sobie relaks, estetykę i zdrowy styl życia. Wtedy to krzesło przestaje być tylko meblem, a staje się częścią przestrzeni do odpoczynku i regeneracji. Możemy to też połączyć z tekstem reklamy, na przykład „Stwórz swoją oazę spokoju. Nowe krzesło, które pokocha Twoje ciało i umysł”. Teraz dzięki wbudowanemu w Google Ads modelowi Gemini, to, co kiedyś było tylko prostymi sugestiami, staje się teraz pełnoprawnym wsparciem w copywritingu, dostępnym bezpośrednio w panelu. To oznacza, że nie dostajemy już wyłącznie drobnych podpowiedzi czy modyfikacji tekstu. Teraz możemy generować zupełnie nowe, spersonalizowane treści od podstaw. Jak to wygląda w praktyce? Kiedy tworzymy nową kampanię, np. w kampanii Performance Max lub kampanii w sieci wyszukiwania, w polach, gdzie wpisujemy nagłówki i opisy, pojawia się nowa opcja. Zamiast pisać wszystko samodzielnie, możemy kliknąć przycisk „Wygeneruj”. W tym momencie Gemini przygotowuje propozycje treści dopasowanych do naszego produktu, grupy docelowej i celu kampanii.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 448.0,
+          "text": "A obok zwinięta mata do jogi, filiżanka ciepłej herbaty na małym stoliku i zielone rośliny doniczkowe."
+        },
+        {
+          "start_seconds": 448.0,
+          "end_seconds": 457.0,
+          "text": "Taka grafika świetnie sprawdzi się w reklamach skierowanych do kobiet, które cenią sobie relaks, estetykę i zdrowy styl życia."
+        },
+        {
+          "start_seconds": 457.0,
+          "end_seconds": 464.0,
+          "text": "Wtedy to krzesło przestaje być tylko meblem, a staje się częścią przestrzeni do odpoczynku i regeneracji."
+        },
+        {
+          "start_seconds": 464.0,
+          "end_seconds": 469.0,
+          "text": "Możemy to też połączyć z tekstem reklamy, na przykład „Stwórz swoją oazę spokoju."
+        },
+        {
+          "start_seconds": 469.0,
+          "end_seconds": 473.0,
+          "text": "Nowe krzesło, które pokocha Twoje ciało i umysł”."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 487.0,
+          "text": "Teraz dzięki wbudowanemu w Google Ads modelowi Gemini, to, co kiedyś było tylko prostymi sugestiami, staje się teraz pełnoprawnym wsparciem w copywritingu, dostępnym bezpośrednio w panelu."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 492.0,
+          "text": "To oznacza, że nie dostajemy już wyłącznie drobnych podpowiedzi czy modyfikacji tekstu."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 498.0,
+          "text": "Teraz możemy generować zupełnie nowe, spersonalizowane treści od podstaw."
+        },
+        {
+          "start_seconds": 498.0,
+          "end_seconds": 501.0,
+          "text": "Jak to wygląda w praktyce?"
+        },
+        {
+          "start_seconds": 501.0,
+          "end_seconds": 512.0,
+          "text": "Kiedy tworzymy nową kampanię, np. w kampanii Performance Max lub kampanii w sieci wyszukiwania, w polach, gdzie wpisujemy nagłówki i opisy, pojawia się nowa opcja."
+        },
+        {
+          "start_seconds": 512.0,
+          "end_seconds": 518.0,
+          "text": "Zamiast pisać wszystko samodzielnie, możemy kliknąć przycisk „Wygeneruj”."
+        },
+        {
+          "start_seconds": 518.0,
+          "end_seconds": 527.0,
+          "text": "W tym momencie Gemini przygotowuje propozycje treści dopasowanych do naszego produktu, grupy docelowej i celu kampanii."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 527.0,
+      "end_seconds": 613.0,
+      "start_time": "00:08:47",
+      "end_time": "00:10:13",
+      "text": "A co najważniejsze, te treści możemy od razu edytować, rozwijać i testować w różnych wariantach. Dlaczego to jest ważne? Po pierwsze, szybkość i skala. Przy dużej liczbie kampanii, ręczne pisanie nagłówków i opisów staje się bardzo czasochłonne. A Gemini potrafi wygenerować je w kilka chwil. A naszym zadaniem pozostaje jedynie nadzór i akceptacja. Po drugie, świeżość pomysłów. Nie oszukujmy się, po kilku godzinach pracy każdy z nas wpada w schematy. A AI potrafi rzucić coś zupełnie nowego, na co pewnie sami byśmy nigdy nie wpadli. Po trzecie, możemy wreszcie wdrożyć personalizację w naprawdę dużej skali. Gemini pozwala generować treści dopasowane do różnych grup odbiorców, segmentów, czy nawet pojedynczych zapytań w wyszukiwarce. Dzięki temu reklamy stają się bardziej dopasowane i lepiej trafiają w oczekiwania użytkowników. Dlatego właśnie generowanie tekstów przez Gemini to coś więcej niż tylko wygodne narzędzie. To Wasza przewaga strategiczna, która zmienia sposób pracy nad kampaniami. Zamiast pisać od zera, przyjmujemy rolę redaktorów i strategów. To my decydujemy, które propozycje wybrać, jak je udoskonalić i w jaki najlepszy sposób wykorzystać je w kampanii.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 527.0,
+          "end_seconds": 533.0,
+          "text": "A co najważniejsze, te treści możemy od razu edytować, rozwijać i testować w różnych wariantach."
+        },
+        {
+          "start_seconds": 533.0,
+          "end_seconds": 535.0,
+          "text": "Dlaczego to jest ważne?"
+        },
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 538.0,
+          "text": "Po pierwsze, szybkość i skala."
+        },
+        {
+          "start_seconds": 538.0,
+          "end_seconds": 544.0,
+          "text": "Przy dużej liczbie kampanii, ręczne pisanie nagłówków i opisów staje się bardzo czasochłonne."
+        },
+        {
+          "start_seconds": 544.0,
+          "end_seconds": 547.0,
+          "text": "A Gemini potrafi wygenerować je w kilka chwil."
+        },
+        {
+          "start_seconds": 547.0,
+          "end_seconds": 552.0,
+          "text": "A naszym zadaniem pozostaje jedynie nadzór i akceptacja."
+        },
+        {
+          "start_seconds": 552.0,
+          "end_seconds": 554.0,
+          "text": "Po drugie, świeżość pomysłów."
+        },
+        {
+          "start_seconds": 554.0,
+          "end_seconds": 560.0,
+          "text": "Nie oszukujmy się, po kilku godzinach pracy każdy z nas wpada w schematy."
+        },
+        {
+          "start_seconds": 560.0,
+          "end_seconds": 567.0,
+          "text": "A AI potrafi rzucić coś zupełnie nowego, na co pewnie sami byśmy nigdy nie wpadli."
+        },
+        {
+          "start_seconds": 567.0,
+          "end_seconds": 572.0,
+          "text": "Po trzecie, możemy wreszcie wdrożyć personalizację w naprawdę dużej skali."
+        },
+        {
+          "start_seconds": 572.0,
+          "end_seconds": 581.0,
+          "text": "Gemini pozwala generować treści dopasowane do różnych grup odbiorców, segmentów, czy nawet pojedynczych zapytań w wyszukiwarce."
+        },
+        {
+          "start_seconds": 581.0,
+          "end_seconds": 587.0,
+          "text": "Dzięki temu reklamy stają się bardziej dopasowane i lepiej trafiają w oczekiwania użytkowników."
+        },
+        {
+          "start_seconds": 587.0,
+          "end_seconds": 593.0,
+          "text": "Dlatego właśnie generowanie tekstów przez Gemini to coś więcej niż tylko wygodne narzędzie."
+        },
+        {
+          "start_seconds": 593.0,
+          "end_seconds": 599.0,
+          "text": "To Wasza przewaga strategiczna, która zmienia sposób pracy nad kampaniami."
+        },
+        {
+          "start_seconds": 599.0,
+          "end_seconds": 603.0,
+          "text": "Zamiast pisać od zera, przyjmujemy rolę redaktorów i strategów."
+        },
+        {
+          "start_seconds": 603.0,
+          "end_seconds": 613.0,
+          "text": "To my decydujemy, które propozycje wybrać, jak je udoskonalić i w jaki najlepszy sposób wykorzystać je w kampanii."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 613.0,
+      "end_seconds": 703.0,
+      "start_time": "00:10:13",
+      "end_time": "00:11:43",
+      "text": "Jeszcze niedawno przygotowanie grafik do kampanii Google Ads oznaczało całe sesje zdjęciowe, współpracę z grafikami, godziny pracy nad materiałami wizualnymi. To sprawiało, że liczba wariantów była ograniczona, a szybkie testowanie nowych pomysłów praktycznie niemożliwe. Personalizacja najczęściej kończyła się kompromisem między jakością a skalą. A dziś dzięki AI wygląda to zupełnie inaczej. Jak widzieliście przed chwilą, w Google Ads można w kilka minut stworzyć profesjonalne wizualizacje z jednego zdjęcia produktu. I to w różnych sceneriach, stylach i klimatach. Wystarczy dobrze napisany prompt, żeby wygenerować kilka wersji graficznych dopasowanych do różnych grup odbiorców. I to nie koniec. Wbudowany w Google Ads model Gemini to nie tylko pomocnik, ale realny partner w tworzeniu treści. Pozwala generować nagłówki i opisy, które biorą pod uwagę kontekst strony docelowej. Dzięki temu my oszczędzamy czas, a jednocześnie możemy personalizować komunikaty w dużej skali. Trzy wnioski, które chcę, żebyście zapamiętali z tej lekcji, to po pierwsze, precyzyjny prompt to podstawa. Im konkretniej opiszemy daną scenę i styl, tym AI lepiej dopasuje efekt do naszej kampanii. Personalizacja w dużej skali.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 613.0,
+          "end_seconds": 624.0,
+          "text": "Jeszcze niedawno przygotowanie grafik do kampanii Google Ads oznaczało całe sesje zdjęciowe, współpracę z grafikami, godziny pracy nad materiałami wizualnymi."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 633.0,
+          "text": "To sprawiało, że liczba wariantów była ograniczona, a szybkie testowanie nowych pomysłów praktycznie niemożliwe."
+        },
+        {
+          "start_seconds": 633.0,
+          "end_seconds": 639.0,
+          "text": "Personalizacja najczęściej kończyła się kompromisem między jakością a skalą."
+        },
+        {
+          "start_seconds": 639.0,
+          "end_seconds": 643.0,
+          "text": "A dziś dzięki AI wygląda to zupełnie inaczej."
+        },
+        {
+          "start_seconds": 643.0,
+          "end_seconds": 652.0,
+          "text": "Jak widzieliście przed chwilą, w Google Ads można w kilka minut stworzyć profesjonalne wizualizacje z jednego zdjęcia produktu."
+        },
+        {
+          "start_seconds": 652.0,
+          "end_seconds": 656.0,
+          "text": "I to w różnych sceneriach, stylach i klimatach."
+        },
+        {
+          "start_seconds": 656.0,
+          "end_seconds": 664.0,
+          "text": "Wystarczy dobrze napisany prompt, żeby wygenerować kilka wersji graficznych dopasowanych do różnych grup odbiorców."
+        },
+        {
+          "start_seconds": 664.0,
+          "end_seconds": 665.0,
+          "text": "I to nie koniec."
+        },
+        {
+          "start_seconds": 665.0,
+          "end_seconds": 673.0,
+          "text": "Wbudowany w Google Ads model Gemini to nie tylko pomocnik, ale realny partner w tworzeniu treści."
+        },
+        {
+          "start_seconds": 673.0,
+          "end_seconds": 679.0,
+          "text": "Pozwala generować nagłówki i opisy, które biorą pod uwagę kontekst strony docelowej."
+        },
+        {
+          "start_seconds": 679.0,
+          "end_seconds": 686.0,
+          "text": "Dzięki temu my oszczędzamy czas, a jednocześnie możemy personalizować komunikaty w dużej skali."
+        },
+        {
+          "start_seconds": 686.0,
+          "end_seconds": 693.0,
+          "text": "Trzy wnioski, które chcę, żebyście zapamiętali z tej lekcji, to po pierwsze, precyzyjny prompt to podstawa."
+        },
+        {
+          "start_seconds": 693.0,
+          "end_seconds": 701.0,
+          "text": "Im konkretniej opiszemy daną scenę i styl, tym AI lepiej dopasuje efekt do naszej kampanii."
+        },
+        {
+          "start_seconds": 701.0,
+          "end_seconds": 703.0,
+          "text": "Personalizacja w dużej skali."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 703.0,
+      "end_seconds": 766.0,
+      "start_time": "00:11:43",
+      "end_time": "00:12:46",
+      "text": "AI pozwala dopasować przekaz wizualny i tekstowy do różnych buyer person i szybciej testować nowe pomysły. I trzeci, bardzo istotny punkt, to AI to wsparcie, nie zastępstwo. Narzędzia pomagają, przyspieszają pracę, ale to my decydujemy, co finalnie pokażemy odbiorcom. Jeśli chcecie zobaczyć, jak to działa w praktyce, wybierzcie już teraz jedno ze swoich zdjęć produktowych i przetestujcie generowanie wizualizacji. Sprawdźcie, jak różne wersje wpływają na CTR, konwersję czy koszt kliknięcia. Eksperymentujcie z promptami, zmieniajcie tła, dodawajcie elementy. Już nawet taka drobna modyfikacja może dać Wam lepsze wyniki. Pamiętajcie, że każda kampania to okazja do testowania i uczenia się. AI pozwala robić to szybciej, taniej i skuteczniej. A Wasze reklamy mogą być nie tylko atrakcyjne wizualnie, ale przede wszystkim skuteczne. Dziękuję bardzo za uwagę i do zobaczenia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 703.0,
+          "end_seconds": 711.0,
+          "text": "AI pozwala dopasować przekaz wizualny i tekstowy do różnych buyer person i szybciej testować nowe pomysły."
+        },
+        {
+          "start_seconds": 711.0,
+          "end_seconds": 716.0,
+          "text": "I trzeci, bardzo istotny punkt, to AI to wsparcie, nie zastępstwo."
+        },
+        {
+          "start_seconds": 716.0,
+          "end_seconds": 723.0,
+          "text": "Narzędzia pomagają, przyspieszają pracę, ale to my decydujemy, co finalnie pokażemy odbiorcom."
+        },
+        {
+          "start_seconds": 723.0,
+          "end_seconds": 732.0,
+          "text": "Jeśli chcecie zobaczyć, jak to działa w praktyce, wybierzcie już teraz jedno ze swoich zdjęć produktowych i przetestujcie generowanie wizualizacji."
+        },
+        {
+          "start_seconds": 732.0,
+          "end_seconds": 737.0,
+          "text": "Sprawdźcie, jak różne wersje wpływają na CTR, konwersję czy koszt kliknięcia."
+        },
+        {
+          "start_seconds": 737.0,
+          "end_seconds": 742.0,
+          "text": "Eksperymentujcie z promptami, zmieniajcie tła, dodawajcie elementy."
+        },
+        {
+          "start_seconds": 742.0,
+          "end_seconds": 746.0,
+          "text": "Już nawet taka drobna modyfikacja może dać Wam lepsze wyniki."
+        },
+        {
+          "start_seconds": 746.0,
+          "end_seconds": 751.0,
+          "text": "Pamiętajcie, że każda kampania to okazja do testowania i uczenia się."
+        },
+        {
+          "start_seconds": 751.0,
+          "end_seconds": 755.0,
+          "text": "AI pozwala robić to szybciej, taniej i skuteczniej."
+        },
+        {
+          "start_seconds": 755.0,
+          "end_seconds": 761.0,
+          "text": "A Wasze reklamy mogą być nie tylko atrakcyjne wizualnie, ale przede wszystkim skuteczne."
+        },
+        {
+          "start_seconds": 761.0,
+          "end_seconds": 766.0,
+          "text": "Dziękuję bardzo za uwagę i do zobaczenia."
+        }
+      ]
+    }
+  ]
+}

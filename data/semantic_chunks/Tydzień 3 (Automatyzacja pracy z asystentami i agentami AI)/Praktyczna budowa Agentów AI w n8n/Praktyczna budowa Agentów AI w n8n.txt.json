@@ -1,0 +1,2093 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Praktyczna budowa Agentów AI w n8n",
+    "video_name": "Praktyczna budowa Agentów AI w n8n.txt",
+    "chunks_number": 33,
+    "segments_source_count": 342
+  },
+  "chunking_config": {
+    "initial_segments": 342,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Cześć, nazywam się Daniel i będę chciał dzisiaj opowiedzieć Ci, jak budować narzędzia wykorzystujące agentów AI do automatyzacji procesów biznesowych. Czym jest platforma N8N? Najłatwiej będzie, jak pokażę Ci stronę internetową N8N. W wyszukiwarkę internetową wpisuję n8n.io. N8N to elastyczne narzędzie do automatyzacji, które pozwala łączyć ze sobą różne aplikacje i usługi, by wykonywały powtarzalne zadania za Ciebie, w pełni automatycznie. Za pomocą N8N możesz tworzyć przepływy prac, tak zwane workflow, które są ciągami kroków realizującymi konkretne procesy czynności bez Twojej ingerencji. Również przy wykorzystaniu agentów AI. Jeżeli zbudujemy odpowiedni przepływ prac w N8N, możemy po otrzymaniu e-mail z fakturą automatycznie pobrać załącznik, zapisać go na Google Drive, odczytać dane z dokumentu i zaktualizować arkusz kalkulacyjny. A to wszystko bez ręcznej ingerencji. Raz zbudowany przepływ prac może być wykorzystywany wiele razy. Jak korzystać z N8N? N8N posiada dwa tryby prac. Pierwszy typ prac to praca w chmurze, to znaczy usługi N8N Cloud, gdzie infrastrukturą, aktualizacjami i bezpieczeństwem zajmuje się dostawca. Oraz lokalnie możesz zainstalować platformę N8N na swoim komputerze lub serwerze.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 16.0,
+          "text": "Cześć, nazywam się Daniel i będę chciał dzisiaj opowiedzieć Ci, jak budować narzędzia wykorzystujące agentów AI do automatyzacji procesów biznesowych."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 18.0,
+          "text": "Czym jest platforma N8N?"
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 21.0,
+          "text": "Najłatwiej będzie, jak pokażę Ci stronę internetową N8N."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 27.0,
+          "text": "W wyszukiwarkę internetową wpisuję n8n.io."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 39.0,
+          "text": "N8N to elastyczne narzędzie do automatyzacji, które pozwala łączyć ze sobą różne aplikacje i usługi, by wykonywały powtarzalne zadania za Ciebie, w pełni automatycznie."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 50.0,
+          "text": "Za pomocą N8N możesz tworzyć przepływy prac, tak zwane workflow, które są ciągami kroków realizującymi konkretne procesy czynności bez Twojej ingerencji."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 54.0,
+          "text": "Również przy wykorzystaniu agentów AI."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 67.0,
+          "text": "Jeżeli zbudujemy odpowiedni przepływ prac w N8N, możemy po otrzymaniu e-mail z fakturą automatycznie pobrać załącznik, zapisać go na Google Drive, odczytać dane z dokumentu i zaktualizować arkusz kalkulacyjny."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 70.0,
+          "text": "A to wszystko bez ręcznej ingerencji."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 74.0,
+          "text": "Raz zbudowany przepływ prac może być wykorzystywany wiele razy."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 76.0,
+          "text": "Jak korzystać z N8N?"
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 79.0,
+          "text": "N8N posiada dwa tryby prac."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 89.0,
+          "text": "Pierwszy typ prac to praca w chmurze, to znaczy usługi N8N Cloud, gdzie infrastrukturą, aktualizacjami i bezpieczeństwem zajmuje się dostawca."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 96.0,
+          "text": "Oraz lokalnie możesz zainstalować platformę N8N na swoim komputerze lub serwerze."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 184.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:04",
+      "text": "Pamiętaj, N8N jest rozwiązaniem typu open source. Ikonką w prawym górnym rogu GitHub możesz przejść do repozytorium z kodem źródłowym, podejrzeć go, pobrać i zainstalować na swojej lokalnej maszynie. W ramach tego modułu będę wykorzystywał darmową 14-dniową wersję platformy chmurowej. Z czym możemy połączyć N8N? Wspomniałem już, że N8N łączy się z różnymi aplikacjami i usługami, tworząc przepływy prac. N8N obsługuje ponad tysiąc gotowych integracji, które obejmują najpopularniejsze narzędzia używane w biznesie, od poczty e-mail przez arkusz kalkulacyjny, bazy danych, systemy CRM, platformy AI czy narzędzia wykorzystywane przez programistów. Ale pamiętaj, nie musisz być programistą, żeby zbudować pełen przepływ prac. Wystarczy, że wybierzesz z listy potrzebne aplikacje, połączysz je do swojego konta i N8N zajmie się całą resztą. Co więcej, jeśli dana usługa nie ma dedykowanego węzła, możesz użyć uniwersalnego protokołu HTTP request. Uwaga, użyłem pojęcia węzeł. Będę go bardzo często dzisiaj wykorzystywał do budowy przepływów prac. Z jakimi aplikacjami platforma N8N może się integrować? E-mail i komunikacja – na przykład Gmail i Outlook. Pliki i chmura – Google Drive, Dropbox. Bazy danych i arkusze - Google Sheets, MySQL, PostgreSQL CRM i sprzedaż - Pipedrive, Salesforce.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 100.0,
+          "text": "Pamiętaj, N8N jest rozwiązaniem typu open source."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 109.0,
+          "text": "Ikonką w prawym górnym rogu GitHub możesz przejść do repozytorium z kodem źródłowym, podejrzeć go, pobrać i zainstalować na swojej lokalnej maszynie."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 115.0,
+          "text": "W ramach tego modułu będę wykorzystywał darmową 14-dniową wersję platformy chmurowej."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 118.0,
+          "text": "Z czym możemy połączyć N8N?"
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 126.0,
+          "text": "Wspomniałem już, że N8N łączy się z różnymi aplikacjami i usługami, tworząc przepływy prac."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 141.0,
+          "text": "N8N obsługuje ponad tysiąc gotowych integracji, które obejmują najpopularniejsze narzędzia używane w biznesie, od poczty e-mail przez arkusz kalkulacyjny, bazy danych, systemy CRM, platformy AI czy narzędzia wykorzystywane przez programistów."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 145.0,
+          "text": "Ale pamiętaj, nie musisz być programistą, żeby zbudować pełen przepływ prac."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 153.0,
+          "text": "Wystarczy, że wybierzesz z listy potrzebne aplikacje, połączysz je do swojego konta i N8N zajmie się całą resztą."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 161.0,
+          "text": "Co więcej, jeśli dana usługa nie ma dedykowanego węzła, możesz użyć uniwersalnego protokołu HTTP request."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 163.0,
+          "text": "Uwaga, użyłem pojęcia węzeł."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 167.0,
+          "text": "Będę go bardzo często dzisiaj wykorzystywał do budowy przepływów prac."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 170.0,
+          "text": "Z jakimi aplikacjami platforma N8N może się integrować?"
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 173.0,
+          "text": "E-mail i komunikacja – na przykład Gmail i Outlook."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 176.0,
+          "text": "Pliki i chmura – Google Drive, Dropbox."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 184.0,
+          "text": "Bazy danych i arkusze - Google Sheets, MySQL, PostgreSQL CRM i sprzedaż - Pipedrive, Salesforce."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 184.0,
+      "end_seconds": 272.0,
+      "start_time": "00:03:04",
+      "end_time": "00:04:32",
+      "text": "Marketing - na przykład Facebook Ads. Płatności i finanse - Stripe, PayPal. AI i przetwarzanie danych - OpenAI, Gemini oraz cała gama narzędzi programistycznych, GitHub, GitLab, Bitbucket. Czy to jedyne rozwiązanie na rynku? Na rynku znajdziesz wiele narzędzi do automatyzacji. Od bardzo prostych po zaawansowane platformy dla dużych firm. Jedną z alternatyw jest platforma Make. Make to również bardzo potężne narzędzie z wizualnym edytorem, które pozwala tworzyć złożone automatyzacje z setkami integracji. Dlaczego ja wykorzystuję N8N? Przede wszystkim elastyczność. Możesz używać platformy w chmurze lub jeżeli jest taki kontekst projektowy, lokalnie. N8N obsługuje ponad 1000 aplikacji i pozwala na komunikację z dowolnym API. Nie musisz od razu przechodzić na płatne plany, by zbudować realnie działające przepływy prac. No i społeczność. N8N to projekt open source, wspierany przez dużą społeczność twórców i użytkowników. Przejdźmy do interfejsu N8N. Jeżeli nigdy nie korzystałeś z tej platformy, kliknij przycisk GET STARTED w prawym górnym rogu. Na tej podstronie zobaczysz formularz rejestracyjny do platformy. Jeżeli uzupełnisz wszystkie pola, będziesz mógł rozpocząć swój 14-dniowy okres próbny. W moim przypadku ja już mam konto na platformie N8N, a więc wystarczy, że kliknę przycisk SIGN IN.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 187.0,
+          "text": "Marketing - na przykład Facebook Ads."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 189.0,
+          "text": "Płatności i finanse - Stripe, PayPal."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 198.0,
+          "text": "AI i przetwarzanie danych - OpenAI, Gemini oraz cała gama narzędzi programistycznych, GitHub, GitLab, Bitbucket."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 200.0,
+          "text": "Czy to jedyne rozwiązanie na rynku?"
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 203.0,
+          "text": "Na rynku znajdziesz wiele narzędzi do automatyzacji."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 206.0,
+          "text": "Od bardzo prostych po zaawansowane platformy dla dużych firm."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 209.0,
+          "text": "Jedną z alternatyw jest platforma Make."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 217.0,
+          "text": "Make to również bardzo potężne narzędzie z wizualnym edytorem, które pozwala tworzyć złożone automatyzacje z setkami integracji."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 220.0,
+          "text": "Dlaczego ja wykorzystuję N8N?"
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 222.0,
+          "text": "Przede wszystkim elastyczność."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 227.0,
+          "text": "Możesz używać platformy w chmurze lub jeżeli jest taki kontekst projektowy, lokalnie."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 234.0,
+          "text": "N8N obsługuje ponad 1000 aplikacji i pozwala na komunikację z dowolnym API."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 240.0,
+          "text": "Nie musisz od razu przechodzić na płatne plany, by zbudować realnie działające przepływy prac."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 241.0,
+          "text": "No i społeczność."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 246.0,
+          "text": "N8N to projekt open source, wspierany przez dużą społeczność twórców i użytkowników."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 249.0,
+          "text": "Przejdźmy do interfejsu N8N."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 256.0,
+          "text": "Jeżeli nigdy nie korzystałeś z tej platformy, kliknij przycisk GET STARTED w prawym górnym rogu."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 259.0,
+          "text": "Na tej podstronie zobaczysz formularz rejestracyjny do platformy."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 264.0,
+          "text": "Jeżeli uzupełnisz wszystkie pola, będziesz mógł rozpocząć swój 14-dniowy okres próbny."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 272.0,
+          "text": "W moim przypadku ja już mam konto na platformie N8N, a więc wystarczy, że kliknę przycisk SIGN IN."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 272.0,
+      "end_seconds": 357.0,
+      "start_time": "00:04:32",
+      "end_time": "00:05:57",
+      "text": "Po uruchomieniu platformy N8N widzisz swoją stronę główną z listą wszystkich swoich przepływów prac - WORKFLOW. Po lewej stronie masz dostępny panel sterujący. Na początek proponuję załóżmy swój pierwszy projekt. Ważną informacją jest, że wszystkie przepływy, poświadczenia, egzekucje przepływów oraz ustawienia, możesz przygotowywać na poziomie właśnie tego projektu. W ramach jednego projektu wszystkie przepływy będą korzystały ze wspólnych zasobów. Najwięcej czasu dzisiaj spędzimy w edytorze N8N, w tak zwanej canvie N8N. Jeżeli klikniesz CREATE WORKFLOW, przenosisz się do serca całego narzędzia, edytora. Po lewej stronie edytora dostępny jest panel boczny, takie centrum sterowania. Na samej górze jest przycisk OVERVIEW, który w dowolnym momencie przenosi Cię z powrotem na stronę główną. Poniżej znajdziesz dostęp do szablonów, ustawień, poświadczeń, integracji i zakładki z informacjami o wykonanych workflow. Na górze ekranu jest pasek narzędzi, w którym możesz nadawać nazwę swojego przepływu prac, włączać tagi, włączać, wyłączać przepływ, zapisywać go oraz podejrzeć historię wersji. Centralną część zajmuje canvas, płótno, na którym będziesz budował swój proces.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 280.0,
+          "text": "Po uruchomieniu platformy N8N widzisz swoją stronę główną z listą wszystkich swoich przepływów prac - WORKFLOW."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 282.0,
+          "text": "Po lewej stronie masz dostępny panel sterujący."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 286.0,
+          "text": "Na początek proponuję załóżmy swój pierwszy projekt."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 296.0,
+          "text": "Ważną informacją jest, że wszystkie przepływy, poświadczenia, egzekucje przepływów oraz ustawienia, możesz przygotowywać na poziomie właśnie tego projektu."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 302.0,
+          "text": "W ramach jednego projektu wszystkie przepływy będą korzystały ze wspólnych zasobów."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 308.0,
+          "text": "Najwięcej czasu dzisiaj spędzimy w edytorze N8N, w tak zwanej canvie N8N."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 314.0,
+          "text": "Jeżeli klikniesz CREATE WORKFLOW, przenosisz się do serca całego narzędzia, edytora."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 319.0,
+          "text": "Po lewej stronie edytora dostępny jest panel boczny, takie centrum sterowania."
+        },
+        {
+          "start_seconds": 319.0,
+          "end_seconds": 326.0,
+          "text": "Na samej górze jest przycisk OVERVIEW, który w dowolnym momencie przenosi Cię z powrotem na stronę główną."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 334.0,
+          "text": "Poniżej znajdziesz dostęp do szablonów, ustawień, poświadczeń, integracji i zakładki z informacjami o wykonanych workflow."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 350.0,
+          "text": "Na górze ekranu jest pasek narzędzi, w którym możesz nadawać nazwę swojego przepływu prac, włączać tagi, włączać, wyłączać przepływ, zapisywać go oraz podejrzeć historię wersji."
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 357.0,
+          "text": "Centralną część zajmuje canvas, płótno, na którym będziesz budował swój proces."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 357.0,
+      "end_seconds": 447.0,
+      "start_time": "00:05:57",
+      "end_time": "00:07:27",
+      "text": "Tu ustawiasz węzły, nody, łączysz je strzałkami i ustalasz, co ma się dziać po kolei. Węzły to takie klocki Twojej automatyzacji. Węzły stanowią podstawowe elementy workflow. Każdy ma swoją rolę. Może pobierać dane, przetwarzać je, wysyłać dalej. Dzielimy je na takie cztery główne grupy. Trigger nodes to są węzły, które uruchamiają cały przepływ, reagują na zdarzenie, np. e-mail, plik w chmurze, harmonogram. To są action nodes, które pracują z zewnętrznymi aplikacjami, na przykład pobierają, edytują i wysyłają dane, wywołują zdarzenia. Core nodes to są uniwersalne funkcje, logika, harmonogram czy wywołanie jakiegoś API. Oraz ostatnia grupa to cluster nodes. To są grupy węzłów, które współpracują ze sobą, w szczególności właśnie w przepływach związanych z agentami AI. Jak je znaleźć i dodać? Po prawej stronie interfejsu edytora jest panel węzłów, katalog wszystkich dostępnych elementów. Otwórz go klikając przyciskiem plus na płótnie, przy istniejącym węźle lub wciskając przycisk tab. Możesz wyszukać węzeł po nazwie, przejrzeć kategorie takie jak trigger, data transformation czy AI. Aby go wybrać, przyciągnij na płótno lub kliknij, a pojawi się bezpośrednio po aktualnie zaznaczonym węźle. Potem wystarczy połączyć je strzałkami w odpowiedniej kolejności i gotowe. Proces zaczyna nabierać kształtu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 363.0,
+          "text": "Tu ustawiasz węzły, nody, łączysz je strzałkami i ustalasz, co ma się dziać po kolei."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 366.0,
+          "text": "Węzły to takie klocki Twojej automatyzacji."
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 369.0,
+          "text": "Węzły stanowią podstawowe elementy workflow."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 371.0,
+          "text": "Każdy ma swoją rolę."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 374.0,
+          "text": "Może pobierać dane, przetwarzać je, wysyłać dalej."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 377.0,
+          "text": "Dzielimy je na takie cztery główne grupy."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 387.0,
+          "text": "Trigger nodes to są węzły, które uruchamiają cały przepływ, reagują na zdarzenie, np. e-mail, plik w chmurze, harmonogram."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 396.0,
+          "text": "To są action nodes, które pracują z zewnętrznymi aplikacjami, na przykład pobierają, edytują i wysyłają dane, wywołują zdarzenia."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 402.0,
+          "text": "Core nodes to są uniwersalne funkcje, logika, harmonogram czy wywołanie jakiegoś API."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 404.0,
+          "text": "Oraz ostatnia grupa to cluster nodes."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 412.0,
+          "text": "To są grupy węzłów, które współpracują ze sobą, w szczególności właśnie w przepływach związanych z agentami AI."
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 414.0,
+          "text": "Jak je znaleźć i dodać?"
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 419.0,
+          "text": "Po prawej stronie interfejsu edytora jest panel węzłów, katalog wszystkich dostępnych elementów."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 426.0,
+          "text": "Otwórz go klikając przyciskiem plus na płótnie, przy istniejącym węźle lub wciskając przycisk tab."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 433.0,
+          "text": "Możesz wyszukać węzeł po nazwie, przejrzeć kategorie takie jak trigger, data transformation czy AI."
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 441.0,
+          "text": "Aby go wybrać, przyciągnij na płótno lub kliknij, a pojawi się bezpośrednio po aktualnie zaznaczonym węźle."
+        },
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 445.0,
+          "text": "Potem wystarczy połączyć je strzałkami w odpowiedniej kolejności i gotowe."
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 447.0,
+          "text": "Proces zaczyna nabierać kształtu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 447.0,
+      "end_seconds": 531.0,
+      "start_time": "00:07:27",
+      "end_time": "00:08:51",
+      "text": "Kiedy najedziesz kursorem na węzeł, na płótnie pojawi się mały zestaw ikonek. To taki mini pulpit sterowania dla jednego z elementów. Są tam execute step, pozwala uruchamiać tylko ten węzeł, żeby sprawdzić jak działa, bez konieczności uruchomienia całego przepływu. Deactivate, activate, włącza lub wyłącza węzeł, jeżeli go już tymczasowo nie potrzebujesz. Oraz Delete usuwa węzeł z płótna na stałe. Obok znajdziesz też ikonkę z trzema kropkami. To menu kontekstowe. Kryje dodatkowe opcje, które zależą od typu węzła, np. duplikowanie, edycję ustawień, czy szybki podgląd danych, które przechodzą przez dany węzeł. Dzięki temu możesz w kilka sekund przetestować fragment automatyzacji, wyłączyć coś lub na próbę włączyć albo od razu poprawić konfigurację, bez przechodzenia przez cały przepływ prac. Samo ustawianie węzłów to dopiero połowa drogi. Żeby mogły działać, muszą mieć dostęp do aplikacji i usług zewnętrznych, z którymi chcesz się zintegrować. W N8N robi się to poprzez poświadczenia, tak zwane credentials. Jak tworzyć poświadczenia credentials? Aby N8N mogło wykonywać akcje w zewnętrznych usługach, na przykład pobrać pliki z Google Drive, czy zapisać dane w Google Sheets, musisz najpierw autoryzować połączenie, czyli dodać poświadczenie, tak zwany credential.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 447.0,
+          "end_seconds": 452.0,
+          "text": "Kiedy najedziesz kursorem na węzeł, na płótnie pojawi się mały zestaw ikonek."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 455.0,
+          "text": "To taki mini pulpit sterowania dla jednego z elementów."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 465.0,
+          "text": "Są tam execute step, pozwala uruchamiać tylko ten węzeł, żeby sprawdzić jak działa, bez konieczności uruchomienia całego przepływu."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 471.0,
+          "text": "Deactivate, activate, włącza lub wyłącza węzeł, jeżeli go już tymczasowo nie potrzebujesz."
+        },
+        {
+          "start_seconds": 471.0,
+          "end_seconds": 474.0,
+          "text": "Oraz Delete usuwa węzeł z płótna na stałe."
+        },
+        {
+          "start_seconds": 474.0,
+          "end_seconds": 477.0,
+          "text": "Obok znajdziesz też ikonkę z trzema kropkami."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 479.0,
+          "text": "To menu kontekstowe."
+        },
+        {
+          "start_seconds": 479.0,
+          "end_seconds": 488.0,
+          "text": "Kryje dodatkowe opcje, które zależą od typu węzła, np. duplikowanie, edycję ustawień, czy szybki podgląd danych, które przechodzą przez dany węzeł."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 499.0,
+          "text": "Dzięki temu możesz w kilka sekund przetestować fragment automatyzacji, wyłączyć coś lub na próbę włączyć albo od razu poprawić konfigurację, bez przechodzenia przez cały przepływ prac."
+        },
+        {
+          "start_seconds": 499.0,
+          "end_seconds": 503.0,
+          "text": "Samo ustawianie węzłów to dopiero połowa drogi."
+        },
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 509.0,
+          "text": "Żeby mogły działać, muszą mieć dostęp do aplikacji i usług zewnętrznych, z którymi chcesz się zintegrować."
+        },
+        {
+          "start_seconds": 509.0,
+          "end_seconds": 513.0,
+          "text": "W N8N robi się to poprzez poświadczenia, tak zwane credentials."
+        },
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 517.0,
+          "text": "Jak tworzyć poświadczenia credentials?"
+        },
+        {
+          "start_seconds": 517.0,
+          "end_seconds": 531.0,
+          "text": "Aby N8N mogło wykonywać akcje w zewnętrznych usługach, na przykład pobrać pliki z Google Drive, czy zapisać dane w Google Sheets, musisz najpierw autoryzować połączenie, czyli dodać poświadczenie, tak zwany credential."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 531.0,
+      "end_seconds": 612.0,
+      "start_time": "00:08:51",
+      "end_time": "00:10:12",
+      "text": "Dzięki nim, poświadczeniom, platforma zyskuje dostęp do Twoich kont w aplikacjach i może wykonywać operacje w Twoim imieniu, bez konieczności każdorazowego logowania się. Jak się dodaje poświadczenia w platformie N8N? Wejdź w zakładkę CREDENTIALS w panelu pośrodku. Kliknij NEW CREDENTIAL i wybierz usługę, z którą chcesz się połączyć, na przykład Google Drive. W zależności od typu połączenia podasz API Key, dane logowania lub wykonasz autoryzację przez przeglądarkę. Pamiętaj, jeżeli napotkałeś problem z integracją, z którąkolwiek usług, możesz zawsze sprawdzić dokumentację tego API, która została przygotowana przez N8N. Tutaj dla przykładu zobaczmy dokumentację dla OAuth2, wykorzystywane przez usługi Google. Dla usług Google, np. Drive, Gmail, potrzebujesz konfiguracji projektu w Google Cloud Console i włączenia odpowiednich API. Pokażę Ci teraz krok po kroku, jak to zrobić. Przede wszystkim należy przejść do serwisu cloud.google.com i zalogować się na twoje konto Google.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 531.0,
+          "end_seconds": 543.0,
+          "text": "Dzięki nim, poświadczeniom, platforma zyskuje dostęp do Twoich kont w aplikacjach i może wykonywać operacje w Twoim imieniu, bez konieczności każdorazowego logowania się."
+        },
+        {
+          "start_seconds": 543.0,
+          "end_seconds": 547.0,
+          "text": "Jak się dodaje poświadczenia w platformie N8N?"
+        },
+        {
+          "start_seconds": 547.0,
+          "end_seconds": 552.0,
+          "text": "Wejdź w zakładkę CREDENTIALS w panelu pośrodku."
+        },
+        {
+          "start_seconds": 552.0,
+          "end_seconds": 559.0,
+          "text": "Kliknij NEW CREDENTIAL i wybierz usługę, z którą chcesz się połączyć, na przykład Google Drive."
+        },
+        {
+          "start_seconds": 559.0,
+          "end_seconds": 568.0,
+          "text": "W zależności od typu połączenia podasz API Key, dane logowania lub wykonasz autoryzację przez przeglądarkę."
+        },
+        {
+          "start_seconds": 568.0,
+          "end_seconds": 578.0,
+          "text": "Pamiętaj, jeżeli napotkałeś problem z integracją, z którąkolwiek usług, możesz zawsze sprawdzić dokumentację tego API, która została przygotowana przez N8N."
+        },
+        {
+          "start_seconds": 578.0,
+          "end_seconds": 586.0,
+          "text": "Tutaj dla przykładu zobaczmy dokumentację dla OAuth2, wykorzystywane przez usługi Google."
+        },
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 595.0,
+          "text": "Dla usług Google, np. Drive, Gmail, potrzebujesz konfiguracji projektu w Google Cloud Console i włączenia odpowiednich API."
+        },
+        {
+          "start_seconds": 595.0,
+          "end_seconds": 598.0,
+          "text": "Pokażę Ci teraz krok po kroku, jak to zrobić."
+        },
+        {
+          "start_seconds": 598.0,
+          "end_seconds": 612.0,
+          "text": "Przede wszystkim należy przejść do serwisu cloud.google.com i zalogować się na twoje konto Google."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 612.0,
+      "end_seconds": 693.0,
+      "start_time": "00:10:12",
+      "end_time": "00:11:33",
+      "text": "W prawym górnym rogu, jeżeli jesteś już zalogowany/zalogowana, znajdziesz przycisk CONSOLE. Na górze po lewej stronie wybieramy ikonkę z opcją NEW PROJECT, nowy projekt. Projektowi należy nadać nazwę. Ja nazwę N8N Google. I następnie kliknąć CREATE – utwórz. Po krótkiej chwili oczekiwania na załadowanie projektu, należy upewnić się, że nowo utworzony projekt jest właśnie wybrany. Następnie w menu nawigacyjnym po lewej stronie należy przejść do APIs and Services, interfejsy API i usługi, i wybrać Enabled APIs and Services, włączone interfejsy API i usługi. W górnej części strony należy kliknąć Enabled API and Services, włącz interfejsy API i usługi. I teraz w wyszukiwarce należy wyszukać i włączyć wymagane interfejsy API.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 625.0,
+          "text": "W prawym górnym rogu, jeżeli jesteś już zalogowany/zalogowana, znajdziesz przycisk CONSOLE."
+        },
+        {
+          "start_seconds": 625.0,
+          "end_seconds": 635.0,
+          "text": "Na górze po lewej stronie wybieramy ikonkę z opcją NEW PROJECT, nowy projekt."
+        },
+        {
+          "start_seconds": 635.0,
+          "end_seconds": 637.0,
+          "text": "Projektowi należy nadać nazwę."
+        },
+        {
+          "start_seconds": 637.0,
+          "end_seconds": 642.0,
+          "text": "Ja nazwę N8N Google."
+        },
+        {
+          "start_seconds": 642.0,
+          "end_seconds": 658.0,
+          "text": "I następnie kliknąć CREATE – utwórz."
+        },
+        {
+          "start_seconds": 658.0,
+          "end_seconds": 665.0,
+          "text": "Po krótkiej chwili oczekiwania na załadowanie projektu, należy upewnić się, że nowo utworzony projekt jest właśnie wybrany."
+        },
+        {
+          "start_seconds": 665.0,
+          "end_seconds": 678.0,
+          "text": "Następnie w menu nawigacyjnym po lewej stronie należy przejść do APIs and Services, interfejsy API i usługi, i wybrać Enabled APIs and Services, włączone interfejsy API i usługi."
+        },
+        {
+          "start_seconds": 678.0,
+          "end_seconds": 686.0,
+          "text": "W górnej części strony należy kliknąć Enabled API and Services, włącz interfejsy API i usługi."
+        },
+        {
+          "start_seconds": 686.0,
+          "end_seconds": 693.0,
+          "text": "I teraz w wyszukiwarce należy wyszukać i włączyć wymagane interfejsy API."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 693.0,
+      "end_seconds": 782.0,
+      "start_time": "00:11:33",
+      "end_time": "00:13:02",
+      "text": "W przypadku pierwszego przykładu, o którym będę zaraz opowiadał, należy wybrać Google Drive API oraz Google Sheets API. Następnie przejdź ponownie do zakładki API & Services. Tym razem do zakładki OAuth CONSENT SCREEN. Ekran zgody OAuth. Należy kliknąć GET STARTED, rozpocznij. W części App Information podajemy dowolną nazwę aplikacji i adres e-mail użyty przy zakładaniu konta. W części Audience należy wybrać opcję External, zewnętrzny. Będziemy chcieli łączyć się z zewnętrznymi usługami. W części Contact Information ponownie podajemy adres e-mail. Następnie możemy kliknąć CREATE OAUTH CLIENT.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 693.0,
+          "end_seconds": 732.0,
+          "text": "W przypadku pierwszego przykładu, o którym będę zaraz opowiadał, należy wybrać Google Drive API oraz Google Sheets API."
+        },
+        {
+          "start_seconds": 732.0,
+          "end_seconds": 736.0,
+          "text": "Następnie przejdź ponownie do zakładki API & Services."
+        },
+        {
+          "start_seconds": 736.0,
+          "end_seconds": 743.0,
+          "text": "Tym razem do zakładki OAuth CONSENT SCREEN. Ekran zgody OAuth."
+        },
+        {
+          "start_seconds": 743.0,
+          "end_seconds": 747.0,
+          "text": "Należy kliknąć GET STARTED, rozpocznij."
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 758.0,
+          "text": "W części App Information podajemy dowolną nazwę aplikacji i adres e-mail użyty przy zakładaniu konta."
+        },
+        {
+          "start_seconds": 758.0,
+          "end_seconds": 762.0,
+          "text": "W części Audience należy wybrać opcję External, zewnętrzny."
+        },
+        {
+          "start_seconds": 762.0,
+          "end_seconds": 766.0,
+          "text": "Będziemy chcieli łączyć się z zewnętrznymi usługami."
+        },
+        {
+          "start_seconds": 766.0,
+          "end_seconds": 779.0,
+          "text": "W części Contact Information ponownie podajemy adres e-mail."
+        },
+        {
+          "start_seconds": 779.0,
+          "end_seconds": 782.0,
+          "text": "Następnie możemy kliknąć CREATE OAUTH CLIENT."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 782.0,
+      "end_seconds": 865.0,
+      "start_time": "00:13:02",
+      "end_time": "00:14:25",
+      "text": "Przycisk po prawej stronie. Teraz uzupełniamy dane. W pierwszym polu wybieramy WEB APPLICATION. Pole AUTHORIZE REDIRECT URLs należy uzyskać ze strony N8N. Można stworzyć dowolny węzeł Google i w jego zakładce, klikając ikonkę z ołówkiem obok CREDENTIAL TO CONNECT WITH, znajduje się potrzebny link w sekcji OAUTH REDIRECT URL. Przeklejam link i klikam CREATE. Z wyskakującego okienka kopiujemy Client ID i Client Secret. Pamiętaj, że są to dane poufne, których nie powinieneś udostępniać osobom trzecim. Skopiowane dane przeklejam do okienka, skąd uzyskałem przed chwilą OAUTH REDIRECT KEY URL na platformie N8n. Pamiętaj, w niektórych przypadkach integracji przydatne jest, żebyś dodał swój adres e-mail do grupy testowej w ramach konsoli Google. W poprzednich krokach pokazałem Ci, jak dodać poświadczenia Google. To niezbędny etap, by N8n mogło komunikować się z usługami takimi jak Google Drive, Google Sheets czy Gmail.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 782.0,
+          "end_seconds": 784.0,
+          "text": "Przycisk po prawej stronie."
+        },
+        {
+          "start_seconds": 784.0,
+          "end_seconds": 786.0,
+          "text": "Teraz uzupełniamy dane."
+        },
+        {
+          "start_seconds": 786.0,
+          "end_seconds": 789.0,
+          "text": "W pierwszym polu wybieramy WEB APPLICATION."
+        },
+        {
+          "start_seconds": 789.0,
+          "end_seconds": 795.0,
+          "text": "Pole AUTHORIZE REDIRECT URLs należy uzyskać ze strony N8N."
+        },
+        {
+          "start_seconds": 795.0,
+          "end_seconds": 815.0,
+          "text": "Można stworzyć dowolny węzeł Google i w jego zakładce, klikając ikonkę z ołówkiem obok CREDENTIAL TO CONNECT WITH, znajduje się potrzebny link w sekcji OAUTH REDIRECT URL."
+        },
+        {
+          "start_seconds": 815.0,
+          "end_seconds": 820.0,
+          "text": "Przeklejam link i klikam CREATE."
+        },
+        {
+          "start_seconds": 820.0,
+          "end_seconds": 824.0,
+          "text": "Z wyskakującego okienka kopiujemy Client ID i Client Secret."
+        },
+        {
+          "start_seconds": 824.0,
+          "end_seconds": 831.0,
+          "text": "Pamiętaj, że są to dane poufne, których nie powinieneś udostępniać osobom trzecim."
+        },
+        {
+          "start_seconds": 831.0,
+          "end_seconds": 843.0,
+          "text": "Skopiowane dane przeklejam do okienka, skąd uzyskałem przed chwilą OAUTH REDIRECT KEY URL na platformie N8n."
+        },
+        {
+          "start_seconds": 843.0,
+          "end_seconds": 852.0,
+          "text": "Pamiętaj, w niektórych przypadkach integracji przydatne jest, żebyś dodał swój adres e-mail do grupy testowej w ramach konsoli Google."
+        },
+        {
+          "start_seconds": 852.0,
+          "end_seconds": 857.0,
+          "text": "W poprzednich krokach pokazałem Ci, jak dodać poświadczenia Google."
+        },
+        {
+          "start_seconds": 857.0,
+          "end_seconds": 865.0,
+          "text": "To niezbędny etap, by N8n mogło komunikować się z usługami takimi jak Google Drive, Google Sheets czy Gmail."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 865.0,
+      "end_seconds": 953.0,
+      "start_time": "00:14:25",
+      "end_time": "00:15:53",
+      "text": "Przykład integracji, którą pokazałem, opiera się na Google Cloud, ale schemat wygląda bardzo podobnie dla większości integracji zewnętrznych API. Niezależnie, czy chcesz połączyć Slacka, Dropboxa, Gemini czy dowolny inny system, zazwyczaj powinieneś zalogować się do zewnętrznej usługi, np. Google, włączyć odpowiednie API lub wygenerować klucz API Key OAuth, skopiować dane dostępowe i wkleić je do platformy N8n w zakładce Credentials. Dzięki temu N8n zyska autoryzowany dostęp i będzie mogło działać w Twoim imieniu, bez ręcznego logowania się za każdym razem. Pamiętaj, jeżeli napotkasz trudności przy konfiguracji Twojego zewnętrznego API, możesz zawsze skorzystać z dokumentacji N8N. Po dodaniu tych poświadczeń możemy zbudować pierwszy rzeczywisty proces automatyzacji. Przykład pierwszy – faktury. Na start chciałbym Ci pokazać, jak stworzyć Twój pierwszy przepływ prac, który możesz wykorzystywać do faktur. Krok po kroku, bez użycia modeli językowych, w pełni działający w darmowej wersji N8n. To świetna baza, żebyśmy zobaczyli, w jaki sposób działa cały mechanizm. Od czytania plików, przez przetwarzanie danych, aż po zapis wyników w Google Sheets. Przepływ prac, który stworzymy, jest automatyzacją dla osób prowadzących własną działalność gospodarczą, które chcą mieć pełną kontrolę nad swoimi fakturami i rozliczeniami podatku VAT.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 865.0,
+          "end_seconds": 873.0,
+          "text": "Przykład integracji, którą pokazałem, opiera się na Google Cloud, ale schemat wygląda bardzo podobnie dla większości integracji zewnętrznych API."
+        },
+        {
+          "start_seconds": 873.0,
+          "end_seconds": 896.0,
+          "text": "Niezależnie, czy chcesz połączyć Slacka, Dropboxa, Gemini czy dowolny inny system, zazwyczaj powinieneś zalogować się do zewnętrznej usługi, np. Google, włączyć odpowiednie API lub wygenerować klucz API Key OAuth, skopiować dane dostępowe i wkleić je do platformy N8n w zakładce Credentials."
+        },
+        {
+          "start_seconds": 896.0,
+          "end_seconds": 905.0,
+          "text": "Dzięki temu N8n zyska autoryzowany dostęp i będzie mogło działać w Twoim imieniu, bez ręcznego logowania się za każdym razem."
+        },
+        {
+          "start_seconds": 905.0,
+          "end_seconds": 913.0,
+          "text": "Pamiętaj, jeżeli napotkasz trudności przy konfiguracji Twojego zewnętrznego API, możesz zawsze skorzystać z dokumentacji N8N."
+        },
+        {
+          "start_seconds": 913.0,
+          "end_seconds": 918.0,
+          "text": "Po dodaniu tych poświadczeń możemy zbudować pierwszy rzeczywisty proces automatyzacji."
+        },
+        {
+          "start_seconds": 918.0,
+          "end_seconds": 920.0,
+          "text": "Przykład pierwszy – faktury."
+        },
+        {
+          "start_seconds": 920.0,
+          "end_seconds": 926.0,
+          "text": "Na start chciałbym Ci pokazać, jak stworzyć Twój pierwszy przepływ prac, który możesz wykorzystywać do faktur."
+        },
+        {
+          "start_seconds": 926.0,
+          "end_seconds": 932.0,
+          "text": "Krok po kroku, bez użycia modeli językowych, w pełni działający w darmowej wersji N8n."
+        },
+        {
+          "start_seconds": 932.0,
+          "end_seconds": 936.0,
+          "text": "To świetna baza, żebyśmy zobaczyli, w jaki sposób działa cały mechanizm."
+        },
+        {
+          "start_seconds": 936.0,
+          "end_seconds": 942.0,
+          "text": "Od czytania plików, przez przetwarzanie danych, aż po zapis wyników w Google Sheets."
+        },
+        {
+          "start_seconds": 942.0,
+          "end_seconds": 953.0,
+          "text": "Przepływ prac, który stworzymy, jest automatyzacją dla osób prowadzących własną działalność gospodarczą, które chcą mieć pełną kontrolę nad swoimi fakturami i rozliczeniami podatku VAT."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 953.0,
+      "end_seconds": 1039.0,
+      "start_time": "00:15:53",
+      "end_time": "00:17:19",
+      "text": "Dzięki niej możesz w dowolnym momencie sprawdzić, ile podatku masz do zapłaty lub zwrotu, bez konieczności ręcznego liczenia. Na końcu działania Workflow, otrzymasz gotowy arkusz Google Sheets z trzema zakładkami. Pierwsza zakładka sprzedaż. Tu znajdziesz wszystkie faktury sprzedażowe z wybranego okresu. 2. Zakładka zakupy. To zakładka, która zawiera faktury kosztowe. Tak samo jak wcześniej, masz tam komponent danych potrzebnych do analizy kosztów i rozliczeń. Oraz trzecia zakładka to jest podsumowanie. To jest taki agregat wszystkich wcześniejszych informacji. Ta zakładka zawierać będzie podliczenie, ile łącznie wynosi VAT ze sprzedaży, ile zakupów i jaka jest ta różnica. Przykład, który omówię, bazuje na 200 fakturach, które nasza firma zgromadziła w ostatnim okresie. Są to zarówno faktury sprzedażowe, jak i faktury zakupowe, które umieściłem na Google Drive. OK, rozpocznijmy od utworzenia nowego przepływu prac. Otwieram nowy workflow i uzyskuję pulpit edytora. Do uruchomienia tego workflow wykorzystam najprostszy sposób uruchamiania, tak zwany ręczny trigger. Możemy ten przepływ uruchomić ręcznie, wtedy kiedy będziemy chcieli przetworzyć faktury. Na przykład na koniec miesiąca. W triggerze będę chciał zdefiniować dwa pola.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 953.0,
+          "end_seconds": 961.0,
+          "text": "Dzięki niej możesz w dowolnym momencie sprawdzić, ile podatku masz do zapłaty lub zwrotu, bez konieczności ręcznego liczenia."
+        },
+        {
+          "start_seconds": 961.0,
+          "end_seconds": 967.0,
+          "text": "Na końcu działania Workflow, otrzymasz gotowy arkusz Google Sheets z trzema zakładkami."
+        },
+        {
+          "start_seconds": 967.0,
+          "end_seconds": 970.0,
+          "text": "Pierwsza zakładka sprzedaż."
+        },
+        {
+          "start_seconds": 970.0,
+          "end_seconds": 973.0,
+          "text": "Tu znajdziesz wszystkie faktury sprzedażowe z wybranego okresu."
+        },
+        {
+          "start_seconds": 973.0,
+          "end_seconds": 975.0,
+          "text": "2. Zakładka zakupy."
+        },
+        {
+          "start_seconds": 975.0,
+          "end_seconds": 978.0,
+          "text": "To zakładka, która zawiera faktury kosztowe."
+        },
+        {
+          "start_seconds": 978.0,
+          "end_seconds": 983.0,
+          "text": "Tak samo jak wcześniej, masz tam komponent danych potrzebnych do analizy kosztów i rozliczeń."
+        },
+        {
+          "start_seconds": 983.0,
+          "end_seconds": 987.0,
+          "text": "Oraz trzecia zakładka to jest podsumowanie."
+        },
+        {
+          "start_seconds": 987.0,
+          "end_seconds": 989.0,
+          "text": "To jest taki agregat wszystkich wcześniejszych informacji."
+        },
+        {
+          "start_seconds": 989.0,
+          "end_seconds": 996.0,
+          "text": "Ta zakładka zawierać będzie podliczenie, ile łącznie wynosi VAT ze sprzedaży, ile zakupów i jaka jest ta różnica."
+        },
+        {
+          "start_seconds": 996.0,
+          "end_seconds": 1002.0,
+          "text": "Przykład, który omówię, bazuje na 200 fakturach, które nasza firma zgromadziła w ostatnim okresie."
+        },
+        {
+          "start_seconds": 1002.0,
+          "end_seconds": 1009.0,
+          "text": "Są to zarówno faktury sprzedażowe, jak i faktury zakupowe, które umieściłem na Google Drive."
+        },
+        {
+          "start_seconds": 1009.0,
+          "end_seconds": 1014.0,
+          "text": "OK, rozpocznijmy od utworzenia nowego przepływu prac."
+        },
+        {
+          "start_seconds": 1014.0,
+          "end_seconds": 1018.0,
+          "text": "Otwieram nowy workflow i uzyskuję pulpit edytora."
+        },
+        {
+          "start_seconds": 1018.0,
+          "end_seconds": 1024.0,
+          "text": "Do uruchomienia tego workflow wykorzystam najprostszy sposób uruchamiania, tak zwany ręczny trigger."
+        },
+        {
+          "start_seconds": 1024.0,
+          "end_seconds": 1029.0,
+          "text": "Możemy ten przepływ uruchomić ręcznie, wtedy kiedy będziemy chcieli przetworzyć faktury."
+        },
+        {
+          "start_seconds": 1029.0,
+          "end_seconds": 1033.0,
+          "text": "Na przykład na koniec miesiąca."
+        },
+        {
+          "start_seconds": 1033.0,
+          "end_seconds": 1039.0,
+          "text": "W triggerze będę chciał zdefiniować dwa pola."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1039.0,
+      "end_seconds": 1125.0,
+      "start_time": "00:17:19",
+      "end_time": "00:18:45",
+      "text": "Datę początkową – start date, oraz datę końcową – end date. Przyjmijmy, że to jest styczeń, luty, marzec. Przepływ prac przetworzy tylko faktury wystawione w tym okresie. Kolejnym krokiem jest przygotowanie arkusza wynikowego. Wykorzystane zostaną do tego następujące węzły: Google Sheets - CREATE SPREADSHEET. Utworzy nowy arkusz z trzema zakładkami. Domyślnie tworzony arkusz zawiera jedną zakładkę. Aby je dodać należy użyć przycisku ADD SHEET. Zwróć uwagę, żeby nazwy były parametryzowane zmiennymi, które zdefiniowaliśmy w triggerze. Nazwa pliku to faktury za okres, start date – end date. Dodaję trzy zakładki sprzedaż, zakupy i podsumowanie. Utworzony arkusz kalkulacyjny znajduje się w głównym folderze mojego dysku. Teraz będę chciał go przenieść do docelowego folderu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1039.0,
+          "end_seconds": 1046.0,
+          "text": "Datę początkową – start date, oraz datę końcową – end date."
+        },
+        {
+          "start_seconds": 1046.0,
+          "end_seconds": 1051.0,
+          "text": "Przyjmijmy, że to jest styczeń, luty, marzec."
+        },
+        {
+          "start_seconds": 1051.0,
+          "end_seconds": 1055.0,
+          "text": "Przepływ prac przetworzy tylko faktury wystawione w tym okresie."
+        },
+        {
+          "start_seconds": 1055.0,
+          "end_seconds": 1058.0,
+          "text": "Kolejnym krokiem jest przygotowanie arkusza wynikowego."
+        },
+        {
+          "start_seconds": 1058.0,
+          "end_seconds": 1066.0,
+          "text": "Wykorzystane zostaną do tego następujące węzły: Google Sheets - CREATE SPREADSHEET."
+        },
+        {
+          "start_seconds": 1066.0,
+          "end_seconds": 1070.0,
+          "text": "Utworzy nowy arkusz z trzema zakładkami."
+        },
+        {
+          "start_seconds": 1070.0,
+          "end_seconds": 1073.0,
+          "text": "Domyślnie tworzony arkusz zawiera jedną zakładkę."
+        },
+        {
+          "start_seconds": 1073.0,
+          "end_seconds": 1078.0,
+          "text": "Aby je dodać należy użyć przycisku ADD SHEET."
+        },
+        {
+          "start_seconds": 1078.0,
+          "end_seconds": 1086.0,
+          "text": "Zwróć uwagę, żeby nazwy były parametryzowane zmiennymi, które zdefiniowaliśmy w triggerze."
+        },
+        {
+          "start_seconds": 1086.0,
+          "end_seconds": 1098.0,
+          "text": "Nazwa pliku to faktury za okres, start date – end date."
+        },
+        {
+          "start_seconds": 1098.0,
+          "end_seconds": 1114.0,
+          "text": "Dodaję trzy zakładki sprzedaż, zakupy i podsumowanie."
+        },
+        {
+          "start_seconds": 1114.0,
+          "end_seconds": 1120.0,
+          "text": "Utworzony arkusz kalkulacyjny znajduje się w głównym folderze mojego dysku."
+        },
+        {
+          "start_seconds": 1120.0,
+          "end_seconds": 1125.0,
+          "text": "Teraz będę chciał go przenieść do docelowego folderu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1125.0,
+      "end_seconds": 1207.0,
+      "start_time": "00:18:45",
+      "end_time": "00:20:07",
+      "text": "Folder możemy wskazać poprzez link URL lub wybranie z listy. Używam do tego funkcji MOVE FILE. Zwróć uwagę, że utworzony plik nie ma żadnych nagłówków. Abym je dodał, muszę użyć do tego funkcji EDIT FILES. Niech to będą numer faktury, data faktury, sprzedawca, nabywca, kwoty.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1125.0,
+          "end_seconds": 1131.0,
+          "text": "Folder możemy wskazać poprzez link URL lub wybranie z listy."
+        },
+        {
+          "start_seconds": 1131.0,
+          "end_seconds": 1136.0,
+          "text": "Używam do tego funkcji MOVE FILE."
+        },
+        {
+          "start_seconds": 1136.0,
+          "end_seconds": 1141.0,
+          "text": "Zwróć uwagę, że utworzony plik nie ma żadnych nagłówków."
+        },
+        {
+          "start_seconds": 1141.0,
+          "end_seconds": 1155.0,
+          "text": "Abym je dodał, muszę użyć do tego funkcji EDIT FILES."
+        },
+        {
+          "start_seconds": 1155.0,
+          "end_seconds": 1207.0,
+          "text": "Niech to będą numer faktury, data faktury, sprzedawca, nabywca, kwoty."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1207.0,
+      "end_seconds": 1296.0,
+      "start_time": "00:20:07",
+      "end_time": "00:21:36",
+      "text": "Mogę wprowadzić zmiany do mojego arkusza kalkulacyjnego, wykorzystując do tego węzeł Google Sheet i funkcję APPEND ROW IN SHEET, dodanie nagłówka do arkusza. Gdy używasz APPEND ROW na pustym arkuszu Google Sheets, który nie ma jeszcze zdefiniowanych żadnych kolumn, platforma N8N działa w specyficzny sposób. Zamiast zgłosić błąd, utworzy kolumny w arkuszu na podstawie danych, czyli nazwy nagłówku, które przekazałeś mu z węzła Edit Files. Następnie możesz dołączyć te same dane jako pierwszy wiersz do nowo utworzonych kolumn. To oznacza, że nagłówki pojawią się podwójnie. Raz jako rzeczywiste nazwy i raz jako pierwszy wiersz z danymi. To oznacza, że będziemy musieli użyć teraz funkcji usuń wiersz, właśnie ten pierwszy wiersz sztucznie wygenerowany.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1207.0,
+          "end_seconds": 1255.0,
+          "text": "Mogę wprowadzić zmiany do mojego arkusza kalkulacyjnego, wykorzystując do tego węzeł Google Sheet i funkcję APPEND ROW IN SHEET, dodanie nagłówka do arkusza."
+        },
+        {
+          "start_seconds": 1255.0,
+          "end_seconds": 1264.0,
+          "text": "Gdy używasz APPEND ROW na pustym arkuszu Google Sheets, który nie ma jeszcze zdefiniowanych żadnych kolumn, platforma N8N działa w specyficzny sposób."
+        },
+        {
+          "start_seconds": 1264.0,
+          "end_seconds": 1272.0,
+          "text": "Zamiast zgłosić błąd, utworzy kolumny w arkuszu na podstawie danych, czyli nazwy nagłówku, które przekazałeś mu z węzła Edit Files."
+        },
+        {
+          "start_seconds": 1272.0,
+          "end_seconds": 1277.0,
+          "text": "Następnie możesz dołączyć te same dane jako pierwszy wiersz do nowo utworzonych kolumn."
+        },
+        {
+          "start_seconds": 1277.0,
+          "end_seconds": 1280.0,
+          "text": "To oznacza, że nagłówki pojawią się podwójnie."
+        },
+        {
+          "start_seconds": 1280.0,
+          "end_seconds": 1284.0,
+          "text": "Raz jako rzeczywiste nazwy i raz jako pierwszy wiersz z danymi."
+        },
+        {
+          "start_seconds": 1284.0,
+          "end_seconds": 1296.0,
+          "text": "To oznacza, że będziemy musieli użyć teraz funkcji usuń wiersz, właśnie ten pierwszy wiersz sztucznie wygenerowany."
+        }
+      ]
+    },
+    {
+      "chunk_index": 16,
+      "start_seconds": 1296.0,
+      "end_seconds": 1325.0,
+      "start_time": "00:21:36",
+      "end_time": "00:22:05",
+      "text": "Funkcja DELETE ROWS OR COLUMNS FROM SHEET. Zwróć uwagę, że udało nam się zaktualizować nagłówki w pierwszym arkuszu, w pierwszej zakładce. Te same czynności będziemy musieli powtórzyć trzy razy, osobno dla każdej zakładki arkuszu. Sprzedaż, zakupy i podsumowanie. Zauważ, że każda z tych zakładek mogłaby mieć co do zasady inne nagłówki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1296.0,
+          "end_seconds": 1305.0,
+          "text": "Funkcja DELETE ROWS OR COLUMNS FROM SHEET."
+        },
+        {
+          "start_seconds": 1305.0,
+          "end_seconds": 1311.0,
+          "text": "Zwróć uwagę, że udało nam się zaktualizować nagłówki w pierwszym arkuszu, w pierwszej zakładce."
+        },
+        {
+          "start_seconds": 1311.0,
+          "end_seconds": 1317.0,
+          "text": "Te same czynności będziemy musieli powtórzyć trzy razy, osobno dla każdej zakładki arkuszu."
+        },
+        {
+          "start_seconds": 1317.0,
+          "end_seconds": 1319.0,
+          "text": "Sprzedaż, zakupy i podsumowanie."
+        },
+        {
+          "start_seconds": 1319.0,
+          "end_seconds": 1325.0,
+          "text": "Zauważ, że każda z tych zakładek mogłaby mieć co do zasady inne nagłówki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 17,
+      "start_seconds": 1325.0,
+      "end_seconds": 1427.0,
+      "start_time": "00:22:05",
+      "end_time": "00:23:47",
+      "text": "W moim przypadku ja będę miał takie same nagłówki dla zakładki sprzedaż i zakupy, a w podsumowaniu będę miał trochę inny wariant.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1325.0,
+          "end_seconds": 1427.0,
+          "text": "W moim przypadku ja będę miał takie same nagłówki dla zakładki sprzedaż i zakupy, a w podsumowaniu będę miał trochę inny wariant."
+        }
+      ]
+    },
+    {
+      "chunk_index": 18,
+      "start_seconds": 1427.0,
+      "end_seconds": 1517.0,
+      "start_time": "00:23:47",
+      "end_time": "00:25:17",
+      "text": "Do tej pory udało nam się stworzyć trigger, który uruchamia cały przepływ prac. Utworzyliśmy pusty plik Google Sheets. Przenieśliśmy go do odpowiedniego katalogu, w którym chcielibyśmy, żeby się znalazł. Oraz do każdej z zakładek dodaliśmy odpowiednie nagłówki, które będą w zakładkach. Teraz możemy przejść do pobierania faktur z Google Drive. Wykorzystuję do tego funkcję Search Files and Folders. Przeszukanie określonego folderu na Google Drive w poszukiwaniu dokumentów, na przykład moich faktur. W konfiguracji podany jest folder, który zawiera faktury. Okej, znaleźliśmy 200 dokumentów. To są właśnie wszystkie moje faktury. N8N znalazł tych 200 dokumentów. Teraz powinien pobrać je do swojej pamięci. Wykorzystuje do tego download file. Ta część przepływu, w zależności od Twojej liczby faktur, ich wielkości, może zająć od kilku, nawet do kilkunastu minut. Węzeł zakończył się sukcesem. Zauważmy, że pobraliśmy 200 dokumentów. Mamy je teraz już wgrane w pamięci. W następnym kroku wykorzystujemy węzeł EXTRACT FROM FILE, czyli uzyskanie informacji z dokumentów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1427.0,
+          "end_seconds": 1431.0,
+          "text": "Do tej pory udało nam się stworzyć trigger, który uruchamia cały przepływ prac."
+        },
+        {
+          "start_seconds": 1431.0,
+          "end_seconds": 1435.0,
+          "text": "Utworzyliśmy pusty plik Google Sheets."
+        },
+        {
+          "start_seconds": 1435.0,
+          "end_seconds": 1438.0,
+          "text": "Przenieśliśmy go do odpowiedniego katalogu, w którym chcielibyśmy, żeby się znalazł."
+        },
+        {
+          "start_seconds": 1438.0,
+          "end_seconds": 1443.0,
+          "text": "Oraz do każdej z zakładek dodaliśmy odpowiednie nagłówki, które będą w zakładkach."
+        },
+        {
+          "start_seconds": 1443.0,
+          "end_seconds": 1448.0,
+          "text": "Teraz możemy przejść do pobierania faktur z Google Drive."
+        },
+        {
+          "start_seconds": 1448.0,
+          "end_seconds": 1453.0,
+          "text": "Wykorzystuję do tego funkcję Search Files and Folders."
+        },
+        {
+          "start_seconds": 1453.0,
+          "end_seconds": 1459.0,
+          "text": "Przeszukanie określonego folderu na Google Drive w poszukiwaniu dokumentów, na przykład moich faktur."
+        },
+        {
+          "start_seconds": 1459.0,
+          "end_seconds": 1466.0,
+          "text": "W konfiguracji podany jest folder, który zawiera faktury."
+        },
+        {
+          "start_seconds": 1466.0,
+          "end_seconds": 1469.0,
+          "text": "Okej, znaleźliśmy 200 dokumentów."
+        },
+        {
+          "start_seconds": 1469.0,
+          "end_seconds": 1478.0,
+          "text": "To są właśnie wszystkie moje faktury."
+        },
+        {
+          "start_seconds": 1478.0,
+          "end_seconds": 1482.0,
+          "text": "N8N znalazł tych 200 dokumentów."
+        },
+        {
+          "start_seconds": 1482.0,
+          "end_seconds": 1485.0,
+          "text": "Teraz powinien pobrać je do swojej pamięci."
+        },
+        {
+          "start_seconds": 1485.0,
+          "end_seconds": 1488.0,
+          "text": "Wykorzystuje do tego download file."
+        },
+        {
+          "start_seconds": 1488.0,
+          "end_seconds": 1500.0,
+          "text": "Ta część przepływu, w zależności od Twojej liczby faktur, ich wielkości, może zająć od kilku, nawet do kilkunastu minut."
+        },
+        {
+          "start_seconds": 1500.0,
+          "end_seconds": 1504.0,
+          "text": "Węzeł zakończył się sukcesem."
+        },
+        {
+          "start_seconds": 1504.0,
+          "end_seconds": 1508.0,
+          "text": "Zauważmy, że pobraliśmy 200 dokumentów."
+        },
+        {
+          "start_seconds": 1508.0,
+          "end_seconds": 1510.0,
+          "text": "Mamy je teraz już wgrane w pamięci."
+        },
+        {
+          "start_seconds": 1510.0,
+          "end_seconds": 1517.0,
+          "text": "W następnym kroku wykorzystujemy węzeł EXTRACT FROM FILE, czyli uzyskanie informacji z dokumentów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 19,
+      "start_seconds": 1517.0,
+      "end_seconds": 1606.0,
+      "start_time": "00:25:17",
+      "end_time": "00:26:46",
+      "text": "Ja wykorzystam przekształcenie pliku PDF na dane tekstowe. Okej, ten węzeł zakończył się sukcesem. Zwróć uwagę, że teraz mamy już nie 200 faktur jako plików osobnych, ale 200 rekordów w tabeli. Zwróć uwagę, że treść tych faktur jest zaprezentowana jako blok tekstu. Nie wiemy jakie to są kwoty, widzimy je, natomiast one nie są powyciągane na zewnątrz. W tym momencie chciałbym wykorzystać dodatkowy węzeł. Węzeł, który w prosty sposób, korzystając z kodu JavaScript, wyciągnie kluczowe dane z tych faktur. Kod opiera się na prostych wyrażeniach regularnych, które szukają odpowiednich fraz w tekście dokumentu i zwracają te wartości. Taki kod jest łatwy do wygenerowania. Ja wygenerowałem go automatycznie za pomocą Gemini. Dla każdego pliku przetworzonego w przepływie prac, ten kod zwraca jeden obiekt z danymi faktury w formacie. INVOICE NUMBER, numer faktury.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1517.0,
+          "end_seconds": 1546.0,
+          "text": "Ja wykorzystam przekształcenie pliku PDF na dane tekstowe."
+        },
+        {
+          "start_seconds": 1546.0,
+          "end_seconds": 1548.0,
+          "text": "Okej, ten węzeł zakończył się sukcesem."
+        },
+        {
+          "start_seconds": 1548.0,
+          "end_seconds": 1557.0,
+          "text": "Zwróć uwagę, że teraz mamy już nie 200 faktur jako plików osobnych, ale 200 rekordów w tabeli."
+        },
+        {
+          "start_seconds": 1557.0,
+          "end_seconds": 1563.0,
+          "text": "Zwróć uwagę, że treść tych faktur jest zaprezentowana jako blok tekstu."
+        },
+        {
+          "start_seconds": 1563.0,
+          "end_seconds": 1568.0,
+          "text": "Nie wiemy jakie to są kwoty, widzimy je, natomiast one nie są powyciągane na zewnątrz."
+        },
+        {
+          "start_seconds": 1568.0,
+          "end_seconds": 1571.0,
+          "text": "W tym momencie chciałbym wykorzystać dodatkowy węzeł."
+        },
+        {
+          "start_seconds": 1571.0,
+          "end_seconds": 1578.0,
+          "text": "Węzeł, który w prosty sposób, korzystając z kodu JavaScript, wyciągnie kluczowe dane z tych faktur."
+        },
+        {
+          "start_seconds": 1578.0,
+          "end_seconds": 1587.0,
+          "text": "Kod opiera się na prostych wyrażeniach regularnych, które szukają odpowiednich fraz w tekście dokumentu i zwracają te wartości."
+        },
+        {
+          "start_seconds": 1587.0,
+          "end_seconds": 1589.0,
+          "text": "Taki kod jest łatwy do wygenerowania."
+        },
+        {
+          "start_seconds": 1589.0,
+          "end_seconds": 1593.0,
+          "text": "Ja wygenerowałem go automatycznie za pomocą Gemini."
+        },
+        {
+          "start_seconds": 1593.0,
+          "end_seconds": 1599.0,
+          "text": "Dla każdego pliku przetworzonego w przepływie prac, ten kod zwraca jeden obiekt z danymi faktury w formacie."
+        },
+        {
+          "start_seconds": 1599.0,
+          "end_seconds": 1606.0,
+          "text": "INVOICE NUMBER, numer faktury."
+        }
+      ]
+    },
+    {
+      "chunk_index": 20,
+      "start_seconds": 1606.0,
+      "end_seconds": 1655.0,
+      "start_time": "00:26:46",
+      "end_time": "00:27:35",
+      "text": "BUYER, nasza firma, akurat kupujący. INVOICE TYPE, to jest typ faktury, czy to jest zakupowa, czy sprzedażowa. TOTAL NETTO to jest kwota netto. TOTAL BRUTTO to jest kwota brutto faktury. Oraz TOTAL VAT to jest kwota podatku VAT. Kiedy mamy już przygotowane dane z faktur, kolejnym krokiem jest ich filtrowanie. W tym przypadku sprawdzamy, czy data wystawienia faktury mieści się w określonym zakresie, pomiędzy datą początkową a końcową, którą zdefiniowaliśmy w triggerze na początku przepływu pracy. Jeśli data jest poza tym zakresem, faktura jest pomijana i nie będzie dalej przetwarzana. Natomiast, jeżeli data mieści się w ustalonym przedziale, przechodzimy do kolejnych etapów automatyzacji. Wykorzystuję do tego funkcję if.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1606.0,
+          "end_seconds": 1610.0,
+          "text": "BUYER, nasza firma, akurat kupujący."
+        },
+        {
+          "start_seconds": 1610.0,
+          "end_seconds": 1615.0,
+          "text": "INVOICE TYPE, to jest typ faktury, czy to jest zakupowa, czy sprzedażowa."
+        },
+        {
+          "start_seconds": 1615.0,
+          "end_seconds": 1620.0,
+          "text": "TOTAL NETTO to jest kwota netto. TOTAL BRUTTO to jest kwota brutto faktury."
+        },
+        {
+          "start_seconds": 1620.0,
+          "end_seconds": 1625.0,
+          "text": "Oraz TOTAL VAT to jest kwota podatku VAT."
+        },
+        {
+          "start_seconds": 1625.0,
+          "end_seconds": 1630.0,
+          "text": "Kiedy mamy już przygotowane dane z faktur, kolejnym krokiem jest ich filtrowanie."
+        },
+        {
+          "start_seconds": 1630.0,
+          "end_seconds": 1640.0,
+          "text": "W tym przypadku sprawdzamy, czy data wystawienia faktury mieści się w określonym zakresie, pomiędzy datą początkową a końcową, którą zdefiniowaliśmy w triggerze na początku przepływu pracy."
+        },
+        {
+          "start_seconds": 1640.0,
+          "end_seconds": 1645.0,
+          "text": "Jeśli data jest poza tym zakresem, faktura jest pomijana i nie będzie dalej przetwarzana."
+        },
+        {
+          "start_seconds": 1645.0,
+          "end_seconds": 1652.0,
+          "text": "Natomiast, jeżeli data mieści się w ustalonym przedziale, przechodzimy do kolejnych etapów automatyzacji."
+        },
+        {
+          "start_seconds": 1652.0,
+          "end_seconds": 1655.0,
+          "text": "Wykorzystuję do tego funkcję if."
+        }
+      ]
+    },
+    {
+      "chunk_index": 21,
+      "start_seconds": 1655.0,
+      "end_seconds": 1745.0,
+      "start_time": "00:27:35",
+      "end_time": "00:29:05",
+      "text": "Sprawdzam, czy faktura mieści się w zadanym zakresie. Zwróć uwagę, że z tego węzła wychodzą dwie strzałki. Ja wykorzystam tylko tę strzałkę, która określa faktury w tym przedziale. Następnie rozdzielamy faktury na sprzedażowe i zakupowe. Jeśli warunek wskazuje, że mamy do czynienia z fakturą sprzedażową, przechodzimy dalej. Dane z faktury zapisujemy w sekcji sprzedażowej arkusza za pomocą funkcji APPEND ROW. Funkcji, którą już kilka razy wykorzystywaliśmy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1655.0,
+          "end_seconds": 1697.0,
+          "text": "Sprawdzam, czy faktura mieści się w zadanym zakresie."
+        },
+        {
+          "start_seconds": 1697.0,
+          "end_seconds": 1702.0,
+          "text": "Zwróć uwagę, że z tego węzła wychodzą dwie strzałki."
+        },
+        {
+          "start_seconds": 1702.0,
+          "end_seconds": 1716.0,
+          "text": "Ja wykorzystam tylko tę strzałkę, która określa faktury w tym przedziale."
+        },
+        {
+          "start_seconds": 1716.0,
+          "end_seconds": 1721.0,
+          "text": "Następnie rozdzielamy faktury na sprzedażowe i zakupowe."
+        },
+        {
+          "start_seconds": 1721.0,
+          "end_seconds": 1726.0,
+          "text": "Jeśli warunek wskazuje, że mamy do czynienia z fakturą sprzedażową, przechodzimy dalej."
+        },
+        {
+          "start_seconds": 1726.0,
+          "end_seconds": 1733.0,
+          "text": "Dane z faktury zapisujemy w sekcji sprzedażowej arkusza za pomocą funkcji APPEND ROW."
+        },
+        {
+          "start_seconds": 1733.0,
+          "end_seconds": 1745.0,
+          "text": "Funkcji, którą już kilka razy wykorzystywaliśmy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 22,
+      "start_seconds": 1745.0,
+      "end_seconds": 1828.0,
+      "start_time": "00:29:05",
+      "end_time": "00:30:28",
+      "text": "Uzupełniam wszystkie pola wymagane i mogę przejść do EXECUTE STEP. Następnie zwróć uwagę, że w arkuszu wynikowym mamy już zapisane faktury sprzedażowe. Teraz będziemy chcieli podsumować wartości sprzedażowe, a więc wykorzystujemy do tego węzeł SUMMARIZE. Ten węzeł umożliwi zsumowanie wszystkich wartości. Uzyskujemy tutaj sumy wartości. Zwróć uwagę, że te pola nie mają swoich nagłówków, a więc teraz użyję już wcześniej używanego węzła EDIT FILES, żeby ponownie przypisać dodatkowe informacje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1745.0,
+          "end_seconds": 1787.0,
+          "text": "Uzupełniam wszystkie pola wymagane i mogę przejść do EXECUTE STEP."
+        },
+        {
+          "start_seconds": 1787.0,
+          "end_seconds": 1794.0,
+          "text": "Następnie zwróć uwagę, że w arkuszu wynikowym mamy już zapisane faktury sprzedażowe."
+        },
+        {
+          "start_seconds": 1794.0,
+          "end_seconds": 1804.0,
+          "text": "Teraz będziemy chcieli podsumować wartości sprzedażowe, a więc wykorzystujemy do tego węzeł SUMMARIZE."
+        },
+        {
+          "start_seconds": 1804.0,
+          "end_seconds": 1813.0,
+          "text": "Ten węzeł umożliwi zsumowanie wszystkich wartości."
+        },
+        {
+          "start_seconds": 1813.0,
+          "end_seconds": 1817.0,
+          "text": "Uzyskujemy tutaj sumy wartości."
+        },
+        {
+          "start_seconds": 1817.0,
+          "end_seconds": 1828.0,
+          "text": "Zwróć uwagę, że te pola nie mają swoich nagłówków, a więc teraz użyję już wcześniej używanego węzła EDIT FILES, żeby ponownie przypisać dodatkowe informacje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 23,
+      "start_seconds": 1828.0,
+      "end_seconds": 1886.0,
+      "start_time": "00:30:28",
+      "end_time": "00:31:26",
+      "text": "Na przykład typ faktury albo wartości zsumowane. Zwróć uwagę, że z warunku, który filtrował nam faktury zakupowe i sprzedażowe, już obsłużyliśmy faktury sprzedażowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1828.0,
+          "end_seconds": 1876.0,
+          "text": "Na przykład typ faktury albo wartości zsumowane."
+        },
+        {
+          "start_seconds": 1876.0,
+          "end_seconds": 1886.0,
+          "text": "Zwróć uwagę, że z warunku, który filtrował nam faktury zakupowe i sprzedażowe, już obsłużyliśmy faktury sprzedażowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 24,
+      "start_seconds": 1886.0,
+      "end_seconds": 1969.0,
+      "start_time": "00:31:26",
+      "end_time": "00:32:49",
+      "text": "Dla faktur zakupowych robimy dokładnie te same kroki, tylko dane trafią do zakładki ZAKUPY w naszym arkuszu. Okej, utworzyliśmy dwa osobne przepływy dla faktur sprzedażowych i zakupowych. Teraz należy je połączyć. Najpierw łączymy sumy sprzedaży i zakupów za pomocą węzła MERGE, żeby mieć komplet danych w jednym miejscu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1886.0,
+          "end_seconds": 1949.0,
+          "text": "Dla faktur zakupowych robimy dokładnie te same kroki, tylko dane trafią do zakładki ZAKUPY w naszym arkuszu."
+        },
+        {
+          "start_seconds": 1949.0,
+          "end_seconds": 1955.0,
+          "text": "Okej, utworzyliśmy dwa osobne przepływy dla faktur sprzedażowych i zakupowych."
+        },
+        {
+          "start_seconds": 1955.0,
+          "end_seconds": 1957.0,
+          "text": "Teraz należy je połączyć."
+        },
+        {
+          "start_seconds": 1957.0,
+          "end_seconds": 1969.0,
+          "text": "Najpierw łączymy sumy sprzedaży i zakupów za pomocą węzła MERGE, żeby mieć komplet danych w jednym miejscu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 25,
+      "start_seconds": 1969.0,
+      "end_seconds": 2050.0,
+      "start_time": "00:32:49",
+      "end_time": "00:34:10",
+      "text": "Te dane już połączyliśmy i teraz możemy wykorzystać już kilka razy wykorzystywany węzeł APPEND ROW. Te dane będziemy chcieli wprowadzić do zakładki podsumowanie. OK, zwróć uwagę, że mamy już uzupełnione wszystkie zakładki. Sprzedażowa, zakupowa oraz podsumowanie. Powiedziałem, że będziemy chcieli policzyć różnicę między podatkiem VAT zakupowym i sprzedażowym. I teraz w kolejnym kroku właśnie wykonam takie proste obliczenie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1969.0,
+          "end_seconds": 1977.0,
+          "text": "Te dane już połączyliśmy i teraz możemy wykorzystać już kilka razy wykorzystywany węzeł APPEND ROW."
+        },
+        {
+          "start_seconds": 1977.0,
+          "end_seconds": 2033.0,
+          "text": "Te dane będziemy chcieli wprowadzić do zakładki podsumowanie."
+        },
+        {
+          "start_seconds": 2033.0,
+          "end_seconds": 2037.0,
+          "text": "OK, zwróć uwagę, że mamy już uzupełnione wszystkie zakładki."
+        },
+        {
+          "start_seconds": 2037.0,
+          "end_seconds": 2040.0,
+          "text": "Sprzedażowa, zakupowa oraz podsumowanie."
+        },
+        {
+          "start_seconds": 2040.0,
+          "end_seconds": 2046.0,
+          "text": "Powiedziałem, że będziemy chcieli policzyć różnicę między podatkiem VAT zakupowym i sprzedażowym."
+        },
+        {
+          "start_seconds": 2046.0,
+          "end_seconds": 2050.0,
+          "text": "I teraz w kolejnym kroku właśnie wykonam takie proste obliczenie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 26,
+      "start_seconds": 2050.0,
+      "end_seconds": 2137.0,
+      "start_time": "00:34:10",
+      "end_time": "00:35:37",
+      "text": "Znowu wykorzystam do tego węzeł CODE i wykorzystam bardzo prosty kawałek kodu, który liczy różnicę między wartościami podatku sprzedażowego i zakupowego. Wynik działania tego kodu jestem w stanie teraz wprowadzić z powrotem do zakładki podsumowanie. Przygotowaliśmy pełen przepływ prac, który umożliwia wygenerowanie podsumowania podatku VAT dla faktur sprzedażowych i zakupowych. Zauważ, że możemy teraz zmienić w naszym triggerze datę początkową i końcową na inną i tym samym uzyskać podsumowanie tych faktur za inny okres. Powiedziałem Ci na początku, że raz utworzony przepływ może być wykorzystywany wiele razy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2050.0,
+          "end_seconds": 2070.0,
+          "text": "Znowu wykorzystam do tego węzeł CODE i wykorzystam bardzo prosty kawałek kodu, który liczy różnicę między wartościami podatku sprzedażowego i zakupowego."
+        },
+        {
+          "start_seconds": 2070.0,
+          "end_seconds": 2107.0,
+          "text": "Wynik działania tego kodu jestem w stanie teraz wprowadzić z powrotem do zakładki podsumowanie."
+        },
+        {
+          "start_seconds": 2107.0,
+          "end_seconds": 2116.0,
+          "text": "Przygotowaliśmy pełen przepływ prac, który umożliwia wygenerowanie podsumowania podatku VAT dla faktur sprzedażowych i zakupowych."
+        },
+        {
+          "start_seconds": 2116.0,
+          "end_seconds": 2131.0,
+          "text": "Zauważ, że możemy teraz zmienić w naszym triggerze datę początkową i końcową na inną i tym samym uzyskać podsumowanie tych faktur za inny okres."
+        },
+        {
+          "start_seconds": 2131.0,
+          "end_seconds": 2137.0,
+          "text": "Powiedziałem Ci na początku, że raz utworzony przepływ może być wykorzystywany wiele razy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 27,
+      "start_seconds": 2137.0,
+      "end_seconds": 2214.0,
+      "start_time": "00:35:37",
+      "end_time": "00:36:54",
+      "text": "Właśnie ten przepływ, który stworzyliśmy, możemy teraz wykorzystywać w kolejnych okresach rozliczeniowych. W drugim przykładzie będziemy chcieli utworzyć agenta AI, który będzie na bieżąco obsługiwał skrzynkę, twoją skrzynkę e-mail, reagując w czasie rzeczywistym na nowe wiadomości. Co więcej, będzie podejmował decyzję, czy na daną wiadomość odpowiedzieć, a jeżeli tak, to w jaki sposób. Na początek mojego przepływu dodaję trigger Gmail, odbieranie wiadomości e-mail. Zwróć uwagę, że w tym triggerze możemy ustawić tryb odbioru. Ja ustawiam tryb Every Minute, to znaczy mój agent będzie sprawdzał skrzynkę e-mail co minutę. Praktycznie w czasie rzeczywistym reaguje na wiadomości od klientów. Możemy również dodać dodatkowe działanie, na przykład ustawić filtr. Sprawdzamy tylko wiadomości z określoną etykietą lub od konkretnego nadawcy. Po odebraniu wiadomości dodajemy węzeł AI Agent. Jest to typ węzła CLUSTER NODE, który będzie w sobie integrował kilka węzłów. Wybieram typ promptu ręczny i tutaj już przygotowany wcześniej prompt przeklejam.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2137.0,
+          "end_seconds": 2142.0,
+          "text": "Właśnie ten przepływ, który stworzyliśmy, możemy teraz wykorzystywać w kolejnych okresach rozliczeniowych."
+        },
+        {
+          "start_seconds": 2142.0,
+          "end_seconds": 2152.0,
+          "text": "W drugim przykładzie będziemy chcieli utworzyć agenta AI, który będzie na bieżąco obsługiwał skrzynkę, twoją skrzynkę e-mail, reagując w czasie rzeczywistym na nowe wiadomości."
+        },
+        {
+          "start_seconds": 2152.0,
+          "end_seconds": 2160.0,
+          "text": "Co więcej, będzie podejmował decyzję, czy na daną wiadomość odpowiedzieć, a jeżeli tak, to w jaki sposób."
+        },
+        {
+          "start_seconds": 2160.0,
+          "end_seconds": 2168.0,
+          "text": "Na początek mojego przepływu dodaję trigger Gmail, odbieranie wiadomości e-mail."
+        },
+        {
+          "start_seconds": 2168.0,
+          "end_seconds": 2172.0,
+          "text": "Zwróć uwagę, że w tym triggerze możemy ustawić tryb odbioru."
+        },
+        {
+          "start_seconds": 2172.0,
+          "end_seconds": 2178.0,
+          "text": "Ja ustawiam tryb Every Minute, to znaczy mój agent będzie sprawdzał skrzynkę e-mail co minutę."
+        },
+        {
+          "start_seconds": 2178.0,
+          "end_seconds": 2183.0,
+          "text": "Praktycznie w czasie rzeczywistym reaguje na wiadomości od klientów."
+        },
+        {
+          "start_seconds": 2183.0,
+          "end_seconds": 2188.0,
+          "text": "Możemy również dodać dodatkowe działanie, na przykład ustawić filtr."
+        },
+        {
+          "start_seconds": 2188.0,
+          "end_seconds": 2197.0,
+          "text": "Sprawdzamy tylko wiadomości z określoną etykietą lub od konkretnego nadawcy."
+        },
+        {
+          "start_seconds": 2197.0,
+          "end_seconds": 2201.0,
+          "text": "Po odebraniu wiadomości dodajemy węzeł AI Agent."
+        },
+        {
+          "start_seconds": 2201.0,
+          "end_seconds": 2208.0,
+          "text": "Jest to typ węzła CLUSTER NODE, który będzie w sobie integrował kilka węzłów."
+        },
+        {
+          "start_seconds": 2208.0,
+          "end_seconds": 2214.0,
+          "text": "Wybieram typ promptu ręczny i tutaj już przygotowany wcześniej prompt przeklejam."
+        }
+      ]
+    },
+    {
+      "chunk_index": 28,
+      "start_seconds": 2214.0,
+      "end_seconds": 2303.0,
+      "start_time": "00:36:54",
+      "end_time": "00:38:23",
+      "text": "O promptach na pewno więcej się dowiesz w pozostałych modułach tego kursu. Teraz podpinam model językowy Google Gemini Chat Model i wybieram wersję. W różnych kontekstach będziemy mogli wybierać różne wersje modelu językowego. Ja akurat wybieram taki. Ta wersja radzi sobie świetnie z analizą tekstu i planowaniem działań. Zwróć uwagę, żeby wszystko działało, w zakładce CREDENTIALS tworzymy dodatkowe połączenie z Google Gemini API, wklejając API Key z Google AI Studio. Zauważ, że nasz agent AI posiada jedną strzałkę MEMORY. Powinienem dodać węzeł SIMPLE MEMORY. Jest to pamięć naszego agenta. I tutaj wprowadzam jako klucz pamięci wątek mailowy. Dzięki temu agent rozróżni rozmowy po tym numerze i nie gubi kontekstu. Już wcześniej wkleiłem prompt do agenta. To jest prompt, który definiuje jego sposób działania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2214.0,
+          "end_seconds": 2229.0,
+          "text": "O promptach na pewno więcej się dowiesz w pozostałych modułach tego kursu."
+        },
+        {
+          "start_seconds": 2229.0,
+          "end_seconds": 2240.0,
+          "text": "Teraz podpinam model językowy Google Gemini Chat Model i wybieram wersję."
+        },
+        {
+          "start_seconds": 2240.0,
+          "end_seconds": 2244.0,
+          "text": "W różnych kontekstach będziemy mogli wybierać różne wersje modelu językowego."
+        },
+        {
+          "start_seconds": 2244.0,
+          "end_seconds": 2248.0,
+          "text": "Ja akurat wybieram taki."
+        },
+        {
+          "start_seconds": 2248.0,
+          "end_seconds": 2254.0,
+          "text": "Ta wersja radzi sobie świetnie z analizą tekstu i planowaniem działań."
+        },
+        {
+          "start_seconds": 2254.0,
+          "end_seconds": 2269.0,
+          "text": "Zwróć uwagę, żeby wszystko działało, w zakładce CREDENTIALS tworzymy dodatkowe połączenie z Google Gemini API, wklejając API Key z Google AI Studio."
+        },
+        {
+          "start_seconds": 2269.0,
+          "end_seconds": 2273.0,
+          "text": "Zauważ, że nasz agent AI posiada jedną strzałkę MEMORY."
+        },
+        {
+          "start_seconds": 2273.0,
+          "end_seconds": 2278.0,
+          "text": "Powinienem dodać węzeł SIMPLE MEMORY."
+        },
+        {
+          "start_seconds": 2278.0,
+          "end_seconds": 2280.0,
+          "text": "Jest to pamięć naszego agenta."
+        },
+        {
+          "start_seconds": 2280.0,
+          "end_seconds": 2291.0,
+          "text": "I tutaj wprowadzam jako klucz pamięci wątek mailowy."
+        },
+        {
+          "start_seconds": 2291.0,
+          "end_seconds": 2296.0,
+          "text": "Dzięki temu agent rozróżni rozmowy po tym numerze i nie gubi kontekstu."
+        },
+        {
+          "start_seconds": 2296.0,
+          "end_seconds": 2299.0,
+          "text": "Już wcześniej wkleiłem prompt do agenta."
+        },
+        {
+          "start_seconds": 2299.0,
+          "end_seconds": 2303.0,
+          "text": "To jest prompt, który definiuje jego sposób działania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 29,
+      "start_seconds": 2303.0,
+      "end_seconds": 2391.0,
+      "start_time": "00:38:23",
+      "end_time": "00:39:51",
+      "text": "Będzie polegał na dwóch etapach. To znaczy etap klasyfikacji wiadomości, zapytania, zamówienia, jakiś spam oraz etap działania. Jeżeli mamy zapytanie, to należy odpowiedzieć na to zapytanie, a jeżeli mamy zamówienie, należy odpowiedzieć na zamówienie i przekazać je do realizacji. Instrukcje dla agenta AI uzupełniłem już wcześniej. Zauważ, że w moim przypadku będę dysponował dwoma plikami. Plik z informacją o produktach oraz plik z informacją o pracownikach, którzy powinni realizować odpowiednie zapytania. W NODE AI AGENT wkleiłem prompt z określonym opisem, co agent powinien robić. Ten prompt dzieli się na takie dwa główne etapy. Etap pierwszy, klasyfikacja wiadomości. Zapytanie, to znaczy klient pyta o ofertę, dostępność lub kategorię produktów. Klient chce kupić konkretny produkt. Może jeszcze trafić się nam jakiś spam, wiadomości tekstowe, automaty, newslettery, których nie chcemy przetwarzać. Jeśli to jest spam, to znaczy, że to jest koniec działania dla modelu. W drugim kroku, w zależności od tego, jak zaklasyfikowaliśmy wiadomość, agent będzie podejmował różne działania. Dla zapytań będzie rozpoznawał kategorię produktową, wywoływał odpowiedniego pracownika i pobierał dane o jego adresie e-mail, na który powinien być wygenerowane zapytanie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2303.0,
+          "end_seconds": 2306.0,
+          "text": "Będzie polegał na dwóch etapach."
+        },
+        {
+          "start_seconds": 2306.0,
+          "end_seconds": 2315.0,
+          "text": "To znaczy etap klasyfikacji wiadomości, zapytania, zamówienia, jakiś spam oraz etap działania."
+        },
+        {
+          "start_seconds": 2315.0,
+          "end_seconds": 2325.0,
+          "text": "Jeżeli mamy zapytanie, to należy odpowiedzieć na to zapytanie, a jeżeli mamy zamówienie, należy odpowiedzieć na zamówienie i przekazać je do realizacji."
+        },
+        {
+          "start_seconds": 2325.0,
+          "end_seconds": 2328.0,
+          "text": "Instrukcje dla agenta AI uzupełniłem już wcześniej."
+        },
+        {
+          "start_seconds": 2328.0,
+          "end_seconds": 2333.0,
+          "text": "Zauważ, że w moim przypadku będę dysponował dwoma plikami."
+        },
+        {
+          "start_seconds": 2333.0,
+          "end_seconds": 2345.0,
+          "text": "Plik z informacją o produktach oraz plik z informacją o pracownikach, którzy powinni realizować odpowiednie zapytania."
+        },
+        {
+          "start_seconds": 2345.0,
+          "end_seconds": 2351.0,
+          "text": "W NODE AI AGENT wkleiłem prompt z określonym opisem, co agent powinien robić."
+        },
+        {
+          "start_seconds": 2351.0,
+          "end_seconds": 2353.0,
+          "text": "Ten prompt dzieli się na takie dwa główne etapy."
+        },
+        {
+          "start_seconds": 2353.0,
+          "end_seconds": 2356.0,
+          "text": "Etap pierwszy, klasyfikacja wiadomości."
+        },
+        {
+          "start_seconds": 2356.0,
+          "end_seconds": 2362.0,
+          "text": "Zapytanie, to znaczy klient pyta o ofertę, dostępność lub kategorię produktów."
+        },
+        {
+          "start_seconds": 2362.0,
+          "end_seconds": 2364.0,
+          "text": "Klient chce kupić konkretny produkt."
+        },
+        {
+          "start_seconds": 2364.0,
+          "end_seconds": 2370.0,
+          "text": "Może jeszcze trafić się nam jakiś spam, wiadomości tekstowe, automaty, newslettery, których nie chcemy przetwarzać."
+        },
+        {
+          "start_seconds": 2370.0,
+          "end_seconds": 2373.0,
+          "text": "Jeśli to jest spam, to znaczy, że to jest koniec działania dla modelu."
+        },
+        {
+          "start_seconds": 2373.0,
+          "end_seconds": 2380.0,
+          "text": "W drugim kroku, w zależności od tego, jak zaklasyfikowaliśmy wiadomość, agent będzie podejmował różne działania."
+        },
+        {
+          "start_seconds": 2380.0,
+          "end_seconds": 2391.0,
+          "text": "Dla zapytań będzie rozpoznawał kategorię produktową, wywoływał odpowiedniego pracownika i pobierał dane o jego adresie e-mail, na który powinien być wygenerowane zapytanie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 30,
+      "start_seconds": 2391.0,
+      "end_seconds": 2456.0,
+      "start_time": "00:39:51",
+      "end_time": "00:40:56",
+      "text": "Oraz wygeneruje e-mail z podsumowaniem dla pracownika, treścią i adresem klienta. Ostatni krok, wyślę ten e-mail poprzez wykorzystanie funkcji send e-mail. Dla zamówień będziemy rozpoznawali produkt, wywoływali informacje o produkcie, jego dostępności, cenie i czasie dostawy. A jeśli produkt jest niedostępny, wygeneruje e-mail z przeprosinami i wyśle ten e-mail do klienta. Jeśli produkt jest dostępny, klient otrzyma informację o cenie i czasie oczekiwania. Zauważ, że węzeł z agentem AI posiada również strzałkę narzędzia. To są zasoby, którymi ten agent będzie mógł dysponować. Dodaję tutaj Google Sheets Tool, dodaję informacje o pracownikach. Ten node odpowiednio nazywam oraz wklejam opis, z którego mój agent AI będzie korzystał przy wykorzystywaniu tego narzędzia. Dodałem kategorię pracowników.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2391.0,
+          "end_seconds": 2396.0,
+          "text": "Oraz wygeneruje e-mail z podsumowaniem dla pracownika, treścią i adresem klienta."
+        },
+        {
+          "start_seconds": 2396.0,
+          "end_seconds": 2400.0,
+          "text": "Ostatni krok, wyślę ten e-mail poprzez wykorzystanie funkcji send e-mail."
+        },
+        {
+          "start_seconds": 2400.0,
+          "end_seconds": 2410.0,
+          "text": "Dla zamówień będziemy rozpoznawali produkt, wywoływali informacje o produkcie, jego dostępności, cenie i czasie dostawy."
+        },
+        {
+          "start_seconds": 2410.0,
+          "end_seconds": 2416.0,
+          "text": "A jeśli produkt jest niedostępny, wygeneruje e-mail z przeprosinami i wyśle ten e-mail do klienta."
+        },
+        {
+          "start_seconds": 2416.0,
+          "end_seconds": 2421.0,
+          "text": "Jeśli produkt jest dostępny, klient otrzyma informację o cenie i czasie oczekiwania."
+        },
+        {
+          "start_seconds": 2421.0,
+          "end_seconds": 2427.0,
+          "text": "Zauważ, że węzeł z agentem AI posiada również strzałkę narzędzia."
+        },
+        {
+          "start_seconds": 2427.0,
+          "end_seconds": 2430.0,
+          "text": "To są zasoby, którymi ten agent będzie mógł dysponować."
+        },
+        {
+          "start_seconds": 2430.0,
+          "end_seconds": 2438.0,
+          "text": "Dodaję tutaj Google Sheets Tool, dodaję informacje o pracownikach."
+        },
+        {
+          "start_seconds": 2438.0,
+          "end_seconds": 2454.0,
+          "text": "Ten node odpowiednio nazywam oraz wklejam opis, z którego mój agent AI będzie korzystał przy wykorzystywaniu tego narzędzia."
+        },
+        {
+          "start_seconds": 2454.0,
+          "end_seconds": 2456.0,
+          "text": "Dodałem kategorię pracowników."
+        }
+      ]
+    },
+    {
+      "chunk_index": 31,
+      "start_seconds": 2456.0,
+      "end_seconds": 2533.0,
+      "start_time": "00:40:56",
+      "end_time": "00:42:13",
+      "text": "Teraz to samo zrobię dla kategorii produktowych. Utworzyliśmy do tej pory przepływ prac. Przepływ prac, który reaguje na wiadomości e-mail, które przychodzą na naszą skrzynkę pocztową. Te wiadomości e-mail uruchamiają agenta AI. Agent AI ma do dyspozycji model językowy oraz dwie biblioteki – produktową i pracowników. Brakuje jeszcze jednego elementu, jednego narzędzia, to znaczy możliwości komunikacji tego agenta z zewnętrznym światem. Dodaję teraz również w sekcji narzędzia agenta AI rozwiązanie GMAIL - WYŚLIJ WIADOMOŚĆ. Zwróć uwagę, że na oknie, które się pojawiło, mogę znowu wkleić opis tego narzędzia, to znaczy w jaki sposób agent powinien z niego korzystać. A teraz zacznie się magia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2456.0,
+          "end_seconds": 2482.0,
+          "text": "Teraz to samo zrobię dla kategorii produktowych."
+        },
+        {
+          "start_seconds": 2482.0,
+          "end_seconds": 2485.0,
+          "text": "Utworzyliśmy do tej pory przepływ prac."
+        },
+        {
+          "start_seconds": 2485.0,
+          "end_seconds": 2490.0,
+          "text": "Przepływ prac, który reaguje na wiadomości e-mail, które przychodzą na naszą skrzynkę pocztową."
+        },
+        {
+          "start_seconds": 2490.0,
+          "end_seconds": 2493.0,
+          "text": "Te wiadomości e-mail uruchamiają agenta AI."
+        },
+        {
+          "start_seconds": 2493.0,
+          "end_seconds": 2501.0,
+          "text": "Agent AI ma do dyspozycji model językowy oraz dwie biblioteki – produktową i pracowników."
+        },
+        {
+          "start_seconds": 2501.0,
+          "end_seconds": 2508.0,
+          "text": "Brakuje jeszcze jednego elementu, jednego narzędzia, to znaczy możliwości komunikacji tego agenta z zewnętrznym światem."
+        },
+        {
+          "start_seconds": 2508.0,
+          "end_seconds": 2522.0,
+          "text": "Dodaję teraz również w sekcji narzędzia agenta AI rozwiązanie GMAIL - WYŚLIJ WIADOMOŚĆ."
+        },
+        {
+          "start_seconds": 2522.0,
+          "end_seconds": 2531.0,
+          "text": "Zwróć uwagę, że na oknie, które się pojawiło, mogę znowu wkleić opis tego narzędzia, to znaczy w jaki sposób agent powinien z niego korzystać."
+        },
+        {
+          "start_seconds": 2531.0,
+          "end_seconds": 2533.0,
+          "text": "A teraz zacznie się magia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 32,
+      "start_seconds": 2533.0,
+      "end_seconds": 2623.0,
+      "start_time": "00:42:13",
+      "end_time": "00:43:43",
+      "text": "Zauważ, że mogę zdefiniować, że to sam agent będzie podejmował decyzję, do kogo wysyła wiadomość e-mail, jaki jest jej temat oraz jaka jest jego treść. Okej, zbudowaliśmy pełen przepływ dla agenta AI. Jak to działa w praktyce? Wysyłam wiadomość z tytułem „Zamówienie na tonery”. Trigger Gmail wykrywa nową wiadomość i przesyła ją do agenta AI. Agent sprawdza dostępność produktu, informuje klienta i odpowiedniego pracownika. Analogicznie, jeżeli wyślemy zapytanie, agent rozpozna kategorię produktu i przekaże wiadomość do odpowiedniego pracownika. Jeśli wyślemy spam, workflow zakończy swoje działanie. Podsumowując, przeszliśmy razem przez cały proces pracy z platformą N8N. Od poznania interfejsu i poruszania się po edytorze, przez łączenie aplikacji i konfigurację połączeń credentials, aż po tworzenie i testowanie własnych przepływów prac, krok po kroku. Wiesz już, jak znaleźć i dodać węzły, jak łączyć różne aplikacje i usługi w jeden proces, jak uruchamiać i testować poszczególne elementy zanim zostaną uruchomione na żywo. Gotowe inspiracje i przykłady znajdziesz na oficjalnej stronie N8N w zakładce Workflows.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2533.0,
+          "end_seconds": 2551.0,
+          "text": "Zauważ, że mogę zdefiniować, że to sam agent będzie podejmował decyzję, do kogo wysyła wiadomość e-mail, jaki jest jej temat oraz jaka jest jego treść."
+        },
+        {
+          "start_seconds": 2551.0,
+          "end_seconds": 2555.0,
+          "text": "Okej, zbudowaliśmy pełen przepływ dla agenta AI."
+        },
+        {
+          "start_seconds": 2555.0,
+          "end_seconds": 2556.0,
+          "text": "Jak to działa w praktyce?"
+        },
+        {
+          "start_seconds": 2556.0,
+          "end_seconds": 2564.0,
+          "text": "Wysyłam wiadomość z tytułem „Zamówienie na tonery”."
+        },
+        {
+          "start_seconds": 2564.0,
+          "end_seconds": 2570.0,
+          "text": "Trigger Gmail wykrywa nową wiadomość i przesyła ją do agenta AI."
+        },
+        {
+          "start_seconds": 2570.0,
+          "end_seconds": 2576.0,
+          "text": "Agent sprawdza dostępność produktu, informuje klienta i odpowiedniego pracownika."
+        },
+        {
+          "start_seconds": 2576.0,
+          "end_seconds": 2583.0,
+          "text": "Analogicznie, jeżeli wyślemy zapytanie, agent rozpozna kategorię produktu i przekaże wiadomość do odpowiedniego pracownika."
+        },
+        {
+          "start_seconds": 2583.0,
+          "end_seconds": 2587.0,
+          "text": "Jeśli wyślemy spam, workflow zakończy swoje działanie."
+        },
+        {
+          "start_seconds": 2587.0,
+          "end_seconds": 2593.0,
+          "text": "Podsumowując, przeszliśmy razem przez cały proces pracy z platformą N8N."
+        },
+        {
+          "start_seconds": 2593.0,
+          "end_seconds": 2605.0,
+          "text": "Od poznania interfejsu i poruszania się po edytorze, przez łączenie aplikacji i konfigurację połączeń credentials, aż po tworzenie i testowanie własnych przepływów prac, krok po kroku."
+        },
+        {
+          "start_seconds": 2605.0,
+          "end_seconds": 2617.0,
+          "text": "Wiesz już, jak znaleźć i dodać węzły, jak łączyć różne aplikacje i usługi w jeden proces, jak uruchamiać i testować poszczególne elementy zanim zostaną uruchomione na żywo."
+        },
+        {
+          "start_seconds": 2617.0,
+          "end_seconds": 2623.0,
+          "text": "Gotowe inspiracje i przykłady znajdziesz na oficjalnej stronie N8N w zakładce Workflows."
+        }
+      ]
+    },
+    {
+      "chunk_index": 33,
+      "start_seconds": 2623.0,
+      "end_seconds": 2675.0,
+      "start_time": "00:43:43",
+      "end_time": "00:44:35",
+      "text": "To fajne miejsce, żeby zobaczyć, co już zbudowali inni i jak można to dostosować do własnych potrzeb. Na tym etapie najważniejsze jest eksperymentowanie. Im więcej będziesz próbować, tym szybciej nabierzesz wprawy. Już teraz niektóre węzły są Tobie dobrze znane, jak na przykład dodanie wiersza do Arkusza Google. Zmieniaj gotowe workflow, twórz własne scenariusze i sprawdzaj, co jeszcze można zautomatyzować w Twojej codziennej pracy. Pamiętaj jednak, żeby eksperymentować na środowisku testowym. Na przykład nie podpinaj listy mailingowej Twoich klientów do pierwszej wersji agenta AI, który budujesz. N8n to narzędzie, które pozwala przerzucić wiele żmudnych zadań na automaty, a Ty możesz skupić się na tym, co tak naprawdę najważniejsze. Trzymam kciuki za Twoje eksperymenty.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2623.0,
+          "end_seconds": 2629.0,
+          "text": "To fajne miejsce, żeby zobaczyć, co już zbudowali inni i jak można to dostosować do własnych potrzeb."
+        },
+        {
+          "start_seconds": 2629.0,
+          "end_seconds": 2632.0,
+          "text": "Na tym etapie najważniejsze jest eksperymentowanie."
+        },
+        {
+          "start_seconds": 2632.0,
+          "end_seconds": 2636.0,
+          "text": "Im więcej będziesz próbować, tym szybciej nabierzesz wprawy."
+        },
+        {
+          "start_seconds": 2636.0,
+          "end_seconds": 2642.0,
+          "text": "Już teraz niektóre węzły są Tobie dobrze znane, jak na przykład dodanie wiersza do Arkusza Google."
+        },
+        {
+          "start_seconds": 2642.0,
+          "end_seconds": 2649.0,
+          "text": "Zmieniaj gotowe workflow, twórz własne scenariusze i sprawdzaj, co jeszcze można zautomatyzować w Twojej codziennej pracy."
+        },
+        {
+          "start_seconds": 2649.0,
+          "end_seconds": 2653.0,
+          "text": "Pamiętaj jednak, żeby eksperymentować na środowisku testowym."
+        },
+        {
+          "start_seconds": 2653.0,
+          "end_seconds": 2660.0,
+          "text": "Na przykład nie podpinaj listy mailingowej Twoich klientów do pierwszej wersji agenta AI, który budujesz."
+        },
+        {
+          "start_seconds": 2660.0,
+          "end_seconds": 2670.0,
+          "text": "N8n to narzędzie, które pozwala przerzucić wiele żmudnych zadań na automaty, a Ty możesz skupić się na tym, co tak naprawdę najważniejsze."
+        },
+        {
+          "start_seconds": 2670.0,
+          "end_seconds": 2675.0,
+          "text": "Trzymam kciuki za Twoje eksperymenty."
+        }
+      ]
+    }
+  ]
+}

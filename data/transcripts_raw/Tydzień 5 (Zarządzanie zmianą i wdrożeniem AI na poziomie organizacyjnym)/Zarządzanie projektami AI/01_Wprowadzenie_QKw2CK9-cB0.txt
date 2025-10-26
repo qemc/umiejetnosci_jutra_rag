@@ -1,0 +1,251 @@
+00:05 Wyobraźmy sobie typową sytuację.
+00:07 Prezes Twojej firmy wchodzi do Twojego biura
+i kładzie na biurku dwa projekty.
+00:13 Jeden to wdrożenie nowego systemu CRM,
+klasyczny projekt IT.
+00:17 Drugi to system przewidywania
+odpływu klientów wykorzystujący AI.
+00:23 Ten sam budżet, ten sam deadline.
+00:26 Ale sposób realizacji będzie kompletnie inny.
+00:31 W Booking.com stanąłem przed podobnym wyzwaniem.
+00:34 Pracowaliśmy nad channel recommenderem.
+00:36 Systemem, który decyduje, jak obsłużyć klienta.
+00:39 Przez telefon,
+mail, czat, czy może samoobsługę.
+00:43 Stawka była wysoka.
+00:45 Każde przekierowanie klienta
+do droższego kanału to konkretne koszty,
+00:49 a każde złe przekierowanie to ryzyko
+utraty rezerwacji wartej setki euro.
+00:55 Początkowo mieliśmy prosty system reguł if-else,
+jeżeli-to.
+01:00 Jeśli klient ma rezerwację za więcej niż 7 dni,
+rekomendujemy mail albo czat.
+01:06 Jeśli wartość rezerwacji przewyższa 1000 euro,
+rekomendujemy telefon.
+01:11 Klasyczne drzewo decyzyjne,
+jak quiz z kilkoma ścieżkami.
+01:16 Działało OK.
+01:19 Przełom nastąpił,
+gdy zdecydowaliśmy się na AI.
+01:23 I tutaj zaczęły się schody.
+01:25 Zamiast pisania reguł, potrzebowaliśmy danych.
+01:28 Tysięcy interakcji z klientami,
+historii ich rezerwacji,
+01:32 zapisów czatów, maili i połączeń.
+01:34 Każda zmienna mogła być istotna.
+01:36 Może pora dnia wpływa na skuteczność obsługi?
+01:39 Może kraj pochodzenia klienta?
+01:41 A może historia jego poprzednich interakcji?
+01:45 Co nas najbardziej zaskoczyło?
+01:47 Nasz pierwszy model AI
+miał dość niską skuteczność.
+01:51 Na potrzeby naszego spotkania przyjmijmy, że 60%.
+01:55 W tradycyjnym IT
+projekt z takim wynikiem byłby katastrofą.
+01:59 Wyobraźcie sobie system księgowy,
+który poprawnie księguje tylko 60% faktur.
+02:05 Ale w świecie AI to był dopiero początek.
+02:09 Kolejne miesiące to była seria eksperymentów.
+02:12 Model świetnie
+radził sobie z typowymi przypadkami,
+02:15 ale kompletnie gubił się
+w bardziej złożonych sytuacjach.
+02:18 Dostawaliśmy dane,
+dostrajaliśmy parametry.
+02:22 Po kilku miesiącach osiągnęliśmy ponownie,
+02:25 przyjmijmy na potrzeby tego wykładu,
+82% skuteczności,
+02:29 ale tylko dla klientów,
+którzy mieli już historię kontaktów z nami.
+02:33 To pokazuje fundamentalną różnicę między IT a AI.
+02:39 W tradycyjnym IT jesteś jak architekt.
+02:41 Masz plan, wiesz co budujesz,
+możesz precyzyjnie określić kolejne kroki.
+02:47 W AI jesteś jak naukowiec prowadzący eksperymenty.
+02:51 Stawiasz hipotezy,
+testujesz je, uczysz się na błędach.
+02:55 Nie możesz obiecać, że za trzy miesiące
+model będzie miał dokładnie 95% skuteczności.
+03:01 Możesz za to określić,
+kiedy model jest wystarczająco dobry,
+03:05 by przynieść wartość biznesową.
+03:08 To jak różnica między budową domu a uprawą ogrodu.
+03:11 Przy budowie domu wiesz dokładnie, co dostaniesz.
+03:14 Masz projekt, harmonogram, jasno określone etapy.
+03:17 W ogrodzie tworzysz odpowiednie warunki,
+dbasz, pielęgnujesz,
+03:22 ale natura może Cię zaskoczyć.
+03:25 Czasem pozytywnie, czasem nie.
+03:30 Zanim rzucimy się w wir projektów AI,
+zatrzymajmy się na chwilę.
+03:34 Z mojego doświadczenia wynika,
+03:36 że sukces projektu AI
+zależy od czterech kluczowych elementów.
+03:40 I uwaga,
+kolejność nie jest przypadkowa.
+03:44 Pierwszy to jasny cel i zakres.
+03:47 Nie chcemy wdrożyć AI, ale mamy
+konkretny problem biznesowy do rozwiązania.
+03:53 W Booking.com naszym celem
+nie było zautomatyzowanie obsługi klienta,
+03:58 było nim znaczące zmniejszenie
+liczby połączeń telefonicznych
+04:02 bez pogorszenia satysfakcji klientów.
+04:04 Różnica?
+Ogromna.
+04:06 Od razu wiedzieliśmy co mierzymy
+i kiedy odnieśliśmy sukces.
+04:11 Drugi element to dane.
+04:13 I tutaj ciekawostka.
+04:14 Często firmy
+zaczynają od szukania data scientistów,
+04:18 a dopiero potem patrzą na swoje dane.
+04:20 To błąd.
+04:21 Jeśli firma chce przewidywać zachowania klientów,
+ale ma dane tylko z ostatnich trzech miesięcy,
+04:27 to jak próba przewidzenia pogody
+na rok patrząc tylko przez okno.
+04:31 Najpierw sprawdźcie, czy macie
+odpowiednie dane w odpowiedniej ilości i jakości.
+04:37 Trzeci element
+to infrastruktura techniczna, ale uwaga,
+04:41 nie chodzi o kupienie najdroższego sprzętu
+czy wszystkich możliwych narzędzi.
+04:47 W początkowej fazie
+często wystarczy laptop i dostęp do chmury.
+04:52 Kluczowe jest co innego.
+04:53 Czy Wasza infrastruktura
+pozwala na szybkie eksperymenty?
+04:57 Czy możecie łatwo trenować nowe modele?
+05:00 Czy macie gdzie przechowywać
+i przetwarzać dane?
+05:03 I wreszcie zespół.
+05:06 Ale nie chodzi tylko
+o zatrudnienie data scientista.
+05:08 Potrzebujecie też inżynierów danych,
+05:10 którzy przygotują
+i przetworzą informacje w Waszej firmie.
+05:14 Potrzebujecie product managera
+lub analityka biznesowego,
+05:17 który rozumie specyfikę AI.
+05:19 I co najważniejsze,
+potrzebujecie ekspertów dziedzinowych,
+05:23 którzy rozumieją Wasz biznes.
+05:25 W przypadku Booking.com
+to byli agenci obsługi klienta.
+05:28 To oni wiedzieli dokładnie,
+które przypadki są najtrudniejsze i dlaczego.
+05:33 Teraz pytanie, które często słyszę.
+05:36 Od czego zacząć?
+05:38 Zacznijcie od celu i danych.
+05:40 Bez tego reszta nie ma sensu.
+05:42 Możecie mieć najlepszy zespół na świecie
+i nieograniczony budżet na infrastrukturę,
+05:46 ale jeśli nie macie
+jasnego celu lub odpowiednich danych,
+05:50 projekt się nie uda.
+05:51 I jeszcze jedna rzecz.
+05:53 Te elementy muszą być zbalansowane.
+05:56 Świetne dane bez odpowiedniej infrastruktury?
+Problem.
+05:59 Świetny zespół bez jasnego celu?
+Strata czasu i pieniędzy.
+06:04 To jak próba ugotowania obiadu.
+06:06 Potrzebujesz składników
+i sprzętu, i przepisu, i kucharza.
+06:10 Brak któregokolwiek elementu i zamawiamy pizzę.
+06:16 Często wrzucamy
+wszystkie projekty związane z AI do jednego worka.
+06:21 Ale jest zasadnicza różnica
+między klasycznym machine learningiem
+06:25 a tym, co robimy z modelami językowymi jak GPT.
+06:28 Pokażę Wam to na konkretnym przykładzie.
+06:31 Weźmy obsługę klienta.
+06:33 W klasycznym machine learning,
+nad którym pracowałem w Booking.com,
+06:36 uczyliśmy model konkretnego zadania –
+przewidywania najlepszego kanału komunikacji.
+06:41 Model dostawał konkretne zmienne.
+06:44 Czas do przyjazdu,
+wartość rezerwacji, typ pokoju.
+06:47 Zwracał konkretną odpowiedź.
+06:49 Telefon, mail czy czat.
+06:51 To jak wyspecjalizowany pracownik,
+który robi jedną rzecz,
+06:55 ale robi ją bardzo dobrze.
+06:57 A modele językowe?
+To zupełnie inna historia.
+07:01 One są jak wszechstronny konsultant.
+07:03 Możesz je wykorzystać
+do różnych zadań bez trenowania.
+07:07 Weźmy przykład asystenta w obsłudze klienta.
+07:09 Nie uczysz go konkretnie opowiadania na maile
+czy kategoryzowania zgłoszeń.
+07:15 Zamiast tego dajesz mu
+kontekst w postaci promptu.
+07:18 Jesteś asystentem obsługi klienta firmy X,
+07:21 oto nasze procedury,
+oto nasz tone of voice itd.
+07:26 Ale ta wszechstronność ma swoją cenę.
+07:28 W machine learningu
+mamy pełną kontrolę nad danymi treningowymi
+07:32 i możemy precyzyjnie zmierzyć skuteczność.
+07:34 Model albo dobrze przewidział
+kanał komunikacji, albo nie.
+07:39 A z modelami językowymi?
+07:41 Czasem odpowiedź może być technicznie poprawna,
+ale nie w stylu Twojej firmy.
+07:45 Albo całkiem poprawna, ale nie optymalna.
+07:48 To przekłada się na sposób prowadzenia projektu.
+07:51 W machine learningu
+skupiasz się na jednym konkretnym problemie.
+07:54 Zbierasz dane, trenujesz model, mierzysz wyniki.
+07:57 Z LLM-ami kluczowe staje się
+między innymi projektowanie promptów,
+08:02 budowa zabezpieczeń przed halucynacjami,
+08:05 integracja z istniejącymi procesami,
+08:07 czy testowanie różnych scenariuszy użycia.
+08:11 W machine learningu
+sukces często mierzymy jedną liczbą,
+08:14 skutecznością modelu.
+08:16 W projektach z LLM patrzymy na szerszy obraz –
+jak bardzo zmniejszyło się obciążenie zespołu,
+08:21 jak szybko otrzymują odpowiedź klienci,
+ile przypadków wymaga ludzkiej interwencji.
+08:27 Myślcie o tym w ten sposób.
+08:29 Machine Learning
+to jak budowa robota na linii produkcyjnej.
+08:32 Wykonuje konkretne zadanie
+w konkretny sposób, z mierzalną precyzją.
+08:37 LLM to bardziej jak zatrudnienie asystenta.
+08:39 Wszechstronnego, ale wymagającego
+odpowiedniego briefingu i nadzoru.
+08:43 Oba podejścia są wartościowe,
+08:45 ale wymagają zupełnie innego
+podejścia do zarządzania projektem.
+08:49 Z racji mojego doświadczenia dzisiaj
+skupimy się na projektach machine learningowych.
+08:53 Pracowałem nad nimi
+zarówno w dużych organizacjach jak Booking.com,
+08:57 gdzie budowaliśmy własne modele od podstaw,
+08:59 jak i przy mniejszych projektach,
+gdzie korzystaliśmy z zewnętrznych rozwiązań.
+09:03 To, co zauważyłem, to, że niezależnie,
+09:06 czy budujecie własne modele,
+czy współpracujecie z dostawcami,
+09:08 zasady sukcesu są podobne.
+09:11 Dostawca może Wam pomóc z techniczną stroną,
+09:13 ale to Wy musicie wiedzieć,
+czego chcecie i jak to zmierzyć.
+09:16 Trochę jak z remontem mieszkania.
+09:18 Możecie wszystko zrobić sami albo wynająć ekipę,
+09:21 ale w obu przypadkach musicie wiedzieć,
+co ma być efektem końcowym.
+09:25 Dlatego dzisiaj pokażę Wam,
+09:27 jak uniknąć najczęstszych pułapek
+w projektach machine learning
+09:30 i na co zwracać szczególną uwagę.
+09:32 Niezależnie, czy jutro będziecie rozmawiać
+09:34 z Waszym zespołem data science
+czy z potencjalnym dostawcą AI.

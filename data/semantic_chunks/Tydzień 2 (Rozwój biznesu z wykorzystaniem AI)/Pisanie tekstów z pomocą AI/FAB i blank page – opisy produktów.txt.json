@@ -1,0 +1,374 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "FAB i blank page – opisy produktów.txt",
+    "chunks_number": 4,
+    "segments_source_count": 62
+  },
+  "chunking_config": {
+    "initial_segments": 62,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Mamy już klienta, który kliknął w reklamę. Czas zabrać go na stronę i uraczyć odpowiednim opisem produktu. A przy okazji nauczyć się nowej techniki promptowania, zwanej tabula rasa, czyli czysta tablica. Dalajlama powiedział kiedyś – kiedy mówisz, powtarzasz jedynie to, co już wiesz. Kiedy słuchasz, możesz się nauczyć czegoś nowego. Praca z asystentem AI może polegać na tym, że każesz mu wykonywać polecenia. Ale uświadom sobie, że masz do czynienia z maszyną, która wie rzeczy, o których ty nie masz pojęcia. Warto jej posłuchać. W technice promptowania tabula rasa przyjmujesz założenie, że nic nie wiesz i pytasz AI o wszystko. Bo cała treść tej rozmowy zostanie w kontekście w momencie, kiedy wreszcie poprosisz o to, o co naprawdę chcesz poprosić. A już wiele razy powtarzałem, im więcej rzeczy jest w kontekście, na promptcie, tym lepsze wyniki dostaniesz. Spróbujmy zatem zacząć od takiego promptu. Jakie elementy, sekcje, powinien mieć dobry opis produktu? Widzisz już pewnie, co usiłuję zrobić. Pytam o poszczególne elementy spice promptu, czyli modelu, którego chcę użyć na końcu tej rozmowy. Mój Gemini twierdzi, że potrzebuje chwytliwego nagłówka, zaczepnego wprowadzenia, korzyści w centrum opisu, zmysłowego i obrazowego języka, odrobiny storytellingu, dowodu społecznego i przejrzystej specyfikacji technicznej.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Mamy już klienta, który kliknął w reklamę."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 13.0,
+          "text": "Czas zabrać go na stronę i uraczyć odpowiednim opisem produktu."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 19.0,
+          "text": "A przy okazji nauczyć się nowej techniki promptowania, zwanej tabula rasa, czyli czysta tablica."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 24.0,
+          "text": "Dalajlama powiedział kiedyś – kiedy mówisz, powtarzasz jedynie to, co już wiesz."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 27.0,
+          "text": "Kiedy słuchasz, możesz się nauczyć czegoś nowego."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 32.0,
+          "text": "Praca z asystentem AI może polegać na tym, że każesz mu wykonywać polecenia."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 38.0,
+          "text": "Ale uświadom sobie, że masz do czynienia z maszyną, która wie rzeczy, o których ty nie masz pojęcia."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 40.0,
+          "text": "Warto jej posłuchać."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 48.0,
+          "text": "W technice promptowania tabula rasa przyjmujesz założenie, że nic nie wiesz i pytasz AI o wszystko."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 55.0,
+          "text": "Bo cała treść tej rozmowy zostanie w kontekście w momencie, kiedy wreszcie poprosisz o to, o co naprawdę chcesz poprosić."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 62.0,
+          "text": "A już wiele razy powtarzałem, im więcej rzeczy jest w kontekście, na promptcie, tym lepsze wyniki dostaniesz."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 65.0,
+          "text": "Spróbujmy zatem zacząć od takiego promptu."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 71.0,
+          "text": "Jakie elementy, sekcje, powinien mieć dobry opis produktu?"
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 74.0,
+          "text": "Widzisz już pewnie, co usiłuję zrobić."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 82.0,
+          "text": "Pytam o poszczególne elementy spice promptu, czyli modelu, którego chcę użyć na końcu tej rozmowy."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 95.0,
+          "text": "Mój Gemini twierdzi, że potrzebuje chwytliwego nagłówka, zaczepnego wprowadzenia, korzyści w centrum opisu, zmysłowego i obrazowego języka, odrobiny storytellingu, dowodu społecznego i przejrzystej specyfikacji technicznej."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:35",
+      "end_time": "00:02:57",
+      "text": "Nie wiem, czy sam wpadłbym na to wszystko. Opłacało się słuchać. Które firmy mają doskonałe opisy produktów? To kolejne pytanie z tezą. Usiłuję wypełnić element example w modelu Spice. Jako przykłady dostałem Apple i ich tysiąc piosenek w kieszeni. Zgadzam się w stu procentach, to jest doskonały nagłówek. Oraz dostałem Patagonię z ich storytellingiem o ratowaniu planety i długowieczności ich ubrań. Dostałem też Oatly z powodu ich poczucia humoru. Tego ostatniego nie znałem, więc znowu nauczyłem się od AI czegoś nowego. Łapiesz już, jak działa tabula rasa? Czas sprząc ten prompt z kolejną techniką copywriterską. A niewiele jest technik lepszych do opisu produktu niż FAB. Features, Advantages, Benefits. Cechy, przewagi i korzyści. Jeden z cytatów marketingowych brzmi – klient nie chce kupić młotka, klient chce wbić gwóźdź. Wychowałem się na tym cytacie. Pokazuje jak potężna jest różnica między opisywaniem produktu a opisywaniem korzyści, które ten produkt przynosi. Niestety to jest rzecz, z którą wielu marketerów i właścicieli firm sobie nie radzi, bo włożyli mnóstwo serca w produkt i ciężko im się pogodzić, że klientów to nie za bardzo obchodzi. To jak w przypadku Apple'a.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 98.0,
+          "text": "Nie wiem, czy sam wpadłbym na to wszystko."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 101.0,
+          "text": "Opłacało się słuchać."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 104.0,
+          "text": "Które firmy mają doskonałe opisy produktów?"
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 106.0,
+          "text": "To kolejne pytanie z tezą."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 110.0,
+          "text": "Usiłuję wypełnić element example w modelu Spice."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 114.0,
+          "text": "Jako przykłady dostałem Apple i ich tysiąc piosenek w kieszeni."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 117.0,
+          "text": "Zgadzam się w stu procentach, to jest doskonały nagłówek."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 123.0,
+          "text": "Oraz dostałem Patagonię z ich storytellingiem o ratowaniu planety i długowieczności ich ubrań."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 127.0,
+          "text": "Dostałem też Oatly z powodu ich poczucia humoru."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 132.0,
+          "text": "Tego ostatniego nie znałem, więc znowu nauczyłem się od AI czegoś nowego."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 134.0,
+          "text": "Łapiesz już, jak działa tabula rasa?"
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 138.0,
+          "text": "Czas sprząc ten prompt z kolejną techniką copywriterską."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 142.0,
+          "text": "A niewiele jest technik lepszych do opisu produktu niż FAB."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 144.0,
+          "text": "Features, Advantages, Benefits."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 147.0,
+          "text": "Cechy, przewagi i korzyści."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 153.0,
+          "text": "Jeden z cytatów marketingowych brzmi – klient nie chce kupić młotka, klient chce wbić gwóźdź."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 155.0,
+          "text": "Wychowałem się na tym cytacie."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 163.0,
+          "text": "Pokazuje jak potężna jest różnica między opisywaniem produktu a opisywaniem korzyści, które ten produkt przynosi."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 175.0,
+          "text": "Niestety to jest rzecz, z którą wielu marketerów i właścicieli firm sobie nie radzi, bo włożyli mnóstwo serca w produkt i ciężko im się pogodzić, że klientów to nie za bardzo obchodzi."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 177.0,
+          "text": "To jak w przypadku Apple'a."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:24",
+      "text": "Inżynier odpowiedzialny za iPoda pewnie był dumny z miniaturowego, odpornego na wstrząsy dysku twardego, który udało się wstawić do tego urządzenia. Ale klienci kupowali tysiąc piosenek w kieszeni. Model FAB bardzo często tłumaczy się na przykładzie wiertarki. Wiertarka to produkt, ale klient nie chce wiertarki. Klient chce szybko i bezproblemowo wywiercić dziurę w ścianie. Szybkość i bezproblemowość to są przewagi tej wiertarki. Żeby powieść na tej ścianie rodzinne zdjęcie, to jest korzyść. FAB zatem przekształca cechę, odpowiedź na pytanie „co to jest?”, w przewagę „co to robi?”, a na końcu w korzyść „co ja będę z tego miał?”. Cecha to jest obiektywna, mierzalna i weryfikowalna wartość. Półgodzinny trening albo puzzle składające się z 300 elementów. Przewaga to bezpośrednie działanie wynikające z danej cechy. Puzzle można złożyć w 1-2 wieczory, bo ma 300 elementów. Trening można łatwo zmieścić w napiętym grafiku, bo trwa 20 minut. Korzyść z kolei to jest przewaga, ale widziana z punktu widzenia konkretnego klienta. Puzzle pomogą Ci spędzić miło czas z dzieckiem, bez niepotrzebnych frustracji. Training daje poczucie satysfakcji mimo zabieganego dnia. W takim razie łączymy kropki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 187.0,
+          "text": "Inżynier odpowiedzialny za iPoda pewnie był dumny z miniaturowego, odpornego na wstrząsy dysku twardego, który udało się wstawić do tego urządzenia."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 190.0,
+          "text": "Ale klienci kupowali tysiąc piosenek w kieszeni."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 196.0,
+          "text": "Model FAB bardzo często tłumaczy się na przykładzie wiertarki."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 200.0,
+          "text": "Wiertarka to produkt, ale klient nie chce wiertarki."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 204.0,
+          "text": "Klient chce szybko i bezproblemowo wywiercić dziurę w ścianie."
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 208.0,
+          "text": "Szybkość i bezproblemowość to są przewagi tej wiertarki."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 212.0,
+          "text": "Żeby powieść na tej ścianie rodzinne zdjęcie, to jest korzyść."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 223.0,
+          "text": "FAB zatem przekształca cechę, odpowiedź na pytanie „co to jest?”, w przewagę „co to robi?”, a na końcu w korzyść „co ja będę z tego miał?”."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 227.0,
+          "text": "Cecha to jest obiektywna, mierzalna i weryfikowalna wartość."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 231.0,
+          "text": "Półgodzinny trening albo puzzle składające się z 300 elementów."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 236.0,
+          "text": "Przewaga to bezpośrednie działanie wynikające z danej cechy."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 240.0,
+          "text": "Puzzle można złożyć w 1-2 wieczory, bo ma 300 elementów."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 246.0,
+          "text": "Trening można łatwo zmieścić w napiętym grafiku, bo trwa 20 minut."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 252.0,
+          "text": "Korzyść z kolei to jest przewaga, ale widziana z punktu widzenia konkretnego klienta."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 256.0,
+          "text": "Puzzle pomogą Ci spędzić miło czas z dzieckiem, bez niepotrzebnych frustracji."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 261.0,
+          "text": "Training daje poczucie satysfakcji mimo zabieganego dnia."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "W takim razie łączymy kropki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 297.0,
+      "start_time": "00:04:24",
+      "end_time": "00:04:57",
+      "text": "Przygotuj mi prompt w modelu SPICE, którego zadaniem jest generowanie opisu produktu. Drewniane, ekologiczne klocki dla dzieci. Jako sekcję umieść to, o czym rozmawialiśmy. To jest bardzo ważne. Jako przykłady w promptcie podaj to, o czym rozmawialiśmy. Serce opisu powinno być w modelu FAB. Skup się na tym, że moje klocki są ekologiczne, wykonane z drewna. Przekształć to na przewagi i korzyści dla mojej persony, którą jest zabiegana, ale troskliwa matka. Pozostaje nam wykonać prompt.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 269.0,
+          "text": "Przygotuj mi prompt w modelu SPICE, którego zadaniem jest generowanie opisu produktu."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 272.0,
+          "text": "Drewniane, ekologiczne klocki dla dzieci."
+        },
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 275.0,
+          "text": "Jako sekcję umieść to, o czym rozmawialiśmy."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 276.0,
+          "text": "To jest bardzo ważne."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 279.0,
+          "text": "Jako przykłady w promptcie podaj to, o czym rozmawialiśmy."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 282.0,
+          "text": "Serce opisu powinno być w modelu FAB."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 286.0,
+          "text": "Skup się na tym, że moje klocki są ekologiczne, wykonane z drewna."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 292.0,
+          "text": "Przekształć to na przewagi i korzyści dla mojej persony, którą jest zabiegana, ale troskliwa matka."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 297.0,
+          "text": "Pozostaje nam wykonać prompt."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Gmail.txt",
+    "chunks_number": 8,
+    "segments_source_count": 68
+  },
+  "chunking_config": {
+    "initial_segments": 68,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "W tej lekcji zobaczymy, jak GenAI może Was wspomagać przy pracy z mailami i z czatem. Jesteśmy w Gmailu. W Gmailu macie oczywiście swoją skrzynkę maili, które dostajecie. Odbieracie tutaj maile, analizujecie maile, odpisujecie na maile i oczywiście te wszystkie kroki, o których tutaj mowa, mogą być jak najbardziej wspierane przez Gemini. Zobaczmy jak to będzie wyglądało, zaczynając od wejścia bezpośrednio w maila. Przykładowo mam maila od Noah. Noah chciałby wzmocnić bezpieczeństwo sieci w ramach usług workspace'owych. Odpalając tego maila możemy zobaczyć, że u góry pojawia mi się opcja podsumuj maila. Mogę na nią kliknąć. W tym momencie załaduje mi się po prawej stronie side panel i w ramach side panelu zobaczę proste podsumowanie tego, co w tym mailu się dzieje. To jest jedna możliwość, w której Gemini może nam pomagać. Zobaczmy innego maila, przykładowo od Amelii. Zobaczcie, że w tym mailu Gemini oprócz tego, że daje nam możliwość podsumowania, przeanalizował też maila i stwierdził, że może nam już pomóc z odpowiedziami. Więc zobaczcie, że na dole pojawiły się przykłady odpowiedzi. I to nie są tylko takie krótkie odpowiedzi, jak kiedyś mogliście zobaczyć w aplikacji mobilnej, że to było tylko OK, dziękuję, wrócę do ciebie, czy coś takiego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "W tej lekcji zobaczymy, jak GenAI może Was wspomagać przy pracy z mailami i z czatem."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 14.0,
+          "text": "Jesteśmy w Gmailu."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 20.0,
+          "text": "W Gmailu macie oczywiście swoją skrzynkę maili, które dostajecie."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 30.0,
+          "text": "Odbieracie tutaj maile, analizujecie maile, odpisujecie na maile i oczywiście te wszystkie kroki, o których tutaj mowa, mogą być jak najbardziej wspierane przez Gemini."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 35.0,
+          "text": "Zobaczmy jak to będzie wyglądało, zaczynając od wejścia bezpośrednio w maila."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 39.0,
+          "text": "Przykładowo mam maila od Noah."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 45.0,
+          "text": "Noah chciałby wzmocnić bezpieczeństwo sieci w ramach usług workspace'owych."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 50.0,
+          "text": "Odpalając tego maila możemy zobaczyć, że u góry pojawia mi się opcja podsumuj maila."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 52.0,
+          "text": "Mogę na nią kliknąć."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 61.0,
+          "text": "W tym momencie załaduje mi się po prawej stronie side panel i w ramach side panelu zobaczę proste podsumowanie tego, co w tym mailu się dzieje."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 64.0,
+          "text": "To jest jedna możliwość, w której Gemini może nam pomagać."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 67.0,
+          "text": "Zobaczmy innego maila, przykładowo od Amelii."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 78.0,
+          "text": "Zobaczcie, że w tym mailu Gemini oprócz tego, że daje nam możliwość podsumowania, przeanalizował też maila i stwierdził, że może nam już pomóc z odpowiedziami."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 82.0,
+          "text": "Więc zobaczcie, że na dole pojawiły się przykłady odpowiedzi."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 91.0,
+          "text": "I to nie są tylko takie krótkie odpowiedzi, jak kiedyś mogliście zobaczyć w aplikacji mobilnej, że to było tylko OK, dziękuję, wrócę do ciebie, czy coś takiego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 176.0,
+      "start_time": "00:01:31",
+      "end_time": "00:02:56",
+      "text": "Tu, po najechaniu na maila, widzimy pod spodem podpowiedź całej długiej wiadomości, której moglibyśmy udzielić. Jeżeli chciałbym przykładowo dać jakieś dobre praktyki, podzielić się jakimś dokumentem, czy zaproponować spotkanie, mogę kliknąć na jedną z tych opcji i zobaczcie, że już mi się odpali okienko pisania odpowiedzi i w tym okienku mogę wyedytować tą odpowiedź, która została wygenerowana i wysłać ją dalej w takiej formie, jaką tutaj widzę. Ewentualnie mogę też tutaj z tej pozycji wykorzystać tutaj na dole funkcję tego ołóweczka z logiem Gemini, funkcja, która nazywa się Help Me Write, do tego, żeby pomogła mi albo przedefiniować moją wiadomość i na przykład poprawić jak wygląda, może ją bardziej sformalizować, może rozpisać się bardziej w tej odpowiedzi, czy skrócić to, co mamy tutaj napisane. Ewentualnie przy pomocy Help Me Write mogę zadać prompta, który wygeneruje mi całą nową odpowiedź, którą będę mógł tutaj użyć. To jest jedna z możliwości, której możemy użyć do odpowiadania na mail. Natomiast ja osobiście częściej wykorzystuję side panel po prawej stronie, ponieważ on nie tylko daje mi możliwość podsumowywania np. maili czy wyszukiwania maili z perspektywy całej skrzynki, ale daje mi też możliwość sięgania do wielu innych elementów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 100.0,
+          "text": "Tu, po najechaniu na maila, widzimy pod spodem podpowiedź całej długiej wiadomości, której moglibyśmy udzielić."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 121.0,
+          "text": "Jeżeli chciałbym przykładowo dać jakieś dobre praktyki, podzielić się jakimś dokumentem, czy zaproponować spotkanie, mogę kliknąć na jedną z tych opcji i zobaczcie, że już mi się odpali okienko pisania odpowiedzi i w tym okienku mogę wyedytować tą odpowiedź, która została wygenerowana i wysłać ją dalej w takiej formie, jaką tutaj widzę."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 147.0,
+          "text": "Ewentualnie mogę też tutaj z tej pozycji wykorzystać tutaj na dole funkcję tego ołóweczka z logiem Gemini, funkcja, która nazywa się Help Me Write, do tego, żeby pomogła mi albo przedefiniować moją wiadomość i na przykład poprawić jak wygląda, może ją bardziej sformalizować, może rozpisać się bardziej w tej odpowiedzi, czy skrócić to, co mamy tutaj napisane."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 155.0,
+          "text": "Ewentualnie przy pomocy Help Me Write mogę zadać prompta, który wygeneruje mi całą nową odpowiedź, którą będę mógł tutaj użyć."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 159.0,
+          "text": "To jest jedna z możliwości, której możemy użyć do odpowiadania na mail."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 176.0,
+          "text": "Natomiast ja osobiście częściej wykorzystuję side panel po prawej stronie, ponieważ on nie tylko daje mi możliwość podsumowywania np. maili czy wyszukiwania maili z perspektywy całej skrzynki, ale daje mi też możliwość sięgania do wielu innych elementów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 176.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:56",
+      "end_time": "00:04:24",
+      "text": "Przykładowo w side panelu w promptcie mogę użyć małpki i zobaczcie, że mogę odwołać się do Kalendarza, więc mogę przykładowo już tutaj powiedzieć… Zaplanuj spotkanie. I teraz bazując na mailu, w którym się znajduję, Gemini zaplanuje spotkanie. Powiedział mi, że ok, widzę, że chcesz zaplanować spotkanie, ale nie podałeś godziny, o której godzinie ma się odbyć spotkanie. Jutro o 13. I już spotkanie zostało automatycznie wrzucone w mój kalendarz. Z innych opcji, które możemy tutaj wykorzystać, to wstawiając małpkę możemy odwołać się na przykład do plików na naszym Dysku Google. Możemy zacząć pisać nazwę pliku, który nas interesuje i na przykład odwołać się do jakiegoś dokumentu i powiedzieć – odpowiedź na tego maila, bazując na informacjach znajdujących się w tym konkretnym dokumencie. Wtedy zostanie wygenerowana nam piękna odpowiedź, którą będziemy mogli wstawić bezpośrednio do maila albo nawet bez tego możemy powiedzieć – przygotuj odpowiedź na tego maila. Zobaczycie, że odpowiedź została przygotowana. Teraz taką odpowiedź mogę wstawić klikając po prostu Insert i znowu jesteśmy w podobnym punkcie. Mamy przygotowaną jakąś treść wiadomości i mogę ją później wysłać dalej.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 193.0,
+          "text": "Przykładowo w side panelu w promptcie mogę użyć małpki i zobaczcie, że mogę odwołać się do Kalendarza, więc mogę przykładowo już tutaj powiedzieć… Zaplanuj spotkanie."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 198.0,
+          "text": "I teraz bazując na mailu, w którym się znajduję, Gemini zaplanuje spotkanie."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 207.0,
+          "text": "Powiedział mi, że ok, widzę, że chcesz zaplanować spotkanie, ale nie podałeś godziny, o której godzinie ma się odbyć spotkanie."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 211.0,
+          "text": "Jutro o 13."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 214.0,
+          "text": "I już spotkanie zostało automatycznie wrzucone w mój kalendarz."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 221.0,
+          "text": "Z innych opcji, które możemy tutaj wykorzystać, to wstawiając małpkę możemy odwołać się na przykład do plików na naszym Dysku Google."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 233.0,
+          "text": "Możemy zacząć pisać nazwę pliku, który nas interesuje i na przykład odwołać się do jakiegoś dokumentu i powiedzieć – odpowiedź na tego maila, bazując na informacjach znajdujących się w tym konkretnym dokumencie."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 249.0,
+          "text": "Wtedy zostanie wygenerowana nam piękna odpowiedź, którą będziemy mogli wstawić bezpośrednio do maila albo nawet bez tego możemy powiedzieć – przygotuj odpowiedź na tego maila."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 252.0,
+          "text": "Zobaczycie, że odpowiedź została przygotowana."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 259.0,
+          "text": "Teraz taką odpowiedź mogę wstawić klikając po prostu Insert i znowu jesteśmy w podobnym punkcie."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 264.0,
+          "text": "Mamy przygotowaną jakąś treść wiadomości i mogę ją później wysłać dalej."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 346.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:46",
+      "text": "Ewentualnie mogę to skopiować, mogę poprosić o spróbowanie ponownie, czy zawsze w dowolnym momencie, kiedy będziecie używać side panelu, znajdziecie tutaj też tą funkcję search. Funkcja search powoduje, że zostaje wykonane zapytanie ponownie, ale zamiast używać wiedzy zgromadzonej na Waszym koncie google'owym w ramach Maila, Dysku czy innych aplikacjach, będzie użyta wiedza z Internetu, więc konkretnie odwołamy się do sieci, wyszukamy przykładowo odpowiedzi na pytania zadane w mailu i w tym momencie wrzucimy to w odpowiedź, która będzie wygenerowana. Mamy też jeszcze jedną możliwość o dpowiadania na maile, tylko żeby ją zobaczyć musimy kliknąć trzy kropki u góry, wyczyścić historię. To spowoduje, że okienko po prawej stronie nam się opróżni. I zobaczcie, że jak tutaj przykładowo mam maila od Anny z informacją, że chce mi przedstawić ofertę, to mogę teraz na tego maila odpowiedzieć wykorzystując bezpośrednio Gemy. Więc zobaczcie, że mam na przykład Gema, który jest inwestygatorem ofert. Nauczyłem tego Gema, że ma analizować daną ofertę, która zostaje mu wysłana i zadać maksymalną możliwą liczbę pytań, po to, żeby wyciągnąć wszystkie informacje, jakie tylko mogą być potrzebne odnośnie tej oferty, do tego, żeby ją rozpatrzyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 275.0,
+          "text": "Ewentualnie mogę to skopiować, mogę poprosić o spróbowanie ponownie, czy zawsze w dowolnym momencie, kiedy będziecie używać side panelu, znajdziecie tutaj też tą funkcję search."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 298.0,
+          "text": "Funkcja search powoduje, że zostaje wykonane zapytanie ponownie, ale zamiast używać wiedzy zgromadzonej na Waszym koncie google'owym w ramach Maila, Dysku czy innych aplikacjach, będzie użyta wiedza z Internetu, więc konkretnie odwołamy się do sieci, wyszukamy przykładowo odpowiedzi na pytania zadane w mailu i w tym momencie wrzucimy to w odpowiedź, która będzie wygenerowana."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 308.0,
+          "text": "Mamy też jeszcze jedną możliwość o dpowiadania na maile, tylko żeby ją zobaczyć musimy kliknąć trzy kropki u góry, wyczyścić historię."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 312.0,
+          "text": "To spowoduje, że okienko po prawej stronie nam się opróżni."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 324.0,
+          "text": "I zobaczcie, że jak tutaj przykładowo mam maila od Anny z informacją, że chce mi przedstawić ofertę, to mogę teraz na tego maila odpowiedzieć wykorzystując bezpośrednio Gemy."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 329.0,
+          "text": "Więc zobaczcie, że mam na przykład Gema, który jest inwestygatorem ofert."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 346.0,
+          "text": "Nauczyłem tego Gema, że ma analizować daną ofertę, która zostaje mu wysłana i zadać maksymalną możliwą liczbę pytań, po to, żeby wyciągnąć wszystkie informacje, jakie tylko mogą być potrzebne odnośnie tej oferty, do tego, żeby ją rozpatrzyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 346.0,
+      "end_seconds": 430.0,
+      "start_time": "00:05:46",
+      "end_time": "00:07:10",
+      "text": "Więc zobaczmy, co się wydarzy, jeżeli przykładowo takiemu Gemowi powiem, żeby odpowiedział na maila. I już widzimy, że Gem po bardzo krótkim prompcie, który ma trzy słowa, odpisał w sposób taki, jaki tego oczekuję. Dziękuję za przedstawienie oferty. Aby lepiej ocenić, na ile Państwa pociągi spełniają nasze potrzeby, proszę o dodatkowe informacje. Zadał dodatkowe pytania i teraz mogę wstawić to bezpośrednio w maila i już mam odpowiedź, którą pewnie sam bym odpisał na tego typu zapytanie. I dlatego bardzo ważne jest, żebyście się zastanowili na przykład, w jakiego typu rolę wy się wcielacie w waszej pracy. Macie na przykład rolę, w której możecie coś bardziej analizować, macie rolę, w której możecie serwować wiedzę ekspercką, macie rolę, w której możecie pomagać komuś wpaść na jakiś temat, bądź nawet kogoś coachować, mentorować. Więc jeżeli macie tego typu schematy, które często się powtarzają, zbudujcie sobie kilka różnych Gemów, każdy Gem na różną sytuację. Później w bardzo prosty sposób możecie, zamiast pisać długie prompty, wykorzystać krótkie \"odpowiedz na maila\" i już będziecie w tym miejscu, którego byście oczekiwali od samego początku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 360.0,
+          "text": "Więc zobaczmy, co się wydarzy, jeżeli przykładowo takiemu Gemowi powiem, żeby odpowiedział na maila."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 368.0,
+          "text": "I już widzimy, że Gem po bardzo krótkim prompcie, który ma trzy słowa, odpisał w sposób taki, jaki tego oczekuję."
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 370.0,
+          "text": "Dziękuję za przedstawienie oferty."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 375.0,
+          "text": "Aby lepiej ocenić, na ile Państwa pociągi spełniają nasze potrzeby, proszę o dodatkowe informacje."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 386.0,
+          "text": "Zadał dodatkowe pytania i teraz mogę wstawić to bezpośrednio w maila i już mam odpowiedź, którą pewnie sam bym odpisał na tego typu zapytanie."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 396.0,
+          "text": "I dlatego bardzo ważne jest, żebyście się zastanowili na przykład, w jakiego typu rolę wy się wcielacie w waszej pracy."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 409.0,
+          "text": "Macie na przykład rolę, w której możecie coś bardziej analizować, macie rolę, w której możecie serwować wiedzę ekspercką, macie rolę, w której możecie pomagać komuś wpaść na jakiś temat, bądź nawet kogoś coachować, mentorować."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 418.0,
+          "text": "Więc jeżeli macie tego typu schematy, które często się powtarzają, zbudujcie sobie kilka różnych Gemów, każdy Gem na różną sytuację."
+        },
+        {
+          "start_seconds": 418.0,
+          "end_seconds": 430.0,
+          "text": "Później w bardzo prosty sposób możecie, zamiast pisać długie prompty, wykorzystać krótkie \"odpowiedz na maila\" i już będziecie w tym miejscu, którego byście oczekiwali od samego początku."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 430.0,
+      "end_seconds": 514.0,
+      "start_time": "00:07:10",
+      "end_time": "00:08:34",
+      "text": "Kolejną rzeczą, którą możemy wykorzystać w ramach Gemini i side panelu, to jest wyszukiwanie, filtrowanie i analiza maili. Czyli przykładowo, jeżeli macie skrzynkę pełną maili, na które musicie odpowiedzieć i zdecydowalibyście, że np. zamiast odpowiadać każdej osobie po kolei, chcecie znaleźć wszystkie maile zadające pytania odnośnie bezpieczeństwa waszego produktu i zamiast robić poszczególne odpowiedzi, chcielibyśmy na przykład wygenerować jeden dokument FAQ, który później udostępnimy po kolei tym wszystkim osobom zadającym pytania, więc na przykład możemy zrobić tak. Widzimy, że pojawiła się funkcjonalność wyszukiwania maili. Znalazło maile i pokazało, które maile mają tego typu pytania. W kolejnym promptcie mogę powiedzieć – podsumuj wszystkie unikalne pytania zadane w tych mailach. I zobaczcie, że stworzyła mi się pełna lista pytań.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 439.0,
+          "text": "Kolejną rzeczą, którą możemy wykorzystać w ramach Gemini i side panelu, to jest wyszukiwanie, filtrowanie i analiza maili."
+        },
+        {
+          "start_seconds": 439.0,
+          "end_seconds": 483.0,
+          "text": "Czyli przykładowo, jeżeli macie skrzynkę pełną maili, na które musicie odpowiedzieć i zdecydowalibyście, że np. zamiast odpowiadać każdej osobie po kolei, chcecie znaleźć wszystkie maile zadające pytania odnośnie bezpieczeństwa waszego produktu i zamiast robić poszczególne odpowiedzi, chcielibyśmy na przykład wygenerować jeden dokument FAQ, który później udostępnimy po kolei tym wszystkim osobom zadającym pytania, więc na przykład możemy zrobić tak."
+        },
+        {
+          "start_seconds": 483.0,
+          "end_seconds": 488.0,
+          "text": "Widzimy, że pojawiła się funkcjonalność wyszukiwania maili."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 493.0,
+          "text": "Znalazło maile i pokazało, które maile mają tego typu pytania."
+        },
+        {
+          "start_seconds": 493.0,
+          "end_seconds": 510.0,
+          "text": "W kolejnym promptcie mogę powiedzieć – podsumuj wszystkie unikalne pytania zadane w tych mailach."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 514.0,
+          "text": "I zobaczcie, że stworzyła mi się pełna lista pytań."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 514.0,
+      "end_seconds": 594.0,
+      "start_time": "00:08:34",
+      "end_time": "00:09:54",
+      "text": "W kolejnym prompcie mogę powiedzieć – przygotuj odpowiedzi na wszystkie pytania, tak żebyśmy zrobili sobie FAQ z tej listy. Zobaczcie, że generuje mi się tutaj piękne FAQ. Mogę tutaj zjechać sobie niżej i zobaczyć, jak to dokładnie wyglądało. I teraz, mając tego typu odpowiedź, mogę wcisnąć Insert i wstawić ją bezpośrednio do maila przykładowo. Albo skopiować sobie do Dokumentu Google, zrobić z tego jakiegoś PDF-a czy udostępnić i mamy w tym momencie już treść udostępnioną. Przełączmy się na chwilę do Chatu Google. Na dzień dzisiejszy w Chacie Google macie również dostępny ten side panel po prawej stronie, więc możecie go również wykorzystywać do wyszukiwania informacji, przeszukiwania pokojów czatowych, znajdywania czy ktoś kiedyś o czymś wspomniał. Lub macie też możliwość najechania na dany czat i w ramach danego czatu możecie kliknąć ikonkę Gemini. W tym momencie wyskoczy Wam podsumowanie, co się wydarzyło w danym czacie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 514.0,
+          "end_seconds": 540.0,
+          "text": "W kolejnym prompcie mogę powiedzieć – przygotuj odpowiedzi na wszystkie pytania, tak żebyśmy zrobili sobie FAQ z tej listy."
+        },
+        {
+          "start_seconds": 540.0,
+          "end_seconds": 543.0,
+          "text": "Zobaczcie, że generuje mi się tutaj piękne FAQ."
+        },
+        {
+          "start_seconds": 543.0,
+          "end_seconds": 546.0,
+          "text": "Mogę tutaj zjechać sobie niżej i zobaczyć, jak to dokładnie wyglądało."
+        },
+        {
+          "start_seconds": 546.0,
+          "end_seconds": 553.0,
+          "text": "I teraz, mając tego typu odpowiedź, mogę wcisnąć Insert i wstawić ją bezpośrednio do maila przykładowo."
+        },
+        {
+          "start_seconds": 553.0,
+          "end_seconds": 560.0,
+          "text": "Albo skopiować sobie do Dokumentu Google, zrobić z tego jakiegoś PDF-a czy udostępnić i mamy w tym momencie już treść udostępnioną."
+        },
+        {
+          "start_seconds": 560.0,
+          "end_seconds": 564.0,
+          "text": "Przełączmy się na chwilę do Chatu Google."
+        },
+        {
+          "start_seconds": 564.0,
+          "end_seconds": 580.0,
+          "text": "Na dzień dzisiejszy w Chacie Google macie również dostępny ten side panel po prawej stronie, więc możecie go również wykorzystywać do wyszukiwania informacji, przeszukiwania pokojów czatowych, znajdywania czy ktoś kiedyś o czymś wspomniał."
+        },
+        {
+          "start_seconds": 580.0,
+          "end_seconds": 588.0,
+          "text": "Lub macie też możliwość najechania na dany czat i w ramach danego czatu możecie kliknąć ikonkę Gemini."
+        },
+        {
+          "start_seconds": 588.0,
+          "end_seconds": 594.0,
+          "text": "W tym momencie wyskoczy Wam podsumowanie, co się wydarzyło w danym czacie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 594.0,
+      "end_seconds": 632.0,
+      "start_time": "00:09:54",
+      "end_time": "00:10:32",
+      "text": "To może być super, jeżeli przykładowo byliście na urlopie, nie było Was dzień w pracy i chcecie podsumować wszystkie rzeczy, które się wydarzyły od ostatniego momentu, kiedy dany czat odpaliliście. Lub na przykład w momentach, jeżeli nie chcecie jeszcze odpalać danego czatu, żeby przykładowo druga osoba nie widziała, że go wyświetliliście, to możecie też to wykorzystać jako podsumowanie, o czym druga osoba do Was pisze, zanim jeszcze ten czat uruchomicie. I to jest tyle, co dzisiaj możemy zrobić w Gmailu i w Chat. Oczywiście dodatkowe funkcjonalności niedługo się pojawią. I w kolejnej lekcji przejdziemy do Google Meet.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 594.0,
+          "end_seconds": 606.0,
+          "text": "To może być super, jeżeli przykładowo byliście na urlopie, nie było Was dzień w pracy i chcecie podsumować wszystkie rzeczy, które się wydarzyły od ostatniego momentu, kiedy dany czat odpaliliście."
+        },
+        {
+          "start_seconds": 606.0,
+          "end_seconds": 620.0,
+          "text": "Lub na przykład w momentach, jeżeli nie chcecie jeszcze odpalać danego czatu, żeby przykładowo druga osoba nie widziała, że go wyświetliliście, to możecie też to wykorzystać jako podsumowanie, o czym druga osoba do Was pisze, zanim jeszcze ten czat uruchomicie."
+        },
+        {
+          "start_seconds": 620.0,
+          "end_seconds": 624.0,
+          "text": "I to jest tyle, co dzisiaj możemy zrobić w Gmailu i w Chat."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 627.0,
+          "text": "Oczywiście dodatkowe funkcjonalności niedługo się pojawią."
+        },
+        {
+          "start_seconds": 627.0,
+          "end_seconds": 632.0,
+          "text": "I w kolejnej lekcji przejdziemy do Google Meet."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+00:06 Cześć.
+00:07 Chciałbym zaprosić was do świata,
+w którym sztuczna inteligencja
+00:11 przestaje być definicją,
+a staje się realnym codziennym narzędziem pracy.
+00:15 Wielu z was już wie,
+czym jest generatywne AI
+00:19 i jak prowadzić z nią skuteczną rozmowę.
+00:21 Ale wiedzieć to jedno,
+a świadomie używać to zupełnie inna historia.
+00:26 Właśnie dlatego zagłębimy się teraz
+00:29 w kilka istotnych, bardziej zaawansowanych
+zagadnień związanych z generatywną AI
+00:33 i podstawowymi narzędziami, które już poznaliście.
+00:37 Podczas tego spotkania powiem Wam,
+czym należy kierować się przy doborze modelu
+00:42 oraz czym różnią się te między sobą
+na przykładzie Gemini Flash oraz Pro.
+00:48 Czym jest multimodalność w modelach,
+00:51 co oznacza skrót RAG
+i co się za nim kryje
+00:55 oraz jaki ma to związek z narzędziem Notebook LM,
+00:59 czym są modele otwarte
+oraz kiedy mogą się one nam przydać.
+01:04 Wyobraźcie sobie, że wchodzicie do bujnego gąszczu
+porośniętego różnymi gatunkami roślin.
+01:09 Ten gąszcz to cały wszechświat
+danych nieustrukturyzowanych,
+01:12 takich jak tekst, obrazy czy dźwięki.
+01:15 Waszym celem jest przekształcić go
+w uporządkowany ogród,
+01:20 czyli produkt prac,
+który zaspokoi Wasze konkretne potrzeby.
+01:23 Aby to zrobić,
+musicie sięgnąć po odpowiednie narzędzia.
+01:27 W świecie technologii
+tymi narzędziami są modele uczenia maszynowego.
+01:30 Z angielskiego machine learning, a w skrócie ML.
+01:33 To cała skrzynka z narzędziami,
+a my dziś skupimy się na dwóch najpotężniejszych.
+01:39 LLM-ach,
+czyli dużych modelach językowych
+01:42 oraz LMM-ach,
+czyli dużych modelach multimodalnych.
+01:47 Czy do precyzyjnego przycięcia setek metrów
+żywopłotu potrzebujecie potężnej piły spalinowej?
+01:53 Nie.
+01:54 Sięgniecie po lekkie,
+szybkie i wydajne nożyce akumulatorowe.
+01:59 A czy tymi samymi nożycami
+spróbujecie ściąć potężny dąb?
+02:04 Oczywiście, że nie.
+02:05 Do tego potrzebujecie specjalistycznego,
+ciężkiego sprzętu o ogromnej mocy.
+02:10 Każde z tych narzędzi służy do pracy w ogrodzie,
+02:14 ale użycie niewłaściwego do wybranego zadania
+02:17 prowadzi do frustracji,
+straty czasu oraz pieniędzy.
+02:21 Każde z nich
+jest mistrzem swojej własnej kategorii.
+02:24 Podobnie jest z modelami uczenia maszynowego.
+02:27 Moim zadaniem jest sprawić, byście po tym
+spotkaniu stali się ich świadomymi użytkownikami.
+02:34 Gotowi?
+Zaczynamy.
+02:37 Zanim wybierzemy do pracy konkretny model,
+musimy zrozumieć,
+02:41 w jaki sposób sztuczna inteligencja
+02:44 w ogóle postrzega świat
+i problemy, które przedstawiamy.
+02:47 Absolutnie każdy model machine learning,
+w tym także LLM-y,
+02:51 na poziomie kodu są formułą matematyczną.
+02:53 Naturalną konsekwencją jest to,
+że modele uczenia maszynowego
+02:57 są w stanie zrozumieć wyłącznie liczby.
+02:59 Co to znaczy?
+03:00 Kiedy my wprowadzamy tekst,
+obraz lub zapis dźwięku,
+03:04 specjalne mechanizmy wewnątrz AI
+działają jak błyskawiczny tłumacz.
+03:08 Automatycznie
+i za kulisami przekładają nasze słowa, obrazy,
+03:12 na jedyną formę,
+którą model potrafi analizować – na liczby.
+03:16 Nie musisz jednak
+nic zmieniać w sposobie, w jaki piszesz.
+03:20 Cała magia tłumaczenia na liczby staje się sama.
+03:25 Kluczem jest tu pojęcie multimodalności.
+03:28 Brzmi skomplikowanie, ale to dosyć proste.
+03:31 Chodzi tylko o to, w ile kanałów tłumaczenia
+tego rodzaju danych na reprezentację liczbową
+03:37 wyposażony został model.
+03:38 Co ważne,
+multimodalność działa w dwie strony.
+03:41 Może mieć ona miejsce na wejściu do modelu,
+czyli na tzw. inpucie
+03:45 oraz na wyjściu z niego,
+czyli na tzw. outpucie.
+03:50 Multimodalność na wejściu to kluczowa cecha,
+która pozwala modelowi uczenia maszynowego
+03:55 na rozumienie świata
+w sposób bardziej zbliżony do ludzkiego.
+03:58 Zamiast ograniczać się do tekstu,
+04:01 modele te potrafią przetwarzać
+różnorodne dane jednocześnie,
+04:04 takie jak obrazy, dźwięk, wideo czy kod.
+04:08 Wyobraź sobie,
+że jesteś specjalistą do spraw marketingu
+04:11 i widzisz nagły, niepokojący spadek
+odwiedzin na stronie własnego sklepu.
+04:16 Zamiast spędzać godziny na samodzielnej analizie,
+otwierasz swojego asystenta AI,
+04:22 po czym dodajesz zrzut ekranu z Google Analytics
+pokazujący ten spadek, czyli obraz.
+04:28 Dołączasz raport ostatniej kampanii w PDF,
+czyli tekst.
+04:34 Załączasz dodatkowy kontekst
+w formie krótkiej głosówki,
+04:38 którą chwilę wcześniej nagrałeś, czyli dźwięk.
+04:41 A na koniec wprowadzasz krótkie polecenie –
+04:44 przeanalizuj spadek ruchu na stronie,
+wskaż przyczyny i rekomendacje.
+04:50 Właśnie użyłeś trzech różnych typów danych naraz.
+04:53 Model połączył informacje
+z obrazu, tekstu i dźwięku,
+04:56 by dać Ci kompleksową odpowiedź.
+04:59 To jest właśnie siła multimodalności na wejściu.
+05:03 Multimodalność na wyjściu to z kolei
+zdolność modelu do odpowiadania nie tylko tekstem,
+05:09 ale także i generowania treści
+w postaci np. dźwięku lub obrazu.
+05:13 Po przetworzeniu zapytania
+model może stworzyć nie tylko pisemny raport,
+05:18 ale także wykres,
+kod programistyczny, a nawet prezentację wideo.
+05:23 Jest to niezwykle przydatne,
+gdyż pozwala na rozwiązanie wielu problemów,
+05:27 których nie da się rozwiązać
+za pomocą samego tekstu.
+05:30 Jak może wyglądać to w praktyce?
+05:32 Załóżmy, że prowadzisz lokalną kawiarnię
+i chcesz wypromować na Instagramie
+05:38 nowy sezonowy napój – jesienne cappuccino.
+05:41 Dysponujesz wyłącznie
+kilkoma zdjęciami zrobionymi telefonem
+05:44 oraz żadnymi umiejętnościami
+w obszarze montażu wideo.
+05:48 Zamiast uczyć się
+obsługi skomplikowanych programów,
+05:51 dajesz modelowi jedno proste polecenie -
+stwórz film na podstawie załączonych zdjęć.
+05:59 Po chwili w odpowiedzi otrzymujesz nie tekst,
+06:02 a plik wideo,
+który możesz wykorzystać w swoich social mediach.
+06:06 Tak działa multimodalność na wyjściu.
+06:09 W ten sposób działają nowoczesne modele
+takie jak Gemini od Google,
+06:14 GPT od OpenAI czy Claude od Anthropic.
+06:17 Potrafią połączyć informacje z różnych źródeł,
+by uzyskać pełen obraz sytuacji.
+06:23 W praktyce oznacza to,
+że możecie wysyłać modelowi
+06:26 zdjęcie wykresu sprzedaży i zapytać głosowo –
+06:29 powiedz mi jakie widzisz trendy na tym wykresie
+oraz przygotuj mi tekstową analizę na maila.
+06:34 Model zobaczy obraz,
+usłyszy polecenie dźwiękowe i wygeneruje tekst.
+06:38 To jest właśnie rewolucja multimodalności.
+06:42 Skoro wiemy już, jakie zmysły są nam potrzebne,
+skupmy się na najpopularniejszej modalności,
+06:48 czyli tekście.
+06:50 Tu również stajemy przed wyborem,
+jakiego specjalistę zatrudnić.
+06:54 Omówimy to na przykładzie rodziny modeli Gemini –
+Pro oraz Flash.
+07:00 To nie jest wybór
+między modelem lepszym i gorszym.
+07:04 To wybór między dwoma typami ekspertów
+zoptymalizowanymi do zupełnie innych celów.
+07:09 Gemini Flash to zespół energicznych,
+zwinnych ogrodników sezonowych.
+07:14 Są mistrzami w zadaniach,
+które wymagają szybkości i skali.
+07:17 W mgnieniu oka potrafią skosić ogromny trawnik
+czy przyciąć setki metrów żywopłotu.
+07:23 Są niezastąpieni do masowych, powtarzalnych prac,
+gdzie liczy się szybkość i wydajność.
+07:30 Użyjemy go do chatbota obsługującego klientów
+na stronie internetowej,
+07:35 do kategoryzacji tysięcy maili,
+czy do tworzenia szybkich podsumowań artykułów.
+07:42 Z kolei Gemini Pro
+to doświadczony architekt krajobrazu.
+07:45 Nie wzywamy go do koszenia trawy.
+07:47 Angażujemy go do zadań unikalnych,
+wymagających głębokiej wiedzy,
+07:51 kreatywności i strategicznego planowania.
+07:55 Użyjemy go, gdy potrzebujemy stworzyć
+rozbudowaną strategię biznesową,
+08:00 napisać scenariusz filmu,
+czy wygenerować złożony kod do naszej aplikacji.
+08:04 Jak więc wybrać?
+08:06 Zadajcie sobie cztery proste pytania.
+08:09 Po pierwsze,
+jak złożone jest moje zadanie?
+08:12 Piszę krótkiego maila?
+Wybiorę Flasha.
+08:15 Piszę analizę porównawczą
+pięciu raportów finansowych?
+08:19 Zdecydowanie Pro.
+08:21 Po drugie,
+jak ważna jest szybkość odpowiedzi?
+08:24 Potrzebuję tłumaczenia w czasie rzeczywistym
+na czacie z moim klientem?
+08:28 Flash będzie tu kluczowy.
+08:30 Przygotowuję draft strategii na przyszły kwartał?
+08:32 Tu kilka sekund oczekiwania
+na odpowiedź od Pro nie ma żadnego znaczenia.
+08:37 Po trzecie,
+czy potrzebuję kreatywności i niuansów?
+08:41 Chcę wyciągnąć z tekstu listę nazw własnych?
+08:44 To zadanie dla Flasha.
+08:46 Chcę zaproponować
+10 chwytliwych haseł reklamowych?
+08:50 Tu kreatywność
+i głębia pro będą niezastąpione.
+08:53 I na koniec ciekawostka,
+bo czwarte pytanie może brzmieć:
+08:57 "jaki jest mój budżet?".
+08:59 Choć może nas to nie dotyczyć,
+jeśli korzystamy z podstawowych narzędzi AI,
+09:03 jak Gemini w wersji aplikacji przeglądarkowej,
+warto wiedzieć o tym,
+09:07 że formuła rozliczenia wykorzystania
+dużych modeli językowych w celach komercyjnych
+09:12 może zakładać opłatę za liczbę
+oraz wielkość zapytań.
+09:17 Gdy wywołujemy LLM-y
+w ilościach hurtowych poprzez API,
+09:21 czyli Application Programming Interface,
+możemy preferować tańszy model Gemini Flash.
+09:27 Pamiętajcie też,
+że ten świat nie stoi w miejscu.
+09:30 Modele podobnie
+jak nasze narzędzia ogrodnicze, stale ewoluują.
+09:33 Dla przykładu nowsze generacje modeli Gemini
+09:36 zyskały względem swoich poprzedników
+takie super moce,
+09:39 jak znaczna poprawa jakości kodowania,
+09:42 czy też znacznie lepsze zdolności wnioskowania
+na podstawie bardzo dużej ilości informacji.
+09:47 Tutaj dobrym przewodnikiem
+po mocnych stronach wybranych modeli
+09:51 jest platforma benchmarkingowa LM Arena.
+09:55 Tam znajdziecie informacje, który z modeli
+jest mocniejszy w twórczości kreatywnej,
+09:59 który w zadaniach matematycznych,
+a który w obsłudze naprawdę długich zapytań.
+10:05 Historycznie też wyposażenie modeli właśnie
+w funkcję multimodalności było tą zmianą,
+10:10 która wyniosła je na zupełnie nowy poziom.
+10:13 Mamy już naszego specjalistę,
+ale jest pewien problem.
+10:17 Nawet najlepszy architekt krajobrazu na świecie
+10:20 nie zna detali związanych
+ze specyfiką naszego ogrodu.
+10:23 Jego wiedza jest ogromna, ale ogólna.
+10:26 Co zrobić,
+by model odpowiadał w oparciu o nasze wewnętrzne,
+10:30 często poufne dane
+i przy tym nie wymyślał informacji?
+10:35 Tu na scenę wkracza technologia RAG,
+czyli Retrieval-Augmented Generation.
+10:40 Nazwa jest skomplikowana, ale sama koncepcja
+jest genialna w swojej prostocie.
+10:45 Sercem problemu
+jest fundamentalne ograniczenie modeli LLM.
+10:50 Ich wiedza, choć ogromna, jest statyczna
+i odizolowana od prywatnych, specyficznych danych.
+10:56 Gdy model nie zna odpowiedzi,
+ale jest wytrenowany, by ją generować,
+11:00 wymyśla najbardziej prawdopodobną wersję.
+11:04 To właśnie jest
+znane Wam już zjawisko halucynacji.
+11:08 Technologia RAG rozwiązuje ten problem
+wprowadzając prosty, dwuetapowy proces.
+11:13 Zanim LLM wygeneruje odpowiedź,
+11:15 system RAG w pierwszym kroku
+błyskawicznie przeszukuje wskazaną bazę wiedzy,
+11:20 np. wewnętrzne regulaminy firmy
+czy dokumentację techniczną
+11:25 i odnajduje fragmenty
+najbardziej pasujące do zadanego pytania.
+11:30 Dopiero w drugim kroku te odnalezione fragmenty
+są dołączane do oryginalnego zapytania
+11:35 i razem przekazywane do modelu.
+11:38 To tak jakby podać naszemu architektowi krajobrazu
+11:41 konkretną mapę z instalacjami
+i powiedzieć bazuj tylko na tym,
+11:46 zamiast pozwolić mu na projektowanie z pamięci.
+11:49 W rezultacie zamiast teoretycznej
+i oderwanej od rzeczywistości propozycji
+11:54 otrzymujemy odpowiedź
+precyzyjnie osadzoną w faktach,
+11:58 które sami dostarczyliśmy.
+12:01 Brzmi znajomo?
+12:03 Przykładem rozwiązania technologicznego,
+12:05 które w swoim działaniu
+bazuje na obu tych krokach jest notebook LM.
+12:10 To właśnie wykorzystanie koncepcji RAG sprawia,
+12:13 że poruszanie się
+po ogromnych wolumenach dokumentów
+12:16 jest łatwiejsze niż kiedykolwiek wcześniej.
+12:20 Ale jak dokładnie RAG znajduje
+ten właściwy dokument w ułamku sekundy?
+12:24 Magia dzieje się za kulisami
+i opiera się na matematyce.
+12:27 Kluczowym procesem
+jest tutaj tak zwana wektoryzacja.
+12:31 Każdy fragment tekstu z naszej firmowej biblioteki
+jest zamieniany na liczbową reprezentację,
+12:36 czyli wektor,
+która opisuje jego znaczenie.
+12:40 Wszystkie te wektory,
+zwane embeddingami,
+12:42 trafiają do specjalnej,
+zoptymalizowanej bazy danych.
+12:46 Kiedy zadajesz pytanie,
+ono również jest zamieniane na taki wektor.
+12:50 System RAG nie szuka wtedy kluczowych słów,
+ale wektorów o najbardziej zbliżonej wartości,
+12:56 czyli fragmentów charakteryzujących się
+największym podobieństwem do Twojego zapytania.
+13:01 To właśnie ta matematyczna bliskość wektorów
+13:04 pozwala tak precyzyjnie
+odnaleźć idealny kontekst dla Twojej odpowiedzi.
+13:08 Odpowiedź, którą otrzymujemy
+13:10 jest nie tylko precyzyjna
+i zgodna z naszymi wewnętrznymi zasadami.
+13:14 Jest też wiarygodna,
+bo model może podać źródło,
+13:17 czyli link do dokumentu
+na podstawie którego odpowiedział.
+13:20 Ten zabieg z kolei nazywamy groundingiem.
+13:23 RAG buduje zaufanie
+i pozwala bezpiecznie podłączyć AI
+13:27 do krwiobiegu informacyjnego naszej organizacji.
+13:30 Potęga RAG tkwi w odnajdywaniu
+i przetwarzaniu informacji
+13:34 mających pokrycie
+w określonym przez nas uniwersum dokumentów.
+13:37 Jego logika działania
+polega bowiem na zaindeksowaniu,
+13:42 czyli skatalogowaniu za pomocą wektorów,
+danych w dokumentach źródłowych
+13:46 oraz na doborze do odpowiedzi tych fragmentów,
+które charakteryzują się
+13:51 maksymalnym podobieństwem semantycznym
+do treści naszego zapytania.
+13:55 Tym samym otrzymujemy narzędzie,
+które pozwala nam na ograniczenie
+13:59 lub nawet eliminację zjawiska halucynacji.
+14:03 Dochodzimy wreszcie do ostatniego,
+niemal filozoficznego pytania.
+14:08 Czy chcemy jeść w restauracji z gwiazdką Michelin,
+14:11 czy wolimy gotować sami,
+korzystając z przepisu od mistrza kuchni?
+14:16 To jest właśnie różnica
+między modelami zamkniętymi i otwartymi.
+14:21 Modele zamknięte, takie jak Gemini Pro,
+to właśnie ta restauracja.
+14:26 Płacimy za gotową usługę na najwyższym poziomie.
+14:29 Otrzymujemy perfekcyjne danie,
+a jego receptura jest pilnie strzeżonym sekretem.
+14:35 Płacimy za wygodę, bezpieczeństwo i wysoki poziom
+gwarantowany przez dostawcę usługi.
+14:41 Modele otwarte,
+takie jak Gemma od Google,
+14:45 Lama od Mety,
+czy Mistral od Mistral AI,
+14:49 to scenariusz, w którym ten sam mistrz kuchni
+publikuje swój przepis na blogu.
+14:54 Daje nam to wolność i elastyczność.
+14:56 Możemy odtworzyć danie jeden do jednego,
+14:59 ale możemy też poeksperymentować,
+dodać własne sekretne składniki,
+15:04 czyli dostroić model na naszych niszowych danych.
+15:08 Wymaga to od nas więcej pracy,
+ale daje pełną kontrolę nad procesem.
+15:13 Kluczowe różnice
+między modelami zamkniętymi i otwartymi
+15:17 leżą w ich architekturze
+oraz dostępie do kodu i danych.
+15:21 Modele zamknięte, takie jak Gemini Pro,
+są udostępniane wyłącznie jako usługa,
+15:26 na przykład w ramach serwisu
+dostępnego na stronie geminigogogle.com.
+15:31 Oznacza to, że użytkownik
+wysyła zapytanie do serwera dostawcy,
+15:36 w tym przypadku Google,
+i otrzymuje odpowiedź
+15:39 bez wglądu w wewnętrzne działanie samego modelu.
+15:43 W przypadku modeli otwartych,
+takich jak Gemma, Lama czy Mistral,
+15:48 udostępniana jest architektura modelu,
+15:50 np. liczba warstw,
+funkcje aktywacji oraz wagi.
+15:54 Pozwala to użytkownikom na lokalne
+uruchomienie modelu na własnej infrastrukturze,
+16:00 dostosowywanie go za pomocą własnych danych,
+tzw. fine tuning,
+16:05 a nawet wprowadzenie modyfikacji w architekturę,
+16:08 co prowadzi do tworzenia
+całkowicie spersonalizowanych rozwiązań.
+16:14 Wy też możecie
+sięgnąć po otwarty kod modelu Gemma
+16:17 na repozytorium Hugging Face.
+16:19 Oba podejścia są kluczowe.
+16:21 Modele zamknięte napędzają innowacje,
+16:24 a otwarte ją demokratyzują
+i pozwalają na głęboką personalizację.
+16:31 Mam nadzieję,
+że po naszym spotkaniu czujecie,
+16:34 jak rozwija się w Was
+nowa technologiczna intuicja.
+16:38 Ta intuicja podpowie Wam,
+kiedy potrzebujecie modelu,
+16:41 który widzi i słyszy,
+tu mam na myśli multimodalność,
+16:45 poczujecie, kiedy wystarczy zwinny Flash,
+a kiedy musicie wezwać Pro.
+16:52 Będziecie wiedzieć,
+że możecie zasilić swoje rozwiązanie
+16:56 dostępem do firmowej biblioteki za pomocą RAG
+17:00 i wreszcie świadomie zdecydujecie
+pomiędzy wygodą modeli zamkniętych,
+17:05 a elastycznością tych otwartych.
+17:08 Ale to nie koniec,
+rozwój sztucznej inteligencji wciąż trwa.
+17:12 Obecnie na znaczeniu zyskują usługi towarzyszące,
+które pozwalają korzystać z modeli mądrzej,
+17:18 a w przypadku rozwiązań komercyjnych też i taniej.
+17:22 Pojawia się context caching,
+czyli pamięć podręczna modeli,
+17:27 czy model optimizer –
+inteligentny dyspozytor, który sam decyduje,
+17:31 czy wysyłać zadanie do Flasha, czy do Pro.
+17:35 Na horyzoncie zaś widać już kolejny krok.
+17:37 Są nim agenty AI.
+17:39 To już nie tylko narzędzia.
+17:41 To autonomiczni asystenci,
+którzy potrafią samodzielnie zaplanować
+17:45 i wykonać wieloetapowe zadania.
+17:48 Wyobraźcie sobie,
+że piszecie jedno polecenie.
+17:51 Zorganizuj moją
+podróż służbową do Londynu na przyszły tydzień.
+17:54 A agent sam znajduje
+i rezerwuje lot oraz hotel,
+17:58 dodaje spotkania do kalendarza
+i wysyła potwierdzenia na maila.
+18:02 Ale to przed nami.
+18:04 Więcej dowiecie się o tym
+już w kolejnych tygodniach programu.
+18:07 Do zobaczenia.

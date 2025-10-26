@@ -1,0 +1,7 @@
+## Tydzień, część kursu, nazwa filmu
+- **Tydzień:** Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)
+- **Część kursu:** Analityka w GA4 z wykorzystaniem AI (Nieobowiązkowa)
+- **Film:** Wstęp.txt
+
+## Podsumowanie (bez przykładów)
+AI może być przewodnikiem i nauczycielem w analityce internetowej, pomagając znaleźć odpowiednie dane, wyciągać wnioski i planować działania. W praktyce szkolenia z GA4 przyciągają osoby z różnych ról (marketing, sprzedaż, copywriting, product, deweloperzy, social, prawo, księgowość), które niekoniecznie są analitykami; mają ograniczony czas i wiele zadań, co utrudnia naukę skomplikowanych narzędzi. Po dwudniowych zajęciach często wracają do zaległych obowiązków i dopiero po tygodniu/miesiącu logują się do GA4, co potęguje frustrację. Celem kursu jest umożliwienie podejmowania decyzji opartych na danych, zweryfikowanie ich skuteczności przez odpowiednie raporty, a AI ma stać się przeciwnikiem, a nie wrogiem w tej pracy. Nie trzeba znać GA4 ani być analitykiem; ważna jest otwartość na mądrzejsze decyzje oparte o dane w swojej dziedzinie. Zaczynajmy. Jak mówi prowadzący, pokaże krok po kroku, jak zaprząc AI do pracy i sprawić, by dane stały się twoim sojusznikiem, a nie wrogiem.

@@ -1,0 +1,111 @@
+00:06 Jeśli macie już
+swojego pierwszego Gema lub macie ich kilka,
+00:10 pora wejść na kolejny poziom,
+czyli łączenie Gemów.
+00:14 - I tutaj ważna informacja.
+00:16 AI, podobnie jak człowiek,
+może gubić się,
+00:18 gdy prosimy o zrobienie
+zbyt wielu różnych rzeczy naraz.
+00:22 - Dlatego zamiast tworzyć jednego super Gema,
+00:25 chcemy celować
+w tworzenie wyspecjalizowanego łańcucha Gemów,
+00:29 którym możemy po kolei przekazywać zadania.
+00:32 - Co dokładnie mamy na myśli?
+00:34 - I teraz wyobraźcie sobie
+organizację jakiegoś wydarzenia.
+00:38 No i w tym przypadku
+zamiast jednego Gema eventowego,
+00:42 jeśli wydarzenia są czymś,
+co robicie regularnie,
+00:45 tworzycie kilka Gemów,
+które będą Wam pomagać z poszczególnymi zadaniami.
+00:50 To właśnie taki łańcuch Gemów.
+00:52 - Jak mogłoby to wyglądać w praktyce?
+00:55 Wyobraźmy sobie
+sześć wyspecjalizowanych asystentów AI.
+00:59 Po pierwsze, Gem do kreatywnego
+brainstormingu nad koncepcją eventu.
+01:04 Gem do researchu potencjalnych uczestników.
+01:08 - Czy Gem do tworzenia agendy wydarzenia
+i Gem do pisania briefu dla prelegentów.
+01:13 - Następnie Gem do przygotowania kosztorysu
+i Gem do generowania treści promocyjnych.
+01:19 - Każdy z nich wiedziałby dokładnie,
+jak wykonać swoje sprecyzowane zadania.
+01:24 To wszystko bazuje na kontekstach,
+które są potrzebne do danych zadań
+01:29 i na przykładach,
+które Wam już wcześniej działały.
+01:32 - Tak więc jak przyjdzie
+do organizacji takiego eventu,
+01:36 to zamiast pracować na piechotę
+lub trochę chaotycznie z AI,
+01:39 przechodzimy krok po kroku
+pracując z poszczególnymi Gemami.
+01:44 - I tak jak z każdym narzędziem AI,
+warto sobie zadać pytanie,
+01:48 kiedy warto z niego korzystać, a kiedy nie.
+01:52 I jak to jest w przypadku Gemów?
+01:54 - Warto, jeśli mamy konkretne podejście
+do na przykład brainstormingu,
+01:58 czy organizacji naszych eventów,
+01:59 które załóżmy,
+że mają jakiś nasz unikalny sznyt, czy markę.
+02:02 I jeśli oczywiście robimy to często.
+02:05 - Jeśli natomiast robimy coś
+pierwszy raz i być może jedyny,
+02:09 wtedy lepiej i szybciej
+skorzystać z tradycyjnego promptowania.
+02:13 Jeśli jednak zadanie powtarza się dwa,
+trzy lub więcej razy w tygodniu
+02:18 i łączą się z innymi zadaniami,
+02:20 wtedy warto pomyśleć
+nad stworzeniem Gema albo kilku Gemów.
+02:25 - Okej, to wróćmy teraz
+do naszego przykładu ze spotkaniem.
+02:28 Jak mógłby wyglądać taki mini łańcuch Gemów?
+02:31 Gem numer jeden to znany nam już
+mistrz podsumowania spotkań.
+02:36 Przetwarza transkrypcję ze spotkań na jasne
+i klarowne notatki oraz kolejne kroki.
+02:42 Kolejny mógłby być Gem
+e-mail do zespołu i menadżera,
+02:45 któremu wklejalibyśmy
+notatki i podsumowanie ze spotkań,
+02:49 a następnie on na tej podstawie
+tworzyłby perfekcyjny, strategiczny e-mail,
+02:55 do osób w zespole i menadżera.
+02:57 - Możemy mu nawet dać przykład idealnego maila
+jako wzór do naśladowania.
+03:03 - No i to chyba by było na tyle,
+jeśli chodzi o tworzenie Gemów.
+03:07 - Co możecie zrobić już po tej lekcji?
+03:09 - Po pierwsze,
+jeśli jeszcze nie zrobiliście tego wcześniej,
+03:13 przeanalizujcie swoją listę zadań
+z ostatnich dni, miesięcy.
+03:17 Możecie zrobić taki audyt właśnie swojej pracy.
+03:19 Co jest moim pareto?
+03:21 Co w mojej pracy daje to 80% wartości, a co 20?
+03:24 Co zajmuje mi 80% czasu,
+a wnosi jedynie 20% wartości.
+03:29 - Po drugie,
+wybierzcie przynajmniej jedno powtarzalne zadanie
+03:33 i spróbujcie dla niego utworzyć Gema.
+03:36 - I dla ambitnych,
+jeśli macie już swojego Gema,
+03:39 utwórzcie dwa, trzy kolejne,
+w ramach jakiegoś powtarzającego się ciągu zadań
+03:44 i sprawdźcie, jak Wam to działa.
+03:47 - To, co zobaczyliście,
+to podstawy sposobu pracy z Gemami.
+03:51 Przed Wami kolejne lekcje,
+w których zobaczycie,
+03:55 jak tworzyć
+proste automatyzacje z wykorzystaniem Gemów
+03:58 i jak tworzyć zaawansowane workflows,
+czyli przepływy pracy.
+04:02 - Dzięki i podzielcie się na Discordzie,
+jakie Gemy i do czego udało Wam się stworzyć.
+04:07 - Dzięki.

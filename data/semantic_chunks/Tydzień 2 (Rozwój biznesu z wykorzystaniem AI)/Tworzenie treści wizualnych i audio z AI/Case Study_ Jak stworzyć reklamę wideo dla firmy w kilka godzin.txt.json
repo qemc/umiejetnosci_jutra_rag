@@ -1,0 +1,964 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Case Study_ Jak stworzyć reklamę wideo dla firmy w kilka godzin.txt",
+    "chunks_number": 14,
+    "segments_source_count": 158
+  },
+  "chunking_config": {
+    "initial_segments": 158,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:36",
+      "text": "W tej lekcji pokażę wam, jak wykorzystać generatywną sztuczną inteligencję, aby stworzyć dobrze wyglądające materiały audio i video. Nazywam się Mike Skowron i na co dzień pomagam wdrażać AI na dużą skalę, pracując z dużymi firmami. Narzędzia, z których korzystamy, są jednak dostępne dla wszystkich, również dla małej firmy i startupu. Wyobraźmy sobie teraz, że prowadzimy niewielką nadmorską restaurację. Chcemy przyciągnąć więcej gości, tworząc krótki, dynamiczny spot na social media. Zobaczcie, jaki efekt udało mi się osiągnąć w zaledwie kilka godzin. - Wszystko zaczyna się tu, na otwartym Bałtyku. To naturalna siła dla Twojego serca i umysłu. Twoja codzienna porcja słońca. Najwyższej jakości białko dla Twojej siły. Twój wybór to realne wsparcie dla naszych rybaków. W Nadmorskiej zjesz owoce morza, prosto z Bałtyku. - Mógłbym jeszcze długo ulepszać ten film, ale już na tym etapie pokazuje on potencjał narzędzi, przez które przejdziemy teraz krok po kroku. Pracę z AI zaczynam w darmowej, dostępnej dla wszystkich aplikacji Gemini. Jeśli chcę dostać odpowiedź szybko, wybieram Gemini 2.5 Flash.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 15.0,
+          "text": "W tej lekcji pokażę wam, jak wykorzystać generatywną sztuczną inteligencję, aby stworzyć dobrze wyglądające materiały audio i video."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 21.0,
+          "text": "Nazywam się Mike Skowron i na co dzień pomagam wdrażać AI na dużą skalę, pracując z dużymi firmami."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 27.0,
+          "text": "Narzędzia, z których korzystamy, są jednak dostępne dla wszystkich, również dla małej firmy i startupu."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 31.0,
+          "text": "Wyobraźmy sobie teraz, że prowadzimy niewielką nadmorską restaurację."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 37.0,
+          "text": "Chcemy przyciągnąć więcej gości, tworząc krótki, dynamiczny spot na social media."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 42.0,
+          "text": "Zobaczcie, jaki efekt udało mi się osiągnąć w zaledwie kilka godzin."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 47.0,
+          "text": "- Wszystko zaczyna się tu, na otwartym Bałtyku."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 52.0,
+          "text": "To naturalna siła dla Twojego serca i umysłu."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 58.0,
+          "text": "Twoja codzienna porcja słońca."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 61.0,
+          "text": "Najwyższej jakości białko dla Twojej siły."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 66.0,
+          "text": "Twój wybór to realne wsparcie dla naszych rybaków."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 79.0,
+          "text": "W Nadmorskiej zjesz owoce morza, prosto z Bałtyku."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 87.0,
+          "text": "- Mógłbym jeszcze długo ulepszać ten film, ale już na tym etapie pokazuje on potencjał narzędzi, przez które przejdziemy teraz krok po kroku."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 91.0,
+          "text": "Pracę z AI zaczynam w darmowej, dostępnej dla wszystkich aplikacji Gemini."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 96.0,
+          "text": "Jeśli chcę dostać odpowiedź szybko, wybieram Gemini 2.5 Flash."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:36",
+      "end_time": "00:02:59",
+      "text": "Jeśli mogę poczekać, a zależy mi na mocno przemyślanej odpowiedzi, wybieram Gemini 2.5 Pro albo opcję Deep Research, dostępną tu na dole. W tym przypadku użyłem 2.5 Pro i znam dwie szkoły dotyczące promptowania. Pierwsza zakłada, że każdy człowiek powinien być dogłębnie przeszkolony z promptowania i jestem zwolennikiem tej drugiej. Uważam, że promptować trzeba po prostu zacząć. Dlatego mój prompt nie jest szczególnie wyszukany. Poprosiłem model o to, żeby napisał mi scenariusz na 30-sekundowy film ilustrujący pięć powodów, dla których warto jeść bałtyckie ryby. Film wygeneruję w VEO 3. Poprosiłem o opcję no audio, bo generowanie filmów w VEO3 bez audio jest tańsze. Poprosiłem też o sceny, rozpisane na prompty per scena, czyli chcę mieć oddzielny prompt dla każdej sceny, które potem złożę w całość w 30-sekundowy filmik. Model chwilę pomyślał, jestem w stanie podejrzeć, co dokładnie chodziło mu wtedy po głowie i wygenerował mi scenariusz na 30-sekundowy film bez dźwięku, ilustrujący 5 powodów, dla których warto jeść bałtyckie ryby. Teraz tak, mam sceny, jak widzicie. Każda z nich trwa kilka sekund i jest ich 5.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 105.0,
+          "text": "Jeśli mogę poczekać, a zależy mi na mocno przemyślanej odpowiedzi, wybieram Gemini 2.5 Pro albo opcję Deep Research, dostępną tu na dole."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 111.0,
+          "text": "W tym przypadku użyłem 2.5 Pro i znam dwie szkoły dotyczące promptowania."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 119.0,
+          "text": "Pierwsza zakłada, że każdy człowiek powinien być dogłębnie przeszkolony z promptowania i jestem zwolennikiem tej drugiej."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 121.0,
+          "text": "Uważam, że promptować trzeba po prostu zacząć."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 125.0,
+          "text": "Dlatego mój prompt nie jest szczególnie wyszukany."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 135.0,
+          "text": "Poprosiłem model o to, żeby napisał mi scenariusz na 30-sekundowy film ilustrujący pięć powodów, dla których warto jeść bałtyckie ryby."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 137.0,
+          "text": "Film wygeneruję w VEO 3."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 143.0,
+          "text": "Poprosiłem o opcję no audio, bo generowanie filmów w VEO3 bez audio jest tańsze."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 154.0,
+          "text": "Poprosiłem też o sceny, rozpisane na prompty per scena, czyli chcę mieć oddzielny prompt dla każdej sceny, które potem złożę w całość w 30-sekundowy filmik."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 169.0,
+          "text": "Model chwilę pomyślał, jestem w stanie podejrzeć, co dokładnie chodziło mu wtedy po głowie i wygenerował mi scenariusz na 30-sekundowy film bez dźwięku, ilustrujący 5 powodów, dla których warto jeść bałtyckie ryby."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 173.0,
+          "text": "Teraz tak, mam sceny, jak widzicie."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 179.0,
+          "text": "Każda z nich trwa kilka sekund i jest ich 5."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 266.0,
+      "start_time": "00:02:59",
+      "end_time": "00:04:26",
+      "text": "Pierwszą mogę sobie skopiować i wkleić w narzędzie do generowania filmów. Ja korzystam z VEO, natomiast tych narzędzi jest dzisiaj mnóstwo. Freepik pozwala na korzystanie z Veo oraz wszelkiej konkurencji dla Veo. Veo można też przetestować w AI Studio oraz w przeróżnych produktach dostępnych od Google. Ja osobiście korzystam z Chmury Google, bo pracuję w chmurze i robiąc duże projekty dla dużych firm w dużej skali, wykorzystujemy taką czystą formę VEO, czyli bezpośredni dostęp do modelu, najczęściej poprzez API. Patrzymy na interfejs Google Cloud. Jeśli w tym interfejsie chcemy odnaleźć model do generowania wideo albo inne modele do generowania innych assetów, takich jak audio, dźwięk, głos, wpisujemy tutaj Media Studio. I klikamy w pierwszy pojawiający się rezultat. W Google Cloud Media Studio wygląda dokładnie w taki sposób i mamy do dyspozycji cztery modele, jak widzicie. Pierwszym jest Imagen, czyli generujemy nim obrazy. Drugim jest Chirp do generowania głosów. Trzecim jest Lyria do generowania muzyki. A czwarty to Veo, z którego będziemy teraz korzystać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 187.0,
+          "text": "Pierwszą mogę sobie skopiować i wkleić w narzędzie do generowania filmów."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 192.0,
+          "text": "Ja korzystam z VEO, natomiast tych narzędzi jest dzisiaj mnóstwo."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 198.0,
+          "text": "Freepik pozwala na korzystanie z Veo oraz wszelkiej konkurencji dla Veo."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 205.0,
+          "text": "Veo można też przetestować w AI Studio oraz w przeróżnych produktach dostępnych od Google."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 219.0,
+          "text": "Ja osobiście korzystam z Chmury Google, bo pracuję w chmurze i robiąc duże projekty dla dużych firm w dużej skali, wykorzystujemy taką czystą formę VEO, czyli bezpośredni dostęp do modelu, najczęściej poprzez API."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 222.0,
+          "text": "Patrzymy na interfejs Google Cloud."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 238.0,
+          "text": "Jeśli w tym interfejsie chcemy odnaleźć model do generowania wideo albo inne modele do generowania innych assetów, takich jak audio, dźwięk, głos, wpisujemy tutaj Media Studio."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 243.0,
+          "text": "I klikamy w pierwszy pojawiający się rezultat."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 250.0,
+          "text": "W Google Cloud Media Studio wygląda dokładnie w taki sposób i mamy do dyspozycji cztery modele, jak widzicie."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 253.0,
+          "text": "Pierwszym jest Imagen, czyli generujemy nim obrazy."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 257.0,
+          "text": "Drugim jest Chirp do generowania głosów."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 261.0,
+          "text": "Trzecim jest Lyria do generowania muzyki."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 266.0,
+          "text": "A czwarty to Veo, z którego będziemy teraz korzystać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 266.0,
+      "end_seconds": 338.0,
+      "start_time": "00:04:26",
+      "end_time": "00:05:38",
+      "text": "Wracamy zatem do naszego Gemini, które ułożyło nam tutaj pięknie cały scenariusz naszego filmu i przeklejamy ten pierwszy prompt w Vertex AI i proponuję Wam wykorzystać najpierw model do generowania obrazów. To będzie dla Was tańsze. Generowanie wideo jest dość drogie. Wymaga bardzo dużo mocy obliczeniowej, dlatego wszyscy dostawcy czy vendorzy takich usług, które pozwalają na generowanie wideo, pobierają za to dość wysokie opłaty. Dlatego łatwiej sprawdzić, czy styl naszego prompta, czy jakość tego obrazka odpowiada naszym oczekiwaniom, poprzez wygenerowanie sobie w pierwszym kroku po prostu statycznego zdjęcia. Ja mam moje rzeczy, czyli moje kreacje wygenerowane dokładnie z tego prompta tutaj. Mam całą historię z poprzedniego dnia. I uważam, że ta łódka… mimo że bardzo ładna, jest troszkę zbyt statyczna.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 282.0,
+          "text": "Wracamy zatem do naszego Gemini, które ułożyło nam tutaj pięknie cały scenariusz naszego filmu i przeklejamy ten pierwszy prompt w Vertex AI i proponuję Wam wykorzystać najpierw model do generowania obrazów."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 284.0,
+          "text": "To będzie dla Was tańsze."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 286.0,
+          "text": "Generowanie wideo jest dość drogie."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 296.0,
+          "text": "Wymaga bardzo dużo mocy obliczeniowej, dlatego wszyscy dostawcy czy vendorzy takich usług, które pozwalają na generowanie wideo, pobierają za to dość wysokie opłaty."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 315.0,
+          "text": "Dlatego łatwiej sprawdzić, czy styl naszego prompta, czy jakość tego obrazka odpowiada naszym oczekiwaniom, poprzez wygenerowanie sobie w pierwszym kroku po prostu statycznego zdjęcia."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 323.0,
+          "text": "Ja mam moje rzeczy, czyli moje kreacje wygenerowane dokładnie z tego prompta tutaj."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 325.0,
+          "text": "Mam całą historię z poprzedniego dnia."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 338.0,
+          "text": "I uważam, że ta łódka… mimo że bardzo ładna, jest troszkę zbyt statyczna."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 338.0,
+      "end_seconds": 423.0,
+      "start_time": "00:05:38",
+      "end_time": "00:07:03",
+      "text": "Potrzebowałem czegoś bardziej dynamicznego i czegoś, co nadałoby tej łódce charakter polskiego morza, które kojarzy mi się z piaszczystymi plażami, więc napisałem kolejny prompt bazujący na tamtym, w którym użyłem słowa \"sandy beach\" i wygenerowałem łódkę, która wygląda tak. I wiem, filmy miały być bez dźwięku, ale w interfejsie do generowania tych filmów nie przełączyłem tej opcji, co przydało mi się później podczas montażu. Popatrzmy jeszcze na poszczególne ujęcia, które generowaliśmy. Tutaj 6-sekundne ujęcia, którego celem jest ilustracja korzyści dla mózgu i serca z tego, że ryby bogate są w kwasy omega-3. Ten prompt wykorzystany został w tym wideo. I jak widzicie, mam jego kilka wersji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 365.0,
+          "text": "Potrzebowałem czegoś bardziej dynamicznego i czegoś, co nadałoby tej łódce charakter polskiego morza, które kojarzy mi się z piaszczystymi plażami, więc napisałem kolejny prompt bazujący na tamtym, w którym użyłem słowa \"sandy beach\" i wygenerowałem łódkę, która wygląda tak."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 378.0,
+          "text": "I wiem, filmy miały być bez dźwięku, ale w interfejsie do generowania tych filmów nie przełączyłem tej opcji, co przydało mi się później podczas montażu."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 384.0,
+          "text": "Popatrzmy jeszcze na poszczególne ujęcia, które generowaliśmy."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 396.0,
+          "text": "Tutaj 6-sekundne ujęcia, którego celem jest ilustracja korzyści dla mózgu i serca z tego, że ryby bogate są w kwasy omega-3."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 404.0,
+          "text": "Ten prompt wykorzystany został w tym wideo."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 423.0,
+          "text": "I jak widzicie, mam jego kilka wersji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 423.0,
+      "end_seconds": 513.0,
+      "start_time": "00:07:03",
+      "end_time": "00:08:33",
+      "text": "Te ikony są dość mocno niedeterministyczne i trzeba się z tym liczyć. Kiedy generujemy treści z prompta, czyli text to video, wykorzystujemy te funkcje modeli, nie podajemy mu żadnych referencji. On jakby halucynuje sobie różnego rodzaju scenariusze, zamienia je na jakieś wideo, ale musimy się liczyć z tym, że dość często będziemy musieli kilka razy wytworzyć taki film, aż trafimy na ten, który będzie odpowiadał nam i pomysłowi, który mamy na całe wideo. Powtarzałem tę czynność wielokrotnie, osiągając przeróżne rezultaty. Spójrzcie na przykład na ten prompt, w którym rodzina uśmiechnięta ma jechać na rowerach i ten obrazek ma się zamienić w literkę D, która symbolizuje rolę witaminy D dla siły i odporności. Ten pomysł wymyślony przez Gemini jest całkiem niezły, ale tylko teoretycznie. W praktyce nie wyszło to najlepiej. Ta litera D zupełnie nie pasowała do mojej koncepcji tego filmu, więc zmieniłem ten prompt i poprosiłem o taką samą rodzinę, ale już bez tej literki D, spotykając się z kolejnym problemem. Tym razem dziecko w jakiś dziwny sposób wygenerowało mi się na rowerze.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 423.0,
+          "end_seconds": 429.0,
+          "text": "Te ikony są dość mocno niedeterministyczne i trzeba się z tym liczyć."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 437.0,
+          "text": "Kiedy generujemy treści z prompta, czyli text to video, wykorzystujemy te funkcje modeli, nie podajemy mu żadnych referencji."
+        },
+        {
+          "start_seconds": 437.0,
+          "end_seconds": 457.0,
+          "text": "On jakby halucynuje sobie różnego rodzaju scenariusze, zamienia je na jakieś wideo, ale musimy się liczyć z tym, że dość często będziemy musieli kilka razy wytworzyć taki film, aż trafimy na ten, który będzie odpowiadał nam i pomysłowi, który mamy na całe wideo."
+        },
+        {
+          "start_seconds": 457.0,
+          "end_seconds": 461.0,
+          "text": "Powtarzałem tę czynność wielokrotnie, osiągając przeróżne rezultaty."
+        },
+        {
+          "start_seconds": 461.0,
+          "end_seconds": 475.0,
+          "text": "Spójrzcie na przykład na ten prompt, w którym rodzina uśmiechnięta ma jechać na rowerach i ten obrazek ma się zamienić w literkę D, która symbolizuje rolę witaminy D dla siły i odporności."
+        },
+        {
+          "start_seconds": 475.0,
+          "end_seconds": 480.0,
+          "text": "Ten pomysł wymyślony przez Gemini jest całkiem niezły, ale tylko teoretycznie."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 493.0,
+          "text": "W praktyce nie wyszło to najlepiej."
+        },
+        {
+          "start_seconds": 493.0,
+          "end_seconds": 506.0,
+          "text": "Ta litera D zupełnie nie pasowała do mojej koncepcji tego filmu, więc zmieniłem ten prompt i poprosiłem o taką samą rodzinę, ale już bez tej literki D, spotykając się z kolejnym problemem."
+        },
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 513.0,
+          "text": "Tym razem dziecko w jakiś dziwny sposób wygenerowało mi się na rowerze."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 513.0,
+      "end_seconds": 600.0,
+      "start_time": "00:08:33",
+      "end_time": "00:10:00",
+      "text": "- Ale fajnie! - Patrzcie na kitesurferów. - Widać, że ten rower nie jest idealny. Wygląda trochę jak tandem, a trochę jak jakiś rower MTB. Poprosiłem też o to, żeby dodać kitesurferów na naszej plaży, gdzieś blisko chałup. I jak widzicie, musiałem tych filmów wygenerować dość dużo, aby w końcu trafić na taki, który był dla mnie totalnie akceptowalny. I ten wykorzystuję w ostatecznej wersji mojego filmu. Zauważcie proszę, że na potrzeby wytworzenia tego 30-sekundowego filmu z sześciu dość prostych promptów, musiałem wygenerować sporo filmów, więc potencjalne koszty generowania wideo są dość wysokie. Stąd też ponownie zwracam uwagę na to, że najlepiej ułożyć to sobie w storyboardy, zanim przejdziemy do konkretnego generowania, stworzyć najpierw zdjęcia, wygenerowanie zdjęć jest dużo tańsze i potem na podstawie tych zdjęć zrobić sobie te sceny filmowe. Czyli nie powtarzajcie raczej tego, co ja tutaj robiłem, dlatego że zapłacicie za to premium. Ostatecznie wybrałem dziewięć filmów, które ułożyłem w timeline, w programie do edycji filmów wideo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 523.0,
+          "text": "- Ale fajnie! - Patrzcie na kitesurferów."
+        },
+        {
+          "start_seconds": 523.0,
+          "end_seconds": 524.0,
+          "text": "- Widać, że ten rower nie jest idealny."
+        },
+        {
+          "start_seconds": 524.0,
+          "end_seconds": 529.0,
+          "text": "Wygląda trochę jak tandem, a trochę jak jakiś rower MTB."
+        },
+        {
+          "start_seconds": 529.0,
+          "end_seconds": 535.0,
+          "text": "Poprosiłem też o to, żeby dodać kitesurferów na naszej plaży, gdzieś blisko chałup."
+        },
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 548.0,
+          "text": "I jak widzicie, musiałem tych filmów wygenerować dość dużo, aby w końcu trafić na taki, który był dla mnie totalnie akceptowalny."
+        },
+        {
+          "start_seconds": 548.0,
+          "end_seconds": 552.0,
+          "text": "I ten wykorzystuję w ostatecznej wersji mojego filmu."
+        },
+        {
+          "start_seconds": 552.0,
+          "end_seconds": 569.0,
+          "text": "Zauważcie proszę, że na potrzeby wytworzenia tego 30-sekundowego filmu z sześciu dość prostych promptów, musiałem wygenerować sporo filmów, więc potencjalne koszty generowania wideo są dość wysokie."
+        },
+        {
+          "start_seconds": 569.0,
+          "end_seconds": 585.0,
+          "text": "Stąd też ponownie zwracam uwagę na to, że najlepiej ułożyć to sobie w storyboardy, zanim przejdziemy do konkretnego generowania, stworzyć najpierw zdjęcia, wygenerowanie zdjęć jest dużo tańsze i potem na podstawie tych zdjęć zrobić sobie te sceny filmowe."
+        },
+        {
+          "start_seconds": 585.0,
+          "end_seconds": 592.0,
+          "text": "Czyli nie powtarzajcie raczej tego, co ja tutaj robiłem, dlatego że zapłacicie za to premium."
+        },
+        {
+          "start_seconds": 592.0,
+          "end_seconds": 600.0,
+          "text": "Ostatecznie wybrałem dziewięć filmów, które ułożyłem w timeline, w programie do edycji filmów wideo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 600.0,
+      "end_seconds": 688.0,
+      "start_time": "00:10:00",
+      "end_time": "00:11:28",
+      "text": "Teraz potrzebowałem do nich muzyki oraz głosu narratora. Ponownie wykorzystałem Gemini do tego, aby napisał mi prompty, które wykorzystam w generatorach muzyki oraz w generatorach głosu. Spójrzmy, jak to wygląda w Gemini. Przede wszystkim pomyślałem, że będzie dobrze, jeśli Gemini trochę lepiej poeksploruje sam pomysł i pomyśli trochę głębiej na temat tych pięciu powodów, dla których kochamy bałtyckie ryby, dla których warto je jeść. Model w ramach jednej rozmowy ma coś, co nazywamy kontekstem tej rozmowy. Więc jeśli chcemy, żeby dokonał jakiegoś głębszego rozważania na temat jakiegoś problemu, to poprośmy go na przykład o takiego krótkiego bloga na social media albo o jakiś głębszy research. Nasze kolejne prompty będą dzięki temu bardziej pogłębione i będziemy mogli wykorzystać je do tego, żeby budować kolejne etapy. Chciałbym jednak, aby Gemini poeksplorował trochę te kwestie i napisał mi teraz bloga na temat tego, dlaczego warto jeść te bałtyckie ryby, żeby bardziej poszerzył swój kontekst rozumienia tych pięciu problemów albo pięciu powodów, dla których te ryby warto jeść. To pomoże nam budować kolejne prompty, bo dodajemy tego bloga do kontekstu tej rozmowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 600.0,
+          "end_seconds": 604.0,
+          "text": "Teraz potrzebowałem do nich muzyki oraz głosu narratora."
+        },
+        {
+          "start_seconds": 604.0,
+          "end_seconds": 613.0,
+          "text": "Ponownie wykorzystałem Gemini do tego, aby napisał mi prompty, które wykorzystam w generatorach muzyki oraz w generatorach głosu."
+        },
+        {
+          "start_seconds": 613.0,
+          "end_seconds": 615.0,
+          "text": "Spójrzmy, jak to wygląda w Gemini."
+        },
+        {
+          "start_seconds": 615.0,
+          "end_seconds": 634.0,
+          "text": "Przede wszystkim pomyślałem, że będzie dobrze, jeśli Gemini trochę lepiej poeksploruje sam pomysł i pomyśli trochę głębiej na temat tych pięciu powodów, dla których kochamy bałtyckie ryby, dla których warto je jeść."
+        },
+        {
+          "start_seconds": 634.0,
+          "end_seconds": 639.0,
+          "text": "Model w ramach jednej rozmowy ma coś, co nazywamy kontekstem tej rozmowy."
+        },
+        {
+          "start_seconds": 639.0,
+          "end_seconds": 652.0,
+          "text": "Więc jeśli chcemy, żeby dokonał jakiegoś głębszego rozważania na temat jakiegoś problemu, to poprośmy go na przykład o takiego krótkiego bloga na social media albo o jakiś głębszy research."
+        },
+        {
+          "start_seconds": 652.0,
+          "end_seconds": 663.0,
+          "text": "Nasze kolejne prompty będą dzięki temu bardziej pogłębione i będziemy mogli wykorzystać je do tego, żeby budować kolejne etapy."
+        },
+        {
+          "start_seconds": 663.0,
+          "end_seconds": 682.0,
+          "text": "Chciałbym jednak, aby Gemini poeksplorował trochę te kwestie i napisał mi teraz bloga na temat tego, dlaczego warto jeść te bałtyckie ryby, żeby bardziej poszerzył swój kontekst rozumienia tych pięciu problemów albo pięciu powodów, dla których te ryby warto jeść."
+        },
+        {
+          "start_seconds": 682.0,
+          "end_seconds": 688.0,
+          "text": "To pomoże nam budować kolejne prompty, bo dodajemy tego bloga do kontekstu tej rozmowy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 688.0,
+      "end_seconds": 772.0,
+      "start_time": "00:11:28",
+      "end_time": "00:12:52",
+      "text": "A kolejny prompt brzmi - Film i blog opatrzę muzyką, którą wygeneruję w Lyria 2 lub Eleven Labs Music. Napisz mi proszę prompt dla tej muzyki. Czyli proszę teraz Gemini, żeby przypomniał sobie wszystko, o czym do tej pory rozmawialiśmy, a potem napisał mi prompt, który wykorzystam do tego, żeby wygenerować dźwięk, czyli muzykę, którą podłożę pod taki film. Podaję mu również dwa narzędzia, w których tę muzykę spróbuję wygenerować. Dostaję prompt, ale zauważcie, że dostaję go nawet w trzech wersjach. Pierwsza, bardziej zbalansowana, inspirującego, naturalnego, pozytywnego tła muzycznego. Druga, optymistyczna, inspirująca, pełna nadziei. Trzecia wersja – stworzenie świeżego, nowoczesnego podkładu, który może bardziej spodobać się młodszej publiczności w social mediach. Wybieram właśnie tę wersję. Wydaje mi się, że tutaj Gemini najlepiej zrozumiał moją intencję, więc ciekaw jestem, jak taki prompt będzie brzmiał. Wklejam go w dwóch narzędziach AI. Pierwsze dostępne jest w mojej Chmurze Google, z której korzystam na co dzień i to narzędzie nazywa się Lyria 2. Jest to model do generowania muzyki. Model dostępny jest w Media Studio. Dokładnie w tym miejscu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 688.0,
+          "end_seconds": 695.0,
+          "text": "A kolejny prompt brzmi - Film i blog opatrzę muzyką, którą wygeneruję w Lyria 2 lub Eleven Labs Music."
+        },
+        {
+          "start_seconds": 695.0,
+          "end_seconds": 699.0,
+          "text": "Napisz mi proszę prompt dla tej muzyki."
+        },
+        {
+          "start_seconds": 699.0,
+          "end_seconds": 713.0,
+          "text": "Czyli proszę teraz Gemini, żeby przypomniał sobie wszystko, o czym do tej pory rozmawialiśmy, a potem napisał mi prompt, który wykorzystam do tego, żeby wygenerować dźwięk, czyli muzykę, którą podłożę pod taki film."
+        },
+        {
+          "start_seconds": 713.0,
+          "end_seconds": 718.0,
+          "text": "Podaję mu również dwa narzędzia, w których tę muzykę spróbuję wygenerować."
+        },
+        {
+          "start_seconds": 718.0,
+          "end_seconds": 722.0,
+          "text": "Dostaję prompt, ale zauważcie, że dostaję go nawet w trzech wersjach."
+        },
+        {
+          "start_seconds": 722.0,
+          "end_seconds": 730.0,
+          "text": "Pierwsza, bardziej zbalansowana, inspirującego, naturalnego, pozytywnego tła muzycznego."
+        },
+        {
+          "start_seconds": 730.0,
+          "end_seconds": 738.0,
+          "text": "Druga, optymistyczna, inspirująca, pełna nadziei."
+        },
+        {
+          "start_seconds": 738.0,
+          "end_seconds": 745.0,
+          "text": "Trzecia wersja – stworzenie świeżego, nowoczesnego podkładu, który może bardziej spodobać się młodszej publiczności w social mediach."
+        },
+        {
+          "start_seconds": 745.0,
+          "end_seconds": 747.0,
+          "text": "Wybieram właśnie tę wersję."
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 755.0,
+          "text": "Wydaje mi się, że tutaj Gemini najlepiej zrozumiał moją intencję, więc ciekaw jestem, jak taki prompt będzie brzmiał."
+        },
+        {
+          "start_seconds": 755.0,
+          "end_seconds": 757.0,
+          "text": "Wklejam go w dwóch narzędziach AI."
+        },
+        {
+          "start_seconds": 757.0,
+          "end_seconds": 765.0,
+          "text": "Pierwsze dostępne jest w mojej Chmurze Google, z której korzystam na co dzień i to narzędzie nazywa się Lyria 2."
+        },
+        {
+          "start_seconds": 765.0,
+          "end_seconds": 767.0,
+          "text": "Jest to model do generowania muzyki."
+        },
+        {
+          "start_seconds": 767.0,
+          "end_seconds": 770.0,
+          "text": "Model dostępny jest w Media Studio."
+        },
+        {
+          "start_seconds": 770.0,
+          "end_seconds": 772.0,
+          "text": "Dokładnie w tym miejscu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 772.0,
+      "end_seconds": 862.0,
+      "start_time": "00:12:52",
+      "end_time": "00:14:22",
+      "text": "Prompt wklejamy tu. I czekamy kilkadziesiąt sekund na wygenerowanie tego audio. Mam tutaj kilka wersji muzyki wygenerowanej za pomocą tego prompta. Ale posłużyłem się również narzędziem spoza portfolio produktów Google. Wykorzystałem Eleven Lab Studio, które zupełnie niedawno pokazało zupełnie nowy model do produkcji muzyki. Wykorzystałem ten sam prompt, natomiast muzyka moim zdaniem pasuje do mojego filmu trochę lepiej. Ten beat, ta muzyka wydaje mi się bardziej angażująca. Pobieram ją zatem i wykorzystuję w moim projekcie, w którym obok dziewięciu wygenerowanych filmików mam teraz jeszcze ścieżkę dźwiękową muzyczną.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 772.0,
+          "end_seconds": 780.0,
+          "text": "Prompt wklejamy tu."
+        },
+        {
+          "start_seconds": 780.0,
+          "end_seconds": 785.0,
+          "text": "I czekamy kilkadziesiąt sekund na wygenerowanie tego audio."
+        },
+        {
+          "start_seconds": 785.0,
+          "end_seconds": 798.0,
+          "text": "Mam tutaj kilka wersji muzyki wygenerowanej za pomocą tego prompta."
+        },
+        {
+          "start_seconds": 798.0,
+          "end_seconds": 803.0,
+          "text": "Ale posłużyłem się również narzędziem spoza portfolio produktów Google."
+        },
+        {
+          "start_seconds": 803.0,
+          "end_seconds": 816.0,
+          "text": "Wykorzystałem Eleven Lab Studio, które zupełnie niedawno pokazało zupełnie nowy model do produkcji muzyki."
+        },
+        {
+          "start_seconds": 816.0,
+          "end_seconds": 845.0,
+          "text": "Wykorzystałem ten sam prompt, natomiast muzyka moim zdaniem pasuje do mojego filmu trochę lepiej."
+        },
+        {
+          "start_seconds": 845.0,
+          "end_seconds": 849.0,
+          "text": "Ten beat, ta muzyka wydaje mi się bardziej angażująca."
+        },
+        {
+          "start_seconds": 849.0,
+          "end_seconds": 862.0,
+          "text": "Pobieram ją zatem i wykorzystuję w moim projekcie, w którym obok dziewięciu wygenerowanych filmików mam teraz jeszcze ścieżkę dźwiękową muzyczną."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 862.0,
+      "end_seconds": 952.0,
+      "start_time": "00:14:22",
+      "end_time": "00:15:52",
+      "text": "Jedyna rzecz, której potrzebuję, aby zakończyć mój projekt, to głos narratora, który opowie naszą historię. Wracamy do Gemini. Gemini proszę o to, aby opisał sceny jako narrator w moim filmie. Będziesz męskim głosem, który opowie historię o pięciu powodach, dla których warto jeść ryby z Bałtyku, bądź zwięzły, to the point. Cały film ma sześć scen, zgodnie ze scenariuszem powyżej, ale ostatnie dwie to wynik rozbicia ostatniego prompta na dwa. Wynika to trochę z faktu, że jak wspomniałem wcześniej, moja rozmowa jest kontekstem, w ramach której proszę Gemini o wykonanie kolejnych zadań. I jeśli spojrzycie na oryginalny prompt i na oryginalny scenariusz, to ma on pięć scen. Natomiast ja w trakcie kreowania tych filmików zdecydowałem, że ostatnią scenę rozbiję na dwa. I teraz chciałbym, żeby narrator opowiedział mi historię na sześciu scenach. Otrzymuję propozycję narratora rozbitą na sześć scen. W Google Cloud narzędziem do generowania głosów jest model o nazwie Chirp. Znajdziemy go ponownie w Media Studio. Po prawej stronie możemy wybrać wersję modelu, język.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 862.0,
+          "end_seconds": 869.0,
+          "text": "Jedyna rzecz, której potrzebuję, aby zakończyć mój projekt, to głos narratora, który opowie naszą historię."
+        },
+        {
+          "start_seconds": 869.0,
+          "end_seconds": 870.0,
+          "text": "Wracamy do Gemini."
+        },
+        {
+          "start_seconds": 870.0,
+          "end_seconds": 875.0,
+          "text": "Gemini proszę o to, aby opisał sceny jako narrator w moim filmie."
+        },
+        {
+          "start_seconds": 875.0,
+          "end_seconds": 884.0,
+          "text": "Będziesz męskim głosem, który opowie historię o pięciu powodach, dla których warto jeść ryby z Bałtyku, bądź zwięzły, to the point."
+        },
+        {
+          "start_seconds": 884.0,
+          "end_seconds": 892.0,
+          "text": "Cały film ma sześć scen, zgodnie ze scenariuszem powyżej, ale ostatnie dwie to wynik rozbicia ostatniego prompta na dwa."
+        },
+        {
+          "start_seconds": 892.0,
+          "end_seconds": 903.0,
+          "text": "Wynika to trochę z faktu, że jak wspomniałem wcześniej, moja rozmowa jest kontekstem, w ramach której proszę Gemini o wykonanie kolejnych zadań."
+        },
+        {
+          "start_seconds": 903.0,
+          "end_seconds": 916.0,
+          "text": "I jeśli spojrzycie na oryginalny prompt i na oryginalny scenariusz, to ma on pięć scen."
+        },
+        {
+          "start_seconds": 916.0,
+          "end_seconds": 920.0,
+          "text": "Natomiast ja w trakcie kreowania tych filmików zdecydowałem, że ostatnią scenę rozbiję na dwa."
+        },
+        {
+          "start_seconds": 920.0,
+          "end_seconds": 925.0,
+          "text": "I teraz chciałbym, żeby narrator opowiedział mi historię na sześciu scenach."
+        },
+        {
+          "start_seconds": 925.0,
+          "end_seconds": 933.0,
+          "text": "Otrzymuję propozycję narratora rozbitą na sześć scen."
+        },
+        {
+          "start_seconds": 933.0,
+          "end_seconds": 939.0,
+          "text": "W Google Cloud narzędziem do generowania głosów jest model o nazwie Chirp."
+        },
+        {
+          "start_seconds": 939.0,
+          "end_seconds": 944.0,
+          "text": "Znajdziemy go ponownie w Media Studio."
+        },
+        {
+          "start_seconds": 944.0,
+          "end_seconds": 952.0,
+          "text": "Po prawej stronie możemy wybrać wersję modelu, język."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 952.0,
+      "end_seconds": 1041.0,
+      "start_time": "00:15:52",
+      "end_time": "00:17:21",
+      "text": "Jeśli wybierzemy język polski, dostajemy wiele możliwości różnych głosów w języku polskim. Wszystko zaczyna się tu, na otwartym Bałtyku. To głos narratora. Generuję go sobie teraz, wykorzystując Google Chirp. - Wszystko zaczyna się tu, na otwartym Bałtyku. - Dla porównania wykorzystałem narzędzia Eleven Labs, bo chciałem sprawdzić, czy tutaj znajdę głos, który będzie bardziej odpowiadał moim oczekiwaniom w stosunku do mojego filmu. - Wszystko zaczyna się tu, na otwartym Bałtyku. - Eleven Labs pozwala nie tylko na kreowanie głosu w języku polskim. Pozwala nawet na kreowanie głosu w języku polskim, ale z akcentem angielskim. Pobawcie się tą aplikacją, jest naprawdę fajna. - Twoja codzienna porcja słońca, witamina D. - Wybrałem ostatecznie głosy z Eleven Labs. Wydaje mi się, że są głębsze, ciekawsze, cieplejsze. Wygenerowałem ich całe mnóstwo, jak widzicie, czyli tą historię, którą zaproponowało Gemini, opowiedzianą przez narratora w pojedynczych zdaniach, bo Gemini doskonale zrozumiał, co chce zrobić, kreuje film, który ma 30 sekund, więc ta opowieść nie może trwać zbyt długo. Każdy z punktów dotyczących tego, dlaczego warto jeść ryby z Polskiego Morza, musi być zdaniem, które składa się z dosłownie kilku słów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 952.0,
+          "end_seconds": 965.0,
+          "text": "Jeśli wybierzemy język polski, dostajemy wiele możliwości różnych głosów w języku polskim."
+        },
+        {
+          "start_seconds": 965.0,
+          "end_seconds": 967.0,
+          "text": "Wszystko zaczyna się tu, na otwartym Bałtyku."
+        },
+        {
+          "start_seconds": 967.0,
+          "end_seconds": 972.0,
+          "text": "To głos narratora."
+        },
+        {
+          "start_seconds": 972.0,
+          "end_seconds": 975.0,
+          "text": "Generuję go sobie teraz, wykorzystując Google Chirp."
+        },
+        {
+          "start_seconds": 975.0,
+          "end_seconds": 979.0,
+          "text": "- Wszystko zaczyna się tu, na otwartym Bałtyku."
+        },
+        {
+          "start_seconds": 979.0,
+          "end_seconds": 990.0,
+          "text": "- Dla porównania wykorzystałem narzędzia Eleven Labs, bo chciałem sprawdzić, czy tutaj znajdę głos, który będzie bardziej odpowiadał moim oczekiwaniom w stosunku do mojego filmu."
+        },
+        {
+          "start_seconds": 990.0,
+          "end_seconds": 993.0,
+          "text": "- Wszystko zaczyna się tu, na otwartym Bałtyku."
+        },
+        {
+          "start_seconds": 993.0,
+          "end_seconds": 998.0,
+          "text": "- Eleven Labs pozwala nie tylko na kreowanie głosu w języku polskim."
+        },
+        {
+          "start_seconds": 998.0,
+          "end_seconds": 1002.0,
+          "text": "Pozwala nawet na kreowanie głosu w języku polskim, ale z akcentem angielskim."
+        },
+        {
+          "start_seconds": 1002.0,
+          "end_seconds": 1005.0,
+          "text": "Pobawcie się tą aplikacją, jest naprawdę fajna."
+        },
+        {
+          "start_seconds": 1005.0,
+          "end_seconds": 1008.0,
+          "text": "- Twoja codzienna porcja słońca, witamina D."
+        },
+        {
+          "start_seconds": 1008.0,
+          "end_seconds": 1010.0,
+          "text": "- Wybrałem ostatecznie głosy z Eleven Labs."
+        },
+        {
+          "start_seconds": 1010.0,
+          "end_seconds": 1014.0,
+          "text": "Wydaje mi się, że są głębsze, ciekawsze, cieplejsze."
+        },
+        {
+          "start_seconds": 1014.0,
+          "end_seconds": 1031.0,
+          "text": "Wygenerowałem ich całe mnóstwo, jak widzicie, czyli tą historię, którą zaproponowało Gemini, opowiedzianą przez narratora w pojedynczych zdaniach, bo Gemini doskonale zrozumiał, co chce zrobić, kreuje film, który ma 30 sekund, więc ta opowieść nie może trwać zbyt długo."
+        },
+        {
+          "start_seconds": 1031.0,
+          "end_seconds": 1041.0,
+          "text": "Każdy z punktów dotyczących tego, dlaczego warto jeść ryby z Polskiego Morza, musi być zdaniem, które składa się z dosłownie kilku słów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1041.0,
+      "end_seconds": 1111.0,
+      "start_time": "00:17:21",
+      "end_time": "00:18:31",
+      "text": "I Gemini doskonale tę intencję zrozumiał. Podał mi te zdania, zbudował całą historię. Napisał, że wszystko zaczyna się tu, na Bałtyku. Naturalna siła, serce, umysł, porcja słońca, witamina D. Więc wystarczyło wziąć te zdania i wygenerować głos narratora w narzędziach, które wam pokazuję. Wygenerowane próbki głosu podłożyłem pod konkretne sceny, tak aby stworzyć całą linię czasu i dociąć ją do długości audio. - Wszystko zaczyna się tu, na otwartym Bałtyku. To naturalna siła dla Twojego serca i umysłu. Twoja codzienna porcja słońca. Witamina D - czysta energia. Najwyższej jakości białko dla Twojej siły. Twój wybór to realne wsparcie dla naszych rybaków. W Nadmorskiej zjesz owoce morza – prosto z Bałtyku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1041.0,
+          "end_seconds": 1044.0,
+          "text": "I Gemini doskonale tę intencję zrozumiał."
+        },
+        {
+          "start_seconds": 1044.0,
+          "end_seconds": 1047.0,
+          "text": "Podał mi te zdania, zbudował całą historię."
+        },
+        {
+          "start_seconds": 1047.0,
+          "end_seconds": 1049.0,
+          "text": "Napisał, że wszystko zaczyna się tu, na Bałtyku."
+        },
+        {
+          "start_seconds": 1049.0,
+          "end_seconds": 1054.0,
+          "text": "Naturalna siła, serce, umysł, porcja słońca, witamina D."
+        },
+        {
+          "start_seconds": 1054.0,
+          "end_seconds": 1060.0,
+          "text": "Więc wystarczyło wziąć te zdania i wygenerować głos narratora w narzędziach, które wam pokazuję."
+        },
+        {
+          "start_seconds": 1060.0,
+          "end_seconds": 1075.0,
+          "text": "Wygenerowane próbki głosu podłożyłem pod konkretne sceny, tak aby stworzyć całą linię czasu i dociąć ją do długości audio."
+        },
+        {
+          "start_seconds": 1075.0,
+          "end_seconds": 1081.0,
+          "text": "- Wszystko zaczyna się tu, na otwartym Bałtyku."
+        },
+        {
+          "start_seconds": 1081.0,
+          "end_seconds": 1085.0,
+          "text": "To naturalna siła dla Twojego serca i umysłu."
+        },
+        {
+          "start_seconds": 1085.0,
+          "end_seconds": 1089.0,
+          "text": "Twoja codzienna porcja słońca."
+        },
+        {
+          "start_seconds": 1089.0,
+          "end_seconds": 1092.0,
+          "text": "Witamina D - czysta energia."
+        },
+        {
+          "start_seconds": 1092.0,
+          "end_seconds": 1095.0,
+          "text": "Najwyższej jakości białko dla Twojej siły."
+        },
+        {
+          "start_seconds": 1095.0,
+          "end_seconds": 1100.0,
+          "text": "Twój wybór to realne wsparcie dla naszych rybaków."
+        },
+        {
+          "start_seconds": 1100.0,
+          "end_seconds": 1111.0,
+          "text": "W Nadmorskiej zjesz owoce morza – prosto z Bałtyku."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1111.0,
+      "end_seconds": 1201.0,
+      "start_time": "00:18:31",
+      "end_time": "00:20:01",
+      "text": "- Opowiedziałem Wam dziś, w jaki sposób wykorzystałem generatywną sztuczną inteligencję do tego, żeby w krótkim czasie, całość zajęła mi kilka godzin, stworzyć 30-sekundowy film, którego jakość zupełnie pozwala na to, aby wykorzystać go w social mediach i zachęcić klientów restauracji Nadmorskiej, gdzieś w Polsce, do tego, aby przyszli i spróbowali smacznych dań serwowanych przez tą restaurację. Wcale nie musieliśmy wydać na to ogromnych ilości pieniędzy. Mogliśmy zrobić to dość szybko, opowiedzieć historię, którą jesteśmy w bardzo prosty sposób w stanie zaangażować naszych potencjalnych klientów. Film poskładałem narzędziem o nazwie Final Cut Pro, ale równie dobrze możecie do tego wykorzystać dowolny darmowy program do montażu wideo lub nawet aplikację na telefonie. Specjalnie wybraliśmy jako przykład nadmorską restaurację, żeby pokazać, że tworzenie treści z wykorzystaniem AI może wnieść wartość dla każdego biznesu czy przedsiębiorcy. Podobne reklamy może robić kawiarnia, piekarnia, kwiaciarnia. Jest to technologia wysoce dostępna. I jeśli mielibyście z tej lekcji zapamiętać tylko jedną rzecz, to niech to będzie mój apel o to, abyście z AI zaczęli eksperymentować. Nie wymaga to specjalistycznej wiedzy. Gemini chętnie uszlachetni każdy, nawet najprostszy prompt. Wystarczy mieć pomysł. Trzymam kciuki, że dzięki tego typu kreacjom uda Wam się zbudować więcej wartości dla Waszych firm i zdobyć nowych klientów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1111.0,
+          "end_seconds": 1137.0,
+          "text": "- Opowiedziałem Wam dziś, w jaki sposób wykorzystałem generatywną sztuczną inteligencję do tego, żeby w krótkim czasie, całość zajęła mi kilka godzin, stworzyć 30-sekundowy film, którego jakość zupełnie pozwala na to, aby wykorzystać go w social mediach i zachęcić klientów restauracji Nadmorskiej, gdzieś w Polsce, do tego, aby przyszli i spróbowali smacznych dań serwowanych przez tą restaurację."
+        },
+        {
+          "start_seconds": 1137.0,
+          "end_seconds": 1141.0,
+          "text": "Wcale nie musieliśmy wydać na to ogromnych ilości pieniędzy."
+        },
+        {
+          "start_seconds": 1141.0,
+          "end_seconds": 1152.0,
+          "text": "Mogliśmy zrobić to dość szybko, opowiedzieć historię, którą jesteśmy w bardzo prosty sposób w stanie zaangażować naszych potencjalnych klientów."
+        },
+        {
+          "start_seconds": 1152.0,
+          "end_seconds": 1162.0,
+          "text": "Film poskładałem narzędziem o nazwie Final Cut Pro, ale równie dobrze możecie do tego wykorzystać dowolny darmowy program do montażu wideo lub nawet aplikację na telefonie."
+        },
+        {
+          "start_seconds": 1162.0,
+          "end_seconds": 1173.0,
+          "text": "Specjalnie wybraliśmy jako przykład nadmorską restaurację, żeby pokazać, że tworzenie treści z wykorzystaniem AI może wnieść wartość dla każdego biznesu czy przedsiębiorcy."
+        },
+        {
+          "start_seconds": 1173.0,
+          "end_seconds": 1177.0,
+          "text": "Podobne reklamy może robić kawiarnia, piekarnia, kwiaciarnia."
+        },
+        {
+          "start_seconds": 1177.0,
+          "end_seconds": 1179.0,
+          "text": "Jest to technologia wysoce dostępna."
+        },
+        {
+          "start_seconds": 1179.0,
+          "end_seconds": 1188.0,
+          "text": "I jeśli mielibyście z tej lekcji zapamiętać tylko jedną rzecz, to niech to będzie mój apel o to, abyście z AI zaczęli eksperymentować."
+        },
+        {
+          "start_seconds": 1188.0,
+          "end_seconds": 1190.0,
+          "text": "Nie wymaga to specjalistycznej wiedzy."
+        },
+        {
+          "start_seconds": 1190.0,
+          "end_seconds": 1194.0,
+          "text": "Gemini chętnie uszlachetni każdy, nawet najprostszy prompt."
+        },
+        {
+          "start_seconds": 1194.0,
+          "end_seconds": 1196.0,
+          "text": "Wystarczy mieć pomysł."
+        },
+        {
+          "start_seconds": 1196.0,
+          "end_seconds": 1201.0,
+          "text": "Trzymam kciuki, że dzięki tego typu kreacjom uda Wam się zbudować więcej wartości dla Waszych firm i zdobyć nowych klientów."
+        }
+      ]
+    }
+  ]
+}

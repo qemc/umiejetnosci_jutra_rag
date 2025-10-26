@@ -1,0 +1,347 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Wdrażanie zmian w perspektywie indywidualnej",
+    "video_name": "Samoświadomość.txt",
+    "chunks_number": 12,
+    "segments_source_count": 39
+  },
+  "chunking_config": {
+    "initial_segments": 39,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 60.0,
+      "start_time": "00:00:00",
+      "end_time": "00:01:00",
+      "text": "[Muzyka] Z pewnością wielokrotnie zetknęliście się ze stwierdzeniami, że sztuczna inteligencja doprowadzi do wielu zmian, że część zawodów może zniknąć, że pewne zadania będą za nas wykonywały roboty. Z jednej strony uczestnicząc w kursie możecie odczuwać entuzjazm, ale z drugiej strony naturalną reakcją pojawiającą się przy każdej zmianie jest niepokój, a nawet opór. Odpowiem wam na pytanie, jak zarządzać sobą w dobie zmian spowodowanych przez sztuczną inteligencję. W kolejnych dwóch lekcjach poruszymy dwie ważne kwestie. Samoświadomość i proaktywność. Świadomość swoich kompetencji i zadań wspiera nas w rozumieniu i akceptowaniu zmiany. pozwala na łagodne wdrożenie nowych narzędzi do dotychczasowego działania i na zmianę postawy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.0,
+          "text": "[Muzyka] Z pewnością wielokrotnie zetknęliście się ze stwierdzeniami, że sztuczna inteligencja doprowadzi do wielu zmian, że część zawodów może zniknąć, że pewne zadania będą za nas wykonywały roboty. Z jednej strony uczestnicząc w kursie możecie odczuwać entuzjazm, ale z drugiej strony naturalną reakcją pojawiającą się przy każdej zmianie jest niepokój, a nawet opór. Odpowiem wam na pytanie, jak zarządzać sobą w dobie zmian spowodowanych przez sztuczną inteligencję. W kolejnych dwóch lekcjach poruszymy dwie ważne kwestie."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 60.0,
+          "text": "Samoświadomość i proaktywność. Świadomość swoich kompetencji i zadań wspiera nas w rozumieniu i akceptowaniu zmiany. pozwala na łagodne wdrożenie nowych narzędzi do dotychczasowego działania i na zmianę postawy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 60.0,
+      "end_seconds": 150.0,
+      "start_time": "00:01:00",
+      "end_time": "00:02:30",
+      "text": "Dotychczasowe moduły kursu pozwoliły wam na pozyskanie wiedzy i umiejętności zastosowania sztucznej inteligencji. Kolejnym krokiem jest proaktywność przejawiająca się we współtworzeniu, a także promowaniu zmiany w swoim otoczeniu. Istotna jest tu zdolność do świadomego kierowania swoim rozwojem, zarówno wykorzystując szanse pojawiające się dzięki nowym technologiom, jak i opiekując się w dojrzały i odpowiedzialny sposób swoimi emocjami i działaniami. Celem dzisiejszej lekcji jest praca nad samoświadomością i zrozumieniem swoich kompetencji, w tym naszego kapitału psychologicznego w kontekście zmian technologicznych. Kompetencje tworzą model ASK, a więc składają się z trzech części: wiedza, umiejętności, postawy. Pierwszy krok w pozyskaniu nowych kompetencji w obszarze sztucznej inteligencji już za wami. Jesteście uczestnikami kursu, zdobywacie wiedzę i nowe umiejętności w zastosowaniu sztucznej inteligencji w biznesie. Dziś podczas tej lekcji będziemy pracować nad trzecią bardzo istotną częścią, a więc nad zmianą postaw. Pierwszym krokiem jest uświadomienie sobie, że zmiany dziejące się wokół nas są nieuchronne, nie mamy na nie wpływu, gdyż nie zatrzymamy postępu technologicznego. Za to one mogą mieć wpływ na naszą działalność i pracę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 93.0,
+          "text": "Dotychczasowe moduły kursu pozwoliły wam na pozyskanie wiedzy i umiejętności zastosowania sztucznej inteligencji. Kolejnym krokiem jest proaktywność przejawiająca się we współtworzeniu, a także promowaniu zmiany w swoim otoczeniu. Istotna jest tu zdolność do świadomego kierowania swoim rozwojem, zarówno wykorzystując szanse pojawiające się dzięki nowym technologiom, jak i opiekując się w dojrzały i odpowiedzialny sposób swoimi emocjami i działaniami."
+        },
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 112.0,
+          "text": "Celem dzisiejszej lekcji jest praca nad samoświadomością i zrozumieniem swoich kompetencji, w tym naszego kapitału psychologicznego w kontekście zmian technologicznych. Kompetencje tworzą model ASK, a więc składają się z trzech części: wiedza, umiejętności, postawy."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 146.0,
+          "text": "Pierwszy krok w pozyskaniu nowych kompetencji w obszarze sztucznej inteligencji już za wami. Jesteście uczestnikami kursu, zdobywacie wiedzę i nowe umiejętności w zastosowaniu sztucznej inteligencji w biznesie. Dziś podczas tej lekcji będziemy pracować nad trzecią bardzo istotną częścią, a więc nad zmianą postaw. Pierwszym krokiem jest uświadomienie sobie, że zmiany dziejące się wokół nas są nieuchronne, nie mamy na nie wpływu, gdyż nie zatrzymamy postępu technologicznego."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 150.0,
+          "text": "Za to one mogą mieć wpływ na naszą działalność i pracę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 150.0,
+      "end_seconds": 206.0,
+      "start_time": "00:02:30",
+      "end_time": "00:03:26",
+      "text": "Mimo tych oczywistych wątpliwości naszym celem jest efektywne funkcjonowanie w świecie, które jest zmienny i niejednoznaczny. Dochodzimy więc do racjonalnego wniosku, że najkorzystniejsze dla nas jest podjąć się przygotowania do tych zmian i znaleźć w nich korzyści dla naszego działania. Aby móc tego dokonać zaczynamy od analizy naszych kompetencji zawodowych i osobistych. Następnie identyfikujemy nasze emocje w kontekście zmiany, a na koniec przygotowujemy postawy. Do analizy kompetencji możemy wykorzystać model SWAT opisujący mocne i słabe strony oraz szanse i zagrożenia. Zazwyczaj SWO realizujemy dla przedsiębiorstw lub projektów, jednak jest on z powodzeniem wykorzystywany także dla analiz indywidualnych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 159.0,
+          "text": "Mimo tych oczywistych wątpliwości naszym celem jest efektywne funkcjonowanie w świecie, które jest zmienny i niejednoznaczny."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 176.0,
+          "text": "Dochodzimy więc do racjonalnego wniosku, że najkorzystniejsze dla nas jest podjąć się przygotowania do tych zmian i znaleźć w nich korzyści dla naszego działania. Aby móc tego dokonać zaczynamy od analizy naszych kompetencji zawodowych i osobistych."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 196.0,
+          "text": "Następnie identyfikujemy nasze emocje w kontekście zmiany, a na koniec przygotowujemy postawy. Do analizy kompetencji możemy wykorzystać model SWAT opisujący mocne i słabe strony oraz szanse i zagrożenia."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 206.0,
+          "text": "Zazwyczaj SWO realizujemy dla przedsiębiorstw lub projektów, jednak jest on z powodzeniem wykorzystywany także dla analiz indywidualnych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 206.0,
+      "end_seconds": 277.0,
+      "start_time": "00:03:26",
+      "end_time": "00:04:37",
+      "text": "Mocne i słabe strony opisujemy w kontekście wewnętrznym naszych kompetencji lub ich braku. Na przykład wiedza o sztucznej inteligencji pozyskana z kursu jest moją mocną stroną, a na przykład brak umiejętności wdrożenia jej do moich zadań jest słabą stroną. Z kolei szanse i zagrożenia rozpatrujemy zewnętrznie. Na przykład w jakich obszarach sztuczna inteligencja jest dla mnie szansą. Do jakich zagrożeń może doprowadzić opór wobec zmian. Na przykład moi konkurenci wykorzystają to jako szansę, a ja pozostanę w tyle. Jak w praktyce stworzyć analizę SWO? Posłużymy się tu przykładem specjalisty do spraw marketingu w sklepie internetowym. Strength, czyli mocne strony, analizujemy poprzez takie kategorie kompetencji jak wykształcenie, kwalifikacje, doświadczenie, umiejętności, cechy osobiste. Przykładowe wpisy to umiejętność tworzenia kreatywnych kampanii marketingowych. To moja umiejętność. Znajomość grupy docelowej, lokalnego rynku i preferencji klientów to wiedza.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 241.0,
+          "text": "Mocne i słabe strony opisujemy w kontekście wewnętrznym naszych kompetencji lub ich braku. Na przykład wiedza o sztucznej inteligencji pozyskana z kursu jest moją mocną stroną, a na przykład brak umiejętności wdrożenia jej do moich zadań jest słabą stroną. Z kolei szanse i zagrożenia rozpatrujemy zewnętrznie. Na przykład w jakich obszarach sztuczna inteligencja jest dla mnie szansą. Do jakich zagrożeń może doprowadzić opór wobec zmian. Na przykład moi konkurenci wykorzystają to jako szansę, a ja pozostanę w tyle."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 251.0,
+          "text": "Jak w praktyce stworzyć analizę SWO? Posłużymy się tu przykładem specjalisty do spraw marketingu w sklepie internetowym."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 271.0,
+          "text": "Strength, czyli mocne strony, analizujemy poprzez takie kategorie kompetencji jak wykształcenie, kwalifikacje, doświadczenie, umiejętności, cechy osobiste. Przykładowe wpisy to umiejętność tworzenia kreatywnych kampanii marketingowych. To moja umiejętność."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 277.0,
+          "text": "Znajomość grupy docelowej, lokalnego rynku i preferencji klientów to wiedza."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 277.0,
+      "end_seconds": 341.0,
+      "start_time": "00:04:37",
+      "end_time": "00:05:41",
+      "text": "Doświadczenie w zarządzaniu reklamami w mediach społecznościowych to element doświadczenia. Podstawowa znajomość narzędzi analitycznych poparta certyfikatem, na przykład Google Analytics, Metaads, to moje kwalifikacje. Analizując weaknesses, czyli słabe strony, sprawdzamy jakich kompetencji nam brakuje, w czym nie jesteśmy wystarczająco efektywni, nad jakimi cechami, osobistymi, postawami chcielibyśmy pracować. Na przykład brak zaawansowanej wiedzy technicznej o narzędziach AI w kategorii wiedza albo silna zależność od tradycyjnych metod marketingu, opór przed automatyzacją w kategorii cechy osobiste, postawy albo brak umiejętności zarządzania czasem, brak czasu na naukę nowych rozwiązań w kategorii umiejętności, czy też konieczność dostosowania się do nowych technologii, co może spowodować frustrację lub presje to cechy osobistej postawy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 341.0,
+          "text": "Doświadczenie w zarządzaniu reklamami w mediach społecznościowych to element doświadczenia. Podstawowa znajomość narzędzi analitycznych poparta certyfikatem, na przykład Google Analytics, Metaads, to moje kwalifikacje. Analizując weaknesses, czyli słabe strony, sprawdzamy jakich kompetencji nam brakuje, w czym nie jesteśmy wystarczająco efektywni, nad jakimi cechami, osobistymi, postawami chcielibyśmy pracować. Na przykład brak zaawansowanej wiedzy technicznej o narzędziach AI w kategorii wiedza albo silna zależność od tradycyjnych metod marketingu, opór przed automatyzacją w kategorii cechy osobiste, postawy albo brak umiejętności zarządzania czasem, brak czasu na naukę nowych rozwiązań w kategorii umiejętności, czy też konieczność dostosowania się do nowych technologii, co może spowodować frustrację lub presje to cechy osobistej postawy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 341.0,
+      "end_seconds": 431.0,
+      "start_time": "00:05:41",
+      "end_time": "00:07:11",
+      "text": "Wypisując opportunities, czyli szanse, staramy się patrzeć na poziom makro, czyli poziom gospodarki, na poziom mikro, czyli poziom naszej firmy, a także na relacje, gdyż to również są kwestie zewnętrzne. Przykładowo można wpisać wykorzystanie AI do automatyzacji rutynowych zadań, na przykład generowanie treści, analiza danych. Będzie to poziom mikro, personalizacja komunikacji z klientami dzięki AI poprzez chatboty, rekomendacje produktów. Będzie to poziom relacji zewnętrznych. Rozwijanie kompetencje AI jako przewaga konkurencyjna na lokalnym rynku. Będzie to poziom makro. W zagrożeniach, czyli threats również staramy się patrzeć z różnych poziomów. I tak poziom makro to na przykład ryzyko utraty klientów na rzecz większych graczy, którzy szybciej wdrożą AI. Ograniczone zasoby takie jak czas, pieniądze na wdrażanie nowych narzędzi to zagrożenie z poziomu mikro. Konieczność pracy nad zmianami postaw swoich pracowników, którzy na przykład są negatywnie nastawieni do sztucznej inteligencji, to zagrożenie z poziomu relacji. Pokazany przykład to tylko fragment analizy słot. Zachęcam was do spędzenia dłuższej chwili nad sporządzeniem własnej analizy z uwzględnieniem wielu czynników dotyczących waszej pracy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 384.0,
+          "text": "Wypisując opportunities, czyli szanse, staramy się patrzeć na poziom makro, czyli poziom gospodarki, na poziom mikro, czyli poziom naszej firmy, a także na relacje, gdyż to również są kwestie zewnętrzne. Przykładowo można wpisać wykorzystanie AI do automatyzacji rutynowych zadań, na przykład generowanie treści, analiza danych. Będzie to poziom mikro, personalizacja komunikacji z klientami dzięki AI poprzez chatboty, rekomendacje produktów. Będzie to poziom relacji zewnętrznych. Rozwijanie kompetencje AI jako przewaga konkurencyjna na lokalnym rynku. Będzie to poziom makro."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 390.0,
+          "text": "W zagrożeniach, czyli threats również staramy się patrzeć z różnych poziomów."
+        },
+        {
+          "start_seconds": 390.0,
+          "end_seconds": 406.0,
+          "text": "I tak poziom makro to na przykład ryzyko utraty klientów na rzecz większych graczy, którzy szybciej wdrożą AI. Ograniczone zasoby takie jak czas, pieniądze na wdrażanie nowych narzędzi to zagrożenie z poziomu mikro."
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 431.0,
+          "text": "Konieczność pracy nad zmianami postaw swoich pracowników, którzy na przykład są negatywnie nastawieni do sztucznej inteligencji, to zagrożenie z poziomu relacji. Pokazany przykład to tylko fragment analizy słot. Zachęcam was do spędzenia dłuższej chwili nad sporządzeniem własnej analizy z uwzględnieniem wielu czynników dotyczących waszej pracy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 431.0,
+      "end_seconds": 466.0,
+      "start_time": "00:07:11",
+      "end_time": "00:07:46",
+      "text": "Patrząc całościowo na wygenerowaną analizę słot, pamiętajcie, że należy bazować na naszych mocnych stronach. Staramy się je utrzymać i rozwijać. Jeśli chodzi o słabe strony, zaleca się pracować nad tymi słabymi stronami, które stanowią barierę do naszego rozwoju. Szanse to nasze możliwości wzmocnienia, poprawy, wzrostu. Natomiast zagrożenia obserwujemy i zarządzamy ryzykiem, które jest z nimi związany.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 431.0,
+          "end_seconds": 444.0,
+          "text": "Patrząc całościowo na wygenerowaną analizę słot, pamiętajcie, że należy bazować na naszych mocnych stronach. Staramy się je utrzymać i rozwijać."
+        },
+        {
+          "start_seconds": 444.0,
+          "end_seconds": 453.0,
+          "text": "Jeśli chodzi o słabe strony, zaleca się pracować nad tymi słabymi stronami, które stanowią barierę do naszego rozwoju."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 466.0,
+          "text": "Szanse to nasze możliwości wzmocnienia, poprawy, wzrostu. Natomiast zagrożenia obserwujemy i zarządzamy ryzykiem, które jest z nimi związany."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 466.0,
+      "end_seconds": 554.0,
+      "start_time": "00:07:46",
+      "end_time": "00:09:14",
+      "text": "W kolejnym kroku przyjrzymy się bliżej emocjom, które towarzyszą ludziom przy zmianie, a także pracy nad nimi. Posłużę się tu koncepcją kapitału psychologicznego człowieka, który obejmuje zestaw pozytywnych zasobów pracownika. Naszym celem jest znalezienie odpowiedzi na pytania: Jakie emocje budzi we mnie myśl o zmianach wynikających z rozwoju AI? Jak mogę wykorzystać zasoby kapitału psychologicznego, aby zarządzić tymi emocjami? Kapitał psychologiczny pracownika zawiera cztery elementy. Po pierwsze, poczucie skuteczności, po drugie optymizm, po trzecie nadzieja na sukces, po czwarte odporność psychiczna, czasem nazywana sprężystością psychiczną. Poczucie skuteczności to nasze przekonanie, że jesteśmy w stanie skutecznie wykonywać postawione przed nami zadanie. W przypadku sztucznej inteligencji mogą się w tym kontekście pojawić różne obawy. Na przykład czuję niepewność, obawy, że jaj może po mnie zastąpić w pracy. Nie wiem jak zastosować w praktyce zdobyte umiejętności, przez co mogę wypaść gorzej niż współpracownik. Element optymizmu odnosi się do teorii psychologii pozytywnej i zakłada umacnianie w sobie pozytywnego postrzegania obecnych i przyszłych wydarzeń także w kontekście odnoszenia sukcesu. Pod danym przykładzie akceptujemy nasze emocje. To naturalne, że czuje strach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 466.0,
+          "end_seconds": 536.0,
+          "text": "W kolejnym kroku przyjrzymy się bliżej emocjom, które towarzyszą ludziom przy zmianie, a także pracy nad nimi. Posłużę się tu koncepcją kapitału psychologicznego człowieka, który obejmuje zestaw pozytywnych zasobów pracownika. Naszym celem jest znalezienie odpowiedzi na pytania: Jakie emocje budzi we mnie myśl o zmianach wynikających z rozwoju AI? Jak mogę wykorzystać zasoby kapitału psychologicznego, aby zarządzić tymi emocjami? Kapitał psychologiczny pracownika zawiera cztery elementy. Po pierwsze, poczucie skuteczności, po drugie optymizm, po trzecie nadzieja na sukces, po czwarte odporność psychiczna, czasem nazywana sprężystością psychiczną. Poczucie skuteczności to nasze przekonanie, że jesteśmy w stanie skutecznie wykonywać postawione przed nami zadanie. W przypadku sztucznej inteligencji mogą się w tym kontekście pojawić różne obawy. Na przykład czuję niepewność, obawy, że jaj może po mnie zastąpić w pracy. Nie wiem jak zastosować w praktyce zdobyte umiejętności, przez co mogę wypaść gorzej niż współpracownik."
+        },
+        {
+          "start_seconds": 536.0,
+          "end_seconds": 549.0,
+          "text": "Element optymizmu odnosi się do teorii psychologii pozytywnej i zakłada umacnianie w sobie pozytywnego postrzegania obecnych i przyszłych wydarzeń także w kontekście odnoszenia sukcesu."
+        },
+        {
+          "start_seconds": 549.0,
+          "end_seconds": 554.0,
+          "text": "Pod danym przykładzie akceptujemy nasze emocje. To naturalne, że czuje strach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 554.0,
+      "end_seconds": 629.0,
+      "start_time": "00:09:14",
+      "end_time": "00:10:29",
+      "text": "Zmiany są trudne, wiążą się z wyzwaniami. Poszukujemy kontekstu pozytywnego. Na przykład nie wszyscy wdrożyli AI. To moja szansa by być liderem w moim środowisku albo AI ma pomóc w rutynowych zadaniach, a nie odebrać mi pracę. Czy też czuję ekscytację na myśl o narzędziach, które mogłyby ułatwić mi życie. Trzeci element, czyli nadzieja na sukces rozumiana jest jako wytrwałe dążenie do celu z ufnością na osiągnięcie sukcesu. Względnie stałe przekonanie, że podejmowane przeze mnie teraz działania dadzą pozytywne efekty w przyszłości. Należy więc zaplanować konkretne działania, których wykonywanie będzie dawało nam poczucie sprawstwa. na przykład: \"Okej, poszukam darmowych kursów o AI dla marketingu albo porozmawiam z zespołem o tym, jak AI może pomóc w naszych codziennych zadaniach. Wyznaczę sobie jeden mały projekt, w którym użyję jaj. Ostatni, ale równie ważny komponent to odporność psychiczna. Jest to nasza umiejętność powrotu do stanu równowagi po różnego rodzaju przejściach, wydarzeniach, zarówno tych negatywnych, jak i tych pozytywnych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 554.0,
+          "end_seconds": 558.0,
+          "text": "Zmiany są trudne, wiążą się z wyzwaniami."
+        },
+        {
+          "start_seconds": 558.0,
+          "end_seconds": 577.0,
+          "text": "Poszukujemy kontekstu pozytywnego. Na przykład nie wszyscy wdrożyli AI. To moja szansa by być liderem w moim środowisku albo AI ma pomóc w rutynowych zadaniach, a nie odebrać mi pracę. Czy też czuję ekscytację na myśl o narzędziach, które mogłyby ułatwić mi życie."
+        },
+        {
+          "start_seconds": 577.0,
+          "end_seconds": 593.0,
+          "text": "Trzeci element, czyli nadzieja na sukces rozumiana jest jako wytrwałe dążenie do celu z ufnością na osiągnięcie sukcesu. Względnie stałe przekonanie, że podejmowane przeze mnie teraz działania dadzą pozytywne efekty w przyszłości."
+        },
+        {
+          "start_seconds": 593.0,
+          "end_seconds": 629.0,
+          "text": "Należy więc zaplanować konkretne działania, których wykonywanie będzie dawało nam poczucie sprawstwa. na przykład: \"Okej, poszukam darmowych kursów o AI dla marketingu albo porozmawiam z zespołem o tym, jak AI może pomóc w naszych codziennych zadaniach. Wyznaczę sobie jeden mały projekt, w którym użyję jaj. Ostatni, ale równie ważny komponent to odporność psychiczna. Jest to nasza umiejętność powrotu do stanu równowagi po różnego rodzaju przejściach, wydarzeniach, zarówno tych negatywnych, jak i tych pozytywnych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 629.0,
+      "end_seconds": 719.0,
+      "start_time": "00:10:29",
+      "end_time": "00:11:59",
+      "text": "Możemy korzystać z poprzednich doświadczeń, wsparcia zewnętrznego, szybkiej redukcji nieprzyjemnych emocji. Przykładowo to w porządku, że nie wiem wszystkiego od razu. Każdy ma swoją drogę. To nie jest moja pierwsza zmiana w życiu. Też i tym razem jestem w stanie sobie poradzić. Łącząc ze sobą analizę SW oraz koncepcję kapitału psychologicznego, możecie zidentyfikować zasoby, kompetencje tak zwane twarde, które można wykorzystać przy przejściu przez zmiany, jak również znacie elementy wzmocnienia psychologicznego, które jest równie ważne w kształtowaniu codziennych postaw. W pracy nad postawami można skorzystać z modelu podejścia rozwojowego, tak zwanego Growth Mindset, które jest postulowane przez psycholog Carol z Uniwersytetu Stanforda. Uważa ona, że dużym wzmocnieniem jest zmiana myślenia i komunikacji z samym sobą, nastawienie na możliwość stałego rozwoju i traktowanie uczenia jako ciągły proces. Jest to zbieżne spostulowaną obecnie ideą kształcenia ustawicznego wymaganego przy zmieniającym się otoczeniu. W podejściu rozwojowym wyzwania, krytykę, porażki traktujemy jako okazję do nauki. Staramy się być wytrwałym w naszych wysiłkach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 629.0,
+          "end_seconds": 650.0,
+          "text": "Możemy korzystać z poprzednich doświadczeń, wsparcia zewnętrznego, szybkiej redukcji nieprzyjemnych emocji. Przykładowo to w porządku, że nie wiem wszystkiego od razu. Każdy ma swoją drogę. To nie jest moja pierwsza zmiana w życiu. Też i tym razem jestem w stanie sobie poradzić."
+        },
+        {
+          "start_seconds": 650.0,
+          "end_seconds": 685.0,
+          "text": "Łącząc ze sobą analizę SW oraz koncepcję kapitału psychologicznego, możecie zidentyfikować zasoby, kompetencje tak zwane twarde, które można wykorzystać przy przejściu przez zmiany, jak również znacie elementy wzmocnienia psychologicznego, które jest równie ważne w kształtowaniu codziennych postaw. W pracy nad postawami można skorzystać z modelu podejścia rozwojowego, tak zwanego Growth Mindset, które jest postulowane przez psycholog Carol z Uniwersytetu Stanforda."
+        },
+        {
+          "start_seconds": 685.0,
+          "end_seconds": 707.0,
+          "text": "Uważa ona, że dużym wzmocnieniem jest zmiana myślenia i komunikacji z samym sobą, nastawienie na możliwość stałego rozwoju i traktowanie uczenia jako ciągły proces. Jest to zbieżne spostulowaną obecnie ideą kształcenia ustawicznego wymaganego przy zmieniającym się otoczeniu."
+        },
+        {
+          "start_seconds": 707.0,
+          "end_seconds": 719.0,
+          "text": "W podejściu rozwojowym wyzwania, krytykę, porażki traktujemy jako okazję do nauki. Staramy się być wytrwałym w naszych wysiłkach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 719.0,
+      "end_seconds": 772.0,
+      "start_time": "00:11:59",
+      "end_time": "00:12:52",
+      "text": "Jest to zbieżne z elementem nadziei na sukces w kapitale psychologicznym. Przykłady zmiany komunikatu do samego siebie są następujące. Zamiast mówić nie znam zaawansowanych narzędzi AI, zmieniamy perspektywę na nie muszę być od razu ekspertem. Mogę traktować wdrażenie AI jako proces, który poszerzy moje umiejętności. Czy też każde nowe narzędzie, którego się nauczę, da mi przewagę na rynku i zwiększy moją wartość jako specjalisty. Warto starać się być otwartym na nowe umiejętności. Zamiast powtarzać nie mam czasu na naukę nowych narzędzi, można podjąć działanie, na przykład ukończenie kursu online, a także zmienić komunikat na pozytywny. Na przykład każde 15 minut dziennie poświęcony na naukę AI to inwestycja w moją przyszłość.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 719.0,
+          "end_seconds": 725.0,
+          "text": "Jest to zbieżne z elementem nadziei na sukces w kapitale psychologicznym."
+        },
+        {
+          "start_seconds": 725.0,
+          "end_seconds": 750.0,
+          "text": "Przykłady zmiany komunikatu do samego siebie są następujące. Zamiast mówić nie znam zaawansowanych narzędzi AI, zmieniamy perspektywę na nie muszę być od razu ekspertem. Mogę traktować wdrażenie AI jako proces, który poszerzy moje umiejętności. Czy też każde nowe narzędzie, którego się nauczę, da mi przewagę na rynku i zwiększy moją wartość jako specjalisty."
+        },
+        {
+          "start_seconds": 750.0,
+          "end_seconds": 772.0,
+          "text": "Warto starać się być otwartym na nowe umiejętności. Zamiast powtarzać nie mam czasu na naukę nowych narzędzi, można podjąć działanie, na przykład ukończenie kursu online, a także zmienić komunikat na pozytywny. Na przykład każde 15 minut dziennie poświęcony na naukę AI to inwestycja w moją przyszłość."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 772.0,
+      "end_seconds": 832.0,
+      "start_time": "00:12:52",
+      "end_time": "00:13:52",
+      "text": "w podejściu rozwojowym, ale też zawsze w zmianie porażki traktujemy jako naturalną część procesu. Jeśli pierwsza próba wdrożenia AI nie przyniesie wyników, potraktuję to jako informację zwrotną. Dowiem się, co mogę poprawić. Po każdej próbie wdrożenia, na przykład nieudanej kampanii, robię krótką analizę. Co poszło dobrze? Co mogę zrobić inaczej? W dzisiejszej lekcji poznaliśmy trzy narzędzia, do których wykorzystania bardzo was zachęcam. Po pierwsze, budowanie samoświadomości poprzez wykonywanie analizy SWAT. Warto powtarzać analizy, gdyż nasze otoczenie oraz nasze kompetencje ulegają zmianie. Po drugie, omówiliśmy koncepcję kapitału psychologicznego, który stanowi istotną część naszych kompetencji. Pomaga w budowaniu zestawu pozytywnych zasobów, na których bazujemy przechodząc przez proces. Po trzecie, wzmocniliśmy proces za pomocą podejścia rozwojowego, z którym zmieniamy komunikaty i podejście do porażek na konkretne działanie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 772.0,
+          "end_seconds": 819.0,
+          "text": "w podejściu rozwojowym, ale też zawsze w zmianie porażki traktujemy jako naturalną część procesu. Jeśli pierwsza próba wdrożenia AI nie przyniesie wyników, potraktuję to jako informację zwrotną. Dowiem się, co mogę poprawić. Po każdej próbie wdrożenia, na przykład nieudanej kampanii, robię krótką analizę. Co poszło dobrze? Co mogę zrobić inaczej? W dzisiejszej lekcji poznaliśmy trzy narzędzia, do których wykorzystania bardzo was zachęcam. Po pierwsze, budowanie samoświadomości poprzez wykonywanie analizy SWAT. Warto powtarzać analizy, gdyż nasze otoczenie oraz nasze kompetencje ulegają zmianie."
+        },
+        {
+          "start_seconds": 819.0,
+          "end_seconds": 827.0,
+          "text": "Po drugie, omówiliśmy koncepcję kapitału psychologicznego, który stanowi istotną część naszych kompetencji."
+        },
+        {
+          "start_seconds": 827.0,
+          "end_seconds": 832.0,
+          "text": "Pomaga w budowaniu zestawu pozytywnych zasobów, na których bazujemy przechodząc przez proces. Po trzecie, wzmocniliśmy proces za pomocą podejścia rozwojowego, z którym zmieniamy komunikaty i podejście do porażek na konkretne działanie."
+        }
+      ]
+    }
+  ]
+}

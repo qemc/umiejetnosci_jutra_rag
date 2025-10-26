@@ -1,0 +1,134 @@
+00:06 Cold mailing jest trudny,
+00:07 nie tylko dlatego,
+że w tym kanale jest coraz większa konkurencja,
+00:10 wynikająca z tego, że coraz więcej firm
+wysyła do siebie cold maile.
+00:15 Cold mailing jest trudny też dlatego,
+że jest względnie czasochłonny.
+00:20 Żeby móc wystartować
+z taką kampanią cold mailingową
+00:24 trzeba najpierw znaleźć firmy,
+do których chcielibyśmy się odezwać,
+00:28 dowiedzieć się czegoś o tych firmach,
+00:31 znaleźć odpowiednie dane kontaktowe do osób,
+00:35 do których chcielibyśmy się odezwać.
+00:38 Musimy też wiedzieć
+do jakich osób chcemy się odezwać
+00:42 i dowiedzieć się
+kto w danej firmie odpowiada za obszar,
+00:46 do którego chcemy w naszym cold mailu nawiązać.
+00:49 Na szczęście jest tak,
+że AI pomaga ułatwiać sobie,
+00:53 na wybranych odcinkach związanych
+z przygotowaniami kampanii cold mailingowych,
+00:58 pozwala ułatwiać sobie życie.
+01:02 Pokażę to na przykładzie.
+01:04 Załóżmy, że chcemy odezwać się
+do firm z branży budowlanej,
+01:07 ale załóżmy też, że chcemy, żeby nasza
+wiadomość już miała jakiś motyw przewodni.
+01:14 Chcemy, żeby ta wiadomość do czegoś nawiązywała,
+01:17 żeby pokazywała, że my jakąś pracę domową
+przed wysłaniem tej wiadomości wykonaliśmy.
+01:23 Pokażę to na przykładzie firm budowlanych.
+01:26 Załóżmy, że chcemy
+odezwać się do firm budowlanych.
+01:29 Mogę poprosić Google Gemini o to,
+01:34 żeby przygotowało np. listę 50 firm budowlanych.
+01:38 Załóżmy, że chcemy dotrzeć
+do generalnych wykonawców
+01:40 i chcemy na początek
+dostać strony internetowe tych firm.
+01:45 Tutaj jeszcze Gemini poprosiło mnie,
+żebym doprecyzował jedną rzecz.
+01:51 Doprecyzowałem,
+że to niekoniecznie muszą być największe firmy,
+01:54 że na ten moment wystarczy mi lista takich firm.
+01:57 No i dostałem listę firm z branży budowlanej,
+02:01 razem z ich adresem strony internetowej.
+02:07 Uzyskanie takiej listy
+zajęło mi kilkanaście sekund.
+02:12 Ręcznie, bez AI musiałbym to pewnie robić,
+pewnie przez kilkadziesiąt minut.
+02:19 No ale tak jak powiedziałem,
+chcemy, żeby nasza wiadomość była o czymś,
+02:24 żeby zwiększyć po prostu szansę na to,
+że nasz potencjalny klient będzie miał poczucie,
+02:32 że my wykonaliśmy pracę domową
+przed wysłaniem tej wiadomości.
+02:37 I tutaj doprecyzowałem,
+że lista jest dla mnie okej,
+02:40 że chciałbym stworzyć z tego prostą tabelę,
+02:43 ale chciałbym też, żeby w dodatkowej kolumnie
+były jeszcze informacje o realizacjach,
+02:49 przykładzie realizacji,
+które dana firma zrobiła.
+02:54 I dokładnie taką tabelę dostałem.
+02:57 I dzięki temu,
+jak będę pisał np. do firmy Budimex,
+03:00 to w tej wiadomości będę mógł nawiązać do tego,
+03:05 że ta firma robiła
+m.in. obwodnicę Starogardu Gdańskiego.
+03:11 Wykonanie takiego researchu
+zajęłoby mi kolejne kilkadziesiąt minut,
+03:17 a Gemini zajęło to kilkanaście sekund.
+03:23 Tutaj jeszcze doprecyzowałem,
+to, żeby ta lista zawierała znowu 50 firm.
+03:29 No i tu jest ta finalna lista,
+03:31 która myślę, że dobre kilkadziesiąt minut
+oszczędziłaby czasu osobie,
+03:38 która musiałaby taką listę ręcznie tworzyć.
+03:41 Jest jeszcze kwestia tego,
+na ile poprawne są te dane,
+03:46 które AI nam dostarcza.
+03:49 Ja podchodzę do tego w taki sposób,
+że jak mam taką listę,
+03:53 to staram się losowo sprawdzać kilka rekordów
+03:57 i ręcznie po prostu sprawdzam,
+czy dana informacja jest prawdziwa.
+04:01 I na bazie tej małej próbki wyrabiam sobie zdanie,
+04:05 na ile ta odpowiedź jest,
+ta informacja jest prawidłowa.
+04:10 To, co jest jeszcze ważne to to,
+04:12 że modele językowe
+różnie sobie radzą z tworzeniem długich list.
+04:18 Nie wiem,
+z jakiego modelu na co dzień korzystasz,
+04:21 z jakiej wersji tego modelu korzystasz.
+04:25 Nie wiem też, kiedy oglądasz to wideo,
+04:27 ale ja raczej rekomenduję takie podejście,
+04:31 że gdy zaczynasz w swojej pracy
+tworzyć listy jakiegoś typu,
+04:36 to zacznij od małych próbek.
+04:39 Czasami jest tak, że 50 rekordów na pierwszy raz
+04:43 to będzie trochę za dużo dla narzędzia,
+04:45 więc za pierwszym razem ja proponuję zacząć
+od mniejszej próbki albo robić to na raty.
+04:51 Na mniejszej próbce sprawdzić poprawność
+i potem prosić o kolejną listę,
+04:56 ewentualnie skalować to, co już zrobiłeś.
+05:01 I w ten sposób technologia AI jest w stanie
+05:04 wyręczyć ciebie z tych
+żmudnych zadań, żmudnych czynności,
+05:10 rzeczy, które trzeba zrobić,
+żeby zebrać informacje niezbędne do tego,
+05:15 żeby w ogóle uruchomić kampanię.
+05:17 I też ten czas możesz potem wykorzystać
+05:19 na napisanie lepszej wiadomości,
+bardziej kreatywnej wiadomości
+05:23 albo po prostu na wymyślenie jeszcze
+sprytniejszego pomysłu na kolejną kampanię.
+05:30 Zwróć też uwagę na to,
+że przez to, że te informacje o każdej firmie,
+05:35 przykład jakiejś realizacji,
+że to, że Gemini zrobiło to za nas,
+05:39 to często coś takiego,
+05:43 to, że możemy
+jakieś informacje uzyskać w łatwy sposób,
+05:46 to jest być albo nie być jakiegoś pomysłu.
+05:48 Niektóre pomysły,
+które kiedyś były zbyt czasochłonne,
+05:53 teraz przestają być czasochłonne,
+więc to zwiększa ilość ruchów,
+05:57 które w swoich działaniach
+sprzedażowo-marketingowych możesz wykonać.

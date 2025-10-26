@@ -1,0 +1,446 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Budowanie chatbota z Gemini API.txt",
+    "chunks_number": 6,
+    "segments_source_count": 72
+  },
+  "chunking_config": {
+    "initial_segments": 72,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Do tej pory stworzyliśmy profesjonalny landing page i interaktywny kalkulator. To już jest świetny prototyp, który waliduje nasz pomysł i zbiera leady. Ale co jeśli chcielibyśmy pójść krok dalej? Co jeśli zamiast tylko obiecywać AI Career Coacha, chcielibyśmy zbudować jego pierwszą działającą wersję. I w tym module pokażę Wam, jak przekształcić nasz prototyp, w proste, ale w pełni funkcjonalne MVP, czyli tak zwany Minimum Viable Product. Zbudujemy prawdziwego chatbota, który będzie rozmawiał z użytkownikami, wykorzystując do tego jeden z modeli językowych od Google, czyli Gemini. Stworzymy dla naszego chatbota dedykowaną podstronę i nazwiemy ją na przykład bot-beta. To tutaj nasi pierwszy użytkownicy będą mogli przetestować rdzeń naszej aplikacji, czyli chatbota. Zacznijmy od stworzenia interfejsu. W tym celu podaję przygotowany wcześniej prompt, w którym proszę go o stworzenie podstrony bot-beta i interfejsu chatbota, który rozpocznie rozmowę od „Cześć, jestem AI Career Coach, jak mogę Ci dzisiaj pomóc?”. Chcę teraz sprawdzić, jak wygląda nasza strona. Klikam bot-beta i gotowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "Do tej pory stworzyliśmy profesjonalny landing page i interaktywny kalkulator."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 16.0,
+          "text": "To już jest świetny prototyp, który waliduje nasz pomysł i zbiera leady."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 18.0,
+          "text": "Ale co jeśli chcielibyśmy pójść krok dalej?"
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 27.0,
+          "text": "Co jeśli zamiast tylko obiecywać AI Career Coacha, chcielibyśmy zbudować jego pierwszą działającą wersję."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 36.0,
+          "text": "I w tym module pokażę Wam, jak przekształcić nasz prototyp, w proste, ale w pełni funkcjonalne MVP, czyli tak zwany Minimum Viable Product."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 47.0,
+          "text": "Zbudujemy prawdziwego chatbota, który będzie rozmawiał z użytkownikami, wykorzystując do tego jeden z modeli językowych od Google, czyli Gemini."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 52.0,
+          "text": "Stworzymy dla naszego chatbota dedykowaną podstronę i nazwiemy ją na przykład bot-beta."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 59.0,
+          "text": "To tutaj nasi pierwszy użytkownicy będą mogli przetestować rdzeń naszej aplikacji, czyli chatbota."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 61.0,
+          "text": "Zacznijmy od stworzenia interfejsu."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 85.0,
+          "text": "W tym celu podaję przygotowany wcześniej prompt, w którym proszę go o stworzenie podstrony bot-beta i interfejsu chatbota, który rozpocznie rozmowę od „Cześć, jestem AI Career Coach, jak mogę Ci dzisiaj pomóc?”."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 89.0,
+          "text": "Chcę teraz sprawdzić, jak wygląda nasza strona."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 95.0,
+          "text": "Klikam bot-beta i gotowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:05",
+      "text": "Wygląda jak chatbot, ale jeszcze nim nie jest. Brakuje mu bowiem mózgu. Jak widzicie, dowolna wiadomość, którą wpiszę, jest zamockowana. Informuje nas, dziękuję za wiadomość, to jest wersja beta. Jak wpiszemy ponownie, zawsze będzie nam zwracał tą samą wiadomość. Oznacza to, że model jeszcze nie jest tutaj podpięty i wchodzimy tym samym w świat prawdziwego back-endu. Back-end to ta część aplikacji, której nie widać. Ten silnik, zaplecze, który wykonuje całą logikę. W naszym przypadku będzie on łączył się z zewnętrznym serwisem, czyli Google API. Aby nasz chatbot mógł myśleć, musimy go połączyć z modelem Gemini. I do tego potrzebujemy czegoś takiego, co nazywa się klucz API. Czym jest ten mityczny klucz API? Jest to po prostu kod, który uzyskuje aplikacja i używając jej dostaje się do serwera, mówiąc – hej, to ja, jestem autoryzowanym użytkownikiem i chciałbym dostęp do danych. Serwer, mając ten klucz, udostępnia dane. W naszym przypadku jest to po prostu dostęp do modelu językowego. No ale jak pozyskać taki klucz? Najprostszy sposób to wejść na Google AI Studio i kliknąć Get API Key. Czym jest Google AI Studio?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 99.0,
+          "text": "Wygląda jak chatbot, ale jeszcze nim nie jest."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 101.0,
+          "text": "Brakuje mu bowiem mózgu."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 109.0,
+          "text": "Jak widzicie, dowolna wiadomość, którą wpiszę, jest zamockowana."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 113.0,
+          "text": "Informuje nas, dziękuję za wiadomość, to jest wersja beta."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 120.0,
+          "text": "Jak wpiszemy ponownie, zawsze będzie nam zwracał tą samą wiadomość."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 127.0,
+          "text": "Oznacza to, że model jeszcze nie jest tutaj podpięty i wchodzimy tym samym w świat prawdziwego back-endu."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 131.0,
+          "text": "Back-end to ta część aplikacji, której nie widać."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 134.0,
+          "text": "Ten silnik, zaplecze, który wykonuje całą logikę."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 140.0,
+          "text": "W naszym przypadku będzie on łączył się z zewnętrznym serwisem, czyli Google API."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 145.0,
+          "text": "Aby nasz chatbot mógł myśleć, musimy go połączyć z modelem Gemini."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 150.0,
+          "text": "I do tego potrzebujemy czegoś takiego, co nazywa się klucz API."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 152.0,
+          "text": "Czym jest ten mityczny klucz API?"
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 166.0,
+          "text": "Jest to po prostu kod, który uzyskuje aplikacja i używając jej dostaje się do serwera, mówiąc – hej, to ja, jestem autoryzowanym użytkownikiem i chciałbym dostęp do danych."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 172.0,
+          "text": "Serwer, mając ten klucz, udostępnia dane."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 176.0,
+          "text": "W naszym przypadku jest to po prostu dostęp do modelu językowego."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 178.0,
+          "text": "No ale jak pozyskać taki klucz?"
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 183.0,
+          "text": "Najprostszy sposób to wejść na Google AI Studio i kliknąć Get API Key."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 185.0,
+          "text": "Czym jest Google AI Studio?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 274.0,
+      "start_time": "00:03:05",
+      "end_time": "00:04:34",
+      "text": "To jest po prostu trochę bardziej rozbudowany czat, który ma więcej konfiguracji. Możemy wybrać model, z którym chcemy rozmawiać, możemy zmieniać jego temperaturę, która warunkuje kreatywność modelu i szereg innych rzeczy. W tym momencie skupiłbym się tylko na tym, jak pozyskać klucz API. W tym celu klikamy Get API Key, a następnie przycisk Create API Key. Tu mamy możliwość wybrania projektu, ale najczęściej tworzymy nowy klucz dla nowego projektu. I teraz posłuchajcie, bardzo ważna uwaga. Ja teraz na ekranie wyświetlam ten klucz, ale po skończonym nagraniu usunę go. Myślcie o kluczu API jak numerze karty kredytowej. Dlatego też zalecam, żeby najpierw do testów skorzystać z Gemini, gdzie nie musicie podpinać swojej karty kredytowej i macie darmowy plan. Idealny do testów, z pewną ilością darmowych odpytań do modelu. No dobrze, ale jak bezpiecznie go użyć? I tu znów z pomocą przychodzi Lovable. On sam zajmie się całym skomplikowanym procesem. Nie wklejamy nigdy klucza bezpośrednio do czatu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 190.0,
+          "text": "To jest po prostu trochę bardziej rozbudowany czat, który ma więcej konfiguracji."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 198.0,
+          "text": "Możemy wybrać model, z którym chcemy rozmawiać, możemy zmieniać jego temperaturę, która warunkuje kreatywność modelu i szereg innych rzeczy."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 206.0,
+          "text": "W tym momencie skupiłbym się tylko na tym, jak pozyskać klucz API."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 215.0,
+          "text": "W tym celu klikamy Get API Key, a następnie przycisk Create API Key."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 230.0,
+          "text": "Tu mamy możliwość wybrania projektu, ale najczęściej tworzymy nowy klucz dla nowego projektu."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 233.0,
+          "text": "I teraz posłuchajcie, bardzo ważna uwaga."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 240.0,
+          "text": "Ja teraz na ekranie wyświetlam ten klucz, ale po skończonym nagraniu usunę go."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 245.0,
+          "text": "Myślcie o kluczu API jak numerze karty kredytowej."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 255.0,
+          "text": "Dlatego też zalecam, żeby najpierw do testów skorzystać z Gemini, gdzie nie musicie podpinać swojej karty kredytowej i macie darmowy plan."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 261.0,
+          "text": "Idealny do testów, z pewną ilością darmowych odpytań do modelu."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "No dobrze, ale jak bezpiecznie go użyć?"
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 266.0,
+          "text": "I tu znów z pomocą przychodzi Lovable."
+        },
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 271.0,
+          "text": "On sam zajmie się całym skomplikowanym procesem."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 274.0,
+          "text": "Nie wklejamy nigdy klucza bezpośrednio do czatu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 274.0,
+      "end_seconds": 364.0,
+      "start_time": "00:04:34",
+      "end_time": "00:06:04",
+      "text": "Zamiast tego wydajemy mu polecenie. Prosimy w tym celu, aby podłączył naszego chatbota do API Gemini. Zaznaczamy, że chcemy w tym celu skorzystać z konkretnego modelu, który jest bardzo szybki, idealny do prototypowania, to jest 2.5 Flash Lite. Zaznaczamy też, że persona chatbota powinna być pomocnym i zachęcającym do rozmowy career coachem. I zobaczcie to. Loveable jest na tyle inteligentny, że wie, iż nie powinienem podawać klucza w otwartym tekście w polu czatu. Sam stworzył bezpieczne pole do jego wprowadzenia. Mamy tutaj przycisk Add API Key. Klikam przycisk i wpisuję nasz klucz API, a następnie akceptuję. Co się teraz dzieje? Ten klucz będzie przechowywany w Supabase, w bezpiecznej bazie danych na zewnątrz. Podaliśmy lovable nasz kod API, który przekazał do Supabase. Sprawdźmy w takim razie, czy nasz chatbot faktycznie działa. Zadaje nam pytanie, więc odpowiedzmy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 277.0,
+          "text": "Zamiast tego wydajemy mu polecenie."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 284.0,
+          "text": "Prosimy w tym celu, aby podłączył naszego chatbota do API Gemini."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 295.0,
+          "text": "Zaznaczamy, że chcemy w tym celu skorzystać z konkretnego modelu, który jest bardzo szybki, idealny do prototypowania, to jest 2.5 Flash Lite."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 310.0,
+          "text": "Zaznaczamy też, że persona chatbota powinna być pomocnym i zachęcającym do rozmowy career coachem."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 312.0,
+          "text": "I zobaczcie to."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 320.0,
+          "text": "Loveable jest na tyle inteligentny, że wie, iż nie powinienem podawać klucza w otwartym tekście w polu czatu."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 323.0,
+          "text": "Sam stworzył bezpieczne pole do jego wprowadzenia."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 329.0,
+          "text": "Mamy tutaj przycisk Add API Key."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 339.0,
+          "text": "Klikam przycisk i wpisuję nasz klucz API, a następnie akceptuję."
+        },
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 340.0,
+          "text": "Co się teraz dzieje?"
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 348.0,
+          "text": "Ten klucz będzie przechowywany w Supabase, w bezpiecznej bazie danych na zewnątrz."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 355.0,
+          "text": "Podaliśmy lovable nasz kod API, który przekazał do Supabase."
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 360.0,
+          "text": "Sprawdźmy w takim razie, czy nasz chatbot faktycznie działa."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 364.0,
+          "text": "Zadaje nam pytanie, więc odpowiedzmy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 364.0,
+      "end_seconds": 427.0,
+      "start_time": "00:06:04",
+      "end_time": "00:07:07",
+      "text": "Jak może nam dziś pomóc? Załóżmy, że jestem UX designerem i chciałbym zmienić moją ścieżkę kariery i zostać Android developerem. Klikamy wyślij i stało się. Lovable właśnie stworzył dla nas w tle pełnoprawny backend, połączył się z Gemini, zapisał nasz tajny klucz API w Supabase i nasz czat działa. Na pytanie zwraca nam odpowiedź. Nasza aplikacja działa, ale wszystko rozbija się o szczegóły. Jak widzicie, zwraca nam odpowiedź w niezbyt przychylnym formacie. Co możemy w związku z tym zrobić? Idźmy na skróty.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 366.0,
+          "text": "Jak może nam dziś pomóc?"
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 389.0,
+          "text": "Załóżmy, że jestem UX designerem i chciałbym zmienić moją ścieżkę kariery i zostać Android developerem."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 398.0,
+          "text": "Klikamy wyślij i stało się."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 409.0,
+          "text": "Lovable właśnie stworzył dla nas w tle pełnoprawny backend, połączył się z Gemini, zapisał nasz tajny klucz API w Supabase i nasz czat działa."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 412.0,
+          "text": "Na pytanie zwraca nam odpowiedź."
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 416.0,
+          "text": "Nasza aplikacja działa, ale wszystko rozbija się o szczegóły."
+        },
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 421.0,
+          "text": "Jak widzicie, zwraca nam odpowiedź w niezbyt przychylnym formacie."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 424.0,
+          "text": "Co możemy w związku z tym zrobić?"
+        },
+        {
+          "start_seconds": 424.0,
+          "end_seconds": 427.0,
+          "text": "Idźmy na skróty."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 427.0,
+      "end_seconds": 504.0,
+      "start_time": "00:07:07",
+      "end_time": "00:08:24",
+      "text": "Ja postanawiam zrobić print screen tej odpowiedzi, wkleić do pola czatu w Lovable i poprosić go o zmianę formatu. Poprosiłem go teraz w prostym, przyjaznym języku, że nie podoba mi się ten sposób prezentacji i czy mógłby poprawić formatowanie, żeby nie było ono tak surowe. Model zrozumiał moją prośbę i zauważcie, że wspomniał, że chcielibyśmy rozbić to na poszczególne bullet pointy, dodać style i wskazać na paragrafy. Jak widzicie, poprawił naszą odpowiedź. Wciąż są tu pewnie drobne niedociągnięcia, które możemy cały czas poprawiać czy pracować nad nimi, ale najważniejsze, że mamy działającą aplikację, którą mamy podpiętą pod domenę, możemy wysłać znajomym lub inwestorom, którym chcemy zaprezentować naszą aplikację.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 427.0,
+          "end_seconds": 461.0,
+          "text": "Ja postanawiam zrobić print screen tej odpowiedzi, wkleić do pola czatu w Lovable i poprosić go o zmianę formatu."
+        },
+        {
+          "start_seconds": 461.0,
+          "end_seconds": 475.0,
+          "text": "Poprosiłem go teraz w prostym, przyjaznym języku, że nie podoba mi się ten sposób prezentacji i czy mógłby poprawić formatowanie, żeby nie było ono tak surowe."
+        },
+        {
+          "start_seconds": 475.0,
+          "end_seconds": 497.0,
+          "text": "Model zrozumiał moją prośbę i zauważcie, że wspomniał, że chcielibyśmy rozbić to na poszczególne bullet pointy, dodać style i wskazać na paragrafy."
+        },
+        {
+          "start_seconds": 497.0,
+          "end_seconds": 499.0,
+          "text": "Jak widzicie, poprawił naszą odpowiedź."
+        },
+        {
+          "start_seconds": 499.0,
+          "end_seconds": 504.0,
+          "text": "Wciąż są tu pewnie drobne niedociągnięcia, które możemy cały czas poprawiać czy pracować nad nimi, ale najważniejsze, że mamy działającą aplikację, którą mamy podpiętą pod domenę, możemy wysłać znajomym lub inwestorom, którym chcemy zaprezentować naszą aplikację."
+        }
+      ]
+    }
+  ]
+}

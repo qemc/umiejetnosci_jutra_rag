@@ -1,0 +1,68 @@
+00:06 Promp systemowy to instrukcja dla modelu
+00:08 przekazywana przed pierwszą
+wiadomością użytkownika, czy też zadaniem.
+00:13 Może on określać nam już ton,
+rolę, zachowanie modelu, zakazy, reguły
+00:19 i możemy po prostu
+stworzyć sobie całkowicie nowego asystenta,
+00:24 w którym właśnie damy mu różne parametry,
+między innymi te instrukcje konwersacji.
+00:30 Zobaczmy, jak to działa w praktyce.
+00:33 Możemy przejść do zakładki kontekst
+i tu jest prompt systemowy,
+00:40 jest fragment promptu w języku angielskim
+i my tworzymy sobie nasz prompt.
+00:45 Jesteś ekspertem od tworzenia
+konwersyjnych opisów produktów e-commerce.
+00:50 Specjalizujesz się w łączeniu tradycyjnych
+wartości z nowoczesnymi potrzebami konsumentów.
+00:56 Twoje opisy są naturalne,
+czyli jakieś reguły przekazujemy, przekonujące
+01:00 i zawsze uwzględniają lokalne tradycje.
+01:04 Oczywiście ten prompt systemowy
+stworzyliśmy dla naszego przypadku użycia,
+01:09 kiedy chcemy właśnie
+tworzyć opisy produktów regionalnych.
+01:12 Jeśli ktoś będzie chciał tworzyć
+01:15 opisy np. sukienek,
+który tworzy, szyje, jakiegoś rękodzieła,
+01:20 oczywiście ten prompt systemowy
+może być zupełnie inny.
+01:23 I zapisujemy go teraz.
+01:25 Wpisujemy nazwę.
+01:33 Prompt systemowy dla copywritera.
+01:38 I go zapisujemy.
+01:40 Od tej pory on będzie dostępny w LM Studio.
+01:44 Jak możecie się domyśleć,
+możecie takich promptów systemowych stworzyć wiele
+01:48 i je wymieniać w zależności od sytuacji.
+01:52 Co ważne, ponieważ stworzyliśmy prompt systemowy,
+01:57 nie musimy w naszym
+tym prompcie, zadaniu, konwersacji,
+02:01 używać tych wszystkich reguł,
+jak przed chwilą,
+02:03 więc możemy po prostu
+stworzyć bardzo prosty prompt:
+02:07 „wygeneruj mi opis dla produktu”
+i dać właśnie cechy tego produktu,
+02:11 bo wszystkie reguły,
+wszystkie zasady ujęliśmy w tej instrukcji,
+02:16 jakim jest prompt systemowy,
+więc możemy krótko i na temat opisać zadanie.
+02:23 No i proszę zauważyć,
+że generuje nam trochę inny opis,
+02:29 ale zgodny z naszymi wymaganiami.
+02:38 Proszę zauważyć,
+już wygenerował nam cały tekst.
+02:41 W prompcie systemowym nie napisaliśmy,
+żeby nie używał śródtytułów i tytułów.
+02:45 W prompcie tym od użytkownika również,
+więc ładnie nam dał śródtytuły,
+02:51 ale nawet ten opis ze śródtytułami
+bardzo fajnie wygląda,
+02:55 więc w ramach ćwiczeń możecie właśnie
+dodać do prompta systemowe różne inne reguły,
+02:59 czy mają być śródtytuły, czy nie,
+03:01 ale zapraszam właśnie do testowania
+tych instrukcji dla dużego modelu językowego,
+03:08 a bardziej małego modelu językowego Bielik.

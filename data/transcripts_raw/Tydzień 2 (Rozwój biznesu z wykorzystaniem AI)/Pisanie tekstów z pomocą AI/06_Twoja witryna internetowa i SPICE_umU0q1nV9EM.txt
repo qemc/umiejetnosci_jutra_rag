@@ -1,0 +1,200 @@
+00:05 Meta-prompting będzie nam się
+przydawał jeszcze wielokrotnie,
+00:09 więc warto go przećwiczyć
+na jeszcze jednym frameworku.
+00:13 Ale zanim zaczniemy, ważna lekcja.
+00:15 Copywriting wspomagany AI działa,
+jeśli wiesz, które rzeczy można wymyślić,
+00:21 a które są obowiązkowe.
+00:23 Przyciągnięcie uwagi
+na początku posta w mediach społecznościowych
+00:26 można osiągnąć na różne sposoby,
+ale nie da się tego pominąć.
+00:30 Inaczej Twoje teksty,
+jak dobre by nie były, nie będą czytane.
+00:34 O obowiązkowych elementach
+warto myśleć jako o funkcjach,
+00:38 które mogą być realizowane
+za pomocą różnych mechanizmów.
+00:42 A poszczególne elementy Twojego marketingu
+mają różne funkcje do spełnienia.
+00:48 Zajmijmy się funkcjami
+Twojej strony internetowej.
+00:52 Jestem wielkim fanem
+konstruowania marketingu w taki sposób,
+00:56 by był to
+centralny punkt styczności z Twoją marką.
+01:00 Co to oznacza?
+01:01 Przede wszystkim
+to jest Twoja baza komunikacyjna.
+01:04 Wszystkie inne miejsca,
+profile w mediach społecznościowych,
+01:07 płatne reklamy online czy offline,
+korzystają z zasobów zgromadzonych w tej bazie.
+01:12 Kopiują z niej zdjęcia,
+logo, hasła reklamowe, teksty,
+01:16 bo markę buduje się spójnością.
+01:18 Kolejna rzecz -
+centralny punkt styczności z marką
+01:21 to miejsce, do którego prowadzą użytkowników
+Twoje działania marketingowe.
+01:26 Czyli billboard na mieście
+kieruje ludzi na stronę,
+01:29 posty w social media
+zachęcają do zajrzenia na stronę itd.
+01:33 No i tutaj dochodzi do transakcji.
+01:36 Tu ludzie pytają Cię o ofertę
+i zgłaszają chęć zakupu.
+01:40 Dlaczego akurat witryna internetowa,
+a nie np. konto na Instagramie?
+01:44 Odpowiedź jest krótka.
+01:46 Konto na Instagramie
+nie jest Twoją własnością.
+01:49 Myśl o nim jak o wynajmowanym mieszkaniu.
+01:52 Możesz je stracić
+i nic na to nie poradzisz.
+01:55 W przypadku witryny internetowej czy maila
+w Twojej własnej domenie
+01:58 możesz się czuć o wiele bezpieczniej.
+02:00 No dobrze, jakie zatem funkcje
+powinna spełniać porządna witryna internetowa?
+02:06 Po pierwsze identyfikacja.
+02:08 Ludzie, którzy wchodzą na stronę,
+powinni widzieć Twoją nazwę, logo,
+02:13 być może twarz,
+jeśli pracujesz nad marką osobistą.
+02:16 Powinni potrafić powtórzyć,
+na czyją stronę trafili.
+02:20 Po drugie, przypisanie do kategorii.
+02:22 Jeśli już wiedzą, gdzie są,
+02:25 powinni też stwierdzić,
+czy Twoja oferta jest przeznaczona dla nich.
+02:28 Możesz w tym celu użyć dwóch argumentów –
+potrzeby oraz tożsamości.
+02:33 Obie te rzeczy już przerobiliśmy.
+02:35 Potrzeba to 
+np. potrzeba bycia zdrowszą czy silniejszą,
+02:38 a tożsamość to młoda mama.
+02:40 Po trzecie transfer autorytetu.
+02:42 Kiedy już wiedzą,
+że coś jest dla nich,
+02:45 powinni zaufać Twoim argumentom.
+02:48 Zaufają nie dlatego, że są mądre,
+ale dlatego, że są im znane.
+02:54 Masz do wyboru
+trzy źródła transferu autorytetu.
+02:57 Ludzie, czyli osoby znane Twoim odbiorcom,
+03:00 znaczki, logotypy firmy, instytucji,
+które rozpoznają Twoi odbiorcy
+03:04 oraz liczby.
+03:06 Te ostatnie muszą być
+naprawdę imponujące, żeby działały.
+03:10 Po czwarte, unikalność oferty.
+03:13 Ludzie kupią od Ciebie w momencie,
+kiedy nabiorą przekonania,
+03:17 że nie opłaca im się szukać podobnych rzeczy.
+03:20 Dlatego słowa takie jak pierwszy,
+jedyny czy naj, mają wielką moc przekonywania.
+03:26 Zwróć uwagę,
+że nie ma tu słowa unikalny czy wysokiej jakości,
+03:31 dlatego że to można obiecać
+właściwie bezkosztowo.
+03:34 A bycie pierwszym czy jedynym
+jest weryfikowalne i trudniej na to zapracować.
+03:40 No i w końcu musimy mieć wezwanie do akcji.
+03:43 Co chcesz, żeby zrobili ludzie,
+którzy weszli na Twoją stronę
+03:47 i dali się przekonać?
+03:49 Mają się umówić na rozmowę wstępną?
+03:51 Mają kupić produkt?
+Napisać maila?
+03:53 Zdefiniuj akcję podstawową
+i namawiaj do niej bardzo konsekwentnie.
+03:58 Mamy to?
+03:59 Dopasujmy do tego prompt.
+04:02 Szablon, którego będziemy używać
+nazywa się SPICE i oczywiście jest skrótowcem.
+04:07 Doskonale nadaje się
+do tworzenia dłuższych rzeczy,
+04:10 takich jak na przykład struktura
+i tekst na stronę internetową.
+04:14 Oto jego składowe.
+04:16 Po pierwsze sections.
+04:17 Sekcje, czyli struktura,
+na której będziemy pracować.
+04:21 Z jakich elementów
+powinien się składać nasz efekt końcowy.
+04:25 W naszym przypadku wylistowaliśmy je wcześniej.
+04:29 Po drugie, prompt variables,
+czyli zmienne promptu.
+04:33 Tutaj pojawią się informacje,
+których chcemy używać stale.
+04:37 Twoja marka, imię, nazwisko,
+twoje zdjęcie, twój slogan reklamowy,
+04:42 potrzeby twoich odbiorców, twoje USP,
+czyli unikalna propozycja sprzedaży.
+04:47 I w sekcji SPICE to jest instructions.
+04:50 Instrukcje,
+jak konstruować poszczególne sekcje,
+04:53 na co zwracać uwagę, czego unikać.
+04:55 Sekcja po sekcji programujesz to,
+co chcesz zobaczyć na wyjściu.
+05:00 Dalej jest kontekst, czyli wszystko,
+co może się przydać, a nie jest instrukcją.
+05:06 Linki, do których warto zajrzeć,
+05:08 jeśli LLM
+ma funkcję zaglądania na strony internetowe.
+05:11 Miejsce, w którym wylądują Twoje teksty,
+bo możesz na przykład powiedzieć,
+05:15 że tworzysz je
+na potrzeby katalogu do targów fitness,
+05:18 które odbywają się w Częstochowie.
+05:20 Examples.
+05:21 Przykłady, na których chcesz się wzorować.
+05:23 Przerabialiśmy to już w prompcie Delta,
+więc wiesz, skąd możesz wziąć przykłady.
+05:28 Jak widzisz,
+robi się z tego dość skomplikowany algorytm.
+05:32 Dlatego fajnie tu użyć też meta-promptowania.
+05:36 Poproś LLM o wygenerowanie całego promptu,
+05:40 podrzucając z jednej strony instrukcję obsługi,
+czyli SPICE,
+05:44 z drugiej obowiązkowe elementy struktury
+i to, co opracowaliśmy wcześniej.
+05:49 Przykładowy meta-prompt
+mógłby brzmieć choćby tak.
+05:53 Przygotuj mi prompt według frameworku SPICE,
+05:57 tu wklejasz obraz frameworku, opis frameworku,
+06:00 dlatego że nie wszystkie LLM-y mają te frameworki,
+o których my tutaj rozmawiamy, zaprogramowane.
+06:06 Więc warto to,
+o czym mówiliśmy w lekcji, też wpisać w prompt.
+06:10 Czyli wklejasz opis frameworku,
+który generuje teksty na stronę internetową.
+06:14 Struktura tej strony to,
+no i tutaj wrzucamy to, o czym rozmawialiśmy,
+06:18 czyli funkcję strony internetowej.
+06:20 Moje zmienne,
+to jest lista Twoich zmiennych.
+06:23 Tu idzie persona,
+tu idzie Twoje USP.
+06:25 Dopracuj instrukcję i kontekst,
+jako przykładów użyj…
+06:29 i tu mamy listę przykładów.
+06:30 I teraz ja Wam tutaj robię meta-prompting,
+06:33 dlatego, że do tego promptu
+będziemy musieli wkleić kilka rzeczy,
+06:37 które już wcześniej wygenerowaliśmy
+06:39 albo użyć konwersacji,
+którą mieliśmy wcześniej.
+06:42 Jeśli wszystkie ćwiczenia
+robicie w jednej konwersacji,
+06:45 jest spora szansa,
+że system pamięta kontekst
+06:48 i taki prompt można szybko zrobić.
+06:51 Spróbujmy zrobić to teraz.
+07:12 Mamy to?
+07:13 Widzieliście, jak wygląda opis,
+który wygenerował mój Gemini?
+07:16 Całkiem niezły, prawda?
+07:18 Dobra, idziemy do kolejnej lekcji.

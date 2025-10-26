@@ -1,0 +1,159 @@
+00:06 Załóżmy, że wpadło do Ciebie
+zapytanie od potencjalnego klienta.
+00:09 Co w takiej sytuacji powinieneś zrobić?
+00:13 Moim klientom zazwyczaj polecam,
+00:15 żeby chwycili za telefon
+i do potencjalnego klienta zadzwonili.
+00:18 Dlatego, że na tym odcinku w procesie sprzedaży
+00:21 w ten sposób najszybciej da się załatwiać rzeczy,
+00:25 czyli wstępnie zapytać,
+czego klient potrzebuje i ustalić kolejne kroki.
+00:29 Ale czasami jest tak,
+że nie da się tego zrobić,
+00:31 dlatego że nie mamy numeru telefonu
+do potencjalnego klienta
+00:35 albo nie udało nam się
+do takiego zapytania dodzwonić.
+00:41 W takiej sytuacji pozostaje nam napisanie maila,
+00:46 ale czasami też jest tak,
+00:48 że zapytanie,
+które dostaliśmy ma wyjątkowo duży potencjał
+00:52 albo gdy zobaczyliśmy jaka to firma,
+to od razu mieliśmy sporo przemyśleń,
+00:56 chcielibyśmy w przystępny sposób
+podzielić się tymi przemyśleniami.
+01:00 Ale jak zaczniemy je spisywać,
+to pisanie tego maila zajmie kilkadziesiąt minut,
+01:06 a my chcemy wysłać
+i ładnego maila, i zrobić to szybko.
+01:11 No i właśnie w takich sytuacjach
+z pomocą przychodzi AI i tryb głosowy,
+01:16 z którego można korzystać w Gemini.
+01:20 Załóżmy na potrzeby przykładu,
+że zgłosiła się do mnie firma SEO Przyszłości,
+01:25 agencja marketingowa.
+01:26 Ta firma nie istnieje.
+01:28 Wymyśliliśmy tę firmę na potrzeby tego kursu,
+01:31 żeby właśnie w takich sytuacjach na jej
+przykładzie móc pokazywać wybrane możliwości AI.
+01:37 Zapytanie od takiej firmy,
+załóżmy, że do mnie wpadło,
+01:42 chcę do nich napisać ładnego maila,
+ale nie mam na to za dużo czasu,
+01:46 więc mogę zrobić coś takiego.
+01:50 Pomóż mi napisać maila o następującej treści.
+01:54 Postaraj się poprawiać
+przejęzyczenia, literówki, powtórzenia,
+02:00 ale poza tym postaraj się
+dosyć dokładnie oddać to, o czym mówię.
+02:05 Zaczynam dyktować treść.
+02:09 Cześć, dziękuję za kontakt.
+02:10 Bardzo miło, że o nas pomyśleliście.
+02:14 Jak wszedłem na Waszą stronę internetową,
+02:16 to zauważyłem, że bardzo często
+pracujecie z firmami z branży e-commerce.
+02:19 Ja też bardzo często
+pracuję z firmami z branży e-commerce.
+02:24 Myślę, że mam na ich temat sporo obserwacji,
+mam sporo doświadczeń z takimi firmami,
+02:29 więc wydaje mi się,
+że to może być cenne
+02:31 w naszych dalszych rozmowach.
+02:34 No ale nie chciałbym niczego zakładać,
+tylko chciałbym przede wszystkim ustalić,
+02:39 czego potrzebujecie, jak mógłbym Wam pomóc.
+02:43 Więc fajnie by było,
+jakbyśmy się zdzwonili na 10-15 minut,
+02:47 pogadalibyśmy przez chwilę o tym,
+jak wygląda Wasza sytuacja,
+02:52 co chcielibyście zmienić w Waszej firmie,
+02:54 a następnie ja
+postaram się dosyć dokładnie opisać,
+02:59 w jaki sposób mógłbym pomóc
+03:01 i ocenimy sobie, czy w ogóle
+takie wsparcie będzie miało dla Was sens.
+03:06 Dajcie proszę znać, kiedy w tym tygodniu
+mógłbym się z Wami skontaktować.
+03:16 Jak widzisz,
+Gemini względnie na żywo tworzyło tekst,
+03:23 starało się oddać to, co ja mówię.
+03:26 W ten sposób możesz sobie podglądać to,
+03:32 jak ten tekst jest interpretowany.
+03:35 Ja na co dzień otwarcie mówię,
+03:37 że przed kliknięciem przysłowiowego Enter
+staram się tego nie czytać.
+03:44 Po prostu pozwalam AI wyprodukować takiego maila.
+03:48 Ewentualne niedociągnięcia, poprawki,
+03:51 robię po prostu potem,
+również za pomocą AI.
+03:55 Więc zobaczmy,
+co nam z tego maila wyjdzie.
+04:01 I to jest ta treść,
+która została stworzona przez Gemini.
+04:07 No i oczywiście jest tak, że my mamy prawo
+sobie taką treść dostosować, zmieniać ją,
+04:14 po prostu w jeszcze szerszym zakresie
+prosić AI o pomoc.
+04:19 Załóżmy, że ja chciałbym
+dwie rzeczy w tej wiadomości zmienić,
+04:28 więc spróbujemy je zmienić.
+04:32 Wiadomość jest ok,
+ale postaraj się zmienić w niej dwie rzeczy.
+04:37 Po prostu chciałbym, żeby ton tej wiadomości
+był o około 30% bardziej serdeczny,
+04:44 a oprócz tego chciałbym,
+żeby w ostatniej sekcji i w tej sekcji,
+04:48 która zaczyna się
+od „proponuję krótką 10-minutową rozmowę”,
+04:53 a kończy się na
+„w ogóle będzie miało to dla Was sens”,
+04:58 chciałbym, żeby ta ostatnia sekcja rzeczy,
+05:00 które wymieniam,
+że zadzieją się podczas rozmowy,
+05:02 żeby one były wylistowane w myślnikach.
+05:06 A poza tym nic nie zmieniaj w wiadomości.
+05:14 I w ten sposób możemy sobie taką wiadomość
+za pomocą AI edytować, dostosowywać.
+05:21 Możemy chcieć, żeby ta wiadomość
+miała bardziej profesjonalny charakter
+05:25 albo jeszcze bardziej serdeczny charakter.
+05:27 W taki sposób można z tego korzystać.
+05:32 To na co trzeba się nastawić,
+05:34 to jak pojawiają się
+w takiej wiadomości nazwy własne,
+05:38 nazwa na przykład jakiejś firmy,
+05:40 to często jest tak,
+że trzeba to po prostu ręcznie poprawić.
+05:46 Ale oprócz tego, przynajmniej u mnie,
+05:48 ten sposób
+tworzenia wiadomości działa bardzo dobrze.
+05:52 Ja mam to do siebie,
+że lubię niektóre rzeczy dokładnie wyłożyć,
+05:56 bardzo głęboko wejść w dane zagadnienie.
+05:58 I to wiąże się z tym,
+że zdarza mi się, delikatnie mówiąc,
+06:03 pisać długie maile,
+czy to do potencjalnych klientów,
+06:06 czy to do obecnych klientów.
+06:10 I miałem dosyć często tak,
+06:13 że na napisanie takiego maila
+schodziło mi 30-40 minut.
+06:16 Odkąd zacząłem korzystać z trybu głosowego,
+06:18 to chyba ani razu nie musiałem
+realnie poświęcać 30-40 minut na takiego maila.
+06:24 Takie wiadomości,
+które kiedyś tworzyłem w 30 minut,
+06:28 teraz zajmują mi minut kilka.
+06:31 Oczywiście ta wiadomość,
+którą teraz pokazuję na ekranie,
+06:34 jest bardzo prosta i napisanie jej
+też pewnie nie zajęłoby mi aż tyle czasu,
+06:40 ale inne, bardziej złożone wiadomości,
+06:43 to wtedy ten wygryw
+z trybu głosowego jest bardzo mocno odczuwalny.
+06:49 Jeżeli jest tak,
+że wzmocnisz jeszcze AI przykładami twojego tonu,
+06:57 tego w jaki sposób na co dzień mówisz,
+07:00 na przykład wklejając transkrypcje z Looma,
+07:03 to te wiadomości będą jeszcze lepsze
+i będą jeszcze bardziej brzmiały tak jak ty.

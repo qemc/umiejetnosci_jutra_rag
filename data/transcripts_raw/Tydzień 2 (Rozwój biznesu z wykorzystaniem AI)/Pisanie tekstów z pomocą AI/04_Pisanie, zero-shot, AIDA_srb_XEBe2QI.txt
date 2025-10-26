@@ -1,0 +1,122 @@
+00:06 SCAMPER dał Ci narzędzie
+do generowania nowych pomysłów.
+00:10 Kwiat lotosu pozwala Ci pogłębiać
+i porządkować ten proces,
+00:14 a persona zapewnia unikalną perspektywę
+oraz, co ważniejsze, język do pracy z AI.
+00:20 Te trzy narzędzia tworzą trzon
+pierwszego etapu pisania, czyli inspiracji.
+00:26 Zanim przejdziemy do drugiego etapu,
+czeka Cię ważna praca – selekcja.
+00:31 AI może pomóc w generowaniu pomysłów,
+00:34 ale to Ty musisz wyznaczyć kierunek,
+w którym chcesz pójść.
+00:37 Ze wszystkich wygenerowanych ścieżek
+dla persony musisz wybrać jedną.
+00:41 Ze wszystkich iteracji SCAMPER
+jesteś w stanie pracować tylko na kilku naraz.
+00:46 Zatem wybierz ścieżkę,
+00:48 bo trzymanie się jej
+jest niezwykle ważne w drugim etapie.
+00:53 Drugi etap procesu twórczego nazywa się pisanie.
+00:56 Będziemy używać metod copywriterskich
+oraz tego, co stworzyliśmy do tej pory,
+01:01 do generowania tekstów dla Twojego marketingu.
+01:04 Pamiętasz, co mówiłem
+o promptowaniu metodą zero-shot?
+01:08 Dla przypomnienia, to taki prompt,
+w którym piszesz, czego chcesz,
+01:12 ale nie podajesz przykładów.
+01:13 Powiedziałem Ci,
+że nie jestem fanem tej metody.
+01:17 To nie do końca prawda.
+01:19 Nie jestem fanem w momencie,
+kiedy wstawiasz czysty zero-shot.
+01:23 Ale jeśli zamiast przykładów
+wzbogacisz taki prompt o pracę domową,
+01:28 którą wykonaliśmy wcześniej,
+01:29 wyniki mogą być zadowalające.
+01:32 Zamiast więc pisać - wygeneruj mi opis usługi
+trener personalny na moją stronę internetową,
+01:37 Spróbujmy czegoś takiego:
+01:39 wygeneruj mi opis usługi: trener personalny.
+01:42 Insight: Moi klienci to młode matki,
+które chcą być silniejsze i sprawniejsze.
+01:47 Chcą czuć się swobodnie podczas ćwiczeń,
+01:49 mając świadomość, że nikt nie patrzy
+na ich proces dochodzenia do formy.
+01:53 CTA: Umów się na rozmowę.
+01:55 Lepiej, prawda?
+01:56 Ale czegoś tu brakuje.
+01:58 Mamy wszystko, co wygenerowaliśmy
+w poprzedniej lekcji, w skróconej formie,
+02:02 ale nic Cię nie powstrzymuje
+przed wklejeniem całej persony
+02:06 i rozbudowanego USP na prompt.
+02:08 Brakującym elementem jest model copywriterski.
+02:11 Tych jest wiele,
+ale zacznijmy od podstawowego – AIDA.
+02:14 To jeden z najstarszych modeli 
+we współczesnym copywritingu,
+02:18 powstał pod koniec XIX wieku.
+02:20 Za jego twórcę uważa się
+Eliasa St. Elmo Lewisa.
+02:24 Lewis zajmował się zawodowo pisaniem
+tekstów do ogłoszeń prasowych
+02:29 i katalogów sprzedaży bezpośredniej.
+02:31 Był samoukiem,
+który próbował uporządkować proces perswazji.
+02:36 Twierdził, że reklama
+powinna najpierw przyciągnąć uwagę,
+02:41 by odbiorca zaczął czytać.
+02:43 Potem wzbudzić zainteresowanie,
+by nie przerwał czytania.
+02:47 Dalej przekonać, by uwierzył w to co czyta
+i w końcu skłonić do akcji,
+02:52 by sięgnął po telefon i kupił.
+02:54 I to jest model Aida w pigułce.
+02:57 Attract – przyciągnąć uwagę.
+02:59 Mamy na to dwa sprawdzone sposoby w tekście.
+03:03 Możemy odbiorcę całkowicie zaskoczyć,
+pokazać coś niespodziewanego
+03:08 albo odwrotnie,
+odwołać się do czegoś, co zna i lubi.
+03:12 Na przykład do ulubionego serialu,
+cytatu, pokazać znaną twarz.
+03:16 Interest – utrzymać zainteresowanie.
+03:19 Zadając pytania i grając na ciekawości.
+03:22 Tu również działa coś,
+co klient już wie, z czym się zgadza.
+03:27 Desire – wzbudzić pożądanie.
+03:29 Klient pożąda produktu, kiedy go rozumie
+03:32 i widzi, jak produkt
+jest w stanie zaspokoić jego potrzeby.
+03:36 Jest kilka uniwersalnych potrzeb,
+takich jak zdrowie,
+03:40 bogactwo czy relacje międzyludzkie.
+03:42 Znajdź zatem sposób,
+by przywiązać do nich twój produkt.
+03:46 Action – zachęć do działania.
+03:49 Stwórz poczucie pilności albo rzadkości.
+03:52 Powiedz, że zostało niewiele czasu,
+że masz ostatnie miejsca w kalendarzu.
+03:56 Pamiętaj o tym, że CTA,
+czyli angielskie call to action,
+04:00 powinien być jasny i pojedynczy.
+04:03 Nie rozmywaj wezwania do działania.
+04:06 Zatem dorzuć model copywriterski do zero-shota
+i mamy kompletny prompt.
+04:11 Wygeneruj mi opis usługi w modelu AIDA.
+04:14 Usługa to trener personalny.
+04:16 Insight: moi klienci to młode matki,
+które chcą być silniejsze i sprawniejsze.
+04:20 Chcą czuć się swobodnie podczas ćwiczeń,
+04:22 mając świadomość, że nikt nie patrzy
+na ich proces dochodzenia do formy.
+04:26 CTA: umów się na rozmowę.
+04:28 Bonus: jeśli Twój opis na stronie
+ma mieć konkretną strukturę,
+04:33 możesz ją też tu dorzucić.
+04:35 Poproś na przykład o nagłówek,
+lead i tekst zwykły przed guzikiem z CTA.
+04:40 Dostaniesz to, czego potrzebujesz.

@@ -1,0 +1,203 @@
+00:05 Cześć!
+00:07 W tej lekcji chciałbym pokazać Ci,
+00:09 jak możemy skorzystać z pomocy AI
+w analizie raportu sesji źródło/medium,
+00:14 czyli tego, skąd użytkownicy
+weszli na naszą stronę internetową.
+00:18 Wydajemy pieniądze w różne działania marketingowe
+00:21 i raport sesja źródło/medium
+jest jednym z najczęściej analizowanych raportów
+00:25 dostępnych w Google Analytics 4.
+00:28 Ale czy na pewno
+potrafimy go dobrze zinterpretować?
+00:31 Czy na pewno dobrze rozumiemy dane,
+które się tam znajdują?
+00:34 Sprawdźmy i zobaczmy, co na temat tych danych
+powie nam właśnie Gemini.
+00:38 Na samym początku zaczynam od budowy promptu.
+00:41 Promptu, który tym razem
+jest dużo bardziej rozbudowany.
+00:44 Na początek przekazuję mu
+oczywiście kontekst tego,
+00:47 w kogo ten Gemini ma się wcielić
+i jakie dane mu przekazuje.
+00:51 Przede wszystkim
+jesteś analitykiem marketingu cyfrowego,
+00:53 otrzymujesz raport z Google Analytics 4
+dotyczący źródeł ruchu i ich wyników.
+00:57 No i teraz mam bardzo rozbudowane zadanie.
+01:00 Przeanalizuj dane z raportu,
+uwzględniając wszystkie dostępne wskaźniki,
+01:03 takie jak liczba sesji, współczynnik
+kluczowych zdarzeń i łączne przychody.
+01:08 Zidentyfikuj najlepiej
+i najsłabiej działające źródła ruchu.
+01:11 Zaproponuj konkretne działania optymalizacyjne
+01:14 w zakresie poprawy wyników
+słabo działających źródeł ruchu,
+01:17 maksymalizację wyników z najlepszych źródeł ruchu.
+01:19 Jak widzisz, ten prompt jest rozbudowany
+i ja dokładnie wymieniam to, czego potrzebuję.
+01:23 Jeżeli po prostu wysłałbym informację
+01:26 w stylu przeanalizuj te wyniki
+albo przedstaw mi rekomendacje,
+01:28 to być może nie powinienem spodziewać się
+bardzo rozbudowanej odpowiedzi albo odpowiedzi,
+01:35 która zawierałaby te informacje,
+których potrzebuję.
+01:37 Jeżeli skonstruujemy prompt w sposób,
+który ja tutaj właśnie pokazuję,
+01:41 czyli wymieniam mu,
+co ja dokładnie potrzebuję,
+01:43 czego oczekuję w tej odpowiedzi,
+to właśnie on się do tego odniesie
+01:46 i na to na pewno mi odpowie.
+01:48 Stąd ten raport jest taki rozbudowany.
+01:50 Dodatkowo mówię mu
+o pewnej priorytetyzacji działań,
+01:53 czyli określeniu, które działania
+mają najwyższy współczynnik potencjału ROI
+01:58 na podstawie moich danych z raportu
+i przedstawieniu moich wyników.
+02:01 Proszę go o to, żeby przedstawił wyniki w punktach
+02:04 z krótkim uzasadnieniem każdej rekomendacji,
+02:06 żeby skupił się na praktycznych
+i możliwych do wdrożenia działaniach.
+02:11 Dodatkowo jeszcze przypominam mu
+o najważniejszych działaniach reklamowych,
+02:15 które są dla mnie,
+czyli Google CPC oraz działaniach e-mail.
+02:18 No i teraz pozostaje mi
+jeszcze przekazać mu raport do analizy.
+02:21 W tym celu przychodzę
+do mojego konta Google Analytics 4.
+02:24 Tutaj wchodzę w zakładkę pozyskanie,
+tutaj pozyskanie ruchu
+02:30 i tutaj w wymiarze, który będę analizował,
+zmieniam wymiar na sesja źródło/medium,
+02:36 żeby mieć tutaj wynik
+bezpośrednio takich surowych takich danych
+02:39 właśnie skąd ten użytkownik przyszedł.
+02:41 No i tak naprawdę
+wykonuję zrzut ekranu tych danych
+02:48 i przekazuję je tutaj do promptu.
+02:50 No i zobaczymy, jakie wnioski
+i jakie rekomendacje tutaj otrzymamy od Gemini'a.
+02:56 Mamy wyniki, zobaczmy,
+co tutaj przedstawił mi Gemini.
+03:00 Na początek mam analizę i kluczowe wnioski,
+czyli takie bardzo szybkie,
+03:04 krótkie podsumowanie tego,
+co wyciągnął z moich danych.
+03:08 Oczywiście na stronie główne źródło ruchu
+to ruch organiczny i ruch bezpośredni,
+03:13 który generuje ponad 75% przychodów.
+03:16 Płatne kampanie oraz email marketing
+również odgrywają kluczową rolę,
+03:20 bo charakteryzują się wysoką efektywnością.
+03:23 I mamy tutaj spis najlepiej
+i najsłabiej działających źródeł ruchu,
+03:27 wraz z krótkim uzasadnieniem.
+03:30 Mamy najsłabiej działające źródła ruchu.
+03:32 Mamy rekomendacje optymalizacyjne.
+03:35 Działania o najwyższym priorytecie.
+03:39 Przede wszystkim mamy tutaj informacje o tym,
+03:42 żeby naprawić śledzenie
+i wyeliminować ten not set,
+03:45 który nam się tutaj pojawia,
+bo jest to pewna dziura.
+03:48 Mam opisany problem,
+mam przedstawione rekomendacje, uzasadnienie.
+03:51 Mam tutaj informacje
+o optymalizacji kampanii Google Ads.
+03:55 Mam również informacje o wzmocnieniu
+i uporządkowaniu e-mail marketingu
+04:00 oraz działaniach długofalowych
+04:02 i wspierających tego,
+na czym powinienem się skupić.
+04:06 Czyli zobaczcie, wysyłając po prostu
+taki zwykły raport o moich źródłach ruchu,
+04:10 ja dostałem
+bardzo, bardzo dużo tutaj cennych informacji,
+04:14 przedstawiających przekrój tego,
+skąd ci użytkownicy do mnie trafiają
+04:18 i jakie działania powinienem teraz podjąć.
+04:21 I teraz, mając taką listę
+na podstawie moich danych,
+04:24 oczywiście to była bardzo rozbudowana,
+04:27 mam rekomendacje
+i teraz mogę go poprosić,
+04:29 żeby przedstawił mi to
+w formie takiej listy „to do” zadań do zrobienia.
+04:42 Dzięki temu całe to opracowanie
+zostanie przekształcone w listę zadań
+04:47 i będę wiedział czym
+i kiedy powinienem się zająć.
+04:50 Gotowe, mam listę zadań optymalizacyjnych GA4
+04:53 w działaniach o najwyższym priorytecie
+i działaniach długofalowych.
+04:57 Mogę teraz wrócić do narzędzia,
+z którego korzystam czy to Asany,
+05:01 czy Trello, czy jakiegokolwiek innego
+i po prostu po kolei odhaczać
+05:04 i sprawdzać później,
+czy te działania przynoszą odpowiednie rezultaty.
+05:08 A wszystko na podstawie
+takiego zwykłego zrzutu ekranu
+05:13 wyników przedstawionych do Google Analytics 4.
+05:16 Podsumowując,
+chciałem Ci w tej lekcji pokazać,
+05:19 jak możesz korzystać z pomocy Gemini
+do działania i do wyciągania danych
+05:24 i analizy tych danych
+bezpośrednio z Google Analytics 4.
+05:27 Zdaję sobie sprawę,
+że analiza danych jest skomplikowana,
+05:31 że ciężko czasami
+jakieś dane znaleźć w różnych raportach,
+05:35 które są ukryte w panelu i w interfejsie,
+05:38 ale właśnie od tej pory
+nie powinieneś/powinnaś już tym przejmować,
+05:43 nie powinieneś/powinnaś bać się wchodzenia
+i szukania danych Google Analytics 4,
+05:47 czy analizy tych danych,
+czy rozumienia tych danych,
+05:50 bo właśnie od tego jest pomoc AI.
+05:53 Podsumowując, jeszcze raz,
+na samym początku możemy skorzystać z AI
+05:57 jako takiego naszego prywatnego specjalisty,
+który pomoże nam znaleźć odpowiednie dane
+06:02 i zastanowić się,
+co te dane oznaczają,
+06:04 wytłumaczy, co to jest sesja,
+co to jest współczynnik zaangażowania itd.
+06:08 Dalej, jak już będziemy wiedzieć,
+czego potrzebujemy i znajdziemy odpowiednie dane,
+06:11 to możemy te dane wyeksportować,
+06:13 czy to robiąc rzut ekranu,
+czy pobierając dane do pliku CSV.
+06:16 Możemy te dane załadować do naszego promptu,
+06:20 opisać, co z tych danych chcemy wyciągnąć
+i poprosić właśnie AI o analizę,
+06:26 wyciągnięcie wniosków
+i przedstawienie planu działania.
+06:29 To są te kilka ważnych rzeczy.
+06:30 Czyli dajemy zawsze kontekst, dajemy cel
+06:34 i na końcu prosimy go
+właśnie o te konkretne działania.
+06:37 Po to, żeby analiza nie była samą analizą,
+06:38 ale żebyśmy na jej podstawie
+mieli konkretne kroki do działania.
+06:43 Mam nadzieję, że dzięki temu
+odczarowałem trochę Google Analytics 4,
+06:46 że jeszcze z tego nie korzystałeś/korzystałaś
+06:48 i że teraz chętniej tam zajrzysz
+i poszukasz informacji,
+06:51 które mogą Ci się przydać w codziennej pracy.
+06:54 Do tego Cię zachęcam i zachęcam Cię również
+do eksperymentowania z tym właśnie,
+06:58 jak Google czy Gemini,
+czy jakiś inny model, z którego korzystasz,
+07:02 analizuje te dane i jakie wnioski wyciąga.
+07:06 Cóż, trzymam w takim razie za Ciebie kciuki
+i powodzenia w Twoich analizach.

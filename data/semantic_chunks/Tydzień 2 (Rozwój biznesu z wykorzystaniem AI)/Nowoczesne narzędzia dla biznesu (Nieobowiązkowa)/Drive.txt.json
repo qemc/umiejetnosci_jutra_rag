@@ -1,0 +1,367 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Drive.txt",
+    "chunks_number": 7,
+    "segments_source_count": 54
+  },
+  "chunking_config": {
+    "initial_segments": 54,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "W Dysku Google, podobnie jak w Gmailu, w Chacie czy w Google Meet, znajdziecie po prawej stronie side panel, czyli ten pasek boczny, który daje Wam wszędzie bardzo podobną funkcjonalność. Odwoływania się do Gemów, wyszukiwania informacji i analizy tych informacji, które w danym momencie macie wyświetlone w głównym oknie. To samo będzie tutaj się działo w Drive. Zobaczcie, że mając side panel po prawej stronie, mogę przykładowo wykorzystać podsumowywanie tego folderu, analizę poszczególnych plików, czy w ogóle dowiedzenia się, co Gemini może zrobić, jak może mi pomóc. Albo mogę po prostu złapać dany plik, który tutaj mam, mogę go przeciągnąć, upuścić po prawej stronie na pasku bocznym i mogę na przykład zadać promptem zadanie. Powiedz mi, jakie są top 10 funkcjonalności bezpieczeństwa w Workspace. W tym momencie Gemini przeanalizuje dokładnie ten plik, który tutaj umieściłem i podsumuje mi odpowiedź. Widzimy, że w tym wypadku nie jest w stanie mi odpowiedzieć, bo dokument ich nie podsumowuje w żaden sposób, czyli nie ma rankingu, ale może przeprowadzić listę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 18.0,
+          "text": "W Dysku Google, podobnie jak w Gmailu, w Chacie czy w Google Meet, znajdziecie po prawej stronie side panel, czyli ten pasek boczny, który daje Wam wszędzie bardzo podobną funkcjonalność."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 27.0,
+          "text": "Odwoływania się do Gemów, wyszukiwania informacji i analizy tych informacji, które w danym momencie macie wyświetlone w głównym oknie."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 29.0,
+          "text": "To samo będzie tutaj się działo w Drive."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 42.0,
+          "text": "Zobaczcie, że mając side panel po prawej stronie, mogę przykładowo wykorzystać podsumowywanie tego folderu, analizę poszczególnych plików, czy w ogóle dowiedzenia się, co Gemini może zrobić, jak może mi pomóc."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 65.0,
+          "text": "Albo mogę po prostu złapać dany plik, który tutaj mam, mogę go przeciągnąć, upuścić po prawej stronie na pasku bocznym i mogę na przykład zadać promptem zadanie."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 71.0,
+          "text": "Powiedz mi, jakie są top 10 funkcjonalności bezpieczeństwa w Workspace."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 80.0,
+          "text": "W tym momencie Gemini przeanalizuje dokładnie ten plik, który tutaj umieściłem i podsumuje mi odpowiedź."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 95.0,
+          "text": "Widzimy, że w tym wypadku nie jest w stanie mi odpowiedzieć, bo dokument ich nie podsumowuje w żaden sposób, czyli nie ma rankingu, ale może przeprowadzić listę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:35",
+      "end_time": "00:02:57",
+      "text": "Odpowiadam, że tak, lista jest OK. No i w tym momencie Gemini zaczyna generować. Widzicie, że akurat w tym wypadku wygenerował mi to w formie tabelki. Mogę teraz w dalszym ciągu sobie to modyfikować lub po prostu, jeżeli będę chciał, mogę nawet kliknąć ten przycisk na dole Export to Sheets, żeby wyeksportować do Arkuszy Google i w tym momencie kontynuować pracę na danych elementach, które odnalazłem już bezpośrednio w Arkuszu Google. Możemy tutaj również nie tylko odpalać Gemini'a po prawej stronie i wykorzystywać różnego typu wyszukiwania dla pojedynczych plików, ale możemy też wykorzystywać pasek boczny do porównywania różnych plików. Jestem teraz na etapie, kiedy chcę zmienić mieszkanie i chcę wynająć inne mieszkanie. Miałem taką sytuację, gdzie miałem już przygotowaną umowę wynajmu mieszkania. Tę umowę udostępniłem właścicielowi i czekałem na podpis, który miał do mnie wrócić z tą umową, żebym mógł ją podpisać i żebyśmy mogli tę umowę już zawrzeć. Natomiast właściciel odpisał mi ze zmodyfikowaną umową, w formie zdjęć w PDF-ie, już z jego podpisem. Umowa była na około 10 stron, więc bardzo długa i tak naprawdę nie napisał mi, jakie zmiany w tej umowie wprowadził.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 98.0,
+          "text": "Odpowiadam, że tak, lista jest OK."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 102.0,
+          "text": "No i w tym momencie Gemini zaczyna generować."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 106.0,
+          "text": "Widzicie, że akurat w tym wypadku wygenerował mi to w formie tabelki."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 123.0,
+          "text": "Mogę teraz w dalszym ciągu sobie to modyfikować lub po prostu, jeżeli będę chciał, mogę nawet kliknąć ten przycisk na dole Export to Sheets, żeby wyeksportować do Arkuszy Google i w tym momencie kontynuować pracę na danych elementach, które odnalazłem już bezpośrednio w Arkuszu Google."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 139.0,
+          "text": "Możemy tutaj również nie tylko odpalać Gemini'a po prawej stronie i wykorzystywać różnego typu wyszukiwania dla pojedynczych plików, ale możemy też wykorzystywać pasek boczny do porównywania różnych plików."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 145.0,
+          "text": "Jestem teraz na etapie, kiedy chcę zmienić mieszkanie i chcę wynająć inne mieszkanie."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 149.0,
+          "text": "Miałem taką sytuację, gdzie miałem już przygotowaną umowę wynajmu mieszkania."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 159.0,
+          "text": "Tę umowę udostępniłem właścicielowi i czekałem na podpis, który miał do mnie wrócić z tą umową, żebym mógł ją podpisać i żebyśmy mogli tę umowę już zawrzeć."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 169.0,
+          "text": "Natomiast właściciel odpisał mi ze zmodyfikowaną umową, w formie zdjęć w PDF-ie, już z jego podpisem."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 177.0,
+          "text": "Umowa była na około 10 stron, więc bardzo długa i tak naprawdę nie napisał mi, jakie zmiany w tej umowie wprowadził."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:24",
+      "text": "Więc byłem w kropce, nie wiedząc, jak porównać ze sobą umowę źródłową, którą znam, przeczytałem, do tego, co zostało wprowadzone. Umieściłem oba pliki na Dysku Google. Pomimo tego, że jeden plik był dokumentem googlowym, drugi plik był PDF-em zawierającym zdjęcia, zaznaczyłem dwa pliki, przeciągnąłem je na pasek boczny i na tym side panelu poprosiłem o porównanie dwóch wersji plików, powiedzenie mi, jakie punkty zostały dodane w PDF-ie, jakie modyfikacje zostały wprowadzone, co zostało usunięte, zmienione i w jaki sposób. I to zrobiłem jako pierwszy prompt. Dostałem pełną listę, okazało się, że tych zmian było około 15. W kolejnym kroku poprosiłem Gemini o przeanalizowanie, jakie ryzyka dla mnie niosą te zmiany. Dostałem kolejną odpowiedź podsumowującą dokładnie, jakie ryzyka się z tym wiążą i ewentualnie jak można je zmitygować. W kolejnym kroku poprosiłem o napisanie maila do wynajmującego, w ramach którego miałem przygotować wprowadzone sugestie danych zapisów, tak, żeby się spotkać pośrodku i żebyśmy tę umowę mieli odpowiednio wynegocjowaną. Tego typu prompty zajęły mi parę minut, zamiast spędzenia kilku godzin nad porównywaniem plików, być może zaznaczeniem, co w którym pliku, w jaki sposób wyglądało. Gemini wykonało większość pracy za mnie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 186.0,
+          "text": "Więc byłem w kropce, nie wiedząc, jak porównać ze sobą umowę źródłową, którą znam, przeczytałem, do tego, co zostało wprowadzone."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 190.0,
+          "text": "Umieściłem oba pliki na Dysku Google."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 213.0,
+          "text": "Pomimo tego, że jeden plik był dokumentem googlowym, drugi plik był PDF-em zawierającym zdjęcia, zaznaczyłem dwa pliki, przeciągnąłem je na pasek boczny i na tym side panelu poprosiłem o porównanie dwóch wersji plików, powiedzenie mi, jakie punkty zostały dodane w PDF-ie, jakie modyfikacje zostały wprowadzone, co zostało usunięte, zmienione i w jaki sposób."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 216.0,
+          "text": "I to zrobiłem jako pierwszy prompt."
+        },
+        {
+          "start_seconds": 216.0,
+          "end_seconds": 219.0,
+          "text": "Dostałem pełną listę, okazało się, że tych zmian było około 15."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 226.0,
+          "text": "W kolejnym kroku poprosiłem Gemini o przeanalizowanie, jakie ryzyka dla mnie niosą te zmiany."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 234.0,
+          "text": "Dostałem kolejną odpowiedź podsumowującą dokładnie, jakie ryzyka się z tym wiążą i ewentualnie jak można je zmitygować."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 250.0,
+          "text": "W kolejnym kroku poprosiłem o napisanie maila do wynajmującego, w ramach którego miałem przygotować wprowadzone sugestie danych zapisów, tak, żeby się spotkać pośrodku i żebyśmy tę umowę mieli odpowiednio wynegocjowaną."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 261.0,
+          "text": "Tego typu prompty zajęły mi parę minut, zamiast spędzenia kilku godzin nad porównywaniem plików, być może zaznaczeniem, co w którym pliku, w jaki sposób wyglądało."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "Gemini wykonało większość pracy za mnie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 343.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:43",
+      "text": "Oczywiście ja to później zweryfikowałem, żeby być pewien, że niczego nie pominęliśmy, że wszystko jest okej i że te zaproponowane zmiany są dla mnie dobre, ale finalnie miałem wygenerowane pełen e-mail z pełnymi odpowiedziami, dokładnie z takimi modyfikacjami, jakich potrzebowałem. Inną opcją, jakiej możemy używać Gemini na Dysku Google, jest możliwość uruchomienia bezpośrednio, czy to PDF-a, czy filmu, czy innych plików. I jak odpalimy sobie np. takiego PDF-a Prompting Guide, mam nadzieję, że ten Prompting Guide jest Wam już znany, jeżeli nie, to bardzo zachęcam do zapoznania się i dowiedzenia się, w jaki sposób promptować, żeby to miało ręce i nogi, i żeby Wasze efekty promptowania miały jak najlepszą jakość. Ale zobaczcie, że jak mamy ten dokument na 68 stron, po prawej stronie też mamy dostępny side panel i też mamy dostępne chociażby podsumowanie tego dokumentu, możemy sobie generować różnego typu punkty, plan studiowania czy przeanalizowania i na różne sposoby do niego się odwoływać. Przykładem, który ja lubię tutaj dawać jest wykorzystanie tego dokumentu jako takiego naszego nauczyciela, sensei od promptowania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 283.0,
+          "text": "Oczywiście ja to później zweryfikowałem, żeby być pewien, że niczego nie pominęliśmy, że wszystko jest okej i że te zaproponowane zmiany są dla mnie dobre, ale finalnie miałem wygenerowane pełen e-mail z pełnymi odpowiedziami, dokładnie z takimi modyfikacjami, jakich potrzebowałem."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 294.0,
+          "text": "Inną opcją, jakiej możemy używać Gemini na Dysku Google, jest możliwość uruchomienia bezpośrednio, czy to PDF-a, czy filmu, czy innych plików."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 312.0,
+          "text": "I jak odpalimy sobie np. takiego PDF-a Prompting Guide, mam nadzieję, że ten Prompting Guide jest Wam już znany, jeżeli nie, to bardzo zachęcam do zapoznania się i dowiedzenia się, w jaki sposób promptować, żeby to miało ręce i nogi, i żeby Wasze efekty promptowania miały jak najlepszą jakość."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 334.0,
+          "text": "Ale zobaczcie, że jak mamy ten dokument na 68 stron, po prawej stronie też mamy dostępny side panel i też mamy dostępne chociażby podsumowanie tego dokumentu, możemy sobie generować różnego typu punkty, plan studiowania czy przeanalizowania i na różne sposoby do niego się odwoływać."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 343.0,
+          "text": "Przykładem, który ja lubię tutaj dawać jest wykorzystanie tego dokumentu jako takiego naszego nauczyciela, sensei od promptowania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 343.0,
+      "end_seconds": 430.0,
+      "start_time": "00:05:43",
+      "end_time": "00:07:10",
+      "text": "Bo skoro w dokumencie zostały opisane wszystkie rekomendacje i możliwości tego, jak konkretne działy powinny w jaki sposób promptować, to dlaczego by nie wykorzystać Gemini nakarmionego takimi danymi, mającego ekspercką wiedzę, do tego, żeby nam pomógł w przeanalizowaniu naszych promptów. Przykładowo mogę napisać coś takiego. Powiedz mi, co jest nie tak z moim promptem i jak powinienem to naprawić. W tym wypadku podaję prompta. Wygeneruj maila podsumowującego wyniki sprzedażowe za ostatni tydzień. Wprowadzając coś takiego, dostaję informację, że Gemini jest mi w stanie z tym pomóc i zobaczcie, że napisał. Mój prompt jest dobrym początkiem, ale będzie efektywniejszy, jeżeli dodatkowo napiszemy, jaka persona powinna być tutaj użyta, czyli jako kto ten mail powinien być napisany, na przykład jako menadżer sprzedaży albo jako opiekun klienta, albo jako dyrektor, albo coś innego. Jakie zadanie w ramach tego mamy do wykonania, w jakim kontekście i w jakim formacie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 363.0,
+          "text": "Bo skoro w dokumencie zostały opisane wszystkie rekomendacje i możliwości tego, jak konkretne działy powinny w jaki sposób promptować, to dlaczego by nie wykorzystać Gemini nakarmionego takimi danymi, mającego ekspercką wiedzę, do tego, żeby nam pomógł w przeanalizowaniu naszych promptów."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 374.0,
+          "text": "Przykładowo mogę napisać coś takiego."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 380.0,
+          "text": "Powiedz mi, co jest nie tak z moim promptem i jak powinienem to naprawić."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 390.0,
+          "text": "W tym wypadku podaję prompta."
+        },
+        {
+          "start_seconds": 390.0,
+          "end_seconds": 397.0,
+          "text": "Wygeneruj maila podsumowującego wyniki sprzedażowe za ostatni tydzień."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 405.0,
+          "text": "Wprowadzając coś takiego, dostaję informację, że Gemini jest mi w stanie z tym pomóc i zobaczcie, że napisał."
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 424.0,
+          "text": "Mój prompt jest dobrym początkiem, ale będzie efektywniejszy, jeżeli dodatkowo napiszemy, jaka persona powinna być tutaj użyta, czyli jako kto ten mail powinien być napisany, na przykład jako menadżer sprzedaży albo jako opiekun klienta, albo jako dyrektor, albo coś innego."
+        },
+        {
+          "start_seconds": 424.0,
+          "end_seconds": 430.0,
+          "text": "Jakie zadanie w ramach tego mamy do wykonania, w jakim kontekście i w jakim formacie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 430.0,
+      "end_seconds": 504.0,
+      "start_time": "00:07:10",
+      "end_time": "00:08:24",
+      "text": "I jest powiedziane, że na przykład mój prompt ma problemy z tym, że ma za mało kontekstu. Nie została wspomniana jaka osoba i jaki cel odbioru tego maila ma być zawarty. I dostałem propozycję jak to naprawić i dostałem parę przykładów. Tu jest przykład pierwszy, przykład drugi, przykład trzeci. Więc jeżeli kolejnym razem będę chciał wygenerować tego typu dane sprzedażowe, to mogę przykładowo użyć jednego z tych promptów, zmodyfikować go, uzupełnić o dodatkowe informacje i mamy w ten sposób już wygenerowaną treść o wiele lepszej jakości. Zobaczcie, że tutaj jak wrócimy się do głównego widoku Gemini w dysku, mamy też po prawej stronie tę sekcję, co Gemini dzisiaj może zrobić. I to jest sekcja, którą warto odpalić sobie w każdym jednym narzędziu i zobaczyć jak to narzędzie może funkcjonować, jak Wam może pomóc w danym momencie. Pamiętajcie, że te narzędzia są ciągle rozwijane, więc to, co tutaj zobaczycie dzisiaj, może być zupełnie inne za tydzień, dwa, trzy tygodnie, więc warto regularnie rozwijać sobie tutaj tę listę i sprawdzić, czy ewentualnie coś nowego się pojawiło.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 436.0,
+          "text": "I jest powiedziane, że na przykład mój prompt ma problemy z tym, że ma za mało kontekstu."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 444.0,
+          "text": "Nie została wspomniana jaka osoba i jaki cel odbioru tego maila ma być zawarty."
+        },
+        {
+          "start_seconds": 444.0,
+          "end_seconds": 448.0,
+          "text": "I dostałem propozycję jak to naprawić i dostałem parę przykładów."
+        },
+        {
+          "start_seconds": 448.0,
+          "end_seconds": 452.0,
+          "text": "Tu jest przykład pierwszy, przykład drugi, przykład trzeci."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 468.0,
+          "text": "Więc jeżeli kolejnym razem będę chciał wygenerować tego typu dane sprzedażowe, to mogę przykładowo użyć jednego z tych promptów, zmodyfikować go, uzupełnić o dodatkowe informacje i mamy w ten sposób już wygenerowaną treść o wiele lepszej jakości."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 478.0,
+          "text": "Zobaczcie, że tutaj jak wrócimy się do głównego widoku Gemini w dysku, mamy też po prawej stronie tę sekcję, co Gemini dzisiaj może zrobić."
+        },
+        {
+          "start_seconds": 478.0,
+          "end_seconds": 489.0,
+          "text": "I to jest sekcja, którą warto odpalić sobie w każdym jednym narzędziu i zobaczyć jak to narzędzie może funkcjonować, jak Wam może pomóc w danym momencie."
+        },
+        {
+          "start_seconds": 489.0,
+          "end_seconds": 504.0,
+          "text": "Pamiętajcie, że te narzędzia są ciągle rozwijane, więc to, co tutaj zobaczycie dzisiaj, może być zupełnie inne za tydzień, dwa, trzy tygodnie, więc warto regularnie rozwijać sobie tutaj tę listę i sprawdzić, czy ewentualnie coś nowego się pojawiło."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 504.0,
+      "end_seconds": 558.0,
+      "start_time": "00:08:24",
+      "end_time": "00:09:18",
+      "text": "Przykładowo jak kliknę na to, co Gemini może zrobić z folderami, to zobaczcie że mamy informację, że Gemini dzisiaj może podsumowywać, może dyskutować, może odzyskiwać fakty, może też przenosić i tworzyć pliki i foldery. Czyli na przykład możecie wykorzystać Gemini do tego, żeby Wam stworzyło strukturę folderów i odpowiednio poprzenosiło do niej pliki. Może też robić wyszukiwanie pomiędzy plikami i w najbliższej przyszłości tych możliwości organizacyjnych pojawi się tutaj o wiele, o wiele więcej, więc warto na bieżąco weryfikować te elementy. W tej lekcji dowiedzieliście się, co możecie robić w ramach dysku, jak możecie podsumowywać całe foldery, pliki, PDF-y czy wideo. W kolejnej lekcji przejdziemy już bezpośrednio do Dokumentów Google, a zaraz potem do Arkuszy, Prezentacji i Vidsów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 504.0,
+          "end_seconds": 525.0,
+          "text": "Przykładowo jak kliknę na to, co Gemini może zrobić z folderami, to zobaczcie że mamy informację, że Gemini dzisiaj może podsumowywać, może dyskutować, może odzyskiwać fakty, może też przenosić i tworzyć pliki i foldery."
+        },
+        {
+          "start_seconds": 525.0,
+          "end_seconds": 533.0,
+          "text": "Czyli na przykład możecie wykorzystać Gemini do tego, żeby Wam stworzyło strukturę folderów i odpowiednio poprzenosiło do niej pliki."
+        },
+        {
+          "start_seconds": 533.0,
+          "end_seconds": 546.0,
+          "text": "Może też robić wyszukiwanie pomiędzy plikami i w najbliższej przyszłości tych możliwości organizacyjnych pojawi się tutaj o wiele, o wiele więcej, więc warto na bieżąco weryfikować te elementy."
+        },
+        {
+          "start_seconds": 546.0,
+          "end_seconds": 553.0,
+          "text": "W tej lekcji dowiedzieliście się, co możecie robić w ramach dysku, jak możecie podsumowywać całe foldery, pliki, PDF-y czy wideo."
+        },
+        {
+          "start_seconds": 553.0,
+          "end_seconds": 558.0,
+          "text": "W kolejnej lekcji przejdziemy już bezpośrednio do Dokumentów Google, a zaraz potem do Arkuszy, Prezentacji i Vidsów."
+        }
+      ]
+    }
+  ]
+}

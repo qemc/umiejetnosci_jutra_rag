@@ -1,0 +1,495 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Analizy RFM z wykorzystaniem AI (Nieobowiązkowa)",
+    "video_name": "Wstęp.txt",
+    "chunks_number": 5,
+    "segments_source_count": 84
+  },
+  "chunking_config": {
+    "initial_segments": 84,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "Cześć! Z tej strony Krzysiek Modrzewski. Witaj na kursie, w którym wspólnie zgłębimy tajniki analizy danych. Ale nie będziemy analizować jakichkolwiek danych. Skupimy się na tych, które mają bezpośredni wpływ na rozwój twojego biznesu, czyli danych Twoich klientów. Jeżeli słysząc klient, pomyślałeś/pomyślałeś, że ten kurs dotyczy tylko sklepów internetowych, to mam akurat dla Ciebie dobrą wiadomości. To podejście, które tutaj pokażę, działa dla każdego, kto ma klientów. Bez względu na to, czy prowadzisz salon fryzjerski, firmę budowlaną, wynajmujesz auta czy sprzedajesz produkty online, znajdziesz tutaj konkretne wskazówki, które pomogą Ci lepiej zrozumieć swoich klientów i zwiększyć sprzedaż. Co ważne, nie skończymy na teorii. Pokażę Ci krok po kroku, jak zastosować te metody w praktyce, korzystając ze sztucznej inteligencji. Mam nadzieję, że jesteś gotowy/gotowa i będziesz z wielkim zainteresowaniem oglądać dalej. To co? Zaczynajmy. A zacznijmy od bardzo prostego, ale trochę podchwytliwego pytania. Kim jest Twój klient? Co to właściwie znaczy, że ktoś jest Twoim klientem? Podejrzewam, że pierwsze co mogło Ci przyjść do głowy to różne cechy Twoich klientów, takie jak płeć, wiek, zainteresowanie, jakieś problemy itp. Ale zauważ, że to są dane demograficzne i uwaga, to mnie nie interesuje. Rozmawiając o klientach, musimy spojrzeć na to bardziej, powiedzmy, biznesowo, okej? To, że kogoś nazywasz swoim klientem, implikuje dwie ważne informacje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 9.0,
+          "text": "Cześć! Z tej strony Krzysiek Modrzewski."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 12.0,
+          "text": "Witaj na kursie, w którym wspólnie zgłębimy tajniki analizy danych."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 15.0,
+          "text": "Ale nie będziemy analizować jakichkolwiek danych."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 20.0,
+          "text": "Skupimy się na tych, które mają bezpośredni wpływ na rozwój twojego biznesu, czyli danych Twoich klientów."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 28.0,
+          "text": "Jeżeli słysząc klient, pomyślałeś/pomyślałeś, że ten kurs dotyczy tylko sklepów internetowych, to mam akurat dla Ciebie dobrą wiadomości."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 32.0,
+          "text": "To podejście, które tutaj pokażę, działa dla każdego, kto ma klientów."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 44.0,
+          "text": "Bez względu na to, czy prowadzisz salon fryzjerski, firmę budowlaną, wynajmujesz auta czy sprzedajesz produkty online, znajdziesz tutaj konkretne wskazówki, które pomogą Ci lepiej zrozumieć swoich klientów i zwiększyć sprzedaż."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 46.0,
+          "text": "Co ważne, nie skończymy na teorii."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 52.0,
+          "text": "Pokażę Ci krok po kroku, jak zastosować te metody w praktyce, korzystając ze sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 58.0,
+          "text": "Mam nadzieję, że jesteś gotowy/gotowa i będziesz z wielkim zainteresowaniem oglądać dalej."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 60.0,
+          "text": "To co? Zaczynajmy."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 64.0,
+          "text": "A zacznijmy od bardzo prostego, ale trochę podchwytliwego pytania."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 66.0,
+          "text": "Kim jest Twój klient?"
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 69.0,
+          "text": "Co to właściwie znaczy, że ktoś jest Twoim klientem?"
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 78.0,
+          "text": "Podejrzewam, że pierwsze co mogło Ci przyjść do głowy to różne cechy Twoich klientów, takie jak płeć, wiek, zainteresowanie, jakieś problemy itp."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 83.0,
+          "text": "Ale zauważ, że to są dane demograficzne i uwaga, to mnie nie interesuje."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 89.0,
+          "text": "Rozmawiając o klientach, musimy spojrzeć na to bardziej, powiedzmy, biznesowo, okej?"
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 93.0,
+          "text": "To, że kogoś nazywasz swoim klientem, implikuje dwie ważne informacje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:57",
+      "text": "Po pierwsze, że taki użytkownik zrobił już u Ciebie zakupy lub skorzystał z Twojej oferty, czyli został Twoim klientem. I dwa, że jest duże prawdopodobieństwo, że zrobi zakupy w przyszłości, prawda? Jeżeli już nigdy nie miałby zamiaru zrobić u Ciebie zakupów, to czy nazwałbyś, nazwałabyś go swoim klientem? Raczej byłym klientem, może utraconym klientem, ale nie klientem. Często też słyszę takie określenie jak potencjalny klient, ale w moim przekonaniu jest ono nadużywane. No bo kto to jest ten potencjalny klient? Kobieta w wieku 30+ mieszkająca w dużym mieście? Użytkownik, który był na Twojej stronie i widział trzy produkty? Ktoś zapisany na newsletter? Definicji pewnie moglibyśmy tu mnożyć i mnożyć, ale jedno jest pewne – jest to ktoś, na kim jeszcze nic nie zarobiliśmy. Może oczywiście zarobimy w przyszłości, ale pewności co do tego nie mamy. Z kolei ten utracony klient to ktoś, na kim raczej już nic nie zarobimy, skoro zakładamy, że taka osoba nie zrobi już u nas zakupów, przynajmniej w najbliższej przyszłości. Skupmy się więc na klientach. Osobach, na których już zarobiliśmy i oczekujemy, że zarobimy jeszcze więcej. Co możemy powiedzieć o naszym kliencie? Znowu, nie mam na myśli cech demograficznych, ponieważ w obecnych czasach teoretycznie każdy może zostać naszym klientem i moglibyśmy takich różnych person tworzyć wiele dla naszego biznesu. Ale skupmy się na zachowaniu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 100.0,
+          "text": "Po pierwsze, że taki użytkownik zrobił już u Ciebie zakupy lub skorzystał z Twojej oferty, czyli został Twoim klientem."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 106.0,
+          "text": "I dwa, że jest duże prawdopodobieństwo, że zrobi zakupy w przyszłości, prawda?"
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 113.0,
+          "text": "Jeżeli już nigdy nie miałby zamiaru zrobić u Ciebie zakupów, to czy nazwałbyś, nazwałabyś go swoim klientem?"
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 117.0,
+          "text": "Raczej byłym klientem, może utraconym klientem, ale nie klientem."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 125.0,
+          "text": "Często też słyszę takie określenie jak potencjalny klient, ale w moim przekonaniu jest ono nadużywane."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 127.0,
+          "text": "No bo kto to jest ten potencjalny klient?"
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 130.0,
+          "text": "Kobieta w wieku 30+ mieszkająca w dużym mieście?"
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 133.0,
+          "text": "Użytkownik, który był na Twojej stronie i widział trzy produkty?"
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 135.0,
+          "text": "Ktoś zapisany na newsletter?"
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 142.0,
+          "text": "Definicji pewnie moglibyśmy tu mnożyć i mnożyć, ale jedno jest pewne – jest to ktoś, na kim jeszcze nic nie zarobiliśmy."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 146.0,
+          "text": "Może oczywiście zarobimy w przyszłości, ale pewności co do tego nie mamy."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 155.0,
+          "text": "Z kolei ten utracony klient to ktoś, na kim raczej już nic nie zarobimy, skoro zakładamy, że taka osoba nie zrobi już u nas zakupów, przynajmniej w najbliższej przyszłości."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 158.0,
+          "text": "Skupmy się więc na klientach."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 163.0,
+          "text": "Osobach, na których już zarobiliśmy i oczekujemy, że zarobimy jeszcze więcej."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 166.0,
+          "text": "Co możemy powiedzieć o naszym kliencie?"
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 175.0,
+          "text": "Znowu, nie mam na myśli cech demograficznych, ponieważ w obecnych czasach teoretycznie każdy może zostać naszym klientem i moglibyśmy takich różnych person tworzyć wiele dla naszego biznesu."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 177.0,
+          "text": "Ale skupmy się na zachowaniu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:24",
+      "text": "Klient to osoba, która weszła na naszą stronę internetową, zobaczyła nasz produkt czy naszą ofertę, zainteresowała się nią, zaakceptowała cenę, dodała więc produkt do koszyka i na końcu dokonała transakcji, czyli przekazała nam swoje pieniądze. Chyba możemy powiedzieć, że taki użytkownik to jest ktoś, kto przeszedł cały proces zakupowy, zaufał nam i już nas zna. Jest to więc zdecydowana różnica pomiędzy zwykłym użytkownikiem, albo właśnie jakby niektórzy powiedzieli potencjalnym klientem, a faktycznym klientem. To dlaczego tych klientów zazwyczaj traktuje się tak samo, zwłaszcza pod względem marketingowym, jak każdego innego użytkownika? Już słyszę część podniesionych głosów. Przecież robimy remarketing. Okej, ale do kogo go robicie? Do tych, co byli na stronie? Oglądali u Was garnki, więc teraz przez miesiąc będziecie im świecić reklamy garnków? Jak do klientów, to co im reklamujecie? Dobrze wiem, jak to wygląda w praktyce. Albo może raczej powinienem powiedzieć nie wygląda. Przecież większość kampanii dzieje się teraz automatycznie. To system wybiera komu i gdzie jaką reklamę ma wyświetlić. Więc skąd ma te informacje? Z Waszej strony internetowej? Przecież w systemach reklamowych albo nie ma bardzo wielu danych, albo są one niepełne, albo zmultiplikowane, albo mogę tak jeszcze wymieniać i wymieniać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 193.0,
+          "text": "Klient to osoba, która weszła na naszą stronę internetową, zobaczyła nasz produkt czy naszą ofertę, zainteresowała się nią, zaakceptowała cenę, dodała więc produkt do koszyka i na końcu dokonała transakcji, czyli przekazała nam swoje pieniądze."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 200.0,
+          "text": "Chyba możemy powiedzieć, że taki użytkownik to jest ktoś, kto przeszedł cały proces zakupowy, zaufał nam i już nas zna."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 210.0,
+          "text": "Jest to więc zdecydowana różnica pomiędzy zwykłym użytkownikiem, albo właśnie jakby niektórzy powiedzieli potencjalnym klientem, a faktycznym klientem."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 221.0,
+          "text": "To dlaczego tych klientów zazwyczaj traktuje się tak samo, zwłaszcza pod względem marketingowym, jak każdego innego użytkownika?"
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 223.0,
+          "text": "Już słyszę część podniesionych głosów."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 225.0,
+          "text": "Przecież robimy remarketing."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 228.0,
+          "text": "Okej, ale do kogo go robicie?"
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 230.0,
+          "text": "Do tych, co byli na stronie?"
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 235.0,
+          "text": "Oglądali u Was garnki, więc teraz przez miesiąc będziecie im świecić reklamy garnków?"
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 239.0,
+          "text": "Jak do klientów, to co im reklamujecie?"
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 241.0,
+          "text": "Dobrze wiem, jak to wygląda w praktyce."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 244.0,
+          "text": "Albo może raczej powinienem powiedzieć nie wygląda."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 248.0,
+          "text": "Przecież większość kampanii dzieje się teraz automatycznie."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 251.0,
+          "text": "To system wybiera komu i gdzie jaką reklamę ma wyświetlić."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 253.0,
+          "text": "Więc skąd ma te informacje?"
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 255.0,
+          "text": "Z Waszej strony internetowej?"
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 264.0,
+          "text": "Przecież w systemach reklamowych albo nie ma bardzo wielu danych, albo są one niepełne, albo zmultiplikowane, albo mogę tak jeszcze wymieniać i wymieniać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 351.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:51",
+      "text": "Przecież dane o Waszych klientach macie w Waszym systemie CRM. W systemie Customer Relationship Management. Czyli systemach do zarządzania relacjami z klientami. Kto właściwie w Waszej firmie ma dostęp do takich danych? Bo ktoś ma, prawda? No dobrze, a jak ma, to jak z nich korzysta? Co Wy w ogóle wiecie o swoich klientach? Zadam Wam teraz kilka pytań, a Wy zróbcie rachunek sumienia, dobrze? Możecie odpowiedzieć w głowie, po cichu. Ilu właściwie macie klientów? Nie, nie ile było zamówień czy użytkowników. Ilu macie klientów? Ile takich Marków, Kaś, Ań, Karolów zrobiło u Was zakupy w ciągu na przykład ostatnich trzech lat? Ile macie klientów, którzy zrobili tylko jedno zamówienie i już nigdy nie wrócili? Ile to procent całości? Jak wielu klientów już nigdy do Was nie wróciło? Trzecie. Ile wydają u Was klienci? Jaka jest ich wartość? Czyli jakie jest to dobrze znane określenie lifetime value? I czwarte. Jak często Wasi klienci do Was wracają? Co ile robią ponowne zakupy? Raz na miesiąc? Dobrze byłoby to wiedzieć. No i na koniec. Skąd wiecie, że klient już nie jest właściwie Waszym klientem? Ilu tych klientów, którzy zrobili kiedyś u Was zakupy, już nigdy nie wróci?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 268.0,
+          "text": "Przecież dane o Waszych klientach macie w Waszym systemie CRM."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 271.0,
+          "text": "W systemie Customer Relationship Management."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 274.0,
+          "text": "Czyli systemach do zarządzania relacjami z klientami."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 277.0,
+          "text": "Kto właściwie w Waszej firmie ma dostęp do takich danych?"
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 279.0,
+          "text": "Bo ktoś ma, prawda?"
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 282.0,
+          "text": "No dobrze, a jak ma, to jak z nich korzysta?"
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 285.0,
+          "text": "Co Wy w ogóle wiecie o swoich klientach?"
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 290.0,
+          "text": "Zadam Wam teraz kilka pytań, a Wy zróbcie rachunek sumienia, dobrze?"
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 293.0,
+          "text": "Możecie odpowiedzieć w głowie, po cichu."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 295.0,
+          "text": "Ilu właściwie macie klientów?"
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 298.0,
+          "text": "Nie, nie ile było zamówień czy użytkowników."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 300.0,
+          "text": "Ilu macie klientów?"
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 310.0,
+          "text": "Ile takich Marków, Kaś, Ań, Karolów zrobiło u Was zakupy w ciągu na przykład ostatnich trzech lat?"
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 314.0,
+          "text": "Ile macie klientów, którzy zrobili tylko jedno zamówienie i już nigdy nie wrócili?"
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 317.0,
+          "text": "Ile to procent całości?"
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 322.0,
+          "text": "Jak wielu klientów już nigdy do Was nie wróciło?"
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 325.0,
+          "text": "Trzecie. Ile wydają u Was klienci?"
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 327.0,
+          "text": "Jaka jest ich wartość?"
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 331.0,
+          "text": "Czyli jakie jest to dobrze znane określenie lifetime value?"
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 335.0,
+          "text": "I czwarte. Jak często Wasi klienci do Was wracają?"
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 337.0,
+          "text": "Co ile robią ponowne zakupy?"
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 340.0,
+          "text": "Raz na miesiąc?"
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 342.0,
+          "text": "Dobrze byłoby to wiedzieć."
+        },
+        {
+          "start_seconds": 342.0,
+          "end_seconds": 347.0,
+          "text": "No i na koniec. Skąd wiecie, że klient już nie jest właściwie Waszym klientem?"
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 351.0,
+          "text": "Ilu tych klientów, którzy zrobili kiedyś u Was zakupy, już nigdy nie wróci?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 351.0,
+      "end_seconds": 394.0,
+      "start_time": "00:05:51",
+      "end_time": "00:06:34",
+      "text": "Jak to określić? I później, jak duża jest właściwie ta grupa? Aby znaleźć odpowiedzi na te i wiele innych kluczowych pytań, powstała analiza RFM. Znana również jako segmentacja RFM. To podejście pozwala odkryć, którzy klienci są dla Ciebie najcenniejsi i jak skuteczniej do nich docierać. Jeżeli chcesz dowiedzieć się, co kryje się za tym pojęciem, lepiej poznać bazę klientów i prowadzić bardziej trafione kampanie marketingowe, to zapraszam Cię do kolejnych lekcji. Pokażę Ci nie tylko jak działa ta metoda, ale też jak łatwo przeprowadzić taką analizę krok po kroku wykorzystując sztuczną inteligencję, na przykład Gemini'a. To co? Widzimy się za chwilę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 357.0,
+          "text": "Jak to określić? I później, jak duża jest właściwie ta grupa?"
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 363.0,
+          "text": "Aby znaleźć odpowiedzi na te i wiele innych kluczowych pytań, powstała analiza RFM."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 365.0,
+          "text": "Znana również jako segmentacja RFM."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 371.0,
+          "text": "To podejście pozwala odkryć, którzy klienci są dla Ciebie najcenniejsi i jak skuteczniej do nich docierać."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 382.0,
+          "text": "Jeżeli chcesz dowiedzieć się, co kryje się za tym pojęciem, lepiej poznać bazę klientów i prowadzić bardziej trafione kampanie marketingowe, to zapraszam Cię do kolejnych lekcji."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 389.0,
+          "text": "Pokażę Ci nie tylko jak działa ta metoda, ale też jak łatwo przeprowadzić taką analizę krok po kroku wykorzystując sztuczną inteligencję, na przykład Gemini'a."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 394.0,
+          "text": "To co? Widzimy się za chwilę."
+        }
+      ]
+    }
+  ]
+}

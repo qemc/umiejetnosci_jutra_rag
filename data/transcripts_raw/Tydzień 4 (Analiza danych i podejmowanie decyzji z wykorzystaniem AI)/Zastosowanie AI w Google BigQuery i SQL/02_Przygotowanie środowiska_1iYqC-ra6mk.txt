@@ -1,0 +1,245 @@
+00:06 Witam cię w kolejnej lekcji.
+00:07 Skoro tutaj jesteś,
+to znaczy, że temat SQL i BigQuery
+00:11 na tyle cię zainteresował,
+żeby kontynuować zagłębianie się w ten temat.
+00:14 Bardzo się z tego cieszę, bo jest to
+realna szansa na rozwój twojego biznesu.
+00:19 Zanim jednak przejdziemy do poznawania tego,
+00:24 jak AI może nam pomóc w SQL-u
+i bezpośrednio w BigQuery,
+00:27 jakie mamy tutaj dostępne rozwiązania,
+00:29 na samym początku
+musimy przygotować nasze środowisko pracy,
+00:32 czyli założyć nasze konto Google Cloud.
+00:34 Jeżeli przechodziłeś, czy przychodziłaś
+lekcję związaną z data warehouse'em,
+00:38 czyli budowaniem hurtowni danych,
+to prawdopodobnie masz to już za sobą
+00:41 i masz swoje konto Google Cloud.
+00:43 Jeżeli nie, przejdźmy ten proces razem wspólnie.
+00:46 W tym celu musimy przejść
+na stronę cloud.google.com
+00:50 i po prawej stronie na górze
+kliknąć przycisk Start Free.
+00:53 To, co może Cię zdziwić,
+to że mimo że jest napisane Start Free,
+00:56 to przy zakładaniu konta
+trzeba podać swoje dane rozliczeniowe.
+00:59 Jest to niezbędne do tego,
+żeby móc aktywować swoje konto Google Cloud
+01:03 i móc nawet korzystać z Google BigQuery,
+nawet w tej formie darmowej.
+01:07 Ale spokojnie, na samym początku
+nie będziesz ponosić żadnych kosztów
+01:11 i faktycznie
+korzystanie z Google Cloud jest darmowe.
+01:13 Zwłaszcza, że jak widzisz to,
+co jest napisane po prawej stronie,
+01:17 otrzymujesz na początek
+nawet 300 dolarów kredytów do wykorzystania,
+01:20 więc nawet jak zaczniesz korzystać
+z płatnych możliwości, jakie daje Google Cloud,
+01:26 to na samym początku
+nie obciąży to Twojego konta bankowego,
+01:28 z czego bardzo się cieszę,
+bo daje nam to możliwość
+01:31 faktycznie poznania głębiej tej platformy.
+01:34 Po tym jak założymy nasze konto i nasz projekt,
+01:37 możemy faktycznie już przejść do naszej konsoli
+i zagłębić się w panel Google BigQuery.
+01:43 W tym celu wchodzimy
+znowu na stronę cloud.google.com
+01:46 i po prawej stronie klikamy CONSOLE,
+żeby przejść właśnie do naszej konsoli.
+01:50 Od razu Cię uprzedzę
+o jeszcze jednej rzeczy.
+01:53 Google Cloud
+jest niesamowicie rozbudowanym narzędziem,
+01:56 stworzonym dla programistów,
+01:59 stworzonym dla osób zarządzających
+całą architekturą serwisów internetowych,
+02:04 narzędziem bardzo, bardzo zaawansowanym.
+02:07 Na szczęście
+nie musisz korzystać z tych wszystkich
+02:10 i uczyć się tych wszystkich opcji,
+które tutaj się znajdują.
+02:12 Ten interfejs zawiera bardzo wiele elementów,
+które mogą przyciągać Twoją uwagę,
+02:17 które mogą Cię rozpraszać,
+ale spokojnie, ja postaram się pokazać Ci,
+02:20 na czym powinieneś, powinnaś się skupić
+02:22 i co jest tutaj najistotniejszego
+w kontekście właśnie wykorzystania danych
+02:26 i analizy później
+naszych informacji za pomocą Google BigQuery.
+02:31 Po zalogowaniu się do naszej konsoli,
+pierwsze co widzimy to widok naszego projektu
+02:35 i możliwość przejścia
+do różnych rozwiązań czy narzędzi,
+02:38 które wchodzą w skład Google Cloud.
+02:40 To, co nas interesuje,
+to Google BigQuery, czyli nasza baza danych.
+02:43 W tym celu najlepiej skorzystać
+z wyszukiwarki, która jest na górze
+02:46 i tutaj po prostu wpisać właśnie BigQuery
+02:50 i dzięki temu
+przejść bezpośrednio do naszego konta.
+02:54 Jak widzisz, znowu jest tu
+bardzo wiele informacji, bardzo dużo się dzieje,
+02:58 ale spokojnie,
+na szczęście nie wszystko nas interesuje.
+03:01 Skupmy się na tym,
+co jest najistotniejsze.
+03:03 Przede wszystkim
+schowajmy sobie ten panel po lewej stronie,
+03:06 bo jest on niepotrzebny,
+żeby nam nie przeszkadzał
+03:08 i zwróćmy uwagę na to,
+co jest tutaj w tej chwili po lewej stronie,
+03:11 czyli eksploratorze,
+bo tutaj widzimy projekty,
+03:14 w których przechowujemy dane.
+03:17 Na przykład mamy tutaj projekt,
+03:19 który jest nazwany tak jak projekt,
+w którym aktualnie jestem,
+03:22 no i tutaj na przykład mam
+dane z mojej hurtowni danych,
+03:26 tutaj pobrane do systemu.
+03:27 Ale jeżeli nie mam żadnych danych teraz
+przesyłanych tutaj na moje konto Google BigQuery,
+03:34 to spokojnie.
+03:35 Dalej mogę testować to rozwiązanie
+za pomocą publicznych baz danych.
+03:39 Jak rozwinę sobie to BigQuery Public Data,
+03:42 to widzę wszystkie publiczne bazy danych,
+do których mam dostęp.
+03:45 Jest tu bardzo wiele różnych dziwnych danych,
+03:48 na przykład dane
+o przestępczości w Stanach Zjednoczonych,
+03:52 albo dane o skutkach COVID-u,
+albo dane o kryptowalutach.
+03:57 Bardzo wiele takich publicznych baz danych,
+03:59 na których możemy
+uczyć się na przykład korzystania z SQL
+04:02 i wyciągania informacji.
+04:04 To, co nas powinno tu interesować,
+04:06 na czym będziemy tutaj
+testować rozwiązania BigQuery,
+04:09 to są takie testowe dane sklepu internetowego,
+04:13 które również znajdują się
+w tej publicznej bazie danych.
+04:16 Jeżeli nie widzisz
+czegoś takiego jak BigQuery Public Data,
+04:21 to znaczy,
+że nie masz jakby włączonej tej opcji
+04:24 i najłatwiej ją włączyć
+przechodząc bezpośrednio do wyszukiwarki
+04:29 i wpisując BigQuery public dataset.
+04:32 Szukamy linku,
+który nazywa się BigQuery public dataset,
+04:35 otwieramy go
+i tutaj możemy przejść do datasetów w Cloud.
+04:41 Jesteśmy teraz na stronie Marketplace'u
+04:43 i tu widzimy
+właśnie wszystkie publiczne bazy danych,
+04:45 które możemy dodać
+do naszego konta Google BigQuery.
+04:49 To, co nas interesuje,
+to dane e-commerce'owe,
+04:51 konkretnie theLook eCommerce,
+04:53 czyli wpisujemy w wyszukiwarce
+theLook albo po prostu eCommerce,
+04:56 klikamy na właśnie publiczną dataset
+i klikamy view dataset.
+05:02 I dzięki temu mamy już dostęp do tego datasetu,
+05:05 a oprócz tego otrzymaliśmy dostęp
+do wszystkich innych publicznych tutaj danych.
+05:09 I teraz,
+jak już mamy włączony konkretny dataset,
+05:13 tutaj jak go widzimy, to możemy go rozwinąć
+i zobaczyć co wchodzi w jego skład.
+05:18 I widzimy tutaj różne tabele,
+które są zbierane właśnie w tym datasecie.
+05:23 Mamy tabele danych o użytkownikach,
+mamy tabele danych o produktach czy zamówieniach.
+05:29 I na przykład jak przejdziemy sobie
+do tabeli do danych o użytkownikach,
+05:32 to widzimy tutaj na samym początku,
+jak tutaj została otwarta ta tabela,
+05:38 najpierw schemat danych.
+05:39 I tutaj widzimy,
+jakie pola wchodzą w skład tej tabeli.
+05:42 Dalej mamy coś takiego jak szczegóły tabeli,
+czyli informacje o wielkości tabeli,
+05:47 kiedy została utworzona,
+ID tej tabeli, czasami się to przydaje,
+05:50 i coś, co też jest istotne, czyli preview,
+05:52 i tu mogę po prostu podejrzeć dane,
+które znajdują się w tej tabeli.
+05:56 No i widzę,
+że ta tabela zawiera całkiem sporo wierszy,
+05:58 tutaj mam to napisane tutaj na dole,
+06:00 a na samym środku oczywiście
+mogę zobaczyć zawartość tej tabeli.
+06:04 No i widzę, że mamy ID użytkownika,
+06:06 imię, nazwisko, adres e-mail, wiek itd., itd.,
+06:12 wszystkie tutaj moje dane o moich użytkownikach.
+06:14 A na przykład w tabeli orders,
+06:17 ta tabela jest trochę mniejsza,
+tu mam schemat tej tabeli,
+06:20 ale jak przejdę do zakładki preview,
+06:22 to mogę zobaczyć właśnie
+wszystkie informacje o tutaj moich zamówieniach,
+06:27 czyli mam informacje o ID zamówienia,
+ID użytkownika,
+06:31 który dane zamówienie zrobił,
+statusie danych zamówień,
+06:34 czy zostały np. anulowane czy nie,
+kiedy zostało to zamówienie złożone
+06:41 i jaka była właśnie np. tutaj ilość produktów,
+06:46 które zostały zakupione w danym zamówieniu.
+06:51 Z kolei w order items mam jeszcze inne dane,
+bo tutaj mam ID danego zamówienia,
+06:59 ID użytkownika, ID produktu
+i informacje o produkcie,
+07:03 w tym również cenę tego produktu.
+07:06 Czyli jak widzicie,
+każda tabela zawiera trochę inne dane.
+07:08 I teraz właśnie korzystając z zapytań SQL,
+czyli tworząc tutaj nowe zapytanie,
+07:13 klikając tutaj właśnie QUERY,
+07:15 mogę odpytać tę bazę danych
+07:18 o jakieś konkretne informacje,
+które z danej tabeli chciałbym wyciągnąć.
+07:23 I po tym jak wykonam takie zapytanie,
+to na dole tutaj otrzymam wynik tego zapytania,
+07:29 również w postaci tabelarycznej,
+ale będę mógł tą tabelę sobie wyeksportować,
+07:33 czy to do arkuszy,
+czy właśnie do wizualizacji w Looker Studio
+07:36 albo zapisać jako właśnie zupełnie oddzielną
+taką tabelkę bezpośrednio w moim projekcie,
+07:42 żeby później z tego skorzystać
+i mieć te dane tutaj na stałe zapisane.
+07:46 Podsumowując, właśnie w ten sposób
+mamy gotowe środowisko do testowania i do nauki
+07:52 nie tylko SQL-a, ale również tego,
+jak AI może nam pomóc w wyciąganiu danych,
+07:57 jakie potrzebujemy.
+07:58 Czyli założyliśmy konto na Google Cloudzie,
+08:01 gdzie podpięliśmy naszą kartę
+i stworzyliśmy nasz nowy projekt rozliczeniowy.
+08:05 Przeszliśmy do zakładki Google BigQuery
+08:08 i później w Marketplace
+dodaliśmy tutaj publiczną bazę danych,
+08:12 a konkretnie skorzystamy sobie
+z bazy danych e-commerce'owej theLook,
+08:16 która zawiera kilka tabel,
+08:19 które pomogą nam tutaj
+w nauce korzystania ze SQL'a
+08:23 na praktycznym przykładzie e-commerce'owym.
+08:25 Zapraszam do następnej lekcji.
+08:27 W tej zobaczymy już konkretnie,
+jak AI pomoże nam w pisaniu SQL-a.
+08:31 Zapraszam.

@@ -1,0 +1,323 @@
+00:05 Zacznijmy od najważniejszego pytania.
+00:06 Kiedy wdrożenie sztucznej inteligencji
+rzeczywiście się opłaca?
+00:10 AI to potężne narzędzie,
+ale nie każdy projekt jest wart realizacji.
+00:15 Decydując się na wdrożenie musimy
+odpowiedzieć sobie na kilka pluszowych pytań.
+00:20 Odpowiedzi na nie
+nie tylko ułatwią podjęcie decyzji,
+00:23 ale także pozwolą na lepsze zaplanowanie projektu.
+00:26 Wyobraźmy to sobie jako trzy etapy.
+00:28 Rozpoznanie problemu,
+identyfikacja celu oraz mierzenie efektów.
+00:33 Zanim przejdziemy do konkretnych przypadków,
+zadajmy sobie właśnie te pytania.
+00:38 Pierwsze pytanie.
+00:40 Ile czasu lub pieniędzy tracimy obecnie?
+00:42 Bez określenia jakie mamy obecnie straty,
+trudno będzie ocenić czy wdrożenie się opłaci.
+00:48 Możemy na przykład zadać sobie pytania.
+00:50 Jak dużo czasu zajmują powtarzalne zadania?
+00:52 Jakie są koszty błędów w naszych procesach?
+00:55 A może, ile tracimy na niezadowolonych klientach,
+00:58 którzy rezygnują z naszych usług,
+bo obsługa nie działa wystarczająco szybko?
+01:04 Drugie pytanie to,
+co dokładnie chcemy poprawić?
+01:08 AI nie rozwiązuje wszystkiego naraz.
+01:11 Dobrze zaplanowane wdrożenie koncentruje się
+01:13 na jednym lub kilku
+precyzyjnie określonych celach.
+01:16 Na przykład, czy chcemy
+skrócić czas odpowiedzi klientom,
+01:19 czy może zależy nam na poprawie jakości obsługi.
+01:23 A może celem jest zwiększenie
+konwersji w kampaniach marketingowych?
+01:28 I wreszcie pytanie trzecie –
+po czym poznamy, że się udało?
+01:32 To niezwykle ważne,
+bo bez wskaźników sukcesu nie będziemy wiedzieć,
+01:36 czy nasze wdrożenie
+przyniosło oczekiwane rezultaty.
+01:38 Mogą to być wskaźniki finansowe, takie jak ROI,
+oszczędność czasu pracy w godzinach tygodniowo,
+01:44 wzrost konwersji czy poprawa satysfakcji klientów.
+01:47 Ważne jest, by były one mierzalne.
+01:50 Wyobraźmy sobie sklep internetowy,
+który oferuje szeroki asortyment.
+01:54 Od ubrań, przez akcesoria, aż po dodatki do domu.
+01:57 Na pierwszy rzut oka wszystko działa świetnie.
+02:00 Duża liczba produktów,
+stały ruch na stronie, zamówienia płyną.
+02:03 Ale w rzeczywistości
+zespół operacyjny zmaga się z problemem,
+02:07 który wymaga nie tylko czasu,
+02:09 ale też powoduje
+błędy wpływające na doświadczenia klientów.
+02:12 Mówię o procesie przypisywania tagów do produktów,
+który ma kluczowe znaczenie w każdym e-commerce.
+02:18 Każdy produkt w sklepie
+musi być dokładnie opisany.
+02:21 Kategorie, kolory, materiały, style,
+aby klienci mogli łatwo je znaleźć w wyszukiwarce.
+02:27 Wydaje się to proste.
+02:29 W praktyce jednak
+przy setkach nowych produktów każdego tygodnia,
+02:32 ręczne przypisywanie tagów staje się koszmarem.
+02:36 Zespoły muszą poświęcać godziny na analizowanie
+każdego produktu, jego zdjęć i specyfikacji,
+02:41 aby przypisać odpowiednie tagi.
+02:42 W rezultacie średnio 20 minut
+zajmuje oznaczenie jednego produktu.
+02:47 Przy dużej liczbie produktów to tygodnie pracy.
+02:50 Co więcej, dochodzi do błędów.
+02:52 W natłoku zadań
+tagi często są przypisywane nieprawidłowo.
+02:56 Na przykład produkt,
+o kroju oversize trafia do kategorii slim fit
+02:59 albo czerwony sweter
+zostaje oznaczony jako bordowy.
+03:02 Wynik?
+03:03 Klienci nie znajdują produktów,
+których szukają,
+03:06 co prowadzi do frustracji
+i opuszczenia sklepu bez zakupu.
+03:09 Z danych firmy wynika,
+że aż 40% produktów było niepoprawnie oznaczonych.
+03:13 Jakby tego było mało,
+dwie osoby w pełnym wymiarze czasu pracy
+03:17 były odpowiedzialne
+wyłącznie za tagowanie produktów.
+03:19 To ogromny koszt dla firmy,
+zarówno w postaci czasu, jak i wynagrodzeń.
+03:23 I wtedy firma postanowiła wprowadzić AI.
+03:26 Co się zmieniło?
+03:27 Zamiast ręcznego przypisywania tagów,
+wdrożono system oparty na sztucznej inteligencji,
+03:32 który analizuje zdjęcia,
+opisy i specyfikacje produktów,
+03:36 a następnie automatycznie
+przypisuje odpowiednie tagi.
+03:39 W praktyce wygląda to tak.
+03:41 AI przetwarza zdjęcie produktu
+i rozpoznaje kluczowe cechy takie jak kolor,
+03:45 materiał, długość rękawa czy krój.
+03:47 Na przykład w przypadku sukienki
+AI potrafi zidentyfikować,
+03:51 że jest to sukienka wieczorowa
+w kolorze czarnym z dekoltem V i długością midi.
+03:56 Następnie system
+automatycznie przypisuje odpowiednie tagi.
+04:00 Co najważniejsze, cały proces
+trwa zaledwie 30 sekund na produkt,
+04:03 w porównaniu do 20 minut wcześniej.
+04:06 Rezultaty?
+04:07 Dokładność tagu wzrosła z 60 do 90%.
+04:10 Dzięki temu klienci
+łatwiej znajdują to, czego szukają,
+04:14 co bezpośrednio
+przekłada się na wyższą konwersję w sklepie.
+04:17 Zespół, który wcześniej pracował nad tagowaniem,
+teraz może skupić się na innych zadaniach,
+04:22 a całość pracy nad tagowaniem produktów
+04:25 ogranicza się do jednej osoby,
+która weryfikuje wyniki generowane przez AI.
+04:30 Warto wspomnieć o kosztach.
+04:32 Subskrypcja narzędzia AI,
+które umożliwia takie automatyczne tagowanie
+04:35 wynosi 200 dolarów miesięcznie.
+04:37 W zamian firma oszczędza czas dwóch etatów,
+co przynosi natychmiastowy zwrot z inwestycji.
+04:42 Ale nie chodzi tylko o koszty.
+04:44 Dzięki poprawie jakości tagów
+klienci są bardziej zadowoleni, a sprzedaż rośnie.
+04:48 To pokazuje, jak zastosowanie AI
+może rozwiązać realne, biznesowe problemy
+04:53 w sposób szybki i efektywny.
+04:55 Ten przykład doskonale ilustruje,
+że AI nie musi być skomplikowane,
+04:58 aby przyniosło wymierne korzyści.
+05:00 Wdrożenie nie wymagało wielomiesięcznych
+przygotowań czy skomplikowanego kodowania.
+05:04 Wystarczyły odpowiednie dane,
+zrozumienie problemu i prosty system AI,
+05:07 który przejął powtarzalne zadania.
+05:09 Firma zyskała czas,
+poprawiła jakość swojej obsługi
+05:13 i zrobiła krok w stronę nowoczesności.
+05:15 Wszystko to za koszt niższy
+niż pensja jednego pracownika.
+05:18 To jest właśnie siła automatyzacji
+z wykorzystaniem sztucznej inteligencji.
+05:22 Zamiana żmudnej pracy na szybkie,
+precyzyjne i skalowalne rozwiązania,
+05:25 które pozwalają firmom
+skupić się na tym, co naprawdę ważne –
+05:28 obsłudze klientów i rozwoju biznesu.
+05:31 Kolejny przykład.
+Sklep meblowy, który działa głównie online.
+05:34 Codziennie mierzy się
+z klasycznym problemem w marketingu –
+05:37 jak przyciągnąć klientów do powrotu
+i zakupu kolejnych produktów?
+05:41 Ich głównym narzędziem
+komunikacji z klientami jest newsletter.
+05:45 I choć regularnie go wysyłają, efekty są mizerne.
+05:48 Dlaczego?
+Każdy klient dostaje tę samą wiadomość.
+05:52 Bez względu na to, czy ostatnio kupił
+stół jadalniany, sofę czy dekorację do salonu,
+05:57 wszyscy otrzymują tę samą ofertę.
+06:00 Właściciele sklepu spędzają
+godzinę tygodniowo na przygotowywaniu treści,
+06:04 które nikogo szczególnie nie interesują.
+06:07 Konwersja na zakup wynosi 1%.
+06:09 Innymi słowy, jeden na stu odbiorców
+otwiera newsletter i faktycznie coś kupuje.
+06:15 Frustracja jest ogromna,
+bo przecież wysyłają te maile,
+06:18 ale nic się nie dzieje.
+06:20 I wtedy postanawiają wypróbować AI.
+06:22 Zamiast jednego uniwersalnego maila,
+AI generuje trzy różne wersje newslettera.
+06:28 Jak to działa?
+06:29 Sklep wykorzystuje dane
+o historii zakupów swoich klientów.
+06:32 Wiemy na przykład,
+że Ania kupiła sofę,
+06:34 Michał zestaw ogrodowy,
+a Kasia interesuje się dodatkami do kuchni.
+06:39 AI analizuje te dane i przygotowuje
+wiadomości dopasowane do ich preferencji.
+06:43 Ania otrzymuje propozycje poduszek
+i koców pasujących do nowej sofy.
+06:47 Michał widzi promocję na parasole ogrodowe,
+06:50 a Kasia dostaje ofertę eleganckich kubków
+i akcesoriów do gotowania.
+06:53 I co się dzieje?
+06:55 Przygotowanie tych wiadomości
+zajmuje teraz 15 minut,
+06:57 znacznie mniej niż wcześniej.
+06:59 Ale co najważniejsze,
+konwersja rośnie do 4%.
+07:02 To czterokrotny wzrost sprzedaży
+przy tej samej liczbie wysłanych maili.
+07:05 Efekt jest oszałamiający.
+07:07 Sklep nie tylko oszczędza czas,
+ale także zauważa znaczący wzrost przychodów.
+07:10 Klienci są zadowoleni,
+bo otrzymują oferty,
+07:13 które naprawdę ich interesują,
+07:15 a sklep widzi,
+że personalizacja opłaca się nie tylko w teorii.
+07:20 Brzmi świetnie, ale jak to działa?
+07:22 Jak takie wdrożenie
+mogłoby wyglądać w mojej firmie?
+07:25 Pozwólcie, że wyjaśnię krok po kroku.
+07:27 Pierwszym krokiem
+jest przygotowanie bazy danych klientów.
+07:30 To oznacza analizę ich historii zakupów.
+07:32 Na przykład, które produkty kupowali,
+jakie kategorie ich interesują,
+07:36 kiedy dokonali ostatniego zakupu.
+07:38 Na tej podstawie możemy podzielić klientów
+na grupy o podobnych zainteresowaniach.
+07:43 To trochę jak organizowanie imprezy.
+07:45 Najpierw musimy zrozumieć,
+kto lubi jazz, a kto techno,
+07:48 żeby każdy dobrze się bawił.
+07:49 Następnie tworzymy prosty szablon newslettera.
+07:52 To szablon, który AI będzie modyfikować
+w zależności od grupy odbiorców.
+07:56 Powinien on zawierać powitanie,
+nawiązanie do poprzednich zakupów,
+08:00 rekomendacje kilku produktów
+oraz jasne wezwanie do działania,
+08:03 na przykład sprawdź naszą ofertę.
+08:05 Ale kluczem jest tu personalizacja.
+08:08 Klient musi poczuć,
+że ten mail został napisany właśnie dla niego.
+08:12 Kiedy mamy już dane i szablon,
+08:15 prosimy AI o wygenerowanie
+różnych wersji newslettera.
+08:18 Możemy na przykład powiedzieć –
+stwórz trzy warianty dla klientów
+08:22 zainteresowanych salonem, ogrodem i kuchnią.
+08:25 AI szybko wygeneruje te wersje
+bazując na dostarczonych danych.
+08:28 Naszym zadaniem jest jedynie sprawdzenie,
+czy wszystko wygląda dobrze
+08:32 i dopracowanie szczegółów.
+08:34 Na końcu wysyłamy newsletter
+i obserwujemy wyniki.
+08:37 Co było najbardziej skuteczne?
+08:39 Jakie wersje przyciągnęły największą uwagę?
+08:41 To nie jest jednorazowa akcja.
+08:43 Za każdym razem uczymy się czegoś nowego,
+08:45 co pozwala jeszcze bardziej
+dopasować komunikację do klientów.
+08:49 Prosty proces,
+a rezultaty mogą być spektakularne.
+08:55 Kolejny przykład pokazuje, jak AI
+może pomóc firmom przekroczyć bariery językowe.
+08:59 Wyobraźcie sobie sklep internetowy,
+który zaczyna przyciągać klientów z Chin.
+09:04 Problem w tym, że obsługa klienta
+działa tylko po polsku i angielsku.
+09:07 Co się dzieje?
+09:08 Klienci próbują pisać po angielsku,
+co dla wielu z nich nie jest wygodne,
+09:12 a czasem wręcz niemożliwe.
+09:14 Przez co 30% zapytań
+w ogóle nie jest realizowanych,
+09:17 a klienci rezygnują z zakupów.
+09:19 Dodatkowo czas odpowiedzi wynosi ponad 24 godziny,
+bo zapytania trzeba tłumaczyć ręcznie.
+09:25 Tutaj wkracza AI.
+09:27 Firma wdraża system, który automatycznie tłumaczy
+pytania klientów z chińskiego na angielski,
+09:32 generuje odpowiedzi
+i tłumaczy je z powrotem na chiński.
+09:36 Dzięki temu cały proces trwa kilka minut,
+a klient otrzymuje odpowiedź w swoim języku.
+09:41 Efekt?
+09:42 Liczba klientów, którzy rezygnują z kontaktu,
+09:45 spada z 30 do 5%,
+satysfakcja klientów wzrasta o 60%,
+09:49 a czas odpowiedzi skraca się
+z jednego dnia do kilku minut.
+09:52 Firma nie tylko zwiększa sprzedaż,
+ale także buduje zaufanie na nowym rynku.
+09:57 Koszty wdrożenia?
+09:58 Znikome w porównaniu do korzyści.
+10:00 To pokazuje,
+jak AI może otwierać nowe możliwości,
+10:04 których wcześniej nawet nie braliśmy pod uwagę.
+10:08 Na koniec musimy odpowiedzieć na pytanie,
+które spina te wszystkie przykłady.
+10:12 Kiedy AI naprawdę się opłaca?
+10:16 Klucz tkwi w prostym równaniu.
+10:18 Mały efekt pomnożony przez dużą skalę
+musi przewyższać koszt wdrożenia.
+10:23 Wyobraźcie sobie sytuację,
+10:25 w której odpowiedź na maila klienta
+trwa 5 minut krócej dzięki AI.
+10:29 To niewiele, prawda?
+10:31 Ale jeśli odpowiadacie na 100 maili tygodniowo,
+oszczędzacie w ten sposób 500 minut,
+10:37 czyli ponad 8 godzin pracy.
+10:38 A co, jeśli ta oszczędność kosztuje Was
+zaledwie 20 dolarów miesięcznie za subskrypcję?
+10:44 To się po prostu opłaca.
+10:46 Dlatego nie szukajmy AI,
+który zrobi wszystko.
+10:49 Szukajmy takich narzędzi,
+które zrobią jedną prostą rzecz,
+10:53 ale tysiąc razy lepiej.
+10:54 Skupmy się na konkretnych problemach
+i systematycznie je rozwiązujmy.
+10:59 To podejście, które pozwala każdej firmie,
+niezależnie od jej wielkości,
+11:03 wykorzystać potencjał sztucznej inteligencji
+w praktyczny i opłacalny sposób.

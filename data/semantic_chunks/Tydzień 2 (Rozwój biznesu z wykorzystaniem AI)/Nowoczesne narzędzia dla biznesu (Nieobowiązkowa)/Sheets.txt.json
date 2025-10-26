@@ -1,0 +1,505 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Sheets.txt",
+    "chunks_number": 10,
+    "segments_source_count": 75
+  },
+  "chunking_config": {
+    "initial_segments": 75,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "To teraz nadeszła pora na Arkusze googlowe, generowanie danych, analizę danych, tworzenie wykresów, modyfikowanie danych, tworzenie formuł czy formuł AI-owych, czyli to, na co na pewno większość z Was też czekała, bo nie ukrywajmy, Arkusze zawsze są narzędziem, o które każdy pyta. I Arkusze, a przede wszystkim te, które zawierają w sobie ogromne ilości danych, bardzo często są narzędziami, które są dość ciężkie do zrozumienia, mają wysoki próg wejścia i żeby być ekspertem w Arkuszach Kalkulacyjnych, trzeba naprawdę dużo czasu spędzić nad nauką. I tu myślę, że Gemini będzie w stanie Wam naprawdę bardzo mocno pomóc, ponieważ już nie będziecie musieli być ekspertami w pisaniu różnych formuł „jeżeli”, „vlookup-ów” i tak dalej, tylko będziecie mogli w side panelu zapytać o wyciągnięcie dla Was konkretnych wniosków, przefiltrowanie, przeanalizowanie danych, czy też wygenerowanie konkretnej formuły, którą macie na myśli i Gemini będzie Wam w tym pomagał. Zobaczmy, jak to będzie mogło wyglądać, natomiast żeby do tego dojść i żeby móc dane analizować, musimy zacząć od tego, żeby jakieś dane tutaj w tym Arkuszu mieć. Dlatego zobaczcie, że po prawej stronie pojawia nam się pasek boczny mówiący o różnego typu tabelkach, które możemy wstawić.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 25.0,
+          "text": "To teraz nadeszła pora na Arkusze googlowe, generowanie danych, analizę danych, tworzenie wykresów, modyfikowanie danych, tworzenie formuł czy formuł AI-owych, czyli to, na co na pewno większość z Was też czekała, bo nie ukrywajmy, Arkusze zawsze są narzędziem, o które każdy pyta."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 44.0,
+          "text": "I Arkusze, a przede wszystkim te, które zawierają w sobie ogromne ilości danych, bardzo często są narzędziami, które są dość ciężkie do zrozumienia, mają wysoki próg wejścia i żeby być ekspertem w Arkuszach Kalkulacyjnych, trzeba naprawdę dużo czasu spędzić nad nauką."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 72.0,
+          "text": "I tu myślę, że Gemini będzie w stanie Wam naprawdę bardzo mocno pomóc, ponieważ już nie będziecie musieli być ekspertami w pisaniu różnych formuł „jeżeli”, „vlookup-ów” i tak dalej, tylko będziecie mogli w side panelu zapytać o wyciągnięcie dla Was konkretnych wniosków, przefiltrowanie, przeanalizowanie danych, czy też wygenerowanie konkretnej formuły, którą macie na myśli i Gemini będzie Wam w tym pomagał."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 84.0,
+          "text": "Zobaczmy, jak to będzie mogło wyglądać, natomiast żeby do tego dojść i żeby móc dane analizować, musimy zacząć od tego, żeby jakieś dane tutaj w tym Arkuszu mieć."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 94.0,
+          "text": "Dlatego zobaczcie, że po prawej stronie pojawia nam się pasek boczny mówiący o różnego typu tabelkach, które możemy wstawić."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 184.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:04",
+      "text": "Możemy tutaj wrzucić sobie zbiór różnego typu feedbacku, możemy zrobić sobie klasyfikację różnego typu wydatków, możemy stworzyć sobie tabelę, która będzie nam pomagała w generowaniu różnego typu kampanii marketingowych reklam, odpowiedzi do maili, podsumowywania różnych spotkań, które mieliśmy, jakieś puste. I tu na dole mamy jeszcze więcej kategorii, która daje nam ogrom dodatkowych szablonów, tabelek, których możemy wykorzystać. Plus możemy też u góry kliknąć na „Pomóż mi stworzyć tabelę” i wykorzystując tę funkcjonalność możemy promptem poprosić o dowolną tabelę, która nas interesuje. Więc przykładowo poprosimy o coś takiego. Potrzebuję tabelę podsumowującą, jakie rodzaje psów, jakie ilości, żyją w różnych krajach europejskich. Literówka, to już poprawiamy, Enter. I Gemini teraz przeszuka informacje z Internetu i podsumuje mi jakąś tabelkę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 117.0,
+          "text": "Możemy tutaj wrzucić sobie zbiór różnego typu feedbacku, możemy zrobić sobie klasyfikację różnego typu wydatków, możemy stworzyć sobie tabelę, która będzie nam pomagała w generowaniu różnego typu kampanii marketingowych reklam, odpowiedzi do maili, podsumowywania różnych spotkań, które mieliśmy, jakieś puste."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 123.0,
+          "text": "I tu na dole mamy jeszcze więcej kategorii, która daje nam ogrom dodatkowych szablonów, tabelek, których możemy wykorzystać."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 135.0,
+          "text": "Plus możemy też u góry kliknąć na „Pomóż mi stworzyć tabelę” i wykorzystując tę funkcjonalność możemy promptem poprosić o dowolną tabelę, która nas interesuje."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 163.0,
+          "text": "Więc przykładowo poprosimy o coś takiego."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 173.0,
+          "text": "Potrzebuję tabelę podsumowującą, jakie rodzaje psów, jakie ilości, żyją w różnych krajach europejskich."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 178.0,
+          "text": "Literówka, to już poprawiamy, Enter."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 184.0,
+          "text": "I Gemini teraz przeszuka informacje z Internetu i podsumuje mi jakąś tabelkę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 184.0,
+      "end_seconds": 274.0,
+      "start_time": "00:03:04",
+      "end_time": "00:04:34",
+      "text": "To jest dość prosta tabelka. Możemy ewentualnie spróbować wygenerować ją ponownie, jeżeli nam się nie podoba. Natomiast myślę, że na potrzeby dzisiejszego ćwiczenia to nam w zupełności wystarczy. W ramach tej tabeli widzimy w jakim kraju, jakie mamy najpopularniejsze rasy psów, w jakich ilościach wyestymowane, jakie są najczęściej używane imiona itd. Teraz możemy pójść krok dalej i możemy przykładowo poprosić Gemini'a, żeby stworzył nam jakiś wykres. Przygotuj wykres podsumowujący, ile psów mamy w różnych krajach. Dość prosty wykres, bazując na tych ilościach danych, ale nie chodzi o to, jak jest prosty wykres, chodzi o to, w jaki sposób został stworzony. Zobaczcie, że wykres, który nam się tutaj pojawił, mamy w pełni interaktywny. Możemy go wstawić, umieścić tutaj w dowolnym miejscu, które nas interesuje w ramach naszego Arkusza, tak żebyśmy widzieli, co się dzieje. Została wstawiona nowa zakładka, w której mamy dane wyekstraktowane i mamy ten konkretny wykres, który możemy zmodyfikować. Zjeżdżając na dół zobaczymy też podsumowanie mówiące, jakie dane zostały znalezione i dlaczego tak.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 186.0,
+          "text": "To jest dość prosta tabelka."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 190.0,
+          "text": "Możemy ewentualnie spróbować wygenerować ją ponownie, jeżeli nam się nie podoba."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 197.0,
+          "text": "Natomiast myślę, że na potrzeby dzisiejszego ćwiczenia to nam w zupełności wystarczy."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 210.0,
+          "text": "W ramach tej tabeli widzimy w jakim kraju, jakie mamy najpopularniejsze rasy psów, w jakich ilościach wyestymowane, jakie są najczęściej używane imiona itd."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 234.0,
+          "text": "Teraz możemy pójść krok dalej i możemy przykładowo poprosić Gemini'a, żeby stworzył nam jakiś wykres."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 238.0,
+          "text": "Przygotuj wykres podsumowujący, ile psów mamy w różnych krajach."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 247.0,
+          "text": "Dość prosty wykres, bazując na tych ilościach danych, ale nie chodzi o to, jak jest prosty wykres, chodzi o to, w jaki sposób został stworzony."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 252.0,
+          "text": "Zobaczcie, że wykres, który nam się tutaj pojawił, mamy w pełni interaktywny."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 260.0,
+          "text": "Możemy go wstawić, umieścić tutaj w dowolnym miejscu, które nas interesuje w ramach naszego Arkusza, tak żebyśmy widzieli, co się dzieje."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 267.0,
+          "text": "Została wstawiona nowa zakładka, w której mamy dane wyekstraktowane i mamy ten konkretny wykres, który możemy zmodyfikować."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 274.0,
+          "text": "Zjeżdżając na dół zobaczymy też podsumowanie mówiące, jakie dane zostały znalezione i dlaczego tak."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 274.0,
+      "end_seconds": 352.0,
+      "start_time": "00:04:34",
+      "end_time": "00:05:52",
+      "text": "Ale najważniejsze w tym wszystkim jest to, co znajduje się tutaj u góry, pod tą malutką ikonką strzałki i napisem Analysis Steps. Zobaczcie, że rozwijając to zobaczymy w jaki sposób Gemini analizowało dane. Zobaczymy, że żeby stworzyć tą summaryzację, Gemini używało funkcjonalności df.info() i floatów64 i później robiło różne inne rzeczy. Co to tak naprawdę znaczy? Tu mamy taką ikonkę Show Code. Zobaczcie, że w tym miejscu wyświetla nam się kod w Pythonie używający biblioteki Pandas. Jak pamiętacie historycznie, pojawiały się pierwsze modele GenAI, to te modele miały duże problemy z matematyką. Od samego początku były świetnymi humanistami, pisały piosenki, wierszyki, analizowały treści itd., ale jak pytaliśmy o 2 plus 2, bardzo często wychodziło 5. Ponieważ te modele były uczone na danych, które były danymi słownymi. W ramach Arkuszy Kalkulacyjnych nie możemy pozwolić sobie na to, żeby jakikolwiek model dokonał albo jakiejś halucynacji, albo podał nam nieprawidłowe dane.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 284.0,
+          "text": "Ale najważniejsze w tym wszystkim jest to, co znajduje się tutaj u góry, pod tą malutką ikonką strzałki i napisem Analysis Steps."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 290.0,
+          "text": "Zobaczcie, że rozwijając to zobaczymy w jaki sposób Gemini analizowało dane."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 302.0,
+          "text": "Zobaczymy, że żeby stworzyć tą summaryzację, Gemini używało funkcjonalności df.info() i floatów64 i później robiło różne inne rzeczy."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 306.0,
+          "text": "Co to tak naprawdę znaczy?"
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 309.0,
+          "text": "Tu mamy taką ikonkę Show Code."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 315.0,
+          "text": "Zobaczcie, że w tym miejscu wyświetla nam się kod w Pythonie używający biblioteki Pandas."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 325.0,
+          "text": "Jak pamiętacie historycznie, pojawiały się pierwsze modele GenAI, to te modele miały duże problemy z matematyką."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 336.0,
+          "text": "Od samego początku były świetnymi humanistami, pisały piosenki, wierszyki, analizowały treści itd., ale jak pytaliśmy o 2 plus 2, bardzo często wychodziło 5."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 340.0,
+          "text": "Ponieważ te modele były uczone na danych, które były danymi słownymi."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 352.0,
+          "text": "W ramach Arkuszy Kalkulacyjnych nie możemy pozwolić sobie na to, żeby jakikolwiek model dokonał albo jakiejś halucynacji, albo podał nam nieprawidłowe dane."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 352.0,
+      "end_seconds": 441.0,
+      "start_time": "00:05:52",
+      "end_time": "00:07:21",
+      "text": "Dlatego przyjęliśmy tego typu podejście, że zamiast edukować model, jak ma odpowiadać na konkretnego rodzaju dane cyfrowe, nauczyliśmy model jak ma używać narzędzi. I w tym konkretnym wypadku daliśmy modelowi Pythona, daliśmy modelowi biblioteki takie jak Pandas, które są bardzo często używane przez analityków biznesowych i zobaczcie, że teraz nieważne, ile tych danych by tam finalnie było, jak bardzo skomplikowana byłaby to tabela i jakie powiązania analizy Gemini musiałoby wykonać, to Gemini zrozumie jak to zrobić, wygeneruje do tego kod, który bezpośrednio będzie odpowiedzialny za przeanalizowanie danych i dopiero wtedy ten kod zostanie uruchomiony na Waszych danych i wygeneruje Wam na przykład w tym wypadku wykres, w innym wypadku to może być jakieś podsumowanie, analiza, raport, cokolwiek innego sobie zażyczycie. Więc to jest super z perspektywy zachowania jak najwyższej jakości i uniknięcia halucynacji. Nadal może się zdarzyć oczywiście, że Gemini użyje narzędzia w zły sposób, będzie jakiś błąd i ten wykres przykładowo pokaże Wam nie to, co potrzebujecie, ale w takim wypadku dajcie znać Geminiowi, że mieliście na myśli coś innego. Będzie w stanie Wam poprawić ten kod, pod spodem wygenerować ponownie i bardzo często uzyskacie o wiele lepszy wynik.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 352.0,
+          "end_seconds": 365.0,
+          "text": "Dlatego przyjęliśmy tego typu podejście, że zamiast edukować model, jak ma odpowiadać na konkretnego rodzaju dane cyfrowe, nauczyliśmy model jak ma używać narzędzi."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 411.0,
+          "text": "I w tym konkretnym wypadku daliśmy modelowi Pythona, daliśmy modelowi biblioteki takie jak Pandas, które są bardzo często używane przez analityków biznesowych i zobaczcie, że teraz nieważne, ile tych danych by tam finalnie było, jak bardzo skomplikowana byłaby to tabela i jakie powiązania analizy Gemini musiałoby wykonać, to Gemini zrozumie jak to zrobić, wygeneruje do tego kod, który bezpośrednio będzie odpowiedzialny za przeanalizowanie danych i dopiero wtedy ten kod zostanie uruchomiony na Waszych danych i wygeneruje Wam na przykład w tym wypadku wykres, w innym wypadku to może być jakieś podsumowanie, analiza, raport, cokolwiek innego sobie zażyczycie."
+        },
+        {
+          "start_seconds": 411.0,
+          "end_seconds": 419.0,
+          "text": "Więc to jest super z perspektywy zachowania jak najwyższej jakości i uniknięcia halucynacji."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 433.0,
+          "text": "Nadal może się zdarzyć oczywiście, że Gemini użyje narzędzia w zły sposób, będzie jakiś błąd i ten wykres przykładowo pokaże Wam nie to, co potrzebujecie, ale w takim wypadku dajcie znać Geminiowi, że mieliście na myśli coś innego."
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 441.0,
+          "text": "Będzie w stanie Wam poprawić ten kod, pod spodem wygenerować ponownie i bardzo często uzyskacie o wiele lepszy wynik."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 441.0,
+      "end_seconds": 523.0,
+      "start_time": "00:07:21",
+      "end_time": "00:08:43",
+      "text": "Pamiętajcie też, że jak promptujecie, to bardzo ważne jest opisanie w promptcie pełnego kontekstu, persony, formatu i tych wszystkich elementów, które potrzebujecie, żeby zawęzić informacje, które AI będzie dla Was tworzył. Zrobiliśmy taki wewnętrzny research i ten research pokazał, że większość ludzi pisze prompty długie na około 8 słów. 8 słów to jest niewiele. Gdzie okazuje się, że najbardziej optymalne prompty dające najlepsze wyniki, to są prompty na około 23 słowa. Więc czasami warto poświęcić parę sekund dłużej, opisać w tym zdaniu dokładnie to, czego potrzebujecie i uzyskać o wiele lepsze wyniki, niż później po napisaniu krótkiego prompta spędzać parę iteracji na poprawianie i dochodzenie do punktu, w którym mogliście się znaleźć od samego początku, gdybyście dopisali dwa zdania na przykład więcej. Zobaczmy inne zastosowania Gemini w Arkuszach. Wróćmy do tej głównej tabelki, w której byliśmy wcześniej. I na przykład chciałbym mieć formułę, która mi powie, jaka rasa jest rasą występującą najczęściej. Mogę w takim wypadku napisać prompta.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 457.0,
+          "text": "Pamiętajcie też, że jak promptujecie, to bardzo ważne jest opisanie w promptcie pełnego kontekstu, persony, formatu i tych wszystkich elementów, które potrzebujecie, żeby zawęzić informacje, które AI będzie dla Was tworzył."
+        },
+        {
+          "start_seconds": 457.0,
+          "end_seconds": 466.0,
+          "text": "Zrobiliśmy taki wewnętrzny research i ten research pokazał, że większość ludzi pisze prompty długie na około 8 słów."
+        },
+        {
+          "start_seconds": 466.0,
+          "end_seconds": 467.0,
+          "text": "8 słów to jest niewiele."
+        },
+        {
+          "start_seconds": 467.0,
+          "end_seconds": 476.0,
+          "text": "Gdzie okazuje się, że najbardziej optymalne prompty dające najlepsze wyniki, to są prompty na około 23 słowa."
+        },
+        {
+          "start_seconds": 476.0,
+          "end_seconds": 500.0,
+          "text": "Więc czasami warto poświęcić parę sekund dłużej, opisać w tym zdaniu dokładnie to, czego potrzebujecie i uzyskać o wiele lepsze wyniki, niż później po napisaniu krótkiego prompta spędzać parę iteracji na poprawianie i dochodzenie do punktu, w którym mogliście się znaleźć od samego początku, gdybyście dopisali dwa zdania na przykład więcej."
+        },
+        {
+          "start_seconds": 500.0,
+          "end_seconds": 504.0,
+          "text": "Zobaczmy inne zastosowania Gemini w Arkuszach."
+        },
+        {
+          "start_seconds": 504.0,
+          "end_seconds": 509.0,
+          "text": "Wróćmy do tej głównej tabelki, w której byliśmy wcześniej."
+        },
+        {
+          "start_seconds": 509.0,
+          "end_seconds": 520.0,
+          "text": "I na przykład chciałbym mieć formułę, która mi powie, jaka rasa jest rasą występującą najczęściej."
+        },
+        {
+          "start_seconds": 520.0,
+          "end_seconds": 523.0,
+          "text": "Mogę w takim wypadku napisać prompta."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 523.0,
+      "end_seconds": 604.0,
+      "start_time": "00:08:43",
+      "end_time": "00:10:04",
+      "text": "I need… Potrzebuję formuły, która pokaże mi, jaka rasa psów jest najpopularniejszą. Zobaczcie, że automatycznie Gemini powiedziało mi, że wynikiem tej formuły będzie Labrador, a formuła, której potrzebuję, to jest tego typu formuła. Więc teraz mogę wstawić tę formułę do Arkusza w miejscu, którego oczekuję i wiem, że jeżeli nawet dane w przyszłości będą się zmieniały, to w tym momencie będę miał formułę, która będzie do tego podchodziła dynamicznie, będzie się aktualizowała i będzie mi te dane poprawiała. Inną rzeczą, do której możemy wykorzystać Gemini, jest też np. wprowadzanie zmian do tabelki, którą tutaj mamy, np. w formie formatowania warunkowego. Możemy powiedzieć coś takiego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 523.0,
+          "end_seconds": 545.0,
+          "text": "I need… Potrzebuję formuły, która pokaże mi, jaka rasa psów jest najpopularniejszą."
+        },
+        {
+          "start_seconds": 545.0,
+          "end_seconds": 555.0,
+          "text": "Zobaczcie, że automatycznie Gemini powiedziało mi, że wynikiem tej formuły będzie Labrador, a formuła, której potrzebuję, to jest tego typu formuła."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 572.0,
+          "text": "Więc teraz mogę wstawić tę formułę do Arkusza w miejscu, którego oczekuję i wiem, że jeżeli nawet dane w przyszłości będą się zmieniały, to w tym momencie będę miał formułę, która będzie do tego podchodziła dynamicznie, będzie się aktualizowała i będzie mi te dane poprawiała."
+        },
+        {
+          "start_seconds": 572.0,
+          "end_seconds": 583.0,
+          "text": "Inną rzeczą, do której możemy wykorzystać Gemini, jest też np. wprowadzanie zmian do tabelki, którą tutaj mamy, np. w formie formatowania warunkowego."
+        },
+        {
+          "start_seconds": 583.0,
+          "end_seconds": 604.0,
+          "text": "Możemy powiedzieć coś takiego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 604.0,
+      "end_seconds": 691.0,
+      "start_time": "00:10:04",
+      "end_time": "00:11:31",
+      "text": "Potrzebuję, żeby wiersze, w których liczba psów jest większa niż podana cyfra, były zaznaczone na zielono. Nie muszę odwoływać się do panelu formatowania warunkowego, tworzyć tego ręcznie, tylko zobaczcie, napisałem prompta, Gemini zasugerowało, ok, tu jest plan, jak to powinno wyglądać, czyli będzie formatowanie warunkowe zaaplikowane do komórek A2 do F7 i reguła będzie działała w taki sposób. W tym momencie reguła została wrzucona i już widzimy, że te konkretne wiersze zostały pokolorowane na zielono. Możemy oczywiście dalej wykonywać funkcje analityczne, porównujące dane, generujące nam dodatkowe dane itd. Możliwości są w tym side panelu podobne jak i w każdych innych. Możemy się odwoływać do innych plików i generować różne rzeczy bazując na tamtych plikach. Ale zobaczmy, co jest jeszcze unikatowe dla Arkuszy. Możemy jeszcze, jak mamy taką tabelkę, wstawić na przykład po prawej stronie komórkę, wstawić całą kolumnę AI-ową. Klikam tu, pojawia mi się formuła „=AI()” i możemy w tym miejscu, w pierwszym parametrze podać prompta do tej formuły, w drugim parametrze wskazać zakres danych, do jakiego ten prompt ma się odwoływać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 604.0,
+          "end_seconds": 615.0,
+          "text": "Potrzebuję, żeby wiersze, w których liczba psów jest większa niż podana cyfra, były zaznaczone na zielono."
+        },
+        {
+          "start_seconds": 615.0,
+          "end_seconds": 638.0,
+          "text": "Nie muszę odwoływać się do panelu formatowania warunkowego, tworzyć tego ręcznie, tylko zobaczcie, napisałem prompta, Gemini zasugerowało, ok, tu jest plan, jak to powinno wyglądać, czyli będzie formatowanie warunkowe zaaplikowane do komórek A2 do F7 i reguła będzie działała w taki sposób."
+        },
+        {
+          "start_seconds": 638.0,
+          "end_seconds": 644.0,
+          "text": "W tym momencie reguła została wrzucona i już widzimy, że te konkretne wiersze zostały pokolorowane na zielono."
+        },
+        {
+          "start_seconds": 644.0,
+          "end_seconds": 651.0,
+          "text": "Możemy oczywiście dalej wykonywać funkcje analityczne, porównujące dane, generujące nam dodatkowe dane itd."
+        },
+        {
+          "start_seconds": 651.0,
+          "end_seconds": 655.0,
+          "text": "Możliwości są w tym side panelu podobne jak i w każdych innych."
+        },
+        {
+          "start_seconds": 655.0,
+          "end_seconds": 661.0,
+          "text": "Możemy się odwoływać do innych plików i generować różne rzeczy bazując na tamtych plikach."
+        },
+        {
+          "start_seconds": 661.0,
+          "end_seconds": 664.0,
+          "text": "Ale zobaczmy, co jest jeszcze unikatowe dla Arkuszy."
+        },
+        {
+          "start_seconds": 664.0,
+          "end_seconds": 675.0,
+          "text": "Możemy jeszcze, jak mamy taką tabelkę, wstawić na przykład po prawej stronie komórkę, wstawić całą kolumnę AI-ową."
+        },
+        {
+          "start_seconds": 675.0,
+          "end_seconds": 691.0,
+          "text": "Klikam tu, pojawia mi się formuła „=AI()” i możemy w tym miejscu, w pierwszym parametrze podać prompta do tej formuły, w drugim parametrze wskazać zakres danych, do jakiego ten prompt ma się odwoływać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 691.0,
+      "end_seconds": 779.0,
+      "start_time": "00:11:31",
+      "end_time": "00:12:59",
+      "text": "Czyli przykładowo możemy powiedzieć… Chcę mieć krótki wierszyk odnośnie tej rasy psów, z rymami, po polsku i wskazuję, że interesuje mnie ta rasa, czyli odwołuję się do komórki, wciskam Enter, podpowiada mi się Auto-fill, zgadzam się. Zostały uzupełnione wszystkie komórki, rozszerzam. I zobaczcie, że od razu wygenerowały nam się wierszyki dla poszczególnych ras psów. I w ten sposób możemy generować sobie teksty, ale też możecie analizować dane. Możecie wyciągać dodatkowe informacje, czyli jeżeli przykładowo mielibyście tutaj listę Waszych klientów, to możecie poprosić Gemini o uzupełnienie adresów ich stron internetowych, czy być może nawet numerów NIP, adresów fizycznych, profilów działalności, czy jeszcze innych elementów. Gemini może odnosić się do Internetu, jak i do Waszych danych, które macie zlokalizowane na Dysku Google i na ich bazie generować wam odpowiedzi do poszczególnych danych, o które tutaj poprosicie i które wspomnicie w tej formule. Więc to jest bardzo fajna formuła, warto jej używać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 691.0,
+          "end_seconds": 726.0,
+          "text": "Czyli przykładowo możemy powiedzieć… Chcę mieć krótki wierszyk odnośnie tej rasy psów, z rymami, po polsku i wskazuję, że interesuje mnie ta rasa, czyli odwołuję się do komórki, wciskam Enter, podpowiada mi się Auto-fill, zgadzam się."
+        },
+        {
+          "start_seconds": 726.0,
+          "end_seconds": 731.0,
+          "text": "Zostały uzupełnione wszystkie komórki, rozszerzam."
+        },
+        {
+          "start_seconds": 731.0,
+          "end_seconds": 737.0,
+          "text": "I zobaczcie, że od razu wygenerowały nam się wierszyki dla poszczególnych ras psów."
+        },
+        {
+          "start_seconds": 737.0,
+          "end_seconds": 742.0,
+          "text": "I w ten sposób możemy generować sobie teksty, ale też możecie analizować dane."
+        },
+        {
+          "start_seconds": 742.0,
+          "end_seconds": 760.0,
+          "text": "Możecie wyciągać dodatkowe informacje, czyli jeżeli przykładowo mielibyście tutaj listę Waszych klientów, to możecie poprosić Gemini o uzupełnienie adresów ich stron internetowych, czy być może nawet numerów NIP, adresów fizycznych, profilów działalności, czy jeszcze innych elementów."
+        },
+        {
+          "start_seconds": 760.0,
+          "end_seconds": 776.0,
+          "text": "Gemini może odnosić się do Internetu, jak i do Waszych danych, które macie zlokalizowane na Dysku Google i na ich bazie generować wam odpowiedzi do poszczególnych danych, o które tutaj poprosicie i które wspomnicie w tej formule."
+        },
+        {
+          "start_seconds": 776.0,
+          "end_seconds": 779.0,
+          "text": "Więc to jest bardzo fajna formuła, warto jej używać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 779.0,
+      "end_seconds": 847.0,
+      "start_time": "00:12:59",
+      "end_time": "00:14:07",
+      "text": "Na moment nagrywania tej lekcji ta formuła będzie dla was widoczna i dostępna, tylko wtedy, jeżeli macie cały interfejs Workspace'a ustawiony na angielski. To się zmieni w niedługiej przyszłości. Natomiast jeżeli jeszcze podczas oglądania tej lekcji nie widzicie tej formuły „=AI()”, to po prostu zmieńcie język Waszego konta na angielski. Formuła się dla Was pojawi, ale jak widzicie w prompcie możecie powiedzieć, żeby odpowiedź zrobiło Wam po polsku, ona się wtedy wyświetli, wygeneruje po polsku, tak więc efekt uzyskacie taki, jaki będziecie chcieć, a ja myślę, że lepiej mieć interfejs po angielsku, a mieć już dzisiaj dostępną pełną funkcjonalność Gemini, niż używać interfejsu po polsku i żeby nam tam czegoś brakowało. I to jest tyle, jeżeli chodzi o Arkusze Kalkulacyjne. Znowu zakres wielu prostych małych funkcjonalności, ale jak je w odpowiedni sposób ze sobą połączycie, to może wam ta funkcjonalność naprawdę w bardzo fajny sposób pomóc w codziennej pracy z Arkuszami. A teraz przejdźmy do Prezentacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 779.0,
+          "end_seconds": 790.0,
+          "text": "Na moment nagrywania tej lekcji ta formuła będzie dla was widoczna i dostępna, tylko wtedy, jeżeli macie cały interfejs Workspace'a ustawiony na angielski."
+        },
+        {
+          "start_seconds": 790.0,
+          "end_seconds": 792.0,
+          "text": "To się zmieni w niedługiej przyszłości."
+        },
+        {
+          "start_seconds": 792.0,
+          "end_seconds": 801.0,
+          "text": "Natomiast jeżeli jeszcze podczas oglądania tej lekcji nie widzicie tej formuły „=AI()”, to po prostu zmieńcie język Waszego konta na angielski."
+        },
+        {
+          "start_seconds": 801.0,
+          "end_seconds": 823.0,
+          "text": "Formuła się dla Was pojawi, ale jak widzicie w prompcie możecie powiedzieć, żeby odpowiedź zrobiło Wam po polsku, ona się wtedy wyświetli, wygeneruje po polsku, tak więc efekt uzyskacie taki, jaki będziecie chcieć, a ja myślę, że lepiej mieć interfejs po angielsku, a mieć już dzisiaj dostępną pełną funkcjonalność Gemini, niż używać interfejsu po polsku i żeby nam tam czegoś brakowało."
+        },
+        {
+          "start_seconds": 823.0,
+          "end_seconds": 826.0,
+          "text": "I to jest tyle, jeżeli chodzi o Arkusze Kalkulacyjne."
+        },
+        {
+          "start_seconds": 826.0,
+          "end_seconds": 842.0,
+          "text": "Znowu zakres wielu prostych małych funkcjonalności, ale jak je w odpowiedni sposób ze sobą połączycie, to może wam ta funkcjonalność naprawdę w bardzo fajny sposób pomóc w codziennej pracy z Arkuszami."
+        },
+        {
+          "start_seconds": 842.0,
+          "end_seconds": 847.0,
+          "text": "A teraz przejdźmy do Prezentacji."
+        }
+      ]
+    }
+  ]
+}

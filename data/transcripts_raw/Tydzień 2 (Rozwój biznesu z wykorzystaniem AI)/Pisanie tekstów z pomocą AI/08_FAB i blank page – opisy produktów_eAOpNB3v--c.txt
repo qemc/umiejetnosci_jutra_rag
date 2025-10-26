@@ -1,0 +1,140 @@
+00:06 Mamy już klienta, który kliknął w reklamę.
+00:08 Czas zabrać go na stronę
+i uraczyć odpowiednim opisem produktu.
+00:13 A przy okazji
+nauczyć się nowej techniki promptowania,
+00:16 zwanej tabula rasa, czyli czysta tablica.
+00:19 Dalajlama powiedział kiedyś –
+kiedy mówisz, powtarzasz jedynie to, co już wiesz.
+00:24 Kiedy słuchasz,
+możesz się nauczyć czegoś nowego.
+00:27 Praca z asystentem AI może polegać na tym,
+że każesz mu wykonywać polecenia.
+00:32 Ale uświadom sobie,
+że masz do czynienia z maszyną,
+00:35 która wie rzeczy,
+o których ty nie masz pojęcia.
+00:38 Warto jej posłuchać.
+00:40 W technice promptowania tabula rasa
+przyjmujesz założenie, że nic nie wiesz
+00:45 i pytasz AI o wszystko.
+00:46 Dlaczego?
+00:48 Bo cała treść tej rozmowy
+zostanie w kontekście w momencie,
+00:52 kiedy wreszcie poprosisz o to,
+o co naprawdę chcesz poprosić.
+00:55 A już wiele razy powtarzałem,
+im więcej rzeczy jest w kontekście,
+01:00 na promptcie,
+tym lepsze wyniki dostaniesz.
+01:02 Spróbujmy zatem zacząć od takiego promptu.
+01:05 Jakie elementy, sekcje,
+powinien mieć dobry opis produktu?
+01:11 Widzisz już pewnie, co usiłuję zrobić.
+01:14 Pytam o poszczególne elementy spice promptu,
+01:18 czyli modelu,
+którego chcę użyć na końcu tej rozmowy.
+01:22 Mój Gemini twierdzi,
+że potrzebuje chwytliwego nagłówka,
+01:25 zaczepnego wprowadzenia,
+korzyści w centrum opisu,
+01:28 zmysłowego i obrazowego języka,
+odrobiny storytellingu,
+01:31 dowodu społecznego
+i przejrzystej specyfikacji technicznej.
+01:35 Nie wiem, czy sam wpadłbym na to wszystko.
+01:38 Opłacało się słuchać.
+01:40 Drugi prompt.
+01:41 Które firmy mają doskonałe opisy produktów?
+01:44 To kolejne pytanie z tezą.
+01:46 Usiłuję wypełnić
+element example w modelu Spice.
+01:50 Jako przykłady dostałem Apple
+i ich tysiąc piosenek w kieszeni.
+01:54 Zgadzam się w stu procentach,
+to jest doskonały nagłówek.
+01:57 Oraz dostałem Patagonię
+z ich storytellingiem o ratowaniu planety
+02:01 i długowieczności ich ubrań.
+02:03 Dostałem też Oatly
+z powodu ich poczucia humoru.
+02:07 Tego ostatniego nie znałem,
+więc znowu nauczyłem się od AI czegoś nowego.
+02:12 Łapiesz już,
+jak działa tabula rasa?
+02:14 Czas sprząc ten prompt
+z kolejną techniką copywriterską.
+02:18 A niewiele jest technik
+lepszych do opisu produktu niż FAB.
+02:22 Features, Advantages, Benefits.
+02:24 Cechy, przewagi i korzyści.
+02:27 Jeden z cytatów marketingowych brzmi –
+02:30 klient nie chce kupić młotka,
+klient chce wbić gwóźdź.
+02:33 Wychowałem się na tym cytacie.
+02:35 Pokazuje jak potężna jest różnica
+między opisywaniem produktu
+02:39 a opisywaniem korzyści,
+które ten produkt przynosi.
+02:43 Niestety to jest rzecz, z którą wielu
+marketerów i właścicieli firm sobie nie radzi,
+02:48 bo włożyli mnóstwo serca w produkt
+i ciężko im się pogodzić,
+02:53 że klientów to nie za bardzo obchodzi.
+02:55 To jak w przypadku Apple'a.
+02:57 Inżynier odpowiedzialny za iPoda
+03:00 pewnie był dumny z miniaturowego,
+odpornego na wstrząsy dysku twardego,
+03:04 który udało się wstawić do tego urządzenia.
+03:07 Ale klienci kupowali tysiąc piosenek w kieszeni.
+03:10 Model FAB bardzo często
+tłumaczy się na przykładzie wiertarki.
+03:16 Wiertarka to produkt,
+ale klient nie chce wiertarki.
+03:20 Klient chce szybko
+i bezproblemowo wywiercić dziurę w ścianie.
+03:24 Szybkość i bezproblemowość
+to są przewagi tej wiertarki.
+03:27 Po co?
+03:28 Żeby powieść na tej ścianie rodzinne zdjęcie,
+to jest korzyść.
+03:32 FAB zatem przekształca cechę,
+odpowiedź na pytanie „co to jest?”,
+03:37 w przewagę „co to robi?”,
+a na końcu w korzyść „co ja będę z tego miał?”.
+03:43 Cecha to jest obiektywna,
+mierzalna i weryfikowalna wartość.
+03:47 Półgodzinny trening
+albo puzzle składające się z 300 elementów.
+03:51 Przewaga to bezpośrednie działanie
+wynikające z danej cechy.
+03:56 Puzzle można złożyć w 1-2 wieczory,
+bo ma 300 elementów.
+04:00 Trening można łatwo zmieścić w napiętym grafiku,
+bo trwa 20 minut.
+04:06 Korzyść z kolei to jest przewaga,
+04:08 ale widziana
+z punktu widzenia konkretnego klienta.
+04:12 Puzzle pomogą Ci spędzić miło czas z dzieckiem,
+bez niepotrzebnych frustracji.
+04:16 Training daje poczucie satysfakcji
+mimo zabieganego dnia.
+04:20 Mamy to?
+04:21 W takim razie łączymy kropki.
+04:23 Oto prompt.
+04:24 Przygotuj mi prompt w modelu SPICE,
+którego zadaniem jest generowanie opisu produktu.
+04:29 Drewniane, ekologiczne klocki dla dzieci.
+04:32 Jako sekcję umieść to,
+o czym rozmawialiśmy.
+04:35 To jest bardzo ważne.
+04:36 Jako przykłady w promptcie podaj to,
+o czym rozmawialiśmy.
+04:39 Serce opisu powinno być w modelu FAB.
+04:42 Skup się na tym,
+że moje klocki są ekologiczne, wykonane z drewna.
+04:46 Przekształć to na przewagi
+i korzyści dla mojej persony,
+04:49 którą jest zabiegana,
+ale troskliwa matka.
+04:52 Pozostaje nam wykonać prompt.

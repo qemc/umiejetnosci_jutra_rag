@@ -1,0 +1,237 @@
+00:06 Dzień dobry słuchaczu,
+znowu Bartosz Majewski
+00:08 i teraz będzie lekcja na temat używania Gemini
+w kontekście przygotowywania się do spotkań.
+00:14 Zaczniemy od trzech kompetencji handlowych,
+które są właściwie podkompetencjami
+00:20 i składają się na dużą kompetencję handlową.
+00:23 Otóż jakie to są podkompetencje?
+00:25 Po pierwsze mówimy o perswazji,
+a więc o przekonywaniu innych ludzi do tego,
+00:30 żeby robili to,
+co my chcemy, żeby oni zrobili.
+00:33 Oczywiście w kontekście handlowym
+to oznacza polecanie im skutecznie produktów,
+00:38 które są dla nich właściwe
+lub usług oczywiście.
+00:40 Po drugie mówimy o wiedzy,
+a więc krótko mówiąc musimy wiedzieć,
+00:45 o co chodzi z tymi produktami
+i usługami, które sprzedajemy.
+00:49 Być może to dla Państwa będzie zaskoczenie,
+ale jest bardzo wielu handlowców na rynku,
+00:53 którzy po prostu nie rozumieją tego, co sprzedają.
+00:56 I po trzecie, empatia,
+a więc zrozumienie osoby lub osób,
+01:02 jeśli jest ich więcej,
+które są po drugiej stronie.
+01:05 Oni czegoś chcą, za coś mają premię,
+za coś mogą zostać zwolnieni,
+01:10 czegoś się boją, na coś liczą,
+01:12 mają jakieś ambicje,
+aspiracje, o coś im w życiu chodzi.
+01:15 My to wszystko jako handlowcy musimy zrozumieć.
+01:18 No i jak mamy dwa z trzech tych kompetencji,
+to już jest całkiem nieźle.
+01:23 A jak mamy trzy z trzech,
+no to jesteśmy w stanie góry przenosić.
+01:28 No i dlaczego o tym mówię?
+01:30 Otóż mówię o tym dlatego,
+że my w Casbeg jako w firmie doradczej
+01:34 przez długie lata szczyciliśmy się tym,
+że z bardzo wieloma firmami potrafimy pracować.
+01:38 I jest mnóstwo firm,
+które szczycą się tego typu dokonaniami.
+01:42 I na poziomie głębokim
+to nadal jest bardzo wartościowe,
+01:46 ale na poziomie płytkim
+jesteście w stanie za pomocą Gemini,
+01:50 przygotowując się odpowiednio do spotkań,
+01:53 brzmieć jak gdybyście rozumieli
+dużo więcej i dużo lepiej,
+01:57 niż tak naprawdę rozumiecie.
+02:00 Pozwólcie, że Wam pokażę.
+02:02 Możecie na przykład napisać –
+przygotuj mi raport na pół strony A4
+02:11 na temat wyzwań, wybierzemy sobie
+02:15 np. w branży logistycznej, czemu nie.
+02:23 Uwzględnij problemy, trendy, szanse i zagrożenia
+02:32 I pilnuj aktualności tego o czym mi mówisz.
+02:39 Załóżmy że jesteś praktykiem
+02:45 z wieloletnim doświadczeniem.
+02:50 Chcę widzieć z perspektywy właściciela firmy,
+03:00 która ma 50-100 ciężarówek.
+03:06 No i przyjmijmy na potrzeby tej dyskusji,
+03:08 że wy chcecie spotkać się
+właśnie z takim przedsiębiorcą,
+03:11 który ma 50-100 ciężarówek
+03:13 i próbujecie zrozumieć,
+o co mu w ogóle w życiu chodzi.
+03:16 Jak wygląda jego rynek?
+03:17 Jak wyglądają te jego problemy?
+03:19 Co go może boleć?
+03:21 No i okazuje się, że co?
+03:22 Cyfryzacja procesów, czyli jak wszędzie.
+03:25 Okazuje się,
+że presja cenowa ze strony konkurencji.
+03:28 To rzeczywiście w logistyce jest problem,
+oni tam mają niskie marże, to jest trudne.
+03:32 Zrównoważony rozwój.
+03:34 Okazuje się, że pojawiają się szanse w postaci
+np. inwestycji w nowoczesne technologie.
+03:40 I to rzeczywiście jest prawda.
+03:41 Specjalizacja,
+czyli uniszowienie różnego rodzaju przejazdów.
+03:47 I w końcu zaufani partnerzy
+i zacieśnianie z nimi współpracy.
+03:51 Ok, wróćmy sobie do początku,
+przyjmijmy na potrzeby tej dyskusji,
+03:55 pokazując Wam dalej,
+że Wy akurat jesteście zainteresowani tym wątkiem,
+04:01 powiedzmy,
+że niedoboru wykwalifikowanych kierowców.
+04:06 Ale powiedzmy,
+że ponieważ nie rozumiecie,
+04:21 bo przecież skąd macie rozumieć,
+próbujecie tylko wypaść na takich, co się znają,
+04:28 to poprosimy,
+żeby on wytłumaczył nam to prościej.
+04:35 Albo jeszcze prościej.
+04:43 Kierowcy są jak zawodnicy.
+04:46 No świetne.
+04:49 Jakby bardzo trudno jest nie zrozumieć.
+04:52 Pomyślcie jak to działa
+z perspektywy onboardingu handlowców.
+04:56 Jak prosto oni są
+w stanie onboardować się do firmy,
+04:59 bo oni normalnie przychodzą
+z takimi rzeczami do swoich przełożonych.
+05:03 Albo co gorsza nie przychodzą
+i wychodzą wtedy źle na spotkaniach.
+05:08 Zresztą kto słucha
+swoich handlowców na spotkaniach,
+05:12 szczególnie tych,
+którzy dopiero zaczynają,
+05:14 szczególnie tych,
+którzy są juniorami,
+05:15 którzy właśnie nie posiedli
+tej kompetencji produktowej
+05:18 i tej empatii, o której mówiłem wam we wstępie,
+05:20 no to wie,
+że to jest całkiem, całkiem wartościowe.
+05:24 Ale to jest perspektywa szerokiego rynku,
+05:27 a Wy jesteście w stanie sprowadzić to
+do poziomu naprawdę niezłego szczegółu.
+05:31 Na przykład wybieram się
+na spotkanie z Michałem Budniakiem, CEO Casbeg.
+05:41 Chcę obsługiwać ich
+05:46 jako agencja w social media.
+05:49 Zależy mi na tym,
+żeby go zrozumieć
+05:55 i wypaść dobrze na pierwszym spotkaniu.
+06:00 O co mogę go zapytać,
+06:05 żeby tak się stało?
+06:08 Przeanalizuj profile
+06:16 social media tej firmy
+06:20 i pracowników,
+06:23 jak i inne miejsca,
+w których mogą czerpać zapytania.
+06:33 No i zobaczymy, co wymyśli.
+06:35 Przede wszystkim wymyślił,
+zwróćcie uwagę, szybko.
+06:38 No i mamy bardzo konkretne rzeczy.
+06:40 Przede wszystkim
+poprawnie zidentyfikowany model biznesowy,
+06:44 poprawne zidentyfikowanie,
+że faktycznie takie mamy cele.
+06:48 Droga Michała jest poprawna.
+06:51 Mamy całkiem podstawowo,
+ale jednak omówione, kanały.
+06:56 Nieźle.
+06:58 Widziałem, że Casbeg… tak, no ok.
+07:05 I nawet tłumaczy dlaczego to działa.
+07:08 Całkiem niezłe pytanie.
+07:12 No to jest pytanie,
+które niestety rzadko słyszymy od handlowców,
+07:16 jak audytujemy ich rozmowy,
+a Gemini dobrze odgadł, że warto je zadawać.
+07:25 Wow. Dotarł nawet do tego,
+07:28 że kiedyś współpracowaliśmy
+z agencją marketingową.
+07:31 Całkiem nieźle.
+07:32 To był krótki epizod, ale był.
+07:35 Zidentyfikował,
+że ekspercki kontakt na blogu jest ważny.
+07:39 Bardzo dobrze.
+07:40 Nawet dostarczył
+trochę więcej pytań niż się spodziewałem.
+07:44 Proces tworzenia treści, świetnie.
+07:46 Silna marka oparta na ekspertach.
+07:49 No dobra, nieźle.
+07:50 To weźmy teraz ten sam prompt
+i troszeczkę go zmieńmy,
+07:53 żeby zobaczyć, co się wydarzy.
+07:58 Tym razem nie będziemy się spotykać z Michałem,
+08:01 ale będziemy się spotykać ze mną.
+08:13 I sprawdźmy, co się stanie.
+08:18 No, tak, prawda.
+08:21 Okej.
+08:26 Zwróćcie uwagę, że to pytanie na przykład
+08:30 jest trochę bardziej szczegółowe.
+08:39 Całkiem nieźle.
+08:44 To jest fajne –
+08:45 jakie kluczowe wskaźniki
+są najważniejsze w efektywności oceny?
+08:52 Może wy macie odmienne wrażenie.
+08:57 Tutaj nazywa mnie wizjonerem,
+co spowoduje mi ciarki na plecach
+09:01 i to wcale nie w pozytywny sposób.
+09:05 Ale wracając.
+09:07 Być może macie inne wrażenie,
+ale ja dochodzę do wniosku,
+09:11 że jego pytania o mnie są troszeczkę lepsze
+09:14 i chyba dlatego, że on dysponuje
+troszeczkę większą ilością danych na mój temat.
+09:19 Krótko mówiąc,
+mnie jest troszeczkę więcej w socialach,
+09:22 a Michała jest troszeczkę mniej.
+09:24 I co za tym idzie?
+09:25 Wydaje mi się, że z tego wynika,
+09:29 i to też jest konsystentne
+z innymi eksperymentami,
+09:32 które przeprowadzałem
+na klientach i też konsultantach,
+09:37 że lepiej on zbiera dane na temat osób,
+które mają troszeczkę więcej danych na swój temat.
+09:43 No i co za tym idzie,
+może się okazać,
+09:45 że przygotowywanie się
+za pomocą Gemini działa dobrze,
+09:49 ale przygotowywanie się za pomocą Gemini
+09:52 w kontekście osób, które mają
+troszeczkę większą widoczność działa świetnie.
+09:56 W związku z tym to powinno zwiększać waszą
+skuteczność przygotowania się na spotkania
+10:02 i powodować,
+że po prostu będziecie lepiej na nich wypadać,
+10:04 jeżeli będziecie się przygotowywać,
+10:06 powinno Wam to skracać
+czas przygotowania się na spotkania.
+10:10 No i co więcej,
+powinno to działać tym bardziej,
+10:13 im lepiej zbiera się dane
+na temat osób, z którymi się spotykacie.
+10:17 Co za tym idzie, być może
+ta lekcja będzie dla Was przepustką do tego,
+10:22 żeby Wasze portfolio
+składało się z osób, które są publiczne,
+10:26 a więc będą świetnie wyglądały
+na Waszej zakładce z logami na stronie,
+10:30 z testimonialami lub w sekcji case studies,
+10:33 które mam nadzieję, że macie.
+10:35 To tyle jeśli chodzi o lekcję
+poświęconej przygotowaniu się do spotkań.
+10:40 Ja jak zwykle nazywam się Bartosz Majewski
+10:42 i jeśli macie pytania pogłębiające,
+to możecie mnie znaleźć w social mediach.
+10:46 Zapraszam Was do następnej lekcji.

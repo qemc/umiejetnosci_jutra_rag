@@ -1,0 +1,203 @@
+00:06 Dlaczego firmy naprawdę wdrażają AI?
+00:09 Zastanówmy się.
+00:10 Nie chodzi o te górnolotne powody,
+00:12 które słyszymy na konferencjach
+czy czytamy w komunikatach prasowych.
+00:16 Co naprawdę skłania prezesów i zarządy
+do inwestowania milionów w sztuczną inteligencję?
+00:22 Żeby to zrozumieć,
+zabiorę Was w podróż przez dwa skrajne światy AI.
+00:26 Wyobraźcie sobie mapę, gdzie na jednym końcu
+mamy weekendowy projekt z domowego zacisza,
+00:31 a na drugim potężną machinę korporacyjną
+napędzaną setkami modeli AI.
+00:36 Brzmi jak przepaść?
+00:37 I tak właśnie jest.
+00:39 Zacznijmy od początku tej skali.
+00:41 Mały sklep meblowy z Poznania.
+00:43 Pięciu pracowników,
+klasyczny problem małego biznesu.
+00:46 Wiecie, co ich najbardziej frustruje?
+00:49 80% wszystkich maili to wciąż te same 10 pytań.
+00:54 Kiedy będzie dostawa?
+00:55 Czy mają Państwo ten model w magazynie?
+00:58 Ile trzeba czekać na realizację?
+01:00 Brzmi znajomo?
+01:01 Pewnie każdy z Was kiedyś wysłał podobnego maila.
+01:04 Co zrobili?
+01:05 Implementacja zajęła dokładnie dwa dni.
+01:08 Jeden na napisanie prompta do Gemini,
+drugi na przeszkolenie pracowników.
+01:12 Koszt?
+01:13 20 dolarów miesięcznie.
+01:15 Tyle co dwie dobre pizze z dowozem.
+01:17 A efekt?
+01:18 Redukcja czasu obsługi maili o 60%.
+01:22 Pomyślcie.
+01:23 Połowa dnia pracy uwolniona na rzeczy,
+które naprawdę wymagają ludzkiej uwagi.
+01:28 A teraz przenieśmy się na drugi koniec spektrum,
+do świata Netflixa.
+01:32 Skala?
+01:33 12 tysięcy pracowników,
+280 milionów użytkowników.
+01:38 Ale najciekawsze jest co innego.
+01:40 Czy wiecie, że gdy Wy i Wasz przyjaciel
+otwieracie Netflixa w tym samym momencie,
+01:45 prawdopodobnie widzicie
+zupełnie inne strony główne?
+01:48 To nie przypadek.
+01:50 Za tą pozornie prostą różnicą
+stoi ponad 100 modeli AI
+01:54 i 300 data scientists.
+01:56 Wyobraźcie sobie.
+01:57 80% kontentu, który oglądacie na Netflixie
+pochodzi z rekomendacji.
+02:03 To jak mieć osobistego krytyka filmowego,
+który zna Wasze gusta lepiej niż Wy sami.
+02:08 Koszt?
+02:09 Setki milionów dolarów rocznie.
+02:11 Ale czy się opłaca?
+02:13 Cóż, Netflix zdominował streaming
+nie dlatego, że ma najlepsze filmy,
+02:17 ale dlatego, że najlepiej wie,
+co chcecie obejrzeć.
+02:20 A teraz zatrzymajmy się na moment
+i zastanówmy się nad Waszą firmą.
+02:24 Na tej skali,
+którą widzicie na ekranie,
+02:27 od weekendowego projektu z Gemini
+do zaawansowanych systemów Netflixa,
+02:31 gdzie znajduje się Wasza organizacja?
+02:34 To nie jest tylko teoretyczne pytanie,
+02:37 bo widząc te dwa skrajne przykłady,
+naturalnie pojawia się kilka kluczowych pytań.
+02:43 Pierwsze,
+czy jesteście bliżej tego małego sklepu meblowego,
+02:47 który w weekend wdrożył prostą automatyzację?
+02:50 Czy może jednak bliżej Netflixa
+z jego setką modeli AI?
+02:54 Ta odpowiedź pomoże Wam
+zrozumieć Wasz aktualny punkt startowy.
+02:58 Drugie, być może nawet ważniejsze,
+czy wiecie, jaki powinien być Wasz następny krok?
+03:04 Bo rozwój AI w firmie to nie sprint, to maraton,
+03:07 składający się z wielu małych,
+przemyślanych kroków.
+03:11 I wreszcie trzecie,
+chyba najbardziej pragmatyczne pytanie.
+03:16 Ile zostawiacie pieniędzy na stole,
+nie wdrażając AI?
+03:20 Czy to te 60% czasu,
+jak w przypadku sklepu meblowego,
+03:24 czy może niewykorzystany potencjał personalizacji
+jak przed wdrożeniem AI w Netflixie?
+03:29 Te pytania będą nam towarzyszyć
+przez resztę prezentacji,
+03:33 gdzie przyjrzymy się dokładnie
+jak różne firmy odpowiadają na te wyzwania
+03:37 i jakie konkretnie kroki
+podejmują w swojej podróży z AI.
+03:41 Ale jest jeszcze coś pomiędzy tymi ekstremami.
+03:43 To fascynujący przypadek Booking.com.
+03:46 W październiku 2024 roku wprowadzili AI Planera.
+03:50 Wyobraźcie sobie asystenta,
+który rozumie Wasze wakacyjne marzenia
+03:55 i przekłada je na konkretne propozycje.
+03:57 Brzmi nieźle?
+03:59 Rynek też tak pomyślał.
+04:01 Akcje bookingu wzrosły o 19% w kilka tygodni.
+04:05 Ale tutaj pojawia się zwrot akcji,
+który idealnie pokazuje, jak działa świat AI.
+04:10 Booking miał już podobne narzędzie 7 lat temu.
+04:14 Dlaczego więc nie odniosło sukcesu?
+04:17 Bo czasem nawet najlepszy produkt
+wypuszczony w złym momencie,
+04:21 to jak zasadzenie palmy na Antarktydzie.
+04:24 Nie ma szans na rozwój.
+04:25 Rynek nie był gotowy,
+technologia nie dojrzała,
+04:28 a użytkownicy nieprzekonani.
+04:32 Przyjrzyjmy się zatem dokładniej
+tym czterem głównym powodom,
+04:35 dla których firmy wdrażają AI.
+04:37 Pierwszy powód, bo muszą,
+to czysta walka o przetrwanie na rynku.
+04:42 Weźmy Revoluta.
+04:44 Jeden pracownik
+obsługuje tam 4,5 tysiąca klientów.
+04:48 Dla porównania, Bank of America
+to zaledwie 350 klientów na pracownika.
+04:53 Ponad dziesięciokrotna różnica.
+04:56 To pokazuje,
+jak AI zmienia zasady gry w finansach.
+05:00 Konkurencja już to robi, więc pojawia się
+klasyczne FOMO – strach przed pozostaniem w tyle.
+05:05 Do tego dochodzą rosnące oczekiwania klientów.
+05:08 Chcą szybszej, bardziej spersonalizowanej obsługi.
+05:12 A ponieważ koszty rosną szybciej niż przychody,
+firmy muszą szukać sposobów na automatyzację.
+05:18 Drugi powód – bo mogą.
+05:20 Tu nastąpiła prawdziwa rewolucja.
+05:22 W 2021 roku potrzebowałeś 50-osobowego zespołu
+do wdrożenia podstawowego chatbota.
+05:29 Dziś?
+05:30 Jeden prompt Gemini i gotowe.
+05:33 Dostępność technologii dramatycznie wzrosła,
+a koszty spadły.
+05:37 Co więcej,
+wiele firm siedzi na żyle złota danych,
+05:40 których wcześniej nie wykorzystywały.
+05:42 Weźmy Adobe.
+05:44 Zaczęli wprowadzać narzędzia
+do generacji video AI,
+05:46 wykorzystując dane,
+które już mieli z Photoshopa i After Effects.
+05:51 Pojawiają się też pierwsze znaczące granty,
+jak polski SentiOne,
+05:55 który dostał 19 mln zł od NCBR
+na rozwój AI konwersacyjnej.
+06:01 Trzeci powód?
+Bo chcą!
+06:04 Czyli czyste ambicje rozwojowe.
+06:06 W 2023 roku
+Microsoft wpompował 10 miliardów dolarów w OpenAI.
+06:11 Google odpowiedział Gemini.
+06:13 Firmy chcą być postrzegane jako innowacyjne,
+przyciągać najlepsze talenty.
+06:17 To nie tylko giganci technologii.
+06:19 Spójrzmy na polski Eleven Labs.
+06:21 Jeden z pierwszych polskich jednorożców
+wyceniony na ponad miliard dolarów.
+06:25 Ich specjalność?
+06:27 AI do generowania głosu.
+06:29 Budują wartość firmy
+w oparciu o unikalną własność intelektualną.
+06:34 I wreszcie czwarty powód – bo inni im każą.
+06:38 Brzmi brutalnie, ale tak właśnie jest.
+06:41 Presja zewnętrzna jest ogromna.
+06:43 Przykład Bookingu pokazał,
+jak rynek nagradza firmy wdrażające AI.
+06:48 19% wzrost akcji mówi sam za siebie.
+06:51 IBM w samym IV kwartale 2023 roku
+podwoił swój biznes AI.
+06:58 Każdy prezes musi być gotowy
+na pytanie od rady nadzorczej
+07:02 o swoją strategię AI.
+07:05 Do tego dochodzą regulatorzy,
+07:07 którzy coraz częściej
+wymuszają automatyzację procesów.
+07:10 A najlepszym przykładem
+trendu rynkowego jest Nvidia.
+07:14 Ponad ¾ ich pracowników
+ma akcje warte ponad milion dolarów.
+07:18 To pokazuje skalę transformacji,
+jaka zachodzi na rynku.
+07:21 Te cztery powody – konieczność,
+możliwość, ambicja i presja zewnętrzna
+07:27 tworzą potężny mix
+napędzający adopcję AI w biznesie.
+07:31 Niezależnie od tego, czy jesteście bliżej
+tego małego sklepu meblowego czy Netflixa,
+07:36 pytanie nie brzmi już czy,
+07:37 ale kiedy i jak wdrożyć AI w Waszej organizacji.

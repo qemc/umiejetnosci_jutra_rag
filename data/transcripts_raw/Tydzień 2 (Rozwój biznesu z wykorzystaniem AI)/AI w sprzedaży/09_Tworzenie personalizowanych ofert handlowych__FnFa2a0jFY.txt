@@ -1,0 +1,287 @@
+00:06 Porozmawialiśmy z naszym potencjalnym klientem,
+poznaliśmy jego sytuację.
+00:10 Opowiedzieliśmy, co moglibyśmy mu zaproponować.
+00:14 Teraz warto by było to przełożyć
+na ładną propozycję, na ładną ofertę.
+00:20 Oczywiście chcielibyśmy
+i to jak najbardziej jest w naszym interesie,
+00:24 żeby ta oferta była
+maksymalnie dopasowana do sytuacji klienta,
+00:29 żeby te unikalne rzeczy, które nasza firma
+może dla tego potencjalnego klienta zrobić,
+00:34 żeby to wszystko wybrzmiało z oferty.
+00:37 Więc chcemy, żeby ona była dokładna, dopieszczona,
+00:41 ale też wszystko to zajmuje czas.
+00:45 I do tej pory było tak,
+że tworzenie personalizowanych ofert
+00:49 to często było balansowanie pomiędzy czasem,
+00:53 a właśnie stopniem tej personalizacji.
+00:56 I to jest kolejne miejsce,
+w którym AI przychodzi z pomocą,
+01:00 bo jeżeli korzysta się
+z narzędzia do transkrypcji spotkań,
+01:06 na przykład takiego narzędzia jak Tactiq,
+01:08 to potem dużo łatwiej będzie tworzyć
+01:12 personalizowane oferty handlowe
+dla potencjalnych klientów.
+01:16 Można to zrobić na kilka sposobów.
+01:21 Zacznę od pokazania Gema
+stworzonego właśnie na tę okoliczność.
+01:28 Załóżmy, że rozmowa handlowa dotyczyła mnie,
+Jacka z Casbeg, z firmą SEO Przyszłości.
+01:37 Firma SEO Przyszłości to agencja marketingowa,
+która nie istnieje.
+01:43 Ona została wymyślona tylko
+i wyłącznie na potrzeby tego przykładu,
+01:47 żebyśmy mogli właśnie
+wybrane zastosowania narzędzia
+01:51 na przykładzie tej
+nieistniejącej firmy pokazywać.
+01:55 Zwróć uwagę, że jedyne co zrobiłem
+01:57 to przesłałem do tego Gema
+transkrypcję rozmowy handlowej,
+02:03 a następnie ten Gem przygotował maila ofertowego
+02:09 we wskazanym przeze mnie formacie.
+02:13 Te rzeczy rzeczywiście
+przewijały się przez naszą rozmowę.
+02:17 Ta wiadomość wygląda właśnie tak.
+02:22 Teraz pokażę Ci,
+jak takiego Gema możesz stworzyć samodzielnie.
+02:28 Wchodzimy w Gema, w miejsce,
+w którym możemy takie Gemy przeglądać.
+02:35 Wchodzimy w Gema oferty,
+bo tak go sobie nazwałem,
+02:41 i wejdziemy właściwie w ustawienia tego Gema.
+02:49 I w tym Gemie opisałem,
+czym zajmuje się firma, którą reprezentuję,
+02:54 dodałem link do strony internetowej,
+02:56 żeby w ten sposób Gem mógł czerpać kontekst o tym,
+03:00 w imieniu kogo wysyłane są te oferty.
+03:03 Opisałem, co jest w załącznikach,
+03:10 które załączyłem do tego modelu.
+03:14 Napisałem też,
+co jest oczekiwane od takiego maila ofertowego,
+03:19 jaka powinna być struktura oferty,
+co powinno być w pierwszej sekcji,
+03:23 w drugiej sekcji,
+w kolejnych sekcjach itd., itd.
+03:27 Wszystkie te rzeczy, które chciałbym,
+żeby były w mailu ofertowym zawarte,
+03:33 można tutaj do instrukcji wrzucić.
+03:38 Można też jeszcze takiego Gema
+wesprzeć kolejnymi materiałami,
+03:42 które pomogą czerpać AI-owi właściwy kontekst.
+03:47 Na przykład, jeżeli macie przepracowane
+buyer persony w waszej firmie,
+03:50 albo segmenty klientów,
+albo macie wypisane mocne strony waszej firmy,
+03:54 albo mocne strony wybranych usług,
+wszystko to możesz do takiego modelu,
+04:01 do takiego Gema dołączyć,
+04:04 żeby treści ofertowe, treść oferty,
+która zostanie wyprodukowana,
+04:12 żeby ona była
+jeszcze bardziej dopasowana do waszego kontekstu.
+04:19 I w ten sposób taki mail ofertowy powstanie,
+04:27 no ale powstanie mail ofertowy,
+to wszystko będzie w mailu,
+04:31 ale można to popchnąć jeszcze krok dalej.
+04:37 Możemy zamiast maila
+np. wysłać do kogoś ofertę w Loomie.
+04:44 W krótkim wideo,
+które też poruszaliśmy podczas tej części kursu.
+04:49 Zamiast samych treści w mailu
+możemy nagrać krótkie wideo,
+04:55 w którym opowiemy jak rozumiemy sytuację klienta,
+04:58 opowiemy, co na miejscu
+tego klienta byśmy zrobili,
+05:00 opowiemy o kolejnych krokach,
+05:02 pokażemy przykłady
+wybranych realizacji nagrywając wideo,
+05:06 na przykład pokazując
+przykład jakiegoś klienta podobnego do firmy,
+05:10 z którym właśnie rozmawiacie,
+możecie nie tylko wspomnieć o tej firmie,
+05:14 ale na przykład
+pokazać na tym wideo to case studies
+05:17 albo pokazać stronę internetową tej firmy.
+05:21 Video pod tym kątem
+będzie tworzyło dla was trochę więcej możliwości.
+05:27 Więc drugi sposób na stworzenie takiej oferty
+05:32 to nagranie oferty w Loomie.
+05:36 Można też zakładając, że ta propozycja,
+którą chcesz wysłać do tej konkretnej firmy
+05:44 będzie bardzo spersonalizowana
+05:45 albo po rozmowie okazało się,
+że masz bardzo dużo przemyśleń,
+05:48 to możesz dużą część tej oferty
+nagrać za pomocą trybu głosowego.
+05:54 Opowiedzieć o tym,
+co byś zrobił z tą firmą,
+05:58 opowiedzieć jak rozumiesz ich sytuację,
+opowiedzieć o nowych pomysłach,
+06:02 które w międzyczasie się pojawiły.
+06:05 W ten sposób też możesz taką ofertę stworzyć.
+06:08 I załóżmy jeszcze czwarty sposób.
+06:12 Chcielibyśmy, żeby ta oferta
+była przedstawiona nie w treści wiadomości,
+06:16 ale żeby była przedstawiona za pomocą slajdów.
+06:23 Za pomocą slajdów, ale takich slajdów,
+których nie będziemy ręcznie tworzyć.
+06:29 I tutaj z pomocą
+przychodzi kolejne narzędzie, czyli Gamma.
+06:34 Na początku pokażę Ci,
+jak takie narzędzie funkcjonuje,
+06:41 żebyśmy zobaczyli to sobie na przykładzie.
+06:44 I załóżmy, że to jest ta treść,
+06:46 którą ja bym chciał,
+żeby ona była pokazana na slajdach.
+06:53 Więc sobie tę treść skopiuję.
+06:57 W Gammie możemy podejść do tworzenia
+tego typu materiałów na kilka różnych sposobów.
+07:04 Załóżmy, że ja chcę zacząć
+od wklejenia samego tekstu.
+07:10 Możemy tutaj sobie wybrać układ,
+który nas interesuje,
+07:15 czy to będzie prezentacja,
+czy dokument, czy może strona internetowa,
+07:19 jaki ma być format tych slajdów.
+07:25 I załóżmy, że te ustawienia,
+które tutaj wybraliśmy są OK.
+07:28 Wklejam treść.
+07:32 Tutaj możemy jeszcze wybrać,
+07:39 jak chcemy do tego tekstu,
+który wkleiliśmy podejść.
+07:43 Czy chcemy, żeby na przykład Gamma
+07:48 skróciła, przerobiła ten tekst,
+07:51 czy może na przykład chcemy, żeby ten tekst
+został dokładnie taki, jakim go wkleiliśmy.
+07:56 Ja wybieram tę opcję i przechodzimy dalej.
+08:08 Tutaj wkleił nam się,
+08:15 przeszliśmy do kolejnego okna.
+08:17 Tutaj możemy wybrać język oferty.
+08:20 Możemy znowu wybrać podejście do tekstu,
+08:24 czy on ma być dokładnie taki jaki wkleiliśmy,
+08:27 czy może chcemy,
+żeby na przykład AI go skondensowało.
+08:30 Tutaj możemy też wybrać
+formę wizualną takiej prezentacji.
+08:36 Do form wizualnych
+jeszcze wrócę pod koniec tego nagrania.
+08:43 I gdy klikniemy „card-by-card”,
+08:48 no to Gamma podzieliła nam tekst na slajdy.
+08:55 Możemy sobie przejrzeć, jak to wygląda,
+co będzie na konkretnych slajdach.
+09:00 Jeżeli stwierdzimy, że to,
+co Gamma zaproponowała jest ok,
+09:06 to możemy sobie wtedy kliknąć „generate”
+09:10 i wtedy zostanie przygotowana taka wersja slajdów.
+09:15 Ja takie slajdy już przygotowałem wcześniej,
+09:20 żeby nie tracić, drogi uczestniku kursu,
+09:23 Twojego czasu na oglądanie tego,
+jak te slajdy się tworzą,
+09:27 to od razu pokażę Ci efekt końcowy.
+09:29 To może trwać
+od kilkunastu do kilkudziesięciu sekund.
+09:32 To jest to, co Gamma przygotowała.
+09:37 Te slajdy wyglądają w taki sposób.
+09:42 To, o czym warto pamiętać,
+09:44 jak będziesz korzystał
+na co dzień z tego narzędzia,
+09:47 to po pierwsze,
+jeżeli chodzi o dobór zdjęć, o dobór grafik,
+09:53 z tym różnie bywa.
+09:55 Większość zdjęć,
+które proponuje Gamma automatycznie,
+09:59 większość jest okej, ale to 10-20%,
+to czasami trzeba poprawić,
+10:04 poprosić Gammę,
+żeby takie zdjęcie zmieniła.
+10:12 Na coś innego,
+co według nas będzie pasowało lepiej.
+10:20 Można też poprosić Gammę o to,
+żeby za nas edytowała wybrane slajdy.
+10:27 Na przykład jeżeli stwierdzimy,
+że w tym miejscu chcielibyśmy,
+10:34 żeby było więcej
+nie tyle o przychodach, co o zyskach
+10:38 albo żeby było więcej o uwolnieniu czasu,
+10:40 no to w ten sposób możemy poprosić AI,
+10:44 żeby właśnie takiej zmiany dokonała,
+10:46 żeby w tym kontekście ten slajd zmieniła.
+10:49 Jak to działa, raz lepiej, raz gorzej,
+jak to będzie działało u Ciebie,
+10:53 no to już w zależności od tego,
+co będziesz chciał zmieniać
+10:56 i w jaki sposób będziesz z tego korzystał,
+czyli po prostu do potestowania.
+11:01 Ostatnia rzecz związana z Gammą to to,
+że ta jakość wizualna tych slajdów.
+11:09 To co ja teraz stworzyłem było
+stworzone bezpośrednio z gotowego szablonu,
+11:16 który już wcześniej
+w Gammie był wgrany przez twórców tego narzędzia.
+11:20 To według mnie wygląda schludnie,
+ale to nie wygląda tak dobrze,
+11:27 jak nasza prezentacja
+tworzona przez naszego grafika.
+11:31 No i co w takiej sytuacji zrobić?
+11:33 Jeżeli jest tak, że chcielibyście
+w waszej firmie wysyłać slajdy ofertowe,
+11:38 ale nie macie ładnego wzoru slajdów,
+11:41 no to dużo nie tracicie,
+11:43 jeżeli będziecie korzystali z tych slajdów,
+które są w Gammie.
+11:47 Ale jest też tak,
+że Gamma pozwala na tworzenie własnych slajdów,
+11:53 własnych wzorów wizualnych
+11:55 i na Twoim miejscu, to jest dokładnie to,
+od czego bym zaczął korzystanie z tego narzędzia,
+12:01 czyli jeżeli masz grafika,
+współpracujesz z jakimś grafikiem,
+12:05 poproś go,
+żeby poświęcił godzinę czasu na to,
+12:08 żeby wyklikać ładny szablon
+dostosowany do waszej firmy.
+12:12 Jeżeli efekt tego cię zadowoli,
+korzystaj dalej z Gammy,
+12:16 jeżeli cię nie zadowoli,
+no to być może jest tak,
+12:19 że trzeba jeszcze poczekać kilka miesięcy na to,
+aż te wzory wizualne w Gammie będą trochę lepsze.
+12:25 I gdy już masz ten kształt slajdów,
+który Cię interesuje,
+12:30 to możesz go udostępnić.
+12:32 Możesz go udostępnić jako po prostu np. PDF,
+12:37 jako wersję w Google Slides.
+12:40 Możesz też udostępnić jako link.
+12:46 Jeżeli chcesz przetestować Gammę,
+to wersja bezpłatna w zupełności ci wystarczy.
+12:51 Względnie dużo można potestować
+na tej bezpłatnej wersji.
+12:56 Na przykład te slajdy, które ja stworzyłem
+i kilka innych prezentacji,
+13:00 one wszystkie były tworzone na bezpłatnej wersji,
+13:02 więc nie musisz się bać tego,
+że najpierw musisz zacząć płacić za to narzędzie,
+13:07 żeby przekonać się do tego,
+13:09 czy ono w ogóle
+będzie się dobrze sprawdzało w twojej sytuacji.
+13:13 Więc jeżeli chcesz, żeby w twojej firmie
+oferty były tworzone szybciej
+13:19 albo żeby były bardziej spersonalizowane,
+albo jedno i drugie,
+13:23 to na ten moment AI
+daje Ci kilka różnych możliwości.
+13:27 Możesz stworzyć sobie Gema,
+13:30 który będzie tworzył
+treści ofertowe do Twoich maili.
+13:34 Możesz tworzyć te maile ofertowe
+za pomocą trybu głosowego.
+13:38 Możesz przedstawiać oferty
+za pomocą nagrania w Loomie.
+13:42 Możesz też tworzyć takie slajdy w Gammie.
+13:45 Masz kilka różnych możliwości.
+13:47 Wybierz tę wersję,
+z którą czujesz się najlepiej
+13:51 i zacznij z niej korzystać.

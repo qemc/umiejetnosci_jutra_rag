@@ -1,0 +1,321 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Jak przygotować dane Twojej firmy na erę AI_ Hurtownia danych (Nieobowiązkowa)",
+    "video_name": "Narzędzie WitCloud - krok po kroku.txt",
+    "chunks_number": 6,
+    "segments_source_count": 47
+  },
+  "chunking_config": {
+    "initial_segments": 47,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 82.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:22",
+      "text": "Mamy już fundamenty za sobą, czyli masz konto Google Cloud, na które są przesyłane surowe dane z Twojego konta Google Analytics. Przejdźmy w takim razie do kroku drugiego i trzeciego, czyli przesyłaniu kolejnych danych z innych systemów, właśnie do Twojego konta BigQuery, a później połączeniu tych danych tak, aby można było je wykorzystać do tworzenia raportów, czy do marketingu, czy do wykorzystania z AI, czym oczywiście zajmiemy się w oddzielnym kursie związanym właśnie z wykorzystaniem AI bezpośrednio w Google BigQuery. Powiedziałem już w poprzedniej lekcji, że możemy oczywiście takie połączenia ustanawiać ręcznie. Jeżeli mamy wiedzę programistyczną, jeżeli mamy zbudowany duży zespół tutaj data scientistów, to oczywiście oni mogą takie połączenia stworzyć za nas. Jednak, jeżeli jesteśmy średniej wielkości firmą albo nie mamy takich zasobów, nie mamy takich umiejętności, to na szczęście możemy skorzystać z gotowych rozwiązań, które są dostępne na rynku i jedno z takich rozwiązań chciałem Ci pokazać. Oczywiście przypominam, że na rynku jest wiele różnych narzędzi, więc w razie potrzeby możesz przeszukać i znaleźć takie rozwiązanie, które będzie najbardziej odpowiadało Twoim potrzebom. To, o czym chciałem dzisiaj opowiedzieć, to WitCloud. Narzędzie, które automatyzuje właśnie tworzenie hurtowni danych w kilku krokach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 16.0,
+          "text": "Mamy już fundamenty za sobą, czyli masz konto Google Cloud, na które są przesyłane surowe dane z Twojego konta Google Analytics."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 38.0,
+          "text": "Przejdźmy w takim razie do kroku drugiego i trzeciego, czyli przesyłaniu kolejnych danych z innych systemów, właśnie do Twojego konta BigQuery, a później połączeniu tych danych tak, aby można było je wykorzystać do tworzenia raportów, czy do marketingu, czy do wykorzystania z AI, czym oczywiście zajmiemy się w oddzielnym kursie związanym właśnie z wykorzystaniem AI bezpośrednio w Google BigQuery."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 43.0,
+          "text": "Powiedziałem już w poprzedniej lekcji, że możemy oczywiście takie połączenia ustanawiać ręcznie."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 53.0,
+          "text": "Jeżeli mamy wiedzę programistyczną, jeżeli mamy zbudowany duży zespół tutaj data scientistów, to oczywiście oni mogą takie połączenia stworzyć za nas."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 64.0,
+          "text": "Jednak, jeżeli jesteśmy średniej wielkości firmą albo nie mamy takich zasobów, nie mamy takich umiejętności, to na szczęście możemy skorzystać z gotowych rozwiązań, które są dostępne na rynku i jedno z takich rozwiązań chciałem Ci pokazać."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 74.0,
+          "text": "Oczywiście przypominam, że na rynku jest wiele różnych narzędzi, więc w razie potrzeby możesz przeszukać i znaleźć takie rozwiązanie, które będzie najbardziej odpowiadało Twoim potrzebom."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 77.0,
+          "text": "To, o czym chciałem dzisiaj opowiedzieć, to WitCloud."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 82.0,
+          "text": "Narzędzie, które automatyzuje właśnie tworzenie hurtowni danych w kilku krokach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 82.0,
+      "end_seconds": 171.0,
+      "start_time": "00:01:22",
+      "end_time": "00:02:51",
+      "text": "WitCloud, jak większość popularnych narzędzi typu SaaS, posiada darmowy trial, 14 dni, więc bez problemu, bez ponoszenia żadnych kosztów, możesz tam się zalogować, zarejestrować i zacząć tworzyć właśnie swoją hurtownię danych, nie ponosząc żadnych dodatkowych kosztów, żeby sprawdzić, czy takie rozwiązanie Tobie odpowiada i czy faktycznie spełnia to Twoje potrzeby. Najpierw jednak trzeba założyć swoje własne konto, czyli wchodzimy na stronę cloud.witbee.com i tam zakładamy nasze konto. Musimy je oczywiście potwierdzić tutaj na naszym adresie mailowym i po tym jak potwierdzimy nasze konto, możemy się zalogować i przechodzimy na tak zwany proces onboardingowy, czyli właśnie proces, który przeprowadza nas krok po kroku przez tworzenie naszej hurtowni danych. Na samym początku podajemy nazwę naszego projektu. Po prostu najlepiej nadać tu nazwę naszej firmy. W kolejnym kroku wybieramy z listy narzędzia, które chcemy podłączyć do naszej hurtowni danych. Mamy tam spis najpopularniejszych narzędzi, z których prawdopodobnie korzystasz. Jeżeli nie ma tam Twojej bazy danych, czy narzędzia, które chcesz przesłać bezpośrednio do BigQuery, to możesz wykorzystać oczywiście dane niestandardowe, czyli custom data, albo skontaktować się bezpośrednio z zespołem WitClouda. Po oznaczeniu danych, które potrzebujemy, które chcemy przesłać tutaj do systemu, przechodzimy dalej i trafiamy już tutaj na pierwszy krok, czyli musimy teraz połączyć WitClouda z naszym kontem Google Cloud.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 104.0,
+          "text": "WitCloud, jak większość popularnych narzędzi typu SaaS, posiada darmowy trial, 14 dni, więc bez problemu, bez ponoszenia żadnych kosztów, możesz tam się zalogować, zarejestrować i zacząć tworzyć właśnie swoją hurtownię danych, nie ponosząc żadnych dodatkowych kosztów, żeby sprawdzić, czy takie rozwiązanie Tobie odpowiada i czy faktycznie spełnia to Twoje potrzeby."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 112.0,
+          "text": "Najpierw jednak trzeba założyć swoje własne konto, czyli wchodzimy na stronę cloud.witbee.com i tam zakładamy nasze konto."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 127.0,
+          "text": "Musimy je oczywiście potwierdzić tutaj na naszym adresie mailowym i po tym jak potwierdzimy nasze konto, możemy się zalogować i przechodzimy na tak zwany proces onboardingowy, czyli właśnie proces, który przeprowadza nas krok po kroku przez tworzenie naszej hurtowni danych."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 131.0,
+          "text": "Na samym początku podajemy nazwę naszego projektu."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 134.0,
+          "text": "Po prostu najlepiej nadać tu nazwę naszej firmy."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 140.0,
+          "text": "W kolejnym kroku wybieramy z listy narzędzia, które chcemy podłączyć do naszej hurtowni danych."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 144.0,
+          "text": "Mamy tam spis najpopularniejszych narzędzi, z których prawdopodobnie korzystasz."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 157.0,
+          "text": "Jeżeli nie ma tam Twojej bazy danych, czy narzędzia, które chcesz przesłać bezpośrednio do BigQuery, to możesz wykorzystać oczywiście dane niestandardowe, czyli custom data, albo skontaktować się bezpośrednio z zespołem WitClouda."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 171.0,
+          "text": "Po oznaczeniu danych, które potrzebujemy, które chcemy przesłać tutaj do systemu, przechodzimy dalej i trafiamy już tutaj na pierwszy krok, czyli musimy teraz połączyć WitClouda z naszym kontem Google Cloud."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 171.0,
+      "end_seconds": 260.0,
+      "start_time": "00:02:51",
+      "end_time": "00:04:20",
+      "text": "I uwaga, jest to chyba najtrudniejszy krok, nie jest trudny, ale najtrudniejszy w całym procesie, ponieważ musimy WitCloudowi, czyli tego narzędzia, z którego korzystamy, nadać odpowiednie dostępy do naszego projektu, aby WitCloud mógł zapisywać i przetwarzać dane na naszym koncie Google Cloud. Uwaga, nie daje to żadnych dostępów do danych ani żadnemu z członków zespołu firmy czy narzędzia WitCloud. Te dane są przechowywane na Twoim projekcie Google BigQuery i nikt oprócz Ciebie nie ma do nich dostępu. Warto o tym pamiętać. Aby nadać odpowiednie dostępy i uprawnienia, otrzymujemy tutaj w WitCloud instrukcję, krok po kroku, jakie uprawnienia należy nadać. W tym celu musimy zalogować się na nasze konto Google Cloud, przejść do sekcji, która nazywa się IAM, czyli sekcji dostępów, dodać nowy dostęp i jako użytkownika, któremu dodajemy dostęp, przekopiować ten service account, który otrzymaliśmy tutaj bezpośrednio w WitCloudzie i nadać dwie role, czyli BigQuery Admin oraz Storage Admin i kliknąć ZAPISZ. Po tym możemy wrócić do WitClouda, odświeżyć stronę albo kliknąć tutaj refresh i po chwili powinien pojawić się tutaj projekt naszego Google Clouda do wybrania jako miejsca, gdzie będą zapisywane i przechowywane dane z naszych różnych systemów, z których chcemy przesyłać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 189.0,
+          "text": "I uwaga, jest to chyba najtrudniejszy krok, nie jest trudny, ale najtrudniejszy w całym procesie, ponieważ musimy WitCloudowi, czyli tego narzędzia, z którego korzystamy, nadać odpowiednie dostępy do naszego projektu, aby WitCloud mógł zapisywać i przetwarzać dane na naszym koncie Google Cloud."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 197.0,
+          "text": "Uwaga, nie daje to żadnych dostępów do danych ani żadnemu z członków zespołu firmy czy narzędzia WitCloud."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 203.0,
+          "text": "Te dane są przechowywane na Twoim projekcie Google BigQuery i nikt oprócz Ciebie nie ma do nich dostępu."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 206.0,
+          "text": "Warto o tym pamiętać."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 217.0,
+          "text": "Aby nadać odpowiednie dostępy i uprawnienia, otrzymujemy tutaj w WitCloud instrukcję, krok po kroku, jakie uprawnienia należy nadać."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 243.0,
+          "text": "W tym celu musimy zalogować się na nasze konto Google Cloud, przejść do sekcji, która nazywa się IAM, czyli sekcji dostępów, dodać nowy dostęp i jako użytkownika, któremu dodajemy dostęp, przekopiować ten service account, który otrzymaliśmy tutaj bezpośrednio w WitCloudzie i nadać dwie role, czyli BigQuery Admin oraz Storage Admin i kliknąć ZAPISZ."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 260.0,
+          "text": "Po tym możemy wrócić do WitClouda, odświeżyć stronę albo kliknąć tutaj refresh i po chwili powinien pojawić się tutaj projekt naszego Google Clouda do wybrania jako miejsca, gdzie będą zapisywane i przechowywane dane z naszych różnych systemów, z których chcemy przesyłać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 260.0,
+      "end_seconds": 338.0,
+      "start_time": "00:04:20",
+      "end_time": "00:05:38",
+      "text": "W kolejnym kroku zaznaczamy, czy mamy już przesyłane dane z naszego konta Google Analytics 4 do Google BigQuery. Zrobiliśmy to w poprzedniej lekcji, więc możemy zaznaczyć, że tak. I wybieramy tą samą lokalizację danych. Chodzi o to, że dane w Google Cloudzie, które są w różnych lokalizacjach, ponieważ serwery Google są w różnych miejscach na świecie, nie mogą być razem ze sobą połączone. Dlatego jak zbieramy dane w jednej lokalizacji, to wszystkie inne dane muszą być przesyłane do tej samej lokalizacji. Więc tutaj wybieramy tą samą lokalizację, którą wybraliśmy na naszym koncie Google Analytics 4, przy połączeniu tego konta z Google BigQuery. Kolejnym krokiem jest wybranie głównej waluty, w której się rozliczamy. Chodzi o to, żeby wszystkie raporty finansowe były uspójnione do jednej waluty, żeby nie było tutaj problemów związanych z przeliczaniem. Jest to ważne dla sklepów działających na wielu rynkach. Kolejny krok to teraz już podłączenie właśnie narzędzi, z których dane chcemy, żeby przesyłane były do naszego konta BigQuery. Jak widzisz, od razu mamy tu przygotowaną listę z tych narzędzi, które zaznaczyłeś/zaznaczyłaś w drugim kroku, na samym początku z takiej dużej listy. No i teraz, żeby podłączyć konkretne narzędzie, po prostu klikamy przycisk SKONFIGURUJ. Przechodzimy tutaj proces konfiguracji danego narzędzia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 266.0,
+          "text": "W kolejnym kroku zaznaczamy, czy mamy już przesyłane dane z naszego konta Google Analytics 4 do Google BigQuery."
+        },
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 269.0,
+          "text": "Zrobiliśmy to w poprzedniej lekcji, więc możemy zaznaczyć, że tak."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 271.0,
+          "text": "I wybieramy tą samą lokalizację danych."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 281.0,
+          "text": "Chodzi o to, że dane w Google Cloudzie, które są w różnych lokalizacjach, ponieważ serwery Google są w różnych miejscach na świecie, nie mogą być razem ze sobą połączone."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 287.0,
+          "text": "Dlatego jak zbieramy dane w jednej lokalizacji, to wszystkie inne dane muszą być przesyłane do tej samej lokalizacji."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 296.0,
+          "text": "Więc tutaj wybieramy tą samą lokalizację, którą wybraliśmy na naszym koncie Google Analytics 4, przy połączeniu tego konta z Google BigQuery."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 300.0,
+          "text": "Kolejnym krokiem jest wybranie głównej waluty, w której się rozliczamy."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 307.0,
+          "text": "Chodzi o to, żeby wszystkie raporty finansowe były uspójnione do jednej waluty, żeby nie było tutaj problemów związanych z przeliczaniem."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 310.0,
+          "text": "Jest to ważne dla sklepów działających na wielu rynkach."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 318.0,
+          "text": "Kolejny krok to teraz już podłączenie właśnie narzędzi, z których dane chcemy, żeby przesyłane były do naszego konta BigQuery."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 327.0,
+          "text": "Jak widzisz, od razu mamy tu przygotowaną listę z tych narzędzi, które zaznaczyłeś/zaznaczyłaś w drugim kroku, na samym początku z takiej dużej listy."
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 332.0,
+          "text": "No i teraz, żeby podłączyć konkretne narzędzie, po prostu klikamy przycisk SKONFIGURUJ."
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 338.0,
+          "text": "Przechodzimy tutaj proces konfiguracji danego narzędzia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 338.0,
+      "end_seconds": 422.0,
+      "start_time": "00:05:38",
+      "end_time": "00:07:02",
+      "text": "Jest to zazwyczaj po prostu formularz, który uzupełniamy, wybierając, autoryzując się z danym narzędziem, czyli też musimy mieć do tego narzędzia dostęp, nadając oczywiście nazwę i tak naprawdę to wszystko, możemy przejść dalej. I po skonfigurowaniu wszystkich naszych narzędzi przychodzimy do ostatniego kroku. Ostatni krok został za nas wykonany automatycznie, czyli wszystkie nasze dane, które podłączyliśmy tutaj do systemu, zostały już przetworzone i przeliczone w dziewięć nowych tabel, które są tutaj rozpisane na dole, z których zdecydowanie łatwiej jest skorzystać, z których łatwiej jest wizualizować i wyciągnąć potrzebne informacje. Tak naprawdę naszą hurtownię danych mamy już gotową. Swoje dane możesz zobaczyć w datasetie, klikając ten przycisk OPEN DATASET. Tam te dane będą się pojawiały, oczywiście trzeba chwilę poczekać, aż za pierwszym razem one się zbiorą, ale teraz na bieżąco będą już aktualizowane, dzięki czemu Ty wszystkie swoje potrzebne informacje będziesz mieć w jednym miejscu, będziesz mieć do nich dostęp, możesz je teraz łatwo zwizualizować, na przykład w tutaj zalecanym narzędziu Looker Studio albo przesłać dalej do różnych narzędzi marketingowych, albo wykorzystać w działaniach AI i właśnie tym zajmiemy się w jednym z kolejnych kursów, w którym będziemy mówić, jak wykorzystać właśnie AI w SQL-u i w działaniach w Google BigQuery. Mam nadzieję, że ten proces tutaj nie był dla Ciebie zbyt skomplikowany.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 351.0,
+          "text": "Jest to zazwyczaj po prostu formularz, który uzupełniamy, wybierając, autoryzując się z danym narzędziem, czyli też musimy mieć do tego narzędzia dostęp, nadając oczywiście nazwę i tak naprawdę to wszystko, możemy przejść dalej."
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 356.0,
+          "text": "I po skonfigurowaniu wszystkich naszych narzędzi przychodzimy do ostatniego kroku."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 377.0,
+          "text": "Ostatni krok został za nas wykonany automatycznie, czyli wszystkie nasze dane, które podłączyliśmy tutaj do systemu, zostały już przetworzone i przeliczone w dziewięć nowych tabel, które są tutaj rozpisane na dole, z których zdecydowanie łatwiej jest skorzystać, z których łatwiej jest wizualizować i wyciągnąć potrzebne informacje."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 380.0,
+          "text": "Tak naprawdę naszą hurtownię danych mamy już gotową."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 384.0,
+          "text": "Swoje dane możesz zobaczyć w datasetie, klikając ten przycisk OPEN DATASET."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 419.0,
+          "text": "Tam te dane będą się pojawiały, oczywiście trzeba chwilę poczekać, aż za pierwszym razem one się zbiorą, ale teraz na bieżąco będą już aktualizowane, dzięki czemu Ty wszystkie swoje potrzebne informacje będziesz mieć w jednym miejscu, będziesz mieć do nich dostęp, możesz je teraz łatwo zwizualizować, na przykład w tutaj zalecanym narzędziu Looker Studio albo przesłać dalej do różnych narzędzi marketingowych, albo wykorzystać w działaniach AI i właśnie tym zajmiemy się w jednym z kolejnych kursów, w którym będziemy mówić, jak wykorzystać właśnie AI w SQL-u i w działaniach w Google BigQuery."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 422.0,
+          "text": "Mam nadzieję, że ten proces tutaj nie był dla Ciebie zbyt skomplikowany."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 422.0,
+      "end_seconds": 447.0,
+      "start_time": "00:07:02",
+      "end_time": "00:07:27",
+      "text": "Pamiętaj, że tak jak w każdym podobnym narzędziu możesz skorzystać z dokumentacji lub z pomocy na czacie, żeby właśnie przejść cały ten proces i jeżeli masz jakiekolwiek problemy, to śmiało odezwij się tutaj do działu pomocy. Z pewnością tutaj pomogą Ci rozwiązać wszystkie Twoje problemy i odpowiedzą na jakiekolwiek wątpliwości. No dobra, tak naprawdę jak widzisz, przeszliśmy przez pierwszy, drugi i trzeci etap zakładania hurtowni danych, więc możemy już przejść spokojnie do podsumowania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 422.0,
+          "end_seconds": 436.0,
+          "text": "Pamiętaj, że tak jak w każdym podobnym narzędziu możesz skorzystać z dokumentacji lub z pomocy na czacie, żeby właśnie przejść cały ten proces i jeżeli masz jakiekolwiek problemy, to śmiało odezwij się tutaj do działu pomocy."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 442.0,
+          "text": "Z pewnością tutaj pomogą Ci rozwiązać wszystkie Twoje problemy i odpowiedzą na jakiekolwiek wątpliwości."
+        },
+        {
+          "start_seconds": 442.0,
+          "end_seconds": 447.0,
+          "text": "No dobra, tak naprawdę jak widzisz, przeszliśmy przez pierwszy, drugi i trzeci etap zakładania hurtowni danych, więc możemy już przejść spokojnie do podsumowania."
+        }
+      ]
+    }
+  ]
+}

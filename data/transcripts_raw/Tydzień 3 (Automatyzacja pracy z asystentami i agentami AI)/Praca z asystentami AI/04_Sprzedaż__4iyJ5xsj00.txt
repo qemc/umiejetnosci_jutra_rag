@@ -1,0 +1,465 @@
+00:06 Mówi się, że sprzedaż to krwiobieg każdej firmy
+00:09 i nawet jako marketer przyznaję,
+że jest w tym ziarno prawdy.
+00:14 Dlatego zmienimy teraz przestrzeń,
+nad którą pracuję
+00:17 i przejdę do zestawu Gemów,
+których możecie stworzyć również w swoim Gemini,
+00:24 którzy służą do sprzedaży.
+00:26 Jak widać sprzedawcy u nas w firmie
+nie mają takiego zmysłu artystycznego.
+00:31 Jest im wszystko jedno,
+jak wyglądają te poszczególne rozwiązania,
+00:37 ale przyjrzałem się temu pobieżnie,
+bo nie współtworzyłem ich
+00:41 i widzę w tym ogromną jakość.
+00:42 Więc to już pokazuje poziom
+dojrzałości organizacji pod względem AI,
+00:47 że ludzie kolaborują
+i tworzą razem rozwiązania,
+00:52 którymi wspierają się w codziennej pracy.
+00:54 Zwróćcie uwagę,
+że te konkretne Gemy mają cyferki.
+00:59 O co chodzi z tymi cyferkami w nazwach?
+01:02 I tutaj warto wprowadzić
+kolejną koncepcję teoretyczną,
+01:06 ponieważ wiemy już
+jak ważna jest inżynieria kontekstu,
+01:10 to powoli możemy się zastanawiać
+coraz bardziej świadomie nad czymś,
+01:14 co ja nazywam AI workflow,
+01:15 czyli uzupełnianiem
+kolejnych etapów bardzo szczegółowego procesu,
+01:20 przez który przechodzimy,
+stałego procesu w firmie,
+01:25 którym jest na przykład proces sprzedaży
+01:27 i uzupełnianie go rozwiązaniami,
+01:30 które wspierają nas
+na różnych etapach tego procesu.
+01:33 I kiedy tworzycie,
+sprzedaż jest to tylko metaforą,
+01:36 nieważne czy tworzycie
+rozwiązanie właśnie do sprzedaży,
+01:39 do marketingu, do czegokolwiek,
+01:41 zawsze macie jakiś flow pracy, jakiś proces.
+01:46 I wcześniej pokazywałem wam
+asystenta do mapowania procesów,
+01:50 więc może warto poprosić AI,
+żeby pomogło wam zmapować wasz proces pracy,
+01:55 np. nad pojedynczą treścią,
+czy nad leadem aż do jego domknięcia,
+02:00 po to, żebyście mogli zastanowić się,
+co też możecie zrobić notabene z AI,
+02:04 w których miejscach
+mógłbym wykorzystać pojedyncze Gemy
+02:08 i jaką wiedzą je zasilić,
+żeby usprawnić swoją pracę.
+02:13 I tutaj jak widać
+zespół zaczyna od researchu pojedynczego leada,
+02:17 przygotowuje się do tej rozmowy, to jest dwa,
+02:20 następnie analizuje,
+czy ta rozmowa fajnie przebiegła,
+02:24 następnie prowadzi scoring tego leada,
+02:27 czyli czy tam jest gotowość do zakupu,
+02:30 czy warto alokować dużo
+ograniczonego czasu i zasobów,
+02:33 co wszyscy jako menedżerowie
+i przedsiębiorcy rozumiemy,
+02:36 na to, by poświęcać temu leadowi uwagę.
+02:39 W ogóle biznesowo
+często większa selektywność w tym,
+02:44 komu poświęcamy więcej uwagi,
+02:46 przekłada się na wyższy wynik sprzedażowy
+02:49 niż obsługa
+wszystkich zapytań wpadających do firmy,
+02:53 w niesamowicie szczegółowy sposób.
+02:55 Więc wejdźmy sobie
+w pierwszy taki powiedzmy case
+03:02 i wyobraźmy sobie,
+że do firmy Automation House,
+03:08 jednej z firm, które prowadzę,
+03:10 wpada zapytanie od CEO Google o współpracę.
+03:16 Oczywiście jest to czysto fikcyjne,
+po prostu potrzebowałem fikcyjnego przykładu
+03:21 i jest tutaj wgrana rozmowa między naszym zespołem
+03:25 a wirtualnym prezesem firmy Google.
+03:30 I tutaj wybieram sobie
+analityka rozmowy sprzedażowej,
+03:33 do którego widzę,
+że automatycznie podpięte są trzy pliki wiedzy.
+03:37 To jest dokładnie to, co wgralibyście
+do instrukcji swojego Gema jako pliki po prostu,
+03:43 co wielokrotnie
+tutaj w materiałach było pokazywane.
+03:48 I zobaczmy,
+co oni tutaj wgrali.
+03:53 Jest to jakaś analiza
+ulubionych takich frameworków,
+03:58 z których korzysta nasz zespół.
+04:01 Czyli SPIN Selling, GAP Selling,
+Challenger Sale, Jeremy Miner,
+04:06 metoda Sandlera i tak dalej, i tak dalej.
+04:08 I teraz nad tym nie chciałbym,
+żebyśmy przeszli do porządku dziennego,
+04:11 bo to jest kolejna inspiracja,
+którą możecie wykorzystać w dowolnym rozwiązaniu,
+04:16 nie tylko sprzedażowym.
+04:17 Czyli zastanówcie się,
+jakie książki, jakie sposoby działania,
+04:24 jakie szkolenia sprawiły,
+że uzyskaliście jakiś wgląd do jakiejś metody,
+04:30 metodyki, która waszym zdaniem
+będzie bardzo pasować.
+04:34 No i teraz,
+jeżeli jest to cokolwiek popularnego,
+04:37 to trzeba pamiętać,
+że jeśli to powstało przed 2025 rokiem,
+04:41 to prawdopodobnie,
+kiedy trenowano modele AI,
+04:44 zescrapowując cały Internet po prostu,
+to wiedza o tych frameworkach jest tam dostępna,
+04:49 bo było to publicznie komentowane
+przez tysiące osób i przetworzone,
+04:54 i wystarczy wskazać,
+że na przykład zrób to zgodnie z metodologią,
+05:00 nie wiem, dajmy na to Challenger Sale,
+którą ja na przykład lubię
+05:02 i wtedy wasz prompt staje się mocno ukierunkowany.
+05:06 Wasz Gem może być jakimś coachem,
+05:09 może być coachem jakiejś metodologii,
+05:13 na przykład właśnie Spin Selling,
+Challenger Sale itd.
+05:17 Więc to, jak widać, zostało tutaj wgrane
+do tego Gema przez nasz zespół sprzedażowy.
+05:25 Druga rzecz, co zespół wgrał,
+05:29 to jest podejście,
+czuję tutaj Karola od nas ze sprzedaży,
+05:32 że ludzie nie kupują produktów ani usług.
+05:34 Kupują transformację,
+lepszą wersję siebie lub swojej firmy.
+05:38 Poniższe zasady pomogą mu prowadzić użytkownika
+05:41 przez proces tworzenia historii,
+która tę transformację obrazuje.
+05:44 No i teraz zobaczmy,
+jak te wszystkie frameworki i wytyczne
+05:49 sprawdzają się
+w rozmowie z wirtualnym CEO Google'a.
+05:53 Jak zostanie oceniona nasza rozmowa.
+05:56 Tutaj wykorzystywany jest
+model Gemini 2.5 Pro Experimental.
+06:00 Wydaje się to być
+już na tyle zadanie wielowarstwowe,
+06:04 że przyda się duża moc obliczeniowa,
+duże okno kontekstowe
+06:08 i dlatego to zapytanie
+będzie trwać chwilę dłużej.
+06:13 Więc pamiętajcie,
+te proste szybkie modele mają swoje przewagi.
+06:18 Nie musicie zawsze używać
+najmądrzejszego i najsprytniejszego,
+06:22 ale modele Chain-of-Thought,
+takie jak Gemini 2.5 Experimental,
+06:26 Claude 4 Opus,
+GPT-5 Thinking albo Pro,
+06:30 to są modele, które mielą dłużej,
+06:34 ale oferują wyższej jakości odpowiedzi
+na bardziej złożone problemy.
+06:38 Ich odpowiedzi są bardziej rozbudowane,
+zawierają więcej znaków,
+06:42 a jeśli tak jak ja łączycie się przez API,
+to będą też bardziej kosztowne.
+06:45 Niektóre z nich są wyjątkowo bardziej kosztowne,
+a niektóre z nich trudno dostępne.
+06:51 Na przykład tryb DeepThink,
+który wam pokazywałem w poprzedniej lekcji,
+06:55 który jest dostępny w subskrypcji Google
+06:57 za w tej chwili chyba 200 dolarów
+z tego co pamiętam.
+07:01 No dobrze, więc jakie są luki,
+07:04 które zidentyfikował
+analityk rozmowy sprzedażowej?
+07:08 I zobaczcie,
+jeżeli znacie się na sprzedaży,
+07:10 jeżeli to jest coś, co was interesuje,
+07:12 to zobaczcie, jaki tutaj de facto
+coaching dostają sprzedawcy po takim callu.
+07:16 Nie ma zdefiniowanego budżetu,
+czy nawet orientacyjnych ram finansowych.
+07:21 Nie ma opisu procesu decyzyjnego,
+identyfikacji wszystkich interesariuszy,
+07:25 brak metryk sukcesu,
+brak listy obecnych narzędzi technologicznych
+07:30 używanych w potencjalnych obszarach pilotażowych.
+07:32 Najważniejszy moment rozmowy.
+07:34 Momentem definiującym rozmowę
+jest odrzucenie przez klienta propozycji
+07:38 szerokich warsztatów
+na rzecz małego testowego projektu.
+07:41 Wolałbym na początku
+skupić się na jednym konkretnym obszarze,
+07:45 żebyśmy tak już się po pierwsze poznali.
+07:47 Sprawdźmy na początku,
+co możemy zrobić w jakimś wąskim obszarze
+07:50 i wtedy też poznamy własne możliwości.
+07:52 To ujawnia, że głównym motywatorem klienta
+nie jest poszukiwanie holistycznego rozwiązania,
+07:57 lecz minimalizacji ryzyka.
+07:59 Zgodnie z zasadą
+awersji do straty w psychologii B2B.
+08:03 Klient nie kupuje wizji transformacji,
+08:04 lecz bezpieczną opcję
+przetestowania dostawcy i technologii
+08:08 przed podjęciem większego zobowiązania.
+08:10 To jest pewnik,
+że nie powinienem być na takim callu,
+08:13 ponieważ ja bym oczywiście
+szedł wizyjnie, szeroko
+08:16 i dopiero po takim wskazaniu musiałbym
+zweryfikować swoje podejście do tego leada,
+08:22 do tego klienta, żeby odpowiedzieć na tę potrzebę,
+która tu została zidentyfikowana.
+08:31 Mamy tu typowego klienta,
+który nie ma pomysłów na automatyzację,
+08:36 ale jednak wymienia czasochłonne problemy,
+które dają nam jakiś potencjał.
+08:40 Najsilniejszy ból do wykorzystania
+08:43 i teraz zobaczcie,
+zresztą pokażę wam zaraz prompta tego,
+08:46 żebyście sobie mogli wykorzystać.
+08:48 Najsilniejszym bólem
+nie jest pojedynczy nieefektywny proces,
+08:51 lecz jego skumulowany efekt.
+08:53 Brak przepustowości operacyjnej.
+08:55 Czyli są tu pewnego rodzaju wskazówki.
+08:56 Potem można parafrazować klienta,
+czując, że my wiemy o co chodzi.
+09:01 A tutaj mamy pewnego rodzaju wsparcie
+w zidentyfikowaniu o co mu chodzi,
+09:05 a o co mu nie chodzi, prawda?
+09:07 No i tu to co najważniejsze,
+09:09 no bo fajnie,
+że post factum dostaliśmy takie informacje,
+09:11 ale gdybyśmy robili follow up widząc,
+że ten klient ma jakiś potencjał,
+09:17 to tutaj możemy gotowe pytania,
+które uzupełniają rzeczy,
+09:23 których nie pogłębiliśmy podczas rozmowy.
+09:26 No i w ten sposób możemy analizować
+wszystkie nasze rozmowy sprzedażowe.
+09:30 Wystarczy mieć tam notetakera.
+09:32 Gemini już robi notatki,
+widziałem, że w języku angielskim.
+09:36 Pewnie kwestią dni jest,
+aż będzie to robić w języku polskim.
+09:39 Do tego czasu możecie wykorzystać.
+09:43 Jest tych narzędzi mnóstwo.
+09:45 Fixer, Fireflies, Granola.
+09:49 To jest naprawdę dziesiątki.
+09:51 ClickUp Notetaker,
+Notion Notetaker.
+09:53 To w zasadzie jest dzisiaj
+standard takich większości aplikacji,
+09:57 które robią właśnie te notatki.
+10:00 Mamy więc tutaj za sobą pierwszą analizę,
+analityka rozmowy sprzedażowej.
+10:05 I teraz dla mnie aż się prosi
+i tego jeszcze nie mamy zrobionego,
+10:09 żeby zintegrować to z CRM-em,
+10:11 żeby na przykład choćby nawet ta część tego
+10:14 wpadała do CRM-a jako notatka,
+po to, by sprzedawca pamiętał,
+10:19 żeby uzupełnić te informacje,
+że one mogą być cenne.
+10:22 Być może najsilniejszy ból to też jest coś,
+w co bym uderzał i przypominał, prawda?
+10:28 I tu jest wskazana
+też fajna niewykorzystana szansa,
+10:31 czyli wdrażając tego get response'a na przykład,
+10:33 jak do marketing automation,
+ale w ogóle to nie jest pogłębione.
+10:37 Jakbyśmy zrozumieli,
+czemu to robią, co chcą osiągnąć,
+10:39 czy napotykają na jakieś problemy,
+mogłyby się otworzyć nowe szanse.
+10:42 To jest ten mindset sprzedażowy,
+pogłębiania wątków po to,
+10:46 by jak najwięcej
+zidentyfikować po prostu konkretnych bóli,
+10:51 na które można odpowiedzieć konkretnymi usługami.
+10:54 I teraz zobaczcie,
+jeżeli macie bardzo jasne oczekiwania
+10:58 względem swojego Gema, którego stworzyliście,
+11:01 to możecie dosłownie odtworzyć
+ten proces myślowy w instrukcji tego asystenta.
+11:07 I zwróćcie uwagę,
+że tutaj Karol ode mnie z zespołu,
+11:10 stworzył jakby z jednej strony rolę,
+co jest takim standardowym krokiem,
+11:16 ale też stworzył,
+jak ma wyglądać scenariusz myślenia krok po kroku.
+11:19 I teraz zobaczcie,
+pierwszym krokiem jest analiza całości materiałów
+11:23 i filtrowanie przez bazę wiedzy,
+którą przekazałem.
+11:26 Następnie zidentyfikowanie braków,
+11:29 następnie najważniejsze
+2-3 strategiczne spostrzeżenia
+11:34 i właśnie dokładnie te rzeczy,
+które tutaj sobie czytaliśmy.
+11:39 Czyli jest bardzo jasny
+format odpowiedzi wskazany,
+11:43 co niejednokrotnie słyszeliście,
+że jest bardzo ważne przy promptowaniu AI,
+11:47 tylko teraz widzimy to
+na bardzo konkretnym sprzedażowym przykładzie.
+11:51 I teraz troszeczkę bardziej biznesowo,
+11:53 ale czuję, że tu jest
+bardzo duża wartość do przekazania,
+11:56 bo jednym z takich moich ulubionych rozwiązań,
+11:58 którym naprawdę się,
+mówiąc kolokwialnie, zajarałem,
+12:01 kiedy usłyszałem to
+od naszego zespołu sprzedażowego,
+12:04 to jest architekt korzyści strategicznych,
+12:08 czyli jeśli ofertujecie klientów,
+12:10 to weźmy sobie, jesteście dowolnym biznesem,
+12:13 nie wiem, Software House,
+agencja marketingowa, cokolwiek,
+12:16 nie tylko w B2B,
+ale na B2B znam się najbardziej,
+12:19 to jesteście jednym z dziesiątek, setek,
+12:24 być może tysięcy wykonawców,
+których można wybrać.
+12:27 I na to, dlaczego warto was wybrać,
+odpowiada propozycja wartości tego biznesu.
+12:34 I teraz to, co jest bardzo ważne, to jest to,
+12:37 żeby ludzie,
+tworząc oferty dla waszej firmy,
+12:42 które wyślecie do waszych klientów,
+12:45 odnosili się
+do waszej unikalnej propozycji wartości.
+12:49 I powiem wam z doświadczenia biznesowego,
+że to praktycznie zawsze znika.
+12:54 Szczególnie kiedy macie w zespole nowe osoby,
+12:57 które nie tworzyły strategii waszej firmy,
+12:59 nie uczestniczyły
+w kolejnych warsztatach strategicznych,
+13:03 które mamy co roku,
+gdzie odświeżamy strategię itd.,
+13:06 to dla nich oferta, nie wiem,
+dajmy na to agencji marketingowej,
+13:10 to jest po prostu zazwyczaj 5 kilo tej usługi,
+13:14 3 kilo tej usługi,
+10 kilo tamtej usługi,
+13:17 jakiś tam pomysł, jakieś tam coś.
+13:19 No i potem klient dostaje taką ofertę, przegląda,
+13:23 no i wszystkie te oferty wyglądają tak samo.
+13:25 Jedna oferta, druga oferta, trzecia oferta.
+13:27 No i co wtedy decyduje?
+13:30 Oczywiście decyduje cena.
+13:32 I to, co bardzo mnie tutaj ucieszyło,
+13:36 to jest to,
+że nasze oferty przechodzą przez asystenta,
+13:41 który sprawdza
+specyficzne korzyści z pracy z nami.
+13:44 No właśnie
+i mogę to wykorzystać samodzielnie,
+13:47 na przykład wgrywając swoją ofertę
+i pytając o opinię,
+13:51 jak mogę wzmocnić tę ofertę
+unikalnymi wyróżnikami firmy,
+13:57 które wypracowaliśmy,
+jak je wzmocnić, jak je wyostrzyć,
+14:00 bo wiemy, bo powstawały
+na podstawie potrzeb właśnie klientów.
+14:05 Ja mam swoją drogą
+14:06 taką integrację z naszą Wikipedią firmową,
+gdzie mam je opisane,
+14:11 więc chodzę sobie do tej Wikipedii
+14:13 i teraz zobaczcie,
+wkleiłem to sobie do rozmowy,
+14:16 czyli jest tu opisana
+cała strategia firmy, wartości firmy
+14:20 i przede wszystkim
+właśnie model dostarczenia wartości klientom,
+14:25 plus odpowiednio zapromptowany asystent
+znowu z jakimiś plikami,
+14:30 które pewnie
+też to opisują od naszych sprzedawców.
+14:34 Tu jest ten model
+dostarczania wartości również na obrazku.
+14:38 Oczywiście jest to czytane z obrazku.
+14:40 To jest struktura naszej firmy,
+różnego rodzaju business unity,
+14:43 tego typu liderzy tych business unitów itd.
+14:46 I tutaj nie będę tego recytować,
+bo byłaby to autoreklama,
+14:49 ale zwróćcie uwagę,
+trzymając się samego AI,
+14:52 że jednym z filarów dostarczania wartości
+jest właśnie nasza przewaga technologiczna.
+14:57 No i tutaj jest analiza asystenta,
+że klient jest otwarty na technologię,
+15:02 sam wdrożył to i tamto.
+15:04 I sugestia dla oferty konkretna.
+15:05 W jaki sposób
+możemy wykorzystać konkretne narzędzie,
+15:10 żeby odpowiedzieć na konkretny problem
+i to wszystko na podstawie jakiejś zmyślonej,
+15:14 skróconej notatki z rozmowy.
+15:16 Gdyby to była prawdziwa notatka z rozmowy
+15:18 połączona z prawdziwym researchem o firmie,
+15:20 to te rekomendacje byłyby
+jeszcze bardziej trafne,
+15:23 jeszcze bardziej precyzyjne.
+15:24 I tu znowu wracamy do context engineeringu,
+który jest absolutnym trzonem.
+15:28 Zwróćcie uwagę,
+że podpięcie tutaj sobie wikipedii firmowej,
+15:31 co również możecie zrobić przez integrację
+np. z wikipedią w Google Docs w swoim Gemini,
+15:37 no to jest de facto inżynieria kontekstu.
+15:40 Chcę informacji o tym,
+jak robimy proces marketingowy,
+15:43 jak robimy proces sprzedażowy,
+15:45 tu jest opisane,
+jak go robimy w poszczególnych firmach,
+15:48 proszę bardzo.
+15:49 I to, co jest potrzebne, żeby wygenerować
+15:51 wysokiej jakości
+odpowiedź ze sztucznej inteligencji,
+15:54 jest dostępne na 2-3 kliknięcia.
+15:56 Jedyne czego trzeba się nauczyć wewnątrz firmy,
+15:58 to pracować
+wokół tego samego kontekstu powtarzalnie,
+16:01 nadpisywać wspólne pliki,
+16:03 a nie każdy sobie tworzy swoje pliki,
+trzymając je na swoim komputerze.
+16:09 Nie, tutaj dużo lepsza będzie
+kolaboracja wokół plików chmurowych
+16:13 i integracja ich z Gemami,
+które są wykorzystywane przez cały zespół.
+16:17 Bo to jest w ogóle cały osobny gdzieś tam temat,
+który jeszcze będę muskać w kolejnych lekcjach,
+16:23 ale stworzenie Gema dla siebie,
+super, mega, trzymam kciuki, róbcie to.
+16:28 Stworzenie Gema,
+na który ma kolaborować cała firma,
+16:31 to jest zupełnie nowa dziedzina.
+16:34 Ja dlatego,
+tak jak wam pokazywałem w poprzedniej lekcji,
+16:37 staram się, żeby moje rozwiązania
+zawsze po napisaniu cześć jasno tłumaczyły,
+16:42 co robią, dla kogo robią,
+po co robią, co tam wgrać,
+16:45 żeby to było jak najbardziej automatyczne.
+16:47 Bo dzięki temu nie mam tej bariery,
+że wyjdzie, że czegoś nie ogarniam,
+16:54 że nie wiem,
+że zastanawiam się jak tego użyć.
+16:58 Staram się,
+żeby to było zawsze właśnie jasno opisane.
+17:03 Tak jak tu macie – asystent researchu
+17:06 pomaga przygotować się
+przed spotkaniem z potencjalnym klientem.
+17:09 I w ten sposób możemy sobie tutaj współdziałać.

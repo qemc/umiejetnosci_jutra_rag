@@ -1,0 +1,576 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Strategia AI w firmach",
+    "video_name": "Powody wdrażania AI w firmach.txt",
+    "chunks_number": 6,
+    "segments_source_count": 98
+  },
+  "chunking_config": {
+    "initial_segments": 98,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "Dlaczego firmy naprawdę wdrażają AI? Nie chodzi o te górnolotne powody, które słyszymy na konferencjach czy czytamy w komunikatach prasowych. Co naprawdę skłania prezesów i zarządy do inwestowania milionów w sztuczną inteligencję? Żeby to zrozumieć, zabiorę Was w podróż przez dwa skrajne światy AI. Wyobraźcie sobie mapę, gdzie na jednym końcu mamy weekendowy projekt z domowego zacisza, a na drugim potężną machinę korporacyjną napędzaną setkami modeli AI. Brzmi jak przepaść? I tak właśnie jest. Zacznijmy od początku tej skali. Mały sklep meblowy z Poznania. Pięciu pracowników, klasyczny problem małego biznesu. Wiecie, co ich najbardziej frustruje? 80% wszystkich maili to wciąż te same 10 pytań. Kiedy będzie dostawa? Czy mają Państwo ten model w magazynie? Ile trzeba czekać na realizację? Pewnie każdy z Was kiedyś wysłał podobnego maila. Implementacja zajęła dokładnie dwa dni. Jeden na napisanie prompta do Gemini, drugi na przeszkolenie pracowników. 20 dolarów miesięcznie. Tyle co dwie dobre pizze z dowozem. Redukcja czasu obsługi maili o 60%. Połowa dnia pracy uwolniona na rzeczy, które naprawdę wymagają ludzkiej uwagi. A teraz przenieśmy się na drugi koniec spektrum, do świata Netflixa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Dlaczego firmy naprawdę wdrażają AI?"
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 16.0,
+          "text": "Nie chodzi o te górnolotne powody, które słyszymy na konferencjach czy czytamy w komunikatach prasowych."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 22.0,
+          "text": "Co naprawdę skłania prezesów i zarządy do inwestowania milionów w sztuczną inteligencję?"
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 26.0,
+          "text": "Żeby to zrozumieć, zabiorę Was w podróż przez dwa skrajne światy AI."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 36.0,
+          "text": "Wyobraźcie sobie mapę, gdzie na jednym końcu mamy weekendowy projekt z domowego zacisza, a na drugim potężną machinę korporacyjną napędzaną setkami modeli AI."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 37.0,
+          "text": "Brzmi jak przepaść?"
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 39.0,
+          "text": "I tak właśnie jest."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 41.0,
+          "text": "Zacznijmy od początku tej skali."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 43.0,
+          "text": "Mały sklep meblowy z Poznania."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 46.0,
+          "text": "Pięciu pracowników, klasyczny problem małego biznesu."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 49.0,
+          "text": "Wiecie, co ich najbardziej frustruje?"
+        },
+        {
+          "start_seconds": 49.0,
+          "end_seconds": 54.0,
+          "text": "80% wszystkich maili to wciąż te same 10 pytań."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 55.0,
+          "text": "Kiedy będzie dostawa?"
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 58.0,
+          "text": "Czy mają Państwo ten model w magazynie?"
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 61.0,
+          "text": "Ile trzeba czekać na realizację?"
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 65.0,
+          "text": "Pewnie każdy z Was kiedyś wysłał podobnego maila."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 68.0,
+          "text": "Implementacja zajęła dokładnie dwa dni."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 73.0,
+          "text": "Jeden na napisanie prompta do Gemini, drugi na przeszkolenie pracowników."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 75.0,
+          "text": "20 dolarów miesięcznie."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 78.0,
+          "text": "Tyle co dwie dobre pizze z dowozem."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 83.0,
+          "text": "Redukcja czasu obsługi maili o 60%."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 88.0,
+          "text": "Połowa dnia pracy uwolniona na rzeczy, które naprawdę wymagają ludzkiej uwagi."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 93.0,
+          "text": "A teraz przenieśmy się na drugi koniec spektrum, do świata Netflixa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 178.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:58",
+      "text": "12 tysięcy pracowników, 280 milionów użytkowników. Ale najciekawsze jest co innego. Czy wiecie, że gdy Wy i Wasz przyjaciel otwieracie Netflixa w tym samym momencie, prawdopodobnie widzicie zupełnie inne strony główne? To nie przypadek. Za tą pozornie prostą różnicą stoi ponad 100 modeli AI i 300 data scientists. 80% kontentu, który oglądacie na Netflixie pochodzi z rekomendacji. To jak mieć osobistego krytyka filmowego, który zna Wasze gusta lepiej niż Wy sami. Setki milionów dolarów rocznie. Ale czy się opłaca? Cóż, Netflix zdominował streaming nie dlatego, że ma najlepsze filmy, ale dlatego, że najlepiej wie, co chcecie obejrzeć. A teraz zatrzymajmy się na moment i zastanówmy się nad Waszą firmą. Na tej skali, którą widzicie na ekranie, od weekendowego projektu z Gemini do zaawansowanych systemów Netflixa, gdzie znajduje się Wasza organizacja? To nie jest tylko teoretyczne pytanie, bo widząc te dwa skrajne przykłady, naturalnie pojawia się kilka kluczowych pytań. Pierwsze, czy jesteście bliżej tego małego sklepu meblowego, który w weekend wdrożył prostą automatyzację? Czy może jednak bliżej Netflixa z jego setką modeli AI? Ta odpowiedź pomoże Wam zrozumieć Wasz aktualny punkt startowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 98.0,
+          "text": "12 tysięcy pracowników, 280 milionów użytkowników."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 100.0,
+          "text": "Ale najciekawsze jest co innego."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 108.0,
+          "text": "Czy wiecie, że gdy Wy i Wasz przyjaciel otwieracie Netflixa w tym samym momencie, prawdopodobnie widzicie zupełnie inne strony główne?"
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 110.0,
+          "text": "To nie przypadek."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 117.0,
+          "text": "Za tą pozornie prostą różnicą stoi ponad 100 modeli AI i 300 data scientists."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 123.0,
+          "text": "80% kontentu, który oglądacie na Netflixie pochodzi z rekomendacji."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 129.0,
+          "text": "To jak mieć osobistego krytyka filmowego, który zna Wasze gusta lepiej niż Wy sami."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 131.0,
+          "text": "Setki milionów dolarów rocznie."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 133.0,
+          "text": "Ale czy się opłaca?"
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 140.0,
+          "text": "Cóż, Netflix zdominował streaming nie dlatego, że ma najlepsze filmy, ale dlatego, że najlepiej wie, co chcecie obejrzeć."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 144.0,
+          "text": "A teraz zatrzymajmy się na moment i zastanówmy się nad Waszą firmą."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 154.0,
+          "text": "Na tej skali, którą widzicie na ekranie, od weekendowego projektu z Gemini do zaawansowanych systemów Netflixa, gdzie znajduje się Wasza organizacja?"
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 163.0,
+          "text": "To nie jest tylko teoretyczne pytanie, bo widząc te dwa skrajne przykłady, naturalnie pojawia się kilka kluczowych pytań."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 170.0,
+          "text": "Pierwsze, czy jesteście bliżej tego małego sklepu meblowego, który w weekend wdrożył prostą automatyzację?"
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 174.0,
+          "text": "Czy może jednak bliżej Netflixa z jego setką modeli AI?"
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 178.0,
+          "text": "Ta odpowiedź pomoże Wam zrozumieć Wasz aktualny punkt startowy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 178.0,
+      "end_seconds": 265.0,
+      "start_time": "00:02:58",
+      "end_time": "00:04:25",
+      "text": "Drugie, być może nawet ważniejsze, czy wiecie, jaki powinien być Wasz następny krok? Bo rozwój AI w firmie to nie sprint, to maraton, składający się z wielu małych, przemyślanych kroków. I wreszcie trzecie, chyba najbardziej pragmatyczne pytanie. Ile zostawiacie pieniędzy na stole, nie wdrażając AI? Czy to te 60% czasu, jak w przypadku sklepu meblowego, czy może niewykorzystany potencjał personalizacji jak przed wdrożeniem AI w Netflixie? Te pytania będą nam towarzyszyć przez resztę prezentacji, gdzie przyjrzymy się dokładnie jak różne firmy odpowiadają na te wyzwania i jakie konkretnie kroki podejmują w swojej podróży z AI. Ale jest jeszcze coś pomiędzy tymi ekstremami. To fascynujący przypadek Booking.com. W październiku 2024 roku wprowadzili AI Planera. Wyobraźcie sobie asystenta, który rozumie Wasze wakacyjne marzenia i przekłada je na konkretne propozycje. Rynek też tak pomyślał. Akcje bookingu wzrosły o 19% w kilka tygodni. Ale tutaj pojawia się zwrot akcji, który idealnie pokazuje, jak działa świat AI. Booking miał już podobne narzędzie 7 lat temu. Dlaczego więc nie odniosło sukcesu? Bo czasem nawet najlepszy produkt wypuszczony w złym momencie, to jak zasadzenie palmy na Antarktydzie. Nie ma szans na rozwój.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 184.0,
+          "text": "Drugie, być może nawet ważniejsze, czy wiecie, jaki powinien być Wasz następny krok?"
+        },
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 191.0,
+          "text": "Bo rozwój AI w firmie to nie sprint, to maraton, składający się z wielu małych, przemyślanych kroków."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 196.0,
+          "text": "I wreszcie trzecie, chyba najbardziej pragmatyczne pytanie."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 200.0,
+          "text": "Ile zostawiacie pieniędzy na stole, nie wdrażając AI?"
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 209.0,
+          "text": "Czy to te 60% czasu, jak w przypadku sklepu meblowego, czy może niewykorzystany potencjał personalizacji jak przed wdrożeniem AI w Netflixie?"
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 221.0,
+          "text": "Te pytania będą nam towarzyszyć przez resztę prezentacji, gdzie przyjrzymy się dokładnie jak różne firmy odpowiadają na te wyzwania i jakie konkretnie kroki podejmują w swojej podróży z AI."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 223.0,
+          "text": "Ale jest jeszcze coś pomiędzy tymi ekstremami."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 226.0,
+          "text": "To fascynujący przypadek Booking.com."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 230.0,
+          "text": "W październiku 2024 roku wprowadzili AI Planera."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 239.0,
+          "text": "Wyobraźcie sobie asystenta, który rozumie Wasze wakacyjne marzenia i przekłada je na konkretne propozycje."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 241.0,
+          "text": "Rynek też tak pomyślał."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 245.0,
+          "text": "Akcje bookingu wzrosły o 19% w kilka tygodni."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 250.0,
+          "text": "Ale tutaj pojawia się zwrot akcji, który idealnie pokazuje, jak działa świat AI."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 254.0,
+          "text": "Booking miał już podobne narzędzie 7 lat temu."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 257.0,
+          "text": "Dlaczego więc nie odniosło sukcesu?"
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 264.0,
+          "text": "Bo czasem nawet najlepszy produkt wypuszczony w złym momencie, to jak zasadzenie palmy na Antarktydzie."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 265.0,
+          "text": "Nie ma szans na rozwój."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 265.0,
+      "end_seconds": 351.0,
+      "start_time": "00:04:25",
+      "end_time": "00:05:51",
+      "text": "Rynek nie był gotowy, technologia nie dojrzała, a użytkownicy nieprzekonani. Przyjrzyjmy się zatem dokładniej tym czterem głównym powodom, dla których firmy wdrażają AI. Pierwszy powód, bo muszą, to czysta walka o przetrwanie na rynku. Jeden pracownik obsługuje tam 4,5 tysiąca klientów. Dla porównania, Bank of America to zaledwie 350 klientów na pracownika. Ponad dziesięciokrotna różnica. To pokazuje, jak AI zmienia zasady gry w finansach. Konkurencja już to robi, więc pojawia się klasyczne FOMO – strach przed pozostaniem w tyle. Do tego dochodzą rosnące oczekiwania klientów. Chcą szybszej, bardziej spersonalizowanej obsługi. A ponieważ koszty rosną szybciej niż przychody, firmy muszą szukać sposobów na automatyzację. Drugi powód – bo mogą. Tu nastąpiła prawdziwa rewolucja. W 2021 roku potrzebowałeś 50-osobowego zespołu do wdrożenia podstawowego chatbota. Jeden prompt Gemini i gotowe. Dostępność technologii dramatycznie wzrosła, a koszty spadły. Co więcej, wiele firm siedzi na żyle złota danych, których wcześniej nie wykorzystywały. Zaczęli wprowadzać narzędzia do generacji video AI, wykorzystując dane, które już mieli z Photoshopa i After Effects.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 272.0,
+          "text": "Rynek nie był gotowy, technologia nie dojrzała, a użytkownicy nieprzekonani."
+        },
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 277.0,
+          "text": "Przyjrzyjmy się zatem dokładniej tym czterem głównym powodom, dla których firmy wdrażają AI."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 284.0,
+          "text": "Pierwszy powód, bo muszą, to czysta walka o przetrwanie na rynku."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 288.0,
+          "text": "Jeden pracownik obsługuje tam 4,5 tysiąca klientów."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 293.0,
+          "text": "Dla porównania, Bank of America to zaledwie 350 klientów na pracownika."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 296.0,
+          "text": "Ponad dziesięciokrotna różnica."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 300.0,
+          "text": "To pokazuje, jak AI zmienia zasady gry w finansach."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 305.0,
+          "text": "Konkurencja już to robi, więc pojawia się klasyczne FOMO – strach przed pozostaniem w tyle."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 308.0,
+          "text": "Do tego dochodzą rosnące oczekiwania klientów."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 312.0,
+          "text": "Chcą szybszej, bardziej spersonalizowanej obsługi."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 318.0,
+          "text": "A ponieważ koszty rosną szybciej niż przychody, firmy muszą szukać sposobów na automatyzację."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 320.0,
+          "text": "Drugi powód – bo mogą."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 322.0,
+          "text": "Tu nastąpiła prawdziwa rewolucja."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 330.0,
+          "text": "W 2021 roku potrzebowałeś 50-osobowego zespołu do wdrożenia podstawowego chatbota."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 333.0,
+          "text": "Jeden prompt Gemini i gotowe."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 337.0,
+          "text": "Dostępność technologii dramatycznie wzrosła, a koszty spadły."
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 344.0,
+          "text": "Co więcej, wiele firm siedzi na żyle złota danych, których wcześniej nie wykorzystywały."
+        },
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 351.0,
+          "text": "Zaczęli wprowadzać narzędzia do generacji video AI, wykorzystując dane, które już mieli z Photoshopa i After Effects."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 351.0,
+      "end_seconds": 441.0,
+      "start_time": "00:05:51",
+      "end_time": "00:07:21",
+      "text": "Pojawiają się też pierwsze znaczące granty, jak polski SentiOne, który dostał 19 mln zł od NCBR na rozwój AI konwersacyjnej. Trzeci powód? Bo chcą! Czyli czyste ambicje rozwojowe. W 2023 roku Microsoft wpompował 10 miliardów dolarów w OpenAI. Google odpowiedział Gemini. Firmy chcą być postrzegane jako innowacyjne, przyciągać najlepsze talenty. To nie tylko giganci technologii. Spójrzmy na polski Eleven Labs. Jeden z pierwszych polskich jednorożców wyceniony na ponad miliard dolarów. AI do generowania głosu. Budują wartość firmy w oparciu o unikalną własność intelektualną. I wreszcie czwarty powód – bo inni im każą. Brzmi brutalnie, ale tak właśnie jest. Presja zewnętrzna jest ogromna. Przykład Bookingu pokazał, jak rynek nagradza firmy wdrażające AI. 19% wzrost akcji mówi sam za siebie. IBM w samym IV kwartale 2023 roku podwoił swój biznes AI. Każdy prezes musi być gotowy na pytanie od rady nadzorczej o swoją strategię AI. Do tego dochodzą regulatorzy, którzy coraz częściej wymuszają automatyzację procesów. A najlepszym przykładem trendu rynkowego jest Nvidia. Ponad ¾ ich pracowników ma akcje warte ponad milion dolarów. To pokazuje skalę transformacji, jaka zachodzi na rynku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 361.0,
+          "text": "Pojawiają się też pierwsze znaczące granty, jak polski SentiOne, który dostał 19 mln zł od NCBR na rozwój AI konwersacyjnej."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 364.0,
+          "text": "Trzeci powód? Bo chcą!"
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 366.0,
+          "text": "Czyli czyste ambicje rozwojowe."
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 371.0,
+          "text": "W 2023 roku Microsoft wpompował 10 miliardów dolarów w OpenAI."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 373.0,
+          "text": "Google odpowiedział Gemini."
+        },
+        {
+          "start_seconds": 373.0,
+          "end_seconds": 377.0,
+          "text": "Firmy chcą być postrzegane jako innowacyjne, przyciągać najlepsze talenty."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 379.0,
+          "text": "To nie tylko giganci technologii."
+        },
+        {
+          "start_seconds": 379.0,
+          "end_seconds": 381.0,
+          "text": "Spójrzmy na polski Eleven Labs."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 387.0,
+          "text": "Jeden z pierwszych polskich jednorożców wyceniony na ponad miliard dolarów."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 389.0,
+          "text": "AI do generowania głosu."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 394.0,
+          "text": "Budują wartość firmy w oparciu o unikalną własność intelektualną."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 398.0,
+          "text": "I wreszcie czwarty powód – bo inni im każą."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 401.0,
+          "text": "Brzmi brutalnie, ale tak właśnie jest."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 403.0,
+          "text": "Presja zewnętrzna jest ogromna."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 408.0,
+          "text": "Przykład Bookingu pokazał, jak rynek nagradza firmy wdrażające AI."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 411.0,
+          "text": "19% wzrost akcji mówi sam za siebie."
+        },
+        {
+          "start_seconds": 411.0,
+          "end_seconds": 418.0,
+          "text": "IBM w samym IV kwartale 2023 roku podwoił swój biznes AI."
+        },
+        {
+          "start_seconds": 418.0,
+          "end_seconds": 425.0,
+          "text": "Każdy prezes musi być gotowy na pytanie od rady nadzorczej o swoją strategię AI."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 430.0,
+          "text": "Do tego dochodzą regulatorzy, którzy coraz częściej wymuszają automatyzację procesów."
+        },
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 434.0,
+          "text": "A najlepszym przykładem trendu rynkowego jest Nvidia."
+        },
+        {
+          "start_seconds": 434.0,
+          "end_seconds": 438.0,
+          "text": "Ponad ¾ ich pracowników ma akcje warte ponad milion dolarów."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 441.0,
+          "text": "To pokazuje skalę transformacji, jaka zachodzi na rynku."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 441.0,
+      "end_seconds": 456.0,
+      "start_time": "00:07:21",
+      "end_time": "00:07:36",
+      "text": "Te cztery powody – konieczność, możliwość, ambicja i presja zewnętrzna tworzą potężny mix napędzający adopcję AI w biznesie. Niezależnie od tego, czy jesteście bliżej tego małego sklepu meblowego czy Netflixa, pytanie nie brzmi już czy, ale kiedy i jak wdrożyć AI w Waszej organizacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 451.0,
+          "text": "Te cztery powody – konieczność, możliwość, ambicja i presja zewnętrzna tworzą potężny mix napędzający adopcję AI w biznesie."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 456.0,
+          "text": "Niezależnie od tego, czy jesteście bliżej tego małego sklepu meblowego czy Netflixa, pytanie nie brzmi już czy, ale kiedy i jak wdrożyć AI w Waszej organizacji."
+        }
+      ]
+    }
+  ]
+}

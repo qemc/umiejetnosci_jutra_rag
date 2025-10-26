@@ -1,0 +1,305 @@
+00:06 Cześć! Witajcie w kolejnej lekcji,
+00:08 w której skupimy się na wykorzystaniu AI
+do skutecznego tworzenia kampanii.
+00:13 W poprzednich lekcjach omówiliśmy,
+jak sztuczna inteligencja
+00:16 może wspierać nas
+w pisaniu tekstów, analizie wyników
+00:20 i optymalizacji
+działań performance marketingowych.
+00:24 Teraz przejdziemy do kolejnego,
+kluczowego elementu,
+00:28 który bardzo często decyduje o sukcesie kampanii –
+00:32 Do warstwy wizualnej.
+00:34 Pomyślcie o tym w ten sposób.
+00:37 W morzu codziennych reklam,
+to właśnie obraz, grafika czy wideo
+00:42 jako pierwsze
+zatrzymują wzrok potencjalnego klienta.
+00:46 Dobre kreacje wizualne mogą znacząco podnieść CTR,
+00:50 czyli współczynnik klikalności,
+a w efekcie także konwersję.
+00:55 Dzięki tej lekcji
+poznacie konkretne narzędzia i techniki,
+00:59 które pozwolą Wam tworzyć profesjonalne
+grafiki produktowe i wizualizacje,
+01:05 wykorzystując AI.
+01:07 To zaoszczędzi Wasz czas i pieniądze
+na sesje zdjęciowe czy pracę grafika.
+01:14 Tworzenie wizualizacji do reklam,
+zwłaszcza w dużej skali, bywa kosztowne
+01:19 i przede wszystkim czasochłonne.
+01:22 Wymaga pomysłów, sesji zdjęciowych,
+często też wielogodzinnej pracy grafika.
+01:29 Wyobraźcie sobie jednak,
+że możecie mieć narzędzie,
+01:32 które w kilka sekund
+wygeneruje wysokiej jakości tła,
+01:36 sceny lub warianty produktu
+dostosowane do potrzeb Waszej firmy.
+01:42 I to bez wychodzenia z panelu Google Ads.
+01:45 Możemy generować wiele kreacji graficznych
+i to bez robienia żadnych dodatkowych zdjęć.
+01:52 A to otwiera przed nami niesamowite możliwości.
+01:56 Po pierwsze, szybkiego testowania.
+01:59 Możemy tworzyć
+dziesiątki wariantów kreacji w kilka minut
+02:03 i testować, które z nich działają najlepiej.
+02:07 Personalizacji.
+02:09 Łatwo dostosujemy wizualizację
+do konkretnych segmentów odbiorców.
+02:15 I też przede wszystkim oszczędność kosztów.
+02:18 Możecie zapomnieć o drogich sesjach zdjęciowych,
+zwłaszcza jeśli w ofercie macie wiele produktów.
+02:26 Na przykład, jeśli sprzedajemy butelkę wody,
+02:29 AI może umieścić ją
+w zupełnie różnych kontekstach.
+02:32 Na siłowni, w plecaku,
+podczas górskiej wycieczki,
+02:36 na pikniku albo nawet w lodówce.
+02:40 I to wszystko
+z tego samego jednego zdjęcia produktowego.
+02:44 Brzmi świetnie, prawda?
+02:47 Przejdźmy teraz do praktycznego przykładu.
+02:51 Wyobraźcie sobie, że prowadzę sklep meblowy
+i właśnie wprowadzam do oferty nowe krzesło.
+02:57 Chciałabym je wypromować, ale mam problem.
+03:00 Do dyspozycji mam tylko jedno
+zdjęcie tego produktu na białym tle.
+03:06 Normalnie byłoby to dla mnie
+bardzo duże ograniczenie,
+03:09 ale tutaj właśnie wchodzi AI
+i zaraz pokażę Wam krok po kroku,
+03:13 jak z tego prostego materiału
+można stworzyć pełnoprawne kreacje reklamowe.
+03:19 Zaczynamy od kliknięcia
+w panelu w Google Ads w „Narzędzia”.
+03:23 Następnie przechodzimy
+do sekcji „Biblioteka zasobów”
+03:26 i tam klikamy „nowy”
+i wybieramy z listy „Wygeneruj przez AI”.
+03:31 Jeśli nie masz jeszcze dostępnej tej opcji,
+03:34 to możesz skorzystać z Gemini
+lub innego narzędzia do generowania grafik
+03:39 i następnie po prostu dodać je
+do panelu Google Ads do zasobów.
+03:43 Teraz czas na prompt,
+czyli nasze polecenie do AI.
+03:47 Możecie skorzystać z prostej,
+ale bardzo efektywnej struktury
+03:52 do tego typu zadań.
+03:53 Mamy produkt, mamy miejsce, styl, klimat
+i na sam koniec dodatkowe elementy.
+04:00 W naszym przypadku,
+aby umieścić krzesło w nowoczesnym salonie,
+04:05 wpisuję taki prompt.
+04:06 Nowoczesne krzesło ustawione
+w minimalistycznym salonie z dużymi oknami.
+04:12 W dziennym świetle.
+04:13 I może dodajmy jeszcze do tego
+zielone rośliny w tle.
+04:17 AI wygeneruje teraz kilka wersji wizualnych.
+04:22 Po chwili możemy już zobaczyć gotowe propozycje.
+04:27 A co jeśli chcemy więcej?
+04:29 Możemy dodać kolejne warianty
+wpisując nowe prompty.
+04:33 Na przykład zmień tło na nowoczesne biuro,
+04:36 zmień kolor ścian na żółty,
+04:39 albo dodaj kota na krześle, bo dlaczego nie?
+04:44 Dzięki temu szybciej stworzymy
+kilka wersji tej samej reklamy,
+04:48 którą możemy testować w kampanii,
+sprawdzając, które działa najlepiej.
+04:52 Ale pamiętajcie,
+że nigdy nie robimy tego na wyczucie,
+04:56 tylko opieramy się na danych.
+04:58 Co więc warto wziąć pod uwagę?
+05:01 Pierwszy wskaźnik
+to współczynnik klikalności, czyli CTR.
+05:05 Pokazuje on,
+ile osób kliknęło w reklamę po jej obejrzeniu.
+05:10 Na przykład jeśli wersja z kotem na krześle
+ma wyższy CTR niż pozostałe,
+05:15 oznacza to,
+że bardziej przyciąga uwagę.
+05:18 Drugi wskaźnik to koszt pozyskania, czyli CPA.
+05:22 To koszt zdobycia jednego klienta.
+05:24 Reklama z najniższym CPA
+jest zazwyczaj najbardziej opłacalna.
+05:29 Co to oznacza w praktyce?
+05:31 Załóżmy, że testy pokazują,
+że reklama z krzesłem w minimalistycznym salonie
+05:37 ma najwyższy współczynnik konwersji,
+05:40 a ta z kotem,
+choć zabawna i częściej klikana,
+05:43 przynosi mniej sprzedaży.
+05:45 W takiej sytuacji większą część budżetu
+05:48 przeznaczymy na kampanię,
+która generuje najlepsze wyniki sprzedażowe.
+05:53 Pamiętaj jednak,
+że testowanie nie kończy się na jednej kampanii.
+05:58 Warto regularnie sprawdzać
+różne obszary, tła i komunikaty,
+06:02 aby stale podnosić skuteczność działań.
+06:05 AI pozwala bardzo szybko tworzyć kampanie
+dopasowane do różnych grup odbiorców.
+06:11 Na przykład dla rodzin,
+dla projektantów wnętrz,
+06:15 fanów minimalizmu
+czy dla osób pracujących z domu.
+06:18 Dzięki temu
+po prostu łatwiej osiągamy lepsze wyniki.
+06:22 Personalizacja reklam to dziś klucz do sukcesu.
+06:25 AI daje nam możliwość robienia tego
+na niespotykaną wcześniej skalę.
+06:31 Wystarczy połączyć ją z danymi,
+06:33 które już zbieramy,
+na przykład w Google Analytics 4.
+06:37 Wiem, że wielu z Was
+zbiera dane o demografii, zainteresowaniach,
+06:42 a nawet o tym,
+jakie strony przeglądają Wasi klienci.
+06:46 Warto to wykorzystać.
+06:49 Załóżmy teraz, że wiemy,
+że nasz produkt najczęściej kupują kobiety
+06:53 w wieku od 25 do 35 lat,
+mieszkające w dużych miastach
+06:58 i zainteresowane zdrowym stylem życia.
+07:01 Możemy poprosić AI o wygenerowanie grafiki
+dopasowanej do tego profilu.
+07:07 Weźmy na przykład taki prompt.
+07:09 Nowoczesne krzesło ustawione
+w kąciku do relaksu w minimalistycznym mieszkaniu.
+07:15 W stylu magazynowym, w dziennym świetle.
+07:18 Atmosfera spokoju i harmonii.
+07:21 A obok zwinięta mata do jogi,
+filiżanka ciepłej herbaty na małym stoliku
+07:27 i zielone rośliny doniczkowe.
+07:28 Taka grafika świetnie sprawdzi się
+w reklamach skierowanych do kobiet,
+07:32 które cenią sobie relaks,
+estetykę i zdrowy styl życia.
+07:37 Wtedy to krzesło przestaje być tylko meblem,
+a staje się częścią przestrzeni
+07:41 do odpoczynku i regeneracji.
+07:44 Możemy to też połączyć z tekstem reklamy,
+na przykład „Stwórz swoją oazę spokoju.
+07:49 Nowe krzesło,
+które pokocha Twoje ciało i umysł”.
+07:53 Teraz dzięki
+wbudowanemu w Google Ads modelowi Gemini,
+07:57 to, co kiedyś było tylko prostymi sugestiami,
+08:01 staje się teraz
+pełnoprawnym wsparciem w copywritingu,
+08:04 dostępnym bezpośrednio w panelu.
+08:07 To oznacza, że nie dostajemy już wyłącznie
+drobnych podpowiedzi czy modyfikacji tekstu.
+08:12 Teraz możemy generować zupełnie nowe,
+spersonalizowane treści od podstaw.
+08:18 Jak to wygląda w praktyce?
+08:21 Kiedy tworzymy nową kampanię,
+08:23 np. w kampanii Performance Max
+lub kampanii w sieci wyszukiwania,
+08:27 w polach, gdzie wpisujemy nagłówki i opisy,
+pojawia się nowa opcja.
+08:32 Zamiast pisać wszystko samodzielnie,
+możemy kliknąć przycisk „Wygeneruj”.
+08:38 W tym momencie Gemini przygotowuje propozycje
+treści dopasowanych do naszego produktu,
+08:44 grupy docelowej i celu kampanii.
+08:47 A co najważniejsze,
+te treści możemy od razu edytować,
+08:50 rozwijać i testować w różnych wariantach.
+08:53 Dlaczego to jest ważne?
+08:55 Po pierwsze, szybkość i skala.
+08:58 Przy dużej liczbie kampanii,
+09:00 ręczne pisanie nagłówków i opisów
+staje się bardzo czasochłonne.
+09:04 A Gemini potrafi wygenerować je w kilka chwil.
+09:07 A naszym zadaniem pozostaje
+jedynie nadzór i akceptacja.
+09:12 Po drugie, świeżość pomysłów.
+09:14 Nie oszukujmy się, po kilku godzinach pracy
+09:17 każdy z nas wpada w schematy.
+09:20 A AI potrafi rzucić coś zupełnie nowego,
+na co pewnie sami byśmy nigdy nie wpadli.
+09:27 Po trzecie, możemy wreszcie wdrożyć
+personalizację w naprawdę dużej skali.
+09:32 Gemini pozwala generować treści
+dopasowane do różnych grup odbiorców, segmentów,
+09:38 czy nawet pojedynczych zapytań w wyszukiwarce.
+09:41 Dzięki temu reklamy stają się bardziej dopasowane
+i lepiej trafiają w oczekiwania użytkowników.
+09:47 Dlatego właśnie generowanie tekstów przez Gemini
+to coś więcej niż tylko wygodne narzędzie.
+09:53 To Wasza przewaga strategiczna,
+która zmienia sposób pracy nad kampaniami.
+09:59 Zamiast pisać od zera,
+przyjmujemy rolę redaktorów i strategów.
+10:03 To my decydujemy, które propozycje wybrać,
+10:07 jak je udoskonalić i w jaki
+najlepszy sposób wykorzystać je w kampanii.
+10:13 Jeszcze niedawno 
+przygotowanie grafik do kampanii Google Ads
+10:17 oznaczało całe sesje zdjęciowe,
+10:20 współpracę z grafikami,
+godziny pracy nad materiałami wizualnymi.
+10:24 To sprawiało,
+że liczba wariantów była ograniczona,
+10:28 a szybkie testowanie nowych pomysłów
+praktycznie niemożliwe.
+10:33 Personalizacja najczęściej kończyła się
+kompromisem między jakością a skalą.
+10:39 A dziś dzięki AI wygląda to zupełnie inaczej.
+10:43 Jak widzieliście przed chwilą, w Google Ads
+można w kilka minut stworzyć
+10:48 profesjonalne wizualizacje
+z jednego zdjęcia produktu.
+10:52 I to w różnych sceneriach, stylach i klimatach.
+10:56 Wystarczy dobrze napisany prompt,
+10:59 żeby wygenerować kilka wersji graficznych
+dopasowanych do różnych grup odbiorców.
+11:04 I to nie koniec.
+11:05 Wbudowany w Google Ads model Gemini
+11:08 to nie tylko pomocnik,
+ale realny partner w tworzeniu treści.
+11:13 Pozwala generować nagłówki i opisy,
+które biorą pod uwagę kontekst strony docelowej.
+11:19 Dzięki temu my oszczędzamy czas,
+11:21 a jednocześnie możemy personalizować
+komunikaty w dużej skali.
+11:26 Trzy wnioski, które chcę,
+żebyście zapamiętali z tej lekcji,
+11:29 to po pierwsze,
+precyzyjny prompt to podstawa.
+11:33 Im konkretniej opiszemy daną scenę i styl,
+tym AI lepiej dopasuje efekt do naszej kampanii.
+11:41 Personalizacja w dużej skali.
+11:43 AI pozwala dopasować przekaz wizualny
+i tekstowy do różnych buyer person
+11:48 i szybciej testować nowe pomysły.
+11:51 I trzeci, bardzo istotny punkt,
+to AI to wsparcie, nie zastępstwo.
+11:56 Narzędzia pomagają,
+przyspieszają pracę,
+11:59 ale to my decydujemy,
+co finalnie pokażemy odbiorcom.
+12:03 Jeśli chcecie zobaczyć,
+jak to działa w praktyce,
+12:06 wybierzcie już teraz
+jedno ze swoich zdjęć produktowych
+12:09 i przetestujcie generowanie wizualizacji.
+12:12 Sprawdźcie, jak różne wersje wpływają na CTR,
+konwersję czy koszt kliknięcia.
+12:17 Eksperymentujcie z promptami,
+zmieniajcie tła, dodawajcie elementy.
+12:22 Już nawet taka drobna modyfikacja
+może dać Wam lepsze wyniki.
+12:26 Pamiętajcie, że każda kampania
+to okazja do testowania i uczenia się.
+12:31 AI pozwala robić to szybciej,
+taniej i skuteczniej.
+12:35 A Wasze reklamy mogą być
+nie tylko atrakcyjne wizualnie,
+12:39 ale przede wszystkim skuteczne.
+12:41 Dziękuję bardzo za uwagę i do zobaczenia.

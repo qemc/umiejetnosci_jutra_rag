@@ -1,0 +1,713 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Praca z asystentami AI",
+    "video_name": "Sprzedaż.txt",
+    "chunks_number": 13,
+    "segments_source_count": 110
+  },
+  "chunking_config": {
+    "initial_segments": 110,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "Mówi się, że sprzedaż to krwiobieg każdej firmy i nawet jako marketer przyznaję, że jest w tym ziarno prawdy. Dlatego zmienimy teraz przestrzeń, nad którą pracuję i przejdę do zestawu Gemów, których możecie stworzyć również w swoim Gemini, którzy służą do sprzedaży. Jak widać sprzedawcy u nas w firmie nie mają takiego zmysłu artystycznego. Jest im wszystko jedno, jak wyglądają te poszczególne rozwiązania, ale przyjrzałem się temu pobieżnie, bo nie współtworzyłem ich i widzę w tym ogromną jakość. Więc to już pokazuje poziom dojrzałości organizacji pod względem AI, że ludzie kolaborują i tworzą razem rozwiązania, którymi wspierają się w codziennej pracy. Zwróćcie uwagę, że te konkretne Gemy mają cyferki. O co chodzi z tymi cyferkami w nazwach? I tutaj warto wprowadzić kolejną koncepcję teoretyczną, ponieważ wiemy już jak ważna jest inżynieria kontekstu, to powoli możemy się zastanawiać coraz bardziej świadomie nad czymś, co ja nazywam AI workflow, czyli uzupełnianiem kolejnych etapów bardzo szczegółowego procesu, przez który przechodzimy, stałego procesu w firmie, którym jest na przykład proces sprzedaży i uzupełnianie go rozwiązaniami, które wspierają nas na różnych etapach tego procesu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "Mówi się, że sprzedaż to krwiobieg każdej firmy i nawet jako marketer przyznaję, że jest w tym ziarno prawdy."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 26.0,
+          "text": "Dlatego zmienimy teraz przestrzeń, nad którą pracuję i przejdę do zestawu Gemów, których możecie stworzyć również w swoim Gemini, którzy służą do sprzedaży."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 31.0,
+          "text": "Jak widać sprzedawcy u nas w firmie nie mają takiego zmysłu artystycznego."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 42.0,
+          "text": "Jest im wszystko jedno, jak wyglądają te poszczególne rozwiązania, ale przyjrzałem się temu pobieżnie, bo nie współtworzyłem ich i widzę w tym ogromną jakość."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 54.0,
+          "text": "Więc to już pokazuje poziom dojrzałości organizacji pod względem AI, że ludzie kolaborują i tworzą razem rozwiązania, którymi wspierają się w codziennej pracy."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 59.0,
+          "text": "Zwróćcie uwagę, że te konkretne Gemy mają cyferki."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 62.0,
+          "text": "O co chodzi z tymi cyferkami w nazwach?"
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 93.0,
+          "text": "I tutaj warto wprowadzić kolejną koncepcję teoretyczną, ponieważ wiemy już jak ważna jest inżynieria kontekstu, to powoli możemy się zastanawiać coraz bardziej świadomie nad czymś, co ja nazywam AI workflow, czyli uzupełnianiem kolejnych etapów bardzo szczegółowego procesu, przez który przechodzimy, stałego procesu w firmie, którym jest na przykład proces sprzedaży i uzupełnianie go rozwiązaniami, które wspierają nas na różnych etapach tego procesu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 175.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:55",
+      "text": "I kiedy tworzycie, sprzedaż jest to tylko metaforą, nieważne czy tworzycie rozwiązanie właśnie do sprzedaży, do marketingu, do czegokolwiek, zawsze macie jakiś flow pracy, jakiś proces. I wcześniej pokazywałem wam asystenta do mapowania procesów, więc może warto poprosić AI, żeby pomogło wam zmapować wasz proces pracy, np. nad pojedynczą treścią, czy nad leadem aż do jego domknięcia, po to, żebyście mogli zastanowić się, co też możecie zrobić notabene z AI, w których miejscach mógłbym wykorzystać pojedyncze Gemy i jaką wiedzą je zasilić, żeby usprawnić swoją pracę. I tutaj jak widać zespół zaczyna od researchu pojedynczego leada, przygotowuje się do tej rozmowy, to jest dwa, następnie analizuje, czy ta rozmowa fajnie przebiegła, następnie prowadzi scoring tego leada, czyli czy tam jest gotowość do zakupu, czy warto alokować dużo ograniczonego czasu i zasobów, co wszyscy jako menedżerowie i przedsiębiorcy rozumiemy, na to, by poświęcać temu leadowi uwagę. W ogóle biznesowo często większa selektywność w tym, komu poświęcamy więcej uwagi, przekłada się na wyższy wynik sprzedażowy niż obsługa wszystkich zapytań wpadających do firmy, w niesamowicie szczegółowy sposób.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 106.0,
+          "text": "I kiedy tworzycie, sprzedaż jest to tylko metaforą, nieważne czy tworzycie rozwiązanie właśnie do sprzedaży, do marketingu, do czegokolwiek, zawsze macie jakiś flow pracy, jakiś proces."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 133.0,
+          "text": "I wcześniej pokazywałem wam asystenta do mapowania procesów, więc może warto poprosić AI, żeby pomogło wam zmapować wasz proces pracy, np. nad pojedynczą treścią, czy nad leadem aż do jego domknięcia, po to, żebyście mogli zastanowić się, co też możecie zrobić notabene z AI, w których miejscach mógłbym wykorzystać pojedyncze Gemy i jaką wiedzą je zasilić, żeby usprawnić swoją pracę."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 159.0,
+          "text": "I tutaj jak widać zespół zaczyna od researchu pojedynczego leada, przygotowuje się do tej rozmowy, to jest dwa, następnie analizuje, czy ta rozmowa fajnie przebiegła, następnie prowadzi scoring tego leada, czyli czy tam jest gotowość do zakupu, czy warto alokować dużo ograniczonego czasu i zasobów, co wszyscy jako menedżerowie i przedsiębiorcy rozumiemy, na to, by poświęcać temu leadowi uwagę."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 175.0,
+          "text": "W ogóle biznesowo często większa selektywność w tym, komu poświęcamy więcej uwagi, przekłada się na wyższy wynik sprzedażowy niż obsługa wszystkich zapytań wpadających do firmy, w niesamowicie szczegółowy sposób."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 175.0,
+      "end_seconds": 257.0,
+      "start_time": "00:02:55",
+      "end_time": "00:04:17",
+      "text": "Więc wejdźmy sobie w pierwszy taki powiedzmy case i wyobraźmy sobie, że do firmy Automation House, jednej z firm, które prowadzę, wpada zapytanie od CEO Google o współpracę. Oczywiście jest to czysto fikcyjne, po prostu potrzebowałem fikcyjnego przykładu i jest tutaj wgrana rozmowa między naszym zespołem a wirtualnym prezesem firmy Google. I tutaj wybieram sobie analityka rozmowy sprzedażowej, do którego widzę, że automatycznie podpięte są trzy pliki wiedzy. To jest dokładnie to, co wgralibyście do instrukcji swojego Gema jako pliki po prostu, co wielokrotnie tutaj w materiałach było pokazywane. I zobaczmy, co oni tutaj wgrali. Jest to jakaś analiza ulubionych takich frameworków, z których korzysta nasz zespół. Czyli SPIN Selling, GAP Selling, Challenger Sale, Jeremy Miner, metoda Sandlera i tak dalej, i tak dalej. I teraz nad tym nie chciałbym, żebyśmy przeszli do porządku dziennego, bo to jest kolejna inspiracja, którą możecie wykorzystać w dowolnym rozwiązaniu, nie tylko sprzedażowym.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 196.0,
+          "text": "Więc wejdźmy sobie w pierwszy taki powiedzmy case i wyobraźmy sobie, że do firmy Automation House, jednej z firm, które prowadzę, wpada zapytanie od CEO Google o współpracę."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 210.0,
+          "text": "Oczywiście jest to czysto fikcyjne, po prostu potrzebowałem fikcyjnego przykładu i jest tutaj wgrana rozmowa między naszym zespołem a wirtualnym prezesem firmy Google."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 217.0,
+          "text": "I tutaj wybieram sobie analityka rozmowy sprzedażowej, do którego widzę, że automatycznie podpięte są trzy pliki wiedzy."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 228.0,
+          "text": "To jest dokładnie to, co wgralibyście do instrukcji swojego Gema jako pliki po prostu, co wielokrotnie tutaj w materiałach było pokazywane."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 233.0,
+          "text": "I zobaczmy, co oni tutaj wgrali."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 241.0,
+          "text": "Jest to jakaś analiza ulubionych takich frameworków, z których korzysta nasz zespół."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 248.0,
+          "text": "Czyli SPIN Selling, GAP Selling, Challenger Sale, Jeremy Miner, metoda Sandlera i tak dalej, i tak dalej."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 257.0,
+          "text": "I teraz nad tym nie chciałbym, żebyśmy przeszli do porządku dziennego, bo to jest kolejna inspiracja, którą możecie wykorzystać w dowolnym rozwiązaniu, nie tylko sprzedażowym."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 257.0,
+      "end_seconds": 344.0,
+      "start_time": "00:04:17",
+      "end_time": "00:05:44",
+      "text": "Czyli zastanówcie się, jakie książki, jakie sposoby działania, jakie szkolenia sprawiły, że uzyskaliście jakiś wgląd do jakiejś metody, metodyki, która waszym zdaniem będzie bardzo pasować. No i teraz, jeżeli jest to cokolwiek popularnego, to trzeba pamiętać, że jeśli to powstało przed 2025 rokiem, to prawdopodobnie, kiedy trenowano modele AI, zescrapowując cały Internet po prostu, to wiedza o tych frameworkach jest tam dostępna, bo było to publicznie komentowane przez tysiące osób i przetworzone, i wystarczy wskazać, że na przykład zrób to zgodnie z metodologią, nie wiem, dajmy na to Challenger Sale, którą ja na przykład lubię i wtedy wasz prompt staje się mocno ukierunkowany. Wasz Gem może być jakimś coachem, może być coachem jakiejś metodologii, na przykład właśnie Spin Selling, Challenger Sale itd. Więc to, jak widać, zostało tutaj wgrane do tego Gema przez nasz zespół sprzedażowy. Druga rzecz, co zespół wgrał, to jest podejście, czuję tutaj Karola od nas ze sprzedaży, że ludzie nie kupują produktów ani usług. Kupują transformację, lepszą wersję siebie lub swojej firmy. Poniższe zasady pomogą mu prowadzić użytkownika przez proces tworzenia historii, która tę transformację obrazuje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 274.0,
+          "text": "Czyli zastanówcie się, jakie książki, jakie sposoby działania, jakie szkolenia sprawiły, że uzyskaliście jakiś wgląd do jakiejś metody, metodyki, która waszym zdaniem będzie bardzo pasować."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 306.0,
+          "text": "No i teraz, jeżeli jest to cokolwiek popularnego, to trzeba pamiętać, że jeśli to powstało przed 2025 rokiem, to prawdopodobnie, kiedy trenowano modele AI, zescrapowując cały Internet po prostu, to wiedza o tych frameworkach jest tam dostępna, bo było to publicznie komentowane przez tysiące osób i przetworzone, i wystarczy wskazać, że na przykład zrób to zgodnie z metodologią, nie wiem, dajmy na to Challenger Sale, którą ja na przykład lubię i wtedy wasz prompt staje się mocno ukierunkowany."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 317.0,
+          "text": "Wasz Gem może być jakimś coachem, może być coachem jakiejś metodologii, na przykład właśnie Spin Selling, Challenger Sale itd."
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 325.0,
+          "text": "Więc to, jak widać, zostało tutaj wgrane do tego Gema przez nasz zespół sprzedażowy."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 334.0,
+          "text": "Druga rzecz, co zespół wgrał, to jest podejście, czuję tutaj Karola od nas ze sprzedaży, że ludzie nie kupują produktów ani usług."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 338.0,
+          "text": "Kupują transformację, lepszą wersję siebie lub swojej firmy."
+        },
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 344.0,
+          "text": "Poniższe zasady pomogą mu prowadzić użytkownika przez proces tworzenia historii, która tę transformację obrazuje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 344.0,
+      "end_seconds": 428.0,
+      "start_time": "00:05:44",
+      "end_time": "00:07:08",
+      "text": "No i teraz zobaczmy, jak te wszystkie frameworki i wytyczne sprawdzają się w rozmowie z wirtualnym CEO Google'a. Jak zostanie oceniona nasza rozmowa. Tutaj wykorzystywany jest model Gemini 2.5 Pro Experimental. Wydaje się to być już na tyle zadanie wielowarstwowe, że przyda się duża moc obliczeniowa, duże okno kontekstowe i dlatego to zapytanie będzie trwać chwilę dłużej. Więc pamiętajcie, te proste szybkie modele mają swoje przewagi. Nie musicie zawsze używać najmądrzejszego i najsprytniejszego, ale modele Chain-of-Thought, takie jak Gemini 2.5 Experimental, Claude 4 Opus, GPT-5 Thinking albo Pro, to są modele, które mielą dłużej, ale oferują wyższej jakości odpowiedzi na bardziej złożone problemy. Ich odpowiedzi są bardziej rozbudowane, zawierają więcej znaków, a jeśli tak jak ja łączycie się przez API, to będą też bardziej kosztowne. Niektóre z nich są wyjątkowo bardziej kosztowne, a niektóre z nich trudno dostępne. Na przykład tryb DeepThink, który wam pokazywałem w poprzedniej lekcji, który jest dostępny w subskrypcji Google za w tej chwili chyba 200 dolarów z tego co pamiętam. No dobrze, więc jakie są luki, które zidentyfikował analityk rozmowy sprzedażowej?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 353.0,
+          "text": "No i teraz zobaczmy, jak te wszystkie frameworki i wytyczne sprawdzają się w rozmowie z wirtualnym CEO Google'a."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 356.0,
+          "text": "Jak zostanie oceniona nasza rozmowa."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 360.0,
+          "text": "Tutaj wykorzystywany jest model Gemini 2.5 Pro Experimental."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 373.0,
+          "text": "Wydaje się to być już na tyle zadanie wielowarstwowe, że przyda się duża moc obliczeniowa, duże okno kontekstowe i dlatego to zapytanie będzie trwać chwilę dłużej."
+        },
+        {
+          "start_seconds": 373.0,
+          "end_seconds": 378.0,
+          "text": "Więc pamiętajcie, te proste szybkie modele mają swoje przewagi."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 398.0,
+          "text": "Nie musicie zawsze używać najmądrzejszego i najsprytniejszego, ale modele Chain-of-Thought, takie jak Gemini 2.5 Experimental, Claude 4 Opus, GPT-5 Thinking albo Pro, to są modele, które mielą dłużej, ale oferują wyższej jakości odpowiedzi na bardziej złożone problemy."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 405.0,
+          "text": "Ich odpowiedzi są bardziej rozbudowane, zawierają więcej znaków, a jeśli tak jak ja łączycie się przez API, to będą też bardziej kosztowne."
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 411.0,
+          "text": "Niektóre z nich są wyjątkowo bardziej kosztowne, a niektóre z nich trudno dostępne."
+        },
+        {
+          "start_seconds": 411.0,
+          "end_seconds": 421.0,
+          "text": "Na przykład tryb DeepThink, który wam pokazywałem w poprzedniej lekcji, który jest dostępny w subskrypcji Google za w tej chwili chyba 200 dolarów z tego co pamiętam."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 428.0,
+          "text": "No dobrze, więc jakie są luki, które zidentyfikował analityk rozmowy sprzedażowej?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 428.0,
+      "end_seconds": 511.0,
+      "start_time": "00:07:08",
+      "end_time": "00:08:31",
+      "text": "I zobaczcie, jeżeli znacie się na sprzedaży, jeżeli to jest coś, co was interesuje, to zobaczcie, jaki tutaj de facto coaching dostają sprzedawcy po takim callu. Nie ma zdefiniowanego budżetu, czy nawet orientacyjnych ram finansowych. Nie ma opisu procesu decyzyjnego, identyfikacji wszystkich interesariuszy, brak metryk sukcesu, brak listy obecnych narzędzi technologicznych używanych w potencjalnych obszarach pilotażowych. Najważniejszy moment rozmowy. Momentem definiującym rozmowę jest odrzucenie przez klienta propozycji szerokich warsztatów na rzecz małego testowego projektu. Wolałbym na początku skupić się na jednym konkretnym obszarze, żebyśmy tak już się po pierwsze poznali. Sprawdźmy na początku, co możemy zrobić w jakimś wąskim obszarze i wtedy też poznamy własne możliwości. To ujawnia, że głównym motywatorem klienta nie jest poszukiwanie holistycznego rozwiązania, lecz minimalizacji ryzyka. Zgodnie z zasadą awersji do straty w psychologii B2B. Klient nie kupuje wizji transformacji, lecz bezpieczną opcję przetestowania dostawcy i technologii przed podjęciem większego zobowiązania. To jest pewnik, że nie powinienem być na takim callu, ponieważ ja bym oczywiście szedł wizyjnie, szeroko i dopiero po takim wskazaniu musiałbym zweryfikować swoje podejście do tego leada, do tego klienta, żeby odpowiedzieć na tę potrzebę, która tu została zidentyfikowana.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 436.0,
+          "text": "I zobaczcie, jeżeli znacie się na sprzedaży, jeżeli to jest coś, co was interesuje, to zobaczcie, jaki tutaj de facto coaching dostają sprzedawcy po takim callu."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 441.0,
+          "text": "Nie ma zdefiniowanego budżetu, czy nawet orientacyjnych ram finansowych."
+        },
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 452.0,
+          "text": "Nie ma opisu procesu decyzyjnego, identyfikacji wszystkich interesariuszy, brak metryk sukcesu, brak listy obecnych narzędzi technologicznych używanych w potencjalnych obszarach pilotażowych."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 454.0,
+          "text": "Najważniejszy moment rozmowy."
+        },
+        {
+          "start_seconds": 454.0,
+          "end_seconds": 461.0,
+          "text": "Momentem definiującym rozmowę jest odrzucenie przez klienta propozycji szerokich warsztatów na rzecz małego testowego projektu."
+        },
+        {
+          "start_seconds": 461.0,
+          "end_seconds": 467.0,
+          "text": "Wolałbym na początku skupić się na jednym konkretnym obszarze, żebyśmy tak już się po pierwsze poznali."
+        },
+        {
+          "start_seconds": 467.0,
+          "end_seconds": 472.0,
+          "text": "Sprawdźmy na początku, co możemy zrobić w jakimś wąskim obszarze i wtedy też poznamy własne możliwości."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 479.0,
+          "text": "To ujawnia, że głównym motywatorem klienta nie jest poszukiwanie holistycznego rozwiązania, lecz minimalizacji ryzyka."
+        },
+        {
+          "start_seconds": 479.0,
+          "end_seconds": 483.0,
+          "text": "Zgodnie z zasadą awersji do straty w psychologii B2B."
+        },
+        {
+          "start_seconds": 483.0,
+          "end_seconds": 490.0,
+          "text": "Klient nie kupuje wizji transformacji, lecz bezpieczną opcję przetestowania dostawcy i technologii przed podjęciem większego zobowiązania."
+        },
+        {
+          "start_seconds": 490.0,
+          "end_seconds": 511.0,
+          "text": "To jest pewnik, że nie powinienem być na takim callu, ponieważ ja bym oczywiście szedł wizyjnie, szeroko i dopiero po takim wskazaniu musiałbym zweryfikować swoje podejście do tego leada, do tego klienta, żeby odpowiedzieć na tę potrzebę, która tu została zidentyfikowana."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 511.0,
+      "end_seconds": 600.0,
+      "start_time": "00:08:31",
+      "end_time": "00:10:00",
+      "text": "Mamy tu typowego klienta, który nie ma pomysłów na automatyzację, ale jednak wymienia czasochłonne problemy, które dają nam jakiś potencjał. Najsilniejszy ból do wykorzystania i teraz zobaczcie, zresztą pokażę wam zaraz prompta tego, żebyście sobie mogli wykorzystać. Najsilniejszym bólem nie jest pojedynczy nieefektywny proces, lecz jego skumulowany efekt. Brak przepustowości operacyjnej. Czyli są tu pewnego rodzaju wskazówki. Potem można parafrazować klienta, czując, że my wiemy o co chodzi. A tutaj mamy pewnego rodzaju wsparcie w zidentyfikowaniu o co mu chodzi, a o co mu nie chodzi, prawda? No i tu to co najważniejsze, no bo fajnie, że post factum dostaliśmy takie informacje, ale gdybyśmy robili follow up widząc, że ten klient ma jakiś potencjał, to tutaj możemy gotowe pytania, które uzupełniają rzeczy, których nie pogłębiliśmy podczas rozmowy. No i w ten sposób możemy analizować wszystkie nasze rozmowy sprzedażowe. Wystarczy mieć tam notetakera. Gemini już robi notatki, widziałem, że w języku angielskim. Pewnie kwestią dni jest, aż będzie to robić w języku polskim. Do tego czasu możecie wykorzystać. Jest tych narzędzi mnóstwo. Fixer, Fireflies, Granola. To jest naprawdę dziesiątki. ClickUp Notetaker, Notion Notetaker. To w zasadzie jest dzisiaj standard takich większości aplikacji, które robią właśnie te notatki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 511.0,
+          "end_seconds": 520.0,
+          "text": "Mamy tu typowego klienta, który nie ma pomysłów na automatyzację, ale jednak wymienia czasochłonne problemy, które dają nam jakiś potencjał."
+        },
+        {
+          "start_seconds": 520.0,
+          "end_seconds": 528.0,
+          "text": "Najsilniejszy ból do wykorzystania i teraz zobaczcie, zresztą pokażę wam zaraz prompta tego, żebyście sobie mogli wykorzystać."
+        },
+        {
+          "start_seconds": 528.0,
+          "end_seconds": 533.0,
+          "text": "Najsilniejszym bólem nie jest pojedynczy nieefektywny proces, lecz jego skumulowany efekt."
+        },
+        {
+          "start_seconds": 533.0,
+          "end_seconds": 535.0,
+          "text": "Brak przepustowości operacyjnej."
+        },
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 536.0,
+          "text": "Czyli są tu pewnego rodzaju wskazówki."
+        },
+        {
+          "start_seconds": 536.0,
+          "end_seconds": 541.0,
+          "text": "Potem można parafrazować klienta, czując, że my wiemy o co chodzi."
+        },
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 547.0,
+          "text": "A tutaj mamy pewnego rodzaju wsparcie w zidentyfikowaniu o co mu chodzi, a o co mu nie chodzi, prawda?"
+        },
+        {
+          "start_seconds": 547.0,
+          "end_seconds": 566.0,
+          "text": "No i tu to co najważniejsze, no bo fajnie, że post factum dostaliśmy takie informacje, ale gdybyśmy robili follow up widząc, że ten klient ma jakiś potencjał, to tutaj możemy gotowe pytania, które uzupełniają rzeczy, których nie pogłębiliśmy podczas rozmowy."
+        },
+        {
+          "start_seconds": 566.0,
+          "end_seconds": 570.0,
+          "text": "No i w ten sposób możemy analizować wszystkie nasze rozmowy sprzedażowe."
+        },
+        {
+          "start_seconds": 570.0,
+          "end_seconds": 572.0,
+          "text": "Wystarczy mieć tam notetakera."
+        },
+        {
+          "start_seconds": 572.0,
+          "end_seconds": 576.0,
+          "text": "Gemini już robi notatki, widziałem, że w języku angielskim."
+        },
+        {
+          "start_seconds": 576.0,
+          "end_seconds": 579.0,
+          "text": "Pewnie kwestią dni jest, aż będzie to robić w języku polskim."
+        },
+        {
+          "start_seconds": 579.0,
+          "end_seconds": 583.0,
+          "text": "Do tego czasu możecie wykorzystać."
+        },
+        {
+          "start_seconds": 583.0,
+          "end_seconds": 585.0,
+          "text": "Jest tych narzędzi mnóstwo."
+        },
+        {
+          "start_seconds": 585.0,
+          "end_seconds": 589.0,
+          "text": "Fixer, Fireflies, Granola."
+        },
+        {
+          "start_seconds": 589.0,
+          "end_seconds": 591.0,
+          "text": "To jest naprawdę dziesiątki."
+        },
+        {
+          "start_seconds": 591.0,
+          "end_seconds": 593.0,
+          "text": "ClickUp Notetaker, Notion Notetaker."
+        },
+        {
+          "start_seconds": 593.0,
+          "end_seconds": 600.0,
+          "text": "To w zasadzie jest dzisiaj standard takich większości aplikacji, które robią właśnie te notatki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 600.0,
+      "end_seconds": 686.0,
+      "start_time": "00:10:00",
+      "end_time": "00:11:26",
+      "text": "Mamy więc tutaj za sobą pierwszą analizę, analityka rozmowy sprzedażowej. I teraz dla mnie aż się prosi i tego jeszcze nie mamy zrobionego, żeby zintegrować to z CRM-em, żeby na przykład choćby nawet ta część tego wpadała do CRM-a jako notatka, po to, by sprzedawca pamiętał, żeby uzupełnić te informacje, że one mogą być cenne. Być może najsilniejszy ból to też jest coś, w co bym uderzał i przypominał, prawda? I tu jest wskazana też fajna niewykorzystana szansa, czyli wdrażając tego get response'a na przykład, jak do marketing automation, ale w ogóle to nie jest pogłębione. Jakbyśmy zrozumieli, czemu to robią, co chcą osiągnąć, czy napotykają na jakieś problemy, mogłyby się otworzyć nowe szanse. To jest ten mindset sprzedażowy, pogłębiania wątków po to, by jak najwięcej zidentyfikować po prostu konkretnych bóli, na które można odpowiedzieć konkretnymi usługami. I teraz zobaczcie, jeżeli macie bardzo jasne oczekiwania względem swojego Gema, którego stworzyliście, to możecie dosłownie odtworzyć ten proces myślowy w instrukcji tego asystenta. I zwróćcie uwagę, że tutaj Karol ode mnie z zespołu, stworzył jakby z jednej strony rolę, co jest takim standardowym krokiem, ale też stworzył, jak ma wyglądać scenariusz myślenia krok po kroku. I teraz zobaczcie, pierwszym krokiem jest analiza całości materiałów i filtrowanie przez bazę wiedzy, którą przekazałem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 600.0,
+          "end_seconds": 605.0,
+          "text": "Mamy więc tutaj za sobą pierwszą analizę, analityka rozmowy sprzedażowej."
+        },
+        {
+          "start_seconds": 605.0,
+          "end_seconds": 622.0,
+          "text": "I teraz dla mnie aż się prosi i tego jeszcze nie mamy zrobionego, żeby zintegrować to z CRM-em, żeby na przykład choćby nawet ta część tego wpadała do CRM-a jako notatka, po to, by sprzedawca pamiętał, żeby uzupełnić te informacje, że one mogą być cenne."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 628.0,
+          "text": "Być może najsilniejszy ból to też jest coś, w co bym uderzał i przypominał, prawda?"
+        },
+        {
+          "start_seconds": 628.0,
+          "end_seconds": 637.0,
+          "text": "I tu jest wskazana też fajna niewykorzystana szansa, czyli wdrażając tego get response'a na przykład, jak do marketing automation, ale w ogóle to nie jest pogłębione."
+        },
+        {
+          "start_seconds": 637.0,
+          "end_seconds": 642.0,
+          "text": "Jakbyśmy zrozumieli, czemu to robią, co chcą osiągnąć, czy napotykają na jakieś problemy, mogłyby się otworzyć nowe szanse."
+        },
+        {
+          "start_seconds": 642.0,
+          "end_seconds": 654.0,
+          "text": "To jest ten mindset sprzedażowy, pogłębiania wątków po to, by jak najwięcej zidentyfikować po prostu konkretnych bóli, na które można odpowiedzieć konkretnymi usługami."
+        },
+        {
+          "start_seconds": 654.0,
+          "end_seconds": 667.0,
+          "text": "I teraz zobaczcie, jeżeli macie bardzo jasne oczekiwania względem swojego Gema, którego stworzyliście, to możecie dosłownie odtworzyć ten proces myślowy w instrukcji tego asystenta."
+        },
+        {
+          "start_seconds": 667.0,
+          "end_seconds": 679.0,
+          "text": "I zwróćcie uwagę, że tutaj Karol ode mnie z zespołu, stworzył jakby z jednej strony rolę, co jest takim standardowym krokiem, ale też stworzył, jak ma wyglądać scenariusz myślenia krok po kroku."
+        },
+        {
+          "start_seconds": 679.0,
+          "end_seconds": 686.0,
+          "text": "I teraz zobaczcie, pierwszym krokiem jest analiza całości materiałów i filtrowanie przez bazę wiedzy, którą przekazałem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 686.0,
+      "end_seconds": 774.0,
+      "start_time": "00:11:26",
+      "end_time": "00:12:54",
+      "text": "Następnie zidentyfikowanie braków, następnie najważniejsze 2-3 strategiczne spostrzeżenia i właśnie dokładnie te rzeczy, które tutaj sobie czytaliśmy. Czyli jest bardzo jasny format odpowiedzi wskazany, co niejednokrotnie słyszeliście, że jest bardzo ważne przy promptowaniu AI, tylko teraz widzimy to na bardzo konkretnym sprzedażowym przykładzie. I teraz troszeczkę bardziej biznesowo, ale czuję, że tu jest bardzo duża wartość do przekazania, bo jednym z takich moich ulubionych rozwiązań, którym naprawdę się, mówiąc kolokwialnie, zajarałem, kiedy usłyszałem to od naszego zespołu sprzedażowego, to jest architekt korzyści strategicznych, czyli jeśli ofertujecie klientów, to weźmy sobie, jesteście dowolnym biznesem, nie wiem, Software House, agencja marketingowa, cokolwiek, nie tylko w B2B, ale na B2B znam się najbardziej, to jesteście jednym z dziesiątek, setek, być może tysięcy wykonawców, których można wybrać. I na to, dlaczego warto was wybrać, odpowiada propozycja wartości tego biznesu. I teraz to, co jest bardzo ważne, to jest to, żeby ludzie, tworząc oferty dla waszej firmy, które wyślecie do waszych klientów, odnosili się do waszej unikalnej propozycji wartości. I powiem wam z doświadczenia biznesowego, że to praktycznie zawsze znika.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 686.0,
+          "end_seconds": 699.0,
+          "text": "Następnie zidentyfikowanie braków, następnie najważniejsze 2-3 strategiczne spostrzeżenia i właśnie dokładnie te rzeczy, które tutaj sobie czytaliśmy."
+        },
+        {
+          "start_seconds": 699.0,
+          "end_seconds": 711.0,
+          "text": "Czyli jest bardzo jasny format odpowiedzi wskazany, co niejednokrotnie słyszeliście, że jest bardzo ważne przy promptowaniu AI, tylko teraz widzimy to na bardzo konkretnym sprzedażowym przykładzie."
+        },
+        {
+          "start_seconds": 711.0,
+          "end_seconds": 747.0,
+          "text": "I teraz troszeczkę bardziej biznesowo, ale czuję, że tu jest bardzo duża wartość do przekazania, bo jednym z takich moich ulubionych rozwiązań, którym naprawdę się, mówiąc kolokwialnie, zajarałem, kiedy usłyszałem to od naszego zespołu sprzedażowego, to jest architekt korzyści strategicznych, czyli jeśli ofertujecie klientów, to weźmy sobie, jesteście dowolnym biznesem, nie wiem, Software House, agencja marketingowa, cokolwiek, nie tylko w B2B, ale na B2B znam się najbardziej, to jesteście jednym z dziesiątek, setek, być może tysięcy wykonawców, których można wybrać."
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 754.0,
+          "text": "I na to, dlaczego warto was wybrać, odpowiada propozycja wartości tego biznesu."
+        },
+        {
+          "start_seconds": 754.0,
+          "end_seconds": 769.0,
+          "text": "I teraz to, co jest bardzo ważne, to jest to, żeby ludzie, tworząc oferty dla waszej firmy, które wyślecie do waszych klientów, odnosili się do waszej unikalnej propozycji wartości."
+        },
+        {
+          "start_seconds": 769.0,
+          "end_seconds": 774.0,
+          "text": "I powiem wam z doświadczenia biznesowego, że to praktycznie zawsze znika."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 774.0,
+      "end_seconds": 845.0,
+      "start_time": "00:12:54",
+      "end_time": "00:14:05",
+      "text": "Szczególnie kiedy macie w zespole nowe osoby, które nie tworzyły strategii waszej firmy, nie uczestniczyły w kolejnych warsztatach strategicznych, które mamy co roku, gdzie odświeżamy strategię itd., to dla nich oferta, nie wiem, dajmy na to agencji marketingowej, to jest po prostu zazwyczaj 5 kilo tej usługi, 3 kilo tej usługi, 10 kilo tamtej usługi, jakiś tam pomysł, jakieś tam coś. No i potem klient dostaje taką ofertę, przegląda, no i wszystkie te oferty wyglądają tak samo. Jedna oferta, druga oferta, trzecia oferta. No i co wtedy decyduje? Oczywiście decyduje cena. I to, co bardzo mnie tutaj ucieszyło, to jest to, że nasze oferty przechodzą przez asystenta, który sprawdza specyficzne korzyści z pracy z nami. No właśnie i mogę to wykorzystać samodzielnie, na przykład wgrywając swoją ofertę i pytając o opinię, jak mogę wzmocnić tę ofertę unikalnymi wyróżnikami firmy, które wypracowaliśmy, jak je wzmocnić, jak je wyostrzyć, bo wiemy, bo powstawały na podstawie potrzeb właśnie klientów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 774.0,
+          "end_seconds": 799.0,
+          "text": "Szczególnie kiedy macie w zespole nowe osoby, które nie tworzyły strategii waszej firmy, nie uczestniczyły w kolejnych warsztatach strategicznych, które mamy co roku, gdzie odświeżamy strategię itd., to dla nich oferta, nie wiem, dajmy na to agencji marketingowej, to jest po prostu zazwyczaj 5 kilo tej usługi, 3 kilo tej usługi, 10 kilo tamtej usługi, jakiś tam pomysł, jakieś tam coś."
+        },
+        {
+          "start_seconds": 799.0,
+          "end_seconds": 805.0,
+          "text": "No i potem klient dostaje taką ofertę, przegląda, no i wszystkie te oferty wyglądają tak samo."
+        },
+        {
+          "start_seconds": 805.0,
+          "end_seconds": 807.0,
+          "text": "Jedna oferta, druga oferta, trzecia oferta."
+        },
+        {
+          "start_seconds": 807.0,
+          "end_seconds": 810.0,
+          "text": "No i co wtedy decyduje?"
+        },
+        {
+          "start_seconds": 810.0,
+          "end_seconds": 812.0,
+          "text": "Oczywiście decyduje cena."
+        },
+        {
+          "start_seconds": 812.0,
+          "end_seconds": 824.0,
+          "text": "I to, co bardzo mnie tutaj ucieszyło, to jest to, że nasze oferty przechodzą przez asystenta, który sprawdza specyficzne korzyści z pracy z nami."
+        },
+        {
+          "start_seconds": 824.0,
+          "end_seconds": 845.0,
+          "text": "No właśnie i mogę to wykorzystać samodzielnie, na przykład wgrywając swoją ofertę i pytając o opinię, jak mogę wzmocnić tę ofertę unikalnymi wyróżnikami firmy, które wypracowaliśmy, jak je wzmocnić, jak je wyostrzyć, bo wiemy, bo powstawały na podstawie potrzeb właśnie klientów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 845.0,
+      "end_seconds": 928.0,
+      "start_time": "00:14:05",
+      "end_time": "00:15:28",
+      "text": "Ja mam swoją drogą taką integrację z naszą Wikipedią firmową, gdzie mam je opisane, więc chodzę sobie do tej Wikipedii i teraz zobaczcie, wkleiłem to sobie do rozmowy, czyli jest tu opisana cała strategia firmy, wartości firmy i przede wszystkim właśnie model dostarczenia wartości klientom, plus odpowiednio zapromptowany asystent znowu z jakimiś plikami, które pewnie też to opisują od naszych sprzedawców. Tu jest ten model dostarczania wartości również na obrazku. Oczywiście jest to czytane z obrazku. To jest struktura naszej firmy, różnego rodzaju business unity, tego typu liderzy tych business unitów itd. I tutaj nie będę tego recytować, bo byłaby to autoreklama, ale zwróćcie uwagę, trzymając się samego AI, że jednym z filarów dostarczania wartości jest właśnie nasza przewaga technologiczna. No i tutaj jest analiza asystenta, że klient jest otwarty na technologię, sam wdrożył to i tamto. I sugestia dla oferty konkretna. W jaki sposób możemy wykorzystać konkretne narzędzie, żeby odpowiedzieć na konkretny problem i to wszystko na podstawie jakiejś zmyślonej, skróconej notatki z rozmowy. Gdyby to była prawdziwa notatka z rozmowy połączona z prawdziwym researchem o firmie, to te rekomendacje byłyby jeszcze bardziej trafne, jeszcze bardziej precyzyjne. I tu znowu wracamy do context engineeringu, który jest absolutnym trzonem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 845.0,
+          "end_seconds": 874.0,
+          "text": "Ja mam swoją drogą taką integrację z naszą Wikipedią firmową, gdzie mam je opisane, więc chodzę sobie do tej Wikipedii i teraz zobaczcie, wkleiłem to sobie do rozmowy, czyli jest tu opisana cała strategia firmy, wartości firmy i przede wszystkim właśnie model dostarczenia wartości klientom, plus odpowiednio zapromptowany asystent znowu z jakimiś plikami, które pewnie też to opisują od naszych sprzedawców."
+        },
+        {
+          "start_seconds": 874.0,
+          "end_seconds": 878.0,
+          "text": "Tu jest ten model dostarczania wartości również na obrazku."
+        },
+        {
+          "start_seconds": 878.0,
+          "end_seconds": 880.0,
+          "text": "Oczywiście jest to czytane z obrazku."
+        },
+        {
+          "start_seconds": 880.0,
+          "end_seconds": 886.0,
+          "text": "To jest struktura naszej firmy, różnego rodzaju business unity, tego typu liderzy tych business unitów itd."
+        },
+        {
+          "start_seconds": 886.0,
+          "end_seconds": 897.0,
+          "text": "I tutaj nie będę tego recytować, bo byłaby to autoreklama, ale zwróćcie uwagę, trzymając się samego AI, że jednym z filarów dostarczania wartości jest właśnie nasza przewaga technologiczna."
+        },
+        {
+          "start_seconds": 897.0,
+          "end_seconds": 904.0,
+          "text": "No i tutaj jest analiza asystenta, że klient jest otwarty na technologię, sam wdrożył to i tamto."
+        },
+        {
+          "start_seconds": 904.0,
+          "end_seconds": 905.0,
+          "text": "I sugestia dla oferty konkretna."
+        },
+        {
+          "start_seconds": 905.0,
+          "end_seconds": 916.0,
+          "text": "W jaki sposób możemy wykorzystać konkretne narzędzie, żeby odpowiedzieć na konkretny problem i to wszystko na podstawie jakiejś zmyślonej, skróconej notatki z rozmowy."
+        },
+        {
+          "start_seconds": 916.0,
+          "end_seconds": 924.0,
+          "text": "Gdyby to była prawdziwa notatka z rozmowy połączona z prawdziwym researchem o firmie, to te rekomendacje byłyby jeszcze bardziej trafne, jeszcze bardziej precyzyjne."
+        },
+        {
+          "start_seconds": 924.0,
+          "end_seconds": 928.0,
+          "text": "I tu znowu wracamy do context engineeringu, który jest absolutnym trzonem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 928.0,
+      "end_seconds": 1018.0,
+      "start_time": "00:15:28",
+      "end_time": "00:16:58",
+      "text": "Zwróćcie uwagę, że podpięcie tutaj sobie wikipedii firmowej, co również możecie zrobić przez integrację np. z wikipedią w Google Docs w swoim Gemini, no to jest de facto inżynieria kontekstu. Chcę informacji o tym, jak robimy proces marketingowy, jak robimy proces sprzedażowy, tu jest opisane, jak go robimy w poszczególnych firmach, proszę bardzo. I to, co jest potrzebne, żeby wygenerować wysokiej jakości odpowiedź ze sztucznej inteligencji, jest dostępne na 2-3 kliknięcia. Jedyne czego trzeba się nauczyć wewnątrz firmy, to pracować wokół tego samego kontekstu powtarzalnie, nadpisywać wspólne pliki, a nie każdy sobie tworzy swoje pliki, trzymając je na swoim komputerze. Nie, tutaj dużo lepsza będzie kolaboracja wokół plików chmurowych i integracja ich z Gemami, które są wykorzystywane przez cały zespół. Bo to jest w ogóle cały osobny gdzieś tam temat, który jeszcze będę muskać w kolejnych lekcjach, ale stworzenie Gema dla siebie, super, mega, trzymam kciuki, róbcie to. Stworzenie Gema, na który ma kolaborować cała firma, to jest zupełnie nowa dziedzina. Ja dlatego, tak jak wam pokazywałem w poprzedniej lekcji, staram się, żeby moje rozwiązania zawsze po napisaniu cześć jasno tłumaczyły, co robią, dla kogo robią, po co robią, co tam wgrać, żeby to było jak najbardziej automatyczne. Bo dzięki temu nie mam tej bariery, że wyjdzie, że czegoś nie ogarniam, że nie wiem, że zastanawiam się jak tego użyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 928.0,
+          "end_seconds": 940.0,
+          "text": "Zwróćcie uwagę, że podpięcie tutaj sobie wikipedii firmowej, co również możecie zrobić przez integrację np. z wikipedią w Google Docs w swoim Gemini, no to jest de facto inżynieria kontekstu."
+        },
+        {
+          "start_seconds": 940.0,
+          "end_seconds": 949.0,
+          "text": "Chcę informacji o tym, jak robimy proces marketingowy, jak robimy proces sprzedażowy, tu jest opisane, jak go robimy w poszczególnych firmach, proszę bardzo."
+        },
+        {
+          "start_seconds": 949.0,
+          "end_seconds": 956.0,
+          "text": "I to, co jest potrzebne, żeby wygenerować wysokiej jakości odpowiedź ze sztucznej inteligencji, jest dostępne na 2-3 kliknięcia."
+        },
+        {
+          "start_seconds": 956.0,
+          "end_seconds": 969.0,
+          "text": "Jedyne czego trzeba się nauczyć wewnątrz firmy, to pracować wokół tego samego kontekstu powtarzalnie, nadpisywać wspólne pliki, a nie każdy sobie tworzy swoje pliki, trzymając je na swoim komputerze."
+        },
+        {
+          "start_seconds": 969.0,
+          "end_seconds": 977.0,
+          "text": "Nie, tutaj dużo lepsza będzie kolaboracja wokół plików chmurowych i integracja ich z Gemami, które są wykorzystywane przez cały zespół."
+        },
+        {
+          "start_seconds": 977.0,
+          "end_seconds": 988.0,
+          "text": "Bo to jest w ogóle cały osobny gdzieś tam temat, który jeszcze będę muskać w kolejnych lekcjach, ale stworzenie Gema dla siebie, super, mega, trzymam kciuki, róbcie to."
+        },
+        {
+          "start_seconds": 988.0,
+          "end_seconds": 994.0,
+          "text": "Stworzenie Gema, na który ma kolaborować cała firma, to jest zupełnie nowa dziedzina."
+        },
+        {
+          "start_seconds": 994.0,
+          "end_seconds": 1007.0,
+          "text": "Ja dlatego, tak jak wam pokazywałem w poprzedniej lekcji, staram się, żeby moje rozwiązania zawsze po napisaniu cześć jasno tłumaczyły, co robią, dla kogo robią, po co robią, co tam wgrać, żeby to było jak najbardziej automatyczne."
+        },
+        {
+          "start_seconds": 1007.0,
+          "end_seconds": 1018.0,
+          "text": "Bo dzięki temu nie mam tej bariery, że wyjdzie, że czegoś nie ogarniam, że nie wiem, że zastanawiam się jak tego użyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1018.0,
+      "end_seconds": 1034.0,
+      "start_time": "00:16:58",
+      "end_time": "00:17:14",
+      "text": "Staram się, żeby to było zawsze właśnie jasno opisane. Tak jak tu macie – asystent researchu pomaga przygotować się przed spotkaniem z potencjalnym klientem. I w ten sposób możemy sobie tutaj współdziałać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1018.0,
+          "end_seconds": 1023.0,
+          "text": "Staram się, żeby to było zawsze właśnie jasno opisane."
+        },
+        {
+          "start_seconds": 1023.0,
+          "end_seconds": 1029.0,
+          "text": "Tak jak tu macie – asystent researchu pomaga przygotować się przed spotkaniem z potencjalnym klientem."
+        },
+        {
+          "start_seconds": 1029.0,
+          "end_seconds": 1034.0,
+          "text": "I w ten sposób możemy sobie tutaj współdziałać."
+        }
+      ]
+    }
+  ]
+}

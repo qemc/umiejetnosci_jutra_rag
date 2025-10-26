@@ -1,0 +1,108 @@
+00:06 Sprawdziliśmy, że Bielik świetnie sobie radzi
+w uruchomieniu go przez przeglądarkę w chmurze.
+00:12 Czas sprawdzić, czy tak samo
+będzie sobie radził w lokalnym środowisku,
+00:17 na naszym komputerze.
+00:18 Mamy trzy możliwości
+na uruchomienie takich modeli lokalnych,
+00:23 czyli nie tylko Bielika,
+ale Pluma czy Gemmy.
+00:28 Pierwsze to przez kod,
+czyli programista musi napisać kilka linijek kodu,
+00:35 żeby uruchomić ten model
+i skorzystać z jego możliwości.
+00:39 Drugą taką możliwością, opcją,
+jest uruchomienie go jako serwer modelu.
+00:45 Wtedy korzystamy z również otwartych,
+open source'owych platform,
+00:50 jak na przykład VLLM lub SGLang,
+gdzie możemy ten model uruchomić w formie API.
+00:58 No i trzecia możliwość, też bardzo efektywna,
+01:01 to jest uruchomienie jej
+jako aplikacji desktopowej.
+01:05 Co ważne, będziemy mogli ją używać,
+uruchomić, czatować, tak jak w chmurze,
+01:11 ale będzie ona lokalnie,
+01:13 a drugi element,
+to też będziemy mogli uruchomić API
+01:17 i na przykład podłączyć się jakimś skryptem.
+01:20 I teraz, aby uruchomić w tej trzeciej opcji,
+01:24 można skorzystać z wielu programów,
+na przykład LM Studio, Jan.ai czy Ollama.
+01:31 Ja preferuję LM Studio i pokażę wam,
+jak bardzo szybko można właśnie uruchomić Bielika.
+01:40 Co ważne, podczas uruchomienia tych modeli
+01:44 możemy skorzystać
+z tak zwanych modeli skwantyzowanych,
+01:48 to jest modeli upakowanych.
+01:50 One mają zapisane swoje wagi w mniejszej precyzji.
+01:55 Dzięki temu z jednej strony
+potrzebują dużo mniej zasobów,
+01:59 np. nie potrzebujemy kosztownej karty graficznej,
+ale te modele mają trochę mniejsze możliwości.
+02:06 Warto właśnie zatem sprawdzić na swoim komputerze
+02:09 różne opcje modeli z różnymi precyzjami
+w zależności od ilości RAM-u, który posiadamy
+02:17 i zobaczyć, który model ma te wystarczające
+elementy do wykonywania naszych zadań.
+02:25 No dobrze,
+wchodzimy na stronę lmstudio.ai
+02:31 i pobieramy program,
+w zależności od naszego systemu operacyjnego.
+02:38 Następnie go instalujemy i pierwsze co robimy,
+to po lewej stronie wybieramy lupkę,
+02:46 czyli wyszukiwanie,
+żeby wybrać model do naszych możliwości.
+02:51 Mamy tu listę wszelkich modeli,
+ale wpisujemy Bielik
+02:57 i otrzymujemy wszelkie wersje modeli Bielik.
+03:02 Od wersji 1.0 po wersję 2.0, 2.6, 3.0, 2.2.
+03:09 I teraz najlepiej skorzystać
+z tej najbardziej popularnej wersji.
+03:13 I tak my zrobimy.
+03:15 Wykorzystamy Bielika 2.3.
+03:18 I też drugi jest element, że automatycznie
+LM Studio dobierze nam wersję Bielika,
+03:25 czyli tą precyzję tego modelu
+do naszej infrastruktury.
+03:29 Tu akurat zaproponował wersję Q4,
+03:32 ale możemy rozwinąć
+i możemy też przetestować inne wersje,
+03:36 w zależności od mocy naszego komputera.
+03:40 Wybieramy ten model.
+03:43 On pobiera się w zależności
+od naszego łącza internetowego.
+03:47 Może to potrwać kilka minut.
+03:48 I następnie uruchamiamy ten model.
+03:52 On się wczytuje do pamięci naszego komputera
+i już możemy z nim czatować.
+03:58 Więc stworzymy nowy czat.
+04:04 I mamy możliwość podobnego czatowania
+jak w przeglądarce naszej, jak na czat Bielik AI,
+04:11 ale ten model całkowicie jest lokalny.
+04:13 Teraz jak go pobraliśmy, to możemy być
+nawet w pociągu z bardzo słabym łączem
+04:19 albo w ogóle tego łącza internetowego nie mieć
+i też będziemy mogli ćwiczyć promptowanie,
+04:24 czy też rozmowę z naszymi modelami.
+04:27 Wklejamy, tworzymy ten sam prompt dla porównania,
+jaki używaliśmy w wersji online Bielika.
+04:36 Naciskamy wyślij
+i proszę zauważyć, wynik jest trochę inny,
+04:44 ale dalej jest zgodny z tekstem,
+z parametrami naszego sera, który przesłaliśmy
+04:51 i całym promptem.
+04:53 Pozwolimy, żeby dokończył Bielik
+w całości wygenerować nasz długi opis.
+05:00 Jak widać wszystko działa,
+cały tekst został już wygenerowany,
+05:04 więc możecie wy zacząć ćwiczyć inne prompty,
+prowadzić z nim konwersacje,
+05:12 możecie też użyć i poszukać innych modeli.
+05:15 A my spróbujmy teraz
+trochę zmienić parametry generowania,
+05:21 ponieważ w przeciwieństwie
+do wszelkich czatów internetowych,
+05:25 my mamy tutaj bardziej takie zaawansowane funkcje
+05:28 i jedną z pierwszych takich funkcji 
+jest prompt systemowy.

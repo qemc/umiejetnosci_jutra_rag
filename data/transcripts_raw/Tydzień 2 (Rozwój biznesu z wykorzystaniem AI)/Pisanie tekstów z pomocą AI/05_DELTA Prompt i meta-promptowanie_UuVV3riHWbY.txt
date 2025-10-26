@@ -1,0 +1,228 @@
+00:06 Kilka razy mówiłem już, że nie jestem fanem
+metody promptowania znanej jako zero-shot,
+00:11 bo jej działanie można porównać
+00:13 do pójścia do kawiarni
+i zamówienia czegoś do picia.
+00:15 Możesz dostać kawę, herbatę lub wodę.
+00:18 Mało prawdopodobne,
+że dostaniesz sok z grapefruita
+00:21 albo koktajl o nazwie Sex on the Beach.
+00:23 Dlaczego?
+00:25 Bo obsługa musiała zgadywać i przyjęła,
+00:27 że najbardziej popularna opcja
+jest najbezpieczniejsza.
+00:31 Kawa albo herbata.
+00:32 Efekt pracy zero-shota będzie bardzo podobny.
+00:35 W tej lekcji pokażę Ci zatem
+jeden z moich ulubionych promptów.
+00:39 Nazywa się DELTA
+i jest oczywiście skrótowcem.
+00:43 Pierwsze D oznacza describe,
+czyli opisz co tworzymy.
+00:47 Tworzymy post na Facebooka,
+newsletter, opis produktu,
+00:50 ale do describe można też podejść inaczej.
+00:53 Możesz opisać, co chcesz osiągnąć,
+00:56 czyli post na Facebooka, który sprawi,
+00:58 że więcej ludzi
+będzie się zapisywać na moje darmowe konsultacje.
+01:02 Jeśli Twój newsletter ma strukturę,
+działy, też możesz je wrzucić tutaj.
+01:06 Example,
+czyli pokaż na czym się wzorować.
+01:09 Możesz spróbować krótko,
+01:11 wskazując styl wybranej przez ciebie
+rozpoznawalnej influencerki.
+01:14 Ale tutaj licz się z tym,
+że LLM nie wie, jaki jest jej styl,
+01:19 nie jest karmiony jej postami w social media.
+01:21 Zatem, jeśli coś Ci się podoba,
+skopiuj i wklej w całości na prompt.
+01:26 Limitations, czyli negative prompt.
+01:28 Opis czego nie robić i czego unikać.
+01:31 Z jednej strony to mogą być
+zalecenia dotyczące długości tekstu.
+01:35 Nie przekraczaj 500 znaków.
+01:37 Z drugiej strony może to dotyczyć stylu.
+01:40 Unikaj medycznego żargonu.
+01:41 Albo argumentacji -
+nie wspominaj o plastikowych zabawkach.
+01:45 Tone, czyli styl komunikacji.
+01:47 Tu możesz poszaleć,
+bo nawet jeśli pierwsze,
+01:51 co ci przyszło do głowy,
+to pojedyncze słowa, ton przyjazny, motywujący,
+01:55 to ta sekcja przyjmuje o wiele więcej argumentów.
+01:58 Możesz narzucić odniesienia
+do rzeczy znanych Twojej widowni –
+02:02 wydarzenia, miejsca, ludzie, seriale.
+02:04 Możesz tu wrzucić obowiązujące słowa
+i argumenty dla Twojej marki.
+02:08 Zapewniają komunikatom spójność.
+02:11 Możesz w końcu
+odwołać się do schematów kreatywnych,
+02:15 których jeszcze nie znasz,
+bo będą w kolejnych lekcjach.
+02:17 Zatem idź szeroko.
+02:19 Audience, czyli widownia.
+02:21 Tę mamy już doskonale opracowaną,
+02:24 więc cała Twoja persona
+może wjechać tutaj na prompt.
+02:28 Im więcej, tym lepiej.
+02:30 Kiedy się temu przyjrzysz, może się okazać,
+02:32 że tworzenie DELTA promptu
+to skórka niewarta wyprawki.
+02:36 Potrzebujesz napisać
+post na Facebooka na 400 znaków,
+02:39 a porządnie skonstruowany DELTA prompt
+może być dłuższy od Twojego postu.
+02:44 Rozwiązanie to meta-promptowanie.
+02:46 Tworzysz prompt,
+którego celem jest stworzenie promptu.
+02:50 Popatrz na to.
+02:51 Napisz mi DELTA prompt dla postu na Facebooka,
+dla trenerki personalnej.
+02:56 Cel to przyciągnięcie więcej mam,
+które chcą być sprawniejsze i silniejsze.
+03:01 Opisz dokładnie widownię w tym prompcie,
+03:04 opisz strukturę dobrego postu na Facebooka
+03:07 i przede wszystkim opisz ton komunikacji.
+03:10 Jako przykłady weź posty
+anglojęzycznych influencerek fitness.
+03:14 Efekt?
+03:15 Długaśny prompt, którego napisanie ręcznie
+zajęłoby mi mnóstwo czasu.
+03:19 Przeczytajmy go wspólnie,
+bo na końcu pokażę Ci jeszcze jedną sztuczkę.
+03:23 To co dostajemy -
+DELTA prompt dla posta na Facebooka.
+03:27 Po pierwsze, Describe, opis.
+03:29 Stwórz post na Facebooku,
+którego celem jest zachęcenie młodych mam
+03:33 do wzięcia udziału w darmowej konsultacji.
+03:35 Post ma informować,
+że treningi są dostosowane do potrzeb po ciąży,
+03:39 odbywają się w komfortowym, prywatnym otoczeniu,
+03:42 a ich celem jest poprawa sprawności,
+zwiększenie siły i energii.
+03:46 Post powinien mieć strukturę, wstęp - Hook,
+03:49 przyciągające uwagę pytanie lub stwierdzenie
+03:51 nawiązujące do codziennych wyzwań
+i pragnienia siły.
+03:55 Problem – użycie języka klientek
+do opisania ich lęków i frustracji.
+03:59 Rozwiązanie – krótkie przedstawienie
+Twojej usługi jako idealnego rozwiązania.
+04:03 No i CTA, call to action –
+04:05 wezwanie do umówienia się
+na bezpłatną konsultację.
+04:08 Example w Delta Prompt’cie,
+04:11 czyli pisz w stylu podobnym
+do postów anglojęzycznych influencerek fitness,
+04:16 które łączą motywację
+z autentycznością i osobistymi historiami.
+04:20 Pokaż, że rozumiesz ich problemy,
+04:22 ale nie jesteś perfekcyjna,
+co buduje wiarygodność.
+04:25 Limitations – nie przekraczaj 500 znaków.
+04:27 Nie używaj medycznego żargonu,
+04:29 skomplikowanych terminologii
+z anatomii czy fizjologii.
+04:32 Unikaj ogólników typu po prostu schudnij
+lub bądź najlepszą wersją siebie.
+04:37 Skup się na konkretnych korzyściach,
+jak lepsza sprawność w codziennym życiu.
+04:42 Tone.
+04:43 Ton komunikacji powinien być empatyczny,
+motywujący i autentyczny.
+04:47 Używaj języka,
+który nawiązuje do codziennego życia młodych mam.
+04:51 Odwołuj się do ich pragnień,
+chęć bycia sprawną dla dziecka,
+04:54 brak zadyszki,
+siła do noszenia zakupów.
+04:56 Wpleć słowa kluczowe,
+takie jak siła, sprawność, więcej energii,
+05:00 bez presji, wsparcie dla siebie.
+05:02 Pisz jak przyjaciółka,
+która rozumie ich wyzwania,
+05:05 a nie jak bezduszny ekspert.
+05:07 Audience, czyli widownia,
+to jest Ania, 32 lata, grafik komputerowy,
+05:11 matka półtorarocznego synka.
+05:13 Mieszka w dużym mieście, po ciąży czuje,
+05:15 że jej ciało się zmieniło
+i chce odzyskać pewność siebie.
+05:18 Jest energiczną osobą,
+ale macierzyństwo pochłania większość jej czasu,
+05:21 przez co trudno jej znaleźć motywację
+i czas na regularne treningi.
+05:25 Tożsamość, czyli kto?
+05:27 Matka szukająca czasu dla siebie,
+energiczna, ale przytłoczona.
+05:31 Główne potrzeby, co?
+05:33 Zwiększenie siły do codziennych obowiązków,
+05:35 poczucie większej sprawności, odzyskanie energii.
+05:38 Momenty decyzyjne, czyli kiedy?
+05:40 Poczucie zmęczenia i braku siły,
+na przykład po wejściu po schodach, z zakupami
+05:44 czy po dniu spędzonym na zabawie z dzieckiem.
+05:47 Kontekst - gdzie, social media, fora dla mam.
+05:50 Oczekiwanie, doświadczenie.
+05:52 Jak? Osobiste wsparcie i treningi,
+które można wykonać w domu.
+05:56 I gotowe, post na Facebooku
+na podstawie tego promptu będzie rewelacyjny.
+06:00 Ten prompt jest pełen dobrych pomysłów.
+06:03 Np. jest tu porządna struktura
+postu na Facebooku oraz odwołanie do influencerek,
+06:08 których nie znałem wcześniej.
+06:10 Ale pamiętaj o tym,
+że modele językowe mogą halucynować i zmyślać.
+06:14 W tym promptcie jest jedno takie miejsce.
+06:17 Znam badania, które mówią,
+że kobiety dużo bardziej reagują
+06:21 na słowo musisz niż słowo warto spróbować.
+06:24 Zamiast jednak edytować cały prompt,
+mogę poprosić LLM,
+06:28 żeby zignorował tę linijkę,
+kiedy będzie tworzyć nasz post.
+06:31 To jest coś, co możesz robić.
+06:33 Możesz edytować prompty
+w czasie ich wykonywania.
+06:36 Więc polecenie teraz brzmi –
+06:38 wykonaj ten prompt,
+ale w jednej rzeczy się mylisz.
+06:41 Kobiety są podatne na słowo musisz w reklamie,
+więc jeśli możesz, użyj go.
+06:45 Co wygenerował AI?
+06:47 Oto post na Facebooku dla trenerki personalnej.
+06:49 Codzienność mamy bywa wyczerpująca.
+06:52 Znam to.
+06:53 Zakupy, noszenie dziecka,
+bieganie z nim po placu zabaw.
+06:56 Zdarza Ci się czuć,
+że brakuje Ci siły i energii na te wyzwania?
+06:59 Wiem, że powrót do formy
+to coś więcej niż tylko estetyka.
+07:02 To siła do zabawy z dzieckiem,
+to brak zadyszki po wejściu na czwarte piętro,
+07:06 to poczucie,
+że Twoje ciało jest silne i sprawniejsze.
+07:10 Wiem też,
+że myśl o siłowni może być przytłaczająca,
+07:13 gdy masz na głowie milion spraw.
+07:15 Dlatego stworzyłam program,
+który jest idealny dla Ciebie.
+07:18 To treningi personalne online,
+które wykonasz w domu i bez presji,
+07:22 i w dogodnym dla siebie czasie.
+07:24 Skupmy się na budowaniu Twojej siły i sprawności.
+07:27 To czas dla Ciebie, mamo,
+żebyś mogła poczuć się lepiej
+07:30 i mieć więcej energii na wszystko, co kochasz.
+07:33 Umów się na bezpłatną konsultację i zobacz,
+jak możemy wspólnie osiągnąć Twoje cele.
+07:39 Całkiem nieźle, prawda?
+07:40 Możecie to ewentualnie
+dostosować do swojego stylu.

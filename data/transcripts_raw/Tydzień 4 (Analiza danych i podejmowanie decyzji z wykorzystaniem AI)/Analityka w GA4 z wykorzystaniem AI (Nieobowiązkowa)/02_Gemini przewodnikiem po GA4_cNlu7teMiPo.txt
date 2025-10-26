@@ -1,0 +1,380 @@
+00:05 Cześć!
+00:06 Jak już wiesz ze wstępu,
+chcę Ci pokazać, jak sztuczna inteligencja,
+00:10 w tym przypadku Gemini,
+może być twoim osobistym nauczycielem.
+00:14 Albo takim twoim osobistym doradcą
+w korzystaniu z interfejsu Google Analitycs 4
+00:18 i znajdowaniu informacji,
+jakich możesz potrzebować.
+00:22 Załóżmy więc, że nasza wiedza
+z zakresu analityki internetowej
+00:26 i Google Analytics 4 jest zupełnie podstawowa
+00:28 i sprawdźmy, jak AI może nas wesprzeć
+w różnych, także prawdziwych sytuacjach.
+00:34 To co jedynie muszę przygotować,
+00:36 to otworzyć Gemini,
+oczywiście w wersji Pro Advanced
+00:40 oraz konto Google Analytics 4.
+00:42 To co, jesteśmy gotowi?
+To zaczynajmy.
+00:45 Na początek wyobraźmy sobie sytuację,
+że zajmujemy się copywritingiem.
+00:50 Piszemy treści na stronę.
+00:52 Chcielibyśmy w końcu,
+może po raz pierwszy, zobaczyć,
+00:56 jak nasze treści są odbierane przez użytkowników
+00:59 i jaki mają efekt
+na działanie w ogóle całego biznesu.
+01:04 Ale logując się do Google Analytics,
+01:06 mogę nie wiedzieć,
+czy w ogóle znajdują się tam takie informacje,
+01:09 a jeżeli są, to jak je znaleźć.
+01:10 Zobaczmy czy Gemini
+albo jakakolwiek inna sztuczna inteligencja,
+01:14 może nam w tym pomóc.
+01:16 Wchodzę więc bezpośrednio do Gemini
+i zaczynam od wpisania mojego promptu.
+01:22 W tym przypadku niezbyt długiego,
+bo wcale tutaj długiego promptu nie potrzebuję.
+01:27 Pracuję jako copywriter w sklepie internetowym,
+01:29 - daję taki kontekst,
+to zawsze jest istotne –
+01:31 i zajmuję się tworzeniem treści na blogu.
+01:34 Dalej mówię jaki jest mój cel.
+01:36 Potrzebuję zidentyfikować strony bloga
+z największą liczbą odwiedzi w Google Analytics.
+01:40 Proszę o instrukcję krok po kroku,
+01:42 to jest to, czego oczekuję na końcu,
+jak znaleźć te dane.
+01:45 No i zobaczmy,
+jaką teraz odpowiedź dostanę od Gemini
+01:49 i czy dzięki temu uda mi się samodzielnie
+znaleźć te dane bezpośrednio w Google Analytics 4.
+01:54 Zobaczmy, co otrzymaliśmy.
+01:55 Oczywiście,
+oto szczegółowa instrukcja krok po kroku,
+01:58 która pomoże Ci
+zidentyfikować najpopularniejsze wpisy na blogu.
+02:01 Super.
+02:03 Na początek tutaj AI prosi mnie
+o zalogowanie się do Google Analytics 4.
+02:06 To już mam tutaj zrobione.
+02:08 To teraz mówi mi o tym,
+gdzie mam przejść, do jakiego raportu.
+02:11 Przejdź do raportu strony i ekrany.
+02:13 Kliknij w sekcję raporty,
+następnie rozwiń kategorię zaangażowanie
+02:17 i z listy, która się pojawi
+wybierz strony i ekrany.
+02:19 Super.
+02:20 Dokładna instrukcja.
+02:21 Raporty,
+02:24 zaangażowanie,
+02:26 strony i ekrany.
+02:30 Taka mała uwaga.
+02:32 Ja korzystam
+z interfejsu Google Analytics 4 po angielsku.
+02:35 Mógłbym oczywiście to zasugerować
+tutaj w tym moim promptcie,
+02:39 że mój interfejs po angielsku.
+02:41 Wtedy dostanę instrukcję po angielsku,
+gdzie co kliknąć.
+02:43 W swoim przypadku,
+jeżeli zadałeś pytanie po polsku
+02:46 i masz interfejs po polsku,
+to te nazwy będą akurat tutaj pasować.
+02:49 Ja wolę korzystać z interfejsu angielskiego,
+02:52 dlatego już zostanę
+przy tym angielskim nazewnictwie.
+02:56 I jestem, udało mi się.
+02:57 Znalazłem ten raport,
+o którym tutaj mówił Gemini.
+03:01 No i teraz tutaj mam kolejny krok.
+03:04 Filtruj wyniki,
+aby wyświetlić tylko strony bloga.
+03:07 No i tutaj dostaję całą instrukcję,
+03:09 jak dodać filtr i zweryfikować właśnie
+konkretne tutaj właśnie moje wpisy blogowe.
+03:16 Czyli nad tabelą z danymi
+kliknij przycisk dodaj filtr,
+03:19 wybierz wymiar, ścieżka strony i klasa ekranu,
+03:23 typ dopasowania zawiera i blok.
+03:25 Czyli tutaj jak mogę
+to mam możliwość dodania filtru.
+03:31 Kolejnym krokiem
+będzie tutaj ustawienie tego filtru,
+03:35 czyli wybranie wymiaru,
+ścieżka strony i klasa ekranu.
+03:38 Tutaj wybieram odpowiedni filtr.
+03:41 Mogę wpisać właśnie sobie tutaj page.
+03:44 Page path and screen class.
+03:46 Tak to będzie po angielsku.
+03:47 Tutaj typ dopasowania zawiera.
+03:50 Typ dopasowania zawiera i wpisuję blog.
+03:53 Bo faktycznie u mnie te strony zawierają blog.
+03:56 I robię uwzględnij i voila.
+03:58 Dostałem raport stron bloga,
+04:01 tego jaka jest ich skuteczność
+na mojej stronie internetowej.
+04:05 Ale to nie wszystko.
+04:06 Dalej dostałem informacje,
+jak przeanalizować te moje najpopularniejsze wpisy
+04:11 i na co zwrócić uwagę
+i jakie są kluczowe metryki.
+04:14 Czyli dzięki temu
+nie muszę nawet rozumieć i wiedzieć,
+04:17 co tutaj zostało wypisane,
+bo zostało mi to przedstawione
+04:21 bezpośrednio przez Gemini'a,
+jako wynik mojego promptu.
+04:25 I tak nie wiedząc,
+gdzie znajdę jakieś dane,
+04:28 mogę poprosić właśnie Gemini'a
+o to, żeby mnie nakierował.
+04:32 Powiedział właśnie, gdzie co znaleźć.
+04:34 To był właśnie pierwszy przykład tego,
+jak mogę wykorzystać Google Analytics 4
+04:38 jako takiego przewodnika
+po interfejsie Google Analytics 4,
+04:41 ale to nie wszystko.
+04:42 Google Analytics 4 wie dokładnie,
+co się znajduje na koncie Google Analytics
+04:45 i w sensie, jak to konto jest zbudowane
+i jakie są różnice pomiędzy różnymi raportami.
+04:51 I do tego też również możemy to wykorzystać.
+04:54 Wyobraźmy sobie sytuację,
+że wchodzimy na konto Google Analytics
+04:58 i chcemy sprawdzić informacje
+o pozyskaniu naszych użytkowników.
+05:01 Przechodząc w sekcję pozyskanie,
+widzimy, że mamy dwa raporty.
+05:05 Mamy raport
+pozyskania użytkowników i pozyskania ruchu.
+05:09 Właściwie,
+którym raportem powinniśmy się zająć?
+05:12 Jakie są różnice pomiędzy tymi raportami?
+05:15 Nie wiemy?
+05:16 Spytajmy Gemini o pomoc.
+05:18 Mam taki prosty prompt, ale wystarczający.
+05:21 Jaka jest dokładna różnica
+między raportem pozyskania użytkowników
+05:24 a raportem pozyskania ruchu w Google Analytics 4?
+05:26 Daj instrukcję,
+co chcę osiągnąć i jaki jest kontekst.
+05:30 I na końcu jeszcze takie dodatkowe wyjaśnienie.
+05:32 Proszę o wyjaśnienie, jakie metryki
+są prezentowane w każdym z tych raportów
+05:35 i co one oznaczają.
+05:37 Wysyłam taki prompt
+i zaraz zobaczymy, co Gemini nam odpowie.
+05:44 Na początek dostaliśmy wyjaśnienie,
+jaka jest ta kluczowa różnica,
+05:48 gdzie pierwszy raport pokazuje nam informację
+o pierwszym kontakcie użytkownika z naszą stroną,
+05:53 a drugi mówi nam o każdej wizycie.
+05:56 Dalej widzimy porównanie metryk,
+05:58 dalej właśnie mam opisane
+metryki w raporcie pozyskania użytkowników,
+06:03 opisane metryki w raporcie pozyskania ruchu,
+06:05 praktyczne przykłady na koniec
+wykorzystania właśnie tych dwóch raportów,
+06:10 do czego mogę każdy raport wykorzystać.
+06:12 Super, nie muszę iść
+na kurs z analityki internetowej,
+06:16 nie muszę szukać
+tych informacji gdzieś na YouTube,
+06:18 przeczesywać skomplikowanej dokumentacji,
+06:20 dokładną instrukcję dostałem tutaj bezpośrednio
+po wpisaniu zwykłego prompta w Gemini,
+06:26 czyli tutaj właśnie sztuczna inteligencja
+06:28 zadziałała jako taki mój prywatny
+nauczyciel korzystania z Google Analytics 4.
+06:34 To jednak nie ostatni przykład,
+jaki przygotowałem.
+06:37 Pracując w sklepie,
+na przykład w sklepie internetowym,
+06:40 zajmując się, nie wiem,
+social mediami czy marketingiem,
+06:43 jakieś pojęcie o tej analityce
+i co możemy w Google Analytics 4 znaleźć,
+06:47 mniej więcej możemy wiedzieć.
+06:49 Czy to za jakiś rozmów nawet przy kawie,
+czy za jakieś spotkań, szkoleń, konferencji itd.
+06:53 Ale może się okazać,
+że zajmujemy stanowisko,
+06:55 które jest niezwiązane bezpośrednio
+z działalnością taką internetową.
+07:01 Chodzi mi o to, że być może zajmujemy się
+na przykład zatowarowaniem sklepu internetowego.
+07:06 No i teraz pytanie,
+czy w Google Analytics 4 znajdę jakieś informacje,
+07:09 które mogą mi się przydać
+do lepszego podejmowania decyzji?
+07:12 Nie wiem.
+07:13 Może zamiast pójść na kurs
+i zamiast przeszukiwać Internet,
+07:16 spytajmy Gemini o pomoc.
+07:18 Słuchajcie, wklejam taki prompt,
+07:21 gdzie daję kontekst
+i cel, jaki chcę osiągnąć.
+07:25 Pracuję jako specjalista do spraw planowania
+i zatowarowania w sklepie internetowym.
+07:29 Pytanie, czy istnieją w Google Analytics 4
+raporty lub metryki, które mogą pomóc mi
+07:34 w efektywniejszym planowaniu stanów magazynowych
+i przewidywaniu popytu na produkty.
+07:39 Ja czytam, przedstawiam te prompty,
+żebyście je dobrze zrozumieli
+07:43 i zwracam uwagę,
+co jest istotnego w tych promptach,
+07:46 bo one są niedługie,
+ale jednak ich budowa jest dość charakterystyczna.
+07:50 Kontekst i cel zawsze tutaj musi się znaleźć.
+07:53 No i na końcu interesują mnie w szczególności
+dane dotyczące popularności produktów.
+07:57 Proszę o wskazanie konkretnych raportów i metryk.
+08:00 No i zobaczymy,
+czy w ogóle dla takich osób,
+08:03 które nie robią niczego
+w samym sklepie internetowym,
+08:07 nie ustawiają banerów,
+nie ustawiają kampanii,
+08:09 coś w Google Analytics 4
+może ciekawego się znaleźć.
+08:12 I dostaliśmy odpowiedź.
+08:13 Oczywiście,
+Google Analytics 4 jest potężnym narzędziem,
+08:16 które przy odpowiedniej konfiguracji
+dostarcza niezwykle cennych danych
+08:19 do planowania zatowarowania.
+08:20 Bardzo interesujące.
+08:22 No i dostałem
+konkretne analizy, które mogę wykonać.
+08:26 Na przykład analiza popularności produktu.
+08:28 Mam informacje, gdzie szukać tych danych
+na moim koncie Google Analytics 4.
+08:31 Mam opisane, jakie są kluczowe metryki,
+z których powinienem skorzystać.
+08:35 Mam kolejny raport, kolejną analizę,
+zrozumienie zachowań zakupowych.
+08:39 Też mam informacje,
+gdzie szukać tych danych.
+08:41 Jakie są przydatne raporty i techniki,
+i też opis tego, jak z tego skorzystać.
+08:45 Kolejne raporty, tak, sezonowości
+i jeszcze metryki prognostyczne,
+08:49 które pojawiają się w Google Analytics 4.
+08:52 Czyli dostałem od razu taką instrukcję,
+08:54 gdzie i jakie dane
+mogą mi się przydać w mojej codziennej pracy.
+08:58 Oczywiście teraz mógłbym wejść głębiej
+i poprosić tutaj AI o wytłumaczenie,
+09:02 gdzie te raporty dokładnie się znajdują
+i jakie są tam metryki, co one oznaczają,
+09:07 czyli wracając do tego pierwszego przykładu,
+poprosić tu o wyjaśnienie tych wszystkich rzeczy
+09:11 i eksplorować tą analitykę po to,
+żeby otrzymać te najważniejsze informacje,
+09:16 które mi są potrzebne do codziennej pracy.
+09:18 Ale to jeszcze nie koniec.
+09:19 Spójrzmy jeszcze
+na ostatni przykład, który przygotowałem.
+09:22 Wyobraźmy sobie taką sytuację,
+że siedzimy w biurze przy komputerze
+09:26 i nagle wpada szef
+i pilnie prosi nas o jakieś dane, o jakiś raport.
+09:30 Jeżeli nie mamy biegłości
+w korzystaniu z Google Analytics,
+09:33 nie wiemy, gdzie co kliknąć
+i gdzie faktycznie są jakieś dane,
+09:36 to możemy trochę spanikować,
+bo za 15 minut szef ma calla
+09:40 i bardzo pilnie potrzebuje tych informacji,
+żeby szybko je otrzymać.
+09:43 No to tak naprawdę nie wiedząc,
+gdzie te dane się znajdują,
+09:47 no możemy szybko
+starać się znaleźć odpowiedź w Internecie,
+09:50 ale wiecie, w Internecie
+nie zawsze łatwo jest coś znaleźć,
+09:53 ale na szczęście
+znowu w tym przypadku przychodzi nam z pomocą AI
+09:56 i możemy na przykład napisać taki prompt,
+tutaj mam przygotowany.
+10:00 Mój szef poprosił mnie
+o przygotowanie raportów Google Analytics 4,
+10:03 który pokazywałby dzienną liczbę wejść
+na naszą stronę internetową z Facebooka.
+10:08 Jak mogę skonfigurować taki raport,
+10:10 aby wyświetlał dane
+dzień po dniu dla określonego zakresu dat.
+10:13 Zobaczcie, krótki prompt,
+ale bardzo konkretnie podałem czego potrzebuję,
+10:17 jakich danych,
+jak one powinny wyglądać.
+10:19 Chciałbym również wiedzieć,
+jak mogę wyeksportować ten raport do formatu,
+10:23 który można łatwo udostępnić.
+10:24 No i oczywiście
+zaraz powinienem otrzymać instrukcję,
+10:27 jak taki raport przygotować
+i jak go szybko wyklikać
+10:29 tutaj w Google Analytics.
+10:31 Oczywiście dostałem tu krok po kroku
+instrukcję takiego przygotowania raportu,
+10:35 czyli mam informację,
+do jakiej sekcji powinienem przejść,
+10:38 mam informację, jakie zmienne,
+jak skonfigurować taki raport.
+10:42 Mam możliwość
+ustawienia układu tego raportu,
+10:47 jeszcze wyfiltrowania odpowiednich danych,
+i wybrania odpowiedniego zakresu dat,
+10:52 a następnie informację,
+jak dany raport wyeksportować.
+10:55 Czyli właśnie nie muszę teraz
+jakby być ekspertem w tym interfejsie Analyticsa.
+11:01 Wystarczy mi jedynie wiedzieć,
+jakie dane się tam znajdują,
+11:04 że są poprawne i że mogę z nich skorzystać
+11:07 i wtedy jak potrzebuję jakiś konkretny raport,
+11:09 to proszę Gemini
+czy jakikolwiek inny model o pomoc
+11:12 i on daje mi wtedy
+konkretną instrukcję krok po kroku,
+11:15 jak tutaj zrealizować cel, który mamy.
+11:18 No i oczywiście znowu tutaj przypominam,
+że jeżeli czegoś byśmy nie wiedzieli,
+11:22 jakiś krok byłby niejasny,
+to dalej w promptcie możemy o to dopytać.
+11:26 Podsumowując, to były przykłady,
+jak możemy wykorzystać sztuczną inteligencję,
+11:30 w tym przypadku Gemini,
+jako naszego takiego asystenta
+11:33 w korzystaniu z Google Analytics 4.
+11:35 Mam nadzieję,
+że te przykłady były inspirujące.
+11:37 Jeżeli do tej pory nie korzystałeś/korzystałaś
+z Google Analytics 4 w swojej codziennej pracy,
+11:41 to zachęcam Cię do tego,
+żeby poeksperymentować.
+11:43 Na początek zapytać się Gemini o to,
+jakie dane mogą być przydatne w Twojej pracy,
+11:49 do jakich raportów pozaglądać,
+a później, jeżeli nie wiesz, gdzie to znaleźć,
+11:53 to właśnie zapytać się o te ścieżki,
+a na końcu zapytać o to,
+11:56 jakie dane są dla Ciebie najistotniejsze,
+co z nich wynika i co one oznaczają.
+12:01 Zdecydowanie wszystko czego potrzebujesz,
+12:03 otrzymasz właśnie w odpowiedzi
+od tutaj naszego modelu AI.
+12:08 Mam nadzieję,
+że ta lekcja była dla Ciebie inspirująca,
+12:10 więc teraz przejdźmy do kolejnej lekcji,
+w której pokażę Ci już w konkretnych analizach,
+12:15 jak wykorzystać właśnie tutaj AI do tego,
+12:18 żeby pogłębić
+i lepiej zrozumieć nasze dane.
+12:21 Zapraszam.

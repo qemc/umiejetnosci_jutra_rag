@@ -1,0 +1,215 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Inne funkcje.txt",
+    "chunks_number": 5,
+    "segments_source_count": 28
+  },
+  "chunking_config": {
+    "initial_segments": 28,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "I w ten sposób dotarliśmy do końca lekcji Gemini w Google Workspace. Natomiast to nie oznacza, że skończyliśmy już wszystkie produkty, które są do Waszej dyspozycji. Pamiętajcie, że w ramach licencji Google Workspace macie też dostępny Notebook LM, który już powinniście znać z innych lekcji, chociażby o Agentspace i podobnych. Macie też dostępną klasyfikację za pomocą AI i data loss prevention, które pokazywałem Wam trochę w perspektywie Dokumentów Google. To była ta etykieta Public, która się dodała na górze i pamiętajcie, że to jest super funkcjonalność, która może być użyta przez wasze IT, wasze security, do tego, żeby wasza organizacja ogólnie była bezpieczniejsza. A oprócz tego pamiętajcie też, że zawsze możecie rozbudować wasz pakiet workspace'owy o dodatkową licencję Gemini Ultra. W ramach licencji Gemini Ultra, która jest nastawiona w dniu dzisiejszym mocno na osoby generujące różnego typu wideo, pracujące z mediami, macie dostępne też produkty takie jak Flow czy Whisk, dające wam możliwość generowania całych długich serii różnych wideo prowadzących narrację, czy nawet tworzenia pełnowymiarowych filmów wygenerowanych przez AI. W ramach Whiska możecie generować obrazy, ale też je animować i utrzymywać w jednym konkretnym stylu, który będzie Was interesował.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "I w ten sposób dotarliśmy do końca lekcji Gemini w Google Workspace."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 17.0,
+          "text": "Natomiast to nie oznacza, że skończyliśmy już wszystkie produkty, które są do Waszej dyspozycji."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 29.0,
+          "text": "Pamiętajcie, że w ramach licencji Google Workspace macie też dostępny Notebook LM, który już powinniście znać z innych lekcji, chociażby o Agentspace i podobnych."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 40.0,
+          "text": "Macie też dostępną klasyfikację za pomocą AI i data loss prevention, które pokazywałem Wam trochę w perspektywie Dokumentów Google."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 52.0,
+          "text": "To była ta etykieta Public, która się dodała na górze i pamiętajcie, że to jest super funkcjonalność, która może być użyta przez wasze IT, wasze security, do tego, żeby wasza organizacja ogólnie była bezpieczniejsza."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 62.0,
+          "text": "A oprócz tego pamiętajcie też, że zawsze możecie rozbudować wasz pakiet workspace'owy o dodatkową licencję Gemini Ultra."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 87.0,
+          "text": "W ramach licencji Gemini Ultra, która jest nastawiona w dniu dzisiejszym mocno na osoby generujące różnego typu wideo, pracujące z mediami, macie dostępne też produkty takie jak Flow czy Whisk, dające wam możliwość generowania całych długich serii różnych wideo prowadzących narrację, czy nawet tworzenia pełnowymiarowych filmów wygenerowanych przez AI."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 96.0,
+          "text": "W ramach Whiska możecie generować obrazy, ale też je animować i utrzymywać w jednym konkretnym stylu, który będzie Was interesował."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 163.0,
+      "start_time": "00:01:36",
+      "end_time": "00:02:43",
+      "text": "I ten pakiet Ultra zawiera też dodatkowo Project Mariner, który dzisiaj w Polsce jeszcze nie jest dostępny. To się może zmienić między dniem nagrywania tych odcinków a publikacji, a może przyjdzie nam jeszcze chwilę na to poczekać, ale Project Mariner chciałbym, żebyście też wiedzieli, to jest projekt, który Wam pozwoli na wykorzystanie Gemini z poziomu całej przeglądarki do wykonywania różnego typu automatyzacji i researchu. Ostatnią taką fajną rzeczą, która już w momencie publikacji powinna być dostępna w Alfie, ale jeszcze dzisiaj jej nie mamy do testów i nie możemy Wam jej dzisiaj jeszcze pokazać, to jest możliwość tworzenia workflow'ów AI w ramach całego workspace'a. Idea za tym jest taka, że będziecie mogli stworzyć sobie na przykład workflow mówiący, że jeżeli dostaniecie maila albo wiadomość na czacie, albo ktoś Wam coś wyedytował w pliku, to wtedy tworzycie sobie taki proces, w którym dodajecie po kolei elementy i niektórymi z tych elementów mogą być elementy AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 103.0,
+          "text": "I ten pakiet Ultra zawiera też dodatkowo Project Mariner, który dzisiaj w Polsce jeszcze nie jest dostępny."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 123.0,
+          "text": "To się może zmienić między dniem nagrywania tych odcinków a publikacji, a może przyjdzie nam jeszcze chwilę na to poczekać, ale Project Mariner chciałbym, żebyście też wiedzieli, to jest projekt, który Wam pozwoli na wykorzystanie Gemini z poziomu całej przeglądarki do wykonywania różnego typu automatyzacji i researchu."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 141.0,
+          "text": "Ostatnią taką fajną rzeczą, która już w momencie publikacji powinna być dostępna w Alfie, ale jeszcze dzisiaj jej nie mamy do testów i nie możemy Wam jej dzisiaj jeszcze pokazać, to jest możliwość tworzenia workflow'ów AI w ramach całego workspace'a."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 163.0,
+          "text": "Idea za tym jest taka, że będziecie mogli stworzyć sobie na przykład workflow mówiący, że jeżeli dostaniecie maila albo wiadomość na czacie, albo ktoś Wam coś wyedytował w pliku, to wtedy tworzycie sobie taki proces, w którym dodajecie po kolei elementy i niektórymi z tych elementów mogą być elementy AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 163.0,
+      "end_seconds": 238.0,
+      "start_time": "00:02:43",
+      "end_time": "00:03:58",
+      "text": "Możecie się odwołać do Gemini z konkretnym promptem, możecie się odwołać do konkretnego Gema, który stworzycie, możecie odwołać się po prostu do klasyfikacji AI-owej, żeby zorientować się, czy ktoś do Was pisze pozytywnym czy negatywnym tonem, czy ktoś pisze w formie pilnej, czy być może niepilnej i na bazie tego będziecie mogli podejmować automatycznie kroki, jak np. przypisywanie etykiet do maili, przygotowywanie odpowiedzi lub nawet automatyczne wysyłanie tych odpowiedzi. Będziecie mogli np. przenosić pliki z maili na Wasz Dysk Google'a, dodawać jakieś wpisy do Arkuszy Kalkulacyjnych. Możliwości tam będą nieograniczone tak naprawdę i będziecie mogli swoje procesy biznesowe, które macie, odwzorować na różne, różne sposoby. Ja na przykład dzisiaj widzę już taki przykład, że jeżeli dostaniecie maila, w którym będzie faktura do opłacenia, to będziecie mogli sprawdzić Gemini, czy to wygląda OK. Jeżeli wygląda OK, to na przykład tę fakturę umieścicie sobie w folderze na dysku Google i dodatkowo umieścicie wpis w Arkuszu Kalkulacyjnym odnośnie tej faktury, mówiący, że taka faktura się pojawiła do opłaty. Może potrzebujecie dodatkowej weryfikacji, ale już to będziecie mieć gdzieś dalej w procesie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 194.0,
+          "text": "Możecie się odwołać do Gemini z konkretnym promptem, możecie się odwołać do konkretnego Gema, który stworzycie, możecie odwołać się po prostu do klasyfikacji AI-owej, żeby zorientować się, czy ktoś do Was pisze pozytywnym czy negatywnym tonem, czy ktoś pisze w formie pilnej, czy być może niepilnej i na bazie tego będziecie mogli podejmować automatycznie kroki, jak np. przypisywanie etykiet do maili, przygotowywanie odpowiedzi lub nawet automatyczne wysyłanie tych odpowiedzi."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 201.0,
+          "text": "Będziecie mogli np. przenosić pliki z maili na Wasz Dysk Google'a, dodawać jakieś wpisy do Arkuszy Kalkulacyjnych."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 212.0,
+          "text": "Możliwości tam będą nieograniczone tak naprawdę i będziecie mogli swoje procesy biznesowe, które macie, odwzorować na różne, różne sposoby."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 222.0,
+          "text": "Ja na przykład dzisiaj widzę już taki przykład, że jeżeli dostaniecie maila, w którym będzie faktura do opłacenia, to będziecie mogli sprawdzić Gemini, czy to wygląda OK."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 233.0,
+          "text": "Jeżeli wygląda OK, to na przykład tę fakturę umieścicie sobie w folderze na dysku Google i dodatkowo umieścicie wpis w Arkuszu Kalkulacyjnym odnośnie tej faktury, mówiący, że taka faktura się pojawiła do opłaty."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 238.0,
+          "text": "Może potrzebujecie dodatkowej weryfikacji, ale już to będziecie mieć gdzieś dalej w procesie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 238.0,
+      "end_seconds": 328.0,
+      "start_time": "00:03:58",
+      "end_time": "00:05:28",
+      "text": "Będziecie mogli np. zrobić sobie automatyzację, że na 10 minut przed każdym spotkaniem w Waszym kalendarzu, na wasz czat przyjdzie wiadomość, w której dostaniecie podsumowanie ostatnich interakcji z tą osobą lub danego projektu, o którym będzie spotkanie. Będziecie mogli stworzyć naprawdę bardzo wiele, bardzo fajnych automatyzacji. Mam nadzieję, że już w momencie, kiedy oglądacie te odcinki, będziecie mogli te automatyzacje, workflow'y w Workspace'ie odnaleźć i je spokojnie wykorzystać. Pamiętajcie też, że jeżeli chcielibyście używać AppSheetu, czyli naszej platformy no-codowej do tworzenia aplikacji, tam również znajdziecie moduły GenAI. Możecie np. tworzyć zadania AI w ramach automatyzacji i jeżeli do aplikacji wrzucicie zdjęcie, które będzie pokazywało na przykład awarię czegoś i macie formularz opisujący incydent i awarię, to Gemini będzie w stanie przeanalizować to zdjęcie pod kątem tych pól, które macie w formularzu i na przykład zauważyć, że jeżeli był rozlany płyn na jakąś elektronikę, to w formularzu zaznaczy, że jest ryzyko porażenia prądem. Czy jeżeli będziecie mieć wrzucony jakiś konkretny model maszyny w ramach zdjęcia i Gemini rozpozna co to za maszyna, może samochód, może coś innego, to Wam uzupełni pole marka i model. Więc to są też bardzo fajne automatyzacje, które warto wyeksplorować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 255.0,
+          "text": "Będziecie mogli np. zrobić sobie automatyzację, że na 10 minut przed każdym spotkaniem w Waszym kalendarzu, na wasz czat przyjdzie wiadomość, w której dostaniecie podsumowanie ostatnich interakcji z tą osobą lub danego projektu, o którym będzie spotkanie."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 259.0,
+          "text": "Będziecie mogli stworzyć naprawdę bardzo wiele, bardzo fajnych automatyzacji."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 271.0,
+          "text": "Mam nadzieję, że już w momencie, kiedy oglądacie te odcinki, będziecie mogli te automatyzacje, workflow'y w Workspace'ie odnaleźć i je spokojnie wykorzystać."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 282.0,
+          "text": "Pamiętajcie też, że jeżeli chcielibyście używać AppSheetu, czyli naszej platformy no-codowej do tworzenia aplikacji, tam również znajdziecie moduły GenAI."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 311.0,
+          "text": "Możecie np. tworzyć zadania AI w ramach automatyzacji i jeżeli do aplikacji wrzucicie zdjęcie, które będzie pokazywało na przykład awarię czegoś i macie formularz opisujący incydent i awarię, to Gemini będzie w stanie przeanalizować to zdjęcie pod kątem tych pól, które macie w formularzu i na przykład zauważyć, że jeżeli był rozlany płyn na jakąś elektronikę, to w formularzu zaznaczy, że jest ryzyko porażenia prądem."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 324.0,
+          "text": "Czy jeżeli będziecie mieć wrzucony jakiś konkretny model maszyny w ramach zdjęcia i Gemini rozpozna co to za maszyna, może samochód, może coś innego, to Wam uzupełni pole marka i model."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 328.0,
+          "text": "Więc to są też bardzo fajne automatyzacje, które warto wyeksplorować."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 328.0,
+      "end_seconds": 352.0,
+      "start_time": "00:05:28",
+      "end_time": "00:05:52",
+      "text": "Pamiętajcie, że jeżeli będziecie potrzebowali więcej informacji w tym zakresie, to zarówno na naszym YouTube, jak i artykułach wsparcia, jak i u naszych partnerów, możecie uzyskać o wiele, wiele więcej dodatkowych informacji, jak i szkoleń. I to tyle w moim cyklu Gemini dla Workspace’a. Dziękuję Wam ślicznie, że byliście ze mną i życzę powodzenia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 343.0,
+          "text": "Pamiętajcie, że jeżeli będziecie potrzebowali więcej informacji w tym zakresie, to zarówno na naszym YouTube, jak i artykułach wsparcia, jak i u naszych partnerów, możecie uzyskać o wiele, wiele więcej dodatkowych informacji, jak i szkoleń."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 347.0,
+          "text": "I to tyle w moim cyklu Gemini dla Workspace’a."
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 352.0,
+          "text": "Dziękuję Wam ślicznie, że byliście ze mną i życzę powodzenia."
+        }
+      ]
+    }
+  ]
+}

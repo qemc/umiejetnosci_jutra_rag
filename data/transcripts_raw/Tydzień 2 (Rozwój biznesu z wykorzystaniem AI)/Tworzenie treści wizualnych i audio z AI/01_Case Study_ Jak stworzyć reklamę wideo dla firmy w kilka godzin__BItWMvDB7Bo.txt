@@ -1,0 +1,454 @@
+00:05 Cześć.
+00:07 W tej lekcji pokażę wam,
+jak wykorzystać generatywną sztuczną inteligencję,
+00:11 aby stworzyć
+dobrze wyglądające materiały audio i video.
+00:15 Nazywam się Mike Skowron
+00:17 i na co dzień pomagam wdrażać AI na dużą skalę,
+pracując z dużymi firmami.
+00:21 Narzędzia, z których korzystamy,
+są jednak dostępne dla wszystkich,
+00:25 również dla małej firmy i startupu.
+00:27 Wyobraźmy sobie teraz,
+że prowadzimy niewielką nadmorską restaurację.
+00:31 Chcemy przyciągnąć więcej gości,
+00:34 tworząc krótki,
+dynamiczny spot na social media.
+00:37 Zobaczcie, jaki efekt
+udało mi się osiągnąć w zaledwie kilka godzin.
+00:42 - Wszystko zaczyna się tu,
+00:45 na otwartym Bałtyku.
+00:47 To naturalna siła dla Twojego serca i umysłu.
+00:52 Twoja codzienna porcja słońca.
+00:55 Witamina D.
+00:56 Czysta energia.
+00:58 Najwyższej jakości białko dla Twojej siły.
+01:01 Twój wybór
+to realne wsparcie dla naszych rybaków.
+01:06 W Nadmorskiej
+zjesz owoce morza, prosto z Bałtyku.
+01:19 - Mógłbym jeszcze długo ulepszać ten film,
+01:21 ale już na tym etapie
+pokazuje on potencjał narzędzi,
+01:25 przez które przejdziemy teraz krok po kroku.
+01:27 Pracę z AI zaczynam w darmowej,
+dostępnej dla wszystkich aplikacji Gemini.
+01:31 Jeśli chcę dostać odpowiedź szybko,
+wybieram Gemini 2.5 Flash.
+01:36 Jeśli mogę poczekać,
+a zależy mi na mocno przemyślanej odpowiedzi,
+01:40 wybieram Gemini 2.5 Pro
+01:42 albo opcję Deep Research, dostępną tu na dole.
+01:45 W tym przypadku użyłem 2.5 Pro
+i znam dwie szkoły dotyczące promptowania.
+01:51 Pierwsza zakłada, że każdy człowiek powinien
+być dogłębnie przeszkolony z promptowania
+01:56 i jestem zwolennikiem tej drugiej.
+01:59 Uważam, że promptować trzeba po prostu zacząć.
+02:01 Dlatego mój prompt
+nie jest szczególnie wyszukany.
+02:05 Poprosiłem model o to,
+żeby napisał mi scenariusz na 30-sekundowy film
+02:10 ilustrujący pięć powodów,
+dla których warto jeść bałtyckie ryby.
+02:15 Film wygeneruję w VEO 3.
+02:17 Poprosiłem o opcję no audio,
+02:19 bo generowanie filmów
+w VEO3 bez audio jest tańsze.
+02:23 Poprosiłem też o sceny,
+rozpisane na prompty per scena,
+02:28 czyli chcę mieć oddzielny prompt dla każdej sceny,
+02:30 które potem złożę
+w całość w 30-sekundowy filmik.
+02:34 Model chwilę pomyślał,
+02:36 jestem w stanie podejrzeć,
+co dokładnie chodziło mu wtedy po głowie
+02:40 i wygenerował mi scenariusz
+na 30-sekundowy film bez dźwięku,
+02:46 ilustrujący 5 powodów,
+dla których warto jeść bałtyckie ryby.
+02:49 Teraz tak, mam sceny, jak widzicie.
+02:53 Każda z nich trwa kilka sekund i jest ich 5.
+02:59 Pierwszą mogę sobie skopiować
+i wkleić w narzędzie do generowania filmów.
+03:07 Ja korzystam z VEO,
+natomiast tych narzędzi jest dzisiaj mnóstwo.
+03:12 Freepik pozwala na korzystanie z Veo
+oraz wszelkiej konkurencji dla Veo.
+03:18 Veo można też przetestować w AI Studio
+03:21 oraz w przeróżnych produktach
+dostępnych od Google.
+03:25 Ja osobiście korzystam z Chmury Google,
+03:28 bo pracuję w chmurze i robiąc duże projekty
+dla dużych firm w dużej skali,
+03:32 wykorzystujemy taką czystą formę VEO,
+03:35 czyli bezpośredni dostęp do modelu,
+najczęściej poprzez API.
+03:39 Patrzymy na interfejs Google Cloud.
+03:42 Jeśli w tym interfejsie
+chcemy odnaleźć model do generowania wideo
+03:46 albo inne modele do generowania innych assetów,
+takich jak audio, dźwięk, głos,
+03:52 wpisujemy tutaj Media Studio.
+03:58 I klikamy w pierwszy pojawiający się rezultat.
+04:03 W Google Cloud Media Studio
+wygląda dokładnie w taki sposób
+04:06 i mamy do dyspozycji cztery modele, jak widzicie.
+04:10 Pierwszym jest Imagen,
+czyli generujemy nim obrazy.
+04:13 Drugim jest Chirp do generowania głosów.
+04:17 Trzecim jest Lyria do generowania muzyki.
+04:21 A czwarty to Veo,
+z którego będziemy teraz korzystać.
+04:26 Wracamy zatem do naszego Gemini,
+04:29 które ułożyło nam tutaj
+pięknie cały scenariusz naszego filmu
+04:32 i przeklejamy ten pierwszy prompt w Vertex AI
+04:37 i proponuję Wam wykorzystać
+najpierw model do generowania obrazów.
+04:42 To będzie dla Was tańsze.
+04:44 Generowanie wideo jest dość drogie.
+04:46 Wymaga bardzo dużo mocy obliczeniowej,
+dlatego wszyscy dostawcy
+04:50 czy vendorzy takich usług,
+które pozwalają na generowanie wideo,
+04:53 pobierają za to dość wysokie opłaty.
+04:56 Dlatego łatwiej sprawdzić,
+czy styl naszego prompta,
+04:59 czy jakość tego obrazka
+odpowiada naszym oczekiwaniom,
+05:03 poprzez wygenerowanie sobie
+w pierwszym kroku po prostu statycznego zdjęcia.
+05:15 Ja mam moje rzeczy,
+05:19 czyli moje kreacje
+wygenerowane dokładnie z tego prompta tutaj.
+05:23 Mam całą historię z poprzedniego dnia.
+05:25 I uważam, że ta łódka…
+05:35 mimo że bardzo ładna,
+jest troszkę zbyt statyczna.
+05:38 Potrzebowałem
+czegoś bardziej dynamicznego
+05:41 i czegoś, co nadałoby tej łódce
+charakter polskiego morza,
+05:45 które kojarzy mi się z piaszczystymi plażami,
+05:47 więc napisałem kolejny prompt bazujący na tamtym,
+w którym użyłem słowa "sandy beach"
+05:53 i wygenerowałem łódkę, która wygląda tak.
+06:05 I wiem, filmy miały być bez dźwięku,
+06:08 ale w interfejsie do generowania tych filmów
+nie przełączyłem tej opcji,
+06:14 co przydało mi się później podczas montażu.
+06:18 Popatrzmy jeszcze
+na poszczególne ujęcia, które generowaliśmy.
+06:24 Tutaj 6-sekundne ujęcia, którego celem
+jest ilustracja korzyści dla mózgu i serca
+06:32 z tego, że ryby bogate są w kwasy omega-3.
+06:36 Ten prompt wykorzystany został w tym wideo.
+06:44 I jak widzicie, mam jego kilka wersji.
+07:03 Te ikony są dość mocno niedeterministyczne
+07:07 i trzeba się z tym liczyć.
+07:09 Kiedy generujemy treści z prompta,
+czyli text to video,
+07:13 wykorzystujemy te funkcje modeli,
+nie podajemy mu żadnych referencji.
+07:17 On jakby halucynuje sobie
+różnego rodzaju scenariusze,
+07:21 zamienia je na jakieś wideo,
+07:23 ale musimy się liczyć z tym, że dość często
+będziemy musieli kilka razy wytworzyć taki film,
+07:30 aż trafimy na ten,
+który będzie odpowiadał nam i pomysłowi,
+07:35 który mamy na całe wideo.
+07:37 Powtarzałem tę czynność wielokrotnie,
+osiągając przeróżne rezultaty.
+07:41 Spójrzcie na przykład na ten prompt,
+07:43 w którym rodzina uśmiechnięta
+ma jechać na rowerach
+07:47 i ten obrazek ma się zamienić w literkę D,
+07:51 która symbolizuje
+rolę witaminy D dla siły i odporności.
+07:55 Ten pomysł wymyślony przez Gemini
+jest całkiem niezły, ale tylko teoretycznie.
+08:00 W praktyce nie wyszło to najlepiej.
+08:02 Spójrzcie sami.
+08:13 Ta litera D zupełnie nie pasowała
+do mojej koncepcji tego filmu,
+08:17 więc zmieniłem ten prompt
+i poprosiłem o taką samą rodzinę,
+08:23 ale już bez tej literki D,
+spotykając się z kolejnym problemem.
+08:26 Tym razem dziecko w jakiś dziwny sposób
+wygenerowało mi się na rowerze.
+08:30 Sami zobaczcie.
+08:33 - Ale fajnie!
+- Patrzcie na kitesurferów.
+08:38 - Super!
+08:43 - Widać, że ten rower nie jest idealny.
+08:44 Wygląda trochę jak tandem,
+a trochę jak jakiś rower MTB.
+08:49 Poprosiłem też o to,
+żeby dodać kitesurferów na naszej plaży,
+08:53 gdzieś blisko chałup.
+08:55 I jak widzicie,
+musiałem tych filmów wygenerować dość dużo,
+08:58 aby w końcu trafić na taki,
+który był dla mnie totalnie akceptowalny.
+09:08 I ten wykorzystuję
+w ostatecznej wersji mojego filmu.
+09:12 Zauważcie proszę,
+że na potrzeby wytworzenia
+09:16 tego 30-sekundowego filmu
+z sześciu dość prostych promptów,
+09:20 musiałem wygenerować sporo filmów,
+09:24 więc potencjalne koszty generowania wideo
+są dość wysokie.
+09:29 Stąd też ponownie zwracam uwagę na to,
+że najlepiej ułożyć to sobie w storyboardy,
+09:34 zanim przejdziemy do konkretnego generowania,
+09:37 stworzyć najpierw zdjęcia,
+wygenerowanie zdjęć jest dużo tańsze
+09:42 i potem na podstawie tych zdjęć
+zrobić sobie te sceny filmowe.
+09:45 Czyli nie powtarzajcie raczej tego,
+co ja tutaj robiłem,
+09:48 dlatego że zapłacicie za to premium.
+09:52 Ostatecznie wybrałem dziewięć filmów,
+które ułożyłem w timeline,
+09:57 w programie do edycji filmów wideo.
+10:00 Teraz potrzebowałem do nich muzyki
+oraz głosu narratora.
+10:04 Ponownie wykorzystałem Gemini do tego,
+aby napisał mi prompty,
+10:09 które wykorzystam w generatorach muzyki
+oraz w generatorach głosu.
+10:13 Spójrzmy, jak to wygląda w Gemini.
+10:15 Przede wszystkim pomyślałem,
+że będzie dobrze,
+10:18 jeśli Gemini trochę lepiej
+poeksploruje sam pomysł
+10:24 i pomyśli trochę głębiej
+na temat tych pięciu powodów,
+10:28 dla których kochamy bałtyckie ryby,
+dla których warto je jeść.
+10:34 Model w ramach jednej rozmowy ma coś,
+co nazywamy kontekstem tej rozmowy.
+10:39 Więc jeśli chcemy, żeby dokonał jakiegoś
+głębszego rozważania na temat jakiegoś problemu,
+10:45 to poprośmy go na przykład
+o takiego krótkiego bloga na social media
+10:50 albo o jakiś głębszy research.
+10:52 Nasze kolejne prompty
+będą dzięki temu bardziej pogłębione
+10:57 i będziemy mogli wykorzystać je do tego,
+żeby budować kolejne etapy.
+11:03 Chciałbym jednak,
+aby Gemini poeksplorował trochę te kwestie
+11:07 i napisał mi teraz bloga na temat tego,
+dlaczego warto jeść te bałtyckie ryby,
+11:13 żeby bardziej poszerzył swój kontekst
+rozumienia tych pięciu problemów
+11:18 albo pięciu powodów,
+dla których te ryby warto jeść.
+11:22 To pomoże nam budować kolejne prompty,
+11:25 bo dodajemy tego bloga do kontekstu tej rozmowy.
+11:28 A kolejny prompt brzmi -
+Film i blog opatrzę muzyką,
+11:32 którą wygeneruję w Lyria 2
+lub Eleven Labs Music.
+11:35 Napisz mi proszę prompt dla tej muzyki.
+11:39 Czyli proszę teraz Gemini,
+11:41 żeby przypomniał sobie wszystko,
+o czym do tej pory rozmawialiśmy,
+11:46 a potem napisał mi prompt,
+który wykorzystam do tego,
+11:49 żeby wygenerować dźwięk,
+czyli muzykę, którą podłożę pod taki film.
+11:53 Podaję mu również dwa narzędzia,
+w których tę muzykę spróbuję wygenerować.
+11:58 Dostaję prompt, ale zauważcie,
+że dostaję go nawet w trzech wersjach.
+12:02 Pierwsza, bardziej zbalansowana,
+12:04 inspirującego, naturalnego,
+pozytywnego tła muzycznego.
+12:10 Druga, optymistyczna,
+inspirująca, pełna nadziei.
+12:18 Trzecia wersja – stworzenie świeżego,
+nowoczesnego podkładu,
+12:21 który może bardziej spodobać się
+młodszej publiczności w social mediach.
+12:25 Wybieram właśnie tę wersję.
+12:27 Wydaje mi się,
+że tutaj Gemini najlepiej zrozumiał moją intencję,
+12:31 więc ciekaw jestem,
+jak taki prompt będzie brzmiał.
+12:35 Wklejam go w dwóch narzędziach AI.
+12:37 Pierwsze dostępne jest w mojej Chmurze Google,
+z której korzystam na co dzień
+12:42 i to narzędzie nazywa się Lyria 2.
+12:45 Jest to model do generowania muzyki.
+12:47 Model dostępny jest w Media Studio.
+12:50 Dokładnie w tym miejscu.
+12:52 Prompt wklejamy tu.
+13:00 I czekamy kilkadziesiąt sekund
+na wygenerowanie tego audio.
+13:05 Mam tutaj kilka wersji
+muzyki wygenerowanej za pomocą tego prompta.
+13:18 Ale posłużyłem się również narzędziem
+spoza portfolio produktów Google.
+13:23 Wykorzystałem Eleven Lab Studio,
+13:26 które zupełnie niedawno pokazało
+zupełnie nowy model do produkcji muzyki.
+13:36 Wykorzystałem ten sam prompt,
+13:38 natomiast muzyka moim zdaniem
+pasuje do mojego filmu trochę lepiej.
+13:42 Posłuchajcie.
+14:05 Ten beat, ta muzyka
+wydaje mi się bardziej angażująca.
+14:09 Pobieram ją zatem
+i wykorzystuję w moim projekcie,
+14:14 w którym obok dziewięciu wygenerowanych filmików
+mam teraz jeszcze ścieżkę dźwiękową muzyczną.
+14:22 Jedyna rzecz, której potrzebuję,
+aby zakończyć mój projekt,
+14:26 to głos narratora,
+który opowie naszą historię.
+14:29 Wracamy do Gemini.
+14:30 Gemini proszę o to,
+aby opisał sceny jako narrator w moim filmie.
+14:35 Będziesz męskim głosem,
+który opowie historię o pięciu powodach,
+14:39 dla których warto jeść ryby z Bałtyku,
+bądź zwięzły, to the point.
+14:44 Cały film ma sześć scen,
+zgodnie ze scenariuszem powyżej,
+14:47 ale ostatnie dwie
+to wynik rozbicia ostatniego prompta na dwa.
+14:52 Wynika to trochę z faktu,
+że jak wspomniałem wcześniej,
+14:55 moja rozmowa jest kontekstem,
+14:58 w ramach której
+proszę Gemini o wykonanie kolejnych zadań.
+15:03 I jeśli spojrzycie
+15:09 na oryginalny prompt i na oryginalny scenariusz,
+15:13 to ma on pięć scen.
+15:16 Natomiast ja w trakcie
+kreowania tych filmików zdecydowałem,
+15:18 że ostatnią scenę rozbiję na dwa.
+15:20 I teraz chciałbym, żeby narrator
+opowiedział mi historię na sześciu scenach.
+15:25 Otrzymuję propozycję narratora
+rozbitą na sześć scen.
+15:33 W Google Cloud narzędziem do generowania głosów
+15:37 jest model o nazwie Chirp.
+15:39 Znajdziemy go ponownie w Media Studio.
+15:44 Po prawej stronie
+możemy wybrać wersję modelu, język.
+15:52 Jeśli wybierzemy język polski,
+15:54 dostajemy wiele możliwości
+różnych głosów w języku polskim.
+16:05 Wszystko zaczyna się tu,
+na otwartym Bałtyku.
+16:07 To głos narratora.
+16:12 Generuję go sobie teraz,
+wykorzystując Google Chirp.
+16:15 - Wszystko zaczyna się tu,
+na otwartym Bałtyku.
+16:19 - Dla porównania
+wykorzystałem narzędzia Eleven Labs,
+16:23 bo chciałem sprawdzić,
+czy tutaj znajdę głos,
+16:26 który będzie bardziej odpowiadał
+moim oczekiwaniom w stosunku do mojego filmu.
+16:30 - Wszystko zaczyna się tu, na otwartym Bałtyku.
+16:33 - Eleven Labs pozwala
+nie tylko na kreowanie głosu w języku polskim.
+16:38 Pozwala nawet na kreowanie głosu w języku polskim,
+ale z akcentem angielskim.
+16:42 Pobawcie się tą aplikacją,
+jest naprawdę fajna.
+16:45 - Twoja codzienna porcja słońca, witamina D.
+16:48 - Wybrałem ostatecznie głosy z Eleven Labs.
+16:50 Wydaje mi się,
+że są głębsze, ciekawsze, cieplejsze.
+16:54 Wygenerowałem ich całe mnóstwo, jak widzicie,
+16:57 czyli tą historię,
+którą zaproponowało Gemini,
+17:00 opowiedzianą przez narratora
+w pojedynczych zdaniach,
+17:04 bo Gemini doskonale zrozumiał, co chce zrobić,
+17:06 kreuje film, który ma 30 sekund,
+więc ta opowieść nie może trwać zbyt długo.
+17:11 Każdy z punktów dotyczących tego,
+dlaczego warto jeść ryby z Polskiego Morza,
+17:17 musi być zdaniem,
+które składa się z dosłownie kilku słów.
+17:21 I Gemini doskonale tę intencję zrozumiał.
+17:24 Podał mi te zdania, zbudował całą historię.
+17:27 Napisał, że wszystko zaczyna się tu, na Bałtyku.
+17:29 Naturalna siła,
+serce, umysł, porcja słońca, witamina D.
+17:34 Więc wystarczyło wziąć te zdania
+i wygenerować głos narratora
+17:38 w narzędziach, które wam pokazuję.
+17:40 Wygenerowane próbki głosu
+podłożyłem pod konkretne sceny,
+17:46 tak aby stworzyć całą linię czasu
+i dociąć ją do długości audio.
+17:55 - Wszystko zaczyna się tu,
+na otwartym Bałtyku.
+18:01 To naturalna siła
+dla Twojego serca i umysłu.
+18:05 Twoja codzienna porcja słońca.
+18:09 Witamina D - czysta energia.
+18:12 Najwyższej jakości białko dla Twojej siły.
+18:15 Twój wybór
+to realne wsparcie dla naszych rybaków.
+18:20 W Nadmorskiej zjesz owoce morza –
+prosto z Bałtyku.
+18:31 - Opowiedziałem Wam dziś,
+w jaki sposób wykorzystałem
+18:35 generatywną sztuczną inteligencję do tego,
+żeby w krótkim czasie,
+18:39 całość zajęła mi kilka godzin,
+stworzyć 30-sekundowy film,
+18:43 którego jakość zupełnie pozwala na to,
+aby wykorzystać go w social mediach
+18:47 i zachęcić klientów
+restauracji Nadmorskiej, gdzieś w Polsce,
+18:52 do tego, aby przyszli i spróbowali
+smacznych dań serwowanych przez tą restaurację.
+18:57 Wcale nie musieliśmy wydać na to
+ogromnych ilości pieniędzy.
+19:01 Mogliśmy zrobić to dość szybko,
+19:04 opowiedzieć historię,
+którą jesteśmy w bardzo prosty sposób
+19:09 w stanie zaangażować
+naszych potencjalnych klientów.
+19:12 Film poskładałem narzędziem
+o nazwie Final Cut Pro,
+19:15 ale równie dobrze możecie do tego wykorzystać
+dowolny darmowy program do montażu wideo
+19:20 lub nawet aplikację na telefonie.
+19:22 Specjalnie wybraliśmy jako przykład
+nadmorską restaurację,
+19:26 żeby pokazać,
+że tworzenie treści z wykorzystaniem AI
+19:29 może wnieść wartość
+dla każdego biznesu czy przedsiębiorcy.
+19:33 Podobne reklamy
+może robić kawiarnia, piekarnia, kwiaciarnia.
+19:37 Jest to technologia wysoce dostępna.
+19:39 I jeśli mielibyście z tej lekcji
+zapamiętać tylko jedną rzecz,
+19:43 to niech to będzie mój apel o to,
+abyście z AI zaczęli eksperymentować.
+19:48 Nie wymaga to specjalistycznej wiedzy.
+19:50 Gemini chętnie uszlachetni
+każdy, nawet najprostszy prompt.
+19:54 Wystarczy mieć pomysł.
+19:56 Trzymam kciuki,
+że dzięki tego typu kreacjom
+19:58 uda Wam się zbudować
+więcej wartości dla Waszych firm
+20:02 i zdobyć nowych klientów.
+20:03 Serdeczne dzięki.

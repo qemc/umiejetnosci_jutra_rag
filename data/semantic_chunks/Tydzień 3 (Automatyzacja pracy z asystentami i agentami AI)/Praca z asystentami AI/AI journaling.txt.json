@@ -1,0 +1,808 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Praca z asystentami AI",
+    "video_name": "AI journaling.txt",
+    "chunks_number": 13,
+    "segments_source_count": 129
+  },
+  "chunking_config": {
+    "initial_segments": 129,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 85.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:25",
+      "text": "W tej krótkiej lekcji chciałbym Wam pokazać moje ulubione rozwiązanie, z którego korzystam jako lider, do rozwoju samoświadomości, analizy wzorców swoich własnych zachowań. Jest to prowadzenie własnego dziennika ze sztuczną inteligencją. Więc jak widać, oprócz tych wszystkich przestrzeni HR-owych, marketingowych, przeróżnych, z których korzystam na co dzień i z których pokazałem Wam po prostu wierzchołek góry lodowej, bo przysięgam, że mógłbym siedzieć i 10 godzin longiem gadać o każdym kolejnym rozwiązaniu, z których korzystają dziesiątki osób u mnie w firmach, to jest rozwiązanie, które naprawdę lubię najbardziej i zabieram was do właśnie przestrzeni AI Journaling, z której korzystam. I to jest moja autentyczna, nieuczesana refleksja z dzisiaj rano, czyli podstawowy mechanizm pracy właśnie z takim dziennikiem. Chodzi o to, że jako osoba spontanicznie poprzez nagrania głosowe zostawiam do AI swoje przemyślenia. I te przemyślenia mogą dotyczyć czegokolwiek. Może jestem smutny. Może zainspirowała mnie opera, w której byłem. Może dzisiaj nie mam nawet nic wartościowego do powiedzenia i zostawiam krótką głosówkę. Jestem trochę wyprany. Nie mam za bardzo czym się podzielić. Może mam jakiś wielki dylemat biznesowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 17.0,
+          "text": "W tej krótkiej lekcji chciałbym Wam pokazać moje ulubione rozwiązanie, z którego korzystam jako lider, do rozwoju samoświadomości, analizy wzorców swoich własnych zachowań."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 20.0,
+          "text": "Jest to prowadzenie własnego dziennika ze sztuczną inteligencją."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 45.0,
+          "text": "Więc jak widać, oprócz tych wszystkich przestrzeni HR-owych, marketingowych, przeróżnych, z których korzystam na co dzień i z których pokazałem Wam po prostu wierzchołek góry lodowej, bo przysięgam, że mógłbym siedzieć i 10 godzin longiem gadać o każdym kolejnym rozwiązaniu, z których korzystają dziesiątki osób u mnie w firmach, to jest rozwiązanie, które naprawdę lubię najbardziej i zabieram was do właśnie przestrzeni AI Journaling, z której korzystam."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 55.0,
+          "text": "I to jest moja autentyczna, nieuczesana refleksja z dzisiaj rano, czyli podstawowy mechanizm pracy właśnie z takim dziennikiem."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 66.0,
+          "text": "Chodzi o to, że jako osoba spontanicznie poprzez nagrania głosowe zostawiam do AI swoje przemyślenia."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 68.0,
+          "text": "I te przemyślenia mogą dotyczyć czegokolwiek."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 70.0,
+          "text": "Może jestem smutny."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 74.0,
+          "text": "Może zainspirowała mnie opera, w której byłem."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 79.0,
+          "text": "Może dzisiaj nie mam nawet nic wartościowego do powiedzenia i zostawiam krótką głosówkę."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 80.0,
+          "text": "Jestem trochę wyprany."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 82.0,
+          "text": "Nie mam za bardzo czym się podzielić."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 85.0,
+          "text": "Może mam jakiś wielki dylemat biznesowy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 85.0,
+      "end_seconds": 174.0,
+      "start_time": "00:01:25",
+      "end_time": "00:02:54",
+      "text": "I tu jest jakaś taka zwykła informacja, że wczoraj się czułem tak i śmak, bo wczoraj akurat nie zdążyłem zrobić wieczornej takiej zrzutki, tam jakieś duże dawki kofeiny w pierwszej porze dnia, ale nie przeszkodziło mi to wstać na bardzo dobrym recovery, że jadę na te lekcje Umiejętności Jutra, że fajnie spędzamy czas z moją żoną. I zaprojektowany specjalny asystent do refleksji porannej, on pomaga mi zaplanować dzień. I zwróćcie uwagę, co tu się dzieje. On odbiera moją refleksję i jest zapromptowany w taki sposób, jak wejdziemy sobie tutaj w listę moich asystentów do właśnie AI Journalingu, żeby pomóc mi zaplanować działania w duchu high performance. Absolutnym priorytetem jest to, że pytania pogłębiające mają być zakotwiczone w treści dostarczonej przez użytkownika i odnosić się do jego kontekstu. Znowu, tu również kontekst ma kluczowe znaczenie. Mechanizm interakcji to powitanie i zapytanie o refleksję, a następnie pogłębianie pytaniami, aż do wygenerowania tak zwanej finalnej refleksji, czyli czegoś, co po pogłębieniu przez AI różnymi pytaniami, które rzucają mi nowe światło na sprawy, czyli na przykład mechanizm inwersji od Charliego Mangera. Ja mówię, że… Zresztą tu gdzieś to było, tak? To jest dokładnie mechanizm inwersji, który proszę, żeby AI wybrało, jeżeli pasuje tutaj.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 104.0,
+          "text": "I tu jest jakaś taka zwykła informacja, że wczoraj się czułem tak i śmak, bo wczoraj akurat nie zdążyłem zrobić wieczornej takiej zrzutki, tam jakieś duże dawki kofeiny w pierwszej porze dnia, ale nie przeszkodziło mi to wstać na bardzo dobrym recovery, że jadę na te lekcje Umiejętności Jutra, że fajnie spędzamy czas z moją żoną."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 113.0,
+          "text": "I zaprojektowany specjalny asystent do refleksji porannej, on pomaga mi zaplanować dzień."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 116.0,
+          "text": "I zwróćcie uwagę, co tu się dzieje."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 131.0,
+          "text": "On odbiera moją refleksję i jest zapromptowany w taki sposób, jak wejdziemy sobie tutaj w listę moich asystentów do właśnie AI Journalingu, żeby pomóc mi zaplanować działania w duchu high performance."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 140.0,
+          "text": "Absolutnym priorytetem jest to, że pytania pogłębiające mają być zakotwiczone w treści dostarczonej przez użytkownika i odnosić się do jego kontekstu."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 144.0,
+          "text": "Znowu, tu również kontekst ma kluczowe znaczenie."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 165.0,
+          "text": "Mechanizm interakcji to powitanie i zapytanie o refleksję, a następnie pogłębianie pytaniami, aż do wygenerowania tak zwanej finalnej refleksji, czyli czegoś, co po pogłębieniu przez AI różnymi pytaniami, które rzucają mi nowe światło na sprawy, czyli na przykład mechanizm inwersji od Charliego Mangera."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 170.0,
+          "text": "Ja mówię, że… Zresztą tu gdzieś to było, tak?"
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 174.0,
+          "text": "To jest dokładnie mechanizm inwersji, który proszę, żeby AI wybrało, jeżeli pasuje tutaj."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 174.0,
+      "end_seconds": 249.0,
+      "start_time": "00:02:54",
+      "end_time": "00:04:09",
+      "text": "Jeżeli mój pitch deck, czyli taki do inwestorów właśnie, żeby zainwestowali w startup prezentacja, jeżeli uważam, że jest przegadany i brakuje mu polotu, to co bym zrobił, gdybym celowo miał stworzyć jak najbardziej nieskuteczny i nudny pitch deck w historii? Bardzo fajne pytanie, które, zobaczcie, otwiera kreatywność, otwiera nowe spostrzeżenia, prawda? To jest jedna rzecz. Zaległe rzeczy Cię gonią, ale po nich ma przejść fokus na cele na wrzesień. I oczywiście AI zna te moje cele. I ja mu tutaj odpowiadam, że kryterium domknięcia tych zadań, o które mnie pytasz, bo AI musi mnie również grillować o to, żebym podawał dokładne definition of done swoich zadań, żebym jasno wskazywał najbliższą fizyczną akcję i jak to zrobić, bo w roli przedsiębiorcy, a tak w sumie to jakiegoś multi-przedsiębiorcy, jest tyle rzeczy, które można zrobić, że czasem dużo czasu spędzamy na overthinkingu, a mało czasu na tym, żeby po prostu chwycić, nie wiem, długopis i zacząć coś pisać, prawda? I takie przypomnienie sobie, że cała ta największa przygoda zaczyna się od najmniejszego kroku, to jest coś, na co mój poranny asystent jest zaprojektowany, żeby również mnie wspierać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 193.0,
+          "text": "Jeżeli mój pitch deck, czyli taki do inwestorów właśnie, żeby zainwestowali w startup prezentacja, jeżeli uważam, że jest przegadany i brakuje mu polotu, to co bym zrobił, gdybym celowo miał stworzyć jak najbardziej nieskuteczny i nudny pitch deck w historii?"
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 198.0,
+          "text": "Bardzo fajne pytanie, które, zobaczcie, otwiera kreatywność, otwiera nowe spostrzeżenia, prawda?"
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 199.0,
+          "text": "To jest jedna rzecz."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 204.0,
+          "text": "Zaległe rzeczy Cię gonią, ale po nich ma przejść fokus na cele na wrzesień."
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 208.0,
+          "text": "I oczywiście AI zna te moje cele."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 237.0,
+          "text": "I ja mu tutaj odpowiadam, że kryterium domknięcia tych zadań, o które mnie pytasz, bo AI musi mnie również grillować o to, żebym podawał dokładne definition of done swoich zadań, żebym jasno wskazywał najbliższą fizyczną akcję i jak to zrobić, bo w roli przedsiębiorcy, a tak w sumie to jakiegoś multi-przedsiębiorcy, jest tyle rzeczy, które można zrobić, że czasem dużo czasu spędzamy na overthinkingu, a mało czasu na tym, żeby po prostu chwycić, nie wiem, długopis i zacząć coś pisać, prawda?"
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 249.0,
+          "text": "I takie przypomnienie sobie, że cała ta największa przygoda zaczyna się od najmniejszego kroku, to jest coś, na co mój poranny asystent jest zaprojektowany, żeby również mnie wspierać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 249.0,
+      "end_seconds": 335.0,
+      "start_time": "00:04:09",
+      "end_time": "00:05:35",
+      "text": "W związku z tym ja tutaj mówię, że dzisiaj już tym się nie będę zajmować, planuję wykorzystać tę wysoką energię, żeby pokazać się z jak najlepszej strony i że te nagrania również wymagają moje cele wrześniowe, o które on mnie pyta, no bo dotrę ze swoim przekazem do tysięcy ambitnych, ciekawych ludzi, dla których uwielbiam tworzyć. No i tu jest finalna refleksja, którą ja mogę sobie wysłać do dziennika i taki dziennik możecie też stworzyć, nie wiem, na przykład integrując się, prowadząc go w Google Docs ze swoim Gemini, integrując się po prostu z miejscem, gdzie zrzucacie te przemyślenia. Chodzi o to, żeby AI miało do nich dostęp. I teraz taki asystent, żeby dawał wam maksymalną wartość, powinien mieć opisanych kilka elementów. Niektóre z nich już są opcjonalne i to już jest dla takich freaków powiedzmy samoświadomości i tworzenia AI, które rozumie nas wstecz, w przód i na wskroś. Są tu informacje o moich firmach, czyli o moim holdingu 22 Ventures, wgrane jako jeden plik. Są tu wytyczne dla AI osobne, żeby w każdej rozmowie dawał mi tak zwany tough love, czyli surową miłość. Ja bardzo nie lubię, kiedy AI mnie głaska, cały czas mnie pociesza. Nie potrzebuję tego. Potrzebuję, żeby mówił mi wprost, co jest dla mnie dobre, nawet jeżeli to jest niewygodne i trudne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 273.0,
+          "text": "W związku z tym ja tutaj mówię, że dzisiaj już tym się nie będę zajmować, planuję wykorzystać tę wysoką energię, żeby pokazać się z jak najlepszej strony i że te nagrania również wymagają moje cele wrześniowe, o które on mnie pyta, no bo dotrę ze swoim przekazem do tysięcy ambitnych, ciekawych ludzi, dla których uwielbiam tworzyć."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 290.0,
+          "text": "No i tu jest finalna refleksja, którą ja mogę sobie wysłać do dziennika i taki dziennik możecie też stworzyć, nie wiem, na przykład integrując się, prowadząc go w Google Docs ze swoim Gemini, integrując się po prostu z miejscem, gdzie zrzucacie te przemyślenia."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 293.0,
+          "text": "Chodzi o to, żeby AI miało do nich dostęp."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 299.0,
+          "text": "I teraz taki asystent, żeby dawał wam maksymalną wartość, powinien mieć opisanych kilka elementów."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 310.0,
+          "text": "Niektóre z nich już są opcjonalne i to już jest dla takich freaków powiedzmy samoświadomości i tworzenia AI, które rozumie nas wstecz, w przód i na wskroś."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 316.0,
+          "text": "Są tu informacje o moich firmach, czyli o moim holdingu 22 Ventures, wgrane jako jeden plik."
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 325.0,
+          "text": "Są tu wytyczne dla AI osobne, żeby w każdej rozmowie dawał mi tak zwany tough love, czyli surową miłość."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 328.0,
+          "text": "Ja bardzo nie lubię, kiedy AI mnie głaska, cały czas mnie pociesza."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 329.0,
+          "text": "Nie potrzebuję tego."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 335.0,
+          "text": "Potrzebuję, żeby mówił mi wprost, co jest dla mnie dobre, nawet jeżeli to jest niewygodne i trudne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 335.0,
+      "end_seconds": 413.0,
+      "start_time": "00:05:35",
+      "end_time": "00:06:53",
+      "text": "Oczywiście pamiętając, że nie jest to realna inteligencja i jest to tylko pewnego rodzaju ćwiczenie intelektualne. Następnie są tu wgrane moje plany na ten miesiąc i rozbite drobiazgowe zadania na ten tydzień. To wszystko wypracowuję sobie w tym systemie, pracując z asystentami do cotygodniowej i comiesięcznej refleksji. I jest tu mój profil osobowy. Jest tu wgrany szereg moich testów psychologicznych, które robiłem. Również kiedy wygrałem mój podstawowy profil psychologiczny, zapytałem sztucznej inteligencji, jakie jeszcze testy mogłyby uzupełnić ten obraz, żebym po pierwsze wiedział, co warto przeczytać, żeby rozwikłać moje różnego rodzaju schematy, różnego rodzaju wyzwania osobiste, a z drugiej strony, co może uzupełnić, żeby dać AI pełniejszy obraz tego, z kim czy z czym ma do czynienia. Bardzo ciekawe ćwiczenie, również wam polecam. Moim zdaniem w kontekście samoświadomości liderskiej potężna sprawa. I kiedy skończę sobie taką refleksję, czyli zrobiłem sobie tę poranną refleksję, na przykład dzisiaj, no to mogę uzyskać coś, projektuję sobie na przykład prompt, który ma rzucić mi nowe światło. I to wy musicie wiedzieć, jakie nowe światło ma zostać rzucone na wasze przemyślenia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 340.0,
+          "text": "Oczywiście pamiętając, że nie jest to realna inteligencja i jest to tylko pewnego rodzaju ćwiczenie intelektualne."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 346.0,
+          "text": "Następnie są tu wgrane moje plany na ten miesiąc i rozbite drobiazgowe zadania na ten tydzień."
+        },
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 354.0,
+          "text": "To wszystko wypracowuję sobie w tym systemie, pracując z asystentami do cotygodniowej i comiesięcznej refleksji."
+        },
+        {
+          "start_seconds": 354.0,
+          "end_seconds": 355.0,
+          "text": "I jest tu mój profil osobowy."
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 360.0,
+          "text": "Jest tu wgrany szereg moich testów psychologicznych, które robiłem."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 385.0,
+          "text": "Również kiedy wygrałem mój podstawowy profil psychologiczny, zapytałem sztucznej inteligencji, jakie jeszcze testy mogłyby uzupełnić ten obraz, żebym po pierwsze wiedział, co warto przeczytać, żeby rozwikłać moje różnego rodzaju schematy, różnego rodzaju wyzwania osobiste, a z drugiej strony, co może uzupełnić, żeby dać AI pełniejszy obraz tego, z kim czy z czym ma do czynienia."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 389.0,
+          "text": "Bardzo ciekawe ćwiczenie, również wam polecam."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 393.0,
+          "text": "Moim zdaniem w kontekście samoświadomości liderskiej potężna sprawa."
+        },
+        {
+          "start_seconds": 393.0,
+          "end_seconds": 407.0,
+          "text": "I kiedy skończę sobie taką refleksję, czyli zrobiłem sobie tę poranną refleksję, na przykład dzisiaj, no to mogę uzyskać coś, projektuję sobie na przykład prompt, który ma rzucić mi nowe światło."
+        },
+        {
+          "start_seconds": 407.0,
+          "end_seconds": 413.0,
+          "text": "I to wy musicie wiedzieć, jakie nowe światło ma zostać rzucone na wasze przemyślenia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 413.0,
+      "end_seconds": 483.0,
+      "start_time": "00:06:53",
+      "end_time": "00:08:03",
+      "text": "Czyli jeśli chcecie być bardziej empatycznymi liderami, to bierzecie sobie autora czy autorkę książki, która tyczy się na przykład empatii i mówicie, że daj mi tę perspektywę, żebym może zobaczył więcej w tym wszystkim, perspektywy innych, emocji innych i tak dalej. Jeżeli potrzebujemy twardego, biznesowego kopa, no to idziemy do CEO’s takich jak Jack Welch, Frank Slootman, przeróżnego rodzaju osoby, które są znane z twardego, zdyscyplinowanego, sfokusowanego podejścia do biznesu. To są oczywiście pewnego rodzaju uproszczone, stereotypowe archetypy tychże osób. Dla przykładu, jak poprosicie o radę, nie wiem, niech będzie, że tam Steve'a Jobsa, to on będzie zawsze mówić, że produkt jest najważniejszy itd., więc trzeba nawet czasem poprosić AI, żeby wyszło z tych stereotypowych spojrzeń i raczej starało się pełniej odzwierciedlić charakter tychże osób. No ale tu macie przykład takiego mojego prompta zapisanego, którego sobie często używam, jak potrzebuję takiego motywacyjnego kopa. I teraz zobaczcie, analizuj moją poranną refleksję, myśli, dylematy, cele, emocje, blokady.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 433.0,
+          "text": "Czyli jeśli chcecie być bardziej empatycznymi liderami, to bierzecie sobie autora czy autorkę książki, która tyczy się na przykład empatii i mówicie, że daj mi tę perspektywę, żebym może zobaczył więcej w tym wszystkim, perspektywy innych, emocji innych i tak dalej."
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 449.0,
+          "text": "Jeżeli potrzebujemy twardego, biznesowego kopa, no to idziemy do CEO’s takich jak Jack Welch, Frank Slootman, przeróżnego rodzaju osoby, które są znane z twardego, zdyscyplinowanego, sfokusowanego podejścia do biznesu."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 454.0,
+          "text": "To są oczywiście pewnego rodzaju uproszczone, stereotypowe archetypy tychże osób."
+        },
+        {
+          "start_seconds": 454.0,
+          "end_seconds": 470.0,
+          "text": "Dla przykładu, jak poprosicie o radę, nie wiem, niech będzie, że tam Steve'a Jobsa, to on będzie zawsze mówić, że produkt jest najważniejszy itd., więc trzeba nawet czasem poprosić AI, żeby wyszło z tych stereotypowych spojrzeń i raczej starało się pełniej odzwierciedlić charakter tychże osób."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 476.0,
+          "text": "No ale tu macie przykład takiego mojego prompta zapisanego, którego sobie często używam, jak potrzebuję takiego motywacyjnego kopa."
+        },
+        {
+          "start_seconds": 476.0,
+          "end_seconds": 483.0,
+          "text": "I teraz zobaczcie, analizuj moją poranną refleksję, myśli, dylematy, cele, emocje, blokady."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 483.0,
+      "end_seconds": 572.0,
+      "start_time": "00:08:03",
+      "end_time": "00:09:32",
+      "text": "Pisz w twardym, bezlitosnym tonie Mamba Mentality, to na cześć Kobe Bryanta, koszykarza, który był znany z tego, że stosował, powiedzmy sobie wprost, swego rodzaju przemoc psychiczną wobec swoich przeciwników, ponieważ potrafił przyjść przed treningiem na trening, żeby wszyscy zobaczyli, że pracuje najciężej i kiedy ktoś kończył zmęczony, to on zostawiał specjalnie, żeby pokazać właśnie, że ma tę tak zwaną Mamba Mentality. Więc ja jak potrzebuję takiego… ja tak nie potrafię, ale to jest bardzo motywujące, kiedy widzę taką przestrzeń. I format odpowiedzi to 2-3 treściwe akapity. I wplataj celne lekcje ze złotego wieku Aten. Czyli niesłychane połączenie, prawda? Z jednej strony Mamba Mentality, czyli sport nowoczesny, z drugiej strony złoty wiek Aten, prywatne zainteresowania. Ale ponieważ nie lubię aż tak bardzo sportu, a chodzi mi bardziej o tę mentalność, to mówię zero sportowych metafor. Czyli broń Boże, nie chcę żadnych metafor. I na końcu zadaj mi dwa, trzy drążące pytania, które zmuszą mnie do głębokiego wglądu. Podaj dwie konkretne akcje na dziś kompatybilne z duchem Mamby i klasyczną mądrością. No i zobaczcie tę odpowiedź. Ja pozwolę ją sobie jednak przeczytać, czyli dam sobie radę w kontekście goniących zaległości to maska. Demokryt szukałby atomów, czyli fundamentalnych przyczyn, a nie pocieszał się reakcją na symptom. Oczywiście z tymi fundamentalnymi przyczynami chodzi o arche z filozofii greckiej, tylko nie jest to powiedziane wprost, prawda? Czyli praprzyczyna rzeczy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 483.0,
+          "end_seconds": 509.0,
+          "text": "Pisz w twardym, bezlitosnym tonie Mamba Mentality, to na cześć Kobe Bryanta, koszykarza, który był znany z tego, że stosował, powiedzmy sobie wprost, swego rodzaju przemoc psychiczną wobec swoich przeciwników, ponieważ potrafił przyjść przed treningiem na trening, żeby wszyscy zobaczyli, że pracuje najciężej i kiedy ktoś kończył zmęczony, to on zostawiał specjalnie, żeby pokazać właśnie, że ma tę tak zwaną Mamba Mentality."
+        },
+        {
+          "start_seconds": 509.0,
+          "end_seconds": 517.0,
+          "text": "Więc ja jak potrzebuję takiego… ja tak nie potrafię, ale to jest bardzo motywujące, kiedy widzę taką przestrzeń."
+        },
+        {
+          "start_seconds": 517.0,
+          "end_seconds": 520.0,
+          "text": "I format odpowiedzi to 2-3 treściwe akapity."
+        },
+        {
+          "start_seconds": 520.0,
+          "end_seconds": 524.0,
+          "text": "I wplataj celne lekcje ze złotego wieku Aten."
+        },
+        {
+          "start_seconds": 524.0,
+          "end_seconds": 526.0,
+          "text": "Czyli niesłychane połączenie, prawda?"
+        },
+        {
+          "start_seconds": 526.0,
+          "end_seconds": 532.0,
+          "text": "Z jednej strony Mamba Mentality, czyli sport nowoczesny, z drugiej strony złoty wiek Aten, prywatne zainteresowania."
+        },
+        {
+          "start_seconds": 532.0,
+          "end_seconds": 538.0,
+          "text": "Ale ponieważ nie lubię aż tak bardzo sportu, a chodzi mi bardziej o tę mentalność, to mówię zero sportowych metafor."
+        },
+        {
+          "start_seconds": 538.0,
+          "end_seconds": 541.0,
+          "text": "Czyli broń Boże, nie chcę żadnych metafor."
+        },
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 545.0,
+          "text": "I na końcu zadaj mi dwa, trzy drążące pytania, które zmuszą mnie do głębokiego wglądu."
+        },
+        {
+          "start_seconds": 545.0,
+          "end_seconds": 550.0,
+          "text": "Podaj dwie konkretne akcje na dziś kompatybilne z duchem Mamby i klasyczną mądrością."
+        },
+        {
+          "start_seconds": 550.0,
+          "end_seconds": 552.0,
+          "text": "No i zobaczcie tę odpowiedź."
+        },
+        {
+          "start_seconds": 552.0,
+          "end_seconds": 556.0,
+          "text": "Ja pozwolę ją sobie jednak przeczytać, czyli dam sobie radę w kontekście goniących zaległości to maska."
+        },
+        {
+          "start_seconds": 556.0,
+          "end_seconds": 563.0,
+          "text": "Demokryt szukałby atomów, czyli fundamentalnych przyczyn, a nie pocieszał się reakcją na symptom."
+        },
+        {
+          "start_seconds": 563.0,
+          "end_seconds": 570.0,
+          "text": "Oczywiście z tymi fundamentalnymi przyczynami chodzi o arche z filozofii greckiej, tylko nie jest to powiedziane wprost, prawda?"
+        },
+        {
+          "start_seconds": 570.0,
+          "end_seconds": 572.0,
+          "text": "Czyli praprzyczyna rzeczy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 572.0,
+      "end_seconds": 661.0,
+      "start_time": "00:09:32",
+      "end_time": "00:11:01",
+      "text": "Brak systemu, który eliminuje narastanie zaległości to słabość, którą trzeba wykorzenić. Podobnie z pitch deckiem, przegadane i bez polotu to nie kwestia estetyki, lecz braku intelektualnej dyscypliny. Platon uczył, że esencja wymaga destylacji, a nie rozwlekłości. Nie wiem, czy naprawdę tego uczył. Może trzeba uszczelnić ten prompt, żeby nie zmyślał. Jeśli jest za dużo gadania, to znaczy, że nie opanowałeś sztuki kondensacji myśli do ich najpotężniejszej formy. To jest zaniedbanie precyzji. I teraz te pytania, bo tu jest bardzo duża wartość. Jeżeli chcecie bardzo wartościowych wglądów od AI, to zadawajcie pytania o thought-provoking questions, czyli właśnie pytania pobudzające myślenie, drążące myślenie. Skoro zaległe rzeczy stają się zbyt krytyczne dopiero 2 września, to co w twojej metodzie planowania i egzekucji pozwoliło na to, by cele z sierpnia przekroczyły próg tolerancji? Chodzi tu oczywiście o to, że nagrywam te lekcje możliwie jakby późno i jest to związane z tym, że jestem po prostu w innym mieście niż wszyscy nagrywający, ale AI tego nie wie, co pokazuje lukę w kontekście. Ale jest to jakiś tam szczegół, prawda? Twój pitch deck jest przegadany, brakuje mu polotu. Gdybyś miał go zredukować do czystej, niepodważalnej esencji, tak jak Sokrates dążył do prawdy przez eliminację fałszywych założeń, jakie trzy absolutnie kluczowe punkty byś zachował, a co jest zbędnym balastem? Bardzo ważne ćwiczenie intelektualne w kontekście wyciągania esencji, prawda? I tego typu rzeczy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 572.0,
+          "end_seconds": 577.0,
+          "text": "Brak systemu, który eliminuje narastanie zaległości to słabość, którą trzeba wykorzenić."
+        },
+        {
+          "start_seconds": 577.0,
+          "end_seconds": 583.0,
+          "text": "Podobnie z pitch deckiem, przegadane i bez polotu to nie kwestia estetyki, lecz braku intelektualnej dyscypliny."
+        },
+        {
+          "start_seconds": 583.0,
+          "end_seconds": 587.0,
+          "text": "Platon uczył, że esencja wymaga destylacji, a nie rozwlekłości."
+        },
+        {
+          "start_seconds": 587.0,
+          "end_seconds": 589.0,
+          "text": "Nie wiem, czy naprawdę tego uczył."
+        },
+        {
+          "start_seconds": 589.0,
+          "end_seconds": 591.0,
+          "text": "Może trzeba uszczelnić ten prompt, żeby nie zmyślał."
+        },
+        {
+          "start_seconds": 591.0,
+          "end_seconds": 597.0,
+          "text": "Jeśli jest za dużo gadania, to znaczy, że nie opanowałeś sztuki kondensacji myśli do ich najpotężniejszej formy."
+        },
+        {
+          "start_seconds": 597.0,
+          "end_seconds": 598.0,
+          "text": "To jest zaniedbanie precyzji."
+        },
+        {
+          "start_seconds": 598.0,
+          "end_seconds": 601.0,
+          "text": "I teraz te pytania, bo tu jest bardzo duża wartość."
+        },
+        {
+          "start_seconds": 601.0,
+          "end_seconds": 611.0,
+          "text": "Jeżeli chcecie bardzo wartościowych wglądów od AI, to zadawajcie pytania o thought-provoking questions, czyli właśnie pytania pobudzające myślenie, drążące myślenie."
+        },
+        {
+          "start_seconds": 611.0,
+          "end_seconds": 621.0,
+          "text": "Skoro zaległe rzeczy stają się zbyt krytyczne dopiero 2 września, to co w twojej metodzie planowania i egzekucji pozwoliło na to, by cele z sierpnia przekroczyły próg tolerancji?"
+        },
+        {
+          "start_seconds": 621.0,
+          "end_seconds": 634.0,
+          "text": "Chodzi tu oczywiście o to, że nagrywam te lekcje możliwie jakby późno i jest to związane z tym, że jestem po prostu w innym mieście niż wszyscy nagrywający, ale AI tego nie wie, co pokazuje lukę w kontekście."
+        },
+        {
+          "start_seconds": 634.0,
+          "end_seconds": 639.0,
+          "text": "Ale jest to jakiś tam szczegół, prawda?"
+        },
+        {
+          "start_seconds": 639.0,
+          "end_seconds": 642.0,
+          "text": "Twój pitch deck jest przegadany, brakuje mu polotu."
+        },
+        {
+          "start_seconds": 642.0,
+          "end_seconds": 654.0,
+          "text": "Gdybyś miał go zredukować do czystej, niepodważalnej esencji, tak jak Sokrates dążył do prawdy przez eliminację fałszywych założeń, jakie trzy absolutnie kluczowe punkty byś zachował, a co jest zbędnym balastem?"
+        },
+        {
+          "start_seconds": 654.0,
+          "end_seconds": 659.0,
+          "text": "Bardzo ważne ćwiczenie intelektualne w kontekście wyciągania esencji, prawda?"
+        },
+        {
+          "start_seconds": 659.0,
+          "end_seconds": 661.0,
+          "text": "I tego typu rzeczy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 661.0,
+      "end_seconds": 750.0,
+      "start_time": "00:11:01",
+      "end_time": "00:12:30",
+      "text": "I tu są dwie konkretne akcje, czyli zero tolerancji dla zaległości, natychmiastowa autopsja po zadaniach. Po zamknięciu każdego z krytycznych nagrań, poświęć dokładnie 5 minut na bezlitosną analizę, co mogłem zrobić lepiej, jaki jeden element wymagał poprawy itd. I to są takie właśnie motywujące aspekty, które mogę dostać w dowolnym momencie dnia. Po południu jest to raczej sprawdzanie, czy podążam za swoim celem i z rana, jeśli są dostępne, jeśli zrobiłem poranną refleksję. Wieczorem raczej wdzięczność, refleksja nad zakończonym dniem, tego typu rzeczy. Najpotężniejsze rzeczy wychodzą mi oczywiście przy refleksjach tygodniowych i miesięcznych, które analizują wzorce w moim zachowaniu. Czyli mając dostęp do całego mojego dziennika, wielu tygodni moich refleksji, ja mogę wykorzystać właśnie wpisy w tym dzienniku, żeby podczas takiej tygodniowej refleksji, czy też miesięcznej refleksji, naprawdę spojrzeć z lotu ptaka na swoje własne przemyślenia, dzięki temu, że są one uwiecznione w takim dzienniku. Powiem szczerze, jeżeli jesteście super przywiązani do pisania ręcznie, co również lubię, jak widać na załączonym obrazku, to możecie pisać w sposób po prostu ręczny. I wrzucać zdjęcia do AI. Ono nie wszystko rozczyta, ale rozczyta na tyle dużo, żeby dać wam tę perspektywę. I teraz ja tak zaprojektowałem swojego asystenta do cotygodniowej czy też comiesięcznej refleksji, że on mi właśnie identyfikuje w takich fazach różne rzeczy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 661.0,
+          "end_seconds": 667.0,
+          "text": "I tu są dwie konkretne akcje, czyli zero tolerancji dla zaległości, natychmiastowa autopsja po zadaniach."
+        },
+        {
+          "start_seconds": 667.0,
+          "end_seconds": 675.0,
+          "text": "Po zamknięciu każdego z krytycznych nagrań, poświęć dokładnie 5 minut na bezlitosną analizę, co mogłem zrobić lepiej, jaki jeden element wymagał poprawy itd."
+        },
+        {
+          "start_seconds": 675.0,
+          "end_seconds": 681.0,
+          "text": "I to są takie właśnie motywujące aspekty, które mogę dostać w dowolnym momencie dnia."
+        },
+        {
+          "start_seconds": 681.0,
+          "end_seconds": 688.0,
+          "text": "Po południu jest to raczej sprawdzanie, czy podążam za swoim celem i z rana, jeśli są dostępne, jeśli zrobiłem poranną refleksję."
+        },
+        {
+          "start_seconds": 688.0,
+          "end_seconds": 694.0,
+          "text": "Wieczorem raczej wdzięczność, refleksja nad zakończonym dniem, tego typu rzeczy."
+        },
+        {
+          "start_seconds": 694.0,
+          "end_seconds": 702.0,
+          "text": "Najpotężniejsze rzeczy wychodzą mi oczywiście przy refleksjach tygodniowych i miesięcznych, które analizują wzorce w moim zachowaniu."
+        },
+        {
+          "start_seconds": 702.0,
+          "end_seconds": 719.0,
+          "text": "Czyli mając dostęp do całego mojego dziennika, wielu tygodni moich refleksji, ja mogę wykorzystać właśnie wpisy w tym dzienniku, żeby podczas takiej tygodniowej refleksji, czy też miesięcznej refleksji, naprawdę spojrzeć z lotu ptaka na swoje własne przemyślenia, dzięki temu, że są one uwiecznione w takim dzienniku."
+        },
+        {
+          "start_seconds": 719.0,
+          "end_seconds": 731.0,
+          "text": "Powiem szczerze, jeżeli jesteście super przywiązani do pisania ręcznie, co również lubię, jak widać na załączonym obrazku, to możecie pisać w sposób po prostu ręczny."
+        },
+        {
+          "start_seconds": 731.0,
+          "end_seconds": 734.0,
+          "text": "I wrzucać zdjęcia do AI."
+        },
+        {
+          "start_seconds": 734.0,
+          "end_seconds": 740.0,
+          "text": "Ono nie wszystko rozczyta, ale rozczyta na tyle dużo, żeby dać wam tę perspektywę."
+        },
+        {
+          "start_seconds": 740.0,
+          "end_seconds": 750.0,
+          "text": "I teraz ja tak zaprojektowałem swojego asystenta do cotygodniowej czy też comiesięcznej refleksji, że on mi właśnie identyfikuje w takich fazach różne rzeczy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 750.0,
+      "end_seconds": 833.0,
+      "start_time": "00:12:30",
+      "end_time": "00:13:53",
+      "text": "Pokażę wam jeden z piętnastu punktów, w sumie dwa z piętnastu punktów, które sprawdza mi raz w miesiącu. Czyli co wyzwalało mój spadek energii? Powolny development, brak inicjatywy partnerów, bierność zespołu, zderzenie z rzeczywistością finansową. Czyli z racji tego, że sierpień jest momentem bardzo słabym, przestojem, jeśli chodzi o różnego rodzaju upselle czy tego typu rzeczy, to nasze prognozy mocno gdzieś tam spadły w sierpniu i spowodowało to właśnie 8 sierpnia, jak widać na załączonym obrazku, dużą jakąś taką reakcję zawodu, stresu. Na szczęście później zespół troszeczkę nadrobił na tyle, na ile się da i wyszliśmy z tego obronną ręką. Jeśli chodzi o pozytywne takie piki, to jest to sprint egzekucyjny, czyli przeoranie całej listy zadań podczas lotu w trybie offline, czyli deep work. Praca w ciszy, ponownie deep work w inne dni. Czyli zobaczcie, bardzo jasne zidentyfikowanie, kiedy mam satysfakcję, kiedy jestem skuteczny. Przełom koncepcyjny, poczucie satysfakcji z jakiegoś przełomu, odzyskanie kontroli po jakichś tam warunkach dużego ruchu biznesowego. Więc tu jest właśnie analiza wzorców. Ona sobie trwa, trwa, trwa i trwa. Na tej podstawie ćwiczenie Start, Stop, Continue.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 750.0,
+          "end_seconds": 756.0,
+          "text": "Pokażę wam jeden z piętnastu punktów, w sumie dwa z piętnastu punktów, które sprawdza mi raz w miesiącu."
+        },
+        {
+          "start_seconds": 756.0,
+          "end_seconds": 758.0,
+          "text": "Czyli co wyzwalało mój spadek energii?"
+        },
+        {
+          "start_seconds": 758.0,
+          "end_seconds": 766.0,
+          "text": "Powolny development, brak inicjatywy partnerów, bierność zespołu, zderzenie z rzeczywistością finansową."
+        },
+        {
+          "start_seconds": 766.0,
+          "end_seconds": 788.0,
+          "text": "Czyli z racji tego, że sierpień jest momentem bardzo słabym, przestojem, jeśli chodzi o różnego rodzaju upselle czy tego typu rzeczy, to nasze prognozy mocno gdzieś tam spadły w sierpniu i spowodowało to właśnie 8 sierpnia, jak widać na załączonym obrazku, dużą jakąś taką reakcję zawodu, stresu."
+        },
+        {
+          "start_seconds": 788.0,
+          "end_seconds": 794.0,
+          "text": "Na szczęście później zespół troszeczkę nadrobił na tyle, na ile się da i wyszliśmy z tego obronną ręką."
+        },
+        {
+          "start_seconds": 794.0,
+          "end_seconds": 804.0,
+          "text": "Jeśli chodzi o pozytywne takie piki, to jest to sprint egzekucyjny, czyli przeoranie całej listy zadań podczas lotu w trybie offline, czyli deep work."
+        },
+        {
+          "start_seconds": 804.0,
+          "end_seconds": 807.0,
+          "text": "Praca w ciszy, ponownie deep work w inne dni."
+        },
+        {
+          "start_seconds": 807.0,
+          "end_seconds": 813.0,
+          "text": "Czyli zobaczcie, bardzo jasne zidentyfikowanie, kiedy mam satysfakcję, kiedy jestem skuteczny."
+        },
+        {
+          "start_seconds": 813.0,
+          "end_seconds": 824.0,
+          "text": "Przełom koncepcyjny, poczucie satysfakcji z jakiegoś przełomu, odzyskanie kontroli po jakichś tam warunkach dużego ruchu biznesowego."
+        },
+        {
+          "start_seconds": 824.0,
+          "end_seconds": 827.0,
+          "text": "Więc tu jest właśnie analiza wzorców."
+        },
+        {
+          "start_seconds": 827.0,
+          "end_seconds": 830.0,
+          "text": "Ona sobie trwa, trwa, trwa i trwa."
+        },
+        {
+          "start_seconds": 830.0,
+          "end_seconds": 833.0,
+          "text": "Na tej podstawie ćwiczenie Start, Stop, Continue."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 833.0,
+      "end_seconds": 923.0,
+      "start_time": "00:13:53",
+      "end_time": "00:15:23",
+      "text": "Tu wam mogę pokazać jakiś fragment, ale oczywiście są to bardzo fajne rekomendacje na podstawie analizy wszystkich moich zachowań, co mógłbym robić po prostu lepiej w kolejnych miesiącach. I tutaj finalnie podsumowanie w formie pliku, który mogę sobie ściągnąć, czy też wgrać prosto właśnie do kontekstu, załączając do swoich asystentów, Gemów, zwał jak zwał. Wszystko po to, by AI już nigdy nie musiało się zastanawiać, co jest dla mnie ważne w tym miesiącu. I tu jak widzicie jest to podzielone na filary, czyli profesjonalne kamienie milowe, rozwój intelektualny osobisty, relacje i regeneracja i opisane, co to dokładnie rzecz znaczy. Dzięki temu przy planowaniu każdego kolejnego dnia będę pilnowany pod kątem tego, czy faktycznie wykonuję te rzeczy. No i tu jest taka żartobliwa trochę wiadomość do przyszłego ja, Baby we’ve done it. zrobiliśmy apkę mobilną, założyliśmy biznes w Dubaju itd. Tam wyżej jest też start, stop, continue na podstawie analizy tych moich wzorców, więc bardzo rozbudowany system, który stworzyłem wykorzystując wszystkie te techniki, o których wam opowiadałem w tym materiale, czyli AI Workflow. Zobaczcie, refleksja dzienna, tygodniowa, miesięczna, to też jest jakiś sposób działania. Każdy ma jakiś swój rytm, sposób działania i to jest przykład tego, jak można swój osobisty sposób działania przełożyć na swoich asystentów, którzy wspierają nas w codziennej pracy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 833.0,
+          "end_seconds": 845.0,
+          "text": "Tu wam mogę pokazać jakiś fragment, ale oczywiście są to bardzo fajne rekomendacje na podstawie analizy wszystkich moich zachowań, co mógłbym robić po prostu lepiej w kolejnych miesiącach."
+        },
+        {
+          "start_seconds": 845.0,
+          "end_seconds": 857.0,
+          "text": "I tutaj finalnie podsumowanie w formie pliku, który mogę sobie ściągnąć, czy też wgrać prosto właśnie do kontekstu, załączając do swoich asystentów, Gemów, zwał jak zwał."
+        },
+        {
+          "start_seconds": 857.0,
+          "end_seconds": 863.0,
+          "text": "Wszystko po to, by AI już nigdy nie musiało się zastanawiać, co jest dla mnie ważne w tym miesiącu."
+        },
+        {
+          "start_seconds": 863.0,
+          "end_seconds": 874.0,
+          "text": "I tu jak widzicie jest to podzielone na filary, czyli profesjonalne kamienie milowe, rozwój intelektualny osobisty, relacje i regeneracja i opisane, co to dokładnie rzecz znaczy."
+        },
+        {
+          "start_seconds": 874.0,
+          "end_seconds": 883.0,
+          "text": "Dzięki temu przy planowaniu każdego kolejnego dnia będę pilnowany pod kątem tego, czy faktycznie wykonuję te rzeczy."
+        },
+        {
+          "start_seconds": 883.0,
+          "end_seconds": 888.0,
+          "text": "No i tu jest taka żartobliwa trochę wiadomość do przyszłego ja, Baby we’ve done it."
+        },
+        {
+          "start_seconds": 888.0,
+          "end_seconds": 891.0,
+          "text": "zrobiliśmy apkę mobilną, założyliśmy biznes w Dubaju itd."
+        },
+        {
+          "start_seconds": 891.0,
+          "end_seconds": 907.0,
+          "text": "Tam wyżej jest też start, stop, continue na podstawie analizy tych moich wzorców, więc bardzo rozbudowany system, który stworzyłem wykorzystując wszystkie te techniki, o których wam opowiadałem w tym materiale, czyli AI Workflow."
+        },
+        {
+          "start_seconds": 907.0,
+          "end_seconds": 912.0,
+          "text": "Zobaczcie, refleksja dzienna, tygodniowa, miesięczna, to też jest jakiś sposób działania."
+        },
+        {
+          "start_seconds": 912.0,
+          "end_seconds": 923.0,
+          "text": "Każdy ma jakiś swój rytm, sposób działania i to jest przykład tego, jak można swój osobisty sposób działania przełożyć na swoich asystentów, którzy wspierają nas w codziennej pracy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 923.0,
+      "end_seconds": 994.0,
+      "start_time": "00:15:23",
+      "end_time": "00:16:34",
+      "text": "Nie wiem, czy zwróciliście uwagę, do dłuższych refleksji używam modelu Gemini 2,5 Pro. A w tych poprzednich miałem Gemini 2,5 Pro Flash, bo jak jadę taksówką i nagrywam głosówkę, to ja nie chcę czekać na odpowiedź i żeby w prostym raporcie, co tam u mnie słychać, żeby AI się nad tym jakoś niesamowicie zastanawiał. Więc jest tutaj bardzo, bardzo kompletny system służący samoświadomości. No już tych profili osobistych, tego typu rzeczy nie będę wam pokazywać, jak konstruować, no bo one są bardzo osobiste, ale w skrócie mogę wam powiedzieć, że chodzi przede wszystkim o tworzenie swojego profilu psychologicznego, wizji tego, gdzie chcecie dotrzeć w życiu. Myślę, że bardzo istotne są też nasze własne przekonania na własny temat. Te pozytywne, w co jesteśmy dobrzy i te ograniczające, co naszym zdaniem robimy źle, z jakiego powodu mamy wyrzuty sumienia, jakieś takie rzeczy. To powoduje, że mamy dosyć głęboki obraz siebie w taki sposób. Więc dla mnie to jedna z najbardziej wartościowych czynności, jaką zrobiłem w swoim życiu jako lider i cały czas, już blisko rok, ulepszam ten system.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 923.0,
+          "end_seconds": 930.0,
+          "text": "Nie wiem, czy zwróciliście uwagę, do dłuższych refleksji używam modelu Gemini 2,5 Pro."
+        },
+        {
+          "start_seconds": 930.0,
+          "end_seconds": 945.0,
+          "text": "A w tych poprzednich miałem Gemini 2,5 Pro Flash, bo jak jadę taksówką i nagrywam głosówkę, to ja nie chcę czekać na odpowiedź i żeby w prostym raporcie, co tam u mnie słychać, żeby AI się nad tym jakoś niesamowicie zastanawiał."
+        },
+        {
+          "start_seconds": 945.0,
+          "end_seconds": 951.0,
+          "text": "Więc jest tutaj bardzo, bardzo kompletny system służący samoświadomości."
+        },
+        {
+          "start_seconds": 951.0,
+          "end_seconds": 966.0,
+          "text": "No już tych profili osobistych, tego typu rzeczy nie będę wam pokazywać, jak konstruować, no bo one są bardzo osobiste, ale w skrócie mogę wam powiedzieć, że chodzi przede wszystkim o tworzenie swojego profilu psychologicznego, wizji tego, gdzie chcecie dotrzeć w życiu."
+        },
+        {
+          "start_seconds": 966.0,
+          "end_seconds": 971.0,
+          "text": "Myślę, że bardzo istotne są też nasze własne przekonania na własny temat."
+        },
+        {
+          "start_seconds": 971.0,
+          "end_seconds": 979.0,
+          "text": "Te pozytywne, w co jesteśmy dobrzy i te ograniczające, co naszym zdaniem robimy źle, z jakiego powodu mamy wyrzuty sumienia, jakieś takie rzeczy."
+        },
+        {
+          "start_seconds": 979.0,
+          "end_seconds": 985.0,
+          "text": "To powoduje, że mamy dosyć głęboki obraz siebie w taki sposób."
+        },
+        {
+          "start_seconds": 985.0,
+          "end_seconds": 994.0,
+          "text": "Więc dla mnie to jedna z najbardziej wartościowych czynności, jaką zrobiłem w swoim życiu jako lider i cały czas, już blisko rok, ulepszam ten system."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 994.0,
+      "end_seconds": 1031.0,
+      "start_time": "00:16:34",
+      "end_time": "00:17:11",
+      "text": "Zachęcam was do budowania podobnych, nawet zaczynając od tego, że na przykład AI pomoże wam zaplanować zadania na tydzień i zastanowicie się, czy może wgranie mu jakichś danych na temat tego, co robiliście w zeszłym tygodniu, jakieś dane z aplikacji, która mierzy czas, ile korzystaliście z telefonu, w jakich apkach siedzieliście, jakaś refleksja na tym. Myślę, że AI może to wspomagać, ułatwiać, przypominać wam o tym procesie, dzięki temu, że po prostu raz to sobie zaprojektujecie. Mam nadzieję, że to was inspiruje, bo zmierzamy do podsumowania i ostatniej, co za tym idzie, lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 994.0,
+          "end_seconds": 1018.0,
+          "text": "Zachęcam was do budowania podobnych, nawet zaczynając od tego, że na przykład AI pomoże wam zaplanować zadania na tydzień i zastanowicie się, czy może wgranie mu jakichś danych na temat tego, co robiliście w zeszłym tygodniu, jakieś dane z aplikacji, która mierzy czas, ile korzystaliście z telefonu, w jakich apkach siedzieliście, jakaś refleksja na tym."
+        },
+        {
+          "start_seconds": 1018.0,
+          "end_seconds": 1026.0,
+          "text": "Myślę, że AI może to wspomagać, ułatwiać, przypominać wam o tym procesie, dzięki temu, że po prostu raz to sobie zaprojektujecie."
+        },
+        {
+          "start_seconds": 1026.0,
+          "end_seconds": 1031.0,
+          "text": "Mam nadzieję, że to was inspiruje, bo zmierzamy do podsumowania i ostatniej, co za tym idzie, lekcji."
+        }
+      ]
+    }
+  ]
+}

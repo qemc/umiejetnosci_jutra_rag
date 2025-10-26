@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "PAS i Google Ads.txt",
+    "chunks_number": 4,
+    "segments_source_count": 56
+  },
+  "chunking_config": {
+    "initial_segments": 56,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "Jeśli tekst na stronę internetową Ci już wszedł, czas porozmawiać o tym, jak pisać reklamy. Tak, reklamy Google i Meta, nie posty na media społecznościowe. Seth Godin, jeden z moich guru marketingu, powiedział kiedyś bardzo mądre zdanie. Zatrudniaj marketerów w takiej kolejności, jak zarabiasz pieniądze. Czyli im bliżej w lejku sprzedaży do sprzedaży, tym wcześniej powinniśmy się tym zająć. Mamy już teksty na Twoją stronę internetową, czyli centralny punkt styczności z marką. Teraz zatem czas na zagospodarowanie tych klientów, którzy już prawie są gotowi do zakupu. Zatrudniamy zatem naszego AI marketera do napisania reklam pod wyszukiwanie. Posłużymy się modelem copywriterskim o nazwie PAS. Co to jest? PAS to jest skrót od Problem Agitate Solution. To doskonały model dla tych, którzy odczuwają ból, niekoniecznie fizyczny, po prostu mają niezaspokojoną potrzebę, ale niekoniecznie jeszcze zaczęli szukać rozwiązania. PAS jest, podobnie jak model AIDA, jednym ze starszych modeli, wywodzących się jeszcze ze starej szkoły copywritingu. Nie do końca wiadomo, kto go wymyślił, ale popularność zapewnił mu np. Dan Kennedy, który naucza go i pisze o nim książki. Na czym polega PAS? Składa się z trzech części. Twoje zadanie to jest zidentyfikować i nazwać ból klienta. Musisz sprawić, żeby odbiorca pomyślał – tak, to dokładnie o mnie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "Jeśli tekst na stronę internetową Ci już wszedł, czas porozmawiać o tym, jak pisać reklamy."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 16.0,
+          "text": "Tak, reklamy Google i Meta, nie posty na media społecznościowe."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 20.0,
+          "text": "Seth Godin, jeden z moich guru marketingu, powiedział kiedyś bardzo mądre zdanie."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 24.0,
+          "text": "Zatrudniaj marketerów w takiej kolejności, jak zarabiasz pieniądze."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 31.0,
+          "text": "Czyli im bliżej w lejku sprzedaży do sprzedaży, tym wcześniej powinniśmy się tym zająć."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 35.0,
+          "text": "Mamy już teksty na Twoją stronę internetową, czyli centralny punkt styczności z marką."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 41.0,
+          "text": "Teraz zatem czas na zagospodarowanie tych klientów, którzy już prawie są gotowi do zakupu."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 47.0,
+          "text": "Zatrudniamy zatem naszego AI marketera do napisania reklam pod wyszukiwanie."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 50.0,
+          "text": "Posłużymy się modelem copywriterskim o nazwie PAS."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 51.0,
+          "text": "Co to jest?"
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 55.0,
+          "text": "PAS to jest skrót od Problem Agitate Solution."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 65.0,
+          "text": "To doskonały model dla tych, którzy odczuwają ból, niekoniecznie fizyczny, po prostu mają niezaspokojoną potrzebę, ale niekoniecznie jeszcze zaczęli szukać rozwiązania."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 72.0,
+          "text": "PAS jest, podobnie jak model AIDA, jednym ze starszych modeli, wywodzących się jeszcze ze starej szkoły copywritingu."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 80.0,
+          "text": "Nie do końca wiadomo, kto go wymyślił, ale popularność zapewnił mu np. Dan Kennedy, który naucza go i pisze o nim książki."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 82.0,
+          "text": "Na czym polega PAS?"
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 85.0,
+          "text": "Składa się z trzech części."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 89.0,
+          "text": "Twoje zadanie to jest zidentyfikować i nazwać ból klienta."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 94.0,
+          "text": "Musisz sprawić, żeby odbiorca pomyślał – tak, to dokładnie o mnie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:02",
+      "text": "Dlatego w opisie persony próbowaliśmy nazwać problemy. Doskonałą metodą pracy jest tutaj mimikra werbalna. Naśladowanie dokładnie słów, których użył twój odbiorca do nazwania problemu. AI nie bardzo Ci w tym pomoże. Trzeba wyjść do ludzi, porozmawiać z nimi i słuchać. Jeśli chodzi o formę, doskonale sprawdzają się tu tak zwane pytania filtrujące. Czyli problem nazwany słowami Twojego klienta, podany w formie pytania. Rozdrapanie rany, czyli agitate. Nie wystarczy nazwać problem, trzeba wyolbrzymić jego konsekwencje, jego skalę, jego problemowość. To jest moment, w którym wzbudzasz emocje. Pytasz retorycznie – a gdyby to dotyczyło twoich dzieci? A gdyby to wasza matka przechodziła po pasach? Dobra, ten dowcip jest o wiele za stary dla większości z was. Mówisz, że na wszystkie te problemy wystarczy kupić Twój produkt lub skorzystać z Twojej usługi. Rozwiązanie jest tym skuteczniejsze, im większy dyskomfort udało Ci się uzyskać w drugim etapie. Aby model PAS był naprawdę skuteczny, warto pamiętać o kilku zasadach. Po pierwsze, mów prawdę i bądź empatyczny. Najlepsze teksty PAS powstają z autentycznego zrozumienia problemów klienta. Nie wymyślaj sztucznych problemów, ani nie wyolbrzymiaj ich do absurdu, bo stracisz wiarygodność. Skup się, po drugie, na jednej głównej bolączce.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 97.0,
+          "text": "Dlatego w opisie persony próbowaliśmy nazwać problemy."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 100.0,
+          "text": "Doskonałą metodą pracy jest tutaj mimikra werbalna."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 106.0,
+          "text": "Naśladowanie dokładnie słów, których użył twój odbiorca do nazwania problemu."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 108.0,
+          "text": "AI nie bardzo Ci w tym pomoże."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 111.0,
+          "text": "Trzeba wyjść do ludzi, porozmawiać z nimi i słuchać."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 116.0,
+          "text": "Jeśli chodzi o formę, doskonale sprawdzają się tu tak zwane pytania filtrujące."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 121.0,
+          "text": "Czyli problem nazwany słowami Twojego klienta, podany w formie pytania."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 124.0,
+          "text": "Rozdrapanie rany, czyli agitate."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 130.0,
+          "text": "Nie wystarczy nazwać problem, trzeba wyolbrzymić jego konsekwencje, jego skalę, jego problemowość."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 133.0,
+          "text": "To jest moment, w którym wzbudzasz emocje."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 137.0,
+          "text": "Pytasz retorycznie – a gdyby to dotyczyło twoich dzieci?"
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 140.0,
+          "text": "A gdyby to wasza matka przechodziła po pasach?"
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 146.0,
+          "text": "Dobra, ten dowcip jest o wiele za stary dla większości z was."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 153.0,
+          "text": "Mówisz, że na wszystkie te problemy wystarczy kupić Twój produkt lub skorzystać z Twojej usługi."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 159.0,
+          "text": "Rozwiązanie jest tym skuteczniejsze, im większy dyskomfort udało Ci się uzyskać w drugim etapie."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 165.0,
+          "text": "Aby model PAS był naprawdę skuteczny, warto pamiętać o kilku zasadach."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 167.0,
+          "text": "Po pierwsze, mów prawdę i bądź empatyczny."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 172.0,
+          "text": "Najlepsze teksty PAS powstają z autentycznego zrozumienia problemów klienta."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 178.0,
+          "text": "Nie wymyślaj sztucznych problemów, ani nie wyolbrzymiaj ich do absurdu, bo stracisz wiarygodność."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 182.0,
+          "text": "Skup się, po drugie, na jednej głównej bolączce."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 261.0,
+      "start_time": "00:03:02",
+      "end_time": "00:04:21",
+      "text": "PAS działa najsilniej, gdy koncentruje się na jednym kluczowym problemie lub bólu. Próba rozwiązania wszystkiego naraz rozmywa przekaz. Po trzecie, używaj języka emocji. W momencie rozdrapywania rany odwołuj się do konkretnych uczuć – frustracji, wstydu, strachu przed utratą, niepokoju o przyszłość. Emocje sprzedają znacznie skuteczniej niż suche fakty. Po czwarte, twoje rozwiązanie musi być wiarygodne. Po intensywnym rozdrapywaniu rany, twoje rozwiązanie musi brzmieć, jak idealna i prosta droga do ulgi. Jeśli będzie skomplikowane lub niejasne, czytelnik poczuje się oszukany. Zakończ jasnym wezwaniem do działania, CTA. Po przedstawieniu rozwiązania powiedz czytelnikowi, co dokładnie ma zrobić dalej. Kliknij tutaj, zapisz się na demo, kup teraz – nie zostawiaj go w zawieszeniu. Więc prompt będzie wyglądał tak. Napisz mi prompt DELTA, możesz wyjaśnić LLM-owi co to jest, który tworzy reklamę Google Ads, sprawdź ile znaków mogą mieć poszczególne elementy i wpisz je do sekcji Limitations, dla trenerki personalnej, która specjalizuje się w treningu dla młodych mam. Użyj modelu PAS - Problem, Agitate, Solution, wymyśl jak młode mamy mogą określać swoje problemy i wrzuć te określenia do sekcji Example.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 187.0,
+          "text": "PAS działa najsilniej, gdy koncentruje się na jednym kluczowym problemie lub bólu."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 190.0,
+          "text": "Próba rozwiązania wszystkiego naraz rozmywa przekaz."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 193.0,
+          "text": "Po trzecie, używaj języka emocji."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 201.0,
+          "text": "W momencie rozdrapywania rany odwołuj się do konkretnych uczuć – frustracji, wstydu, strachu przed utratą, niepokoju o przyszłość."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 205.0,
+          "text": "Emocje sprzedają znacznie skuteczniej niż suche fakty."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 207.0,
+          "text": "Po czwarte, twoje rozwiązanie musi być wiarygodne."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 214.0,
+          "text": "Po intensywnym rozdrapywaniu rany, twoje rozwiązanie musi brzmieć, jak idealna i prosta droga do ulgi."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 220.0,
+          "text": "Jeśli będzie skomplikowane lub niejasne, czytelnik poczuje się oszukany."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 224.0,
+          "text": "Zakończ jasnym wezwaniem do działania, CTA."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 229.0,
+          "text": "Po przedstawieniu rozwiązania powiedz czytelnikowi, co dokładnie ma zrobić dalej."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 234.0,
+          "text": "Kliknij tutaj, zapisz się na demo, kup teraz – nie zostawiaj go w zawieszeniu."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 237.0,
+          "text": "Więc prompt będzie wyglądał tak."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 252.0,
+          "text": "Napisz mi prompt DELTA, możesz wyjaśnić LLM-owi co to jest, który tworzy reklamę Google Ads, sprawdź ile znaków mogą mieć poszczególne elementy i wpisz je do sekcji Limitations, dla trenerki personalnej, która specjalizuje się w treningu dla młodych mam."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 261.0,
+          "text": "Użyj modelu PAS - Problem, Agitate, Solution, wymyśl jak młode mamy mogą określać swoje problemy i wrzuć te określenia do sekcji Example."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 261.0,
+      "end_seconds": 301.0,
+      "start_time": "00:04:21",
+      "end_time": "00:05:01",
+      "text": "Po wrzuceniu tego promptu, meta-promptu tak naprawdę, dostaniecie reklamy i potem wystarczy wygenerować tak naprawdę ten prompt, wykonać ten prompt i wygenerować reklamy. Poniżej znajdują się przykładowe reklamy Google Ads stworzone na podstawie promptu z uwzględnieniem modelu PAS i moich wytycznych. Tutaj, słuchajcie, jesteście w bardzo komfortowej sytuacji, dlatego że niezależnie od tego, czy zgadzacie się z tym, co wygenerowało Wam AI czy nie, możecie bardzo szybko sprawdzić, które z nich są skuteczne. Reklamy Google pozwalają na testowanie AB, więc wrzucacie różne wersje reklamy i zostawiacie tylko tę, która wygenerowała najlepsze rezultaty.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 273.0,
+          "text": "Po wrzuceniu tego promptu, meta-promptu tak naprawdę, dostaniecie reklamy i potem wystarczy wygenerować tak naprawdę ten prompt, wykonać ten prompt i wygenerować reklamy."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 284.0,
+          "text": "Poniżej znajdują się przykładowe reklamy Google Ads stworzone na podstawie promptu z uwzględnieniem modelu PAS i moich wytycznych."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 296.0,
+          "text": "Tutaj, słuchajcie, jesteście w bardzo komfortowej sytuacji, dlatego że niezależnie od tego, czy zgadzacie się z tym, co wygenerowało Wam AI czy nie, możecie bardzo szybko sprawdzić, które z nich są skuteczne."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 301.0,
+          "text": "Reklamy Google pozwalają na testowanie AB, więc wrzucacie różne wersje reklamy i zostawiacie tylko tę, która wygenerowała najlepsze rezultaty."
+        }
+      ]
+    }
+  ]
+}

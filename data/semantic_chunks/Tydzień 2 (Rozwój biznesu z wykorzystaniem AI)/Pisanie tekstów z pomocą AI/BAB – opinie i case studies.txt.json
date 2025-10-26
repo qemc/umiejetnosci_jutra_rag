@@ -1,0 +1,439 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "BAB – opinie i case studies.txt",
+    "chunks_number": 4,
+    "segments_source_count": 75
+  },
+  "chunking_config": {
+    "initial_segments": 75,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "Ogarnęliśmy stronę internetową, reklamy oraz opisy produktów. Czas wziąć się za media społecznościowe. Tu wachlarz możliwości jest bardzo szeroki, ale zacznijmy od czegoś, czego będzie potrzebować każdy biznes. Od opinii i case studies. Dlaczego ich potrzebujemy? Bo budują zaufanie i wiarygodność. Ludzie, którzy trafiają na Ciebie w mediach społecznościowych są dalej od zakupów. Nie mają jeszcze palącego problemu, od którego aktywnie szukają rozwiązania. Raczej szukają przyjemności i rozrywki. Jak połączyć ten fakt z formatem opinii i case studies? Zacznijmy od podstawowej struktury, którą się będziemy posługiwać, czyli BAB, od angielskiego Before, After, Bridge, czyli przed, po i most. BAB bardzo mocno czerpie ze storytellingu. Im bardziej barwny jest świat, który namalujesz po jednej i drugiej stronie mostu, tym chętniej Twoi odbiorcy będą chcieli go przejść. A case study, czy testimoniale, to doskonałe scenariusze do tego malowania. W końcu sercem każdego case study jest pokazanie różnicy pomiędzy tym jak było i jak jest teraz. To także bardzo ważna lekcja do pisania testimoniali. Ludzie, którzy je czytają, wiedzą już, że Krysia czy Franek skorzystali z Twoich usług. Jeśli więc testimonial składa się tylko z tej informacji, korzystałam i byłam zadowolona, nikt go nie będzie czytał.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Ogarnęliśmy stronę internetową, reklamy oraz opisy produktów."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 13.0,
+          "text": "Czas wziąć się za media społecznościowe."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 19.0,
+          "text": "Tu wachlarz możliwości jest bardzo szeroki, ale zacznijmy od czegoś, czego będzie potrzebować każdy biznes."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 21.0,
+          "text": "Od opinii i case studies."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 22.0,
+          "text": "Dlaczego ich potrzebujemy?"
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 25.0,
+          "text": "Bo budują zaufanie i wiarygodność."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 31.0,
+          "text": "Ludzie, którzy trafiają na Ciebie w mediach społecznościowych są dalej od zakupów."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 35.0,
+          "text": "Nie mają jeszcze palącego problemu, od którego aktywnie szukają rozwiązania."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 39.0,
+          "text": "Raczej szukają przyjemności i rozrywki."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 43.0,
+          "text": "Jak połączyć ten fakt z formatem opinii i case studies?"
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 52.0,
+          "text": "Zacznijmy od podstawowej struktury, którą się będziemy posługiwać, czyli BAB, od angielskiego Before, After, Bridge, czyli przed, po i most."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 55.0,
+          "text": "BAB bardzo mocno czerpie ze storytellingu."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 64.0,
+          "text": "Im bardziej barwny jest świat, który namalujesz po jednej i drugiej stronie mostu, tym chętniej Twoi odbiorcy będą chcieli go przejść."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 69.0,
+          "text": "A case study, czy testimoniale, to doskonałe scenariusze do tego malowania."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 76.0,
+          "text": "W końcu sercem każdego case study jest pokazanie różnicy pomiędzy tym jak było i jak jest teraz."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 80.0,
+          "text": "To także bardzo ważna lekcja do pisania testimoniali."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 86.0,
+          "text": "Ludzie, którzy je czytają, wiedzą już, że Krysia czy Franek skorzystali z Twoich usług."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 93.0,
+          "text": "Jeśli więc testimonial składa się tylko z tej informacji, korzystałam i byłam zadowolona, nikt go nie będzie czytał."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 180.0,
+      "start_time": "00:01:33",
+      "end_time": "00:03:00",
+      "text": "Pokaż transformację Krysi i Franka, a będzie o wiele ciekawiej. Before to opis świata bez Twojego produktu. Skupiasz się na stagnacji, chaosie, niepewności, zmęczeniu. Słowem, wyciągasz na wierzch wszystko, co sprawia, że nie warto pozostać po tamtej stronie mostu. Mów o emocjach, wynajduj problemy, odnieś się jak najmocniej do obecnej sytuacji Twojego odbiorcy. W momencie, kiedy po przeczytaniu powie sobie – to jest o mnie, możesz sobie przybić mentalną piątkę. After to sprzedawanie przyszłości. Odkrywasz przed klientem świat możliwości. Uczucia tutaj są przeciwieństwem tych z drugiej strony mostu. Szczęście, spokój, poczucie kontroli. To jest to, czego ludzie pragną. Jeśli potrzebujesz drogi na skróty, przypomnij sobie, co o obiecywaniu mówił Alex Hormozi, autor książki „Oferty za 100 milionów dolarów”. Ludzie pragną w życiu bogactwa, zdrowia i lepszych relacji. Obiecaj im więcej tego po drugiej stronie mostu. Bridge to bardzo bezpośredni sposób na zamknięcie tych dwóch przeciwnych opisów. Pokazujesz, że transformacja jest nie tylko możliwa, ale i łatwo dostępna. Nie rozpisuj się. Twój produkt ma być jasną i logiczną decyzją. To jeszcze dorzucę bonus. Technikę budowania nagłówków lub haków, jeśli piszesz pod social media.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 98.0,
+          "text": "Pokaż transformację Krysi i Franka, a będzie o wiele ciekawiej."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 101.0,
+          "text": "Before to opis świata bez Twojego produktu."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 106.0,
+          "text": "Skupiasz się na stagnacji, chaosie, niepewności, zmęczeniu."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 112.0,
+          "text": "Słowem, wyciągasz na wierzch wszystko, co sprawia, że nie warto pozostać po tamtej stronie mostu."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 119.0,
+          "text": "Mów o emocjach, wynajduj problemy, odnieś się jak najmocniej do obecnej sytuacji Twojego odbiorcy."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 126.0,
+          "text": "W momencie, kiedy po przeczytaniu powie sobie – to jest o mnie, możesz sobie przybić mentalną piątkę."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 128.0,
+          "text": "After to sprzedawanie przyszłości."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 131.0,
+          "text": "Odkrywasz przed klientem świat możliwości."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 135.0,
+          "text": "Uczucia tutaj są przeciwieństwem tych z drugiej strony mostu."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 138.0,
+          "text": "Szczęście, spokój, poczucie kontroli."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 140.0,
+          "text": "To jest to, czego ludzie pragną."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 148.0,
+          "text": "Jeśli potrzebujesz drogi na skróty, przypomnij sobie, co o obiecywaniu mówił Alex Hormozi, autor książki „Oferty za 100 milionów dolarów”."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 153.0,
+          "text": "Ludzie pragną w życiu bogactwa, zdrowia i lepszych relacji."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 156.0,
+          "text": "Obiecaj im więcej tego po drugiej stronie mostu."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 162.0,
+          "text": "Bridge to bardzo bezpośredni sposób na zamknięcie tych dwóch przeciwnych opisów."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 168.0,
+          "text": "Pokazujesz, że transformacja jest nie tylko możliwa, ale i łatwo dostępna."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 169.0,
+          "text": "Nie rozpisuj się."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 173.0,
+          "text": "Twój produkt ma być jasną i logiczną decyzją."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 175.0,
+          "text": "To jeszcze dorzucę bonus."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 180.0,
+          "text": "Technikę budowania nagłówków lub haków, jeśli piszesz pod social media."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 180.0,
+      "end_seconds": 265.0,
+      "start_time": "00:03:00",
+      "end_time": "00:04:25",
+      "text": "Nazywa się od-do-w i składa się dokładnie z tych trzech elementów. Od jest opisem złego stanu. Do jest opisem dobrego stanu. A W jest mierzalną jednostką czasu. To taki BAB w pigułce. Brzmi mniej więcej tak. Od frustracji formą do siły Wonder Woman w trzy miesiące. W tym nagłówku zastosowałem dwie techniki zwracania uwagi, które też możesz wrzucić na prompt. Pierwsza to aliteracja. Kilka słów po sobie, zaczynających się na tę samą literę. Zdania, które używają aliteracji, tworzą wrażenie skonstruowanych z rozmysłem. Korzystaj z tego. Druga technika zwracania uwagi to powołanie się na coś lub kogoś, co nasz odbiorca zna. W tym przypadku Wonder Woman. Myślę, że jesteśmy gotowi na skonstruowanie opinii klientki. Napisz mi krótki testimonial od klientki, która po urodzeniu dziecka przyszła na trening dla mam. Użyj BAB jako szkieletu. Nadaj chwytliwy tytuł zgodnie z formatem od-do-w. Przykład od frustracji formą do siły Wonder Woman w trzy miesiące. Oto co wygenerował mój Gemini. Od poczucia bycia w obcym ciele do siły Wonder Woman w sześć tygodni. Pamiętam jak patrzyłam w lustro po ciąży i po prostu czułam się obco we własnym ciele. Byłam zmęczona, sfrustrowana i miałam wrażenie, że utknęłam w miejscu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 185.0,
+          "text": "Nazywa się od-do-w i składa się dokładnie z tych trzech elementów."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 188.0,
+          "text": "Od jest opisem złego stanu."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 190.0,
+          "text": "Do jest opisem dobrego stanu."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 193.0,
+          "text": "A W jest mierzalną jednostką czasu."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 195.0,
+          "text": "To taki BAB w pigułce."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 197.0,
+          "text": "Brzmi mniej więcej tak."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 201.0,
+          "text": "Od frustracji formą do siły Wonder Woman w trzy miesiące."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 206.0,
+          "text": "W tym nagłówku zastosowałem dwie techniki zwracania uwagi, które też możesz wrzucić na prompt."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 210.0,
+          "text": "Pierwsza to aliteracja."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 213.0,
+          "text": "Kilka słów po sobie, zaczynających się na tę samą literę."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 218.0,
+          "text": "Zdania, które używają aliteracji, tworzą wrażenie skonstruowanych z rozmysłem."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 219.0,
+          "text": "Korzystaj z tego."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 226.0,
+          "text": "Druga technika zwracania uwagi to powołanie się na coś lub kogoś, co nasz odbiorca zna."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 228.0,
+          "text": "W tym przypadku Wonder Woman."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 234.0,
+          "text": "Myślę, że jesteśmy gotowi na skonstruowanie opinii klientki."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 240.0,
+          "text": "Napisz mi krótki testimonial od klientki, która po urodzeniu dziecka przyszła na trening dla mam."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 242.0,
+          "text": "Użyj BAB jako szkieletu."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 245.0,
+          "text": "Nadaj chwytliwy tytuł zgodnie z formatem od-do-w."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 249.0,
+          "text": "Przykład od frustracji formą do siły Wonder Woman w trzy miesiące."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 251.0,
+          "text": "Oto co wygenerował mój Gemini."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 257.0,
+          "text": "Od poczucia bycia w obcym ciele do siły Wonder Woman w sześć tygodni."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 261.0,
+          "text": "Pamiętam jak patrzyłam w lustro po ciąży i po prostu czułam się obco we własnym ciele."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 265.0,
+          "text": "Byłam zmęczona, sfrustrowana i miałam wrażenie, że utknęłam w miejscu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 265.0,
+      "end_seconds": 335.0,
+      "start_time": "00:04:25",
+      "end_time": "00:05:35",
+      "text": "Każda próba założenia dżinsów sprzed ciąży kończyła się porażką, a myśl o siłowni, gdzie ktoś patrzyłby na mój brak formy, była dla mnie paraliżująca. Czułam, że cała moja energia idzie w macierzyństwo, a ja jako kobieta staję się niewidzialna. Dzisiaj to ja jestem Wonder Woman dla mojego dziecka. Mam siłę, aby biegać za nim po placu zabaw, nosić go na rękach bez zadyszki, a co najważniejsze, znów czuję się pewnie i atrakcyjnie w swoich ubraniach. Odzyskałem energię, a codzienność przestała być wyzwaniem. W końcu czuję, że mam kontrolę nad swoim ciałem i swoim życiem. A to wszystko dzięki treningom w domu, bez stresu i zbędnych oczekiwań. Po prostu dałam sobie szansę i okazało się, że to była najlepsza decyzja. Jeśli czujesz to samo co ja, zrób ten pierwszy krok. To czekaj, jeszcze jeden prompt, który brzmi tak. Przekształć tę historię w case study, czyli napisz mi ją w trzeciej osobie, tym razem z punktu widzenia trenerki. Skróć część bridge, bo esencją tej historii jest metamorfoza Ani. Będą jej towarzyszyć zdjęcia, więc sekcja o trenerce nie jest potrzebna. Dzięki temu macie wygenerowaną case study, którą możecie wrzucić na blog, na media społecznościowe, czy do jakiejś karuzeli na Instagramie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 274.0,
+          "text": "Każda próba założenia dżinsów sprzed ciąży kończyła się porażką, a myśl o siłowni, gdzie ktoś patrzyłby na mój brak formy, była dla mnie paraliżująca."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 279.0,
+          "text": "Czułam, że cała moja energia idzie w macierzyństwo, a ja jako kobieta staję się niewidzialna."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 282.0,
+          "text": "Dzisiaj to ja jestem Wonder Woman dla mojego dziecka."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 290.0,
+          "text": "Mam siłę, aby biegać za nim po placu zabaw, nosić go na rękach bez zadyszki, a co najważniejsze, znów czuję się pewnie i atrakcyjnie w swoich ubraniach."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 292.0,
+          "text": "Odzyskałem energię, a codzienność przestała być wyzwaniem."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 297.0,
+          "text": "W końcu czuję, że mam kontrolę nad swoim ciałem i swoim życiem."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 302.0,
+          "text": "A to wszystko dzięki treningom w domu, bez stresu i zbędnych oczekiwań."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 306.0,
+          "text": "Po prostu dałam sobie szansę i okazało się, że to była najlepsza decyzja."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 311.0,
+          "text": "Jeśli czujesz to samo co ja, zrób ten pierwszy krok."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 314.0,
+          "text": "To czekaj, jeszcze jeden prompt, który brzmi tak."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 321.0,
+          "text": "Przekształć tę historię w case study, czyli napisz mi ją w trzeciej osobie, tym razem z punktu widzenia trenerki."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 326.0,
+          "text": "Skróć część bridge, bo esencją tej historii jest metamorfoza Ani."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 330.0,
+          "text": "Będą jej towarzyszyć zdjęcia, więc sekcja o trenerce nie jest potrzebna."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 335.0,
+          "text": "Dzięki temu macie wygenerowaną case study, którą możecie wrzucić na blog, na media społecznościowe, czy do jakiejś karuzeli na Instagramie."
+        }
+      ]
+    }
+  ]
+}

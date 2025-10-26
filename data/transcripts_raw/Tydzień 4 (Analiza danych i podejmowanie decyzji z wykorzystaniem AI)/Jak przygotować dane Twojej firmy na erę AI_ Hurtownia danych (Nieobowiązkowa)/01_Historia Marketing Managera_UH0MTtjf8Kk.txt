@@ -1,0 +1,553 @@
+00:05 Cześć, z tej strony Krzysiek Modrzewski.
+00:08 W tej lekcji opowiem wam historię,
+00:10 która pewnie dla wielu z was
+będzie brzmiała bardzo znajomo.
+00:14 To historia pewnego marketing managera.
+00:17 Zacznijmy od poznania pewnej firmy,
+a konkretnie sklepu internetowego.
+00:21 Nazwijmy go sklepem X.
+00:23 Niech to będzie sklep z akcesoriami,
+ubrankami i zabawkami dla niemowląt.
+00:27 Co ważne, działający tylko online,
+czyli bez żadnych stacjonarnych punktów odbioru.
+00:32 Od strony technicznej będzie to
+sklep działający na platformie Shopper.
+00:36 To tam będzie cała obsługa zamówień,
+stanu magazynowego i bazy klientów.
+00:39 Jako że jest to sklep internetowy,
+to musi prowadzić jakieś działania marketingowe,
+00:44 żeby w końcu pozyskiwać klientów.
+00:46 Więc standardowo, powiedzmy,
+inwestują w reklamę Google Ads,
+00:49 Facebook Ads oraz jakąś afiliację.
+00:52 Czy coś jeszcze powinniśmy wiedzieć?
+00:55 W sumie tak.
+00:56 Do monitorowania ruchu na stronie
+i analizowania skuteczności działań marketingowych
+01:00 wykorzystuje popularne narzędzie Google Analytics.
+01:04 Przejdźmy w takim razie do samej historii.
+01:07 Przez dłuższy czas
+firma była rozwijana głównie przez właścicieli,
+01:11 którzy zajmowali się
+niemal wszystkimi procesami w firmie,
+01:14 od pilnowania stanów magazynowych,
+czy odpowiadaniem na maile,
+01:17 aż po tworzenie nowych grafik i banerów na stronę.
+01:20 Starali się również samodzielnie
+prowadzić działania marketingowe,
+01:23 ale ze względu na nadmiar obowiązków
+nie mogli poświęcić im wystarczająco dużo czasu,
+01:29 no i czuli frustrację i bezsilność, wiedząc,
+że powoli tracą nad tym wszystkim kontrolę,
+01:36 co ewidentnie zaczęło przekładać się
+również na sprzedaż i wyniki finansowe.
+01:41 W końcu stwierdzili – dobra, dość tego.
+01:45 Postanowili zamówić marketing managera,
+01:48 czyli kogoś, kto będzie odpowiedzialny
+za wszelkie działania reklamowe
+01:51 oraz również będzie ogarniał analitykę,
+czyli przygotowywał raporty.
+01:57 Podczas jednej z pierwszych
+rozmów z marketing managerem, już zatrudnionym,
+02:01 szefowie przedstawili mu swoje pierwsze marzenie,
+jakie mają w związku właśnie z jego zatrudnieniem,
+02:07 a konkretnie marzenie o raporcie,
+02:09 który da im
+upragnione poczucie spokoju i kontroli,
+02:12 zwłaszcza nad działaniami marketingowymi,
+02:14 które wiążą się
+z dość dużymi w końcu nakładami finansowymi.
+02:19 Głównie zależało im na informacjach
+02:22 takich jak suma wygenerowanych przychodów
+przez dany kanał marketingowy,
+02:26 suma kosztów poniesionych za reklamę
+w danym kanale marketingowym
+02:30 oraz kluczowy wskaźnik efektywności,
+02:33 na jakim pracowali,
+czyli w tym przypadku ERS,
+02:36 po angielsku effective revenue share,
+02:38 który pokazuje udział
+kosztów reklamowych w wygenerowanym przychodzie.
+02:43 To taka odwrotność ROAS-u.
+02:45 Inaczej mówiąc,
+chcieli więc po prostu wiedzieć,
+02:48 ile wydali na reklamę
+i ile z tego zarobili.
+02:52 Ale co trzeba podkreślić,
+wszystko to miało być w jednym raporcie,
+02:54 na takim jednym widoku, aktualne i poprawne.
+03:00 Niby nie brzmi to
+zbyt skomplikowanie i wymagająco,
+03:04 nie wydaje się też
+jakoś specjalnie trudne, trudne technicznie,
+03:07 jednak podejrzewam, że wiele firm dalej
+takiego jednego spójnego raportu nie posiada.
+03:13 Zwłaszcza na tych swoich
+pierwszych etapach działalności.
+03:17 Wracając do naszej historii,
+03:19 marketing manager od razu zabrał się do pracy
+i ułożył plan przygotowania takiego raportu,
+03:24 który składał się,
+uwaga, aż z czterech kroków.
+03:26 Po pierwsze,
+ustalenie wymagań, aby mieć pewność,
+03:29 czy przygotowuje ten raport na właściwych danych.
+03:34 Po drugie, pobranie odpowiednich danych
+z odpowiednich źródeł.
+03:37 Trzeci krok to połączenie tych danych razem
+03:41 i na koniec dostarczenie
+wymarzonego raportu do właścicieli firmy.
+03:46 Idąc zgodnie z tym planem
+i punktem pierwszym,
+03:49 udało mu się otrzymać
+listę wymagań dla tego raportu.
+03:52 Dostał dokładną informację, że po pierwsze,
+w raporcie muszą być
+03:56 wszystkie przychody z panelu sklepowego,
+które zostały opłacone.
+04:01 Raport powinien być
+możliwy do analizowania w czasie.
+04:04 W końcu właściciele chcieliby analizować
+dzień po dniu skuteczność poszczególnych kanałów
+04:09 i wiedzieć, czy bieżące decyzje
+dotyczące optymalizacji tych działań są właściwe.
+04:14 Kolejna rzecz to do transakcji z panelu sklepowego
+04:17 powinny być przypisane źródła marketingowe
+z narzędzia Google Analytics,
+04:20 które na co dzień
+jest wykorzystywane do monitorowania ruchu.
+04:24 Kolejna rzecz to koszty reklamowe,
+04:26 które powinny uwzględniać dane
+ze wszystkich systemów reklamowych.
+04:30 Raport powinien też być możliwy do analizy
+przez pryzmat ich wcześniej wspomnianego
+04:35 kluczowego wskaźnika efektywności,
+czyli metryki ERS,
+04:38 obrazującej udział kosztów
+w wygenerowanych przychodach.
+04:42 Kolejnym krokiem według planu po ustaleniu wymagań
+było zebranie potrzebnych danych.
+04:47 Idąc po kolei, marketing manager
+musiał pobrać dane z panelu CRM sklepu,
+04:52 gdzie miał informacje o wszystkich transakcjach
+oraz ich statusie płatności.
+04:56 Po drugie, pobrać dane z Google Analytics,
+04:59 gdzie znajdowały się informacje o transakcjach
+oraz przypisanych do nich kanałach marketingowych.
+05:02 I po trzecie,
+pobrać dane kosztowe wykorzystywanych systemów,
+05:06 czyli Google Ads,
+Facebook Ads oraz afiliacji,
+05:08 powiedzmy na przykład niech to będzie Ceneo.
+05:11 Zastanówmy się, wszystkie te czynności wymagały
+zalogowania się do interfejsu danego narzędzia,
+05:17 znalezienia odpowiedniego widoku danych,
+ustawienia poprawnego zakresu dat
+05:22 i pobrania odpowiednich informacji
+do arkusza kalkulacyjnego.
+05:26 Teraz przejdźmy
+do tej bardziej technicznej części,
+05:29 żeby pokazać z jakimi problemami
+musiał mierzyć się nasz bohater.
+05:33 Taki mały off-top.
+05:34 Podejrzewam, że mogą być osoby, dla których
+będzie to trochę skomplikowane, co teraz powiem,
+05:39 ale mam nadzieję,
+że każdy zrozumie główne przesłanie.
+05:42 A w razie jakichkolwiek pytań,
+05:44 po prostu zawsze
+możecie do mnie napisać na LinkedIn.
+05:46 Dobra, to co takiego dalej się wydarzyło?
+05:49 Najpierw marketing manager
+pobrał dane o sprzedaży z panelu sklepu.
+05:53 Pamiętał o tym, że musi pobrać dane
+o transakcjach z informacją o przychodzie
+05:58 oraz, uwaga, statusie transakcji.
+06:01 Przy eksporcie danych z panelu
+wybrał więc tylko takie najważniejsze pola,
+06:05 jak date, czyli data zamówienia,
+która będzie niezbędna do analizy danych w czasie,
+06:10 order ID, czyli identyfikator zamówienia,
+06:12 revenue, czyli wartość przychodu z zamówienia
+oraz order status, czyli status transakcji,
+06:18 który mówi nam o tym,
+czy zamówienie zostało opłacone, czy też nie.
+06:22 I dzięki temu
+będzie można wyfiltrować nieopłacone transakcje.
+06:27 Przeglądając przykładowy
+fragment pobranego pliku widać,
+06:30 że znajduje się w nim 5 transakcji
+sumujących się na kwotę 4750 zł przychodu.
+06:37 Ale tylko 4 transakcje są opłacone.
+06:39 Czyli tak naprawdę nie 4750 zł,
+a mamy 4000 zł przychodu,
+06:45 licząc tylko te poprawne zamówienia
+zakończone udaną płatnością.
+06:50 Nawet na takich małych liczbach
+to dość istotna kwestia do uwzględnienia.
+06:56 Kolejnym krokiem
+było pobranie raportu z panelu Google Analytics.
+07:00 Na szczęście sklep miał już wdrożoną
+implementację modułu rozszerzonego e-commerce
+07:05 zawierającego najważniejsze
+zdarzenia procesu zakupowego.
+07:09 Dlatego przy eksporcie danych
+była możliwość wybrania takich pól
+07:13 jak date, czyli data zamówienia,
+order id, czyli identyfikator zamówienia,
+07:20 revenue, czyli wartość przychodu z zamówienia
+oraz channel, źródło medium,
+07:25 które mówi nam o kanale marketingowym,
+z którego przyszedł użytkownik,
+07:28 który właśnie dokonał zamówienia.
+07:31 Patrząc na te dwa źródła danych,
+07:33 Marketing Manager zauważył,
+że różnią się one dwoma kolumnami.
+07:38 Order status, którego nie mamy dostępnego
+w danych Google Analytics
+07:42 oraz channel, którego nie mamy dostępnego
+w danych znajdujących się w platformie sklepu.
+07:47 Poza tym te dane różnią się
+jeszcze liczbą zamówień.
+07:50 W panelu sklepu widać 5 zamówień,
+07:52 a w danych Google Analytics
+widać tylko 4 zamówienia.
+07:57 Brakuje tutaj zamówienia o numerze 2
+i to wcale nie jest to nieopłacone zamówienie.
+08:02 Zastanówmy się z czego to może wynikać,
+dlaczego może się tak dziać.
+08:06 Pamiętajmy,
+że Google Analytics to tylko narzędzie.
+08:08 Narzędzie działające na zasadzie uruchamiania
+odpowiedniego kodu, skryptu na stronie.
+08:13 I taki skrypt może być czasem
+zablokowany przez jakieś inne narzędzie,
+08:17 z jakiego korzystamy lub wtyczkę w przeglądarce,
+jak chociażby dość popularne adblocki.
+08:22 Jeżeli użytkownik posiada taką wtyczkę
+i dokona transakcji,
+08:25 to ta transakcja
+znajdzie się oczywiście w bazie danych sklepu.
+08:28 Sklep nie jest traktowany
+jak system analityczny czy reklamowy,
+08:31 ale zabraknie
+takiego zamówienia w Google Analytics,
+08:33 właśnie ze względu na blokadę jego skryptu.
+08:36 Na brak danych w Google Analytics może również
+wpływać błąd przy implementacji narzędzia,
+08:40 np. brak zaimplementowanego zdarzenia transakcji
+przy niektórych formach dostawy czy płatności.
+08:46 Myśląc więc o przygotowaniu omawianego raportu,
+08:48 głównym źródłem danych
+powinny być dane z panelu sklepu,
+08:52 ponieważ na pewno zawierają one
+wszystkie informacje o transakcjach.
+08:56 Dopiero do nich później możemy dołączyć to,
+co udało nam się zmierzyć przez inne narzędzia,
+09:01 czyli w naszym przypadku będą to dane
+pobrane z panelu Google Analytics.
+09:05 Połączenie naszych danych
+przedstawionych w tej historii,
+09:08 można wykonać na podstawie pola Order ID,
+które znajduje się w obu źródłach danych
+09:12 i na szczęście jest spójne.
+09:14 Czyli do tabeli z danymi CRM
+możemy dołączyć atrybut informujący nas
+09:19 o danym kanale marketingowym.
+09:21 W ten o to sposób powstaje tabela
+bazująca na dwóch źródłach danych.
+09:25 Brakujące transakcje marketing manager
+może oznaczyć informacyjnie,
+09:28 np. jako kanał marketingowy typu Adblock.
+09:31 Będą to takie transakcje,
+których nie znaleźliśmy w Google Analytics
+09:34 i nie udało się ich połączyć
+z danymi z panelu sklepu.
+09:38 Kolejnym krokiem jest zalogowanie się
+do każdego systemu reklamowego
+09:42 i wyeksportowanie arkuszy z danymi
+o kosztach na dany dzień.
+09:46 Marketing Manager musi wejść po kolei
+do systemów Google Ads, Facebook Ads, Ceneo
+09:51 i pobrać dane z polami
+takimi jak data oraz wydatki marketingowe.
+09:55 Pobierając każdy plik,
+dopisuje dodatkowo informacje,
+09:58 z jakiego systemu reklamowego
+te dane zostały pobrane w taki sposób,
+10:01 aby te dane były spójne
+z nazwami kanałów Google Analytics.
+10:05 Ostatnim etapem będzie
+połączenie danych kosztowych z transakcjami.
+10:09 Tutaj pojawia się kolejne wyzwanie,
+gdyż dane na poziomie zamówień
+10:13 i dane na poziomie transakcji
+mają inny poziom agregacji.
+10:15 Brzmi skomplikowanie,
+ale już tłumaczę o co chodzi.
+10:18 W tabeli z zamówieniami,
+gdzie do zamówienia jest przypisane źródło ruchu,
+10:21 Google Ads występuje kilka razy,
+a my w tabeli z kosztami mamy jedną informację,
+10:26 ile na to wszystko wydaliśmy danego dnia.
+10:28 Dodając wartość kosztu
+do każdej transakcji zobaczylibyśmy,
+10:31 że doprowadziliśmy
+po prostu do multiplikacji danych.
+10:34 W takiej sytuacji bardzo łatwo o błąd
+i trzeba na to uważać.
+10:37 Chyba, że chcemy później poczuć zimny dreszcz,
+kiedy przeglądając gotowy raport zorientujemy się,
+10:43 że coś zrobiliśmy nie tak.
+10:45 Nie polecam, tak nawiasem mówiąc,
+nikomu tego uczucia.
+10:48 W związku z tym marketing manager
+10:50 musi najpierw pogrupować dane w tabeli
+z transakcjami w taki sposób,
+10:53 aby zsumować wartość dla danej daty
+i kanału marketingowego.
+10:57 Ze względu na różne statusy
+oraz identyfikatory występujące przy transakcjach,
+11:01 najlepszym sposobem w tym przypadku
+jest stworzenie nowej metryki
+11:05 bazującej na polach revenue oraz order status,
+którą możemy nazwać w tym przypadku revenue paid.
+11:11 W docelowej tabeli
+pomijamy również kolumnę order ID,
+11:14 gdyż wartość dla wszystkich zamówień
+została już wcześniej zsumowana.
+11:18 Wtedy te dane możemy pogrupować po dacie
+oraz danym kanale marketingowym.
+11:22 I zobacz, dopiero w tym momencie można połączyć
+dane o kosztach reklamowych z danymi transakcjami
+11:28 i uzyskać finalny wkład danych
+dla raportu dla jednego dnia.
+11:32 Ale co najważniejsze,
+raport jest już praktycznie gotowy.
+11:37 Ostatnim wymaganiem
+było jeszcze obliczenie wskaźnika RS,
+11:39 czyli znowu przypominam,
+z angielskiego effective revenue share.
+11:43 Aby to osiągnąć trzeba dodać kolejną kolumnę,
+taką metrykę do tabeli
+11:47 i obliczając ją dzieląc koszty przez przychody
+i przekształcić ją do procentów.
+11:53 Na przykładowych danych z raportu widać,
+że w kanale marketingowym Facebook Ads
+11:57 firma wydała 150 zł i wygenerowała 1000 zł,
+12:01 oczywiście licząc tylko zamówienia opłacone,
+12:04 co przełożyło się na ERS wynoszący 15%.
+12:07 Patrząc na cały biznes, widzimy,
+że nasze wydatki marketingowe wniosły 450 zł,
+12:12 a suma przychodu tego opłaconego wynosi 4000 zł.
+12:16 W związku z tym ERS wynosi
+trochę ponad 11% dla całego sklepu.
+12:20 Sklepy internetowe
+bardzo często posługują się tą metryką,
+12:23 wyznaczając sobie konkretny cel.
+12:25 Np. ustalają, że maksymalny ERS
+dla całej sprzedaży nie powinien przekroczyć 15%.
+12:31 Przypominam, że im niższy ERS, tym lepiej.
+12:34 Jeżeli marketing manager miałby taki cel,
+to mógłby się mocniej teraz przyjrzeć
+12:38 działaniom w afiliacji
+i wykonać jakieś kroki optymalizacyjne,
+12:41 która właśnie ta afiliacja ma ERS na poziomie 20%.
+12:45 Warto dodać, że ustalenie odpowiedniej
+czy maksymalnej wartości współczynnika ERS
+12:50 do optymalizacji,
+jest indywidualne dla każdego sklepu,
+12:54 gdyż jest to oczywiście zależne
+od marżowości i branży sprzedawanych produktów.
+12:59 Podsumujmy to, co do tej pory powiedzieliśmy
+13:01 i spójrzmy jeszcze raz
+na drogę do przygotowania tego,
+13:04 jakby nie patrzeć, dość prostego raportu,
+13:06 zwłaszcza z punktu widzenia informacji,
+które się tam znajdują.
+13:08 Marketing manager musiał pobrać dane
+ze wszystkich systemów do osobnych plików,
+13:12 potem to wszystko ze sobą połączyć,
+mierząc się z wyzwaniami,
+13:16 chociażby takimi jak łączenie
+niepełnych danych Google Analytics z danymi CRM,
+13:19 czy agregacje
+i grupowanie danych na różnym poziomie.
+13:22 Na szczęście jednak
+mimo tych wszystkich trudności udało mu się.
+13:26 Raport jest gotowy i nasz marketing manager
+dostarczył go do swoich szefów.
+13:30 I na samym końcu usłyszał najgorsze.
+13:33 Pochwałę.
+13:35 Pochwałę od szefa, który uznał,
+że wykonał świetną robotę i informację,
+13:39 że chciałby mieć taki raport
+codziennie na spotkaniu o godzinie 11.
+13:43 Marketing manager doskonale zdawał sobie sprawę,
+13:45 że będzie musiał teraz poświęcać
+nawet godzinę każdego dnia
+13:48 na przygotowanie raport raportów,
+13:50 a przecież wraz z rozwojem sklepu pojawi się
+w końcu więcej kanałów marketingowych i narzędzi,
+13:54 które będzie musiał w swoim raporcie uwzględniać.
+13:57 Perspektywa pracy w ten sposób
+wydawała mu się nie tylko monotonna,
+14:01 ale budziła w nim wręcz lęk przed utratą czasu
+na jakieś lepsze, kreatywne zadania.
+14:06 Marketing manager wpadł więc na pomysł,
+aby spotkać się z kolegą,
+14:10 który pracuje na podobnym stanowisku,
+ale w innym, trochę większym sklepie internetowym,
+14:13 żeby dopytać i dowiedzieć się,
+14:15 jak oni radzą sobie
+z takimi problemami dotyczącymi raportowania.
+14:19 Po krótkiej rozmowie dowiedział się,
+że firma, w której pracuje jego znajomy,
+14:23 rozrosła się
+i działa na siedmiu różnych rynkach.
+14:27 Dla każdego takiego rynku
+mają osobne platformy sklepowe,
+14:30 osobne konta reklamowe
+i osobne usługi Google Analytics.
+14:33 Gdyby przyjąć model
+działający w firmie marketing menadżera,
+14:36 to w celu przygotowania takiego raportu
+na codzienne spotkanie musiałby on ściągać dane
+14:41 z co najmniej 35 różnych źródeł
+i na ich podstawie przygotować raport.
+14:45 Szybko zrozumiał, że tworzenie takich raportów
+zajęłoby za dużo czasu.
+14:49 Zapytał więc tego kolegę,
+14:51 czy mają oni kilka osób albo może wręcz cały dział
+do przygotowania samych raportów w firmie,
+14:56 bo on sobie na tą chwilę tego nie wyobraża.
+14:58 Kolega jednak go zaskoczył,
+ponieważ odpowiedział,
+15:01 że raporty u niego w firmie
+15:03 nie bazują na ręcznym
+pobieraniu danych do arkusza kalkulacyjnego,
+15:06 gdyż, jak słusznie zauważył,
+przy takiej skali musiałby zatrudniać kilka osób
+15:10 do przygotowania samych raportów.
+15:12 A dodatkowo byłyby one podatne na błędy.
+15:14 Przy pobieraniu tylu danych i przeklejaniu ich
+do Excela bardzo łatwo się pomylić.
+15:18 Marketing Manager spytał się więc,
+jak oni to wszystko robią.
+15:21 W odpowiedzi usłyszał coś takiego.
+15:23 Posłuchaj.
+15:24 Wszystkie niezbędne dane są co godzinę
+pobierane automatycznie do jednego miejsca,
+15:28 naszej hurtowni danych w chmurze.
+15:30 Następnie przetwarzamy te dane na raporty,
+15:32 a do wizualizacji tych danych
+korzystamy z narzędzia Google Looker Studio.
+15:36 Dzięki temu
+łatwo udostępniamy te raporty w chmurze
+15:38 i segmentujemy dane w zależności od tego,
+15:41 czy dany odbiorca raportu
+może mieć dostęp do konkretnych informacji.
+15:44 Poza tym nasza firma
+potrzebuje wielu różnych raportów.
+15:48 Mamy więc ich kilka, m.in. taki jak raport
+mówiący o efektywności kanałów,
+15:52 czyli podobnego, co Wy robicie,
+raport analizujący kanały przez pryzmat produktów,
+15:57 aby wiedzieć,
+gdzie powinniśmy reklamować jakie produkty,
+16:00 raport segmentujący klientów,
+ponieważ są u nas klienci, co wydali 100 zł,
+16:04 a są tacy, co wydali już ponad 5000,
+16:07 czyli czasem jeden klient
+jest 50 razy bardziej wartościowy od innego
+16:10 i to trzeba stale analizować.
+16:12 Poza tym bardzo ważnym raportem
+jest też raport realizacji budżetów i celów,
+16:16 który musimy na bieżąco monitorować i sprawdzać.
+16:18 Jeżeli wydamy za mało, nie uda nam się ściągnąć
+na stronę odpowiednio dużego ruchu
+16:23 i wygenerujemy mniejsze przychody.
+16:24 Z drugiej strony, jeżeli wydamy za dużo,
+to może to być kompletnie nieopłacalne.
+16:28 Takie raporty
+pozwalają nam to dokładnie kontrolować.
+16:32 Poza samymi raportami,
+dużo działamy z wykorzystaniem danych w akcji.
+16:35 Automatyzuje nam to pracę.
+16:37 Dzięki integracji danych z innymi platformami
+możemy szukać nowych klientów,
+16:41 którzy są podobni do tych,
+którzy u nas najwięcej kupują i wydają.
+16:44 Wykorzystujemy też sztuczną inteligencję,
+16:46 która pomaga nam analizować
+i przetwarzać nasze dane.
+16:49 AI pomaga nam wyciągać wnioski,
+ale też tworzyć predykcje na przyszłość.
+16:53 Jak widzisz,
+wykorzystujemy dane w działaniu,
+16:55 ale robimy to mądrze – pochwalił się
+na końcu kolega z tej większej firmy.
+17:01 Porównajmy sobie teraz
+te dwie przedstawione sytuacje.
+17:04 Firma X, która ma duże ambicje,
+17:06 musi mierzyć się każdego dnia z wyzwaniami takimi
+jak ręczne pobieranie danych ze wszystkich źródeł,
+17:10 ręczne przygotowanie raportów
+w arkuszach kalkulacyjnych,
+17:13 brak stałej kontroli nad biznesem,
+17:15 zwłaszcza jeżeli pojawi się więcej źródeł danych
+lub market manager będzie po prostu na urlopie
+17:19 i nie będzie w stanie przygotować raportu
+17:21 oraz wykonywanie
+powtarzających się zadań bez automatyzacji.
+17:24 Patrząc na tą drugą przedstawioną firmę,
+to posiada ona procesy i technologie,
+17:28 które pozwalają na automatyzację
+większości zadań wykonywanych w firmie X.
+17:33 Dane z różnych systemów
+pobierają się automatycznie
+17:35 i są dostępne w jednym miejscu,
+dzięki czemu mogą sprawnie automatyzować raporty,
+17:40 przeprowadzać zaawansowane analizy
+i segmentować klientów.
+17:43 Mogą wykorzystywać możliwości AI
+oraz przeprowadzać zaawansowaną integrację danych
+17:48 z partnerami zewnętrznymi,
+np. systemami reklamowymi typu Google Ads,
+17:51 Facebook Ads,
+czy też jakimiś systemami marketing automation.
+17:54 Porównując te dwie firmy,
+możemy więc powiedzieć,
+17:57 że firma X jest jak ślimak.
+17:59 Nie tylko porusza się wolno,
+ale każdego dnia ryzykuje,
+18:02 że zostanie zdeptana przez pędzących konkurentów,
+18:04 takich jak firma Y, która niczym pędzący gepard
+działający na siedmiu rynkach,
+18:08 zostawia wszystkich daleko w tyle.
+18:11 Można więc śmiało powiedzieć,
+że firma Y jest tak zwaną firmą data driven,
+18:16 czyli opartą na danych.
+18:17 I tak doszedłem do końca historii.
+18:19 Miało być krótko,
+ale trochę się przeciągnęło.
+18:21 Mam jednak nadzieję, że teraz rozumiesz,
+18:23 jaką przewagę konkurencyjną daje
+dobrze zbudowana i zarządzana hurtownia danych.
+18:27 Ale to jeszcze
+nie koniec historii marketing managera.
+18:29 Marketing manager rozmarzył się,
+18:31 myśląc o zautomatyzowanych
+raportach w Looker Studio,
+18:34 o braku konieczności
+łączenia wszystkiego ręcznie w Excelu,
+18:37 rozmarzył się o przechowywaniu danych w chmurze
+oraz osiąganiu wzrostu w sprzedaży w firmie.
+18:42 Jeżeli ty również rozmarzyłeś czy rozmarzyłaś się
+nad możliwościami takiego rozwiązania,
+18:46 to zapraszam do całego kursu,
+18:48 w którym po kolei
+omawiamy sobie najważniejsze kwestie
+18:50 związane właśnie
+z tworzeniem własnej hurtowni danych.
+18:54 Zapraszam do następnej lekcji.

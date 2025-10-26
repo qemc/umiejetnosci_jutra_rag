@@ -1,0 +1,234 @@
+00:06 W Dysku Google, podobnie jak w Gmailu,
+w Chacie czy w Google Meet,
+00:11 znajdziecie po prawej stronie side panel,
+czyli ten pasek boczny,
+00:15 który daje Wam wszędzie
+bardzo podobną funkcjonalność.
+00:18 Odwoływania się do Gemów,
+wyszukiwania informacji
+00:21 i analizy tych informacji,
+00:23 które w danym momencie
+macie wyświetlone w głównym oknie.
+00:27 To samo będzie tutaj się działo w Drive.
+00:29 Zobaczcie, że mając side panel po prawej stronie,
+00:32 mogę przykładowo
+wykorzystać podsumowywanie tego folderu,
+00:36 analizę poszczególnych plików,
+czy w ogóle dowiedzenia się,
+00:40 co Gemini może zrobić,
+jak może mi pomóc.
+00:42 Albo mogę po prostu złapać
+dany plik, który tutaj mam,
+00:46 mogę go przeciągnąć,
+00:48 upuścić po prawej stronie na pasku bocznym
+00:52 i mogę na przykład zadać promptem zadanie.
+01:05 Powiedz mi, jakie są top 10
+funkcjonalności bezpieczeństwa w Workspace.
+01:10 Enter.
+01:11 W tym momencie Gemini
+przeanalizuje dokładnie ten plik,
+01:15 który tutaj umieściłem
+i podsumuje mi odpowiedź.
+01:20 Widzimy, że w tym wypadku
+nie jest w stanie mi odpowiedzieć,
+01:23 bo dokument ich nie podsumowuje w żaden sposób,
+czyli nie ma rankingu,
+01:28 ale może przeprowadzić listę.
+01:35 Odpowiadam, że tak, lista jest OK.
+01:38 No i w tym momencie Gemini zaczyna generować.
+01:42 Widzicie, że akurat w tym wypadku
+wygenerował mi to w formie tabelki.
+01:46 Mogę teraz w dalszym ciągu sobie to modyfikować
+01:49 lub po prostu, jeżeli będę chciał,
+01:51 mogę nawet kliknąć ten przycisk na dole
+Export to Sheets,
+01:55 żeby wyeksportować do Arkuszy Google
+01:57 i w tym momencie kontynuować pracę
+01:59 na danych elementach, które odnalazłem
+już bezpośrednio w Arkuszu Google.
+02:03 Możemy tutaj również
+nie tylko odpalać Gemini'a po prawej stronie
+02:09 i wykorzystywać różnego typu
+wyszukiwania dla pojedynczych plików,
+02:14 ale możemy też wykorzystywać
+pasek boczny do porównywania różnych plików.
+02:19 Jestem teraz na etapie,
+kiedy chcę zmienić mieszkanie
+02:22 i chcę wynająć inne mieszkanie.
+02:25 Miałem taką sytuację, gdzie miałem
+już przygotowaną umowę wynajmu mieszkania.
+02:29 Tę umowę udostępniłem właścicielowi
+02:31 i czekałem na podpis,
+który miał do mnie wrócić z tą umową,
+02:36 żebym mógł ją podpisać
+i żebyśmy mogli tę umowę już zawrzeć.
+02:39 Natomiast właściciel odpisał mi
+ze zmodyfikowaną umową,
+02:44 w formie zdjęć w PDF-ie,
+już z jego podpisem.
+02:49 Umowa była na około 10 stron, więc bardzo długa
+02:53 i tak naprawdę nie napisał mi,
+jakie zmiany w tej umowie wprowadził.
+02:57 Więc byłem w kropce,
+nie wiedząc,
+03:00 jak porównać ze sobą
+umowę źródłową, którą znam, przeczytałem,
+03:04 do tego, co zostało wprowadzone.
+03:06 Umieściłem oba pliki na Dysku Google.
+03:10 Pomimo tego,
+że jeden plik był dokumentem googlowym,
+03:13 drugi plik był PDF-em zawierającym zdjęcia,
+03:16 zaznaczyłem dwa pliki,
+przeciągnąłem je na pasek boczny
+03:20 i na tym side panelu
+poprosiłem o porównanie dwóch wersji plików,
+03:24 powiedzenie mi,
+jakie punkty zostały dodane w PDF-ie,
+03:28 jakie modyfikacje zostały wprowadzone,
+03:31 co zostało usunięte,
+zmienione i w jaki sposób.
+03:33 I to zrobiłem jako pierwszy prompt.
+03:36 Dostałem pełną listę,
+okazało się, że tych zmian było około 15.
+03:39 W kolejnym kroku
+poprosiłem Gemini o przeanalizowanie,
+03:43 jakie ryzyka dla mnie niosą te zmiany.
+03:46 Dostałem kolejną odpowiedź
+03:49 podsumowującą dokładnie,
+jakie ryzyka się z tym wiążą
+03:52 i ewentualnie jak można je zmitygować.
+03:54 W kolejnym kroku poprosiłem
+o napisanie maila do wynajmującego,
+04:00 w ramach którego miałem przygotować
+wprowadzone sugestie danych zapisów,
+04:06 tak, żeby się spotkać pośrodku
+04:08 i żebyśmy tę umowę
+mieli odpowiednio wynegocjowaną.
+04:10 Tego typu prompty zajęły mi parę minut,
+04:13 zamiast spędzenia kilku godzin
+nad porównywaniem plików,
+04:18 być może zaznaczeniem,
+co w którym pliku, w jaki sposób wyglądało.
+04:21 Gemini wykonało większość pracy za mnie.
+04:24 Oczywiście ja to później zweryfikowałem,
+żeby być pewien, że niczego nie pominęliśmy,
+04:30 że wszystko jest okej
+i że te zaproponowane zmiany są dla mnie dobre,
+04:34 ale finalnie miałem wygenerowane
+pełen e-mail z pełnymi odpowiedziami,
+04:40 dokładnie z takimi modyfikacjami,
+jakich potrzebowałem.
+04:43 Inną opcją,
+jakiej możemy używać Gemini na Dysku Google,
+04:47 jest możliwość uruchomienia bezpośrednio,
+04:50 czy to PDF-a, czy filmu, czy innych plików.
+04:54 I jak odpalimy sobie
+np. takiego PDF-a Prompting Guide,
+04:58 mam nadzieję,
+że ten Prompting Guide jest Wam już znany,
+05:01 jeżeli nie,
+to bardzo zachęcam do zapoznania się
+05:03 i dowiedzenia się,
+w jaki sposób promptować,
+05:06 żeby to miało ręce i nogi,
+05:08 i żeby Wasze efekty promptowania
+miały jak najlepszą jakość.
+05:12 Ale zobaczcie,
+że jak mamy ten dokument na 68 stron,
+05:17 po prawej stronie też mamy dostępny side panel
+05:21 i też mamy dostępne
+chociażby podsumowanie tego dokumentu,
+05:25 możemy sobie generować różnego typu punkty,
+plan studiowania czy przeanalizowania
+05:31 i na różne sposoby do niego się odwoływać.
+05:34 Przykładem, który ja lubię tutaj dawać
+05:36 jest wykorzystanie tego dokumentu
+05:38 jako takiego naszego nauczyciela,
+sensei od promptowania.
+05:43 Bo skoro w dokumencie zostały opisane
+wszystkie rekomendacje i możliwości tego,
+05:49 jak konkretne działy
+powinny w jaki sposób promptować,
+05:53 to dlaczego by nie wykorzystać
+Gemini nakarmionego takimi danymi,
+05:57 mającego ekspercką wiedzę,
+05:59 do tego, żeby nam pomógł
+w przeanalizowaniu naszych promptów.
+06:03 Przykładowo mogę napisać coś takiego.
+06:14 Powiedz mi,
+co jest nie tak z moim promptem
+06:18 i jak powinienem to naprawić.
+06:20 W tym wypadku podaję prompta.
+06:30 Wygeneruj maila podsumowującego
+wyniki sprzedażowe za ostatni tydzień.
+06:35 Enter.
+06:37 Wprowadzając coś takiego,
+dostaję informację,
+06:41 że Gemini jest mi w stanie z tym pomóc
+06:43 i zobaczcie, że napisał.
+06:45 Mój prompt jest dobrym początkiem,
+06:47 ale będzie efektywniejszy,
+jeżeli dodatkowo napiszemy,
+06:52 jaka persona powinna być tutaj użyta,
+czyli jako kto ten mail powinien być napisany,
+06:58 na przykład jako menadżer sprzedaży
+albo jako opiekun klienta,
+07:02 albo jako dyrektor, albo coś innego.
+07:04 Jakie zadanie w ramach tego mamy do wykonania,
+w jakim kontekście i w jakim formacie.
+07:10 I jest powiedziane,
+że na przykład mój prompt ma problemy z tym,
+07:15 że ma za mało kontekstu.
+07:16 Nie została wspomniana jaka osoba
+i jaki cel odbioru tego maila ma być zawarty.
+07:24 I dostałem propozycję jak to naprawić
+i dostałem parę przykładów.
+07:28 Tu jest przykład pierwszy,
+przykład drugi, przykład trzeci.
+07:32 Więc jeżeli kolejnym razem będę chciał
+wygenerować tego typu dane sprzedażowe,
+07:37 to mogę przykładowo użyć jednego z tych promptów,
+07:39 zmodyfikować go, uzupełnić o dodatkowe informacje
+07:42 i mamy w ten sposób
+już wygenerowaną treść o wiele lepszej jakości.
+07:48 Zobaczcie, że tutaj jak wrócimy się
+do głównego widoku Gemini w dysku,
+07:54 mamy też po prawej stronie tę sekcję,
+co Gemini dzisiaj może zrobić.
+07:58 I to jest sekcja, którą warto
+odpalić sobie w każdym jednym narzędziu
+08:03 i zobaczyć jak to narzędzie może funkcjonować,
+jak Wam może pomóc w danym momencie.
+08:09 Pamiętajcie,
+że te narzędzia są ciągle rozwijane,
+08:12 więc to, co tutaj zobaczycie dzisiaj,
+08:15 może być zupełnie inne
+za tydzień, dwa, trzy tygodnie,
+08:18 więc warto regularnie
+rozwijać sobie tutaj tę listę
+08:21 i sprawdzić,
+czy ewentualnie coś nowego się pojawiło.
+08:24 Przykładowo jak kliknę na to,
+co Gemini może zrobić z folderami,
+08:33 to zobaczcie że mamy informację,
+że Gemini dzisiaj może podsumowywać,
+08:38 może dyskutować,
+może odzyskiwać fakty,
+08:41 może też
+przenosić i tworzyć pliki i foldery.
+08:45 Czyli na przykład możecie
+wykorzystać Gemini do tego,
+08:48 żeby Wam stworzyło strukturę folderów
+i odpowiednio poprzenosiło do niej pliki.
+08:53 Może też robić wyszukiwanie pomiędzy plikami
+08:56 i w najbliższej przyszłości
+tych możliwości organizacyjnych
+09:00 pojawi się tutaj o wiele, o wiele więcej,
+09:03 więc warto na bieżąco weryfikować te elementy.
+09:06 W tej lekcji dowiedzieliście się,
+co możecie robić w ramach dysku,
+09:09 jak możecie podsumowywać całe foldery,
+pliki, PDF-y czy wideo.
+09:13 W kolejnej lekcji przejdziemy
+już bezpośrednio do Dokumentów Google,
+09:18 a zaraz potem do Arkuszy, Prezentacji i Vidsów.

@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Bezpieczeństwo.txt",
+    "chunks_number": 4,
+    "segments_source_count": 48
+  },
+  "chunking_config": {
+    "initial_segments": 48,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 90.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:30",
+      "text": "Porozmawiajmy o bezpieczeństwie. Sztuczna inteligencja potrafi dziś wiele. Może mówić twoim głosem, tłumaczyć w locie na inny język, opowiadać historie, prowadzić narrację, ale z wielką mocą. No wiesz, bo głos to coś więcej niż dźwięk. To tożsamość, zaufanie, wiarygodność. Dlatego w Eleven Labs od początku istnienia firmy budujemy swoją technologię na trzech filarach. Bezpieczeństwo, przejrzystość, etyka. W Eleven Labs istnieje jasna polityka zero tolerancji wobec nadużyć. Zakazane są próby generacji, które służą dezinformacji, nienawiści, przemocy lub oszustwom. Nie zgadzamy się na generowanie rzeczy, które naruszają prawa autorskie lub prawa do wizerunku. Oraz takich, które mogą prowadzić do manipulacji emocjonalnej lub psychicznej. Na przykład fake newsy z głosem eksperta. Krótko mówiąc, nie możesz wygenerować wypowiedzi w stylu Morgana Freemana i opublikować jej tak, jakby była prawdziwa. Nie możesz udawać znanej osoby nawet dla zabawy, jeśli robisz to bez zgody. Pamiętaj, że musisz mieć zgodę osoby, której głos klonujesz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 9.0,
+          "text": "Porozmawiajmy o bezpieczeństwie."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 12.0,
+          "text": "Sztuczna inteligencja potrafi dziś wiele."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 23.0,
+          "text": "Może mówić twoim głosem, tłumaczyć w locie na inny język, opowiadać historie, prowadzić narrację, ale z wielką mocą."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 27.0,
+          "text": "No wiesz, bo głos to coś więcej niż dźwięk."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 31.0,
+          "text": "To tożsamość, zaufanie, wiarygodność."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 38.0,
+          "text": "Dlatego w Eleven Labs od początku istnienia firmy budujemy swoją technologię na trzech filarach."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 43.0,
+          "text": "Bezpieczeństwo, przejrzystość, etyka."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 48.0,
+          "text": "W Eleven Labs istnieje jasna polityka zero tolerancji wobec nadużyć."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 56.0,
+          "text": "Zakazane są próby generacji, które służą dezinformacji, nienawiści, przemocy lub oszustwom."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 63.0,
+          "text": "Nie zgadzamy się na generowanie rzeczy, które naruszają prawa autorskie lub prawa do wizerunku."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 67.0,
+          "text": "Oraz takich, które mogą prowadzić do manipulacji emocjonalnej lub psychicznej."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 71.0,
+          "text": "Na przykład fake newsy z głosem eksperta."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 79.0,
+          "text": "Krótko mówiąc, nie możesz wygenerować wypowiedzi w stylu Morgana Freemana i opublikować jej tak, jakby była prawdziwa."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 86.0,
+          "text": "Nie możesz udawać znanej osoby nawet dla zabawy, jeśli robisz to bez zgody."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 90.0,
+          "text": "Pamiętaj, że musisz mieć zgodę osoby, której głos klonujesz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 90.0,
+      "end_seconds": 172.0,
+      "start_time": "00:01:30",
+      "end_time": "00:02:52",
+      "text": "Musisz jasno oznaczać, że głos jest wygenerowany AI, gdy używasz go publicznie. Musisz korzystać z platformy zgodnie z jej przeznaczeniem. Do narracji, podcastów, dubbingu, edukacji – nie do manipulacji. W Eleven Labs obowiązuje regulamin oraz warunki korzystania, z którymi każdy użytkownik musi się zapoznać i je zaakceptować. A jak Eleven Labs chroni Ciebie i innych? AI Speech Classifier to nasze własne narzędzie, które potrafi z bardzo wysoką dokładnością rozpoznać, czy dany głos został wygenerowany przez AI, nawet jeśli brzmi naturalnie. Dzięki temu możliwe jest wykrywanie nadużyć, np. podszywania się. Możliwy jest audyt materiałów audio. Ochrona osób, których głosy mogą być wykorzystywane nielegalnie. Narzędzie to jest stale aktualizowane. Możesz z niego korzystać bezpośrednio i za darmo oraz działa w tle jako system prewencji. Każdy użytkownik, który chce tworzyć klony głosu, musi przejść proces weryfikacji, potwierdzenie zgody głosowej lub ręczne sprawdzenie przez zespół. Wszystkie projekty mogą być objęte moderacją, np. jeśli zgłoszona zostanie próba nadużycia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 97.0,
+          "text": "Musisz jasno oznaczać, że głos jest wygenerowany AI, gdy używasz go publicznie."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 100.0,
+          "text": "Musisz korzystać z platformy zgodnie z jej przeznaczeniem."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 106.0,
+          "text": "Do narracji, podcastów, dubbingu, edukacji – nie do manipulacji."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 116.0,
+          "text": "W Eleven Labs obowiązuje regulamin oraz warunki korzystania, z którymi każdy użytkownik musi się zapoznać i je zaakceptować."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 118.0,
+          "text": "A jak Eleven Labs chroni Ciebie i innych?"
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 131.0,
+          "text": "AI Speech Classifier to nasze własne narzędzie, które potrafi z bardzo wysoką dokładnością rozpoznać, czy dany głos został wygenerowany przez AI, nawet jeśli brzmi naturalnie."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 136.0,
+          "text": "Dzięki temu możliwe jest wykrywanie nadużyć, np. podszywania się."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 139.0,
+          "text": "Możliwy jest audyt materiałów audio."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 144.0,
+          "text": "Ochrona osób, których głosy mogą być wykorzystywane nielegalnie."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 147.0,
+          "text": "Narzędzie to jest stale aktualizowane."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 154.0,
+          "text": "Możesz z niego korzystać bezpośrednio i za darmo oraz działa w tle jako system prewencji."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 165.0,
+          "text": "Każdy użytkownik, który chce tworzyć klony głosu, musi przejść proces weryfikacji, potwierdzenie zgody głosowej lub ręczne sprawdzenie przez zespół."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 172.0,
+          "text": "Wszystkie projekty mogą być objęte moderacją, np. jeśli zgłoszona zostanie próba nadużycia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 172.0,
+      "end_seconds": 261.0,
+      "start_time": "00:02:52",
+      "end_time": "00:04:21",
+      "text": "Eleven Labs stosuje automatyczne i manualne filtry, które blokują lub oznaczają podejrzane działania. Eleven Labs działa zgodnie z najwyższymi standardami branży technologicznej i przepisami dotyczącymi ochrony danych osobowych. Posiadamy zgodność z RODO, wdrożone są procedury bezpieczeństwa danych. Posiadamy certyfikowaną infrastrukturę chmurową z mechanizmami szyfrowania dostępu. Prowadzimy też audyty i testy penetracyjne systemów. Dzięki temu możesz spokojnie pracować z treściami wrażliwymi, np. dla klientów korporacyjnych, edukacji czy medycyny. Na poziomie globalnym Eleven Labs wprowadza listę nazwisk, postaci i głosów, które są wyłączone z użycia. Są to m.in. politycy i urzędnicy państwowi, by uniknąć dezinformacji. Aktorzy i celebryci, którzy nie wyrazili zgody. Osoby, których głos był już wcześniej nadużywany. To oznacza, że nawet jeśli spróbujesz wygenerować te głosy, system nie pozwoli Ci tego zrobić. A jak możesz pomóc dbać o bezpieczeństwo? Ty też jesteś częścią tej odpowiedzialnej społeczności. Oznaczaj głosy jako AI generated w publikacjach. Ucz innych jako pionier, lider, edukator, twórca.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 181.0,
+          "text": "Eleven Labs stosuje automatyczne i manualne filtry, które blokują lub oznaczają podejrzane działania."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 189.0,
+          "text": "Eleven Labs działa zgodnie z najwyższymi standardami branży technologicznej i przepisami dotyczącymi ochrony danych osobowych."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 195.0,
+          "text": "Posiadamy zgodność z RODO, wdrożone są procedury bezpieczeństwa danych."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 201.0,
+          "text": "Posiadamy certyfikowaną infrastrukturę chmurową z mechanizmami szyfrowania dostępu."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 205.0,
+          "text": "Prowadzimy też audyty i testy penetracyjne systemów."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 214.0,
+          "text": "Dzięki temu możesz spokojnie pracować z treściami wrażliwymi, np. dla klientów korporacyjnych, edukacji czy medycyny."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 222.0,
+          "text": "Na poziomie globalnym Eleven Labs wprowadza listę nazwisk, postaci i głosów, które są wyłączone z użycia."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 228.0,
+          "text": "Są to m.in. politycy i urzędnicy państwowi, by uniknąć dezinformacji."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 232.0,
+          "text": "Aktorzy i celebryci, którzy nie wyrazili zgody."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 235.0,
+          "text": "Osoby, których głos był już wcześniej nadużywany."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 242.0,
+          "text": "To oznacza, że nawet jeśli spróbujesz wygenerować te głosy, system nie pozwoli Ci tego zrobić."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 246.0,
+          "text": "A jak możesz pomóc dbać o bezpieczeństwo?"
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 252.0,
+          "text": "Ty też jesteś częścią tej odpowiedzialnej społeczności."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 257.0,
+          "text": "Oznaczaj głosy jako AI generated w publikacjach."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 261.0,
+          "text": "Ucz innych jako pionier, lider, edukator, twórca."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 261.0,
+      "end_seconds": 290.0,
+      "start_time": "00:04:21",
+      "end_time": "00:04:50",
+      "text": "AI to potężne narzędzie, ale największe wrażenie robi wtedy, gdy używasz go mądrze. Zaufanie nie buduje się samym głosem. Buduje się odpowiedzialnością. Eleven Labs to firma, która od początku łączy innowacje z etyką i udowadnia, że AI może być bezpieczna, przejrzysta i ludzka. A Ty, jako użytkownik tej technologii, jesteś ambasadorem dobrych praktyk.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 268.0,
+          "text": "AI to potężne narzędzie, ale największe wrażenie robi wtedy, gdy używasz go mądrze."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 272.0,
+          "text": "Zaufanie nie buduje się samym głosem."
+        },
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 275.0,
+          "text": "Buduje się odpowiedzialnością."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 285.0,
+          "text": "Eleven Labs to firma, która od początku łączy innowacje z etyką i udowadnia, że AI może być bezpieczna, przejrzysta i ludzka."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 290.0,
+          "text": "A Ty, jako użytkownik tej technologii, jesteś ambasadorem dobrych praktyk."
+        }
+      ]
+    }
+  ]
+}

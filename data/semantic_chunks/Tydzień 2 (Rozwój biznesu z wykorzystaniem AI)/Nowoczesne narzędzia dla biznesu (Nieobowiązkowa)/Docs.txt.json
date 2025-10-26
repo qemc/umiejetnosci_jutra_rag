@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Docs.txt",
+    "chunks_number": 7,
+    "segments_source_count": 45
+  },
+  "chunking_config": {
+    "initial_segments": 45,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 72.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:12",
+      "text": "Używanie Gemini podczas tworzenia dokumentów jest jedną z najprzydatniejszych możliwości, jakie Gemini nam dzisiaj oferuje. Możemy to wykorzystywać na kilka różnych sposobów i pokażę Wam, jak możemy to zrobić, plus dorzucę moje rekomendacje oraz parę hintów, jak ja generuję dokumenty w taki sposób. Zobaczcie że odpalając nowy dokument możemy skorzystać z przycisków do wygenerowania całego dokumentu. Możemy użyć Help me write lub podobnie jak w Gmailu, Dysku i innych narzędziach. Tutaj u góry mamy dostępny side panel, w którym możemy w podobny sposób jak dotychczasowo dokonywać interakcji z różnymi elementami. Zacznijmy od tego pierwszego przycisku „Generate Document”. Klikając na niego pojawiają mi się różnego typu podpowiedzi, z których mogę skorzystać, lub pojawia mi się okienko, w którym mogę wpisać prompta i pamiętajcie, że w tym miejscu również możemy za pomocą małpki odwoływać się do innych dokumentów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "Używanie Gemini podczas tworzenia dokumentów jest jedną z najprzydatniejszych możliwości, jakie Gemini nam dzisiaj oferuje."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 27.0,
+          "text": "Możemy to wykorzystywać na kilka różnych sposobów i pokażę Wam, jak możemy to zrobić, plus dorzucę moje rekomendacje oraz parę hintów, jak ja generuję dokumenty w taki sposób."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 36.0,
+          "text": "Zobaczcie że odpalając nowy dokument możemy skorzystać z przycisków do wygenerowania całego dokumentu."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 42.0,
+          "text": "Możemy użyć Help me write lub podobnie jak w Gmailu, Dysku i innych narzędziach."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 51.0,
+          "text": "Tutaj u góry mamy dostępny side panel, w którym możemy w podobny sposób jak dotychczasowo dokonywać interakcji z różnymi elementami."
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 55.0,
+          "text": "Zacznijmy od tego pierwszego przycisku „Generate Document”."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 72.0,
+          "text": "Klikając na niego pojawiają mi się różnego typu podpowiedzi, z których mogę skorzystać, lub pojawia mi się okienko, w którym mogę wpisać prompta i pamiętajcie, że w tym miejscu również możemy za pomocą małpki odwoływać się do innych dokumentów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 72.0,
+      "end_seconds": 151.0,
+      "start_time": "00:01:12",
+      "end_time": "00:02:31",
+      "text": "Czyli przykładowo mogę powiedzieć… Wygeneruj podsumowanie dla działu marketingu odnośnie tego, jak mogą używać promptów w Gemini, żeby osiągnąć najlepsze efekty. I zobaczcie, że wstawiłem małpkę i podlinkowałem do tego dokumentu prompting guide, który Wam pokazywałem w poprzedniej lekcji. Klikając Create, Gemini przejdzie do zbierania informacji, do przygotowywania ich odpowiednio i wygeneruje nam za chwilę pełen dokument traktujący o tym zakresie, o który poprosiliśmy. W tak wygenerowanym dokumencie zobaczycie u góry obrazek, który się pojawił dla wizualizacji. Mamy tytuł, mamy wprowadzenie, mamy rozpisane, jak pisać efektywne prompty i jaka składnia powinna być zawarta.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 112.0,
+          "text": "Czyli przykładowo mogę powiedzieć… Wygeneruj podsumowanie dla działu marketingu odnośnie tego, jak mogą używać promptów w Gemini, żeby osiągnąć najlepsze efekty."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 120.0,
+          "text": "I zobaczcie, że wstawiłem małpkę i podlinkowałem do tego dokumentu prompting guide, który Wam pokazywałem w poprzedniej lekcji."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 135.0,
+          "text": "Klikając Create, Gemini przejdzie do zbierania informacji, do przygotowywania ich odpowiednio i wygeneruje nam za chwilę pełen dokument traktujący o tym zakresie, o który poprosiliśmy."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 141.0,
+          "text": "W tak wygenerowanym dokumencie zobaczycie u góry obrazek, który się pojawił dla wizualizacji."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 151.0,
+          "text": "Mamy tytuł, mamy wprowadzenie, mamy rozpisane, jak pisać efektywne prompty i jaka składnia powinna być zawarta."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 151.0,
+      "end_seconds": 229.0,
+      "start_time": "00:02:31",
+      "end_time": "00:03:49",
+      "text": "Mamy podane tipy, mamy przykładowe use case dla marketingu, czyli w formie tabelki przykładowo powiedział nam, jak używać generowania poprzez planowanie strategii marki, jak używać brainstormowania przykładowo itd. I mamy wypisane wszystkie use case’y. To jest jedna z fajnych opcji i przykładów, jak możemy nie zaczynać od pustej kartki, co jest zazwyczaj najcięższe, żeby zastanowić się, jak dany dokument powinien wyglądać, tylko możemy za pomocą Gemini'a wygenerować sobie już jakiś pierwszy wzór dokumentu. I teraz, zobaczcie, mając tą treść, będzie nam o wiele łatwiej przejść przez nią i wprowadzić poprawki lub dopisać kolejne rozdziały, niż tworzyć taki dokument od podstaw i zastanawiać się nad jego strukturą i nad tym, co mamy do niego dodatkowo dopisać. Teraz, będąc w tym dokumencie, możemy wykorzystywać dodatkowe funkcjonalności, jak przykładowo to Help Me Write, które Wam przed chwilą pokazywałem. Teraz, jak już nie mamy pustego dokumentu, to pojawi nam się to albo w formie podpowiedzi wciśnij „Alt+W” na klawiaturze, żeby się odwołać, albo w formie tutaj tej ikony po prawej stronie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 170.0,
+          "text": "Mamy podane tipy, mamy przykładowe use case dla marketingu, czyli w formie tabelki przykładowo powiedział nam, jak używać generowania poprzez planowanie strategii marki, jak używać brainstormowania przykładowo itd."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 173.0,
+          "text": "I mamy wypisane wszystkie use case’y."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 190.0,
+          "text": "To jest jedna z fajnych opcji i przykładów, jak możemy nie zaczynać od pustej kartki, co jest zazwyczaj najcięższe, żeby zastanowić się, jak dany dokument powinien wyglądać, tylko możemy za pomocą Gemini'a wygenerować sobie już jakiś pierwszy wzór dokumentu."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 208.0,
+          "text": "I teraz, zobaczcie, mając tą treść, będzie nam o wiele łatwiej przejść przez nią i wprowadzić poprawki lub dopisać kolejne rozdziały, niż tworzyć taki dokument od podstaw i zastanawiać się nad jego strukturą i nad tym, co mamy do niego dodatkowo dopisać."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 217.0,
+          "text": "Teraz, będąc w tym dokumencie, możemy wykorzystywać dodatkowe funkcjonalności, jak przykładowo to Help Me Write, które Wam przed chwilą pokazywałem."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 229.0,
+          "text": "Teraz, jak już nie mamy pustego dokumentu, to pojawi nam się to albo w formie podpowiedzi wciśnij „Alt+W” na klawiaturze, żeby się odwołać, albo w formie tutaj tej ikony po prawej stronie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 229.0,
+      "end_seconds": 317.0,
+      "start_time": "00:03:49",
+      "end_time": "00:05:17",
+      "text": "Klikając na to mogę zadać prompta i mogę powiedzieć przykładowo… Przygotuj maila odnośnie powyższej treści, którą wyślę działowi marketingu. Na bazie tego Gemini zrozumie, co wcześniej opisywaliśmy i zobaczcie, że zaproponuje mi strukturę maila. W tej strukturze maila mamy zaadresowane osoby, które ewentualnie będą wstawione do maila, mamy zaadresowaną tę treść. Mogę wcisnąć Insert lub mogę wcisnąć tutaj na dole okno Refine i powiedzieć, że w ramach tego promptu chciałbym, żeby coś było np. dłuższe, więcej treści, bardziej opisane itd. lub za pomocą refine wybrać, czy to ma być skrócone, rozpisane, bardziej formalne, bardziej casualowe, czy ma być wypunktowane, podsumowane czy ponownie. Kliknę przykładowo „Elaborate”, żeby nam ewentualnie rozpisało się dłużej. Widzimy, że mamy tutaj drugą formę maila, która już jest zdecydowanie dłuższa, ale widzimy, że zgubił format mailowy, który mieliśmy wcześniej. Jeżeli to nas interesuje, to ok.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 257.0,
+          "text": "Klikając na to mogę zadać prompta i mogę powiedzieć przykładowo… Przygotuj maila odnośnie powyższej treści, którą wyślę działowi marketingu."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 264.0,
+          "text": "Na bazie tego Gemini zrozumie, co wcześniej opisywaliśmy i zobaczcie, że zaproponuje mi strukturę maila."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 273.0,
+          "text": "W tej strukturze maila mamy zaadresowane osoby, które ewentualnie będą wstawione do maila, mamy zaadresowaną tę treść."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 295.0,
+          "text": "Mogę wcisnąć Insert lub mogę wcisnąć tutaj na dole okno Refine i powiedzieć, że w ramach tego promptu chciałbym, żeby coś było np. dłuższe, więcej treści, bardziej opisane itd. lub za pomocą refine wybrać, czy to ma być skrócone, rozpisane, bardziej formalne, bardziej casualowe, czy ma być wypunktowane, podsumowane czy ponownie."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 306.0,
+          "text": "Kliknę przykładowo „Elaborate”, żeby nam ewentualnie rozpisało się dłużej."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 314.0,
+          "text": "Widzimy, że mamy tutaj drugą formę maila, która już jest zdecydowanie dłuższa, ale widzimy, że zgubił format mailowy, który mieliśmy wcześniej."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 317.0,
+          "text": "Jeżeli to nas interesuje, to ok."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 317.0,
+      "end_seconds": 382.0,
+      "start_time": "00:05:17",
+      "end_time": "00:06:22",
+      "text": "Jeżeli nie, możemy zawsze wrócić się do poprzedniej wersji i za pomocą poprzedniej wersji przykładowo wcisnąć insert i teraz doedytować sobie ewentualnie tę treść. W ramach tej treści, jeżeli chciałbym dodać przykładowo nowy akapit, mogę wstawić też tutaj entery, mogę odwołać się do paska po prawej stronie i mogę przykładowo tutaj powiedzieć – odwołaj się do pliku, z którym wcześniej pracowaliśmy i znajdź mi top 10 wskazówek jakie powinienem zastosować żeby pisać lepsze prompty. I mogę to też bezpośrednio wstawić do tego maila. Lub mogę w tym punkcie znowu odwołać się do Gemów i być może mogę sobie stworzyć Gema, który będzie prompting master. Dodać mu do konstrukcji tworzenia Gema ten dokument i być może jakieś inne dokumenty o promptowaniu, które gdzieś mam. I na bazie tego za każdym razem, kiedy odpytam takiego Gema, to będzie w stanie mi wygenerować dowolnego rodzaju prompty, wspomóc mnie, podpowiedzieć jak mogę prompty tworzyć, pisać itd. Możliwości mamy dużo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 327.0,
+          "text": "Jeżeli nie, możemy zawsze wrócić się do poprzedniej wersji i za pomocą poprzedniej wersji przykładowo wcisnąć insert i teraz doedytować sobie ewentualnie tę treść."
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 350.0,
+          "text": "W ramach tej treści, jeżeli chciałbym dodać przykładowo nowy akapit, mogę wstawić też tutaj entery, mogę odwołać się do paska po prawej stronie i mogę przykładowo tutaj powiedzieć – odwołaj się do pliku, z którym wcześniej pracowaliśmy i znajdź mi top 10 wskazówek jakie powinienem zastosować żeby pisać lepsze prompty."
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 353.0,
+          "text": "I mogę to też bezpośrednio wstawić do tego maila."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 362.0,
+          "text": "Lub mogę w tym punkcie znowu odwołać się do Gemów i być może mogę sobie stworzyć Gema, który będzie prompting master."
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 370.0,
+          "text": "Dodać mu do konstrukcji tworzenia Gema ten dokument i być może jakieś inne dokumenty o promptowaniu, które gdzieś mam."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 380.0,
+          "text": "I na bazie tego za każdym razem, kiedy odpytam takiego Gema, to będzie w stanie mi wygenerować dowolnego rodzaju prompty, wspomóc mnie, podpowiedzieć jak mogę prompty tworzyć, pisać itd."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 382.0,
+          "text": "Możliwości mamy dużo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 382.0,
+      "end_seconds": 472.0,
+      "start_time": "00:06:22",
+      "end_time": "00:07:52",
+      "text": "Tu po prawej stronie w side panelu możemy też ewentualnie generować sobie obrazy, więc jeżeli przykładowo chciałbym, żeby ten mail nie był taki suchy, smutny i o promptowaniu, tylko chciałbym tutaj dorzucić jakiegoś słodkiego pudelka, to mogę po prostu wpisać wygeneruj obrazek pudla. Poczekamy kilka sekund i po chwili będę miał obraz, który będę mógł wstawić bezpośrednio do treści dokumentu. Nawet 4 dostałem. Ten wygląda najpodobniej do pudelka Nutki, która jest moim pudelkiem i mamy już wrzucony taki obrazek. Mam maila gotowego. Jeżeli chcę go wysłać, mogę kliknąć Preview in Gmail i już z tej pozycji wysłać do kogokolwiek bym chciał. Dodatkowo możecie zauważyć, że pracując na tym dokumencie ujawniła nam się inna funkcjonalność. Funkcjonalność, która nie jest funkcjonalnością bezpośrednio dokumentów, ale będzie dostępna dla Waszych administratorów i będzie działała na przestrzeni wszystkich dokumentów na Dysku Google, arkuszy, prezentacji i tak dalej. Zobaczcie, że dokument, w którym pracujemy ma tutaj na dole teraz taką etykietę zieloną oznaczającą public i pojawiła się dodatkowo informacja, że została automatycznie zaaplikowana etykieta, że ten dokument jest publiczny.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 408.0,
+          "text": "Tu po prawej stronie w side panelu możemy też ewentualnie generować sobie obrazy, więc jeżeli przykładowo chciałbym, żeby ten mail nie był taki suchy, smutny i o promptowaniu, tylko chciałbym tutaj dorzucić jakiegoś słodkiego pudelka, to mogę po prostu wpisać wygeneruj obrazek pudla."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 415.0,
+          "text": "Poczekamy kilka sekund i po chwili będę miał obraz, który będę mógł wstawić bezpośrednio do treści dokumentu."
+        },
+        {
+          "start_seconds": 415.0,
+          "end_seconds": 417.0,
+          "text": "Nawet 4 dostałem."
+        },
+        {
+          "start_seconds": 417.0,
+          "end_seconds": 426.0,
+          "text": "Ten wygląda najpodobniej do pudelka Nutki, która jest moim pudelkiem i mamy już wrzucony taki obrazek."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 428.0,
+          "text": "Mam maila gotowego."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 435.0,
+          "text": "Jeżeli chcę go wysłać, mogę kliknąć Preview in Gmail i już z tej pozycji wysłać do kogokolwiek bym chciał."
+        },
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 440.0,
+          "text": "Dodatkowo możecie zauważyć, że pracując na tym dokumencie ujawniła nam się inna funkcjonalność."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 454.0,
+          "text": "Funkcjonalność, która nie jest funkcjonalnością bezpośrednio dokumentów, ale będzie dostępna dla Waszych administratorów i będzie działała na przestrzeni wszystkich dokumentów na Dysku Google, arkuszy, prezentacji i tak dalej."
+        },
+        {
+          "start_seconds": 454.0,
+          "end_seconds": 472.0,
+          "text": "Zobaczcie, że dokument, w którym pracujemy ma tutaj na dole teraz taką etykietę zieloną oznaczającą public i pojawiła się dodatkowo informacja, że została automatycznie zaaplikowana etykieta, że ten dokument jest publiczny."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 472.0,
+      "end_seconds": 545.0,
+      "start_time": "00:07:52",
+      "end_time": "00:09:05",
+      "text": "To zadziało się, ponieważ w konsoli administracyjnej mam model AI, który nauczyłem na bazie moich plików, które pliki są dla mnie publiczne, które pliki są dla mnie poufne. Więc administratorzy w ramach waszej organizacji mogą jak najbardziej nauczyć swój własny model i takiemu modelowi mogą powiedzieć, jak powinien traktować pliki na przyszłość, dzięki czemu model automatycznie będzie rozpoznawał, bazując na treści danego dokumentu, czy to są treści poufne i na przykład będzie blokował możliwość udostępniania takich treści poza organizację, dzięki czemu Wasze dane będą o wiele bezpieczniejsze. Funkcjonalności w dokumentach wydają się dość proste, ale jak będziecie tworzyć złożone, długie dokumenty i będziecie wykorzystywać side panel do dodatkowych analiz, do wstawiania snippetów z innych dokumentów, czy budowania kolejnych paragrafów, ich poprawiania i tak dalej, to zobaczycie, że ta prosta funkcjonalność użyta wielokrotnie, zaoszczędzi Wam ogrom czasu. A tymczasem przełączamy się do arkuszy i zobaczymy, co możemy przeanalizować, wygenerować i zbadać za pomocą Gemini.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 487.0,
+          "text": "To zadziało się, ponieważ w konsoli administracyjnej mam model AI, który nauczyłem na bazie moich plików, które pliki są dla mnie publiczne, które pliki są dla mnie poufne."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 515.0,
+          "text": "Więc administratorzy w ramach waszej organizacji mogą jak najbardziej nauczyć swój własny model i takiemu modelowi mogą powiedzieć, jak powinien traktować pliki na przyszłość, dzięki czemu model automatycznie będzie rozpoznawał, bazując na treści danego dokumentu, czy to są treści poufne i na przykład będzie blokował możliwość udostępniania takich treści poza organizację, dzięki czemu Wasze dane będą o wiele bezpieczniejsze."
+        },
+        {
+          "start_seconds": 515.0,
+          "end_seconds": 540.0,
+          "text": "Funkcjonalności w dokumentach wydają się dość proste, ale jak będziecie tworzyć złożone, długie dokumenty i będziecie wykorzystywać side panel do dodatkowych analiz, do wstawiania snippetów z innych dokumentów, czy budowania kolejnych paragrafów, ich poprawiania i tak dalej, to zobaczycie, że ta prosta funkcjonalność użyta wielokrotnie, zaoszczędzi Wam ogrom czasu."
+        },
+        {
+          "start_seconds": 540.0,
+          "end_seconds": 545.0,
+          "text": "A tymczasem przełączamy się do arkuszy i zobaczymy, co możemy przeanalizować, wygenerować i zbadać za pomocą Gemini."
+        }
+      ]
+    }
+  ]
+}

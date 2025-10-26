@@ -1,0 +1,52 @@
+00:06 Mamy już piękny landing page,
+00:08 ale żeby był użyteczny,
+musi spełniać swoje podstawowe zadanie –
+00:11 zbierać kontakty
+do potencjalnych użytkowników i beta testerów.
+00:16 Zobaczmy, jak możemy to zrobić,
+zaczynając od najprostszej metody -
+00:20 Formularzy Google.
+00:22 Prawie każdy z nas
+kiedyś korzystał z Formularzy Google,
+00:26 darmowego narzędzia
+do tworzenia formularzy, ankiet i quizów.
+00:30 Stworzenie takiego formularza
+zajmuje dosłownie minutę.
+00:39 Tworząc Formularz Google
+możemy zapisywać nasze odpowiedzi do spreadsheets,
+00:46 czyli w momencie,
+kiedy udostępnimy link dowolnej osobie,
+00:51 ona może wypełnić formularz
+i te odpowiedzi spływają do spreadsheeta.
+00:56 Kluczowe jest to, że Google Forms
+00:59 pozwala nam osadzić ten formularz
+na dowolnej stronie internetowej.
+01:03 Nie tylko za pomocą linku.
+01:05 Wystarczy skopiować ten fragment kodu
+01:12 i poprosić Loveable, aby umieścił go
+w odpowiednim miejscu na naszej stronie.
+01:16 Wpisuję następujące polecenie,
+czyli proszę, aby w momencie,
+01:22 gdy użytkownik kliknie
+„Start your free trial” przycisk,
+01:26 żeby wyświetlił okno,
+w którym będzie osadzone Google Form.
+01:31 W tym celu kopiuję ten fragment kodu
+i również podaję go do Lovable.
+01:50 Sprawdźmy, czy działa.
+01:52 Klikam przycisk „Start your free trial” i gotowe.
+01:56 Wyświetla nam się okienko z naszym formularzem.
+02:00 Formularz jest na stronie i działa.
+02:03 Spróbujmy zostawić maila.
+02:15 I proszę, formularz
+jest na stronie i działa poprawnie.
+02:19 Jest to super szybkie i darmowe rozwiązanie.
+02:22 Ma ono oczywiście swoje ograniczenie,
+02:24 ponieważ widzimy,
+że jest to zewnętrzny element,
+02:28 niekoniecznie wpisujący się
+w estetykę naszej strony.
+02:32 No ale skoro
+już potrafimy stworzyć tak zaawansowane rzeczy,
+02:36 możemy podpiąć własną bazę danych
+i zaraz przejdziemy sobie to krok po kroku.

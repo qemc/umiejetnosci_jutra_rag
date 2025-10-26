@@ -1,0 +1,180 @@
+00:06 Dzień dobry Państwu,
+tu znowu Bartosz Majewski z Casbeg.
+00:09 Zapraszam Was do kolejnej lekcji
+o automatyzacji i AI w sprzedaży.
+00:14 Tym razem będziemy sprawdzać
+proste dokumenty za pomocą Gemini.
+00:19 Zaczynajmy.
+00:20 Przygotowałem Wam specjalny dokument umowy
+o zachowaniu poufności, w skrócie NDA.
+00:28 Wrzucimy go do Gemini z odpowiednim promptem,
+żeby go sprawdzić.
+00:32 Przygotowałem sobie również prompt,
+więc po prostu go wkleję.
+00:36 Dam Wam chwilę na to,
+żebyście go przeczytali.
+00:40 Zwróćcie uwagę,
+że ja go wrzucam bez czytania,
+00:44 więc mam mniej więcej tyle samo kontekstu co Wy.
+00:51 PDF, więc myśli troszeczkę dłużej,
+00:53 ale zwróćcie uwagę,
+kilka sekund i zaczyna generować tekst.
+00:58 Zawsze robi na mnie wrażenie ta prędkość.
+01:02 Proszę bardzo,
+już znalazł jakieś czerwone flagi.
+01:04 Żartobliwe postanowienia.
+01:06 Dokument zawiera humorystyczne klauzule?
+01:12 Poważne długi karmiczne?
+01:14 Obowiązki publikowania memów z kotem
+przez 30 dni w mediach społecznościowych?
+01:20 I rezygnacji z kawy i ciasteczek?
+01:23 Pojawieniu się chóru
+krasnoludów śpiewających piosenki o poufności?
+01:28 Faktycznie dużo tych czerwonych flag
+i one faktycznie są bardzo nietypowe.
+01:32 Może spróbujmy go dopytać,
+bo pisze po prostu dziwne rzeczy,
+01:38 a my nie czytaliśmy tej umowy,
+01:40 więc niech on,
+jak już zadziałał jak taki radiolog,
+01:44 który prześwietla ten NDA,
+to powiedzmy mu jak zwykle, że nie rozumiemy.
+01:51 Wytłumacz mi to prościej.
+01:56 O co chodzi z tymi krasnoludami,
+02:01 które śpiewają chórem?
+02:13 No proszę.
+02:14 I rzeczywiście,
+ja oczywiście pisałem tę umowę,
+02:18 a właściwie pisałem ją
+we współpracy z dużym modelem językowym
+02:22 i pomyślałem,
+że dodam tam klauzule humorystyczne.
+02:26 On to świetnie wyłapał,
+aczkolwiek spróbujmy jeszcze skłonić go do tego,
+02:32 żeby wytłumaczył nam to jeszcze prościej,
+02:34 bo przecież my nie jesteśmy prawnikami.
+02:37 Użyjmy mojego ulubionego chwytu retorycznego,
+czyli dwunastolatka.
+02:42 Wytłumacz mi to,
+jakbym był dwunastolatkiem.
+02:51 Jakby było w grze wideo
+albo na zasadach zabawy.
+02:56 Zasada pierwsza nie zdradzaj tajemnic.
+02:59 Kara jeden
+musisz zapłacić sto tysięcy za każdym razem.
+03:02 No i analogia gier jest bardzo dobrą analogią.
+03:07 I znowu, bardzo fajnie –
+03:10 moja rada dla ciebie, powiedz klientowi,
+że umowa jest super,
+03:13 ale wolisz, żeby usunął
+te żartobliwe zasady o kotach i krasnoludach.
+03:17 Żeby umowa była poważna,
+jak na biznes przystało.
+03:20 No dobrze powiedziane.
+03:22 Ale powiedzmy, że my nie znamy się na prawie
+i nie mamy ochoty zajmować się tego typu sprawami,
+03:27 a w ogóle to nasz szef sprzedaży powiedział,
+03:29 że jak mamy wątpliwości,
+to powinniśmy zasuwać do prawnika.
+03:32 OK. Napiszmy mu więc,
+napisz mi e-mail do prawnika,
+03:39 z którym chciałbym skonsultować te zapisy.
+03:51 Całkiem profesjonalnie brzmiący e-mail
+03:55 i pewnie ten prawnik
+zrobiłby jeszcze lepszą robotę,
+03:59 gdybyśmy mu powiedzieli o tym,
+żeby nam napisał
+04:06 czerwone flagi, które zidentyfikował.
+04:13 Ale jeszcze lepiej,
+04:18 jakby to było właśnie
+z odniesieniami do konkretnych paragrafów
+04:22 i bez błędów.
+04:25 Znowu pewnie mija kilka sekund
+04:29 i proszę bardzo,
+już mail ma swoją strukturę.
+04:34 Co prawda jeszcze się nie odniósł do paragrafów,
+ale to już mu pominiemy.
+04:38 OK, przyjmijmy na potrzeby tej dyskusji,
+że my wysłaliśmy ten e-mail do tego prawnika,
+04:45 ale niestety przyszedł do nas autoresponder,
+04:47 a my musimy to NDA podpisać szybciutko.
+04:50 Więc choć wiemy,
+że nie powinniśmy liczyć na LLM-a w 100%,
+04:56 tam gdzie nie mamy gustu do tego, żeby ocenić,
+04:59 czy to, co on przygotowuje, jest dobre,
+05:02 no bo on oczywiście może się pomylić,
+on może halucynować, może coś przeoczyć.
+05:06 Ale wiecie co?
+05:07 Ludzie też mogą się mylić.
+05:09 Więc napiszemy tutaj jeszcze jedną rzecz.
+05:10 Mianowicie napiszemy,
+że mój prawnik jest na urlopie.
+05:17 Napisz e-mail do klienta,
+by zmienił te zapisy.
+05:30 Może zaproponuj brzmienie alternatywne.
+05:44 I oczywiście takich rzeczy nie róbcie,
+bo w pełni nie możecie liczyć na model językowy.
+05:49 Ale jak będziecie kiedyś pod ścianą,
+to może przymknijcie na to oko,
+05:54 ale pamiętajcie,
+że to się wiąże z dodatkowym ryzykiem.
+05:57 No i widzicie,
+że znowu napisał bardzo, bardzo dobrego maila.
+06:00 Okej, to wróćmy do pewnego rodzaju podsumowania.
+06:04 Pamiętajcie, LLM-y mogą się pomylić,
+one mogą halucynować, mogą coś przeoczyć.
+06:11 I wiecie co, ludzie też mogą się mylić,
+06:14 więc i na jednym,
+i na drugim nie można w stu procentach polegać.
+06:17 Jednak jak widzicie w przypadku tej demonstracji,
+on naprawdę dużo potrafi
+06:23 i samo to, że on spowodował,
+trochę właśnie jak radiolog,
+06:26 że my lepiej zrozumieliśmy problemy,
+które tkwiły w tym dokumencie,
+06:31 ma ogromną wartość.
+06:32 Bo może i tak musimy
+skorzystać z usług prawnika,
+06:35 ale na przykład
+spotkanie będzie o godzinę krótsze.
+06:37 Może skasują nas za to godzinę mniej,
+06:40 bo większość prawników
+rozlicza się jednak w modelu godzinowym.
+06:44 To jednak nie skraca godzin, to skraca dni,
+06:47 bo przyjmijmy, że rozwiązanie sprawy
+06:51 w sposób bez wparcia Gemini'a
+zajmuje dwie godziny.
+06:56 To jeżeli tego typu narzędzie
+potrafi nam zredukować ten czas powiedzmy o 80%
+07:01 albo licząc z prawnikiem o 50%,
+07:03 to szansa na to, że znajdziemy
+kilkanaście minut albo godzinę do końca dnia,
+07:08 jest większa niż na to,
+że znajdziemy dwie godziny.
+07:13 Może mamy akurat gorący czas
+i na przykład nasz kalendarz jest pełen spotkań
+07:18 i następny trwający dwie godziny przedział
+w kalendarzu mamy za cztery dni.
+07:22 Może jest tak, że teraz da się
+wszystkie dokumenty w waszej firmie,
+07:27 w relacjach z klientami,
+takie jak umowy, takie jak NDA,
+07:30 da się procesować w trybie do końca dnia.
+07:33 Zwróćcie uwagę, jaki jest główny wątek
+poruszany przeze mnie, jak i Jacka.
+07:38 Skupcie się na klientach
+07:40 i na prędkości
+i na doświadczeniu tego klienta.
+07:43 Nie na tym wszystkim, co jest dookoła,
+co odciąga nas od meritum naszej pracy.
+07:48 Nie na biurokracji,
+nie na uzupełnianiu CRM-a,
+07:51 nie na obiegu dokumentacji.
+07:53 To wszystko są rzeczy, które trzeba
+eliminować albo redukować za pomocą technologii,
+07:57 na przykład takie jak duże modele językowe.
+08:00 To wszystko w tej lekcji.
+08:02 Jeśli macie pytania, to jestem w social mediach
+dostępny jako Bartosz Majewski.
+08:06 Pozdrawiam Was serdecznie
+i dziękuję za Waszą uwagę.

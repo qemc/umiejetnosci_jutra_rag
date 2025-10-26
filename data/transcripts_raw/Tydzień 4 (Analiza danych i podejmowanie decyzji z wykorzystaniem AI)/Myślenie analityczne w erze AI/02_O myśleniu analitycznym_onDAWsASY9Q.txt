@@ -1,0 +1,1051 @@
+00:06 Dzień dobry wszystkim.
+00:07 Cieszę się,
+że widzimy się na kolejnej lekcji naszego kursu.
+00:11 Na naszej pierwszej lekcji,
+którą mam nadzieję wszyscy pamiętacie,
+00:15 położyliśmy fundamenty
+pod całą naszą podróż po świecie AI.
+00:19 Mówiliśmy o tym,
+że AI to nie magia, a potężne narzędzie.
+00:24 I jak każde narzędzie,
+wymaga ono odpowiednich umiejętności,
+00:28 żeby efektywnie z niego korzystać.
+00:30 Podkreślałem wtedy,
+i chcę to też zrobić ponownie,
+00:33 że kluczową umiejętnością
+00:35 nie tylko w przypadku AI,
+ale ogólnie pojętego prowadzenia biznesu,
+00:39 jest tak zwane analityczne myślenie.
+00:43 To właśnie ono
+pozwala nam zadawać właściwe pytania,
+00:47 krytycznie oceniać odpowiedzi,
+które uzyskujemy od AI
+00:50 i co najważniejsze podejmować mądre decyzje.
+00:54 Zajmiemy się
+nie tylko samym myśleniem analitycznym,
+00:57 ale też kluczowymi zasadami analizy danych.
+01:00 Pokażę Wam, jak wykorzystywać te zasady
+do podejmowania lepszych decyzji
+01:04 i do efektywnego osiągania celów.
+01:07 Oczywiście zasady te są dość uniwersalne.
+01:10 Można je stosować swobodnie
+zarówno w życiu prywatnym, jak i zawodowym.
+01:14 W tej lekcji
+będę się skupiał na kwestiach biznesowych,
+01:17 ale na pewno przekonacie się,
+jak łatwo można przełożyć te rozważania
+01:22 na każdy aspekt życia.
+01:24 Gotowi?
+No to startujemy.
+01:26 Zacznijmy od wyjaśnienia sobie
+jednej fundamentalnej kwestii,
+01:29 bo jest to w tej chwili
+dla nas wszystkich super istotne.
+01:32 Co tak naprawdę jest tym paliwem,
+które staje się motorem sukcesu
+01:36 większości firm w naszych czasach?
+01:39 Odpowiedź jest jedna
+i jest to kapitał intelektualny.
+01:42 Kapitał intelektualny ma swoje filary,
+a co się na nie składa?
+01:48 Przede wszystkim ludzie – ludzie w organizacji.
+01:51 Mam tu na myśli ich wiedzę,
+umiejętności, doświadczenie,
+01:55 kreatywność, innowacyjność,
+zaangażowanie i zdolności.
+01:58 Można powiedzieć,
+że to wszystko, co oni mają w głowach.
+02:02 Z kolei drugi filar,
+taki główny filar kapitału intelektualnego,
+02:05 to kwestie strukturalne, czyli procesy.
+02:08 Pamiętacie nasze podejście
+do systemowego nauczania AI, prawda?
+02:13 To właśnie to jest też proces.
+02:14 Dalej w tych strukturalnych kwestiach
+mamy takie rzeczy jak właśnie technologie.
+02:21 Na pewno wiecie teraz, co mam na myśli.
+02:23 Oraz uwaga – dane.
+02:26 Zanim przejdziemy dalej i wyjaśnimy,
+02:29 dlaczego dane są aż tak kluczowe
+dla kapitału intelektualnego i sukcesu firmy,
+02:35 zatrzymajmy się na chwilę
+i uporządkujmy sobie takie podstawowe pojęcia,
+02:40 bo kiedy mówimy dane, to tak naprawdę
+o czym właściwie konkretnie mówimy?
+02:44 Co tutaj mamy na myśli?
+02:47 Dane to nie jest jakiś jednolity byt.
+02:49 Możemy je podzielić na różne rodzaje
+i możemy je też pozyskiwać z różnych źródeł.
+02:55 I tutaj rozumienie tego jest bardzo ważne.
+02:57 Dlaczego?
+02:58 Bo różne rodzaje danych
+wymagają różnych metod analizy,
+03:02 a różne źródła
+mają różny poziom wiarygodności i dostępności.
+03:06 Przyjrzyjmy się zatem najpierw
+tym rodzajom danych.
+03:11 Możemy wyróżnić na przykład dane ilościowe.
+03:14 To dane,
+które można wyrazić liczbowo.
+03:17 Co to może na przykład być?
+03:19 Na przykład przychody ze sprzedaży
+03:21 albo liczba klientów,
+wiek użytkowników, czas spędzony na stronie,
+03:26 wyniki pomiarów,
+takie jak temperatura czy wilgotność.
+03:29 To wszystko są dane ilościowe.
+03:32 Z kolei mamy też dane jakościowe.
+03:34 Te dane opisują cechy, właściwości,
+których nie da się łatwo zmierzyć liczbowo.
+03:39 Jakie to mogą być dane?
+03:41 Na przykład opinie klientów wyrażone w ankietach,
+03:44 opisy produktów,
+treści postów w mediach społecznościowych,
+03:47 różne kategorie jak kolor
+czy na przykład typ produktu.
+03:51 Warto dodać, że dane jakościowe
+są często analizowane za pomocą metod
+03:55 takich jak analiza treści czy analiza sentymentu.
+03:58 O tej ostatniej
+mówiliśmy przy okazji też omawiania AI.
+04:03 Jeśli mówimy o danych,
+04:05 to warto też dodać,
+że dzielą się one na różne typy.
+04:09 Główne z nich dzielą się na dane
+tzw. ustrukturyzowane i nieustrukturyzowane.
+04:17 Wyobraźcie sobie tabelkę w Excelu,
+wiersze, kolumny, wszystko na swoim miejscu.
+04:23 To właśnie są dane ustrukturyzowane.
+04:25 Gdzie je spotkacie?
+04:26 W bazach danych, takich jak SQL,
+w arkuszach kalkulacyjnych, w plikach CSV.
+04:31 A wiecie co jest w nich fajnego?
+04:33 Że bardzo łatwo się je przeszukuje i analizuje.
+04:37 Właśnie dlatego, że są to dane uporządkowane.
+04:40 Z kolei dane nieustrukturyzowane to dane,
+które nie mają żadnej określonej formy.
+04:45 Co to może być?
+04:46 Pomyślcie o mailach, które piszecie
+04:49 albo o dokumentach tekstowych,
+o postach na blogu, o zdjęciach,
+04:54 o filmach na YouTube
+albo o nagranych dźwiękach.
+04:58 Nawet dane z różnych czujników,
+np. z tych wszystkich urządzeń Internetu rzeczy.
+05:04 To też dane nieustrukturyzowane.
+05:07 Widzicie tutaj
+jak duża jest różnorodność danych, prawda?
+05:11 Analiza takich danych nieustrukturyzowanych
+jest znacznie trudniejsza.
+05:15 I to często wymaga użycia zaawansowanych technik,
+05:19 takich jak przetwarzanie
+języka naturalnego NLP czy analiza obrazu.
+05:25 Jeśli omawiamy kwestie danych,
+to musimy także wspomnieć o ich pochodzeniu.
+05:30 Źródła danych są bardzo istotnym
+czynnikiem determinującym ich jakość.
+05:35 Dane mogą pochodzić rzeczywiście z wielu źródeł,
+05:38 ale generalnie
+można je podzielić na takie dwie kategorie.
+05:41 Źródła danych wewnętrzne i zewnętrzne.
+05:46 Źródła wewnętrzne to np. systemy CRM
+do zarządzania relacjami z klientami,
+05:51 systemy ERP
+do planowania zasobów przedsiębiorstwa.
+05:55 Dane z produkcji, dane z logistyki,
+dane z systemów sprzedaży,
+05:58 systemów transakcyjnych itd.
+06:01 Bardzo ważne jest, że dane wewnętrzne
+06:04 to także dane
+ze strony internetowej lub aplikacji mobilnej.
+06:06 I tu zbieramy je dzięki
+np. takim narzędziom jak Google Analytics.
+06:11 Drugim ważnym zbiorem są źródła zewnętrzne,
+czyli pozyskiwane źródła spoza firmy.
+06:18 Co to może być?
+06:19 Na przykład badania rynku,
+raporty branżowe, analizy konkurencji,
+06:24 informacje o trendach rynkowych.
+06:27 Do źródeł zewnętrznych zaliczyłbym też
+dane pochodzące z mediów społecznościowych.
+06:32 Posty, komentarze, recenzje i inne.
+06:35 Pamiętajcie, że różne źródła danych
+mają różną jakość i wiarygodność.
+06:42 Dlatego zawsze należy krytycznie oceniać dane,
+zanim zaczniemy je analizować.
+06:47 I to jest bardzo ważna zasada.
+06:49 Wiemy już jakie są rodzaje danych i skąd je brać.
+06:52 Wróćmy więc do kluczowego pytania.
+06:54 Dlaczego dane są tak ważne
+dla kapitału intelektualnego?
+06:57 Dlaczego w ogóle o nich tyle mówimy?
+07:00 Powód jest prosty –
+dane są fundamentem sukcesu.
+07:04 A dlaczego?
+07:06 Ponieważ po pierwsze stanowią podstawę wiedzy.
+07:10 Pomyślcie o danych jako surowcu
+07:13 i z tego surowca
+dzięki analizie powstaje informacja.
+07:16 A informacja,
+ta z kolei przekształca się w wiedzę.
+07:20 Firma, która potrafi zbierać,
+przetwarzać i analizować dane, zdobywa wiedzę.
+07:26 A ta wiedza pozwala jej lepiej zrozumieć rynek,
+07:29 lepiej zrozumieć klientów, konkurencję,
+no własne procesy też, prawda?
+07:35 To jest fundament działania każdej firmy.
+07:38 A po drugie
+dane dają firmom przewagę konkurencyjną.
+07:42 Żyjemy w czasach, gdy wiedza to potęga.
+07:46 W takiej gospodarce opartej na wiedzy,
+dane to strategiczny zasób.
+07:50 Jak złoto prawie.
+07:52 Firmy, które mają unikalne i wartościowe dane
+07:54 i potrafią je wykorzystać,
+zyskują ogromną przewagę.
+07:57 Mogą podejmować lepsze decyzje,
+bo oparte na danych,
+08:01 mogą szybciej reagować na zmiany, bo widzą trendy,
+08:05 mogą tworzyć bardziej spersonalizowane
+oferty i innowacyjne produkty,
+08:09 bo znają swoich klientów, prawda?
+08:12 Dane to klucz do sukcesu w dzisiejszym świecie
+i tutaj nie ma żadnych wątpliwości.
+08:17 Trzecią taką rzeczą,
+dlaczego dane są tak ważne –
+08:21 bo dane wspierają podejmowanie decyzji.
+08:24 Koniec z intuicją i jakimiś przeczuciami.
+08:26 Dane to po prostu fakty.
+08:28 Decyzje oparte na danych
+są obiektywne i racjonalne.
+08:33 Dane pozwalają nam oceniać sytuację
+taką jaka jest, bez jakichś zniekształceń.
+08:38 Pozwalają zobaczyć,
+gdzie są problemy, a gdzie szanse.
+08:42 I co równie ważne,
+pozwalają monitorować efekty podjętych działań.
+08:47 Mówiąc krótko,
+dane umożliwiają świadome zarządzanie firmą.
+08:52 Po czwarte, to też istotne,
+dane napędzają innowacje.
+08:56 Mogą być one prawdziwym źródłem inspiracji.
+08:59 Kopalnią pomysłów.
+09:01 Skąd te pomysły?
+09:02 No z analizy danych.
+09:04 Analiza może ujawniać ukryte wzorce,
+trendy, o których nikt wcześniej nie pomyślał.
+09:10 Może pokazać
+niezaspokojone potrzeby klientów na przykład też.
+09:15 A to wszystko można wykorzystać
+do tworzenia nowych produktów, nowych usług.
+09:19 No i nowych modeli biznesowych.
+09:23 I wreszcie, po piąte, dane są paliwem dla AI.
+09:27 Pamiętajcie,
+z naszej pierwszej lekcji mówiliśmy,
+09:31 że dane to fundament
+działania sztucznej inteligencji.
+09:35 Bez danych AI jest bezradne.
+09:37 Nie może się uczyć, nie może działać.
+09:40 Można powiedzieć,
+że dane są dla AI jak benzyna dla samochodu –
+09:44 niezbędna do funkcjonowania.
+09:47 Zwróćcie uwagę, że to wszystko,
+co składa się na kapitał intelektualny,
+09:52 zmieniło całkowicie oblicze świata i biznesu.
+09:56 W ciągu ostatnich 50 lat z dziesiątki
+najbardziej wartościowych firm na świecie,
+10:00 zniknęły praktycznie firmy
+z tak zwanego sektora tradycyjnych biznesów,
+10:05 a zastąpiły je firmy
+z sektora wysokich technologii.
+10:08 Nie węgiel, stal czy inne dobra fizyczne,
+no może oprócz ropy.
+10:13 a technologia oparta na kapitale intelektualnym,
+tworzy największe firmy na świecie.
+10:19 Weźmy taki przykład,
+bardzo ciekawy zresztą.
+10:22 Sieć hoteli Hilton.
+10:24 Tej sieci zajęło ponad 100 lat,
+aby osiągnąć taki zasięg i wycenę rynkową,
+10:29 co firmie Airbnb w niecałe 10 lat.
+10:32 Przecież Airbnb nie posiadała własnych,
+czy nie posiada własnych nieruchomości.
+10:36 Miała jedynie zespół ludzi,
+pomysł, dane i technologię jaką jest Internet.
+10:41 Tak że żyjemy w bardzo dynamicznych czasach.
+10:44 A te czasy jeszcze bardziej przyspieszą,
+dlatego że zmiany będą jeszcze szybciej następować
+10:50 ze względu na rewolucję sztucznej inteligencji.
+10:52 A wracając do meritum,
+czyli najważniejszych elementów
+10:55 kapitału intelektualnego firm,
+czyli ludzi i danych.
+10:58 Ludzie jako najważniejsza część kapitału
+intelektualnego to właśnie tacy ludzie jak wy.
+11:04 Osoby dla których wezwania, wizje rozwoju
+i nowinki techniczne to paliwo do działania.
+11:10 Z kolei druga bardzo istotna część tej układanki
+to nasze wspomniane dane.
+11:15 Dane to taki drugi główny składnik
+11:19 mikstury potrzebnej
+do wszelkiego rodzaju podejmowania decyzji.
+11:22 Decyzji podejmowanych
+oczywiście na podstawie analizy danych.
+11:27 Biorąc teraz to wszystko razem,
+dane, analizę danych, wyciąganie wniosków
+11:32 i działanie na podstawie tych wniosków,
+nazywamy procesem analitycznym.
+11:38 Znowu proces.
+11:40 Podam wam prosty przykład.
+11:42 Jeśli widzę,
+że rano za oknem są chmury.
+11:45 To stawiam tezę,
+że z dużym prawdopodobieństwem będzie padać.
+11:50 Jakie działania podejmę
+na podstawie analizy widoku za oknem?
+11:54 Wezmę na przykład ze sobą parasol.
+11:56 I to jest właśnie
+najprostsza forma procesu analitycznego.
+12:01 Z kolei w organizacji analityka
+jest zawsze bardziej skomplikowanym,
+12:06 ale także podobnym procesem.
+12:08 Procesem, który jeśli jest dobrze prowadzony
+12:10 daje firmie szansę
+na osiągnięcie maksymalnej efektywności.
+12:14 Wykorzystania danych w optymalizacji biznesu.
+12:17 Przyjrzyjmy się zatem jak taki
+proces analityczny w firmie powinien wyglądać.
+12:22 Zaczynamy od pierwszego punktu,
+czyli zbieramy dane z różnych źródeł.
+12:27 I gromadzimy je w jednym miejscu
+tworząc tzw. jedno źródło prawdy w organizacji.
+12:33 Dlaczego to jest takie ważne?
+12:35 Dzięki temu cała firma
+korzysta z tych samych danych wspólnych.
+12:39 Jest to bardzo ważny element w procesie
+likwidacji tzw. silosów danych w firmie.
+12:45 Co to są te silosy?
+12:48 To jest zjawisko dość powszechne cały czas
+i występuje, gdy poszczególne części organizacji
+12:53 posługują się tylko swoimi danymi,
+zamiast korzystać ze wspólnego źródła.
+12:58 Wtedy poszczególne działy
+nie widzą całego obrazu sytuacji
+13:02 i podejmują decyzje
+na podstawie tylko fragmentu informacji.
+13:05 A to często prowadzi do błędnych decyzji.
+13:07 Nie tylko optymalizacyjnych,
+ale co gorsza strategicznych.
+13:12 Jeśli mówimy tutaj
+o danych do działań marketingowych.
+13:15 To dobrze, aby takim jednym
+źródłem prawdy w firmie były rozwiązania chmurowe.
+13:21 I żeby było to wszystko połączone
+np. z narzędziem typu Google Analytics.
+13:26 Dlaczego?
+13:28 Bo dzięki temu możemy dowolnie
+i wygodnie dystrybuować dane w organizacji.
+13:30 I wykorzystywać je do optymalizacji marketingu
+i biznesu na wszystkich poziomach zarządzania.
+13:37 Kolejny krok w procesie analitycznym
+to analiza zebranych danych.
+13:41 No i wyciąganie oczywiście wniosków.
+13:44 To jest krytyczny element całego procesu
+13:46 i do tego właśnie potrzebujemy
+ujednoliconych i oczyszczonych danych.
+13:51 No i wreszcie
+na końcu całego procesu analitycznego,
+13:54 najważniejszy element,
+czyli wdrażanie i testowanie zmian.
+13:59 Bo bez tak zwanej akcji,
+czyli jakiegoś działania czy zmiany po analizie,
+14:04 cały nasz wysiłek do tej pory jaki ponieśliśmy,
+14:07 jest praktycznie
+bezużyteczny dla naszej organizacji.
+14:11 Pamiętajmy, że dane to nie tylko analiza.
+14:14 To jest cały proces.
+14:16 Proces składający się
+z co najmniej kilku elementów.
+14:18 I ten proces zawsze powinien kończyć się
+jakimś konkretnym działaniem albo zmianą.
+14:23 Czy to wszystko
+wydaje się jakieś bardzo skomplikowane?
+14:25 No chyba raczej nie, prawda?
+14:27 Jeśli już zrozumiemy,
+co to jest proces analityczny,
+14:31 to spójrzmy, jak możemy go wzbogacić
+14:34 poprzez wykorzystanie
+takich narzędzi jak sztuczna inteligencja.
+14:41 AI może znacząco przyspieszyć i usprawnić
+wiele etapów tego procesu analitycznego.
+14:47 Ale musimy pamiętać
+o kluczowej roli jakości danych
+14:51 i o tym powiemy sobie też już za chwilę.
+14:53 Rozumiemy już,
+jak działa tradycyjny proces analityczny,
+14:56 A teraz zobaczmy jak sztuczna inteligencja
+może go usprawnić.
+15:00 I to nie tylko usprawnić,
+ale też bardzo przyspieszyć na każdym kroku.
+15:05 Pamiętajcie jednak,
+że AI to nie jest magiczna różdżka
+15:09 i to nie jest tak,
+że AI zrobi wszystko za nas.
+15:12 Jest to narzędzie, potężne narzędzie,
+15:15 ale jak każde narzędzie
+użyte mądrze może zdziałać cuda,
+15:19 ale może też być odwrotnie.
+15:21 Dlatego zawsze potrzeba naszego nadzoru
+i naszego krytycznego myślenia.
+15:26 Zobaczmy teraz jak w praktyce krok po kroku
+15:30 AI może nam pomóc
+na poszczególnych etapach procesu analitycznego.
+15:35 Zacznijmy od pierwszego elementu,
+czyli zbierania danych.
+15:38 I tu od razu możemy wspomóc się AI.
+15:40 Wyobraźcie sobie taką sytuację.
+15:42 Musicie zebrać dane ręcznie,
+przeglądać dziesiątki np. stron internetowych,
+15:48 raportów, baz danych.
+15:49 To jest zazwyczaj koszmar analityka.
+15:51 Jest to nudne, czasochłonne i nudne.
+15:53 Ale AI może nam tutaj pomóc.
+15:56 I tu mamy do dyspozycji różne techniki.
+15:59 Np. automatyczne zbieranie danych przy pomocy API.
+16:03 Tutaj wiele stron i serwisów udostępnia API,
+czyli Application Programming Interface.
+16:09 I to jest taki specjalny interfejs,
+który pozwala programom, w tym AI,
+16:13 automatycznie pobierać dane.
+16:15 AI może się łączyć z API regularnie
+i pobierać najnowsze informacje.
+16:21 Takie jak ceny konkurencji, kursy walut,
+dane z naszych systemów CRM czy ERP.
+16:29 A jeżeli jest taka sytuacja,
+że strona nie posiada API?
+16:33 Spokojnie, jest np. web scraping
+16:36 i to jest takie przeczesywanie stron internetowych
+przez specjalne programy,
+16:41 takie pajączki czy crawlery.
+16:42 One wyciągają potrzebne informacje ze stron,
+które nie mają np. API.
+16:47 A AI w tym może nam pomóc
+np. identyfikować dane na tych stronach,
+16:52 te które potrzebujemy,
+nawet jeżeli strona jest skomplikowana
+16:55 albo po prostu często się zmienia.
+16:57 Kolejnym rozwiązaniem
+jest przetwarzanie języka naturalnego NLP.
+17:01 AI potrafi analizować tekst.
+17:04 Teksty z dokumentów, maili,
+postów na Facebooku, transkryptów rozmów.
+17:09 Po co?
+17:10 Żeby wyciągać kluczowe informacje
+i porządkować je.
+17:14 Zamienić w dane takie,
+które będą się nadawały do analizy.
+17:18 Okej, idźmy dalej z naszym procesem analitycznym.
+17:21 Kolejny etap
+to czyszczenie i przygotowanie danych.
+17:25 Jak mamy już dane, to dane są surowe.
+17:28 Rzadko one są gotowe do analiz.
+17:30 Dlaczego?
+17:31 No bo często są w nich błędy, braki, duplikaty.
+17:34 Ręczne czyszczenie?
+17:36 Znowu koszmar analityka.
+17:37 No i znowu mamy tutaj do pomocy AI.
+17:40 Na przykład wykrywanie anomalii.
+17:42 AI potrafi znaleźć w danych
+nietypowe rzeczy, które odstają od normy.
+17:46 Na przykład wiek klienta 200 lat
+albo ujemna cena to błędy,
+17:52 ale tu AI bardzo nam pomoże.
+17:55 Kolejny przykład wykorzystania?
+17:56 Uzupełnianie braków,
+czyli tak zwana imputacja.
+17:59 AI umie się uczyć wzorców,
+a na tej podstawie zgadywać czego brakuje.
+18:04 Brakuje wieku klienta?
+18:06 AI spróbuje go oszacować na podstawie
+np. historii zakupów albo danych demograficznych.
+18:11 No ale uwaga,
+tu trzeba to robić bardzo ostrożnie.
+18:16 Kolejny przykład, automatyczna kategoryzacja
+i tagowanie AI za pomocą NLP.
+18:22 AI potrafi porządkować tekst,
+przypisywać kategorie.
+18:26 Można na przykład podzielić opinie klientów
+na pozytywne, negatywne albo neutralne
+18:31 i otagować artykuły,
+na przykład też według tematów.
+18:35 Kolejny przykład,
+deduplikacja, czyli usuwanie duplikatów.
+18:39 AI znajduje i usuwa powtarzające się dane.
+18:43 To jest bardzo ważne
+przy dużych zbiorach danych zwłaszcza,
+18:47 bo duplikaty zniekształcają totalnie wyniki.
+18:51 Przejdźmy teraz do sedna
+całego procesu analitycznego,
+18:54 czyli analizy danych.
+18:56 I tu AI pokazuje swoją prawdziwą moc.
+18:59 Na przykład uczenie maszynowe, machine learning.
+19:02 To jest totalna magia AI.
+19:04 Komputery uczą się z danych
+bez potrzeby programowania.
+19:08 I takie algorytmy uczenia maszynowego
+potrafią na przykład znajdować wzorce
+19:13 czy odkrywać zależności,
+których człowiek by nie zauważył.
+19:17 Prognozować, czyli przewidywać co się stanie.
+19:20 Na przykład,
+którzy klienci prawdopodobnie odejdą
+19:24 albo co się będzie
+najlepiej sprzedawać w danym czasie.
+19:27 Potrafi dzielić klientów na grupy,
+czyli segmentacja – sedno marketingu,
+19:33 sedno analizy marketingowej,
+czyli znajdować klientów podobnych do siebie.
+19:37 Po co?
+Żeby tworzyć lepsze, dopasowane oferty.
+19:41 Potrafi też analizować emocje.
+19:43 Analiza sentymentu.
+19:44 Czyli rozpoznawać, czy tekst jest
+pozytywny, negatywny, czy może neutralny.
+19:49 Na przykład w takich miejscach,
+jak opinie w mediach społecznościowych.
+19:53 I to pozwala nam
+szybciej reagować na to, co się dzieje.
+19:57 Potrafi też analizować obrazy i wideo.
+20:00 No i nie tylko liczby czy tekst.
+20:02 Na przykład potrafi AI analizować obrazy
+i filmy na przykład z monitoringu,
+20:09 co też pozwala nam
+na szybsze reagowanie w różnych przypadkach.
+20:13 Istotnym elementem procesu analitycznego
+jest też przedstawianie wyników.
+20:18 Czyli tak zwana wizualizacja danych.
+20:20 Wyniki analizy trzeba pokazać
+w przystępny sposób, żeby każdy zrozumiał
+20:25 i żeby można było szybko podejmować decyzje.
+20:28 I tu właśnie też pomaga AI.
+20:31 Np. możemy posłużyć się AI
+przy automatycznych raportach i dashboardach.
+20:38 AI potrafi sama stworzyć raporty
+właśnie z najważniejszymi informacjami.
+20:43 Możemy nawet prosić AI
+o raport tak zwanym ludzkim językiem.
+20:47 AI potrafi stworzyć interaktywne wizualizacje.
+20:49 Na przykład tworzyć takie wizualizacje,
+20:53 z którymi można pracować,
+samemu przeglądać dane, filtrować,
+20:59 odkrywać zależności.
+21:00 No i wreszcie etap finalny,
+czyli wdrażanie i testowanie zmian.
+21:05 Sama analiza to za mało, tak jak rozmawialiśmy.
+21:08 Trzeba wdrożyć zmiany na podstawie wniosków
+i sprawdzić, czy to działa wszystko.
+21:13 Jak w tym nam może pomóc AI?
+21:15 No na przykład może nam pomóc
+w przygotowaniu testów A-B.
+21:20 AI może optymalizować takie testy,
+czyli porównywać na przykład dwie wersje
+21:25 lub więcej wersji,
+strony internetowej, reklam.
+21:28 I tutaj AI może kierować ruch
+na odpowiednie wersje, analizować wyniki,
+21:33 podpowiadać co lepsze.
+21:35 AI może też
+personalizować w czasie rzeczywistym ofertę.
+21:38 Na przykład dopasować produkty
+do każdego klienta na bieżąco.
+21:41 No to są dużo lepsze
+i bardziej efektywne rozwiązania,
+21:46 niż stare statyczne testy A-B, które robiliśmy.
+21:50 Pamiętajcie, że to tylko przykłady.
+21:53 Możliwości wykorzystania AI
+w procesie analitycznym są ogromne
+21:57 i też się stale rozwijają.
+21:59 Kluczowe jest, abyśmy my jako analitycy
+22:02 i osoby podejmujące decyzje,
+rozumieli jak te narzędzia działają.
+22:06 Jakie są też ich ograniczenia
+22:08 i jak możemy je wykorzystać
+w sposób etyczny i odpowiedzialny.
+22:11 Bo to jest bardzo, bardzo ważne.
+22:14 Przykłady analizy
+i segmentacji użytkowników z wykorzystaniem AI
+22:20 będą przez nas też omawiane bardziej dogłębnie
+w dalszej części naszego kursu.
+22:28 A teraz podsumujmy sobie,
+co do tej pory powiedzieliśmy.
+22:34 Jakie są krytyczne czynniki,
+22:36 które mogą dawać nam szansę
+na budowanie przewagi konkurencyjnej?
+22:42 Oczywiście pomijając
+super krytyczną tutaj kreatywność.
+22:46 Przede wszystkim dane.
+22:49 Wysokiej jakości dane,
+22:51 ich interpretacja
+i działanie na ich podstawie.
+22:57 I tutaj możemy płynnie przejść wreszcie
+do naszego rozwinięcia zagadnienia
+23:04 jakim jest to nasze myślenie analityczne.
+23:07 Powtórzmy sobie to jeszcze raz,
+bo jest to naprawdę szczególnie istotne.
+23:13 Czym jest zatem to myślenie analityczne w erze AI?
+23:18 To umiejętność
+rozłożenia problemu na czynniki pierwsze,
+23:23 zidentyfikowanie kluczowych zależności,
+23:27 zadanie właściwych pytań
+i wyciąganie wniosków.
+23:32 Wniosków na podstawie zarówno danych,
+jak i intuicji oczywiście.
+23:37 I to jest też bardzo ważne połączenie.
+23:41 To jest zdolność
+do krytycznej oceny informacji.
+23:45 Odróżnienia faktów od opinii
+23:48 i podejmowanie decyzji
+w oparciu o logiczne rozumowanie.
+23:52 To całe analityczne myślenie,
+to trochę takie inne podejście do świata,
+23:57 ale bardzo przydatne.
+23:59 I to nie tylko w pracy.
+24:01 Analityczne myślenie nakazuje nam być nieufnym.
+24:05 Nieufnym wobec takich prawd objawionych
+bez wcześniejszej weryfikacji.
+24:11 Podam wam przykład.
+24:13 Ktoś kiedyś powiedział na korytarzu
+i to nie są odosobnione przypadki w jednej firmie,
+24:19 że na przykład baner czerwony
+jest lepszy niż zielony,
+24:23 no i w związku z tym od 3 lat firma
+reklamuje się tylko na czerwono.
+24:27 Czy to ma w ogóle sens?
+24:30 Albo na przykład inny przykład.
+24:33 Średnia pensja w naszym kraju.
+24:35 Czy ona mówi nam coś
+o naszym w ogóle dobrobycie?
+24:40 No raczej nie sądzę.
+24:42 Nie ma z tym w ogóle wiele wspólnego.
+24:45 A wielu ludzi karmi się takimi danymi
+24:47 i wyciąga na ich podstawie
+wnioski o swoim dobrobycie.
+24:51 To jest oczywisty błąd.
+24:53 Z kolei ludzie myślący analitycznie
+szukają kontekstu.
+24:56 Szukają dowodów
+w związkach przyczynowo-skutkowych
+25:00 i potwierdzają hipotezy dobrymi danymi.
+25:04 Analitycznie myślący ludzie
+szukają rozwiązań sytuacji opartych o dane
+25:08 i działają w oparciu o te dane.
+25:11 Nie każda np. korelacja
+może powodować słuszne wnioski.
+25:16 Weźmy sobie chociażby taki przykład.
+25:19 Istnieje korelacja
+między ilością zjedzonych lodów w danym okresie,
+25:24 a ilością ataków rekinów na turystów.
+25:28 Czy to oznacza,
+że jak zmniejszymy spożycie lodów,
+25:31 to spadnie też liczba ataków rekinów?
+25:34 No raczej chyba nie.
+25:37 Odpowiedzcie sobie sami na to pytanie.
+25:39 I tu właśnie o tym mówię,
+że analityczne myślenie pozwala nam
+25:45 podchodzić do wniosków z danych
+w sposób taki podejrzliwy.
+25:50 Zwłaszcza jeśli nie są to dane
+dla nas w 100% jasne i oczywiste.
+25:56 Jakie wtedy pytania powinniśmy sobie zadawać?
+26:00 Po co?
+Dlaczego?
+26:03 Czy te wnioski są sensowne?
+Co z nich wynika?
+26:07 Kto zbierał, interpretował te dane?
+26:10 To są bardzo dobre pytania.
+26:12 Zawsze do zadawania na początku,
+zanim podejdziemy do analizy
+26:17 i będziemy podejmować jakąkolwiek akcję
+26:20 na podstawie wniosków z danych,
+które analizowaliśmy.
+26:23 Opowiem Wam też taką krótką historię
+jako przykład tego o czym właśnie powiedzieliśmy.
+26:30 Mamy właściciela niewielkiego sklepu z odzieżą,
+26:33 który zainwestował w system AI
+26:35 i ten system analizował dane sprzedażowe
+26:38 i zaproponował
+różnego rodzaju zmiany w asortymencie.
+26:42 System zasugerował zwiększenie zamówienia
+na zimowe kurtki w lipcu
+26:47 i tu AI brała pod uwagę trendy z poprzednich lat.
+26:50 No i prognozowała wzrost popytu
+na te kurtki zimowe właśnie zaraz po wakacjach.
+26:56 Jednak właściciel sklepu, myśląc analitycznie,
+26:59 zauważył, że tegoroczne lato
+jest wyjątkowo upalne,
+27:02 no i że klienci nie są jeszcze zainteresowani
+27:05 zakupem zimowej odzieży
+we wczesnym okresie jesiennym.
+27:10 I zdecydował się zaufać swojej intuicji
+i odłożył ten zakup kurtek na późniejszy termin.
+27:14 Jak się okazało, miał rację.
+27:16 Tego roku jesień była wyjątkowo ciepła,
+27:19 a sprzedaż zimowych kurtek
+ruszyła dopiero w grudniu.
+27:21 Tak więc, jak widzicie,
+myślenie analityczne jest niezbędne.
+27:24 I nie tylko do korzystania z AI,
+ale także do jej doskonalenia.
+27:30 Bo to ludzie, dzięki krytycznemu myśleniu,
+oceniają wyniki AI i korygują błędy
+27:37 i eliminują różnego rodzaju
+właśnie np. uprzedzenia, które AI może mieć.
+27:42 AI to jest potężne narzędzie,
+27:44 narzędzie, które nam może pomóc
+w analizowaniu danych i rozwiązaniu problemów.
+27:49 Ważne jest jednak, aby pamiętać,
+że AI to tylko narzędzie,
+27:53 a nie substytut ludzkiego myślenia.
+27:56 AI promuje szybkie, intuicyjne reakcje,
+często spychając na dalszy plan głębokie myślenie.
+28:03 I tu w pogoni za efektywnością tracimy
+bardzo często krytyczne spojrzenie na informacje.
+28:08 I zaczynamy często akceptować to,
+co mówi AI bezrefleksyjnie,
+28:13 jako jakąś prawdę objawioną często.
+28:16 I to jest właśnie pułapka,
+której musimy się wystrzegać.
+28:19 Bo AI może przetwarzać informacje
+i generować odpowiedzi z niewiarygodną prędkością,
+28:25 ale to ludzki osąd pozostanie
+kluczowym elementem w procesie decyzyjnym.
+28:29 Liderzy, menadżerowie
+i w zasadzie każdy z nas musi umieć
+28:34 głęboko i jasno myśleć o problemach,
+które próbuje rozwiązać.
+28:38 Musi umieć zadawać właściwe pytania
+28:41 i krytycznie oceniać
+odpowiedzi generowane przez AI.
+28:44 Dlatego, aby efektywnie korzystać z AI,
+28:48 musimy umieć
+przede wszystkim zadawać trafne pytania.
+28:53 Musimy wiedzieć, o co pytać.
+28:56 Musimy umieć krytycznie oceniać
+odpowiedzi generowane przez AI.
+29:00 Tutaj nie możemy wierzyć we wszystko,
+co nam mówi sztuczna inteligencja.
+29:05 I musimy rozwijać
+umiejętności analitycznego myślenia.
+29:08 To jest ciągły proces.
+29:11 A jak zatem rozwijać to analityczne myślenie,
+skoro to jest takie ważne?
+29:15 No niestety tradycyjne modele edukacji.
+29:18 skupiające się na rozwiązaniu ustalonych problemów
+z jasno określonymi odpowiedziami,
+29:25 nie przygotowują nas dostatecznie
+29:27 do podejmowania decyzji
+w złożonym i dynamicznym świecie.
+29:30 Co zatem szczególnie polecam rozwijać,
+aby osiągnąć efektywność w tym nowym świecie?
+29:36 Przede wszystkim,
+po pierwsze umiejętność krytycznej oceny danych,
+29:41 zarówno danych wejściowych, jak i wyjściowych
+29:43 oraz wyciąganie trafnych wniosków.
+29:46 Po drugie,
+rozumienie szerszego kontekstu,
+29:48 dostrzeganie powiązań i zależności
+między różnymi elementami problemu
+29:53 oraz przewidywanie konsekwencji decyzji.
+29:57 Po trzecie, komfort w obliczu niepewności,
+akceptacja wieloznaczności
+30:03 i podejmowanie decyzji
+w oparciu o niepełne informacje.
+30:07 To trudna, ale bardzo ważna umiejętność.
+30:11 I tutaj pamiętajcie o tym,
+że AI to jest nasz partner,
+30:16 a nie nasza konkurencja.
+30:18 Ma nam pomagać, a nie nas zastępować
+i bez tych umiejętności będzie naprawdę ciężko
+30:24 wykorzystać efektywnie to narzędzie.
+30:26 Podsumowując, rozwijanie myślenia analitycznego
+to ciągły proces.
+30:30 Proces uczenia się,
+zadawania pytań i kwestionowania odpowiedzi.
+30:35 Ale oczywiście najlepszym sposobem na naukę
+tego myślenia analitycznego jest praktyka,
+30:41 dlatego teraz przejdziemy
+do takiego krótkiego ćwiczenia.
+30:45 Mam dla Was case study,
+takie studium przypadku,
+30:49 które pozwoli Wam wcielić się
+w rolę analityka danych w kawiarni Poranna Kawa.
+30:56 Wyobraźcie sobie,
+że jesteście właścicielami lub menadżerami małej,
+31:01 ale popularnej kawiarni o nazwie Poranna Kawa.
+31:06 Kawiarnia serwuje kawę, herbatę,
+kanapki, sałatki i ciastka.
+31:11 I ostatnio zauważyliście pewne zmiany sprzedaży.
+31:15 No i chcielibyście zrozumieć, co się dzieje.
+31:17 Te dane ze sprzedaży widzicie właśnie na ekranie,
+ale zanim przejdziemy do analizy,
+31:24 kilka dodatkowych informacji,
+31:26 które mogą też być kluczowe
+i rzucić dodatkowe światło na sytuację.
+31:32 Po pierwsze,
+w czerwcu w mieście odbywał się duży festiwal.
+31:36 Jest to ważne, bo taki festiwal
+zawsze przyciąga mnóstwo turystów.
+31:41 Po drugie,
+w czerwcu wprowadzaliście do menu nową sałatkę,
+31:46 sałatkę premium,
+czyli sałatkę droższą od innych, pozostałych.
+31:51 Po trzecie, lokalizacja.
+31:53 Wasza kawiarnia mieści się w samym centrum miasta,
+w pobliżu dużych biurowców.
+32:01 No i wreszcie konkurencja.
+32:03 W okolicy są dwie inne kawiarnie,
+ale serwują inny asortyment.
+32:09 Skupiają się głównie na kawie.
+32:12 Okej, a teraz wasze zadanie.
+32:14 Wcielacie się w rolę analityka.
+No i co macie zrobić?
+32:17 Po pierwsze zidentyfikować
+potencjalne problemy lub szanse.
+32:22 Co mówią te dane o sytuacji kawiarni?
+32:24 Musimy się nad tym zastanowić.
+32:26 Po drugie zaproponujcie konkretne działania.
+32:29 Co byście zrobili na podstawie tej analizy?
+32:32 Jakie kroki byście podjęli?
+32:35 Zanim zaczniecie,
+jeszcze jedna ważna rzecz.
+32:38 Pamiętajcie o myśleniu analitycznym
+i o kluczowych zasadach.
+32:42 I zadajcie sobie kilka na początku ważnych pytań,
+zanim w ogóle zaczniecie,
+32:47 bo to Wam bardzo pomoże od samego początku.
+32:49 Przede wszystkim,
+na jakich założeniach się opieracie?
+32:53 Na przykład, czy zakładacie,
+że dane są poprawne, czy są kompletne,
+32:59 czy zakładacie spadek sprzedaży kawy,
+to jest w ogóle jakiś problem?
+33:05 Czy w ogóle nasze założenia
+na początku są jakiekolwiek uzasadnione,
+33:10 że coś się złego dzieje?
+33:11 A może są jakieś inne interpretacje tych danych.
+33:14 Może ten spadek sprzedaży kawy
+to jest po prostu sezonowość.
+33:18 Może latem ludzie po prostu piją mniej kawy,
+mniej gorących napojów.
+33:23 A może wzrost sprzedaży sałatek
+to zasługa tej nowej sałatki,
+33:28 a nie w ogóle jakiś ogólny trend, prawda?
+33:32 Zastanówmy się od razu, czy są
+jakieś ograniczenia tych danych, które mamy.
+33:35 Czego nie wiemy.
+33:36 Na przykład na pewno nie wiemy,
+jakie były zyski z poszczególnych produktów.
+33:39 Nie wiemy, co robiła konkurencja.
+33:42 Nie mamy danych o satysfakcji klientów.
+33:45 To są rzeczy, które być może
+ta analiza będzie niekompletna.
+33:50 I tu uwaga na błędy poznawcze.
+33:52 Czy przypadkiem nie szukamy
+tylko dowodów na to, co już myślimy.
+33:55 To się nazywa taki efekt potwierdzenia.
+33:58 Albo czy nie skupiamy się
+tylko na sukcesach i ignorujemy porażki?
+34:02 To jest tak zwany błąd przeżywalności.
+34:04 No i na końcu
+musimy się zastanowić od razu przed analizą,
+34:08 jakie będą konsekwencje naszych decyzji?
+34:11 Co się stanie, jeśli coś zrobimy,
+albo jeśli czegoś nie zrobimy.
+34:14 Na przykład, wiadomo,
+będziemy robić promocję kawy,
+34:17 bo tak zdecydujemy, no to są koszty,
+34:19 ale zignorowanie spadku sprzedaży,
+34:21 to może oznaczać, że to jest utrata klientów,
+to jest bardzo poważna sprawa.
+34:26 No i oczywiście tu jeszcze będzie
+kilka pytań takich bardziej szczegółowych,
+34:31 dotyczących tego konkretnego przypadku.
+34:33 Np. jaki wpływ na sprzedaż miał festiwal, tak?
+34:36 Czy to się w ogóle da jakoś zmierzyć?
+34:39 Czy możemy wyizolować wpływ festiwalu
+w ogóle z jakichś bardziej ogólnych danych?
+34:46 Jak to zrobić?
+34:47 O, jak nowa sałatka
+wpłynęła na sprzedaż innych produktów?
+34:52 Czy klienci przestali
+na przykład kupować inne rzeczy
+34:56 albo jest jakaś korelacja między zakupami?
+35:00 Czy wreszcie,
+czy nie nastąpi jakaś kanibalizacja?
+35:03 Czyli czy klienci wybrali
+na przykład nową sałatkę zamiast innych rzeczy?
+35:06 Bo to są bardzo ważne pytania.
+35:09 Pamiętajcie, że nie ma
+jednej poprawnej odpowiedzi nigdy.
+35:13 W tym ćwiczeniu chodzi przede wszystkim o to,
+35:16 żebyście przećwiczyli
+proces myślenia analitycznego.
+35:19 Proces zadawania pytań, kwestionowania założeń
+i samodzielnego wyciągania wniosków.
+35:24 Nawet jeśli wasze wnioski
+będą różne od wniosków innych osób
+35:28 albo od moich,
+które wam udostępnię,
+35:32 sam proces myślenia jest tutaj wartościowy.
+35:34 To jest tak naprawdę
+najważniejsze w tym ćwiczeniu.
+35:37 Jestem bardzo ciekaw Waszych przemyśleń i wniosków
+po wykonaniu tego ćwiczenia
+35:42 i zachęcam Was, żebyście dzielili się nimi
+na przykład na naszym Discordzie.
+35:47 Tam też będziecie mogli porównać może
+swoje podejście z podejściem innych uczestników,
+35:52 bo one zawsze będzie dawało
+jakąś dodatkową wartość,
+35:56 no i zobaczyć,
+czy doszliście do podobnych wniosków,
+35:58 czy może macie zupełnie inne konkluzje.
+36:01 Pamiętajcie, każda perspektywa jest cenna
+36:04 i ode mnie też otrzymacie
+również moje wnioski w formie dokumentu,
+36:09 jako dodatkowe wsparcie
+i jakiś punkt odniesienia.
+36:13 No dobra, a teraz jakie możemy wyciągnąć
+ogólne wnioski z tej całej lekcji,
+36:20 co powinniśmy zapamiętać?
+36:21 Przejdźmy sobie do podsumowania.
+36:23 Widzieliśmy przed chwilą
+na przykładzie kawiarni Poranna Kawa,
+36:27 że nawet prosta analiza danych
+36:29 to więcej niż tylko algorytmy
+i więcej niż tylko liczby.
+36:34 Taka analiza wymaga zrozumienia kontekstu.
+36:37 W naszym przypadku,
+co się działo w mieście na przykład,
+36:40 że był festiwal,
+co nowego w menu, czyli sałatka.
+36:45 Wymaganie przewidywania na przykład,
+36:48 czy kawa lepiej sprzedaje się zimą,
+a gorzej latem, czyli sezonowość.
+36:52 Wymagana jest empatia,
+czyli zrozumienia czego potrzebują nasi klienci.
+36:57 I to właśnie te ludzkie aspekty myślenia,
+36:59 których bardzo trudno, czy nie jest łatwo
+jeszcze włożyć je do algorytmów AI.
+37:05 I one są bardzo trudne
+do uchwycenia przez sztuczną inteligencję.
+37:10 Zadajmy sobie na końcu więc ważne pytania.
+37:13 Gdzie są granice AI i co sprawia,
+że my jako ludzie jesteśmy wyjątkowi
+37:17 i w czym możemy być lepsi od maszyn?
+37:20 Kluczem są te umiejętności,
+które pozwalają nam wyjść poza liczby,
+37:23 poza suche dane, zrozumieć szerszy obraz
+i podejmować decyzje oparte na wartościach,
+37:29 nie tylko na kalkulacjach.
+37:32 Co konkretnie nas wyróżnia?
+37:33 Co sprawia, że jesteśmy wyjątkowi w tej erze AI?
+37:37 Co jest naszą supermocą?
+37:38 Po pierwsze zrozumienie kontekstu
+i czytanie między wierszami.
+37:41 Potrafimy dostrzec to,
+czego nie widać na pierwszy rzut oka w danych.
+37:46 To, co jest gdzieś tam ukryte.
+37:47 Po drugie, kreatywność.
+37:50 Potrafimy wymyślać coś nowego.
+37:52 AI może przetwarzać informacje,
+które już istnieją,
+37:55 ale nie tworzy czegoś naprawdę oryginalnego,
+czegoś z niczego.
+37:59 Po trzecie, etyczne rozumowanie.
+38:02 Nie możemy od tego uciec.
+38:03 AI nie ma moralności.
+38:05 To my decydujemy,
+co jest dobre, a co złe i co jest słuszne.
+38:09 Po czwarte, empatia.
+38:11 Potrafimy wczuwać się w emocje innych ludzi.
+38:14 AI tego nie potrafi.
+38:16 AI nie czuje.
+38:17 I po piąte, elastyczność.
+38:19 AI uczy się na danych z przeszłości,
+38:22 a my potrafimy się dostosować do nowych sytuacji,
+38:25 do rzeczy, których nie dało się przewidzieć.
+38:29 AI może przetwarzać ogromne ilości danych,
+38:32 ale w tych obszarach,
+w obszarach ludzkich nas nie zastąpi
+38:37 i to jest nasza przewaga.
+38:40 AI jest jak lustro.
+38:41 Okazuje nam nasze mocne strony
+i musimy je pielęgnować, musimy je rozwijać.
+38:46 To jest nasza rola w erze sztucznej inteligencji.
+38:51 Stwórzmy taką przyszłość, w której AI
+będzie naszym sprzymierzeńcem a nie wrogiem.
+38:56 Przyszłość, w której będziemy współpracować.
+38:58 Podsumowując już całą naszą dzisiejszą lekcję.
+39:01 Zgłębiliśmy temat procesu analitycznego.
+39:04 Zrozumieliśmy rolę danych i dowiedzieliśmy się,
+39:07 jak AI może nam pomóc
+w każdym etapie tego procesu.
+39:12 Zobaczyliśmy na przykładzie kawiarni Poranna Kawa,
+39:16 że nawet prosta analiza danych
+wymaga krytycznego myślenia.
+39:19 Wymaga zadawania pytań
+i uwzględniania kontekstu.
+39:23 I co najważniejsze, zrozumieliśmy,
+że w erze AI to właśnie ludzkie umiejętności,
+39:27 takie jak kreatywność,
+empatia, etyka i zdolność adaptacji,
+39:33 stają się jeszcze bardziej cenne.
+39:36 AI może przetwarzać ogromne ilości danych,
+39:38 ale jak widzieliśmy,
+nie potrafi zrozumieć niuansów złożonych sytuacji,
+39:43 nie uwzględni czynników społecznych,
+39:45 nie uwzględni
+czynników emocjonalnych i historycznych,
+39:49 nie wygeneruje też
+prawdziwie oryginalnych pomysłów.
+39:52 Nie dokona też etycznych osądów.
+39:55 To my ludzie
+musimy wykorzystać AI jako narzędzie,
+39:59 ale zachować nasze unikalne zdolności.
+40:02 To jest kluczowe.
+40:03 Jeszcze raz powtórzę, bo to niezwykle ważne.
+40:05 AI stawia przed nami wyzwanie.
+40:08 Wyzwanie byśmy byli bardziej ludzcy.
+40:10 To jest lustro, które każe nam
+przyjrzeć się naszym mocnym stronom i rozwijać je.
+40:16 Rewolucja AI jest nieunikniona.
+40:19 Bądźmy świadomi jej potencjału i jej zagrożeń.
+40:22 Wykorzystajmy tę wiedzę
+do budowania naszej przyszłości.
+40:25 Przyszłości, w której technologia
+nas wspiera, a nie ogranicza.
+40:28 Przyszłości, w której ludzka inteligencja
+i sztuczna inteligencja współpracują,
+40:33 wzajemnie się wzmacniając.
+40:35 A co Wy możecie zrobić już teraz?
+40:37 Co możecie zrobić od razu po tej lekcji?
+40:40 Po pierwsze ćwiczcie myślenie analityczne.
+40:42 Spróbujcie przeanalizować dane,
+z którymi macie do czynienia na co dzień.
+40:46 W pracy, w domu, w mediach.
+40:49 Zadawajcie pytania, kwestionujcie założenia,
+szukajcie alternatywnych wyjaśnień.
+40:54 Nie bójcie się pytać.
+40:56 A po drugie rozwijajcie te umiejętności,
+których AI nie posiada.
+41:00 Kreatywność, empatia, etyczne rozumowanie.
+41:03 Pamiętajcie – AI to szansa.
+41:05 Szansa byśmy stali się bardziej ludzcy.
+41:08 Stwórzmy przyszłość,
+w której technologia nam służy, a nie zastępuje.
+41:13 Dziękuję Wam za dzisiejszą uwagę.
+41:15 No i zapraszam na kolejne lekcje naszego kursu.
+41:19 Nasza przygoda z AI nadal trwa.
+41:23 Do zobaczenia,
+mam nadzieję, na Discordzie.

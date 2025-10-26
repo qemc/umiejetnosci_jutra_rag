@@ -1,0 +1,205 @@
+00:06 Cześć, witam cię w kolejnej lekcji
+wykorzystania AI w SQL i Google BigQuery.
+00:11 Do tej pory pokazałem ci,
+jak możesz korzystać z pomocy AI
+00:14 w pisaniu zapytań SQL czy w ogóle nauki SQL,
+00:18 ale przy wykorzystaniu zewnętrznych czatów.
+00:20 Teraz przejdźmy do samego Google BigQuery
+00:22 i zobaczmy jakie rozwiązania AI
+są tutaj wbudowane.
+00:25 Jak jestem w moim interfejsie Google BigQuery,
+w mojej tabeli orders,
+00:30 tutaj przykładowej tabeli danych
+właśnie ze sklepu internetowego
+00:33 i przejdę do opcji pisania zapytań SQL,
+czyli tutaj w funkcji Query,
+00:38 to w tym polu,
+gdzie mogę pisać moje zapytanie SQL,
+00:41 po lewej stronie pojawia się
+taki mały rysik z taką jakby gwiazdeczką.
+00:46 To jest właśnie możliwość
+czatowania bezpośrednio z Gemini'em,
+00:51 po to, żeby mi pomógł napisać
+zapytanie SQL, którego potrzebuję.
+00:55 Uwaga, jeżeli nie masz
+wyświetlonego takiego rysiku,
+00:58 to prawdopodobnie dlatego,
+że nie masz podpiętego projektu rozliczeniowego
+01:03 pod swój projekt Google Cloud.
+01:05 Google BigQuery,
+ten, który jest tutaj.
+01:08 Żeby móc skorzystać
+właśnie z tych pełnych funkcjonalności,
+01:11 należy dodać projekt rozliczeniowy,
+01:14 czyli tą kartę, którą podpiliśmy
+do naszego projektu bezpośrednio w BigQuery.
+01:19 Robiliśmy to w kursie hurtowni danych.
+01:21 Przypominam, bo czasami
+taka informacja może się tutaj znaleźć.
+01:25 Jak już mamy to pełne konto włączone,
+to faktycznie ten rysik tutaj powinien się pojawić
+01:30 i możemy z niego skorzystać.
+01:32 I teraz na przykład
+chciałbym dostać tutaj zapytanie,
+01:36 dostać wynik informacji,
+ilu klientów w moim sklepie internetowym,
+01:41 złożyło tylko jedno zamówienie,
+ilu klientów zrobiło dwa, trzy itd. zamówień.
+01:46 Mam tą informację,
+wiem, że ta informacja jest tutaj dostępna,
+01:51 z tego względu,
+że mam tabelę orders,
+01:53 która zawiera user ID mojego klienta
+01:56 i order ID, czyli ilość zamówień,
+które ten użytkownik wykonał.
+02:02 Przejdźmy więc w takim razie tutaj do Gemini'a
+02:05 i poprośmy go o pomoc
+właśnie w napisaniu takiego zapytania SQL.
+02:09 Napisałem więc taką instrukcję.
+02:11 Potrzebuję wyciągnąć informację,
+ilu użytkowników – i tu pokazuję,
+02:15 z którego pola na pewno ma to wyciągnąć,
+unikalny user ID –
+02:18 wykonało tylko jedno zamówienie, order ID,
+02:20 a ilu wykonało dwa zamówienia,
+ilu wykonało trzy zamówienia
+02:24 oraz ilu wykonało cztery i więcej zamówień.
+02:27 Wygeneruj mi takie zapytanie SQL.
+02:30 Czyli nie muszę się przelogowywać,
+02:32 nie muszę mieć otwartego Gemini'a
+czy jakiegoś innego czata w oknie,
+02:35 tylko bezpośrednio tutaj dostaję informację,
+jak takie zapytanie SQL powinno wyglądać.
+02:43 Otrzymałem wynik całego tutaj zapytania
+i teraz chciałem zwrócić uwagę na jedną rzecz.
+02:48 Po pierwsze od razu widzę,
+czy zapytanie jest poprawne
+02:50 i ile danych przeprocesuję
+02:53 i mogę kliknąć INSERT.
+02:55 Tylko zwróćcie na to uwagę,
+że jeżeli w tym przypadku kliknę INSERT,
+02:59 to pojawi mi się błąd – Syntax error.
+03:02 Dlaczego?
+03:03 Bo system dodał to zapytanie do tego,
+co już tutaj miałem wpisane,
+03:07 a wcześniej była jakaś informacja select i from,
+03:11 czyli tak naprawdę muszę usunąć to,
+co jest tutaj, było wcześniej
+03:15 i usunąć to, co było tutaj na końcu,
+03:25 po to, żeby faktycznie było tylko
+to dokładnie zapytanie, które mi napisał.
+03:29 Dlatego najłatwiej po prostu tworzyć
+takie zapytania
+03:32 albo kopiując to, co on mi wygenerował
+i wkleić tutaj już po usunięciu tej zawartości,
+03:38 co była poprzednio, albo po prostu
+tworząc tutaj plusikiem nowe zapytanie
+03:43 i wtedy nie będziemy mieli tego wstępu,
+który tutaj był na początku.
+03:47 Ale okej, widzę,
+że teraz wszystko jest dobrze,
+03:49 klikam więc uruchom
+03:51 i po chwili dostanę informację,
+że jedno zamówienie wykonało tylu klientów,
+03:57 dwa zamówienia wykonało tylu klientów,
+03:59 trzy zamówienia tylu,
+a cztery zamówienia tylu.
+04:02 I teraz oczywiście te dane mogę pobrać,
+zapisać w formie CSV-ki
+04:08 albo zapisać również w innej tabeli BigQuery,
+04:12 ale mogę też otworzyć je
+bezpośrednio tutaj w spreadsheet'cie googlowym,
+04:17 albo mogę od razu pobrać
+do wizualizacji w Looker Studio
+04:21 i tam np. zrobić z tego
+wykres liniowy czy tam wykres słupkowy,
+04:26 pokazujący mi właśnie tę ilość użytkowników,
+którzy wykonali tylko jedno, dwa,
+04:31 trzy i cztery i więcej zamówień.
+04:33 Czyli zobaczcie, nie wychodząc w ogóle
+tutaj z panelu Google BigQuery,
+04:37 mogłem skorzystać z pomocy AI,
+do napisania tego kodu SQL.
+04:43 W przypadku większych zapytań SQL,
+04:45 jeżeli wiemy, co tutaj się znajduje
+i jak chcemy je zoptymalizować,
+04:47 to też mogę zrobić tak,
+żeby zaznaczyć fragment tego zapytania
+04:52 i tutaj kliknąć tę opcję właśnie tego Gemini,
+tych gwiazdeczek, które się tutaj pojawiają
+04:57 i poprosić o wyjaśnienie na przykład tego query
+05:00 albo przetransformowania tego.
+05:02 Czyli na przykład tutaj piszemy wtedy,
+jak chcemy zmienić to zapytanie SQL,
+05:06 ten kawałek tego zapytania
+albo znowu np. chcemy wyjaśnienie tego elementu,
+05:11 jeżeli go nie rozumiemy,
+na przykład jest dla nas coś niezrozumiałego,
+05:15 to tutaj wtedy
+pojawia nam się taki nowy panel asystenta,
+05:19 który wyjaśni krok po kroku to,
+co tutaj zostało wykonane.
+05:26 Akurat wyjaśnił mi całe zapytanie SQL,
+05:29 ale dzięki temu
+mogę się właśnie tego tutaj też nauczyć.
+05:32 To dla przykładu
+jeszcze zobaczmy sobie coś innego,
+05:36 a mianowicie przejdźmy sobie do tabeli products
+05:39 i zobaczcie, że w schemacie tej tabeli
+mam informację o koszcie danego produktu
+05:44 i jaki jest retail price tego produktu.
+05:46 No to teraz w takim razie
+zróbmy sobie zapytanie SQL,
+05:50 które dostawi nam dodatkową kolumnę z informacją,
+05:53 jaka jest nasza marża,
+czyli ile tak naprawdę zarabiamy na tym produkcie,
+05:57 po to, żeby na przykład wykorzystać później
+tę informację w pliku produktowym,
+06:02 który mamy zbudowany dla Google Ads
+06:05 czy innych narzędzi marketingowych.
+06:08 W tym celu znowu przechodzę tutaj
+do preview mojej tabeli.
+06:17 W tym celu przechodzę tutaj do zakładki QUERY.
+06:22 Mogę usunąć to, co jest tutaj,
+po to, żeby nic mi nie przeszkadzało
+06:26 i klikam ten rysik
+i teraz piszę prompt,
+06:30 tłumacząc AI, co potrzebuję.
+06:34 Dodałem taki prosty prompt – potrzebuję
+dodać nową kolumnę zawierającą informację o tym,
+06:39 ile zarabiam na danym produkcie
+odejmując koszt od retail price.
+06:45 Klikam wygeneruj.
+06:47 Jak widzicie, dostałem pewien błąd,
+a mianowicie nierozpoznane pole retail price.
+06:52 Dlaczego?
+06:54 Ponieważ widocznie system uznał,
+że biorę dane z innej tabeli,
+06:59 a mianowicie zobaczcie,
+że from BigQuery public data
+07:03 thelook_ecommerce.orders,
+czyli nie products, a z innej tabeli.
+07:06 Zaraz to sobie poprawimy,
+07:08 ale w tej chwili
+możemy to sobie tutaj dodać do mojego pola.
+07:12 No i tutaj zmieniam po prostu tabelę
+nie orders, a products.
+07:20 I teraz widzę,
+że wszystko jest w porządku.
+07:23 Klikam run.
+07:29 I w odpowiedzi dostałem całą tabelę,
+07:32 która na końcu zawiera
+dodatkową kolumnę profit per product,
+07:37 zawierającą, ile zarabiam na danym produkcie.
+07:40 I coś takiego właśnie mogę wykorzystać
+w kampaniach marketingowych,
+07:43 wiedząc, ile maksymalnie
+mogę wydać na promocję danego produktu,
+07:47 żeby do niego nie dokładać.
+07:49 I tak właśnie mogę skorzystać
+z pomocy sztucznej inteligencji Gemini
+07:52 bezpośrednio w panelu Google BigQuery
+do pisania zapytania SQL.
+07:56 Ale to nie jedyne rozwiązanie AI,
+które znajduje się w Google BigQuery
+08:00 i o tym powiemy sobie w następnej lekcji.

@@ -1,0 +1,334 @@
+00:05 Cześć.
+Nazywam się Mike i pomagam firmom
+00:08 budować w chmurze aplikacje wykorzystujące AI.
+00:12 Na co dzień pracuję
+z największymi polskim firmami,
+00:16 ale dziś skupię się na firmach małych.
+00:18 Mikro firmy w Polsce to te,
+które zatrudniają do 10 osób,
+00:21 a ich roczny obrót
+nie przekracza 2 milionów euro.
+00:24 Według Głównego Urzędu Statystycznego
+mamy w Polsce niemal 2,5 miliona takich firm,
+00:30 co stanowi ponad 95%
+wszystkich firm zarejestrowanych w Polsce.
+00:35 Firmy te w przeważającej większości
+mają strony internetowe, pocztę e-mail,
+00:40 korzystają z chmury obliczeniowej w ramach usług
+takich jak poczta internetowa czy dyski w chmurze,
+00:46 na przykład Google Drive.
+00:48 Niestety jeśli chodzi o AI jest już dużo gorzej.
+00:50 Według Eurostatu ok. 15% małych,
+średnich przedsiębiorstw w Polsce
+00:55 wykorzystuje AI
+do analizy danych i wsparcia decyzji.
+00:59 To niewiele, ale ci, którzy to robią
+szybko zyskują konkurencyjną przewagę.
+01:04 W trakcie mojej poprzedniej lekcji
+przeszliśmy krok po kroku
+01:08 przez proces tworzenia krótkiej reklamy
+dla małej nadmorskiej restauracji.
+01:14 Pomysł na reklamę dotyczył korzyści,
+jakie niesie jedzenie bałtyckich ryb.
+01:18 Przy pomocy Gemini napisaliśmy scenariusz,
+a później wygenerowaliśmy filmy wideo,
+01:24 korzystając z modelu VEO 3
+oraz muzykę i głos narratora,
+01:29 wykorzystując modele od Google i Eleven Labs.
+01:33 Dziś pójdziemy o krok dalej i pokażę Wam,
+01:36 w jaki sposób mała nadmorska restauracja
+może korzystać z agentowego AI.
+01:42 Czym agentowe AI różni się od standardowych,
+01:46 dostępnych w Internecie
+aplikacji opartych o modele AI,
+01:50 takie jak Gemini, ChatGPT,
+Anthropic czy DeepSeek?
+01:54 Zasadnicza różnica polega na tym,
+że duże modele języka naturalnego,
+01:59 trenowane są
+na danych dostępnych w otwartym Internecie.
+02:03 Nie mają dostępu do naszych unikalnych danych.
+02:06 Agent AI to system,
+który jest do naszych danych podłączony
+02:10 i pomaga nam odblokować ukrytą w nich wartość.
+02:13 Tych z Was,
+którzy wiedzą czym jest Python lub Java
+02:17 odsyłam do otwartej biblioteki
+o nazwie Agent Development Kit,
+02:21 która służy
+do budowania agentowych aplikacji od podstaw,
+02:25 z wykorzystaniem kodu.
+02:27 Ja skupię się dziś na opcji No Code.
+02:31 Uruchomimy dla naszej hipotetycznej nadmorskiej
+restauracji aplikację AI o nazwie Agentspace
+02:37 i w bezpieczny sposób zasilimy ją naszymi danymi.
+02:42 Agentspace nie jest
+jedyną aplikacją tego typu na rynku.
+02:46 OpenAI ma swoje rozwiązania dla biznesu.
+02:50 Microsoft rozwija w tym kierunku Copilota.
+02:53 Istnieją również rozwiązania
+takie jak Glean, Manus
+02:56 i jestem przekonany o tym, że w najbliższym
+czasie pojawi się ich na rynku dużo więcej,
+03:01 bo agentowe AI ma ogromny potencjał.
+03:05 Celem tej lekcji
+nie jest jednak porównywanie tych aplikacji.
+03:08 Skupimy się na tym,
+jak szybko uruchomić Agentspace
+03:11 i rozpocząć przygodę z agentowym AI.
+03:14 Zaczniemy tu, w konsoli Google Cloud,
+pod adresem console.cloud.google.com.
+03:25 Najpierw stworzycie
+i nazwiecie swój pierwszy projekt klikając tu,
+03:32 Nowy Projekt.
+03:33 Potem w oknie wyszukiwania
+wpiszemy słowo Agentspace.
+03:41 Wybierzemy pierwszy dostępny wynik.
+03:52 Klikniemy MANAGE i uruchomimy API.
+03:58 Przejdźmy do Settings,
+gdzie uruchomimy licencję.
+04:10 ADD SUBSCRIPTION.
+04:12 Koszt najtańszej licencji
+to 25 dolarów za użytkownika,
+04:16 ale aplikację można wypróbować za darmo
+przez okres 30 dni.
+04:20 Wybierzemy więc darmowy trial, aby zacząć testy.
+04:28 Wpiszemy YES.
+04:33 Stworzymy nową aplikację.
+04:40 Możemy ją nazwać.
+04:43 Możemy dodać dodatkowe informacje.
+04:47 Połączymy aplikację z naszą tożsamością w Google.
+04:55 Use Google Identity.
+05:01 I otrzymamy link do aplikacji AI.
+05:05 Ten link możemy skopiować
+i otworzyć w nowej zakładce.
+05:11 Tak wygląda okno startowe aplikacji Agentspace.
+05:15 Generalnie zachowuje się ona
+jak każda inna aplikacja AI,
+05:20 czyli możemy po prostu rozmawiać sobie
+tutaj z aplikacją,
+05:24 tak jakbyśmy rozmawiali z Chatem GPT,
+Gemini, Anthropikiem, DeepSeekiem.
+05:28 Natomiast zauważcie,
+że mamy tutaj do wyboru też TOOLS, narzędzia.
+05:35 Możemy przeszukiwać Internet,
+05:37 ale też możemy przeszukiwać
+wewnętrzne źródła danych.
+05:40 Możemy generować wideo, generować obrazy,
+uruchomić jakiś głęboki research.
+05:46 Natomiast w tym momencie
+wśród źródeł danych mamy tylko Google Search,
+05:50 czyli otwarty Internet.
+Nie podłączyliśmy jeszcze naszych danych
+05:54 i teraz to zmienimy.
+05:56 Czyli w menu po lewej
+05:59 klikniemy w AI APPLICATIONS i DATA STORES.
+06:11 Po czym dodajemy nowe źródła,
+które zostaną zaindeksowane przez AI.
+06:17 Pierwszym będzie nasz dysk Google,
+czyli Google Drive.
+06:26 Wybieramy wszystkie foldery.
+06:28 Możemy też wybrać
+tylko niektóre foldery z Google Drive.
+06:32 Klikamy CONTINUE.
+06:35 Nazywamy to sobie Google Drive.
+06:47 I mamy stworzony nasz pierwszy data store,
+nasz pierwszy konektor do naszych danych.
+06:52 Możemy również dodać cloud storage,
+czyli dysk bezpośrednio w konsoli Google Cloud,
+06:59 czyli ponownie, zauważcie,
+klikamy create datastore i tu wybieramy.
+07:05 Cloud storage to miejsce, w którym możemy
+przechowywać przeróżnego rodzaju pliki,
+07:11 unstructured documents, structured data,
+czyli dokumenty, w których jest kod itd.
+07:18 Jeśli natomiast
+trzymamy nasze dane w chmurze Microsoft,
+07:22 to możemy stworzyć konektor do OneDrive.
+07:27 Wybrać go stąd.
+07:29 Połączyć się z pocztą Gmail.
+07:32 Jak widzicie, jest ona tutaj.
+07:34 Microsoftowym Outlookiem.
+07:37 Jest dostępny tu lub tu.
+07:39 Jirą czy inną aplikacją dostępną z tego poziomu.
+07:46 Lista konektorów w Agentspace
+cały czas powiększa się o nowe aplikacje.
+07:50 Po stworzeniu konektorów
+wracamy do naszej aplikacji.
+07:54 Menu po lewej stronie,
+APPS i nasz Agentspace.
+08:03 Wybieramy opcję CONNECTED DATA STORES
+08:10 i dodajemy te źródła danych do Agentspace.
+08:13 Czyli wcześniej stworzyliśmy sobie
+konektory do naszych źródeł danych,
+08:16 a teraz dodajemy je do aplikacji Agentspace.
+08:20 ADD EXISTING DATA STORES.
+08:22 Zauważcie, pojawiły nam się
+te źródła danych tutaj.
+08:26 CONNECT.
+08:28 Przejdźmy teraz do zakładki z naszą aplikacją.
+08:37 Po odświeżeniu widzimy, że możemy już
+te źródła danych przeszukiwać naszą aplikacją AI.
+08:41 Mam tutaj przygotowaną instancję Agentspace,
+08:44 którą zasiliłem przykładowymi danymi
+nadmorskiej restauracji z Trójmiasta.
+08:51 Mamy tu dane dotyczące sprzedaży,
+08:54 opinie klientów,
+przykładowe dane z kampanii marketingowych,
+08:58 dane o dostawcach, naszych produktach,
+09:01 generalnie wszystko,
+co mała firma może zebrać,
+09:03 eksportując z różnych systemów i aplikacji
+pliki w formacie TXT lub CSV.
+09:09 Dane znajdują się na Google Drive i Cloud Storage.
+09:13 Tego typu informacje
+nie są łatwą lekturą dla człowieka,
+09:17 ale AI świetnie sobie z nimi radzi.
+09:19 Wróćmy do źródeł danych.
+09:22 Mamy tutaj teraz Drive,
+Cloud Storage i Google Search.
+09:25 Internet do następnego zadania
+nie będzie nam potrzebny, więc go wyłączymy.
+09:30 Będziemy przeszukiwać
+tylko i wyłącznie nasze wewnętrzne dane,
+09:33 zgromadzone na naszych dyskach w chmurze.
+09:36 Napiszmy zatem prompt.
+09:54 Jak widzimy,
+odpowiadanie w Agentspace jest pewnym procesem.
+09:59 Agentspace najpierw
+próbuje zrozumieć intencje naszego prompta,
+10:04 uruchamia taki głęboko myślący proces,
+przeszukuje dane na podłączonych dyskach
+10:11 i stara się zrobić ten głęboki research po to,
+10:15 żeby odpowiedzieć nam
+w sposób jak najbardziej wyedukowany.
+10:19 Agentspace odpowiada.
+10:20 Na podstawie analizy danych ze sprzedaży z POS-a
+10:23 najczęściej sprzedawaną rybą
+w restauracji jest dorsz.
+10:26 Potwierdzają to zarówno dane ilościowe,
+jak i pozytywne opinie klientów.
+10:31 Tutaj widzimy najpopularniejsze dania rybne,
+10:35 krem z pieczonego dorsza, sielawa, flądra.
+10:38 Dorsz powtarza się w kilku miejscach.
+10:45 Czyli możemy dalej eksplorować te nasze dane,
+10:48 pytając na przykład,
+którzy dostawcy dostarczają nam dorsza.
+11:13 Kuter rybacki Połowy Bałtyckie sp. z o.o.,
+ryby i owoce morza.
+11:19 AI podsumuje nam również,
+co na temat dorsza sądzą klienci.
+11:33 Agentspace odpowiada, że klienci mają
+bardzo pozytywne zdanie na temat dań z dorsza,
+11:38 ale skąd o tym wie?
+11:39 Zauważcie,
+mamy tutaj link do naszego Cloud Storage,
+11:45 na którym leży customer feedback
+Restauracja Nadmorska,
+11:48 czyli plik, w którym mamy zrzucone
+opinie naszych klientów z social media.
+11:53 Jesteśmy zwykle w stanie
+eksportować tego typu dane,
+11:57 możemy je sobie zapisywać na dysku.
+11:59 Ja mam tutaj 70 przykładów,
+wygenerowanych trochę losowo,
+12:04 natomiast jeśli prowadzicie biznes od dawna,
+12:07 to takich opinii
+prawdopodobnie macie setki albo i więcej.
+12:12 Przeglądanie tego,
+czytanie zajmuje mnóstwo czasu.
+12:14 AI świetnie sobie z tym radzi i błyskawicznie.
+12:19 Główne zalety wymieniane przez klientów,
+świeżość i jakość, smak.
+12:25 Szczególnie chwalone dania itd.
+12:27 Widzimy, że dorsz jest gwiazdą,
+a pstrąg sprzedaje się gorzej.
+12:31 Czy klienci źle go oceniają?
+12:33 Spytajmy.
+12:49 Agentspace podpowiada nam,
+że dania z naszego Pstrąga są bardzo smaczne
+12:54 i klienci oceniają je pozytywnie.
+12:56 Zastanówmy się zatem, jak sprawić,
+12:58 aby Pstrąg
+sprzedawał się równie dobrze jak dorsz.
+13:01 Aby to zrobić, włączymy teraz
+wyszukiwanie w Internecie i spytamy.
+13:14 Przeanalizuj nasze kampanie marketingowe
+w social media i zrób research w Internecie.
+13:19 Podpowiedz,
+jak możemy wypromować dania z Pstrąga,
+13:22 aby niewielkim kosztem zwiększyć jego sprzedaż.
+13:26 Agentspace z entuzjazmem
+przeanalizował dane z naszych kampanii
+13:31 i przedstawił propozycję,
+jak niewielkim kosztem wypromować dania z Pstrąga.
+13:35 Sugeruje zintensyfikować
+działania w social media.
+13:38 Podaje nam jakieś przykłady z Internetu.
+13:43 Spójrzcie, że są to prawdziwe informacje,
+13:46 31 restauracji, różne pomysły
+13:50 na marketingowe próby
+promowania różnych produktów.
+13:57 Czyli mamy jakby w Agentspace
+opcję takiego deep research.
+14:01 Nie tylko nasze dane,
+ale nasze dane plus cała moc Internetu.
+14:05 Agentspace proponuje profesjonalne zdjęcia wideo,
+14:08 proponuje jakieś historie
+oparte o historię Pstrąga, seria postów itd.
+14:14 Możemy również
+stworzyć oferty specjalne i promocje,
+14:18 tydzień Pstrąga, darmowe próbki, promocja w menu.
+14:21 Możemy też wykorzystać lokalną społeczność,
+14:25 aby dotrzeć do nowych klientów
+bez dużych nakładów finansowych.
+14:28 Generalnie wszystkie te pomysły
+wydają się być zasadne.
+14:32 Agentspace może nam również pomóc w ideacji,
+czyli jeśli planujemy profesjonalne zdjęcia,
+14:38 możemy najpierw spróbować wykreować ich kilka
+i pobawić się generowaniem obrazów w Agentspace.
+14:46 Agentspace to aplikacja,
+która wykorzystuje AI,
+14:50 aby zrozumieć nasze dane
+i uwolnić drzemiący w nich potencjał.
+14:54 Pokazałem tylko prostą funkcjonalność
+semantycznego przeszukiwania naszych danych.
+15:00 Agentowe aplikacje, takie jak Agentspace,
+pozwalają też budować automatyzację.
+15:05 Ta technologia jest wysoce dostępna
+i otwiera ogromne możliwości.
+15:10 Agentspace podobnie jak inne aplikacje tego typu
+nie jest darmowy,
+15:15 ale model subskrypcyjny
+pozwala mieć ten koszt pod kontrolą.
+15:19 Tak jak wspomniałem, najtańsza wersja
+kosztuje 25 dolarów za licencję.
+15:24 Alternatywą jest zbudowanie podobnej aplikacji,
+15:27 która w sposób bezpieczny
+połączy AI z naszymi danymi i naszymi instrukcjami
+15:32 i można do tego wykorzystać
+bibliotekę Agent Development Kit,
+15:35 jeśli potrafimy kodować w Pythonie lub Javie.
+15:38 Wtedy skorzystamy z API modeli
+15:41 i zamiast subskrypcji
+będziemy rozliczać się za tokeny per pytanie.
+15:46 Należy przy tym pamiętać
+o bezpieczeństwie wrażliwych danych.
+15:49 Wklejanie ich do darmowych aplikacji AI
+w Internecie nie jest dobrym pomysłem.
+15:54 Zgodnie z regulaminem chmury Google
+15:56 dane klientów biznesowych
+nie są wykorzystywane do trenowania modeli,
+16:01 są zaszyfrowane i bezpieczne.
+16:04 Jeśli zamierzamy budować własne aplikacje
+w oparciu o inne rozwiązania,
+16:09 pamiętajmy o tym,
+żeby te dane właściwie zabezpieczyć.
+16:13 Ale przede wszystkim zachęcam Was do tego,
+aby z agentowym AI eksperymentować.
+16:19 Jestem pewien, że szybko zauważycie,
+jak bardzo może to usprawnić Waszą pracę,
+16:24 uwolnić kreatywność, zwiększyć produktywność.
+16:27 Dziękuję za uwagę
+i trzymam za was kciuki.

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Zbieranie maili.txt",
+    "chunks_number": 2,
+    "segments_source_count": 19
+  },
+  "chunking_config": {
+    "initial_segments": 19,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Mamy już piękny landing page, ale żeby był użyteczny, musi spełniać swoje podstawowe zadanie – zbierać kontakty do potencjalnych użytkowników i beta testerów. Zobaczmy, jak możemy to zrobić, zaczynając od najprostszej metody - Formularzy Google. Prawie każdy z nas kiedyś korzystał z Formularzy Google, darmowego narzędzia do tworzenia formularzy, ankiet i quizów. Stworzenie takiego formularza zajmuje dosłownie minutę. Tworząc Formularz Google możemy zapisywać nasze odpowiedzi do spreadsheets, czyli w momencie, kiedy udostępnimy link dowolnej osobie, ona może wypełnić formularz i te odpowiedzi spływają do spreadsheeta. Kluczowe jest to, że Google Forms pozwala nam osadzić ten formularz na dowolnej stronie internetowej. Nie tylko za pomocą linku. Wystarczy skopiować ten fragment kodu i poprosić Loveable, aby umieścił go w odpowiednim miejscu na naszej stronie. Wpisuję następujące polecenie, czyli proszę, aby w momencie, gdy użytkownik kliknie „Start your free trial” przycisk, żeby wyświetlił okno, w którym będzie osadzone Google Form.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 16.0,
+          "text": "Mamy już piękny landing page, ale żeby był użyteczny, musi spełniać swoje podstawowe zadanie – zbierać kontakty do potencjalnych użytkowników i beta testerów."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 22.0,
+          "text": "Zobaczmy, jak możemy to zrobić, zaczynając od najprostszej metody - Formularzy Google."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 30.0,
+          "text": "Prawie każdy z nas kiedyś korzystał z Formularzy Google, darmowego narzędzia do tworzenia formularzy, ankiet i quizów."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 39.0,
+          "text": "Stworzenie takiego formularza zajmuje dosłownie minutę."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 56.0,
+          "text": "Tworząc Formularz Google możemy zapisywać nasze odpowiedzi do spreadsheets, czyli w momencie, kiedy udostępnimy link dowolnej osobie, ona może wypełnić formularz i te odpowiedzi spływają do spreadsheeta."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 63.0,
+          "text": "Kluczowe jest to, że Google Forms pozwala nam osadzić ten formularz na dowolnej stronie internetowej."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 65.0,
+          "text": "Nie tylko za pomocą linku."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 76.0,
+          "text": "Wystarczy skopiować ten fragment kodu i poprosić Loveable, aby umieścił go w odpowiednim miejscu na naszej stronie."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 91.0,
+          "text": "Wpisuję następujące polecenie, czyli proszę, aby w momencie, gdy użytkownik kliknie „Start your free trial” przycisk, żeby wyświetlił okno, w którym będzie osadzone Google Form."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 157.0,
+      "start_time": "00:01:31",
+      "end_time": "00:02:37",
+      "text": "W tym celu kopiuję ten fragment kodu i również podaję go do Lovable. Sprawdźmy, czy działa. Klikam przycisk „Start your free trial” i gotowe. Wyświetla nam się okienko z naszym formularzem. Formularz jest na stronie i działa. Spróbujmy zostawić maila. I proszę, formularz jest na stronie i działa poprawnie. Jest to super szybkie i darmowe rozwiązanie. Ma ono oczywiście swoje ograniczenie, ponieważ widzimy, że jest to zewnętrzny element, niekoniecznie wpisujący się w estetykę naszej strony. No ale skoro już potrafimy stworzyć tak zaawansowane rzeczy, możemy podpiąć własną bazę danych i zaraz przejdziemy sobie to krok po kroku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 110.0,
+          "text": "W tym celu kopiuję ten fragment kodu i również podaję go do Lovable."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 112.0,
+          "text": "Sprawdźmy, czy działa."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 116.0,
+          "text": "Klikam przycisk „Start your free trial” i gotowe."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 120.0,
+          "text": "Wyświetla nam się okienko z naszym formularzem."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 123.0,
+          "text": "Formularz jest na stronie i działa."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 135.0,
+          "text": "Spróbujmy zostawić maila."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 139.0,
+          "text": "I proszę, formularz jest na stronie i działa poprawnie."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 142.0,
+          "text": "Jest to super szybkie i darmowe rozwiązanie."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 152.0,
+          "text": "Ma ono oczywiście swoje ograniczenie, ponieważ widzimy, że jest to zewnętrzny element, niekoniecznie wpisujący się w estetykę naszej strony."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 157.0,
+          "text": "No ale skoro już potrafimy stworzyć tak zaawansowane rzeczy, możemy podpiąć własną bazę danych i zaraz przejdziemy sobie to krok po kroku."
+        }
+      ]
+    }
+  ]
+}

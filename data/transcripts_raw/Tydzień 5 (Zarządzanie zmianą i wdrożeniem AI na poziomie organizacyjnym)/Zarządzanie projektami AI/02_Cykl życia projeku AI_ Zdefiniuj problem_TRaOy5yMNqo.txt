@@ -1,0 +1,241 @@
+00:05 Zanim przejdziemy do szczegółów,
+pokażę Wam kompletny cykl życia projektu AI.
+00:10 To nie jest teoretyczny model.
+00:12 To praktyczne kroki,
+które wypracowałem przy dziesiątkach projektów.
+00:16 I uwaga, kolejność tych kroków jest kluczowa.
+00:20 Często widzę firmy,
+które zaczynają od trenowania modelu
+00:23 albo zatrudniania data scientistów,
+00:25 a potem zastanawiają się
+nad problemem do rozwiązania.
+00:28 To jak budowanie domu od dachu.
+00:32 Zaczynamy od zdefiniowania problemu.
+00:34 I nie, wdrożenie AI to nie jest problem.
+00:38 Problem to np. zmniejszenie liczby zwrotów o 30%
+00:42 albo skrócenie czasu obsługi klienta o połowę.
+00:45 Potem szukamy danych.
+00:47 I tu ciekawostka.
+00:48 Czasem na tym etapie okazuje się,
+że projekt nie ma sensu,
+00:51 bo po prostu nie mamy odpowiednich danych.
+00:54 Lepiej wiedzieć to na początku
+niż po wydaniu budżetu.
+00:58 Krok trzeci to często pomijany,
+ale kluczowy element.
+01:01 Próba rozwiązania problemu bez AI.
+01:04 Czasem proste reguły if-else
+dają 80% rezultatu przy 20% wysiłku.
+01:11 Dopiero potem
+przechodzimy do tworzenia zabezpieczeń,
+01:14 trenowania modelu,
+zbierania feedbacku i monitorowania wyników.
+01:19 Ten cykl nie jest liniowy.
+01:21 Często wracamy do poprzednich kroków,
+uczymy się i dostosowujemy podejście.
+01:26 Ale zawsze zaczynamy
+od jasno zdefiniowanego problemu biznesowego.
+01:30 W kolejnych częściach przejdziemy
+przez każdy z tych elementów szczegółowo,
+01:33 pokazując konkretne przykłady i narzędzia,
+które możecie zastosować w swoich projektach.
+01:38 Zacznijmy od zdefiniowania problemu.
+01:41 Jak już pewnie zauważyliście,
+kładę na to szczególny nacisk.
+01:45 Aby się nie powtarzać
+i dać Wam konkretne narzędzie,
+01:48 omówimy sobie prosty framework RIGC,
+01:51 który stworzyłem,
+żeby odpowiedzieć sobie na pytanie,
+01:54 czy dany problem nadaje się dla AI.
+01:57 Nawiązując do popularnych memów o RIGCZ,
+czyli rozum i godność człowieka,
+02:02 stworzyłem podobny skrót dla projektów AI - RIGC.
+02:04 Tak jak RIGCZ określa,
+czy ktoś ma rozum,
+02:07 tak RIGC pomoże nam określić,
+czy nasz projekt AI ma sens.
+02:12 RIGC składa się z czterech kluczowych elementów.
+02:14 R jak relevant, czyli istotność,
+02:17 czyli czy projekt
+bezpośrednio wpływa na kluczowe cele biznesowe.
+02:20 I jak impactful, czyli wpływ,
+02:23 czy możemy wymiernie określić
+potencjalne korzyści z tego projektu.
+02:27 G jak grounded in data,
+czyli oparcie w danych,
+02:30 czy mamy dane potrzebne do realizacji.
+02:33 I wreszcie C, compatible, kompatybilność,
+02:36 czy rozwiązanie zintegruje się
+z obecnymi operacjami naszej firmy.
+02:41 Zobaczmy, jak to działa w praktyce
+02:43 na przykładzie
+hipotetycznej firmy telekomunikacyjnej,
+02:47 która chciała wdrożyć chatbota do obsługi klienta.
+02:50 Relevant?
+Jak najbardziej.
+02:52 Firma miała
+problem z poziomem satysfakcji klientów,
+02:55 a czas odpowiedzi był kluczowym czynnikiem.
+02:58 Chatbot bezpośrednio wspierał ich
+strategiczny cel poprawy doświadczenia klienta.
+03:02 Impactful?
+Liczby mówiły same za siebie.
+03:06 Analiza pokazała, że natychmiastowe odpowiedzi
+na częste pytania mogły znacząco odciążyć zespół
+03:11 i poprawić satysfakcję klientów.
+03:13 Pomyślcie, każda minuta
+zaoszczędzona w trakcie czasu odpowiedzi
+03:17 bezpośrednio przekłada się
+na doświadczenie klienta.
+03:20 Grounded and data?
+03:22 Tu często firmy się potykają,
+ale ten telekom miał asa w rękawie.
+03:26 Lata szczegółowo zapisanych
+interakcji z obsługą klienta.
+03:30 Tak, dane wymagały czyszczenia,
+ale fundamenty były solidne.
+03:34 I wreszcie Compatible.
+03:36 Istniejąca platforma obsługi klienta
+mogła być zintegrowana z rozwiązaniem chatbota,
+03:41 choć wymagało to
+pewnych dostosowań w procesach pracy.
+03:44 Ta systematyczna analiza
+dała im pewność, by działać,
+03:48 ale jest tu kluczowy wniosek.
+03:49 Bez któregokolwiek z tych elementów
+projekt mógł się nie udać.
+03:53 Gdyby nie mieli historycznych danych z czatów,
+03:56 albo gdyby ich systemy
+nie mogły zintegrować rozwiązania,
+03:59 rozmawialibyśmy o zupełnie innym wyniku.
+04:02 Użyteczność RIGC tkwi w prostocie.
+04:05 Nie potrzebujecie skomplikowanych kalkulacji
+czy niekończących się spotkań.
+04:09 Tylko cztery proste pytania,
+04:11 które mogą uchronić przed inwestowaniem
+w niewłaściwe rozwiązania.
+04:16 Zobaczmy teraz
+inny przykład zastosowania tego frameworku.
+04:19 Wyszukiwanie produktów
+za pomocą obrazu w sklepie internetowym.
+04:23 Brzmi świetnie, prawda?
+04:24 Ale diabeł tkwi w szczegółach.
+04:27 Relevant?
+Na pierwszy rzut oka wygląda obiecująco.
+04:30 Inicjatywa faktycznie
+wpisuje się w strategiczny cel firmy.
+04:33 Chcemy zwiększyć satysfakcję i konwersję
+użytkowników poprzez lepszą personalizację.
+04:39 Więc ten element możemy zaliczyć na zielono.
+04:41 Impactful?
+Tu zaczynają się schody.
+04:45 Owszem, to innowacyjne rozwiązanie,
+które mogłoby wyróżnić nas na rynku,
+04:50 ale brakuje nam twardych danych wskazujących,
+04:53 że użytkownicy
+faktycznie chcieliby z tego korzystać
+04:55 i że przełoży się to na większą sprzedaż.
+04:58 To klasyczny przykład
+rozwiązania w poszukiwaniu problemu.
+05:02 Grounded in data?
+I tu trafiamy na ścianę.
+05:06 Choć mamy zdjęcia produktów,
+to brakuje nam kluczowych metadanych
+05:09 potrzebnych do skutecznego wytrenowania modelu.
+05:12 To trochę jak próba
+nauczenia kogoś języka obcego bez słownika.
+05:15 Teoretycznie możliwe,
+ale praktycznie bardzo trudne i nieefektywne.
+05:19 I jasne, moglibyśmy spróbować obejść ten problem
+05:22 integrując zewnętrzne API jak Vertex AI
+do automatycznego tagowania produktów.
+05:27 Ale to nie tylko
+dodatkowo komplikuje cały projekt,
+05:30 ale też znacząco podnosi koszty operacyjne.
+05:33 Zamiast rozwiązywać jeden problem,
+dokładamy sobie kolejne,
+05:37 i techniczne, i finansowe.
+05:39 To dobry przykład tego,
+jak próba obejścia braku danych może prowadzić
+05:44 do jeszcze większej złożoności projektu.
+05:46 Czasem lepiej przyznać, że nie jesteśmy
+jeszcze gotowi na dane rozwiązanie,
+05:50 niż budować
+skomplikowaną konstrukcję workaroundów.
+05:54 I wreszcie Compatible.
+05:55 Technicznie rzecz biorąc moglibyśmy
+to zaimplementować w naszej aplikacji mobilnej,
+06:00 ale wymagałoby to znaczących nakładów
+finansowych i zasobów technicznych.
+06:04 To nie jest coś,
+co zrobimy w jeden weekend z programistą.
+06:08 W przeciwieństwie do naszego
+pierwszego przykładu z chatbotem,
+06:11 ten projekt nie przechodzi w frameworku RIGC.
+06:14 Szczególnie czerwona flaga przy danych
+powinna nas zatrzymać.
+06:17 To klasyczny przykład sytuacji,
+06:19 gdzie lepiej poczekać
+i najpierw zainwestować w uporządkowanie danych
+06:22 niż rzucać się na ambitne wdrożenie
+bez solidnych fundamentów.
+06:26 Pamiętajcie, RIGC to nie tylko
+narzędzie do oceny projektów,
+06:29 ale też mapa drogowa pokazująca,
+co musimy naprawić, zanim ruszymy z implementacją.
+06:35 W tym przypadku
+zamiast forsować wdrożenie za wszelką cenę,
+06:38 powinniśmy skupić się
+na budowie solidnej bazy metadanych produktowych.
+06:44 Proponuję trzy proste reguły kciuka,
+które pomogą szybko ocenić,
+06:48 czy dany problem faktycznie nadaje się
+do rozwiązania przez machine learning.
+06:52 Pierwsza reguła –
+personalizacja czy customizacja.
+06:57 Jest zasadnicza różnica między pozwalaniem
+użytkownikom na ręczne dostosowywanie czegoś,
+07:02 czyli customizacja,
+07:03 a automatycznym dostosowywaniem się
+do ich zachowań, czyli personalizacją.
+07:08 Jeśli użytkownik sam
+może łatwo ustawić swoje preferencje,
+07:11 machine learning
+prawdopodobnie nie jest potrzebny.
+07:14 Ale jeśli wzorce są zbyt złożone
+lub zmieniają się w czasie,
+07:17 to dobry kandydat dla machine learning.
+07:20 Przykład?
+Netflix.
+07:22 Nikt nie chce
+ręcznie ustawiać swoich preferencji filmowych,
+07:25 ale algorytm może
+je wywnioskować z historii oglądania.
+07:29 Druga reguła?
+Rozpoznawanie lub łączenie wzorów.
+07:32 To jak filtr spamu w Waszej skrzynce mailowej.
+07:35 Nikt z nas nie chciałby ręcznie przeglądać
+każdego maila i sprawdzać, czy to spam,
+07:39 zwłaszcza,
+że oszuści ciągle wymyślają nowe sztuczki.
+07:42 Machine Learning świetnie sobie z tym radzi,
+bo potrafi rozpoznawać subtelne wzorce w treści,
+07:47 nagłówkach i zachowaniu nadawców,
+07:49 automatycznie dostosowując się
+do nowych typów spamu.
+07:53 I wreszcie trzecia reguła,
+powtarzalna sekwencja akcji.
+07:56 Weźmy obsługę klienta w Uberze,
+gdy zgłaszacie problem z przejazdem.
+08:00 Gdyby to był prosty, powtarzalny proces,
+np. jeśli kierowca się spóźnił, zwróć 10%,
+08:06 wystarczyłyby proste reguły if-else.
+08:08 Ale rzeczywistość jest bardziej skomplikowana.
+08:11 Trzeba wziąć pod uwagę historię klienta,
+08:13 typ problemu, lokalizację, porę dnia,
+warunki pogodowe i wiele innych czynników.
+08:18 Tu machine learning może pomóc zadecydować,
+jaką formę rekompensaty zaproponować,
+08:22 bazując na tysiącach podobnych przypadków
+i ich rozwiązań.

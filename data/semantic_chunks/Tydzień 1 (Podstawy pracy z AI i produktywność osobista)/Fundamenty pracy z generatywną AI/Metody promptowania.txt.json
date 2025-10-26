@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Fundamenty pracy z generatywną AI",
+    "video_name": "Metody promptowania.txt",
+    "chunks_number": 5,
+    "segments_source_count": 47
+  },
+  "chunking_config": {
+    "initial_segments": 47,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 85.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:25",
+      "text": "Większość osób z waszej branży, otoczenia czy nawet miejsca pracy, może nawet nie słyszało o GEN AI. Wiele z nich spróbowało napisać jakiegoś prompta i użyć tego do maila. Bardzo mało osób jednak jeszcze używa AI regularnie w pracy, a jeszcze mniej stosuje zaawansowane techniki promptowania, o których zaraz opowiem. Jeśli chcecie być najlepsi w korzystaniu z AI, to teraz warto się skupić. Jedną z technik jest wykorzystanie wyniku jednego prompta, jako kontekst w kolejnym poleceniu dla modelu. Nazywamy to prompt chainingiem – inaczej ciągiem podpowiedzi. Prompt chaining prowadzi narzędzie AI przez serię połączonych ze sobą promptów, dodając kolejne zadania i warstwy kontekstowe. Połączone prompty sprawiają, że pomagamy modelowi rozwiązać skomplikowane problemy, rozbijając je na mniejsze części i rozwiązując je później krok po kroku. Taki ciąg podpowiedzi tworzy się w trzech krokach. Zacznij od podzielenia złożonego zadania na logiczne kroki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "Większość osób z waszej branży, otoczenia czy nawet miejsca pracy, może nawet nie słyszało o GEN AI."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 20.0,
+          "text": "Wiele z nich spróbowało napisać jakiegoś prompta i użyć tego do maila."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 32.0,
+          "text": "Bardzo mało osób jednak jeszcze używa AI regularnie w pracy, a jeszcze mniej stosuje zaawansowane techniki promptowania, o których zaraz opowiem."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 36.0,
+          "text": "Jeśli chcecie być najlepsi w korzystaniu z AI, to teraz warto się skupić."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 45.0,
+          "text": "Jedną z technik jest wykorzystanie wyniku jednego prompta, jako kontekst w kolejnym poleceniu dla modelu."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 50.0,
+          "text": "Nazywamy to prompt chainingiem – inaczej ciągiem podpowiedzi."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 62.0,
+          "text": "Prompt chaining prowadzi narzędzie AI przez serię połączonych ze sobą promptów, dodając kolejne zadania i warstwy kontekstowe."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 75.0,
+          "text": "Połączone prompty sprawiają, że pomagamy modelowi rozwiązać skomplikowane problemy, rozbijając je na mniejsze części i rozwiązując je później krok po kroku."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 81.0,
+          "text": "Taki ciąg podpowiedzi tworzy się w trzech krokach."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 85.0,
+          "text": "Zacznij od podzielenia złożonego zadania na logiczne kroki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 85.0,
+      "end_seconds": 171.0,
+      "start_time": "00:01:25",
+      "end_time": "00:02:51",
+      "text": "Skonstruuj prompt do każdego kroku i użyj danych wyjściowych z jednego promptu jako danych wejściowych do następnego, iterując po drodze aż do ukończenia zadania. Chain prompting to świetna technika na bardziej zaawansowane problemy. Oto parę podpowiedzi ode mnie na temat tego, jak wycisnąć z chain promptingu więcej. Po pierwsze, zdefiniuj sobie punkty kontrolne, czyli okresowo proś model o krótkie podsumowanie ogólnego celu Twojego pytania. Po drugie, praca z podzadaniami. Podziel bardzo złożone zadania na jeszcze mniejsze podzadania. Po trzecie, podsumowanie i przekierowanie. Jeśli zauważysz, że model odbiega od pierwotnego celu Twojego pytania, podsumuj najważniejsze informacje, które model zebrał do tej pory i przekieruj je w kolejnym prompcie z powrotem do głównego celu. Istnieje również technika promptowania Chain of Thought, łańcuch myśli, w której sekwencja, którą przed chwilą przeszliśmy, jest obsłużona jednym, bardziej rozbudowanym promptem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 99.0,
+          "text": "Skonstruuj prompt do każdego kroku i użyj danych wyjściowych z jednego promptu jako danych wejściowych do następnego, iterując po drodze aż do ukończenia zadania."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 105.0,
+          "text": "Chain prompting to świetna technika na bardziej zaawansowane problemy."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 112.0,
+          "text": "Oto parę podpowiedzi ode mnie na temat tego, jak wycisnąć z chain promptingu więcej."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 124.0,
+          "text": "Po pierwsze, zdefiniuj sobie punkty kontrolne, czyli okresowo proś model o krótkie podsumowanie ogólnego celu Twojego pytania."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 127.0,
+          "text": "Po drugie, praca z podzadaniami."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 134.0,
+          "text": "Podziel bardzo złożone zadania na jeszcze mniejsze podzadania."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 138.0,
+          "text": "Po trzecie, podsumowanie i przekierowanie."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 155.0,
+          "text": "Jeśli zauważysz, że model odbiega od pierwotnego celu Twojego pytania, podsumuj najważniejsze informacje, które model zebrał do tej pory i przekieruj je w kolejnym prompcie z powrotem do głównego celu."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 171.0,
+          "text": "Istnieje również technika promptowania Chain of Thought, łańcuch myśli, w której sekwencja, którą przed chwilą przeszliśmy, jest obsłużona jednym, bardziej rozbudowanym promptem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 171.0,
+      "end_seconds": 258.0,
+      "start_time": "00:02:51",
+      "end_time": "00:04:18",
+      "text": "W prompcie tym podajemy kroki i pewien tok rozumowania potrzebny do rozwiązania podobnego problemu. Rozwiązanie tego podobnego problemu również polegało będzie na przejściu sekwencji logicznych kroków, które w poprzedniej technice wykonywaliśmy jako osobne prompty. W technice Chain of Thought zakładamy, że model zastosuje podobny tok rozumowania i obsłuży wszystkie kroki jednym promptem. Stosując te sposoby zwiększamy szansę na prawidłową odpowiedź w przypadku zadań wymagających większego wysiłku intelektualnego. Na koniec zostawiłem dla Was coś specjalnego, czyli obrazy, a dokładniej generowanie obrazów, ilustracji, czy też zdjęć do dowolnego zastosowania. W materiałach na stronę, do prezentacji, w kampaniach czy do mediów społecznościowych. Dobry prompt pod obrazek zawiera to wszystko, co już wiecie, czyli precyzyjny opis czego oczekujemy. Plus cztery dodatkowe rzeczy. Np. chcemy, żeby nasze zdjęcie było wygenerowane jako fotorealistyczne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 181.0,
+          "text": "W prompcie tym podajemy kroki i pewien tok rozumowania potrzebny do rozwiązania podobnego problemu."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 197.0,
+          "text": "Rozwiązanie tego podobnego problemu również polegało będzie na przejściu sekwencji logicznych kroków, które w poprzedniej technice wykonywaliśmy jako osobne prompty."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 209.0,
+          "text": "W technice Chain of Thought zakładamy, że model zastosuje podobny tok rozumowania i obsłuży wszystkie kroki jednym promptem."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 220.0,
+          "text": "Stosując te sposoby zwiększamy szansę na prawidłową odpowiedź w przypadku zadań wymagających większego wysiłku intelektualnego."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 232.0,
+          "text": "Na koniec zostawiłem dla Was coś specjalnego, czyli obrazy, a dokładniej generowanie obrazów, ilustracji, czy też zdjęć do dowolnego zastosowania."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 240.0,
+          "text": "W materiałach na stronę, do prezentacji, w kampaniach czy do mediów społecznościowych."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 248.0,
+          "text": "Dobry prompt pod obrazek zawiera to wszystko, co już wiecie, czyli precyzyjny opis czego oczekujemy."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 253.0,
+          "text": "Plus cztery dodatkowe rzeczy."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 258.0,
+          "text": "Np. chcemy, żeby nasze zdjęcie było wygenerowane jako fotorealistyczne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 258.0,
+      "end_seconds": 346.0,
+      "start_time": "00:04:18",
+      "end_time": "00:05:46",
+      "text": "Drugie to preferowana kolorystyka. Np. chcemy, żeby nasze zdjęcie było czarno-białe. Trzecie to dodatkowe parametry. Jak na przykład chcemy, żeby zdjęcie było w proporcjach 16 na 9. I czwarte – perspektywa. Chcemy, żeby nasze zdjęcie było z lotu ptaka. Generatywna AI może wygenerować oczywiście o wiele, wiele więcej. Mowa tutaj m.in. o tabelach, prezentacjach, mailach oraz arkuszach. Więcej o nich i innych kreatywnych elementach, dowiecie się w dalszej części programu. Gratulacje! Dotarliście do końca. Zdaję sobie sprawę, że niektórym mogą głowy parować od ilości wiedzy i nowych pojęć. Dlatego gdy już ochłoniecie i będziecie chcieli poeksperymentować z Gen AI, to możecie zajrzeć do przygotowanego dla Was pięcioetapowego schematu promptowania. Możecie go teraz pobrać na swoje telefony, komputery, tablety, by mieć go pod ręką. Możecie też wrócić do tej lekcji w dowolnym czasie. Generatywna sztuczna inteligencja może zrobić dla Was bardzo wiele rzeczy, ale jednej na pewno nie zrobi. Nie zrobi pierwszego kroku. Nie napisze pierwszego prompta.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 262.0,
+          "text": "Drugie to preferowana kolorystyka."
+        },
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 266.0,
+          "text": "Np. chcemy, żeby nasze zdjęcie było czarno-białe."
+        },
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 268.0,
+          "text": "Trzecie to dodatkowe parametry."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 273.0,
+          "text": "Jak na przykład chcemy, żeby zdjęcie było w proporcjach 16 na 9."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 276.0,
+          "text": "I czwarte – perspektywa."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 281.0,
+          "text": "Chcemy, żeby nasze zdjęcie było z lotu ptaka."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 287.0,
+          "text": "Generatywna AI może wygenerować oczywiście o wiele, wiele więcej."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 295.0,
+          "text": "Mowa tutaj m.in. o tabelach, prezentacjach, mailach oraz arkuszach."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 302.0,
+          "text": "Więcej o nich i innych kreatywnych elementach, dowiecie się w dalszej części programu."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 305.0,
+          "text": "Gratulacje! Dotarliście do końca."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 311.0,
+          "text": "Zdaję sobie sprawę, że niektórym mogą głowy parować od ilości wiedzy i nowych pojęć."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 323.0,
+          "text": "Dlatego gdy już ochłoniecie i będziecie chcieli poeksperymentować z Gen AI, to możecie zajrzeć do przygotowanego dla Was pięcioetapowego schematu promptowania."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 330.0,
+          "text": "Możecie go teraz pobrać na swoje telefony, komputery, tablety, by mieć go pod ręką."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 334.0,
+          "text": "Możecie też wrócić do tej lekcji w dowolnym czasie."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 341.0,
+          "text": "Generatywna sztuczna inteligencja może zrobić dla Was bardzo wiele rzeczy, ale jednej na pewno nie zrobi."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 343.0,
+          "text": "Nie zrobi pierwszego kroku."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 346.0,
+          "text": "Nie napisze pierwszego prompta."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 346.0,
+      "end_seconds": 354.0,
+      "start_time": "00:05:46",
+      "end_time": "00:05:54",
+      "text": "Tutaj piłka jest po Waszej stronie. Dziękuję za Waszą uwagę i życzę jak najwięcej frajdy z odkrywania, eksperymentowania i iterowania z generatywną sztuczną inteligencją.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 349.0,
+          "text": "Tutaj piłka jest po Waszej stronie."
+        },
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 354.0,
+          "text": "Dziękuję za Waszą uwagę i życzę jak najwięcej frajdy z odkrywania, eksperymentowania i iterowania z generatywną sztuczną inteligencją."
+        }
+      ]
+    }
+  ]
+}

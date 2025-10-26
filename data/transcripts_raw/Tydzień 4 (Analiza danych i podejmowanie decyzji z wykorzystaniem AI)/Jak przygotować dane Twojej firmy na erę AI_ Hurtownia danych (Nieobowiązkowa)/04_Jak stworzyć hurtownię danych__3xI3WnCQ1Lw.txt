@@ -1,0 +1,141 @@
+00:06 Cześć!
+00:07 Witaj w kolejnej lekcji,
+w której przechodzimy od „dlaczego?”,
+00:11 do konkretnego „jak?”.
+00:13 Wiesz już, dlaczego łączenie wszystkich danych
+jest kluczowe dla rozwoju firmy.
+00:18 Dziś otrzymasz praktyczną mapę drogową,
+która pokaże Ci krok po kroku,
+00:22 jak zbudować to właśnie własne,
+centralne repozytorium danych.
+00:27 Proces ten możemy podzielić
+na trzy fundamentalne etapy.
+00:31 Potraktuj je jak plan architekta,
+00:34 który projektuje nowoczesny
+i wydajny system analityczny dla Twojej firmy.
+00:38 Etap pierwszy to fundamenty,
+czyli odpowiedzmy sobie na pytanie,
+00:43 gdzie będą przechowywane nasze dane.
+00:45 Każdy solidny projekt zaczyna się
+właśnie od fundamentów, od podstaw.
+00:49 W tym przypadku tym fundamentem jest miejsce,
+00:53 w którym wszystkie Twoje dane
+są bezpiecznie przechowywane i przetwarzane.
+00:56 Tym miejscem są technologie chmurowe.
+00:59 Dzięki chmurze zyskujesz
+praktycznie nieograniczoną przestrzeń,
+01:03 bezpieczeństwo i moc obliczeniową,
+01:06 uwaga, płacąc tylko za to,
+z czego faktycznie korzystasz.
+01:09 Na rynku istnieje kilku głównych dostawców,
+takich jak Amazon Web Services, w skrócie AWS,
+01:15 czy Microsoft Azure.
+01:17 W ramach tego kursu skupimy się
+na rozwiązaniach Google Cloud Platform,
+01:20 a naszą docelową bazą danych
+będzie Google BigQuery.
+01:23 Niezwykle wydajne narzędzie,
+stworzone do analizy ogromnych zbiorów informacji.
+01:29 Ale Ty oczywiście możesz wybrać to,
+co najlepiej odpowiada Twoim potrzebom.
+01:34 Ok. Mamy solidny fundament.
+01:37 Czas na kolejny krok.
+01:39 Etap drugi to infrastruktura,
+czyli jak połączyć źródła danych.
+01:44 Gdy mamy już miejsce,
+musimy doprowadzić do niego dane
+01:47 ze wszystkich systemów, z których korzystamy,
+01:49 czyli np. Google Ads, Facebook Ads,
+naszego systemu CRM, systemu magazynowego,
+01:54 może Allegro i wielu innych.
+01:56 Musimy zbudować solidne
+i zautomatyzowane takie mosty,
+02:00 które połączą
+te wszystkie źródła z naszym właśnie centrum,
+02:04 z naszym repozytorium.
+02:05 Taka infrastruktura do przesyłania danych
+musi spełniać takie dwa kluczowe warunki.
+02:10 Przede wszystkim automatyzacja.
+02:12 Procesy muszą działać samodzielnie.
+02:14 Dane powinny przepływać
+bez potrzeby ręcznej interwencji,
+02:18 oszczędzając cenny czas
+Twój czy Twoich pracowników.
+02:21 Druga rzecz to częste odświeżanie.
+02:24 Aby podejmować decyzję na podstawie aktualnej
+sytuacji dane muszą być odświeżane regularnie,
+02:28 co kilka godzin,
+a w niektórych przypadkach nawet częściej.
+02:32 Gdy dane
+płyną już automatycznie do tego jednego miejsca,
+02:36 przechodzimy do ostatniego etapu budowy.
+02:39 Etap trzeci to porządek i logika.
+02:41 Właściwie jak nadać danym sens.
+02:44 Dane, które trafiają
+do hurtowni z różnych systemów,
+02:47 są jak surowe, nieobrobione materiały.
+02:50 Aby można było z nich zbudować
+wartościowe raporty i analizy,
+02:53 trzeba je najpierw przygotować, uporządkować.
+02:55 Ten proces nazywamy
+transformacją lub modelowaniem danych.
+02:59 W praktyce polega to na przykład na konsolidacji.
+03:03 Dane o kosztach z różnych systemów reklamowych
+łączymy w jedną taką spójną tabelę,
+03:07 aby mieć pełen obraz wydatków marketingowych.
+03:10 To może polegać na przykład na selekcji.
+03:12 Z Twojego systemu CRM,
+który zawiera setki różnych pól,
+03:15 wybieramy tylko te najważniejsze,
+na przykład informacje o kliencie
+03:18 i historię jego transakcji.
+03:20 Możemy też oczyszczać i łączyć dane.
+03:23 Upewniamy się, że dane są spójne,
+np. nazwy kanałów marketingowych są ujednolicone
+03:27 i łączymy je ze sobą, np. przypisując
+koszty marketingowe do konkretnych transakcji.
+03:32 Dopiero po tym etapie
+surowe dane stają się prawdziwym zasobem,
+03:37 uporządkowanym i gotowym do działania.
+03:39 To teraz kluczowa decyzja.
+03:41 Budować od zera,
+czy użyć gotowego rozwiązania?
+03:45 Proces już znasz,
+więc teraz przed Tobą i Twoją firmą
+03:48 najważniejszy wybór –
+jak zrealizować te trzy etapy.
+03:51 Tradycyjna ścieżka
+polega na zatrudnieniu zespołu specjalistów,
+03:55 inżynierów danych i programistów,
+03:57 którzy ręcznie napiszą kody
+do każdego połączenia z systemem,
+04:01 a następnie zaprogramują
+wszystkie reguły transformacji danych
+04:04 i będą dbać o utrzymanie całej tej infrastruktury.
+04:07 To podejście jest niezwykle drogie.
+04:09 Czasochłonne i skomplikowane,
+ale praktykowane przez największe firmy,
+04:14 które mogą sobie na to pozwolić.
+04:16 Jest jednak nowoczesne,
+znacznie prostsze podejście.
+04:19 Po co wyważać otwarte drzwi,
+04:21 skoro można skorzystać z gotowych,
+wyspecjalizowanych narzędzi,
+04:24 które wykonają całą tą ciężką pracę jakby za nas.
+04:29 Zrobią to automatycznie za ułamek kwoty,
+04:32 którą musielibyśmy zapłacić
+za pracę zespołu specjalistów
+04:35 i właśnie jedno z tych narzędzi
+pokażę Ci w dalszej części kursu.
+04:40 Zrobimy to po to,
+abyś mógł/mogła od razu przejść do działania
+04:44 i faktycznie stworzyć swoją hurtownię danych,
+a nie tylko o tym marzyć.
+04:50 W następnej lekcji
+przejdziemy już do konkretów i zobaczysz,
+04:53 jak za pomocą takiego gotowego rozwiązania
+możesz rozpocząć ten proces praktycznie od zaraz.
+04:58 Ale najpierw
+zacznijmy od przygotowania środowiska,
+05:01 gdzie będziemy przekonywać dane.
+05:04 Do zobaczenia w Google Cloud.

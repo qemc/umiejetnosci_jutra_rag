@@ -1,0 +1,1005 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "NotebookLM w ujęciu biznesowym.txt",
+    "chunks_number": 15,
+    "segments_source_count": 164
+  },
+  "chunking_config": {
+    "initial_segments": 164,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 85.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:25",
+      "text": "Witaj na lekcji dotyczącej praktycznego wykorzystania narzędzia Notebook LM w codziennej pracy. Nazywam się Przemek Modrzewski i od ponad 10 lat pracuję z największymi klientami firmy Google w zakresie strategicznego wsparcia i optymalizacji działań marketingowych w oparciu o dane. W mojej pracy nieodzownym elementem staje się wykorzystanie narzędzi sztucznej inteligencji i w tej lekcji podzielę się z Wami moimi doświadczeniami z wykorzystania chyba mojego ulubionego narzędzia AI, jakim jest Notebook LM od Google. Tak więc, jeśli macie już zatemperowane ołówki, to zapraszam do oglądania. W Google moim zadaniem jest przede wszystkim wsparcie merytoryczne największych klientów firmy w zakresie analityki i efektywnego wykorzystania narzędzi reklamowych w ekosystemie Google. Moja praca polega na analizowaniu różnego rodzaju danych, dokumentów technicznych i wyników z licznych spotkań, aby tworzyć rekomendacje i opracowanie. To wszystko po to, aby moi klienci mogli prowadzić bardziej efektywne działania marketingowe dla swoich biznesów. Choć lubię analizować dane, wiele zadań takich jak czytanie technicznej dokumentacji czy tworzenie notatek, jest dla mnie dość czasochłonne i przede wszystkim monotonne. Dlatego zacząłem szukać sposobu na zautomatyzowanie tych powtarzalnych czynności.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Witaj na lekcji dotyczącej praktycznego wykorzystania narzędzia Notebook LM w codziennej pracy."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 23.0,
+          "text": "Nazywam się Przemek Modrzewski i od ponad 10 lat pracuję z największymi klientami firmy Google w zakresie strategicznego wsparcia i optymalizacji działań marketingowych w oparciu o dane."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 38.0,
+          "text": "W mojej pracy nieodzownym elementem staje się wykorzystanie narzędzi sztucznej inteligencji i w tej lekcji podzielę się z Wami moimi doświadczeniami z wykorzystania chyba mojego ulubionego narzędzia AI, jakim jest Notebook LM od Google."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 44.0,
+          "text": "Tak więc, jeśli macie już zatemperowane ołówki, to zapraszam do oglądania."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 54.0,
+          "text": "W Google moim zadaniem jest przede wszystkim wsparcie merytoryczne największych klientów firmy w zakresie analityki i efektywnego wykorzystania narzędzi reklamowych w ekosystemie Google."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 64.0,
+          "text": "Moja praca polega na analizowaniu różnego rodzaju danych, dokumentów technicznych i wyników z licznych spotkań, aby tworzyć rekomendacje i opracowanie."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 71.0,
+          "text": "To wszystko po to, aby moi klienci mogli prowadzić bardziej efektywne działania marketingowe dla swoich biznesów."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 81.0,
+          "text": "Choć lubię analizować dane, wiele zadań takich jak czytanie technicznej dokumentacji czy tworzenie notatek, jest dla mnie dość czasochłonne i przede wszystkim monotonne."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 85.0,
+          "text": "Dlatego zacząłem szukać sposobu na zautomatyzowanie tych powtarzalnych czynności."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 85.0,
+      "end_seconds": 167.0,
+      "start_time": "00:01:25",
+      "end_time": "00:02:47",
+      "text": "Kiedy został nam przedstawiony Notebook LM, wiedziałem, że to będzie moje główne narzędzie wsparcia do zwiększania efektywności mojej pracy i zmniejszania ilości monotonnych powtarzalnych czynności. Zachowując przy tym oczywiście pewność, że Notebook LM nie wychodzi poza wyznaczone przeze mnie granice merytoryczne. To do czego najczęściej właśnie wykorzystuję to narzędzie, to przede wszystkim analizowanie dokumentacji technicznych Google Analytics i Google Ads oraz innych narzędzi, odpowiadanie na maile i pytania moich klientów, tworzenie materiałów edukacyjnych, no i podsumowywanie spotkań i tworzenie notatek z tych spotkań. Będziemy teraz pracować na moim przykładzie z życia Googlersa, opiekującego się zaawansowanymi klientami, którzy mają różne wyzwania związane z codzienną pracą z kampaniami reklamowymi i narzędziami analitycznymi. Te wyzwania najczęściej rozwiązujemy na wielu spotkaniach albo w wątkach mailowych. Tutaj dużym wyzwaniem często omawianym z moimi klientami jest prowadzenie kampanii związanych z promocją firmowych aplikacji mobilnych. Jak być może wiesz, świat aplikacji mobilnych jest coraz bardziej istotniejszy dla biznesu i większości dużych firm, ale też coraz częściej także dla średnich biznesów, które coraz częściej decydują się na posiadanie własnej aplikacji mobilnej.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 97.0,
+          "text": "Kiedy został nam przedstawiony Notebook LM, wiedziałem, że to będzie moje główne narzędzie wsparcia do zwiększania efektywności mojej pracy i zmniejszania ilości monotonnych powtarzalnych czynności."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 104.0,
+          "text": "Zachowując przy tym oczywiście pewność, że Notebook LM nie wychodzi poza wyznaczone przeze mnie granice merytoryczne."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 125.0,
+          "text": "To do czego najczęściej właśnie wykorzystuję to narzędzie, to przede wszystkim analizowanie dokumentacji technicznych Google Analytics i Google Ads oraz innych narzędzi, odpowiadanie na maile i pytania moich klientów, tworzenie materiałów edukacyjnych, no i podsumowywanie spotkań i tworzenie notatek z tych spotkań."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 138.0,
+          "text": "Będziemy teraz pracować na moim przykładzie z życia Googlersa, opiekującego się zaawansowanymi klientami, którzy mają różne wyzwania związane z codzienną pracą z kampaniami reklamowymi i narzędziami analitycznymi."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 143.0,
+          "text": "Te wyzwania najczęściej rozwiązujemy na wielu spotkaniach albo w wątkach mailowych."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 152.0,
+          "text": "Tutaj dużym wyzwaniem często omawianym z moimi klientami jest prowadzenie kampanii związanych z promocją firmowych aplikacji mobilnych."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 167.0,
+          "text": "Jak być może wiesz, świat aplikacji mobilnych jest coraz bardziej istotniejszy dla biznesu i większości dużych firm, ale też coraz częściej także dla średnich biznesów, które coraz częściej decydują się na posiadanie własnej aplikacji mobilnej."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 167.0,
+      "end_seconds": 256.0,
+      "start_time": "00:02:47",
+      "end_time": "00:04:16",
+      "text": "Jest to trend marketingowy, za którym wszyscy w tej chwili gonią, bo aplikacja mobilna jest wielokrotnie bardziej efektywnym kanałem marketingowym w zakresie sprzedaży niż zwykła strona internetowa. No ale niewiele firm wciąż wie, jak tworzyć efektywne kampanie marketingowe do promowania aplikacji, no i tutaj właśnie wchodzę ja. Zatem to, co planuję zrobić, to wyposażyć moich klientów w najlepsze praktyki i sprawdzone rozwiązania do rozpoczęcia prowadzenia efektywnych kampanii promocji aplikacji mobilnej w Google. W takim przypadku muszę zebrać informacje z co najmniej kilku źródeł, np. oficjalnych stron pomocy Google, ale też z dokumentacji wewnętrznych, gdzie zbieramy wszystkie wnioski i najlepsze praktyki z całego świata, aby później móc pomóc naszym klientom i dzielić się z nimi najlepszymi praktykami. No i oczywiście potrzebuję przejrzeć też całą dokumentację techniczną, dotyczącą prowadzenia tego rodzaju kampanii. No trochę tego będzie. Po wstępnych oględzinach w tym przypadku mam do przejrzenia około 100 dokumentów i linków zebranych na dany temat. No to teraz tylko to przejrzeć wszystko, zrobić notatki, potem stworzyć, napisać przewodnik i gotowe. W normalnych warunkach pewnie zajęłoby mi to około tygodnia pracy. Pracy, która jest żmudna i czasochłonna. Czyli coś czego najbardziej nie lubię. No i tutaj pojawia się Notebook LM i jeszcze parę innych rozwiązań sztucznej inteligencji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 179.0,
+          "text": "Jest to trend marketingowy, za którym wszyscy w tej chwili gonią, bo aplikacja mobilna jest wielokrotnie bardziej efektywnym kanałem marketingowym w zakresie sprzedaży niż zwykła strona internetowa."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 188.0,
+          "text": "No ale niewiele firm wciąż wie, jak tworzyć efektywne kampanie marketingowe do promowania aplikacji, no i tutaj właśnie wchodzę ja."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 201.0,
+          "text": "Zatem to, co planuję zrobić, to wyposażyć moich klientów w najlepsze praktyki i sprawdzone rozwiązania do rozpoczęcia prowadzenia efektywnych kampanii promocji aplikacji mobilnej w Google."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 220.0,
+          "text": "W takim przypadku muszę zebrać informacje z co najmniej kilku źródeł, np. oficjalnych stron pomocy Google, ale też z dokumentacji wewnętrznych, gdzie zbieramy wszystkie wnioski i najlepsze praktyki z całego świata, aby później móc pomóc naszym klientom i dzielić się z nimi najlepszymi praktykami."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 226.0,
+          "text": "No i oczywiście potrzebuję przejrzeć też całą dokumentację techniczną, dotyczącą prowadzenia tego rodzaju kampanii."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 229.0,
+          "text": "No trochę tego będzie."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 235.0,
+          "text": "Po wstępnych oględzinach w tym przypadku mam do przejrzenia około 100 dokumentów i linków zebranych na dany temat."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 242.0,
+          "text": "No to teraz tylko to przejrzeć wszystko, zrobić notatki, potem stworzyć, napisać przewodnik i gotowe."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 245.0,
+          "text": "W normalnych warunkach pewnie zajęłoby mi to około tygodnia pracy."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 248.0,
+          "text": "Pracy, która jest żmudna i czasochłonna."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 250.0,
+          "text": "Czyli coś czego najbardziej nie lubię."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 256.0,
+          "text": "No i tutaj pojawia się Notebook LM i jeszcze parę innych rozwiązań sztucznej inteligencji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 256.0,
+      "end_seconds": 345.0,
+      "start_time": "00:04:16",
+      "end_time": "00:05:45",
+      "text": "Poza Notebookiem w tym przypadku wykorzystam jeszcze takie rozwiązania jak Gemini oraz jedno narzędzie ze stajni Google Cloud. Zaraz przejdziemy cały proces krok po kroku i tutaj przekonasz się jakie to może być łatwe, proste i efektywne. To to przechodzimy do meritum. Jak pewnie już wiesz jedną z najlepszych cech Notebooka LM jest to, że pozwala zadawać pytania w języku naturalnym dotyczące przesłanych dokumentów. Pytania można zadawać na różne sposoby. Można zasugerować się pytaniami, które są podane jako przykłady, ale można też oczywiście zadawać własne pytania w okienku czatu. Na przykład ja tutaj od razu chcę wygenerować listę najlepszych praktyk w zakresie tworzenia kampanii do promocji aplikacji. I tutaj po prostu pytam narzędzie w prosty sposób o utworzenie pewnego podsumowania z dodanych dokumentów. Zwróćcie uwagę, że moje polecenie jest napisane w bardzo powiedzmy to niechlujny sposób. Mieszanka polskiego i angielskiego, i dodatkowo z takim akronimem ACi, co oznacza App Campaign for Installs. Jednak, jak jasno widać, nasz notatnik poradził sobie z tym pytaniem całkiem nieźle i podał obszerną listę najlepszych praktyk tworzenia kampanii do promocji aplikacji. Tutaj warto zwrócić uwagę, że oprócz prostego udzielenia odpowiedzi, Notebook LM zawiera szczegółowe cytaty pokazujące skąd wziął odpowiedź.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 265.0,
+          "text": "Poza Notebookiem w tym przypadku wykorzystam jeszcze takie rozwiązania jak Gemini oraz jedno narzędzie ze stajni Google Cloud."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 273.0,
+          "text": "Zaraz przejdziemy cały proces krok po kroku i tutaj przekonasz się jakie to może być łatwe, proste i efektywne."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 275.0,
+          "text": "To to przechodzimy do meritum."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 283.0,
+          "text": "Jak pewnie już wiesz jedną z najlepszych cech Notebooka LM jest to, że pozwala zadawać pytania w języku naturalnym dotyczące przesłanych dokumentów."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 285.0,
+          "text": "Pytania można zadawać na różne sposoby."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 295.0,
+          "text": "Można zasugerować się pytaniami, które są podane jako przykłady, ale można też oczywiście zadawać własne pytania w okienku czatu."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 302.0,
+          "text": "Na przykład ja tutaj od razu chcę wygenerować listę najlepszych praktyk w zakresie tworzenia kampanii do promocji aplikacji."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 310.0,
+          "text": "I tutaj po prostu pytam narzędzie w prosty sposób o utworzenie pewnego podsumowania z dodanych dokumentów."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 318.0,
+          "text": "Zwróćcie uwagę, że moje polecenie jest napisane w bardzo powiedzmy to niechlujny sposób."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 325.0,
+          "text": "Mieszanka polskiego i angielskiego, i dodatkowo z takim akronimem ACi, co oznacza App Campaign for Installs."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 336.0,
+          "text": "Jednak, jak jasno widać, nasz notatnik poradził sobie z tym pytaniem całkiem nieźle i podał obszerną listę najlepszych praktyk tworzenia kampanii do promocji aplikacji."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 345.0,
+          "text": "Tutaj warto zwrócić uwagę, że oprócz prostego udzielenia odpowiedzi, Notebook LM zawiera szczegółowe cytaty pokazujące skąd wziął odpowiedź."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 345.0,
+      "end_seconds": 433.0,
+      "start_time": "00:05:45",
+      "end_time": "00:07:13",
+      "text": "Są one pokazywane jako małe cyfry w takich szarych owalach obok informacji. Po najechaniu kursorem lub kliknięciu numeru pojawia się konkretne miejsce w dokumentach, które dodaliśmy, skąd ten dany pomysł został wzięty. Oprócz zadawania samych pytań możesz poprosić sztuczną inteligencję o generowanie pomysłów. Jako przykład poprośmy sztuczną inteligencję o burzę mózgów w zakresie najczęstszych błędów podczas tworzenia kampanii promocji aplikacji. Chwila oczekiwania i gotowe. W ten sposób możemy eksplorować naszą bazę w dowolny sposób, bez obawy, że sztuczna inteligencja posłuży się jakimiś nieznanymi nam zasobami albo będzie halucynować. Z kolei jeśli zapytamy o zagadnienia, których nie ma w materiałach, notatnik także nam o tym powie. Zwróć uwagę, że strona czatu jest tymczasowa. Po zamknięciu lub odświeżeniu przeglądarki czat zniknie. Jeśli chcesz zachować jakąkolwiek część rozmowy, zapisz dane wejściowe jako notatka, klikając zapisz do notatki w prawym dolnym rogu każdej odpowiedzi sztucznej inteligencji. No dobrze, ale jak pewnie widzicie, te teksty i materiały wygenerowane przez notatnik są dość suche. Może jak ktoś zna się bardzo dobrze na danym temacie, to wyciągnie dla siebie to, co potrzebuje. Gorzej, jeśli chcemy wysłać takie materiały do osób, które nie są specjalistami w danej dziedzinie albo potrzebują trochę mniej surowej treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 350.0,
+          "text": "Są one pokazywane jako małe cyfry w takich szarych owalach obok informacji."
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 361.0,
+          "text": "Po najechaniu kursorem lub kliknięciu numeru pojawia się konkretne miejsce w dokumentach, które dodaliśmy, skąd ten dany pomysł został wzięty."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 366.0,
+          "text": "Oprócz zadawania samych pytań możesz poprosić sztuczną inteligencję o generowanie pomysłów."
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 375.0,
+          "text": "Jako przykład poprośmy sztuczną inteligencję o burzę mózgów w zakresie najczęstszych błędów podczas tworzenia kampanii promocji aplikacji."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 378.0,
+          "text": "Chwila oczekiwania i gotowe."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 388.0,
+          "text": "W ten sposób możemy eksplorować naszą bazę w dowolny sposób, bez obawy, że sztuczna inteligencja posłuży się jakimiś nieznanymi nam zasobami albo będzie halucynować."
+        },
+        {
+          "start_seconds": 388.0,
+          "end_seconds": 394.0,
+          "text": "Z kolei jeśli zapytamy o zagadnienia, których nie ma w materiałach, notatnik także nam o tym powie."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 397.0,
+          "text": "Zwróć uwagę, że strona czatu jest tymczasowa."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 400.0,
+          "text": "Po zamknięciu lub odświeżeniu przeglądarki czat zniknie."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 412.0,
+          "text": "Jeśli chcesz zachować jakąkolwiek część rozmowy, zapisz dane wejściowe jako notatka, klikając zapisz do notatki w prawym dolnym rogu każdej odpowiedzi sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 419.0,
+          "text": "No dobrze, ale jak pewnie widzicie, te teksty i materiały wygenerowane przez notatnik są dość suche."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 425.0,
+          "text": "Może jak ktoś zna się bardzo dobrze na danym temacie, to wyciągnie dla siebie to, co potrzebuje."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 433.0,
+          "text": "Gorzej, jeśli chcemy wysłać takie materiały do osób, które nie są specjalistami w danej dziedzinie albo potrzebują trochę mniej surowej treści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 433.0,
+      "end_seconds": 519.0,
+      "start_time": "00:07:13",
+      "end_time": "00:08:39",
+      "text": "I tutaj właśnie przychodzi nam z pomocą funkcja tworzenia podcastów. Sama koncepcja podcastu o zadanym temacie jest dla mnie rewolucyjna, gdyż forma przekazu, jaką jest rozmowa dwóch osób na dany temat, gdzie jeszcze rozmówcy próbują temat przybliżyć w łatwo przyswajalny sposób, rozmawiając i operując przykładami, jest według mnie jedną z najlepiej przyswajalnych form nowej wiedzy. Zwłaszcza jeśli słuchacz nie jest w danej dziedzinie ekspertem. Funkcja podcastu w Notatniku LM to coś więcej niż oprogramowanie do zamiany tekstu na mowę. Podcast nie jest transkrypcją werbalną. Zamiast tego jest to rozmowa między dwoma gospodarzami omawiającymi kluczowe punkty dokumentów. Głosy są niezwykle ludzkie i emocjonalne. Spróbujmy teraz wygenerować podcast z naszych dokumentów. Możemy od razu rozpocząć tworzenie podcastu, klikając na niego albo spróbować dodać swoje zalecenia i oczekiwania co do treści naszej rozmowy. Na przykład na czym mają się skupiać rozmówcy, a jakie tematy po prostu pomijać. Można też wskazać jakąś konkretną grupę odbiorców, do której ten podcast będzie skierowany. Jeśli dodamy już rekomendacje, co nie jest w ogóle obowiązkowe, wystarczy następnie nacisnąć przycisk generuj i po kilku minutach materiał będzie stworzony. No i tutaj mamy gotowy podcast. Możemy go oczywiście przesłuchać od razu w interfejsie albo pobrać go jako plik w formie audio.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 438.0,
+          "text": "I tutaj właśnie przychodzi nam z pomocą funkcja tworzenia podcastów."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 460.0,
+          "text": "Sama koncepcja podcastu o zadanym temacie jest dla mnie rewolucyjna, gdyż forma przekazu, jaką jest rozmowa dwóch osób na dany temat, gdzie jeszcze rozmówcy próbują temat przybliżyć w łatwo przyswajalny sposób, rozmawiając i operując przykładami, jest według mnie jedną z najlepiej przyswajalnych form nowej wiedzy."
+        },
+        {
+          "start_seconds": 460.0,
+          "end_seconds": 464.0,
+          "text": "Zwłaszcza jeśli słuchacz nie jest w danej dziedzinie ekspertem."
+        },
+        {
+          "start_seconds": 464.0,
+          "end_seconds": 469.0,
+          "text": "Funkcja podcastu w Notatniku LM to coś więcej niż oprogramowanie do zamiany tekstu na mowę."
+        },
+        {
+          "start_seconds": 469.0,
+          "end_seconds": 472.0,
+          "text": "Podcast nie jest transkrypcją werbalną."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 477.0,
+          "text": "Zamiast tego jest to rozmowa między dwoma gospodarzami omawiającymi kluczowe punkty dokumentów."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 480.0,
+          "text": "Głosy są niezwykle ludzkie i emocjonalne."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 484.0,
+          "text": "Spróbujmy teraz wygenerować podcast z naszych dokumentów."
+        },
+        {
+          "start_seconds": 484.0,
+          "end_seconds": 492.0,
+          "text": "Możemy od razu rozpocząć tworzenie podcastu, klikając na niego albo spróbować dodać swoje zalecenia i oczekiwania co do treści naszej rozmowy."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 496.0,
+          "text": "Na przykład na czym mają się skupiać rozmówcy, a jakie tematy po prostu pomijać."
+        },
+        {
+          "start_seconds": 496.0,
+          "end_seconds": 501.0,
+          "text": "Można też wskazać jakąś konkretną grupę odbiorców, do której ten podcast będzie skierowany."
+        },
+        {
+          "start_seconds": 501.0,
+          "end_seconds": 510.0,
+          "text": "Jeśli dodamy już rekomendacje, co nie jest w ogóle obowiązkowe, wystarczy następnie nacisnąć przycisk generuj i po kilku minutach materiał będzie stworzony."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 513.0,
+          "text": "No i tutaj mamy gotowy podcast."
+        },
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 519.0,
+          "text": "Możemy go oczywiście przesłuchać od razu w interfejsie albo pobrać go jako plik w formie audio."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 519.0,
+      "end_seconds": 586.0,
+      "start_time": "00:08:39",
+      "end_time": "00:09:46",
+      "text": "Warto tutaj pamiętać, że podcast nie obejmuje wszystkich treści z naszych załadowanych źródeł. Zamiast tego sztuczna inteligencja decyduje, które części są najważniejsze do omówienia i je omawia. Jeśli po utworzeniu podcastu jego treść jest dla nas niesatysfakcjonująca, możemy go usunąć, dodać dodatkowe rekomendacje i wygenerować kolejny materiał. Co do samej możliwości tworzenia podcastu, uważam, że ta opcja jest genialna w swojej prostocie, a treści i sposób przekazu obu rozmówców jest bardzo naturalny. Praktycznie brzmi to totalnie jakby rozmawiały dwie prawdziwe osoby. No dobrze, ale wracając do naszego zadania tworzenia przewodnika. Podcast jednak nie do końca jest tym, co potrzebuję przekazać moim klientom. Oczywiście mogę im wysłać dany materiał do przesłuchania, co zresztą często też robię, ale jednak ma to swoje ograniczenia. Możemy naszym notatnikiem podzielić się z innymi użytkownikami, ale pamiętaj tylko, że jeśli posiadasz darmową wersję, to podzielisz się także wszystkimi informacjami o źródłach, które dodałeś do notatnika.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 524.0,
+          "text": "Warto tutaj pamiętać, że podcast nie obejmuje wszystkich treści z naszych załadowanych źródeł."
+        },
+        {
+          "start_seconds": 524.0,
+          "end_seconds": 529.0,
+          "text": "Zamiast tego sztuczna inteligencja decyduje, które części są najważniejsze do omówienia i je omawia."
+        },
+        {
+          "start_seconds": 529.0,
+          "end_seconds": 540.0,
+          "text": "Jeśli po utworzeniu podcastu jego treść jest dla nas niesatysfakcjonująca, możemy go usunąć, dodać dodatkowe rekomendacje i wygenerować kolejny materiał."
+        },
+        {
+          "start_seconds": 540.0,
+          "end_seconds": 550.0,
+          "text": "Co do samej możliwości tworzenia podcastu, uważam, że ta opcja jest genialna w swojej prostocie, a treści i sposób przekazu obu rozmówców jest bardzo naturalny."
+        },
+        {
+          "start_seconds": 550.0,
+          "end_seconds": 556.0,
+          "text": "Praktycznie brzmi to totalnie jakby rozmawiały dwie prawdziwe osoby."
+        },
+        {
+          "start_seconds": 556.0,
+          "end_seconds": 559.0,
+          "text": "No dobrze, ale wracając do naszego zadania tworzenia przewodnika."
+        },
+        {
+          "start_seconds": 559.0,
+          "end_seconds": 564.0,
+          "text": "Podcast jednak nie do końca jest tym, co potrzebuję przekazać moim klientom."
+        },
+        {
+          "start_seconds": 564.0,
+          "end_seconds": 572.0,
+          "text": "Oczywiście mogę im wysłać dany materiał do przesłuchania, co zresztą często też robię, ale jednak ma to swoje ograniczenia."
+        },
+        {
+          "start_seconds": 572.0,
+          "end_seconds": 586.0,
+          "text": "Możemy naszym notatnikiem podzielić się z innymi użytkownikami, ale pamiętaj tylko, że jeśli posiadasz darmową wersję, to podzielisz się także wszystkimi informacjami o źródłach, które dodałeś do notatnika."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 586.0,
+      "end_seconds": 675.0,
+      "start_time": "00:09:46",
+      "end_time": "00:11:15",
+      "text": "W wersji premium możesz udostępnić tutaj tylko czat bez udostępniania źródeł, co może być też często krytyczne w wielu przypadkach, np. przy udzielaniu dostępu do bazy wiedzy firmy, klientom, gdzie znajdują się na przykład materiały, których nie należy udostępniać publicznie, ale chcemy dzielić się informacjami pewnymi z naszymi klientami. A wracając do naszego materiału. Mimo że został on omówiony w naprawdę przystępny sposób, to jest to jednak materiał głosowy, co nie zawsze jest przydatne w każdej sytuacji. W związku z tym, aby dopasować jeszcze lepiej dany materiał pod moje potrzeby biznesowe, posłużę się dodatkowymi rozwiązaniami, takimi jak Google Cloud i Gemini. Tutaj muszę wyraźnie powiedzieć, że mimo, że Google Cloud to bardzo rozbudowany system, to nie musimy my jako marketerzy się go w ogóle bać. Zapewniam Was, że większość z opcji nie jest wcale skomplikowana w obsłudze i daje ogromne dodatkowe możliwości nie tylko w analityce, ale także w marketingu. Zresztą zaraz przekonasz się o tym osobiście. To, co chcę na tym etapie przede wszystkim osiągnąć, to wykorzystać przyjazny materiał w formie rozmowy do przygotowania przydatnych materiałów edukacyjnych. Tak samo użytecznych jak nasz podcast. Przyjaznym i łatwym językiem o trudnych sprawach, jak to się teraz mówi. Ponieważ rozmowa jest nagrana, to potrzebuję na początku stworzyć transkrypcję tej rozmowy w formie pliku tekstowego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 610.0,
+          "text": "W wersji premium możesz udostępnić tutaj tylko czat bez udostępniania źródeł, co może być też często krytyczne w wielu przypadkach, np. przy udzielaniu dostępu do bazy wiedzy firmy, klientom, gdzie znajdują się na przykład materiały, których nie należy udostępniać publicznie, ale chcemy dzielić się informacjami pewnymi z naszymi klientami."
+        },
+        {
+          "start_seconds": 610.0,
+          "end_seconds": 612.0,
+          "text": "A wracając do naszego materiału."
+        },
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 622.0,
+          "text": "Mimo że został on omówiony w naprawdę przystępny sposób, to jest to jednak materiał głosowy, co nie zawsze jest przydatne w każdej sytuacji."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 633.0,
+          "text": "W związku z tym, aby dopasować jeszcze lepiej dany materiał pod moje potrzeby biznesowe, posłużę się dodatkowymi rozwiązaniami, takimi jak Google Cloud i Gemini."
+        },
+        {
+          "start_seconds": 633.0,
+          "end_seconds": 641.0,
+          "text": "Tutaj muszę wyraźnie powiedzieć, że mimo, że Google Cloud to bardzo rozbudowany system, to nie musimy my jako marketerzy się go w ogóle bać."
+        },
+        {
+          "start_seconds": 641.0,
+          "end_seconds": 651.0,
+          "text": "Zapewniam Was, że większość z opcji nie jest wcale skomplikowana w obsłudze i daje ogromne dodatkowe możliwości nie tylko w analityce, ale także w marketingu."
+        },
+        {
+          "start_seconds": 651.0,
+          "end_seconds": 654.0,
+          "text": "Zresztą zaraz przekonasz się o tym osobiście."
+        },
+        {
+          "start_seconds": 654.0,
+          "end_seconds": 662.0,
+          "text": "To, co chcę na tym etapie przede wszystkim osiągnąć, to wykorzystać przyjazny materiał w formie rozmowy do przygotowania przydatnych materiałów edukacyjnych."
+        },
+        {
+          "start_seconds": 662.0,
+          "end_seconds": 664.0,
+          "text": "Tak samo użytecznych jak nasz podcast."
+        },
+        {
+          "start_seconds": 664.0,
+          "end_seconds": 669.0,
+          "text": "Przyjaznym i łatwym językiem o trudnych sprawach, jak to się teraz mówi."
+        },
+        {
+          "start_seconds": 669.0,
+          "end_seconds": 675.0,
+          "text": "Ponieważ rozmowa jest nagrana, to potrzebuję na początku stworzyć transkrypcję tej rozmowy w formie pliku tekstowego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 675.0,
+      "end_seconds": 765.0,
+      "start_time": "00:11:15",
+      "end_time": "00:12:45",
+      "text": "No i właśnie w tym celu wykorzystamy funkcję Google Cloud, pozwalającą na właśnie takie formatowanie treści. Będzie to funkcja Speech to Text. Wystarczy wyszukać ją w wyszukiwarce lub bezpośrednio w konsoli Google Cloud. A jeśli nie masz jeszcze konta w Google Cloud to możesz je otworzyć w kilku prostych krokach i to nic nie kosztuje. A na pierwsze zapoznanie się z produktami spod parasola Google Cloud, każdy nowy użytkownik otrzymuje 300 dolarów kredytów, co w mojej ocenie naprawdę pozwala na przetestowanie większości dostępnych tam narzędzi. W tym oczywiście narzędzia Speech to Text. Oczywiście możesz użyć innych narzędzi do transkrypcji, jeśli je znasz i używasz, ale polecam zapoznać się z ekosystemem Google Cloud, bo jest tam wiele narzędzi związanych ze sztuczną inteligencją, które są naprawdę warte poznania. Google Cloud i model sztucznej inteligencji potrzebuje trochę czasu, aby przerobić cały ten nasz materiał audio na tekst, ale jak już to zrobi, to dostaniemy odpowiednią informację w interfejsie i nasza transkrypcja będzie widoczna w podziale na przedziały czasowe. Na końcu cały tekst możemy zapisać i pobrać w formacie tekstowym TXT na nasz dysk. W ten sposób mam pełną transkrypcję w formacie tekstowym i możemy ją dalej wykorzystać do tworzenia treści na bazie transkrypcji naszego podcastu. Aby taką transkrypcję dobrze wykorzystać w formie pisanej, musimy go trochę podrasować, po prostu, żeby się ten nasz tekst łatwo czytało.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 675.0,
+          "end_seconds": 682.0,
+          "text": "No i właśnie w tym celu wykorzystamy funkcję Google Cloud, pozwalającą na właśnie takie formatowanie treści."
+        },
+        {
+          "start_seconds": 682.0,
+          "end_seconds": 685.0,
+          "text": "Będzie to funkcja Speech to Text."
+        },
+        {
+          "start_seconds": 685.0,
+          "end_seconds": 690.0,
+          "text": "Wystarczy wyszukać ją w wyszukiwarce lub bezpośrednio w konsoli Google Cloud."
+        },
+        {
+          "start_seconds": 690.0,
+          "end_seconds": 697.0,
+          "text": "A jeśli nie masz jeszcze konta w Google Cloud to możesz je otworzyć w kilku prostych krokach i to nic nie kosztuje."
+        },
+        {
+          "start_seconds": 697.0,
+          "end_seconds": 710.0,
+          "text": "A na pierwsze zapoznanie się z produktami spod parasola Google Cloud, każdy nowy użytkownik otrzymuje 300 dolarów kredytów, co w mojej ocenie naprawdę pozwala na przetestowanie większości dostępnych tam narzędzi."
+        },
+        {
+          "start_seconds": 710.0,
+          "end_seconds": 713.0,
+          "text": "W tym oczywiście narzędzia Speech to Text."
+        },
+        {
+          "start_seconds": 713.0,
+          "end_seconds": 726.0,
+          "text": "Oczywiście możesz użyć innych narzędzi do transkrypcji, jeśli je znasz i używasz, ale polecam zapoznać się z ekosystemem Google Cloud, bo jest tam wiele narzędzi związanych ze sztuczną inteligencją, które są naprawdę warte poznania."
+        },
+        {
+          "start_seconds": 726.0,
+          "end_seconds": 742.0,
+          "text": "Google Cloud i model sztucznej inteligencji potrzebuje trochę czasu, aby przerobić cały ten nasz materiał audio na tekst, ale jak już to zrobi, to dostaniemy odpowiednią informację w interfejsie i nasza transkrypcja będzie widoczna w podziale na przedziały czasowe."
+        },
+        {
+          "start_seconds": 742.0,
+          "end_seconds": 748.0,
+          "text": "Na końcu cały tekst możemy zapisać i pobrać w formacie tekstowym TXT na nasz dysk."
+        },
+        {
+          "start_seconds": 748.0,
+          "end_seconds": 757.0,
+          "text": "W ten sposób mam pełną transkrypcję w formacie tekstowym i możemy ją dalej wykorzystać do tworzenia treści na bazie transkrypcji naszego podcastu."
+        },
+        {
+          "start_seconds": 757.0,
+          "end_seconds": 765.0,
+          "text": "Aby taką transkrypcję dobrze wykorzystać w formie pisanej, musimy go trochę podrasować, po prostu, żeby się ten nasz tekst łatwo czytało."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 765.0,
+      "end_seconds": 851.0,
+      "start_time": "00:12:45",
+      "end_time": "00:14:11",
+      "text": "Transkrypcja rozmowy nie jest najwygodniejszą formą do czytania. I tu w tym celu posłuży mi Gemini, gdzie załaduję plik tekstowy i będę mógł go wykorzystać na wiele sposobów. Nasz tekst to jest ciągle po prostu wywiad w formie pisemnej, dlatego to, co zrobimy teraz, to zlecę stworzenie przewodnika dla początkujących albo artykułu, który będzie można przeczytać w wygodny sposób. I teraz może paść takie pytanie, dlaczego wykonałem całą tę omawianą przez nas pracę tylko po to, aby stworzyć tekst, który mógłby zostać wygenerowany bezpośrednio przez czat. Bez całej tej gimnastyki z podcastem, z transkrypcją, prawda? Zrobiłem to dokładnie w ten sposób, bo dzięki takiemu zabiegowi osiągnąłem kilka rzeczy. Przede wszystkim mam jasny, logiczny i przejrzysty tekst na podstawie łatwej do przyswojenia rozmowy, tekstu przyjaznego dla każdej osoby niespecjalizującej się w kampaniach promocji aplikacji. Po drugie, zawartość jest w pełni kontrolowana przeze mnie, bo treść została stworzona na podstawie dodanych przeze mnie wcześniej materiałów. To daje mi pewność, że treść jest w pełni bezpieczna, bo stworzona jest tylko na podstawie dokumentów, które wybrałem ja. I tutaj ważna informacja. Należy pamiętać, żeby przy tworzeniu artykułu w Gemini podkreślić, aby AI korzystał tylko z podanego tekstu i nie dawał nic od siebie. No i po trzecie, mając dobrą bazę, możemy tworzyć różne warianty treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 765.0,
+          "end_seconds": 769.0,
+          "text": "Transkrypcja rozmowy nie jest najwygodniejszą formą do czytania."
+        },
+        {
+          "start_seconds": 769.0,
+          "end_seconds": 776.0,
+          "text": "I tu w tym celu posłuży mi Gemini, gdzie załaduję plik tekstowy i będę mógł go wykorzystać na wiele sposobów."
+        },
+        {
+          "start_seconds": 776.0,
+          "end_seconds": 789.0,
+          "text": "Nasz tekst to jest ciągle po prostu wywiad w formie pisemnej, dlatego to, co zrobimy teraz, to zlecę stworzenie przewodnika dla początkujących albo artykułu, który będzie można przeczytać w wygodny sposób."
+        },
+        {
+          "start_seconds": 789.0,
+          "end_seconds": 799.0,
+          "text": "I teraz może paść takie pytanie, dlaczego wykonałem całą tę omawianą przez nas pracę tylko po to, aby stworzyć tekst, który mógłby zostać wygenerowany bezpośrednio przez czat."
+        },
+        {
+          "start_seconds": 799.0,
+          "end_seconds": 803.0,
+          "text": "Bez całej tej gimnastyki z podcastem, z transkrypcją, prawda?"
+        },
+        {
+          "start_seconds": 803.0,
+          "end_seconds": 808.0,
+          "text": "Zrobiłem to dokładnie w ten sposób, bo dzięki takiemu zabiegowi osiągnąłem kilka rzeczy."
+        },
+        {
+          "start_seconds": 808.0,
+          "end_seconds": 819.0,
+          "text": "Przede wszystkim mam jasny, logiczny i przejrzysty tekst na podstawie łatwej do przyswojenia rozmowy, tekstu przyjaznego dla każdej osoby niespecjalizującej się w kampaniach promocji aplikacji."
+        },
+        {
+          "start_seconds": 819.0,
+          "end_seconds": 827.0,
+          "text": "Po drugie, zawartość jest w pełni kontrolowana przeze mnie, bo treść została stworzona na podstawie dodanych przeze mnie wcześniej materiałów."
+        },
+        {
+          "start_seconds": 827.0,
+          "end_seconds": 834.0,
+          "text": "To daje mi pewność, że treść jest w pełni bezpieczna, bo stworzona jest tylko na podstawie dokumentów, które wybrałem ja."
+        },
+        {
+          "start_seconds": 834.0,
+          "end_seconds": 836.0,
+          "text": "I tutaj ważna informacja."
+        },
+        {
+          "start_seconds": 836.0,
+          "end_seconds": 846.0,
+          "text": "Należy pamiętać, żeby przy tworzeniu artykułu w Gemini podkreślić, aby AI korzystał tylko z podanego tekstu i nie dawał nic od siebie."
+        },
+        {
+          "start_seconds": 846.0,
+          "end_seconds": 851.0,
+          "text": "No i po trzecie, mając dobrą bazę, możemy tworzyć różne warianty treści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 851.0,
+      "end_seconds": 937.0,
+      "start_time": "00:14:11",
+      "end_time": "00:15:37",
+      "text": "Na przykład ja stworzyłem artykuł, ale dodatkowo też przewodnik krok po kroku dla początkujących na podstawie mojej transkrypcji. Obie te wersje można wysłać klientowi według jego preferencji. Tutaj warto dodać, że sama wygenerowana treść przez Notebook LM może służyć także jako źródło w późniejszych projektach. Ja osobiście często tworzę notatniki oparte o wcześniej stworzone podsumowania w Notebooku, co daje wysokiej jakości źródło skompilowane z wielu innych źródeł. Tym samym mogę tworzyć coraz bardziej zaawansowane w treści notatniki, bez obawy o przeładowanie treścią lub możliwości odbiegania od sedna tematu przez sztuczną inteligencję. Oczywiście to wszystko to tylko przykład, ale im bardziej skomplikowane zagadnienie, tym ten sposób będzie lepiej działał. A właściwie będą lepiej widoczne benefity płynące z takiego podejścia. Ale to nie koniec. Przykładów wykorzystania Notebooka są setki, jeśli nie tysiące obecnie w Internecie. Na przykład kolejnym bardzo często wykorzystywanym przeze mnie rozwiązaniem jest wykorzystanie Notebooka jako osobistego skryby, czyli osoby, która notuje wszystko, co się dzieje na spotkaniach. Znacie pewnie już takie rozwiązania jak w przypadku Google Meet, gdzie Gemini może słuchać konwersacji i ją później nam podsumować w formie maila. To właśnie tak podobnie wykorzystanie Notebooka, ale w nieco szerszym zakresie. Po prostu nagrywam rozmowy biznesowe, oczywiście za zgodą wszystkich rozmówców, aby później dodać je jako źródło do notatnika.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 851.0,
+          "end_seconds": 858.0,
+          "text": "Na przykład ja stworzyłem artykuł, ale dodatkowo też przewodnik krok po kroku dla początkujących na podstawie mojej transkrypcji."
+        },
+        {
+          "start_seconds": 858.0,
+          "end_seconds": 862.0,
+          "text": "Obie te wersje można wysłać klientowi według jego preferencji."
+        },
+        {
+          "start_seconds": 862.0,
+          "end_seconds": 869.0,
+          "text": "Tutaj warto dodać, że sama wygenerowana treść przez Notebook LM może służyć także jako źródło w późniejszych projektach."
+        },
+        {
+          "start_seconds": 869.0,
+          "end_seconds": 878.0,
+          "text": "Ja osobiście często tworzę notatniki oparte o wcześniej stworzone podsumowania w Notebooku, co daje wysokiej jakości źródło skompilowane z wielu innych źródeł."
+        },
+        {
+          "start_seconds": 878.0,
+          "end_seconds": 887.0,
+          "text": "Tym samym mogę tworzyć coraz bardziej zaawansowane w treści notatniki, bez obawy o przeładowanie treścią lub możliwości odbiegania od sedna tematu przez sztuczną inteligencję."
+        },
+        {
+          "start_seconds": 887.0,
+          "end_seconds": 894.0,
+          "text": "Oczywiście to wszystko to tylko przykład, ale im bardziej skomplikowane zagadnienie, tym ten sposób będzie lepiej działał."
+        },
+        {
+          "start_seconds": 894.0,
+          "end_seconds": 898.0,
+          "text": "A właściwie będą lepiej widoczne benefity płynące z takiego podejścia."
+        },
+        {
+          "start_seconds": 898.0,
+          "end_seconds": 900.0,
+          "text": "Ale to nie koniec."
+        },
+        {
+          "start_seconds": 900.0,
+          "end_seconds": 905.0,
+          "text": "Przykładów wykorzystania Notebooka są setki, jeśli nie tysiące obecnie w Internecie."
+        },
+        {
+          "start_seconds": 905.0,
+          "end_seconds": 916.0,
+          "text": "Na przykład kolejnym bardzo często wykorzystywanym przeze mnie rozwiązaniem jest wykorzystanie Notebooka jako osobistego skryby, czyli osoby, która notuje wszystko, co się dzieje na spotkaniach."
+        },
+        {
+          "start_seconds": 916.0,
+          "end_seconds": 926.0,
+          "text": "Znacie pewnie już takie rozwiązania jak w przypadku Google Meet, gdzie Gemini może słuchać konwersacji i ją później nam podsumować w formie maila."
+        },
+        {
+          "start_seconds": 926.0,
+          "end_seconds": 930.0,
+          "text": "To właśnie tak podobnie wykorzystanie Notebooka, ale w nieco szerszym zakresie."
+        },
+        {
+          "start_seconds": 930.0,
+          "end_seconds": 937.0,
+          "text": "Po prostu nagrywam rozmowy biznesowe, oczywiście za zgodą wszystkich rozmówców, aby później dodać je jako źródło do notatnika."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 937.0,
+      "end_seconds": 1026.0,
+      "start_time": "00:15:37",
+      "end_time": "00:17:06",
+      "text": "Osobiście używam aplikacji dyktafonu od Google, gdzie nagrane treści mogą mieć od razu transkrypcję. Niestety jeszcze nie ma tego w języku polskim, ale walczymy o to. Te nagrania są od razu też widoczne online i można się nimi podzielić z innymi albo po prostu pobrać je w formie pliku dźwiękowego w formacie M4A. W ten sposób mogę tworzyć podsumowanie rozmowy i podzielić łatwo zadania między rozmówców. Jest to bardzo wygodne, bo nie potrzebuję tutaj żadnych specjalnie dedykowanych narzędzi, a wystarczy tylko darmowa aplikacja Dyktafonu od Google i Notebook LM. Ale to nie wszystko. Jeśli dodam do mojego nagrania materiały merytoryczne dotyczące omawianego tematu, mogę po pierwsze szukać różnic w podejśiu, mogę tworzyć rekomendacje na podstawie materiałów i szczegółów naszej rozmowy. I na przykład mogę też odnosić się do faktów z materiałów, zlecając stworzenie podsumowania dotyczącego omawianego tematu. Jest to dla mnie szczególnie istotne, kiedy mam średnio od 7 do 10 spotkań z klientami, gdzie omawiamy bardzo różne zagadnienia. Od strategicznego podejścia do marketingu, przez kwestie analityczne, aż do technicznych i operacyjnych zagadnień związanych z marketingiem. Co więcej, dzięki takiemu podejściu mogę tworzyć całe podsumowania okresowe, np. kwartalne, co zostało zaplanowane, co zostało dowiezione z obu stron i w którą stronę mamy iść dalej z naszymi działaniami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 937.0,
+          "end_seconds": 945.0,
+          "text": "Osobiście używam aplikacji dyktafonu od Google, gdzie nagrane treści mogą mieć od razu transkrypcję."
+        },
+        {
+          "start_seconds": 945.0,
+          "end_seconds": 949.0,
+          "text": "Niestety jeszcze nie ma tego w języku polskim, ale walczymy o to."
+        },
+        {
+          "start_seconds": 949.0,
+          "end_seconds": 958.0,
+          "text": "Te nagrania są od razu też widoczne online i można się nimi podzielić z innymi albo po prostu pobrać je w formie pliku dźwiękowego w formacie M4A."
+        },
+        {
+          "start_seconds": 958.0,
+          "end_seconds": 963.0,
+          "text": "W ten sposób mogę tworzyć podsumowanie rozmowy i podzielić łatwo zadania między rozmówców."
+        },
+        {
+          "start_seconds": 963.0,
+          "end_seconds": 973.0,
+          "text": "Jest to bardzo wygodne, bo nie potrzebuję tutaj żadnych specjalnie dedykowanych narzędzi, a wystarczy tylko darmowa aplikacja Dyktafonu od Google i Notebook LM."
+        },
+        {
+          "start_seconds": 973.0,
+          "end_seconds": 974.0,
+          "text": "Ale to nie wszystko."
+        },
+        {
+          "start_seconds": 974.0,
+          "end_seconds": 987.0,
+          "text": "Jeśli dodam do mojego nagrania materiały merytoryczne dotyczące omawianego tematu, mogę po pierwsze szukać różnic w podejśiu, mogę tworzyć rekomendacje na podstawie materiałów i szczegółów naszej rozmowy."
+        },
+        {
+          "start_seconds": 987.0,
+          "end_seconds": 995.0,
+          "text": "I na przykład mogę też odnosić się do faktów z materiałów, zlecając stworzenie podsumowania dotyczącego omawianego tematu."
+        },
+        {
+          "start_seconds": 995.0,
+          "end_seconds": 1004.0,
+          "text": "Jest to dla mnie szczególnie istotne, kiedy mam średnio od 7 do 10 spotkań z klientami, gdzie omawiamy bardzo różne zagadnienia."
+        },
+        {
+          "start_seconds": 1004.0,
+          "end_seconds": 1014.0,
+          "text": "Od strategicznego podejścia do marketingu, przez kwestie analityczne, aż do technicznych i operacyjnych zagadnień związanych z marketingiem."
+        },
+        {
+          "start_seconds": 1014.0,
+          "end_seconds": 1026.0,
+          "text": "Co więcej, dzięki takiemu podejściu mogę tworzyć całe podsumowania okresowe, np. kwartalne, co zostało zaplanowane, co zostało dowiezione z obu stron i w którą stronę mamy iść dalej z naszymi działaniami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1026.0,
+      "end_seconds": 1113.0,
+      "start_time": "00:17:06",
+      "end_time": "00:18:33",
+      "text": "Szczerze powiem, że ten sposób diametralnie zmienił moje podejście do spotkań. Zazwyczaj każde spotkanie kojarzyło mi się z dużym obciążeniem, dlatego że prawie każde właśnie takie spotkanie wymagało odniesienia się do omawianego tematu, podsumowanie go, zaproponowanie konkretnych rozwiązań itd. Przy odpowiednio dobranych źródłach i nagraniu spotkania, praktycznie 80% tej pracy obecnie wykonuje za mnie Notebook LM. Ja jedynie muszę zadać odpowiednie prompty, przygotować źródła i na końcu wszystko zweryfikować. Dzięki Notebookowi mogę teraz cieszyć się na myśl o spotkaniu z ludźmi z branży, aby wymieniać doświadczenia, zamiast spędzać całe godziny na żmudnej pracy skryby. Życie jest teraz dużo przyjemniejsze. Na koniec podzielę się z Wami jeszcze jednym sposobem, w jaki wykorzystuję Notebooka w mojej pracy. Z uwagi na to, że moja rola obecnie wymaga analizowania dużych ilości treści i dokumentów, często technicznych, w celu tworzenia przyjaznych i zrozumiałych materiałów edukacyjnych, to Notebook LM stał się dla mnie takim game changerem również w tym obszarze. Zawsze dążę do tego, aby każde szkolenie, prezentacja czy materiał szkoleniowy albo np. materiał w Help Center był tworzony w myśl zasady – prostym językiem o trudnych sprawach. Niestety nierzadko jest zupełnie na odwrót. Wierzę w zasadę, jeśli czegoś nie umiem wyjaśnić prostymi słowami, to znaczy, że tego do końca nie rozumiem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1026.0,
+          "end_seconds": 1031.0,
+          "text": "Szczerze powiem, że ten sposób diametralnie zmienił moje podejście do spotkań."
+        },
+        {
+          "start_seconds": 1031.0,
+          "end_seconds": 1044.0,
+          "text": "Zazwyczaj każde spotkanie kojarzyło mi się z dużym obciążeniem, dlatego że prawie każde właśnie takie spotkanie wymagało odniesienia się do omawianego tematu, podsumowanie go, zaproponowanie konkretnych rozwiązań itd."
+        },
+        {
+          "start_seconds": 1044.0,
+          "end_seconds": 1052.0,
+          "text": "Przy odpowiednio dobranych źródłach i nagraniu spotkania, praktycznie 80% tej pracy obecnie wykonuje za mnie Notebook LM."
+        },
+        {
+          "start_seconds": 1052.0,
+          "end_seconds": 1057.0,
+          "text": "Ja jedynie muszę zadać odpowiednie prompty, przygotować źródła i na końcu wszystko zweryfikować."
+        },
+        {
+          "start_seconds": 1057.0,
+          "end_seconds": 1067.0,
+          "text": "Dzięki Notebookowi mogę teraz cieszyć się na myśl o spotkaniu z ludźmi z branży, aby wymieniać doświadczenia, zamiast spędzać całe godziny na żmudnej pracy skryby."
+        },
+        {
+          "start_seconds": 1067.0,
+          "end_seconds": 1070.0,
+          "text": "Życie jest teraz dużo przyjemniejsze."
+        },
+        {
+          "start_seconds": 1070.0,
+          "end_seconds": 1075.0,
+          "text": "Na koniec podzielę się z Wami jeszcze jednym sposobem, w jaki wykorzystuję Notebooka w mojej pracy."
+        },
+        {
+          "start_seconds": 1075.0,
+          "end_seconds": 1092.0,
+          "text": "Z uwagi na to, że moja rola obecnie wymaga analizowania dużych ilości treści i dokumentów, często technicznych, w celu tworzenia przyjaznych i zrozumiałych materiałów edukacyjnych, to Notebook LM stał się dla mnie takim game changerem również w tym obszarze."
+        },
+        {
+          "start_seconds": 1092.0,
+          "end_seconds": 1104.0,
+          "text": "Zawsze dążę do tego, aby każde szkolenie, prezentacja czy materiał szkoleniowy albo np. materiał w Help Center był tworzony w myśl zasady – prostym językiem o trudnych sprawach."
+        },
+        {
+          "start_seconds": 1104.0,
+          "end_seconds": 1107.0,
+          "text": "Niestety nierzadko jest zupełnie na odwrót."
+        },
+        {
+          "start_seconds": 1107.0,
+          "end_seconds": 1113.0,
+          "text": "Wierzę w zasadę, jeśli czegoś nie umiem wyjaśnić prostymi słowami, to znaczy, że tego do końca nie rozumiem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1113.0,
+      "end_seconds": 1201.0,
+      "start_time": "00:18:33",
+      "end_time": "00:20:01",
+      "text": "Może to dość radykalne podejście, ale u mnie się sprawdza. Stąd według mnie każdy materiał edukacyjny powinien być tworzony w taki sposób, aby każdy mógł go zrozumieć na swoim poziomie zaawansowania. I tutaj tworzenie takich materiałów nie zawsze jest takie proste, bo wymaga po pierwsze dogłębnego zrozumienia tematu, ale też odpowiedniego strategicznego i dydaktycznego podejścia z ludzkim pierwiastkiem, zrozumienia odbiorcy. Odkryłem, że Notebook LM potrafi być świetnym partnerem do właśnie tworzenia takich prostych materiałów do nauki oraz jasnych i dobrze ustrukturyzowanych prezentacji. Nawet te dotyczące bardzo trudnych zagadnień. Stąd jeśli tworzę teraz plan prezentacji na zadany temat, staram się przede wszystkim znaleźć odpowiednie wartościowe materiały w różnej formie, takie jak artykuły, książki, czy filmy na YouTube. I dopiero na tej podstawie rozpoczynam prace nad strukturą przewodników czy prezentacji, które będą miały przystępną formę. Po wypracowaniu sobie odpowiedniej przejrzystej narracji, przenoszę się później do innych narzędzi, takich jak Gemini, w celu dalszego budowania narracji lub kontentu. Często też wykonuję ćwiczenie z podcastem, który staram się skonfigurować pod odpowiednią grupę odbiorców. Wielokrotnie już sam podcast był w stanie zainspirować mnie i nakierować na odpowiedni sposób tworzenia materiałów tak, aby był on szczególnie przystępny dla danej grupy odbiorców.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1113.0,
+          "end_seconds": 1117.0,
+          "text": "Może to dość radykalne podejście, ale u mnie się sprawdza."
+        },
+        {
+          "start_seconds": 1117.0,
+          "end_seconds": 1126.0,
+          "text": "Stąd według mnie każdy materiał edukacyjny powinien być tworzony w taki sposób, aby każdy mógł go zrozumieć na swoim poziomie zaawansowania."
+        },
+        {
+          "start_seconds": 1126.0,
+          "end_seconds": 1140.0,
+          "text": "I tutaj tworzenie takich materiałów nie zawsze jest takie proste, bo wymaga po pierwsze dogłębnego zrozumienia tematu, ale też odpowiedniego strategicznego i dydaktycznego podejścia z ludzkim pierwiastkiem, zrozumienia odbiorcy."
+        },
+        {
+          "start_seconds": 1140.0,
+          "end_seconds": 1150.0,
+          "text": "Odkryłem, że Notebook LM potrafi być świetnym partnerem do właśnie tworzenia takich prostych materiałów do nauki oraz jasnych i dobrze ustrukturyzowanych prezentacji."
+        },
+        {
+          "start_seconds": 1150.0,
+          "end_seconds": 1153.0,
+          "text": "Nawet te dotyczące bardzo trudnych zagadnień."
+        },
+        {
+          "start_seconds": 1153.0,
+          "end_seconds": 1164.0,
+          "text": "Stąd jeśli tworzę teraz plan prezentacji na zadany temat, staram się przede wszystkim znaleźć odpowiednie wartościowe materiały w różnej formie, takie jak artykuły, książki, czy filmy na YouTube."
+        },
+        {
+          "start_seconds": 1164.0,
+          "end_seconds": 1172.0,
+          "text": "I dopiero na tej podstawie rozpoczynam prace nad strukturą przewodników czy prezentacji, które będą miały przystępną formę."
+        },
+        {
+          "start_seconds": 1172.0,
+          "end_seconds": 1184.0,
+          "text": "Po wypracowaniu sobie odpowiedniej przejrzystej narracji, przenoszę się później do innych narzędzi, takich jak Gemini, w celu dalszego budowania narracji lub kontentu."
+        },
+        {
+          "start_seconds": 1184.0,
+          "end_seconds": 1191.0,
+          "text": "Często też wykonuję ćwiczenie z podcastem, który staram się skonfigurować pod odpowiednią grupę odbiorców."
+        },
+        {
+          "start_seconds": 1191.0,
+          "end_seconds": 1201.0,
+          "text": "Wielokrotnie już sam podcast był w stanie zainspirować mnie i nakierować na odpowiedni sposób tworzenia materiałów tak, aby był on szczególnie przystępny dla danej grupy odbiorców."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1201.0,
+      "end_seconds": 1268.0,
+      "start_time": "00:20:01",
+      "end_time": "00:21:08",
+      "text": "Mam nadzieję, że te przykłady Wam się spodobały i że zrobicie na ich podstawie własne eksperymenty. No a może po prostu te przykłady będą dobrym zaczynem do innych pomysłów, jak wykorzystać Notebook LM do bardziej efektywnej pracy, a w szczególności minimalizowania powtarzalnych, czasochłonnych czy żmudnych zadań. Życie zawodowe powinno być twórcze, bo my jako ludzie jesteśmy z natury twórczy i im mniej czasu będziemy poświęcać na nudne czynności dla naszego mózgu, tym bardziej kreatywni i szczęśliwsi będziemy. Na koniec zachęcam do zapoznania się ze stroną pomocy technicznej, która jest pełna informacji o tym, jak korzystać z Notebook LM. Jest to szczególnie pomocne w przypadku ciągłych aktualizacji naszego narzędzia o nowe funkcje. Jest też dostępne forum na platformie Discord i jest to bardzo dobre miejsce jako źródło informacji. Tak więc zachęcam do eksplorowania, bo codziennie pojawiają się nowe pomysły na wykorzystanie Notebooka i może któryś z nich zmieni pozytywnie Wasze życie. To tyle z mojej strony. Dziękuję za uwagę i mam nadzieję do zobaczenia na kolejnych lekcjach naszego kursu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1201.0,
+          "end_seconds": 1206.0,
+          "text": "Mam nadzieję, że te przykłady Wam się spodobały i że zrobicie na ich podstawie własne eksperymenty."
+        },
+        {
+          "start_seconds": 1206.0,
+          "end_seconds": 1220.0,
+          "text": "No a może po prostu te przykłady będą dobrym zaczynem do innych pomysłów, jak wykorzystać Notebook LM do bardziej efektywnej pracy, a w szczególności minimalizowania powtarzalnych, czasochłonnych czy żmudnych zadań."
+        },
+        {
+          "start_seconds": 1220.0,
+          "end_seconds": 1233.0,
+          "text": "Życie zawodowe powinno być twórcze, bo my jako ludzie jesteśmy z natury twórczy i im mniej czasu będziemy poświęcać na nudne czynności dla naszego mózgu, tym bardziej kreatywni i szczęśliwsi będziemy."
+        },
+        {
+          "start_seconds": 1233.0,
+          "end_seconds": 1240.0,
+          "text": "Na koniec zachęcam do zapoznania się ze stroną pomocy technicznej, która jest pełna informacji o tym, jak korzystać z Notebook LM."
+        },
+        {
+          "start_seconds": 1240.0,
+          "end_seconds": 1246.0,
+          "text": "Jest to szczególnie pomocne w przypadku ciągłych aktualizacji naszego narzędzia o nowe funkcje."
+        },
+        {
+          "start_seconds": 1246.0,
+          "end_seconds": 1253.0,
+          "text": "Jest też dostępne forum na platformie Discord i jest to bardzo dobre miejsce jako źródło informacji."
+        },
+        {
+          "start_seconds": 1253.0,
+          "end_seconds": 1261.0,
+          "text": "Tak więc zachęcam do eksplorowania, bo codziennie pojawiają się nowe pomysły na wykorzystanie Notebooka i może któryś z nich zmieni pozytywnie Wasze życie."
+        },
+        {
+          "start_seconds": 1261.0,
+          "end_seconds": 1263.0,
+          "text": "To tyle z mojej strony."
+        },
+        {
+          "start_seconds": 1263.0,
+          "end_seconds": 1268.0,
+          "text": "Dziękuję za uwagę i mam nadzieję do zobaczenia na kolejnych lekcjach naszego kursu."
+        }
+      ]
+    }
+  ]
+}

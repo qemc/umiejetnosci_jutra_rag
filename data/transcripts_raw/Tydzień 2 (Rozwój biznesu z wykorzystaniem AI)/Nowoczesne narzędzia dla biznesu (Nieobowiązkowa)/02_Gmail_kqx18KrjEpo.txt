@@ -1,0 +1,260 @@
+00:06 W tej lekcji zobaczymy, jak GenAI może
+Was wspomagać przy pracy z mailami i z czatem.
+00:13 Jesteśmy w Gmailu.
+00:14 W Gmailu macie oczywiście
+swoją skrzynkę maili, które dostajecie.
+00:20 Odbieracie tutaj maile,
+analizujecie maile, odpisujecie na maile
+00:24 i oczywiście te wszystkie kroki,
+o których tutaj mowa,
+00:26 mogą być jak najbardziej wspierane przez Gemini.
+00:30 Zobaczmy jak to będzie wyglądało,
+zaczynając od wejścia bezpośrednio w maila.
+00:35 Przykładowo mam maila od Noah.
+00:39 Noah chciałby wzmocnić bezpieczeństwo sieci
+w ramach usług workspace'owych.
+00:45 Odpalając tego maila możemy zobaczyć,
+że u góry pojawia mi się opcja podsumuj maila.
+00:50 Mogę na nią kliknąć.
+00:52 W tym momencie załaduje mi się
+po prawej stronie side panel
+00:55 i w ramach side panelu
+zobaczę proste podsumowanie tego,
+00:59 co w tym mailu się dzieje.
+01:01 To jest jedna możliwość,
+w której Gemini może nam pomagać.
+01:04 Zobaczmy innego maila,
+przykładowo od Amelii.
+01:07 Zobaczcie,
+że w tym mailu Gemini oprócz tego,
+01:11 że daje nam możliwość podsumowania,
+przeanalizował też maila i stwierdził,
+01:16 że może nam już pomóc z odpowiedziami.
+01:18 Więc zobaczcie,
+że na dole pojawiły się przykłady odpowiedzi.
+01:22 I to nie są tylko takie krótkie odpowiedzi,
+01:24 jak kiedyś
+mogliście zobaczyć w aplikacji mobilnej,
+01:28 że to było tylko OK,
+dziękuję, wrócę do ciebie, czy coś takiego.
+01:31 Tu, po najechaniu na maila,
+widzimy pod spodem
+01:36 podpowiedź całej długiej wiadomości,
+której moglibyśmy udzielić.
+01:40 Jeżeli chciałbym przykładowo
+dać jakieś dobre praktyki,
+01:44 podzielić się jakimś dokumentem,
+czy zaproponować spotkanie,
+01:47 mogę kliknąć na jedną z tych opcji
+01:49 i zobaczcie,
+że już mi się odpali okienko pisania odpowiedzi
+01:53 i w tym okienku mogę wyedytować tą odpowiedź,
+która została wygenerowana
+01:58 i wysłać ją dalej w takiej formie,
+jaką tutaj widzę.
+02:01 Ewentualnie mogę też tutaj z tej pozycji
+02:04 wykorzystać tutaj na dole
+funkcję tego ołóweczka z logiem Gemini,
+02:10 funkcja, która nazywa się Help Me Write,
+02:13 do tego,
+żeby pomogła mi albo przedefiniować moją wiadomość
+02:16 i na przykład poprawić jak wygląda,
+może ją bardziej sformalizować,
+02:21 może rozpisać się bardziej w tej odpowiedzi,
+02:24 czy skrócić to, co mamy tutaj napisane.
+02:27 Ewentualnie przy pomocy Help Me Write
+02:29 mogę zadać prompta,
+który wygeneruje mi całą nową odpowiedź,
+02:33 którą będę mógł tutaj użyć.
+02:35 To jest jedna z możliwości,
+której możemy użyć do odpowiadania na mail.
+02:39 Natomiast ja osobiście częściej
+wykorzystuję side panel po prawej stronie,
+02:45 ponieważ on nie tylko
+daje mi możliwość podsumowywania np. maili
+02:50 czy wyszukiwania maili
+z perspektywy całej skrzynki,
+02:53 ale daje mi też możliwość
+sięgania do wielu innych elementów.
+02:56 Przykładowo w side panelu
+w promptcie mogę użyć małpki
+03:01 i zobaczcie,
+że mogę odwołać się do Kalendarza,
+03:04 więc mogę przykładowo
+już tutaj powiedzieć…
+03:11 Zaplanuj spotkanie.
+03:13 I teraz bazując na mailu,
+w którym się znajduję,
+03:15 Gemini zaplanuje spotkanie.
+03:18 Powiedział mi, że ok,
+widzę, że chcesz zaplanować spotkanie,
+03:23 ale nie podałeś godziny,
+o której godzinie ma się odbyć spotkanie.
+03:27 Jutro o 13.
+03:30 Enter.
+03:31 I już spotkanie
+zostało automatycznie wrzucone w mój kalendarz.
+03:34 Z innych opcji,
+które możemy tutaj wykorzystać,
+03:37 to wstawiając małpkę możemy odwołać się
+na przykład do plików na naszym Dysku Google.
+03:41 Możemy zacząć pisać nazwę pliku,
+który nas interesuje
+03:44 i na przykład odwołać się do jakiegoś dokumentu
+i powiedzieć – odpowiedź na tego maila,
+03:50 bazując na informacjach
+znajdujących się w tym konkretnym dokumencie.
+03:53 Wtedy zostanie wygenerowana nam piękna odpowiedź,
+03:56 którą będziemy mogli
+wstawić bezpośrednio do maila
+03:59 albo nawet bez tego możemy powiedzieć –
+04:07 przygotuj odpowiedź na tego maila.
+04:09 Zobaczycie,
+że odpowiedź została przygotowana.
+04:12 Teraz taką odpowiedź
+mogę wstawić klikając po prostu Insert
+04:17 i znowu jesteśmy w podobnym punkcie.
+04:19 Mamy przygotowaną jakąś treść wiadomości
+i mogę ją później wysłać dalej.
+04:24 Ewentualnie mogę to skopiować,
+mogę poprosić o spróbowanie ponownie,
+04:29 czy zawsze w dowolnym momencie,
+kiedy będziecie używać side panelu,
+04:32 znajdziecie tutaj też tą funkcję search.
+04:35 Funkcja search powoduje,
+że zostaje wykonane zapytanie ponownie,
+04:39 ale zamiast używać wiedzy zgromadzonej
+na Waszym koncie google'owym w ramach Maila,
+04:44 Dysku czy innych aplikacjach,
+04:46 będzie użyta wiedza z Internetu,
+więc konkretnie odwołamy się do sieci,
+04:50 wyszukamy przykładowo
+odpowiedzi na pytania zadane w mailu
+04:53 i w tym momencie wrzucimy to w odpowiedź,
+która będzie wygenerowana.
+04:58 Mamy też jeszcze jedną możliwość o
+dpowiadania na maile,
+05:02 tylko żeby ją zobaczyć
+musimy kliknąć trzy kropki u góry,
+05:06 wyczyścić historię.
+05:08 To spowoduje,
+że okienko po prawej stronie nam się opróżni.
+05:12 I zobaczcie, że jak tutaj przykładowo
+05:15 mam maila od Anny z informacją,
+że chce mi przedstawić ofertę,
+05:19 to mogę teraz na tego maila odpowiedzieć
+wykorzystując bezpośrednio Gemy.
+05:24 Więc zobaczcie,
+że mam na przykład Gema,
+05:27 który jest inwestygatorem ofert.
+05:29 Nauczyłem tego Gema, że ma analizować
+daną ofertę, która zostaje mu wysłana
+05:35 i zadać maksymalną możliwą liczbę pytań,
+05:39 po to, żeby wyciągnąć wszystkie informacje,
+05:41 jakie tylko
+mogą być potrzebne odnośnie tej oferty,
+05:44 do tego, żeby ją rozpatrzyć.
+05:46 Więc zobaczmy, co się wydarzy,
+jeżeli przykładowo takiemu Gemowi powiem,
+05:50 żeby odpowiedział na maila.
+06:00 I już widzimy, że Gem
+06:02 po bardzo krótkim prompcie,
+który ma trzy słowa,
+06:06 odpisał w sposób taki,
+jaki tego oczekuję.
+06:08 Dziękuję za przedstawienie oferty.
+06:10 Aby lepiej ocenić,
+na ile Państwa pociągi spełniają nasze potrzeby,
+06:14 proszę o dodatkowe informacje.
+06:15 Zadał dodatkowe pytania
+i teraz mogę wstawić to bezpośrednio w maila
+06:21 i już mam odpowiedź, którą pewnie
+sam bym odpisał na tego typu zapytanie.
+06:26 I dlatego bardzo ważne jest,
+żebyście się zastanowili na przykład,
+06:31 w jakiego typu rolę
+wy się wcielacie w waszej pracy.
+06:36 Macie na przykład rolę,
+w której możecie coś bardziej analizować,
+06:40 macie rolę,
+w której możecie serwować wiedzę ekspercką,
+06:43 macie rolę, w której możecie
+pomagać komuś wpaść na jakiś temat,
+06:46 bądź nawet kogoś coachować, mentorować.
+06:49 Więc jeżeli macie tego typu schematy,
+które często się powtarzają,
+06:53 zbudujcie sobie kilka różnych Gemów,
+każdy Gem na różną sytuację.
+06:58 Później w bardzo prosty sposób możecie,
+zamiast pisać długie prompty,
+07:03 wykorzystać krótkie "odpowiedz na maila"
+07:06 i już będziecie w tym miejscu,
+którego byście oczekiwali od samego początku.
+07:10 Kolejną rzeczą, którą możemy wykorzystać
+w ramach Gemini i side panelu,
+07:15 to jest wyszukiwanie,
+filtrowanie i analiza maili.
+07:19 Czyli przykładowo,
+jeżeli macie skrzynkę pełną maili,
+07:23 na które musicie odpowiedzieć
+07:25 i zdecydowalibyście,
+że np. zamiast odpowiadać każdej osobie po kolei,
+07:30 chcecie znaleźć wszystkie maile zadające pytania
+07:33 odnośnie bezpieczeństwa waszego produktu
+07:36 i zamiast robić poszczególne odpowiedzi,
+07:39 chcielibyśmy na przykład wygenerować
+jeden dokument FAQ,
+07:42 który później udostępnimy po kolei
+tym wszystkim osobom zadającym pytania,
+07:47 więc na przykład możemy zrobić tak.
+08:03 Widzimy,
+że pojawiła się funkcjonalność wyszukiwania maili.
+08:08 Znalazło maile i pokazało,
+które maile mają tego typu pytania.
+08:13 W kolejnym promptcie mogę powiedzieć –
+08:27 podsumuj wszystkie
+unikalne pytania zadane w tych mailach.
+08:30 I zobaczcie,
+że stworzyła mi się pełna lista pytań.
+08:34 W kolejnym prompcie mogę powiedzieć –
+08:50 przygotuj odpowiedzi na wszystkie pytania,
+tak żebyśmy zrobili sobie FAQ z tej listy.
+09:00 Zobaczcie, że generuje mi się tutaj piękne FAQ.
+09:03 Mogę tutaj zjechać sobie niżej
+i zobaczyć, jak to dokładnie wyglądało.
+09:06 I teraz, mając tego typu odpowiedź,
+09:08 mogę wcisnąć Insert
+i wstawić ją bezpośrednio do maila przykładowo.
+09:13 Albo skopiować sobie do Dokumentu Google,
+09:15 zrobić z tego jakiegoś PDF-a czy udostępnić
+09:18 i mamy w tym momencie już treść udostępnioną.
+09:20 Przełączmy się na chwilę do Chatu Google.
+09:24 Na dzień dzisiejszy w Chacie Google macie
+również dostępny ten side panel po prawej stronie,
+09:30 więc możecie go również wykorzystywać
+do wyszukiwania informacji,
+09:34 przeszukiwania pokojów czatowych,
+znajdywania czy ktoś kiedyś o czymś wspomniał.
+09:40 Lub macie też możliwość najechania na dany czat
+09:45 i w ramach danego czatu
+możecie kliknąć ikonkę Gemini.
+09:48 W tym momencie wyskoczy Wam podsumowanie,
+co się wydarzyło w danym czacie.
+09:54 To może być super,
+jeżeli przykładowo byliście na urlopie,
+09:58 nie było Was dzień w pracy
+i chcecie podsumować wszystkie rzeczy,
+10:01 które się wydarzyły od ostatniego momentu,
+kiedy dany czat odpaliliście.
+10:06 Lub na przykład w momentach,
+jeżeli nie chcecie jeszcze odpalać danego czatu,
+10:10 żeby przykładowo druga osoba nie widziała,
+10:13 że go wyświetliliście,
+to możecie też to wykorzystać jako podsumowanie,
+10:17 o czym druga osoba do Was pisze,
+zanim jeszcze ten czat uruchomicie.
+10:20 I to jest tyle,
+co dzisiaj możemy zrobić w Gmailu i w Chat.
+10:24 Oczywiście dodatkowe funkcjonalności
+niedługo się pojawią.
+10:27 I w kolejnej lekcji przejdziemy do Google Meet.

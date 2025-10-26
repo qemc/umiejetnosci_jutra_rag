@@ -1,0 +1,250 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Spotkanie handlowe z transkrypcją.txt",
+    "chunks_number": 5,
+    "segments_source_count": 35
+  },
+  "chunking_config": {
+    "initial_segments": 35,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 85.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:25",
+      "text": "Są firmy, które na co dzień korzystają z Google Analyticsa i w ten sposób zbierają marketingowe dane o tym, jak wygląda ich marketing i jak mógłby wyglądać jeszcze lepiej. Są też firmy, które nie korzystają z Google Analyticsa i ich marketing bardziej przypomina działania po omacku. Według mnie narzędziem, czy też sposobem pracy, który będzie miało podobny wpływ na to, jak na co dzień funkcjonują firmy, będą narzędzia do transkrypcji spotkań. W trakcie spotkań, czy to wewnętrznych, czy to spotkań z potencjalnymi klientami, przewija się bardzo dużo wiedzy, bardzo dużo cennych informacji. Szkoda by było, żeby ta wiedza nam umykała. Warto na bazie takiej wiedzy pracować, warto, żeby wasi ludzie mieli do takich informacji dostęp. Jest to szczególnie cenne na przykład w procesie sprzedaży, gdy handlowiec rozmawia z potencjalnym klientem i jest tak, że z jednej strony handlowiec chciałby się maksymalnie skupić na kliencie, maksymalnie wsłuchać w to, co klient mówi, wyczytywać między wierszami to, co wynika z kontekstu na temat tego klienta.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 17.0,
+          "text": "Są firmy, które na co dzień korzystają z Google Analyticsa i w ten sposób zbierają marketingowe dane o tym, jak wygląda ich marketing i jak mógłby wyglądać jeszcze lepiej."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 25.0,
+          "text": "Są też firmy, które nie korzystają z Google Analyticsa i ich marketing bardziej przypomina działania po omacku."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 37.0,
+          "text": "Według mnie narzędziem, czy też sposobem pracy, który będzie miało podobny wpływ na to, jak na co dzień funkcjonują firmy, będą narzędzia do transkrypcji spotkań."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 46.0,
+          "text": "W trakcie spotkań, czy to wewnętrznych, czy to spotkań z potencjalnymi klientami, przewija się bardzo dużo wiedzy, bardzo dużo cennych informacji."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 54.0,
+          "text": "Szkoda by było, żeby ta wiedza nam umykała."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 62.0,
+          "text": "Warto na bazie takiej wiedzy pracować, warto, żeby wasi ludzie mieli do takich informacji dostęp."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 85.0,
+          "text": "Jest to szczególnie cenne na przykład w procesie sprzedaży, gdy handlowiec rozmawia z potencjalnym klientem i jest tak, że z jednej strony handlowiec chciałby się maksymalnie skupić na kliencie, maksymalnie wsłuchać w to, co klient mówi, wyczytywać między wierszami to, co wynika z kontekstu na temat tego klienta."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 85.0,
+      "end_seconds": 162.0,
+      "start_time": "00:01:25",
+      "end_time": "00:02:42",
+      "text": "Chciałby też patrzeć, w jaki sposób ten klient to mówi, jak wygląda jego mimika twarzy, ale z drugiej strony jest też tak, że handlowiec chciałby, żeby po tym spotkaniu nic mu nie umknęło, żeby wszystko to było zanotowane, żeby po spotkaniu można było stworzyć maksymalnie spersonalizowaną ofertę. I właśnie w tym miejscu z pomocą przychodzą narzędzia do transkrypcji spotkań. Ich działanie jest bardzo proste, pokażę je za chwilę. Dodam tylko, że ja na co dzień korzystam z Tactiqa. Na ten moment Tactiq ma bezpłatną wersję, która z tego, co się orientuje, pozwala na stworzenie 10 transkryptów w miesiącu i to jest powiedzmy, że wystarczająco, żeby zobaczyć, jak to narzędzie działa, ale jeżeli będziesz chciał je wdrożyć na co dzień, to będziesz musiał rozważyć któryś z wariantów płatnych. Ja od momentu, w którym zacząłem pracować na transkrypcjach spotkań, nie wyobrażam sobie powrotu do życia bez tego typu narzędzi. Jak wygląda to narzędzie? Jak działa to narzędzie?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 110.0,
+          "text": "Chciałby też patrzeć, w jaki sposób ten klient to mówi, jak wygląda jego mimika twarzy, ale z drugiej strony jest też tak, że handlowiec chciałby, żeby po tym spotkaniu nic mu nie umknęło, żeby wszystko to było zanotowane, żeby po spotkaniu można było stworzyć maksymalnie spersonalizowaną ofertę."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 117.0,
+          "text": "I właśnie w tym miejscu z pomocą przychodzą narzędzia do transkrypcji spotkań."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 120.0,
+          "text": "Ich działanie jest bardzo proste, pokażę je za chwilę."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 124.0,
+          "text": "Dodam tylko, że ja na co dzień korzystam z Tactiqa."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 147.0,
+          "text": "Na ten moment Tactiq ma bezpłatną wersję, która z tego, co się orientuje, pozwala na stworzenie 10 transkryptów w miesiącu i to jest powiedzmy, że wystarczająco, żeby zobaczyć, jak to narzędzie działa, ale jeżeli będziesz chciał je wdrożyć na co dzień, to będziesz musiał rozważyć któryś z wariantów płatnych."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 158.0,
+          "text": "Ja od momentu, w którym zacząłem pracować na transkrypcjach spotkań, nie wyobrażam sobie powrotu do życia bez tego typu narzędzi."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 160.0,
+          "text": "Jak wygląda to narzędzie?"
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 162.0,
+          "text": "Jak działa to narzędzie?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 162.0,
+      "end_seconds": 252.0,
+      "start_time": "00:02:42",
+      "end_time": "00:04:12",
+      "text": "Po tym jak je zainstalujesz, to w momencie gdy będziesz dołączał na Google Meetsa na wideo rozmowę, to to narzędzie będzie tam podpięte i będzie automatycznie robiło transkrypcję spotkań. To narzędzie od środka wygląda w taki sposób, to jest przykład fikcyjnej rozmowy handlowej, to jest rozmowa z firmą, która się nazywa SEO Przyszłości, ta firma nie istnieje, to agencja marketingowa, którą sobie wymyśliliśmy właśnie na potrzeby stworzenia przykładów do tego kursu. Po rozmowie handlowej transkrypt będzie wyglądał w taki sposób, to jest surowa wersja tego transkryptu i jak widzisz tekst, który jest tutaj jest dosyć surowy, ale tym się zupełnie nie przejmuj, bo to w zupełności wystarcza do tego, żeby ten tekst przekładać na dużo bardziej akcjonalne rzeczy. I można poprosić Tactiqa o to, żeby stworzył krótkie podsumowanie, dokładne podsumowanie, kolejne kroki, w zależności od tego, co będziemy chcieli z tym zrobić i załóżmy, że chcemy po prostu dokładne podsumowanie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 181.0,
+          "text": "Po tym jak je zainstalujesz, to w momencie gdy będziesz dołączał na Google Meetsa na wideo rozmowę, to to narzędzie będzie tam podpięte i będzie automatycznie robiło transkrypcję spotkań."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 203.0,
+          "text": "To narzędzie od środka wygląda w taki sposób, to jest przykład fikcyjnej rozmowy handlowej, to jest rozmowa z firmą, która się nazywa SEO Przyszłości, ta firma nie istnieje, to agencja marketingowa, którą sobie wymyśliliśmy właśnie na potrzeby stworzenia przykładów do tego kursu."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 228.0,
+          "text": "Po rozmowie handlowej transkrypt będzie wyglądał w taki sposób, to jest surowa wersja tego transkryptu i jak widzisz tekst, który jest tutaj jest dosyć surowy, ale tym się zupełnie nie przejmuj, bo to w zupełności wystarcza do tego, żeby ten tekst przekładać na dużo bardziej akcjonalne rzeczy."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 252.0,
+          "text": "I można poprosić Tactiqa o to, żeby stworzył krótkie podsumowanie, dokładne podsumowanie, kolejne kroki, w zależności od tego, co będziemy chcieli z tym zrobić i załóżmy, że chcemy po prostu dokładne podsumowanie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 252.0,
+      "end_seconds": 334.0,
+      "start_time": "00:04:12",
+      "end_time": "00:05:34",
+      "text": "Stworzenie takiego podsumowania zazwyczaj trwa od kilku do kilkunastu sekund, więc za chwilę to powinno być gotowe. I takie surowe podsumowanie stworzone za pomocą jednego z wbudowanych promptów Tactiqa wygląda właśnie w taki sposób. To co mi się bardzo dobrze sprawdza, to ja wolę mieć w swoim modelu AI, z którego korzystam na co dzień, stworzonego Gema do tego, żeby takie podsumowania tworzył dokładnie tak jak ja chcę. I załóżmy, że w mojej doradczej pracy, jak ja mam spotkanie z klientem, to ja zazwyczaj chcę, żeby w tym podsumowaniu były dwie rzeczy. Po pierwsze, kolejne kroki, zadania, które z tego spotkania wynikają. Po drugie, wskazówki, które temu klientowi udzieliłem i dokładnie w taki sposób stworzyłem Gema, z którego na co dzień korzystam. I wtedy działa to w taki sposób, że ja sobie transkrypcję takiego spotkania pobieram, wrzucam do Gema. Nie muszę wrzucać żadnego prompta, żadnych dodatkowych instrukcji. Po prostu Gem wypluwa dokładnie takie podsumowanie, jakie ja chcę. Czasami jest tak, że ono jest w 100% gotowe do tego, żebym ja je wysłał do potencjalnego klienta, a czasami jest tak, że muszę poświęcić 2-3 minuty na dostosowanie niektórych rzeczy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 260.0,
+          "text": "Stworzenie takiego podsumowania zazwyczaj trwa od kilku do kilkunastu sekund, więc za chwilę to powinno być gotowe."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 271.0,
+          "text": "I takie surowe podsumowanie stworzone za pomocą jednego z wbudowanych promptów Tactiqa wygląda właśnie w taki sposób."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 286.0,
+          "text": "To co mi się bardzo dobrze sprawdza, to ja wolę mieć w swoim modelu AI, z którego korzystam na co dzień, stworzonego Gema do tego, żeby takie podsumowania tworzył dokładnie tak jak ja chcę."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 292.0,
+          "text": "I załóżmy, że w mojej doradczej pracy, jak ja mam spotkanie z klientem, to ja zazwyczaj chcę, żeby w tym podsumowaniu były dwie rzeczy."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 296.0,
+          "text": "Po pierwsze, kolejne kroki, zadania, które z tego spotkania wynikają."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 305.0,
+          "text": "Po drugie, wskazówki, które temu klientowi udzieliłem i dokładnie w taki sposób stworzyłem Gema, z którego na co dzień korzystam."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 313.0,
+          "text": "I wtedy działa to w taki sposób, że ja sobie transkrypcję takiego spotkania pobieram, wrzucam do Gema."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 318.0,
+          "text": "Nie muszę wrzucać żadnego prompta, żadnych dodatkowych instrukcji."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 323.0,
+          "text": "Po prostu Gem wypluwa dokładnie takie podsumowanie, jakie ja chcę."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 334.0,
+          "text": "Czasami jest tak, że ono jest w 100% gotowe do tego, żebym ja je wysłał do potencjalnego klienta, a czasami jest tak, że muszę poświęcić 2-3 minuty na dostosowanie niektórych rzeczy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 334.0,
+      "end_seconds": 388.0,
+      "start_time": "00:05:34",
+      "end_time": "00:06:28",
+      "text": "Nawet jeżeli muszę poświęcić trochę tego czasu, np. te 3 minuty, to nadal jest to dla mnie bardzo duża oszczędność czasowa. I mając taki transkrypt rozmowy handlowej, można go wykorzystać do tego, żeby sprawdzić, odświeżyć sobie o czym rozmawialiśmy z potencjalnym klientem. Czasami jest może tak, że klient nam o czymś powiedział, ale nie dosłyszeliśmy, zapomnieliśmy, chcieliśmy dopytać, ale nie było na to czasu, bo w międzyczasie zmienił się wątek w rozmowie. Wszystko to można sprawdzić w transkrypcji. Tę transkrypcję można też wykorzystać do tego, żeby potem stworzyć maila ofertowego, który do tego klienta zostanie wysłany. Więc jeżeli chcesz, żeby cenna wiedza, która przewija się przez spotkania handlowe nie tylko nie uciekała, ale też przekładała się na lepsze oferty, na lepsze maile do Waszych klientów, to zacznij korzystać z narzędzi do transkrypcji spotkań.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 345.0,
+          "text": "Nawet jeżeli muszę poświęcić trochę tego czasu, np. te 3 minuty, to nadal jest to dla mnie bardzo duża oszczędność czasowa."
+        },
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 356.0,
+          "text": "I mając taki transkrypt rozmowy handlowej, można go wykorzystać do tego, żeby sprawdzić, odświeżyć sobie o czym rozmawialiśmy z potencjalnym klientem."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 370.0,
+          "text": "Czasami jest może tak, że klient nam o czymś powiedział, ale nie dosłyszeliśmy, zapomnieliśmy, chcieliśmy dopytać, ale nie było na to czasu, bo w międzyczasie zmienił się wątek w rozmowie."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 374.0,
+          "text": "Wszystko to można sprawdzić w transkrypcji."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 383.0,
+          "text": "Tę transkrypcję można też wykorzystać do tego, żeby potem stworzyć maila ofertowego, który do tego klienta zostanie wysłany."
+        },
+        {
+          "start_seconds": 383.0,
+          "end_seconds": 388.0,
+          "text": "Więc jeżeli chcesz, żeby cenna wiedza, która przewija się przez spotkania handlowe nie tylko nie uciekała, ale też przekładała się na lepsze oferty, na lepsze maile do Waszych klientów, to zacznij korzystać z narzędzi do transkrypcji spotkań."
+        }
+      ]
+    }
+  ]
+}

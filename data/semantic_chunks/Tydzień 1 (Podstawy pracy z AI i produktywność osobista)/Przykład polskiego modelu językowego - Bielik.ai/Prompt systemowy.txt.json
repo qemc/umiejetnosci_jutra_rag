@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Przykład polskiego modelu językowego - Bielik.ai",
+    "video_name": "Prompt systemowy.txt",
+    "chunks_number": 2,
+    "segments_source_count": 19
+  },
+  "chunking_config": {
+    "initial_segments": 19,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "Promp systemowy to instrukcja dla modelu przekazywana przed pierwszą wiadomością użytkownika, czy też zadaniem. Może on określać nam już ton, rolę, zachowanie modelu, zakazy, reguły i możemy po prostu stworzyć sobie całkowicie nowego asystenta, w którym właśnie damy mu różne parametry, między innymi te instrukcje konwersacji. Zobaczmy, jak to działa w praktyce. Możemy przejść do zakładki kontekst i tu jest prompt systemowy, jest fragment promptu w języku angielskim i my tworzymy sobie nasz prompt. Jesteś ekspertem od tworzenia konwersyjnych opisów produktów e-commerce. Specjalizujesz się w łączeniu tradycyjnych wartości z nowoczesnymi potrzebami konsumentów. Twoje opisy są naturalne, czyli jakieś reguły przekazujemy, przekonujące i zawsze uwzględniają lokalne tradycje. Oczywiście ten prompt systemowy stworzyliśmy dla naszego przypadku użycia, kiedy chcemy właśnie tworzyć opisy produktów regionalnych. Jeśli ktoś będzie chciał tworzyć opisy np. sukienek, który tworzy, szyje, jakiegoś rękodzieła, oczywiście ten prompt systemowy może być zupełnie inny. I zapisujemy go teraz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "Promp systemowy to instrukcja dla modelu przekazywana przed pierwszą wiadomością użytkownika, czy też zadaniem."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 30.0,
+          "text": "Może on określać nam już ton, rolę, zachowanie modelu, zakazy, reguły i możemy po prostu stworzyć sobie całkowicie nowego asystenta, w którym właśnie damy mu różne parametry, między innymi te instrukcje konwersacji."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 33.0,
+          "text": "Zobaczmy, jak to działa w praktyce."
+        },
+        {
+          "start_seconds": 33.0,
+          "end_seconds": 45.0,
+          "text": "Możemy przejść do zakładki kontekst i tu jest prompt systemowy, jest fragment promptu w języku angielskim i my tworzymy sobie nasz prompt."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 50.0,
+          "text": "Jesteś ekspertem od tworzenia konwersyjnych opisów produktów e-commerce."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 56.0,
+          "text": "Specjalizujesz się w łączeniu tradycyjnych wartości z nowoczesnymi potrzebami konsumentów."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 64.0,
+          "text": "Twoje opisy są naturalne, czyli jakieś reguły przekazujemy, przekonujące i zawsze uwzględniają lokalne tradycje."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 72.0,
+          "text": "Oczywiście ten prompt systemowy stworzyliśmy dla naszego przypadku użycia, kiedy chcemy właśnie tworzyć opisy produktów regionalnych."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 83.0,
+          "text": "Jeśli ktoś będzie chciał tworzyć opisy np. sukienek, który tworzy, szyje, jakiegoś rękodzieła, oczywiście ten prompt systemowy może być zupełnie inny."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 93.0,
+          "text": "I zapisujemy go teraz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 170.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:50",
+      "text": "Prompt systemowy dla copywritera. I go zapisujemy. Od tej pory on będzie dostępny w LM Studio. Jak możecie się domyśleć, możecie takich promptów systemowych stworzyć wiele i je wymieniać w zależności od sytuacji. Co ważne, ponieważ stworzyliśmy prompt systemowy, nie musimy w naszym tym prompcie, zadaniu, konwersacji, używać tych wszystkich reguł, jak przed chwilą, więc możemy po prostu stworzyć bardzo prosty prompt: „wygeneruj mi opis dla produktu” i dać właśnie cechy tego produktu, bo wszystkie reguły, wszystkie zasady ujęliśmy w tej instrukcji, jakim jest prompt systemowy, więc możemy krótko i na temat opisać zadanie. No i proszę zauważyć, że generuje nam trochę inny opis, ale zgodny z naszymi wymaganiami. Proszę zauważyć, już wygenerował nam cały tekst. W prompcie systemowym nie napisaliśmy, żeby nie używał śródtytułów i tytułów. W prompcie tym od użytkownika również, więc ładnie nam dał śródtytuły, ale nawet ten opis ze śródtytułami bardzo fajnie wygląda, więc w ramach ćwiczeń możecie właśnie dodać do prompta systemowe różne inne reguły, czy mają być śródtytuły, czy nie, ale zapraszam właśnie do testowania tych instrukcji dla dużego modelu językowego, a bardziej małego modelu językowego Bielik.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 98.0,
+          "text": "Prompt systemowy dla copywritera."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 100.0,
+          "text": "I go zapisujemy."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 104.0,
+          "text": "Od tej pory on będzie dostępny w LM Studio."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 112.0,
+          "text": "Jak możecie się domyśleć, możecie takich promptów systemowych stworzyć wiele i je wymieniać w zależności od sytuacji."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 143.0,
+          "text": "Co ważne, ponieważ stworzyliśmy prompt systemowy, nie musimy w naszym tym prompcie, zadaniu, konwersacji, używać tych wszystkich reguł, jak przed chwilą, więc możemy po prostu stworzyć bardzo prosty prompt: „wygeneruj mi opis dla produktu” i dać właśnie cechy tego produktu, bo wszystkie reguły, wszystkie zasady ujęliśmy w tej instrukcji, jakim jest prompt systemowy, więc możemy krótko i na temat opisać zadanie."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 158.0,
+          "text": "No i proszę zauważyć, że generuje nam trochę inny opis, ale zgodny z naszymi wymaganiami."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 161.0,
+          "text": "Proszę zauważyć, już wygenerował nam cały tekst."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 165.0,
+          "text": "W prompcie systemowym nie napisaliśmy, żeby nie używał śródtytułów i tytułów."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 170.0,
+          "text": "W prompcie tym od użytkownika również, więc ładnie nam dał śródtytuły, ale nawet ten opis ze śródtytułami bardzo fajnie wygląda, więc w ramach ćwiczeń możecie właśnie dodać do prompta systemowe różne inne reguły, czy mają być śródtytuły, czy nie, ale zapraszam właśnie do testowania tych instrukcji dla dużego modelu językowego, a bardziej małego modelu językowego Bielik."
+        }
+      ]
+    }
+  ]
+}

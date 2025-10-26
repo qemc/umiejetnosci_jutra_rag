@@ -1,0 +1,949 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Miro jako narzędzie w procesie produktowym.txt",
+    "chunks_number": 14,
+    "segments_source_count": 155
+  },
+  "chunking_config": {
+    "initial_segments": 155,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Budowanie produktów cyfrowych to wieloetapowy proces, który tradycyjnie wymagał zaangażowania różnych specjalistów. Od analityków biznesowych, przez UX designerów, aż po programistów. Dziś AI zmienia zasady gry, umożliwiając nam znacznie szybsze przetwarzanie i analizę danych z badań użytkowników, a także generowanie prototypów, nawet osobom bez technicznego doświadczenia. Celem dzisiejszej lekcji jest pokazanie, jak Miro może stać się Waszym głównym narzędziem w całym procesie produktowym. Od analizy wyników warsztatów z klientami, przez przetwarzanie transkryptów rozmów, aż po tworzenie prototypów aplikacji. Miro sprawdza się zarówno w pracy wewnętrznej zespołu, jak i podczas sesji współpracy z klientami. Można w nim wizualizować złożone dane, mapować procesy użytkowników, tworzyć szczegółowe schematy informacyjne, budować interaktywne prototypy, prowadzić burzę mózgów i warsztaty design thinking. Jako head of product w GOG regularnie z moim zespołem korzystamy z Miro i mogę powiedzieć, że to narzędzie rewolucjonizuje sposób w jaki pracujemy. Dzięki niemu udało nam się skrócić czas od zebrania feedbacku użytkowników do sformułowania konkretnych hipotez produktowych z dni do godzin. Regularnie przeprowadzamy warsztaty, na których wszyscy, od designerów i programistów po interesariuszy biznesowych, wspólnie tworzymy prototypy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "Budowanie produktów cyfrowych to wieloetapowy proces, który tradycyjnie wymagał zaangażowania różnych specjalistów."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 19.0,
+          "text": "Od analityków biznesowych, przez UX designerów, aż po programistów."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 32.0,
+          "text": "Dziś AI zmienia zasady gry, umożliwiając nam znacznie szybsze przetwarzanie i analizę danych z badań użytkowników, a także generowanie prototypów, nawet osobom bez technicznego doświadczenia."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 39.0,
+          "text": "Celem dzisiejszej lekcji jest pokazanie, jak Miro może stać się Waszym głównym narzędziem w całym procesie produktowym."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 47.0,
+          "text": "Od analizy wyników warsztatów z klientami, przez przetwarzanie transkryptów rozmów, aż po tworzenie prototypów aplikacji."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 53.0,
+          "text": "Miro sprawdza się zarówno w pracy wewnętrznej zespołu, jak i podczas sesji współpracy z klientami."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 67.0,
+          "text": "Można w nim wizualizować złożone dane, mapować procesy użytkowników, tworzyć szczegółowe schematy informacyjne, budować interaktywne prototypy, prowadzić burzę mózgów i warsztaty design thinking."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 76.0,
+          "text": "Jako head of product w GOG regularnie z moim zespołem korzystamy z Miro i mogę powiedzieć, że to narzędzie rewolucjonizuje sposób w jaki pracujemy."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 85.0,
+          "text": "Dzięki niemu udało nam się skrócić czas od zebrania feedbacku użytkowników do sformułowania konkretnych hipotez produktowych z dni do godzin."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 95.0,
+          "text": "Regularnie przeprowadzamy warsztaty, na których wszyscy, od designerów i programistów po interesariuszy biznesowych, wspólnie tworzymy prototypy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 183.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:03",
+      "text": "Na jednym takim warsztacie w zaledwie 60 minut wygenerowaliśmy 14 różnych prototypów naszej strony głównej. To pokazuje, jak potężnym narzędziem może być Miro w rękach zespołu, który wie, jak z niego korzystać. Budowanie każdego produktu zaczyna się od jednego fundamentalnego pytania. Czego naprawdę potrzebują nasi użytkownicy? Zanim zaczniemy prototypować jakiekolwiek rozwiązanie, musimy zrozumieć problemy, z jakimi mierzą się nasi potencjalni klienci. Jak obecnie radzą sobie z tymi wyzwaniami? Jakich narzędzi używają i dlaczego ich obecne rozwiązania ich nie satysfakcjonują? I wreszcie, gdyby mieli magiczną różdżkę, jak wyglądałoby ich idealne rozwiązanie? Celem tego procesu jest zbudowanie prawdziwej empatii wobec użytkownika i głębokie zrozumienie kontekstu, w którym działają. W praktyce oznacza to rozmowy, czy to z naszymi przedstawicielami handlowymi i zespołem obsługi klienta, czy też dedykowane warsztaty prowadzone przez UX Researcherów lub Product Managerów. Bardzo często organizujemy też warsztaty, podczas których zbieramy spostrzeżenia na kolorowych karteczkach. Mapujemy procesy na dużych tablicach, czy tworzymy diagramy procesów użytkownika. Jeśli dobrze przeprowadziliśmy wywiady, dzięki narzędziom AI takim jak Gemini, możemy automatycznie wygenerować transkrypty rozmów i wyciągnąć kluczowe wnioski. Ale prawdziwy problem pojawia się po warsztatach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 102.0,
+          "text": "Na jednym takim warsztacie w zaledwie 60 minut wygenerowaliśmy 14 różnych prototypów naszej strony głównej."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 109.0,
+          "text": "To pokazuje, jak potężnym narzędziem może być Miro w rękach zespołu, który wie, jak z niego korzystać."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 113.0,
+          "text": "Budowanie każdego produktu zaczyna się od jednego fundamentalnego pytania."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 117.0,
+          "text": "Czego naprawdę potrzebują nasi użytkownicy?"
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 124.0,
+          "text": "Zanim zaczniemy prototypować jakiekolwiek rozwiązanie, musimy zrozumieć problemy, z jakimi mierzą się nasi potencjalni klienci."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 127.0,
+          "text": "Jak obecnie radzą sobie z tymi wyzwaniami?"
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 133.0,
+          "text": "Jakich narzędzi używają i dlaczego ich obecne rozwiązania ich nie satysfakcjonują?"
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 138.0,
+          "text": "I wreszcie, gdyby mieli magiczną różdżkę, jak wyglądałoby ich idealne rozwiązanie?"
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 146.0,
+          "text": "Celem tego procesu jest zbudowanie prawdziwej empatii wobec użytkownika i głębokie zrozumienie kontekstu, w którym działają."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 158.0,
+          "text": "W praktyce oznacza to rozmowy, czy to z naszymi przedstawicielami handlowymi i zespołem obsługi klienta, czy też dedykowane warsztaty prowadzone przez UX Researcherów lub Product Managerów."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 164.0,
+          "text": "Bardzo często organizujemy też warsztaty, podczas których zbieramy spostrzeżenia na kolorowych karteczkach."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 169.0,
+          "text": "Mapujemy procesy na dużych tablicach, czy tworzymy diagramy procesów użytkownika."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 180.0,
+          "text": "Jeśli dobrze przeprowadziliśmy wywiady, dzięki narzędziom AI takim jak Gemini, możemy automatycznie wygenerować transkrypty rozmów i wyciągnąć kluczowe wnioski."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 183.0,
+          "text": "Ale prawdziwy problem pojawia się po warsztatach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 183.0,
+      "end_seconds": 273.0,
+      "start_time": "00:03:03",
+      "end_time": "00:04:33",
+      "text": "Zostajecie z tablicą pełną karteczek, stenogramów, zdjęć, diagramów. Jak to wszystko przetworzyć w użyteczne wnioski i konkretne kierunki działania? Jak uporządkować chaos kreatywności w strukturalną wiedzę o naszych użytkownikach? Jak przejść od setek różnorodnych spostrzeżeń do spójnego konceptu produktu? I właśnie tutaj wkracza Miro, jako narzędzie, które łączy najlepsze cechy fizycznych warsztatów z mocą cyfrowej analizy. Dzisiaj przejdziemy całą ścieżkę. Od surowych danych z transkryptów i fizycznych karteczek, po gotowy prototyp aplikacji, która rozwiązuje konkretny problem użytkowników. Zobaczycie jak w jednym narzędziu możemy przejść od analizy potrzeb przez syntezę spostrzeżeń, generowanie konceptów, aż do wizualizacji rozwiązania gotowego do testów z klientami. Co szczególnie wartościowe, wszystko to dzieje się w jednym miejscu, co oznacza, że możecie łatwo śledzić, skąd wzięły się poszczególne decyzje projektowe. Kiedy za trzy miesiące ktoś zapyta, dlaczego akurat ten przycisk jest tutaj, będziecie mogli pokazać całą ścieżkę od oryginalnego problemu użytkownika przez spostrzeżenia z badań, aż po rozwiązanie projektowe. Jeśli chodzi o koszty, Miro oferuje darmowy plan, który obejmuje jedną tablicę roboczą oraz 10 kredytów AI do wykorzystania na różne funkcje wspomagane sztuczną inteligencją. To wystarczy, żeby poznać narzędzie i przetestować podstawowe funkcjonalności.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 188.0,
+          "text": "Zostajecie z tablicą pełną karteczek, stenogramów, zdjęć, diagramów."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 192.0,
+          "text": "Jak to wszystko przetworzyć w użyteczne wnioski i konkretne kierunki działania?"
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 197.0,
+          "text": "Jak uporządkować chaos kreatywności w strukturalną wiedzę o naszych użytkownikach?"
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 203.0,
+          "text": "Jak przejść od setek różnorodnych spostrzeżeń do spójnego konceptu produktu?"
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 211.0,
+          "text": "I właśnie tutaj wkracza Miro, jako narzędzie, które łączy najlepsze cechy fizycznych warsztatów z mocą cyfrowej analizy."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 213.0,
+          "text": "Dzisiaj przejdziemy całą ścieżkę."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 222.0,
+          "text": "Od surowych danych z transkryptów i fizycznych karteczek, po gotowy prototyp aplikacji, która rozwiązuje konkretny problem użytkowników."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 235.0,
+          "text": "Zobaczycie jak w jednym narzędziu możemy przejść od analizy potrzeb przez syntezę spostrzeżeń, generowanie konceptów, aż do wizualizacji rozwiązania gotowego do testów z klientami."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 244.0,
+          "text": "Co szczególnie wartościowe, wszystko to dzieje się w jednym miejscu, co oznacza, że możecie łatwo śledzić, skąd wzięły się poszczególne decyzje projektowe."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 257.0,
+          "text": "Kiedy za trzy miesiące ktoś zapyta, dlaczego akurat ten przycisk jest tutaj, będziecie mogli pokazać całą ścieżkę od oryginalnego problemu użytkownika przez spostrzeżenia z badań, aż po rozwiązanie projektowe."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 268.0,
+          "text": "Jeśli chodzi o koszty, Miro oferuje darmowy plan, który obejmuje jedną tablicę roboczą oraz 10 kredytów AI do wykorzystania na różne funkcje wspomagane sztuczną inteligencją."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 273.0,
+          "text": "To wystarczy, żeby poznać narzędzie i przetestować podstawowe funkcjonalności."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 273.0,
+      "end_seconds": 358.0,
+      "start_time": "00:04:33",
+      "end_time": "00:05:58",
+      "text": "Gdy przekonacie się do narzędzia i będziecie potrzebować więcej tablic czy dodatkowych funkcji AI, plan płatny kosztuje ok. 20$ miesięcznie na osobę. Dobrze, ale wystarczy już tej teorii i przejdźmy do praktyki. Przez najbliższych kilkanaście minut pokażę Wam, w jaki sposób ja korzystam z Miro na konkretnym przykładzie aplikacji Fitness. Przejdziemy sobie przez feedback użytkowników, przetworzymy go, wyciągniemy z niego wnioski, a na koniec zbudujemy prototypy aplikacji. Dobra, no to zaczynamy. Miro, tak jak widzicie tutaj, jest to tak naprawdę jedna wielka interaktywna tablica. Wyobraźcie sobie, że to jest po prostu taki whiteboard, czyli biała tablica, jak wiele z Was zna z biura, na której naklejacie karteczki albo dokumenty, zdjęcia. Tylko wszystko się odbywa digitalowo. Po lewej stronie macie przybornik, w którym macie różne funkcje. Ta funkcja, która nas najbardziej będzie interesować, to oczywiście funkcja AI. Czyli mamy tutaj tego naszego AI-owego asystenta, po kliknięciu którego pojawia nam się kilka funkcji dotyczących sztucznej inteligencji, co można razem z nim zrobić tutaj z zawartością naszej tablicy. Oczywiście oprócz tego możemy przyklejać sobie karteczki, to dokładnie tak samo, jakbyśmy to robili na białej tablicy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 284.0,
+          "text": "Gdy przekonacie się do narzędzia i będziecie potrzebować więcej tablic czy dodatkowych funkcji AI, plan płatny kosztuje ok. 20$ miesięcznie na osobę."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 288.0,
+          "text": "Dobrze, ale wystarczy już tej teorii i przejdźmy do praktyki."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 296.0,
+          "text": "Przez najbliższych kilkanaście minut pokażę Wam, w jaki sposób ja korzystam z Miro na konkretnym przykładzie aplikacji Fitness."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 305.0,
+          "text": "Przejdziemy sobie przez feedback użytkowników, przetworzymy go, wyciągniemy z niego wnioski, a na koniec zbudujemy prototypy aplikacji."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 308.0,
+          "text": "Dobra, no to zaczynamy."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 314.0,
+          "text": "Miro, tak jak widzicie tutaj, jest to tak naprawdę jedna wielka interaktywna tablica."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 324.0,
+          "text": "Wyobraźcie sobie, że to jest po prostu taki whiteboard, czyli biała tablica, jak wiele z Was zna z biura, na której naklejacie karteczki albo dokumenty, zdjęcia."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 328.0,
+          "text": "Tylko wszystko się odbywa digitalowo."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 333.0,
+          "text": "Po lewej stronie macie przybornik, w którym macie różne funkcje."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 337.0,
+          "text": "Ta funkcja, która nas najbardziej będzie interesować, to oczywiście funkcja AI."
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 350.0,
+          "text": "Czyli mamy tutaj tego naszego AI-owego asystenta, po kliknięciu którego pojawia nam się kilka funkcji dotyczących sztucznej inteligencji, co można razem z nim zrobić tutaj z zawartością naszej tablicy."
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 358.0,
+          "text": "Oczywiście oprócz tego możemy przyklejać sobie karteczki, to dokładnie tak samo, jakbyśmy to robili na białej tablicy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 358.0,
+      "end_seconds": 448.0,
+      "start_time": "00:05:58",
+      "end_time": "00:07:28",
+      "text": "Karteczka, jak widzicie można ich wiele naklejać i sobie tutaj budować tablicę z notatkami, Można oczywiście doklejać teksty, jakieś szablony, tworzyć mapy myśli, diagramy przepływu użytkowników czy przepływu informacji. Generalnie rzecz biorąc, wszystko, co jesteście w stanie zrobić z mazakiem i białą tablicą, jesteście również w stanie zrobić w Miro. Zaczniemy sobie od naszego case'u. Czyli tak jak wspominałem, będziemy próbowali przetworzyć feedback od użytkowników odnośnie aplikacji fitness, z których korzystają. Wyobraźmy sobie, że jesteśmy przedsiębiorcą, który chce stworzyć aplikację, która będzie agregować różnego rodzaju zajęcia sportowe w Waszym mieście. Więc jeżeli chcemy stworzyć taką aplikację, to powinniśmy zacząć od rozmów z użytkownikami. Jeśli zrobiliśmy to dobrze, mamy prawdopodobnie dwa efekty tej pracy. Pierwsze, jak widzicie na ekranie tutaj, to są karteczki podsumowujące główne wnioski z waszych rozmów. I tutaj widzicie, to jest faktyczne zdjęcie karteczek, które nakleiłem na białą tablicę u siebie w biurze. Chcę widzieć zajęcia w mojej okolicy, chcę zapisać się na konkretne zajęcia, za mały wybór zajęć, więcej zajęć z pilatesu. Są to konkretne wnioski użytkowników różnych aplikacji fitness, bądź też takich, którzy nie korzystają z żadnych aplikacji. Drugim efektem takich rozmów z użytkownikami będą transkrypty tych rozmów. Są różne narzędzia AI, które oferują opcje transkrypcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 375.0,
+          "text": "Karteczka, jak widzicie można ich wiele naklejać i sobie tutaj budować tablicę z notatkami, Można oczywiście doklejać teksty, jakieś szablony, tworzyć mapy myśli, diagramy przepływu użytkowników czy przepływu informacji."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 382.0,
+          "text": "Generalnie rzecz biorąc, wszystko, co jesteście w stanie zrobić z mazakiem i białą tablicą, jesteście również w stanie zrobić w Miro."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 385.0,
+          "text": "Zaczniemy sobie od naszego case'u."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 393.0,
+          "text": "Czyli tak jak wspominałem, będziemy próbowali przetworzyć feedback od użytkowników odnośnie aplikacji fitness, z których korzystają."
+        },
+        {
+          "start_seconds": 393.0,
+          "end_seconds": 403.0,
+          "text": "Wyobraźmy sobie, że jesteśmy przedsiębiorcą, który chce stworzyć aplikację, która będzie agregować różnego rodzaju zajęcia sportowe w Waszym mieście."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 408.0,
+          "text": "Więc jeżeli chcemy stworzyć taką aplikację, to powinniśmy zacząć od rozmów z użytkownikami."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 413.0,
+          "text": "Jeśli zrobiliśmy to dobrze, mamy prawdopodobnie dwa efekty tej pracy."
+        },
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 419.0,
+          "text": "Pierwsze, jak widzicie na ekranie tutaj, to są karteczki podsumowujące główne wnioski z waszych rozmów."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 425.0,
+          "text": "I tutaj widzicie, to jest faktyczne zdjęcie karteczek, które nakleiłem na białą tablicę u siebie w biurze."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 432.0,
+          "text": "Chcę widzieć zajęcia w mojej okolicy, chcę zapisać się na konkretne zajęcia, za mały wybór zajęć, więcej zajęć z pilatesu."
+        },
+        {
+          "start_seconds": 432.0,
+          "end_seconds": 440.0,
+          "text": "Są to konkretne wnioski użytkowników różnych aplikacji fitness, bądź też takich, którzy nie korzystają z żadnych aplikacji."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 444.0,
+          "text": "Drugim efektem takich rozmów z użytkownikami będą transkrypty tych rozmów."
+        },
+        {
+          "start_seconds": 444.0,
+          "end_seconds": 448.0,
+          "text": "Są różne narzędzia AI, które oferują opcje transkrypcji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 448.0,
+      "end_seconds": 537.0,
+      "start_time": "00:07:28",
+      "end_time": "00:08:57",
+      "text": "To, co tutaj widzicie, to mamy konkretne podsumowanie i w zasadzie przebieg całej rozmowy. Mamy osobę przeprowadzającą wywiad, jak obecnie organizujesz swoje treningi i mamy Pawła, który opisuje, w jaki sposób korzysta z aplikacji sportowej, w jaki sposób uczęszcza na sport. Zaczniemy sobie od karteczek. Chciałem Wam pokazać, jaka jest moc tego narzędzia, o którym dzisiaj opowiadamy. Więc jeżeli mamy takie karteczki i chcielibyśmy sobie je szybko scyfryzować, oczywiście tutaj na tej tablicy nie jest ich jakoś specjalnie dużo, ale kto przeprowadzał kiedykolwiek warsztaty Design Thinking wie, że tych karteczek może być naprawdę od groma i zajmuje dość sporo czasu ich podsumowanie, możemy wykorzystać właśnie funkcję Miro AI. Kiedy klikniemy tutaj na tą opcję AI, mamy kilka różnych opcji. On nas pyta, jaki rodzaj dokumentu, jaki rodzaj artefaktu ma dla nas wygenerować. I tutaj w tym konkretnym przypadku będziemy chcieli, żeby wygenerował dla nas karteczki. Więc klikając tutaj na te karteczki, on nas pyta dalej: „z czego mam ci wygenerować te karteczki?”. Mamy dwie opcje. Pierwsze to jest prompt tekstowy, czyli my zasadniczo możemy mu nawet powiedzieć, jakie karteczki ma wygenerować. I tutaj mógłbym napisać mu prompt, wygeneruj mi karteczki z podsumowaniem wniosków, z rozmów z użytkownikami na temat aplikacji fitness. Ale to co my chcemy dzisiaj zrobić, to jest pokazać mu zdjęcie karteczek z prawdziwego, realnego życia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 448.0,
+          "end_seconds": 454.0,
+          "text": "To, co tutaj widzicie, to mamy konkretne podsumowanie i w zasadzie przebieg całej rozmowy."
+        },
+        {
+          "start_seconds": 454.0,
+          "end_seconds": 463.0,
+          "text": "Mamy osobę przeprowadzającą wywiad, jak obecnie organizujesz swoje treningi i mamy Pawła, który opisuje, w jaki sposób korzysta z aplikacji sportowej, w jaki sposób uczęszcza na sport."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 465.0,
+          "text": "Zaczniemy sobie od karteczek."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 470.0,
+          "text": "Chciałem Wam pokazać, jaka jest moc tego narzędzia, o którym dzisiaj opowiadamy."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 491.0,
+          "text": "Więc jeżeli mamy takie karteczki i chcielibyśmy sobie je szybko scyfryzować, oczywiście tutaj na tej tablicy nie jest ich jakoś specjalnie dużo, ale kto przeprowadzał kiedykolwiek warsztaty Design Thinking wie, że tych karteczek może być naprawdę od groma i zajmuje dość sporo czasu ich podsumowanie, możemy wykorzystać właśnie funkcję Miro AI."
+        },
+        {
+          "start_seconds": 491.0,
+          "end_seconds": 495.0,
+          "text": "Kiedy klikniemy tutaj na tą opcję AI, mamy kilka różnych opcji."
+        },
+        {
+          "start_seconds": 495.0,
+          "end_seconds": 501.0,
+          "text": "On nas pyta, jaki rodzaj dokumentu, jaki rodzaj artefaktu ma dla nas wygenerować."
+        },
+        {
+          "start_seconds": 501.0,
+          "end_seconds": 507.0,
+          "text": "I tutaj w tym konkretnym przypadku będziemy chcieli, żeby wygenerował dla nas karteczki."
+        },
+        {
+          "start_seconds": 507.0,
+          "end_seconds": 513.0,
+          "text": "Więc klikając tutaj na te karteczki, on nas pyta dalej: „z czego mam ci wygenerować te karteczki?”."
+        },
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 515.0,
+          "text": "Mamy dwie opcje."
+        },
+        {
+          "start_seconds": 515.0,
+          "end_seconds": 520.0,
+          "text": "Pierwsze to jest prompt tekstowy, czyli my zasadniczo możemy mu nawet powiedzieć, jakie karteczki ma wygenerować."
+        },
+        {
+          "start_seconds": 520.0,
+          "end_seconds": 529.0,
+          "text": "I tutaj mógłbym napisać mu prompt, wygeneruj mi karteczki z podsumowaniem wniosków, z rozmów z użytkownikami na temat aplikacji fitness."
+        },
+        {
+          "start_seconds": 529.0,
+          "end_seconds": 537.0,
+          "text": "Ale to co my chcemy dzisiaj zrobić, to jest pokazać mu zdjęcie karteczek z prawdziwego, realnego życia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 537.0,
+      "end_seconds": 621.0,
+      "start_time": "00:08:57",
+      "end_time": "00:10:21",
+      "text": "Więc weźmiemy to zdjęcie, które tutaj mamy. Ja tutaj otworzę i wgram z mojego dysku. I wklejam mu dokładnie to samo zdjęcie karteczek. On w tej chwili przetwarza to zdjęcie i generuje. I proszę bardzo, jak widać na żywo, bardzo szybko jest w stanie wygenerować nam podsumowanie z tych karteczek. Możemy nawet sobie nałożyć jedne na drugie i zobaczyć, czy zgadzają się one kolorystycznie. Chcę mieć swoją rutynę – proszę bardzo, jest zielona karteczka. Chcę poznać nowych ludzi – jest różowa karteczka. Za mały wybór zajęć – jest żółta karteczka. Więc jak widać, bardzo szybko można takie karteczki wygenerować bezpośrednio ze zdjęcia tego, co zrobiliście. Jest to gigantyczna oszczędność czasu dla każdego, kto kiedykolwiek prowadził warsztaty z karteczkami. Wystarczy, że zrobicie zdjęcie tablicy, wgracie je do Miro i on całą resztę wykona za Was. Te karteczki można później oczywiście również z Miro AI przetwarzać. Moglibyśmy przygotować podsumowanie, mapę myśli, jakieś dokumenty w oparciu o te karteczki. Opcji jest tutaj bardzo dużo, jeżeli chodzi o przetwarzanie tych informacji i ich ustrukturyzowanie. Przejdźmy natomiast do naszych transkryptów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 537.0,
+          "end_seconds": 541.0,
+          "text": "Więc weźmiemy to zdjęcie, które tutaj mamy."
+        },
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 545.0,
+          "text": "Ja tutaj otworzę i wgram z mojego dysku."
+        },
+        {
+          "start_seconds": 545.0,
+          "end_seconds": 548.0,
+          "text": "I wklejam mu dokładnie to samo zdjęcie karteczek."
+        },
+        {
+          "start_seconds": 548.0,
+          "end_seconds": 552.0,
+          "text": "On w tej chwili przetwarza to zdjęcie i generuje."
+        },
+        {
+          "start_seconds": 552.0,
+          "end_seconds": 559.0,
+          "text": "I proszę bardzo, jak widać na żywo, bardzo szybko jest w stanie wygenerować nam podsumowanie z tych karteczek."
+        },
+        {
+          "start_seconds": 559.0,
+          "end_seconds": 567.0,
+          "text": "Możemy nawet sobie nałożyć jedne na drugie i zobaczyć, czy zgadzają się one kolorystycznie."
+        },
+        {
+          "start_seconds": 567.0,
+          "end_seconds": 573.0,
+          "text": "Chcę mieć swoją rutynę – proszę bardzo, jest zielona karteczka."
+        },
+        {
+          "start_seconds": 573.0,
+          "end_seconds": 576.0,
+          "text": "Chcę poznać nowych ludzi – jest różowa karteczka."
+        },
+        {
+          "start_seconds": 576.0,
+          "end_seconds": 580.0,
+          "text": "Za mały wybór zajęć – jest żółta karteczka."
+        },
+        {
+          "start_seconds": 580.0,
+          "end_seconds": 589.0,
+          "text": "Więc jak widać, bardzo szybko można takie karteczki wygenerować bezpośrednio ze zdjęcia tego, co zrobiliście."
+        },
+        {
+          "start_seconds": 589.0,
+          "end_seconds": 594.0,
+          "text": "Jest to gigantyczna oszczędność czasu dla każdego, kto kiedykolwiek prowadził warsztaty z karteczkami."
+        },
+        {
+          "start_seconds": 594.0,
+          "end_seconds": 601.0,
+          "text": "Wystarczy, że zrobicie zdjęcie tablicy, wgracie je do Miro i on całą resztę wykona za Was."
+        },
+        {
+          "start_seconds": 601.0,
+          "end_seconds": 604.0,
+          "text": "Te karteczki można później oczywiście również z Miro AI przetwarzać."
+        },
+        {
+          "start_seconds": 604.0,
+          "end_seconds": 611.0,
+          "text": "Moglibyśmy przygotować podsumowanie, mapę myśli, jakieś dokumenty w oparciu o te karteczki."
+        },
+        {
+          "start_seconds": 611.0,
+          "end_seconds": 618.0,
+          "text": "Opcji jest tutaj bardzo dużo, jeżeli chodzi o przetwarzanie tych informacji i ich ustrukturyzowanie."
+        },
+        {
+          "start_seconds": 618.0,
+          "end_seconds": 621.0,
+          "text": "Przejdźmy natomiast do naszych transkryptów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 621.0,
+      "end_seconds": 697.0,
+      "start_time": "00:10:21",
+      "end_time": "00:11:37",
+      "text": "Transkrypty mają dużo więcej kontekstu w sobie niż karteczki, albowiem jest to przebieg całej rozmowy z użytkownikiem, którą przeprowadziliśmy. I podobnie, tak jak z karteczkami, to co możemy tutaj zrobić, to możemy zaznaczyć sobie tutaj z shiftem te konkretne dokumenty, w których mamy te transkrypty i użyć opcji Miro AI. Miro może przygotować dla nas diagram albo mapę myśli, może przygotować dokument, czyli zadamy mu jakiś prompt, w którym powiemy mu na przykład – przygotuj podsumowanie kluczowych wniosków z tych transkryptów. Możemy poprosić go o przygotowanie nawet obrazka na podstawie tych wywiadów, prototypu aplikacji, o czym za chwilę sobie porozmawiamy, również karteczek czy tablicę. Zrobimy dzisiaj dwie rzeczy. Pierwsza – przygotujemy sobie mapę myśli, żeby sobie zwizualizować, w jaki sposób użytkownicy odpowiadali nam na nasze pytania dotyczące tej aplikacji fitness. A druga rzecz to od razu przejdziemy od nieuporządkowanych transkryptów rozmów z użytkownikami do hipotez produktowych, które następnie przerobimy na prototypy aplikacji. Więc zacznijmy od tej mapy myśli.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 621.0,
+          "end_seconds": 632.0,
+          "text": "Transkrypty mają dużo więcej kontekstu w sobie niż karteczki, albowiem jest to przebieg całej rozmowy z użytkownikiem, którą przeprowadziliśmy."
+        },
+        {
+          "start_seconds": 632.0,
+          "end_seconds": 644.0,
+          "text": "I podobnie, tak jak z karteczkami, to co możemy tutaj zrobić, to możemy zaznaczyć sobie tutaj z shiftem te konkretne dokumenty, w których mamy te transkrypty i użyć opcji Miro AI."
+        },
+        {
+          "start_seconds": 644.0,
+          "end_seconds": 655.0,
+          "text": "Miro może przygotować dla nas diagram albo mapę myśli, może przygotować dokument, czyli zadamy mu jakiś prompt, w którym powiemy mu na przykład – przygotuj podsumowanie kluczowych wniosków z tych transkryptów."
+        },
+        {
+          "start_seconds": 655.0,
+          "end_seconds": 666.0,
+          "text": "Możemy poprosić go o przygotowanie nawet obrazka na podstawie tych wywiadów, prototypu aplikacji, o czym za chwilę sobie porozmawiamy, również karteczek czy tablicę."
+        },
+        {
+          "start_seconds": 666.0,
+          "end_seconds": 668.0,
+          "text": "Zrobimy dzisiaj dwie rzeczy."
+        },
+        {
+          "start_seconds": 668.0,
+          "end_seconds": 678.0,
+          "text": "Pierwsza – przygotujemy sobie mapę myśli, żeby sobie zwizualizować, w jaki sposób użytkownicy odpowiadali nam na nasze pytania dotyczące tej aplikacji fitness."
+        },
+        {
+          "start_seconds": 678.0,
+          "end_seconds": 691.0,
+          "text": "A druga rzecz to od razu przejdziemy od nieuporządkowanych transkryptów rozmów z użytkownikami do hipotez produktowych, które następnie przerobimy na prototypy aplikacji."
+        },
+        {
+          "start_seconds": 691.0,
+          "end_seconds": 697.0,
+          "text": "Więc zacznijmy od tej mapy myśli."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 697.0,
+      "end_seconds": 787.0,
+      "start_time": "00:11:37",
+      "end_time": "00:13:07",
+      "text": "Kiedy klikniemy na diagram albo mapę myśli, on nas pyta o konkrety, jaki rodzaj diagramu chcemy, zaznaczamy mapa myśli i napiszemy tak - przygotuj analizę potrzeb użytkowników aplikacji fitness. Klikamy Enter i AI zaczyna nam generować mapę myśli. To zajmuje dosłownie 10 sekund, mapa myśli się wygenerowała i widzimy tutaj główny wniosek, czyli analiza potrzeb użytkownika aplikacji fitness i widzimy, że AI przygotował nam rozwidlenie po prostu tutaj wszystkich kluczowych wniosków z tych transkryptów. Przesuniemy sobie tutaj to, żeby było lepiej widoczne. Aplikujemy to do Canvasu i proszę, widzimy. Elastyczne rezerwacje, funkcje społecznościowe, bogaty system informacji, Na co rozwidla się bogaty system informacji? Szczegółowe profile trenerów z ocenami. Filmy prezentujące zajęcia. Oznaczenia poziomu trudności. Możemy do każdego tutaj takiego drzewka dodać dodatkowy element i tutaj coś napisać, typu filmiki instruktażowe. Tę mapę myśli jesteśmy w stanie rozbudowywać, edytować za pomocą sztucznej inteligencji i dokładać do niej nowe elementy. Widzimy tutaj segmenty użytkowników, użytkownicy aplikacji fitness, użytkownicy pojedynczego studia, osoby niekorzystające z aplikacji fitness.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 697.0,
+          "end_seconds": 712.0,
+          "text": "Kiedy klikniemy na diagram albo mapę myśli, on nas pyta o konkrety, jaki rodzaj diagramu chcemy, zaznaczamy mapa myśli i napiszemy tak - przygotuj analizę potrzeb użytkowników aplikacji fitness."
+        },
+        {
+          "start_seconds": 712.0,
+          "end_seconds": 719.0,
+          "text": "Klikamy Enter i AI zaczyna nam generować mapę myśli."
+        },
+        {
+          "start_seconds": 719.0,
+          "end_seconds": 736.0,
+          "text": "To zajmuje dosłownie 10 sekund, mapa myśli się wygenerowała i widzimy tutaj główny wniosek, czyli analiza potrzeb użytkownika aplikacji fitness i widzimy, że AI przygotował nam rozwidlenie po prostu tutaj wszystkich kluczowych wniosków z tych transkryptów."
+        },
+        {
+          "start_seconds": 736.0,
+          "end_seconds": 739.0,
+          "text": "Przesuniemy sobie tutaj to, żeby było lepiej widoczne."
+        },
+        {
+          "start_seconds": 739.0,
+          "end_seconds": 747.0,
+          "text": "Aplikujemy to do Canvasu i proszę, widzimy."
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 753.0,
+          "text": "Elastyczne rezerwacje, funkcje społecznościowe, bogaty system informacji, Na co rozwidla się bogaty system informacji?"
+        },
+        {
+          "start_seconds": 753.0,
+          "end_seconds": 756.0,
+          "text": "Szczegółowe profile trenerów z ocenami."
+        },
+        {
+          "start_seconds": 756.0,
+          "end_seconds": 758.0,
+          "text": "Filmy prezentujące zajęcia."
+        },
+        {
+          "start_seconds": 758.0,
+          "end_seconds": 759.0,
+          "text": "Oznaczenia poziomu trudności."
+        },
+        {
+          "start_seconds": 759.0,
+          "end_seconds": 771.0,
+          "text": "Możemy do każdego tutaj takiego drzewka dodać dodatkowy element i tutaj coś napisać, typu filmiki instruktażowe."
+        },
+        {
+          "start_seconds": 771.0,
+          "end_seconds": 779.0,
+          "text": "Tę mapę myśli jesteśmy w stanie rozbudowywać, edytować za pomocą sztucznej inteligencji i dokładać do niej nowe elementy."
+        },
+        {
+          "start_seconds": 779.0,
+          "end_seconds": 787.0,
+          "text": "Widzimy tutaj segmenty użytkowników, użytkownicy aplikacji fitness, użytkownicy pojedynczego studia, osoby niekorzystające z aplikacji fitness."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 787.0,
+      "end_seconds": 874.0,
+      "start_time": "00:13:07",
+      "end_time": "00:14:34",
+      "text": "I po drugiej stronie mamy konkretne problemy obecnych rozwiązań, problemy z rezerwacją, problemy z lokalizacją czy oczekiwania użytkowników, elastyczność, personalizacja, intuicyjny interfejs. Jak widzicie, ta mapa myśli jest dość rozbudowana, a to wszystko tak naprawdę w zaledwie 10 sekund i jeden krótki prompt, który brzmiał „wykonaj analizę potrzeb użytkownika na podstawie transkryptów z rozmów”. Widzicie w jaki sposób to ułatwia nam tak naprawdę pracę z transkryptami i przejście od surowych danych do konkretnych wniosków, czy do nawet analizy raportu, który możemy przedstawić naszym klientom, interesariuszom biznesowym czy zarządowi. Mamy mapę myśli, natomiast chciałbym, żebyśmy na podstawie transkryptów rozmów przygotowali gotowe konkretne hipotezy produktowe. I z Miro, tak jak z każdym innym narzędziem AI, wszystko zależy od jakości promptu. Czyli w momencie, w którym ja zaznaczam sobie np. te transkrypty rozmów i piszę jednozdaniowy krótki prompt, właśnie przygotuj mi analizę albo wygeneruj pomysł na aplikację, on z pewnością sobie poradzi. Natomiast im dłuższy, im bardziej szczegółowy, ukontekstawiający prompt, który zadajemy sztucznej inteligencji, tym potencjalnie lepsze wyniki, bardziej powtarzalne, bardziej szczegółowe, lepiej dopasowane do naszych potrzeb.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 787.0,
+          "end_seconds": 798.0,
+          "text": "I po drugiej stronie mamy konkretne problemy obecnych rozwiązań, problemy z rezerwacją, problemy z lokalizacją czy oczekiwania użytkowników, elastyczność, personalizacja, intuicyjny interfejs."
+        },
+        {
+          "start_seconds": 798.0,
+          "end_seconds": 812.0,
+          "text": "Jak widzicie, ta mapa myśli jest dość rozbudowana, a to wszystko tak naprawdę w zaledwie 10 sekund i jeden krótki prompt, który brzmiał „wykonaj analizę potrzeb użytkownika na podstawie transkryptów z rozmów”."
+        },
+        {
+          "start_seconds": 812.0,
+          "end_seconds": 831.0,
+          "text": "Widzicie w jaki sposób to ułatwia nam tak naprawdę pracę z transkryptami i przejście od surowych danych do konkretnych wniosków, czy do nawet analizy raportu, który możemy przedstawić naszym klientom, interesariuszom biznesowym czy zarządowi."
+        },
+        {
+          "start_seconds": 831.0,
+          "end_seconds": 840.0,
+          "text": "Mamy mapę myśli, natomiast chciałbym, żebyśmy na podstawie transkryptów rozmów przygotowali gotowe konkretne hipotezy produktowe."
+        },
+        {
+          "start_seconds": 840.0,
+          "end_seconds": 845.0,
+          "text": "I z Miro, tak jak z każdym innym narzędziem AI, wszystko zależy od jakości promptu."
+        },
+        {
+          "start_seconds": 845.0,
+          "end_seconds": 858.0,
+          "text": "Czyli w momencie, w którym ja zaznaczam sobie np. te transkrypty rozmów i piszę jednozdaniowy krótki prompt, właśnie przygotuj mi analizę albo wygeneruj pomysł na aplikację, on z pewnością sobie poradzi."
+        },
+        {
+          "start_seconds": 858.0,
+          "end_seconds": 874.0,
+          "text": "Natomiast im dłuższy, im bardziej szczegółowy, ukontekstawiający prompt, który zadajemy sztucznej inteligencji, tym potencjalnie lepsze wyniki, bardziej powtarzalne, bardziej szczegółowe, lepiej dopasowane do naszych potrzeb."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 874.0,
+      "end_seconds": 960.0,
+      "start_time": "00:14:34",
+      "end_time": "00:16:00",
+      "text": "Dlatego ja zawsze, kiedy pracuję z takimi narzędziami, poświęcam sobie trochę więcej czasu na to, żeby przygotować sobie konkretne szczegółowe prompty do moich zadań i robię to np. z ChatemGPT, Gemini, Cloudem, którykolwiek LLM świetnie się w tym sprawdza. Więc przed naszym dzisiejszym spotkaniem przygotowałem sobie taki prompt i nazwałem go „Bezwzględny Product Lead”. Zadanie tego promptu jest odrzucenie wszelkiego rodzaju konwenansów związanych z warsztatami, na przykład design thinking i zastanawiania się nad różnymi metodami warsztatowymi. On ma wziąć surowe informacje od użytkownika i na ich podstawie wygenerować konkretne hipotezy produktowe. To co jest super istotne w tym prompcie, to na samym początku problem. I nasz problem jako twórców aplikacji fitness brzmi tak. Rośnie popularność różnorodnych narzędzi fitness, pilates, joga, crossfit, taniec, prowadzonych przez niezależnych trenerów w różnych studiach po mieście. Tradycyjne karnety do pojedynczych siłowni nie odpowiadają na potrzeby użytkowników, którzy chcą elastyczności i możliwości próbowania różnych aktywności. Obecne rozwiązania mają szereg problemów, tutaj wypisujemy problemy, no i chcemy stworzyć aplikację mobilną, która rozwiąże te problemy przez prostotę, przejrzystość i lepsze dopasowanie do realnych potrzeb użytkowników. I teraz tak, clou naszego promptu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 874.0,
+          "end_seconds": 890.0,
+          "text": "Dlatego ja zawsze, kiedy pracuję z takimi narzędziami, poświęcam sobie trochę więcej czasu na to, żeby przygotować sobie konkretne szczegółowe prompty do moich zadań i robię to np. z ChatemGPT, Gemini, Cloudem, którykolwiek LLM świetnie się w tym sprawdza."
+        },
+        {
+          "start_seconds": 890.0,
+          "end_seconds": 897.0,
+          "text": "Więc przed naszym dzisiejszym spotkaniem przygotowałem sobie taki prompt i nazwałem go „Bezwzględny Product Lead”."
+        },
+        {
+          "start_seconds": 897.0,
+          "end_seconds": 910.0,
+          "text": "Zadanie tego promptu jest odrzucenie wszelkiego rodzaju konwenansów związanych z warsztatami, na przykład design thinking i zastanawiania się nad różnymi metodami warsztatowymi."
+        },
+        {
+          "start_seconds": 910.0,
+          "end_seconds": 918.0,
+          "text": "On ma wziąć surowe informacje od użytkownika i na ich podstawie wygenerować konkretne hipotezy produktowe."
+        },
+        {
+          "start_seconds": 918.0,
+          "end_seconds": 922.0,
+          "text": "To co jest super istotne w tym prompcie, to na samym początku problem."
+        },
+        {
+          "start_seconds": 922.0,
+          "end_seconds": 927.0,
+          "text": "I nasz problem jako twórców aplikacji fitness brzmi tak."
+        },
+        {
+          "start_seconds": 927.0,
+          "end_seconds": 935.0,
+          "text": "Rośnie popularność różnorodnych narzędzi fitness, pilates, joga, crossfit, taniec, prowadzonych przez niezależnych trenerów w różnych studiach po mieście."
+        },
+        {
+          "start_seconds": 935.0,
+          "end_seconds": 944.0,
+          "text": "Tradycyjne karnety do pojedynczych siłowni nie odpowiadają na potrzeby użytkowników, którzy chcą elastyczności i możliwości próbowania różnych aktywności."
+        },
+        {
+          "start_seconds": 944.0,
+          "end_seconds": 956.0,
+          "text": "Obecne rozwiązania mają szereg problemów, tutaj wypisujemy problemy, no i chcemy stworzyć aplikację mobilną, która rozwiąże te problemy przez prostotę, przejrzystość i lepsze dopasowanie do realnych potrzeb użytkowników."
+        },
+        {
+          "start_seconds": 956.0,
+          "end_seconds": 960.0,
+          "text": "I teraz tak, clou naszego promptu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 960.0,
+      "end_seconds": 1046.0,
+      "start_time": "00:16:00",
+      "end_time": "00:17:26",
+      "text": "Jesteś product managerem w dynamicznym startupie technologicznym specjalizującym się w aplikacjach mobilnych. Twoja supermoc to błyskawiczne przekształcanie chaotycznego feedbacku użytkowników w konkretne pomysły na przepływy użytkownika w aplikacji mobilnej, gotowe do zaprojektowania i prototypowania. Pomijasz długie analizy i teoretyzowanie. Twój zespół potrzebuje jasnych, wykonalnych pomysłów na kluczowe ścieżki użytkownika itd. Jak widzicie, cała struktura tego promptu, my go Wam udostępnimy, będziecie w stanie go sobie przeanalizować na spokojnie samodzielnie. Natomiast ten prompt jest ustrukturyzowany do tego, żeby wyciągnąć z transkryptów z użytkownikami kluczowe wnioski. Więc to, co my robimy teraz w Miro, zaznaczamy sobie te transkrypty. Najpierw kopiujemy ten prompt. Teraz, przepraszam, zaznaczamy sobie te transkrypty. Klikamy Create with AI i prosimy go o wykonanie dokumentu na podstawie tych czterech transkryptów. On nam tutaj mówi, że są cztery obiekty zaznaczone. Wklejamy nasz prompt, klikamy Enter i Miro zaczyna generować nam dokument z hipotezami. Pomysły na Userflow aplikacji Fitness. Widzicie, jak on w czasie rzeczywistym tak naprawdę generuje te pomysły.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 960.0,
+          "end_seconds": 966.0,
+          "text": "Jesteś product managerem w dynamicznym startupie technologicznym specjalizującym się w aplikacjach mobilnych."
+        },
+        {
+          "start_seconds": 966.0,
+          "end_seconds": 976.0,
+          "text": "Twoja supermoc to błyskawiczne przekształcanie chaotycznego feedbacku użytkowników w konkretne pomysły na przepływy użytkownika w aplikacji mobilnej, gotowe do zaprojektowania i prototypowania."
+        },
+        {
+          "start_seconds": 976.0,
+          "end_seconds": 978.0,
+          "text": "Pomijasz długie analizy i teoretyzowanie."
+        },
+        {
+          "start_seconds": 978.0,
+          "end_seconds": 984.0,
+          "text": "Twój zespół potrzebuje jasnych, wykonalnych pomysłów na kluczowe ścieżki użytkownika itd."
+        },
+        {
+          "start_seconds": 984.0,
+          "end_seconds": 992.0,
+          "text": "Jak widzicie, cała struktura tego promptu, my go Wam udostępnimy, będziecie w stanie go sobie przeanalizować na spokojnie samodzielnie."
+        },
+        {
+          "start_seconds": 992.0,
+          "end_seconds": 1000.0,
+          "text": "Natomiast ten prompt jest ustrukturyzowany do tego, żeby wyciągnąć z transkryptów z użytkownikami kluczowe wnioski."
+        },
+        {
+          "start_seconds": 1000.0,
+          "end_seconds": 1008.0,
+          "text": "Więc to, co my robimy teraz w Miro, zaznaczamy sobie te transkrypty."
+        },
+        {
+          "start_seconds": 1008.0,
+          "end_seconds": 1011.0,
+          "text": "Najpierw kopiujemy ten prompt."
+        },
+        {
+          "start_seconds": 1011.0,
+          "end_seconds": 1019.0,
+          "text": "Teraz, przepraszam, zaznaczamy sobie te transkrypty."
+        },
+        {
+          "start_seconds": 1019.0,
+          "end_seconds": 1026.0,
+          "text": "Klikamy Create with AI i prosimy go o wykonanie dokumentu na podstawie tych czterech transkryptów."
+        },
+        {
+          "start_seconds": 1026.0,
+          "end_seconds": 1029.0,
+          "text": "On nam tutaj mówi, że są cztery obiekty zaznaczone."
+        },
+        {
+          "start_seconds": 1029.0,
+          "end_seconds": 1040.0,
+          "text": "Wklejamy nasz prompt, klikamy Enter i Miro zaczyna generować nam dokument z hipotezami."
+        },
+        {
+          "start_seconds": 1040.0,
+          "end_seconds": 1042.0,
+          "text": "Pomysły na Userflow aplikacji Fitness."
+        },
+        {
+          "start_seconds": 1042.0,
+          "end_seconds": 1046.0,
+          "text": "Widzicie, jak on w czasie rzeczywistym tak naprawdę generuje te pomysły."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1046.0,
+      "end_seconds": 1133.0,
+      "start_time": "00:17:26",
+      "end_time": "00:18:53",
+      "text": "Czyli mamy problem użytkownika, użytkownicy nie mają przejrzystych informacji o trenerach i zajęciach, co utrudnia wybór odpowiednich aktywności. Pomysł na Userflow aplikacji, czyli jak będzie przebiegała ścieżka użytkownika, ekran mapy listy, ekran szczegółów zajęć, profil trenera, ekran rezerwacji. W moim prompcie, ponieważ chciałbym, żeby AI pomógł mi wymyślać nowe pomysły i był dla mnie takim partnerem kreatywnym, zawarłem tak naprawdę informację, żeby on przygotował mi kilka pomysłów na Userflow. Więc jak widzicie, tutaj mamy pomysł na Userflow drugi, on jest trochę inny, ekran główny, ekran metod płatności, ekran podsumowania płatności, user flow 3, 4, a nawet 5. Więc w sumie sztuczna inteligencja wygenerowała nam na podstawie feedbacku od użytkowników pięć różnych hipotez, hipotez produktowych, hipotez w jaki sposób powinna wyglądać i działać nasza aplikacja fitness. Wybierzemy sobie pomysł pierwszy i w następnej lekcji przeprowadzę Was przez to, w jaki sposób Miro może wygenerować prototypy aplikacji na podstawie tak wygenerowanych hipotez produktowych. A więc podsumujmy sobie, co tutaj się zadziało. Pokazałem Wam, w jaki sposób możemy scyfryzować karteczki warsztatowe i to się tyczy nie tylko karteczek, ale wszelkiego rodzaju dokumentów, które macie i chcecie po prostu wrzucić na taką interaktywną tablicę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1046.0,
+          "end_seconds": 1053.0,
+          "text": "Czyli mamy problem użytkownika, użytkownicy nie mają przejrzystych informacji o trenerach i zajęciach, co utrudnia wybór odpowiednich aktywności."
+        },
+        {
+          "start_seconds": 1053.0,
+          "end_seconds": 1062.0,
+          "text": "Pomysł na Userflow aplikacji, czyli jak będzie przebiegała ścieżka użytkownika, ekran mapy listy, ekran szczegółów zajęć, profil trenera, ekran rezerwacji."
+        },
+        {
+          "start_seconds": 1062.0,
+          "end_seconds": 1074.0,
+          "text": "W moim prompcie, ponieważ chciałbym, żeby AI pomógł mi wymyślać nowe pomysły i był dla mnie takim partnerem kreatywnym, zawarłem tak naprawdę informację, żeby on przygotował mi kilka pomysłów na Userflow."
+        },
+        {
+          "start_seconds": 1074.0,
+          "end_seconds": 1088.0,
+          "text": "Więc jak widzicie, tutaj mamy pomysł na Userflow drugi, on jest trochę inny, ekran główny, ekran metod płatności, ekran podsumowania płatności, user flow 3, 4, a nawet 5."
+        },
+        {
+          "start_seconds": 1088.0,
+          "end_seconds": 1102.0,
+          "text": "Więc w sumie sztuczna inteligencja wygenerowała nam na podstawie feedbacku od użytkowników pięć różnych hipotez, hipotez produktowych, hipotez w jaki sposób powinna wyglądać i działać nasza aplikacja fitness."
+        },
+        {
+          "start_seconds": 1102.0,
+          "end_seconds": 1117.0,
+          "text": "Wybierzemy sobie pomysł pierwszy i w następnej lekcji przeprowadzę Was przez to, w jaki sposób Miro może wygenerować prototypy aplikacji na podstawie tak wygenerowanych hipotez produktowych."
+        },
+        {
+          "start_seconds": 1117.0,
+          "end_seconds": 1120.0,
+          "text": "A więc podsumujmy sobie, co tutaj się zadziało."
+        },
+        {
+          "start_seconds": 1120.0,
+          "end_seconds": 1133.0,
+          "text": "Pokazałem Wam, w jaki sposób możemy scyfryzować karteczki warsztatowe i to się tyczy nie tylko karteczek, ale wszelkiego rodzaju dokumentów, które macie i chcecie po prostu wrzucić na taką interaktywną tablicę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1133.0,
+      "end_seconds": 1184.0,
+      "start_time": "00:18:53",
+      "end_time": "00:19:44",
+      "text": "Stworzyliśmy sobie mapę myśli z transkryptów rozmów z użytkownikami aplikacji fitness. I wreszcie za pomocą konkretnego, długiego, ale bardzo szczegółowego prompta „Bezwzględny Product Lead”, wygenerowaliśmy sobie pięć hipotez produktowych bezpośrednio z transkryptów z rozmów z użytkownikami. A więc pominęliśmy bardzo wiele etapów warsztatowych, związanych z podsumowywaniem informacji od użytkowników, z generowaniem pomysłów. Słowem, zaoszczędziliśmy tutaj w przeciągu tych 15 minut, prawdopodobnie kilka godzin, jeśli nie dni pracy wielu osób. To pokazuje, jak potężnym narzędziem jest Miro, jeżeli chodzi o analizę i syntezę informacji, którą uzyskujemy od naszych klientów czy użytkowników. A to dopiero początek, bo w następnej lekcji pokażę Wam, jak przejść od informacji do konkretnych prototypów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1133.0,
+          "end_seconds": 1139.0,
+          "text": "Stworzyliśmy sobie mapę myśli z transkryptów rozmów z użytkownikami aplikacji fitness."
+        },
+        {
+          "start_seconds": 1139.0,
+          "end_seconds": 1152.0,
+          "text": "I wreszcie za pomocą konkretnego, długiego, ale bardzo szczegółowego prompta „Bezwzględny Product Lead”, wygenerowaliśmy sobie pięć hipotez produktowych bezpośrednio z transkryptów z rozmów z użytkownikami."
+        },
+        {
+          "start_seconds": 1152.0,
+          "end_seconds": 1161.0,
+          "text": "A więc pominęliśmy bardzo wiele etapów warsztatowych, związanych z podsumowywaniem informacji od użytkowników, z generowaniem pomysłów."
+        },
+        {
+          "start_seconds": 1161.0,
+          "end_seconds": 1170.0,
+          "text": "Słowem, zaoszczędziliśmy tutaj w przeciągu tych 15 minut, prawdopodobnie kilka godzin, jeśli nie dni pracy wielu osób."
+        },
+        {
+          "start_seconds": 1170.0,
+          "end_seconds": 1179.0,
+          "text": "To pokazuje, jak potężnym narzędziem jest Miro, jeżeli chodzi o analizę i syntezę informacji, którą uzyskujemy od naszych klientów czy użytkowników."
+        },
+        {
+          "start_seconds": 1179.0,
+          "end_seconds": 1184.0,
+          "text": "A to dopiero początek, bo w następnej lekcji pokażę Wam, jak przejść od informacji do konkretnych prototypów."
+        }
+      ]
+    }
+  ]
+}

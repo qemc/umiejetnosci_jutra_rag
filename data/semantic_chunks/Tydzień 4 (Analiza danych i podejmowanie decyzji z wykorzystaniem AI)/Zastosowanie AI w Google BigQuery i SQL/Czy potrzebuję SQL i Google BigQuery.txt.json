@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Zastosowanie AI w Google BigQuery i SQL",
+    "video_name": "Czy potrzebuję SQL i Google BigQuery.txt",
+    "chunks_number": 6,
+    "segments_source_count": 84
+  },
+  "chunking_config": {
+    "initial_segments": 84,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Cześć, z tej strony Krzysiek Modrzewski. Jak pewnie się domyślasz, chociażby po samej nazwie, ten kurs dotyczy SQL i Google BigQuery. Jeżeli jeszcze nie miałeś/miałaś z nim doświadczenia, to możesz się zastanawiać, czy w ogóle warto się tego uczyć. Czy faktycznie Ci się to przyda? No cóż, odpowiedzmy sobie na te pytania i rozwiejmy wszelkie wątpliwości. Ale zanim do tego przejdziemy, to musimy wyjaśnić sobie, co to jest Google BigQuery i SQL. Zacznijmy od tego pierwszego. Firma Google, której misją jest, uwaga, uporządkowanie światowych zasobów informacji tak, by stały się powszechnie dostępne i użyteczne dla każdego, już dawno temu potrzebowała na swoje potrzeby analizować bardzo duże zbiory danych ze wszystkich usług, takich jak wyszukiwarka Google, YouTube, Google Maps i wiele innych. W tym celu powstała technologia nazwana Google BigQuery, która potrafi przechowywać i analizować dane o olbrzymich rozmiarach. Innymi słowy, można by było powiedzieć, że jest to narzędzie do zarządzania zbiorem tabel danych o bardzo różnych wielkościach. Często spotykana komunikacja Google BigQuery brzmi petabyte scale data warehouse, czyli hurtownia danych skalująca się do rozmiarów petabajtów. Dla przypomnienia, jeden petabajt to jeden milion gigabajtów. Jako że rozwiązanie sprawdziło się do wewnętrznych analiz w Google, w związku z tym w 2017 roku Google BigQuery został udostępniony jako produkt do przechowywania i analizowania zbiorów danych na rozwijającej się platformie chmurowej Google Cloud.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 9.0,
+          "text": "Cześć, z tej strony Krzysiek Modrzewski."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 15.0,
+          "text": "Jak pewnie się domyślasz, chociażby po samej nazwie, ten kurs dotyczy SQL i Google BigQuery."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 21.0,
+          "text": "Jeżeli jeszcze nie miałeś/miałaś z nim doświadczenia, to możesz się zastanawiać, czy w ogóle warto się tego uczyć."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 23.0,
+          "text": "Czy faktycznie Ci się to przyda?"
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 28.0,
+          "text": "No cóż, odpowiedzmy sobie na te pytania i rozwiejmy wszelkie wątpliwości."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 34.0,
+          "text": "Ale zanim do tego przejdziemy, to musimy wyjaśnić sobie, co to jest Google BigQuery i SQL. Zacznijmy od tego pierwszego."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 52.0,
+          "text": "Firma Google, której misją jest, uwaga, uporządkowanie światowych zasobów informacji tak, by stały się powszechnie dostępne i użyteczne dla każdego, już dawno temu potrzebowała na swoje potrzeby analizować bardzo duże zbiory danych ze wszystkich usług, takich jak wyszukiwarka Google, YouTube, Google Maps i wiele innych."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 59.0,
+          "text": "W tym celu powstała technologia nazwana Google BigQuery, która potrafi przechowywać i analizować dane o olbrzymich rozmiarach."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 66.0,
+          "text": "Innymi słowy, można by było powiedzieć, że jest to narzędzie do zarządzania zbiorem tabel danych o bardzo różnych wielkościach."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 76.0,
+          "text": "Często spotykana komunikacja Google BigQuery brzmi petabyte scale data warehouse, czyli hurtownia danych skalująca się do rozmiarów petabajtów."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 83.0,
+          "text": "Dla przypomnienia, jeden petabajt to jeden milion gigabajtów."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 96.0,
+          "text": "Jako że rozwiązanie sprawdziło się do wewnętrznych analiz w Google, w związku z tym w 2017 roku Google BigQuery został udostępniony jako produkt do przechowywania i analizowania zbiorów danych na rozwijającej się platformie chmurowej Google Cloud."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 186.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:06",
+      "text": "Dzięki temu każda firma również mogła z tej technologii samodzielnie skorzystać. No dobrze, ale jak to wygląda właściwie w praktyce? Bo na razie to tylko tak sobie gadamy i gadamy. Jeżeli chodzi o tabele danych, to przypominają one to, co możesz znać z tradycyjnych Arkuszy Kalkulacyjnych czy na przykład Excela. Zobacz, tak właśnie może wyglądać przykładowa tabela z informacjami o zamówieniach w sklepie online. Przypomina ona zwykłą tabelkę – ma kolumny, nagłówki, wiersze. W przeciwieństwie jednak do popularnych arkuszy, z których pewnie na co dzień korzystasz, ta tabela może mieć setki tysięcy rekordów. I co ważne, dalej być użyteczna i dawać możliwość szybkiego dostępu do informacji. I tutaj przechodzimy właśnie do tematu SQL. Te tabele w Google BigQuery niestety nie działają tak jak zwykły arkusz kalkulacyjny. Nie możemy tak po prostu wpisać tam danych, zaznaczyć komórki czy, nie wiem, wykorzystać jakiejś funkcji. Z taką bazą danych komunikujemy się za pomocą języka albo raczej sformułowań SQL, czyli Structured Query Language. Wyobraź sobie, że masz taką ogromną bibliotekę pełną książek, i to są nasze dane, ale nie masz pojęcia, gdzie co leży. SQL w takim wypadku będzie pełnił rolę bibliotekarza. Kogoś, kto pomoże Ci znaleźć dokładnie te informacje, których potrzebujesz. Mówiąc bardziej technicznie, SQL to język zapytań używany do pracy z bazami danych. Dzięki niemu możemy wyszukiwać, filtrować, analizować, dodawać czy też modyfikować dane przechowywane w bazach. Może brzmi to strasznie, ale nie ma się czego bać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 101.0,
+          "text": "Dzięki temu każda firma również mogła z tej technologii samodzielnie skorzystać."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 105.0,
+          "text": "No dobrze, ale jak to wygląda właściwie w praktyce?"
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 107.0,
+          "text": "Bo na razie to tylko tak sobie gadamy i gadamy."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 115.0,
+          "text": "Jeżeli chodzi o tabele danych, to przypominają one to, co możesz znać z tradycyjnych Arkuszy Kalkulacyjnych czy na przykład Excela."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 120.0,
+          "text": "Zobacz, tak właśnie może wyglądać przykładowa tabela z informacjami o zamówieniach w sklepie online."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 124.0,
+          "text": "Przypomina ona zwykłą tabelkę – ma kolumny, nagłówki, wiersze."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 131.0,
+          "text": "W przeciwieństwie jednak do popularnych arkuszy, z których pewnie na co dzień korzystasz, ta tabela może mieć setki tysięcy rekordów."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 136.0,
+          "text": "I co ważne, dalej być użyteczna i dawać możliwość szybkiego dostępu do informacji."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 139.0,
+          "text": "I tutaj przechodzimy właśnie do tematu SQL."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 145.0,
+          "text": "Te tabele w Google BigQuery niestety nie działają tak jak zwykły arkusz kalkulacyjny."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 150.0,
+          "text": "Nie możemy tak po prostu wpisać tam danych, zaznaczyć komórki czy, nie wiem, wykorzystać jakiejś funkcji."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 158.0,
+          "text": "Z taką bazą danych komunikujemy się za pomocą języka albo raczej sformułowań SQL, czyli Structured Query Language."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 165.0,
+          "text": "Wyobraź sobie, że masz taką ogromną bibliotekę pełną książek, i to są nasze dane, ale nie masz pojęcia, gdzie co leży."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 168.0,
+          "text": "SQL w takim wypadku będzie pełnił rolę bibliotekarza."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 171.0,
+          "text": "Kogoś, kto pomoże Ci znaleźć dokładnie te informacje, których potrzebujesz."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 176.0,
+          "text": "Mówiąc bardziej technicznie, SQL to język zapytań używany do pracy z bazami danych."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 183.0,
+          "text": "Dzięki niemu możemy wyszukiwać, filtrować, analizować, dodawać czy też modyfikować dane przechowywane w bazach."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 186.0,
+          "text": "Może brzmi to strasznie, ale nie ma się czego bać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 186.0,
+      "end_seconds": 267.0,
+      "start_time": "00:03:06",
+      "end_time": "00:04:27",
+      "text": "W praktyce to po prostu sposób zadawania pytań Twoim danym. Na przykład pokaż mi wszystkich klientów, którzy kupili w zeszłym miesiącu. Albo znajdź produkty, które sprzedają się najlepiej w weekendy. Czy sprawdź, które kampanie marketingowe przyniosły najwięcej konwersji. Dzięki SQL nie musisz przeglądać tych danych ręcznie. Wystarczy, że napiszesz jedno zapytanie, a odpowiedź dostaniesz praktycznie natychmiast. Dobrze, a jak to wygląda w praktyce? Tworząc takie zapytanie do bazy danych używamy przyjętego schematu konkretnych formuł, takich konkretnych poleceń, np. SELECT, FROM, WHERE, GROUP BY czy ORDER BY. Spójrz na prosty przykład. Załóżmy, że chcesz sprawdzić sprzedaż z ostatniego miesiąca. W SQL napisał czy napisałabyś, coś takiego. Select * from orders, where date – tu podajemy datę – and date – podajemy datę końcową. Albo jakbyś potrzebował czy potrzebowała imiona i adresy e-mail klientów z bazy danych, to zapytanie mogłoby wyglądać tak. Select name i e-mail, czyli co mam wybrać. From nazwa bazy danych customers. Widzisz? To jak układanie takich klocków. Mówisz bazie danych, wybierz wszystkie zamówienia ze stycznia 2024 roku, dając tę konkretną datę. Tutaj tylko dwie uwagi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 189.0,
+          "text": "W praktyce to po prostu sposób zadawania pytań Twoim danym."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 193.0,
+          "text": "Na przykład pokaż mi wszystkich klientów, którzy kupili w zeszłym miesiącu."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 197.0,
+          "text": "Albo znajdź produkty, które sprzedają się najlepiej w weekendy."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 201.0,
+          "text": "Czy sprawdź, które kampanie marketingowe przyniosły najwięcej konwersji."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 205.0,
+          "text": "Dzięki SQL nie musisz przeglądać tych danych ręcznie."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 210.0,
+          "text": "Wystarczy, że napiszesz jedno zapytanie, a odpowiedź dostaniesz praktycznie natychmiast."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 213.0,
+          "text": "Dobrze, a jak to wygląda w praktyce?"
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 224.0,
+          "text": "Tworząc takie zapytanie do bazy danych używamy przyjętego schematu konkretnych formuł, takich konkretnych poleceń, np. SELECT, FROM, WHERE, GROUP BY czy ORDER BY."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 226.0,
+          "text": "Spójrz na prosty przykład."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 230.0,
+          "text": "Załóżmy, że chcesz sprawdzić sprzedaż z ostatniego miesiąca."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 232.0,
+          "text": "W SQL napisał czy napisałabyś, coś takiego."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 240.0,
+          "text": "Select * from orders, where date – tu podajemy datę – and date – podajemy datę końcową."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 247.0,
+          "text": "Albo jakbyś potrzebował czy potrzebowała imiona i adresy e-mail klientów z bazy danych, to zapytanie mogłoby wyglądać tak."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 250.0,
+          "text": "Select name i e-mail, czyli co mam wybrać."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 253.0,
+          "text": "From nazwa bazy danych customers."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 256.0,
+          "text": "Widzisz? To jak układanie takich klocków."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 265.0,
+          "text": "Mówisz bazie danych, wybierz wszystkie zamówienia ze stycznia 2024 roku, dając tę konkretną datę."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 267.0,
+          "text": "Tutaj tylko dwie uwagi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 267.0,
+      "end_seconds": 348.0,
+      "start_time": "00:04:27",
+      "end_time": "00:05:48",
+      "text": "Po pierwsze, po wykonaniu takiego zapytania otrzymujemy informację zwrotną zawsze w postaci tabeli, ale takiej, którą później możemy zapisać lub wyeksportować do innych narzędzi, na przykład Looker Studio, Google Sheets czy Excel, poprzez po prostu plik CSV. Druga kwestia dotyczy tego, że to, co pokazałem przed chwilą, to przykład bardzo prostego zapytania, ale mogą być też takie zdecydowanie bardziej złożone. Na przykład, gdy chcesz połączyć dane o klientach z ich zamówieniami i kampaniami marketingowymi, kod staje się dużo, dużo dłuższy. To właśnie tutaj wkracza sztuczna inteligencja, która pomoże Ci tworzyć nawet najbardziej skomplikowane zapytania. To jak posiadanie takiego osobistego tłumacza, który zamienia Twoje biznesowe pytania na język baz danych. Podsumowując w żołnierskich słowach, Google BigQuery to miejsce na nasze tabele z danymi, z których możemy wyciągać informacje za pomocą zapytań SQL. Skoro już to wiesz, to teraz być może zastanawiasz się, do czego to możesz właściwie wykorzystać w swoim biznesie. Cóż, lista jest naprawdę długa. Przykładowo, w firmach e-commerce, w Google BigQuery możesz przechowywać dane o swoich klientach, o produktach i zamówieniach, i na ich podstawie robić analizy sprzedaży, śledzić zachowania klientów, czy monitorować stany magazynowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 282.0,
+          "text": "Po pierwsze, po wykonaniu takiego zapytania otrzymujemy informację zwrotną zawsze w postaci tabeli, ale takiej, którą później możemy zapisać lub wyeksportować do innych narzędzi, na przykład Looker Studio, Google Sheets czy Excel, poprzez po prostu plik CSV."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 290.0,
+          "text": "Druga kwestia dotyczy tego, że to, co pokazałem przed chwilą, to przykład bardzo prostego zapytania, ale mogą być też takie zdecydowanie bardziej złożone."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 299.0,
+          "text": "Na przykład, gdy chcesz połączyć dane o klientach z ich zamówieniami i kampaniami marketingowymi, kod staje się dużo, dużo dłuższy."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 306.0,
+          "text": "To właśnie tutaj wkracza sztuczna inteligencja, która pomoże Ci tworzyć nawet najbardziej skomplikowane zapytania."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 312.0,
+          "text": "To jak posiadanie takiego osobistego tłumacza, który zamienia Twoje biznesowe pytania na język baz danych."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 323.0,
+          "text": "Podsumowując w żołnierskich słowach, Google BigQuery to miejsce na nasze tabele z danymi, z których możemy wyciągać informacje za pomocą zapytań SQL."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 330.0,
+          "text": "Skoro już to wiesz, to teraz być może zastanawiasz się, do czego to możesz właściwie wykorzystać w swoim biznesie."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 333.0,
+          "text": "Cóż, lista jest naprawdę długa."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 348.0,
+          "text": "Przykładowo, w firmach e-commerce, w Google BigQuery możesz przechowywać dane o swoich klientach, o produktach i zamówieniach, i na ich podstawie robić analizy sprzedaży, śledzić zachowania klientów, czy monitorować stany magazynowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 348.0,
+      "end_seconds": 435.0,
+      "start_time": "00:05:48",
+      "end_time": "00:07:15",
+      "text": "W marketingu i analityce, mając wszystkie dane w jednym miejscu, takim jakim jest właśnie Google BigQuery, możesz tworzyć szczegółowe raporty o kampaniach, analizować segmenty klientów, czy robić optymalizację strategii. Wyobraź sobie, że zamiast logowania się do kilku kont Google Ads, Meta, TikToka i pobierania tych wszystkich informacji do arkuszy i później łączenia, wszystkie dane masz zebrane i gotowe do wykorzystania właśnie w jednym miejscu. To jest przewaga konkurencyjna, o którą warto się postarać. To teraz odpowiedzmy w końcu na pytanie, czy musisz się tego uczyć. Jeżeli bierzesz udział w tym programie, to prawdopodobnie albo jesteś specjalistą czy specjalistką w firmie działającej w Internecie albo jej właścicielem czy właścicielką. W tym drugim przypadku sprawa jest zdecydowanie prostsza. Nie, nie musisz uczyć się SQL-a ani poznawać wszystkich zakamarków Google BigQuery. Ale, i tutaj mam bardzo ważny komunikat, musisz wiedzieć, do czego te narzędzia służą i jak mogą pomóc w rozwoju Twojego biznesu. Ponieważ to Ty podejmujesz decyzję o kierunku rozwoju firmy. Także o zatrudnieniu odpowiednich ludzi czy rozwiązaniu kluczowych problemów. Nawet jeżeli sam czy sama nie będziesz na co dzień pracować z danymi, warto znać te nowoczesne rozwiązania. Zwłaszcza te wspierane przez AI. Jeżeli natomiast jesteś specjalistą czy specjalistką, wszystko zależy od tego, czym się aktualnie zajmujesz i w jakim kierunku chcesz się rozwijać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 363.0,
+          "text": "W marketingu i analityce, mając wszystkie dane w jednym miejscu, takim jakim jest właśnie Google BigQuery, możesz tworzyć szczegółowe raporty o kampaniach, analizować segmenty klientów, czy robić optymalizację strategii."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 375.0,
+          "text": "Wyobraź sobie, że zamiast logowania się do kilku kont Google Ads, Meta, TikToka i pobierania tych wszystkich informacji do arkuszy i później łączenia, wszystkie dane masz zebrane i gotowe do wykorzystania właśnie w jednym miejscu."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 378.0,
+          "text": "To jest przewaga konkurencyjna, o którą warto się postarać."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 383.0,
+          "text": "To teraz odpowiedzmy w końcu na pytanie, czy musisz się tego uczyć."
+        },
+        {
+          "start_seconds": 383.0,
+          "end_seconds": 391.0,
+          "text": "Jeżeli bierzesz udział w tym programie, to prawdopodobnie albo jesteś specjalistą czy specjalistką w firmie działającej w Internecie albo jej właścicielem czy właścicielką."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 395.0,
+          "text": "W tym drugim przypadku sprawa jest zdecydowanie prostsza."
+        },
+        {
+          "start_seconds": 395.0,
+          "end_seconds": 401.0,
+          "text": "Nie, nie musisz uczyć się SQL-a ani poznawać wszystkich zakamarków Google BigQuery."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 410.0,
+          "text": "Ale, i tutaj mam bardzo ważny komunikat, musisz wiedzieć, do czego te narzędzia służą i jak mogą pomóc w rozwoju Twojego biznesu."
+        },
+        {
+          "start_seconds": 410.0,
+          "end_seconds": 414.0,
+          "text": "Ponieważ to Ty podejmujesz decyzję o kierunku rozwoju firmy."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 419.0,
+          "text": "Także o zatrudnieniu odpowiednich ludzi czy rozwiązaniu kluczowych problemów."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 424.0,
+          "text": "Nawet jeżeli sam czy sama nie będziesz na co dzień pracować z danymi, warto znać te nowoczesne rozwiązania."
+        },
+        {
+          "start_seconds": 424.0,
+          "end_seconds": 427.0,
+          "text": "Zwłaszcza te wspierane przez AI."
+        },
+        {
+          "start_seconds": 427.0,
+          "end_seconds": 435.0,
+          "text": "Jeżeli natomiast jesteś specjalistą czy specjalistką, wszystko zależy od tego, czym się aktualnie zajmujesz i w jakim kierunku chcesz się rozwijać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 435.0,
+      "end_seconds": 503.0,
+      "start_time": "00:07:15",
+      "end_time": "00:08:23",
+      "text": "Jeżeli pracujesz w marketingu lub analityce, szybko zauważysz, że samo Google Analytics już nie wystarcza. Wyciąganie raportów z różnych narzędzi, przeklejanie danych do Excela staje się nieefektywne, szczególnie gdy zarządzasz dużymi zbiorami danych. I właśnie tutaj wkracza SQL i BigQuery. Szczególnie jeżeli rozważasz stworzenie własnej hurtowni danych, czyli Data Warehouse. Takie rozwiązanie pozwala Ci zebrać wszystkie dane w jednym miejscu i przekształcić je w realne działania, które mają wpływ na wyniki. Na koniec chciałbym Cię uspokoić. Nie musisz od razu stawać się programistką czy data scientistem. Dzięki sztucznej inteligencji ta droga jest prostsza niż kiedykolwiek wcześniej. AI będzie Twoim przewodnikiem, pomagając Ci osiągnąć to, czego potrzebujesz. Efektywnie i bez zbędnych komplikacji. Jak widzisz, bez względu na to, czy jesteś właścicielem firmy czy specjalistą, znajomość SQL i BigQuery to nie bariera, a szansa na rozwój. A dzięki AI ta droga jest teraz prostsza niż kiedykolwiek. Odkryjmy zatem wspólnie, jak sztuczna inteligencja może Ci w tym pomóc. Zapraszam do kolejnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 440.0,
+          "text": "Jeżeli pracujesz w marketingu lub analityce, szybko zauważysz, że samo Google Analytics już nie wystarcza."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 448.0,
+          "text": "Wyciąganie raportów z różnych narzędzi, przeklejanie danych do Excela staje się nieefektywne, szczególnie gdy zarządzasz dużymi zbiorami danych."
+        },
+        {
+          "start_seconds": 448.0,
+          "end_seconds": 450.0,
+          "text": "I właśnie tutaj wkracza SQL i BigQuery."
+        },
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 454.0,
+          "text": "Szczególnie jeżeli rozważasz stworzenie własnej hurtowni danych, czyli Data Warehouse."
+        },
+        {
+          "start_seconds": 454.0,
+          "end_seconds": 462.0,
+          "text": "Takie rozwiązanie pozwala Ci zebrać wszystkie dane w jednym miejscu i przekształcić je w realne działania, które mają wpływ na wyniki."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 463.0,
+          "text": "Na koniec chciałbym Cię uspokoić."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 468.0,
+          "text": "Nie musisz od razu stawać się programistką czy data scientistem."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 472.0,
+          "text": "Dzięki sztucznej inteligencji ta droga jest prostsza niż kiedykolwiek wcześniej."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 477.0,
+          "text": "AI będzie Twoim przewodnikiem, pomagając Ci osiągnąć to, czego potrzebujesz."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 481.0,
+          "text": "Efektywnie i bez zbędnych komplikacji."
+        },
+        {
+          "start_seconds": 481.0,
+          "end_seconds": 489.0,
+          "text": "Jak widzisz, bez względu na to, czy jesteś właścicielem firmy czy specjalistą, znajomość SQL i BigQuery to nie bariera, a szansa na rozwój."
+        },
+        {
+          "start_seconds": 489.0,
+          "end_seconds": 494.0,
+          "text": "A dzięki AI ta droga jest teraz prostsza niż kiedykolwiek."
+        },
+        {
+          "start_seconds": 494.0,
+          "end_seconds": 498.0,
+          "text": "Odkryjmy zatem wspólnie, jak sztuczna inteligencja może Ci w tym pomóc."
+        },
+        {
+          "start_seconds": 498.0,
+          "end_seconds": 503.0,
+          "text": "Zapraszam do kolejnej lekcji."
+        }
+      ]
+    }
+  ]
+}

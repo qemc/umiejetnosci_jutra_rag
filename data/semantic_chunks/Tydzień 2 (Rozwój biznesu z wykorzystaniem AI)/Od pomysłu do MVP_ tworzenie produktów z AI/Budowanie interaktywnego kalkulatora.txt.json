@@ -1,0 +1,497 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Budowanie interaktywnego kalkulatora.txt",
+    "chunks_number": 7,
+    "segments_source_count": 80
+  },
+  "chunking_config": {
+    "initial_segments": 80,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:33",
+      "text": "Mamy już kompletny, działający landing page. Zrozumieliście, jak przejść przez cały framework FRAME, aby stworzyć solidny fundament, ale co dalej? Jak sprawić, by nasza strona była jeszcze bardziej skuteczna w przyciąganiu użytkowników, trochę bardziej interaktywna? Odpowiedzią są tzw. lead magnety. To najczęściej darmowe narzędzia lub treści, które oferujemy użytkownikom w zamian za ich dane kontaktowe. Zamiast standardowego zapisz się na newsletter, dajemy im coś wartościowego od razu. Może to być e-book, ale znacznie skuteczniejsze są narzędzia interaktywne, np. quizy, konfiguratory, a zwłaszcza kalkulatory. Pewnie często spotkaliście się z kalkulatorami, np. pod kątem fotowoltaiki. Ile oszczędności może wygenerować zainstalowanie fotowoltaiki? Pomyślcie o sklepie e-commerce sprzedającym panele fotowoltaiczne. Kalkulator oszczędności na prądzie będzie pewnie o wiele potężniejszym magnesem na leady niż kolejny poradnik w PDF. My zrobimy dokładnie to samo. Rozbudujemy naszą aplikację AI Career Coach o narzędzie, które da użytkownikowi natychmiastową, personalną wartość. Co ważne, nie musimy tworzyć nowego projektu. Będziemy rozbudowywać naszą istniejącą aplikację, nasz landing page, i stworzymy nową podstronę o nazwie kalkulator. To właśnie tam umieścimy nasze narzędzie, które odpowie na jedno z najtrudniejszych pytań w karierze.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 8.0,
+          "text": "Mamy już kompletny, działający landing page."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 15.0,
+          "text": "Zrozumieliście, jak przejść przez cały framework FRAME, aby stworzyć solidny fundament, ale co dalej?"
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 23.0,
+          "text": "Jak sprawić, by nasza strona była jeszcze bardziej skuteczna w przyciąganiu użytkowników, trochę bardziej interaktywna?"
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 25.0,
+          "text": "Odpowiedzią są tzw. lead magnety."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 31.0,
+          "text": "To najczęściej darmowe narzędzia lub treści, które oferujemy użytkownikom w zamian za ich dane kontaktowe."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 37.0,
+          "text": "Zamiast standardowego zapisz się na newsletter, dajemy im coś wartościowego od razu."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 44.0,
+          "text": "Może to być e-book, ale znacznie skuteczniejsze są narzędzia interaktywne, np. quizy, konfiguratory, a zwłaszcza kalkulatory."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 50.0,
+          "text": "Pewnie często spotkaliście się z kalkulatorami, np. pod kątem fotowoltaiki."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 55.0,
+          "text": "Ile oszczędności może wygenerować zainstalowanie fotowoltaiki?"
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 58.0,
+          "text": "Pomyślcie o sklepie e-commerce sprzedającym panele fotowoltaiczne."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 65.0,
+          "text": "Kalkulator oszczędności na prądzie będzie pewnie o wiele potężniejszym magnesem na leady niż kolejny poradnik w PDF."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 67.0,
+          "text": "My zrobimy dokładnie to samo."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 76.0,
+          "text": "Rozbudujemy naszą aplikację AI Career Coach o narzędzie, które da użytkownikowi natychmiastową, personalną wartość."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 79.0,
+          "text": "Co ważne, nie musimy tworzyć nowego projektu."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 87.0,
+          "text": "Będziemy rozbudowywać naszą istniejącą aplikację, nasz landing page, i stworzymy nową podstronę o nazwie kalkulator."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 93.0,
+          "text": "To właśnie tam umieścimy nasze narzędzie, które odpowie na jedno z najtrudniejszych pytań w karierze."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:33",
+      "end_time": "00:03:02",
+      "text": "Czy zmiana branży mi się opłaca? Więc zbudujemy kalkulator inwestycji w przebranżowienie. Zaczynamy od stworzenia interfejsu. Wpisuję następujący prompt. Proszę Lovable o stworzenie interaktywnego kalkulatora i podaję mu poszczególne wytyczne. Chcę, aby kalkulator posiadał następujące pola, czyli nasza obecna pensja, koszt kursów, treningów, czas potrzebny na odbycie tych kursów i jaką oczekujemy pensję w nowej pracy. Lovable przygotował dla nas kalkulator. Sprawdźmy, gdzie go umieścił. Kalkulator jest widoczny na końcu strony. Zobaczymy najpierw, czy działa. Wpiszmy więc naszą obecną pensję. Załóżmy, że to jest 5 tysięcy dolarów. Zakładamy, że kurs będzie kosztował 2 tysiące dolarów. Potrzebujemy 8 miesięcy na zrealizowanie tego kursu. Wyliczmy też jaka będzie oczekiwana pensja. Załóżmy, że nasza pensja wzrośnie po przebranżowieniu się do 8 tysięcy dolarów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 96.0,
+          "text": "Czy zmiana branży mi się opłaca?"
+        },
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 100.0,
+          "text": "Więc zbudujemy kalkulator inwestycji w przebranżowienie."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 103.0,
+          "text": "Zaczynamy od stworzenia interfejsu."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 106.0,
+          "text": "Wpisuję następujący prompt."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 113.0,
+          "text": "Proszę Lovable o stworzenie interaktywnego kalkulatora i podaję mu poszczególne wytyczne."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 141.0,
+          "text": "Chcę, aby kalkulator posiadał następujące pola, czyli nasza obecna pensja, koszt kursów, treningów, czas potrzebny na odbycie tych kursów i jaką oczekujemy pensję w nowej pracy."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 144.0,
+          "text": "Lovable przygotował dla nas kalkulator."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 149.0,
+          "text": "Sprawdźmy, gdzie go umieścił."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 154.0,
+          "text": "Kalkulator jest widoczny na końcu strony."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 156.0,
+          "text": "Zobaczymy najpierw, czy działa."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 160.0,
+          "text": "Wpiszmy więc naszą obecną pensję."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 162.0,
+          "text": "Załóżmy, że to jest 5 tysięcy dolarów."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 167.0,
+          "text": "Zakładamy, że kurs będzie kosztował 2 tysiące dolarów."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 171.0,
+          "text": "Potrzebujemy 8 miesięcy na zrealizowanie tego kursu."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 175.0,
+          "text": "Wyliczmy też jaka będzie oczekiwana pensja."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 182.0,
+          "text": "Załóżmy, że nasza pensja wzrośnie po przebranżowieniu się do 8 tysięcy dolarów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 272.0,
+      "start_time": "00:03:02",
+      "end_time": "00:04:32",
+      "text": "Kalkulator w czasie rzeczywistym wylicza nam poszczególne metryki. Zakłada, że czas tak zwanego break-even, czyli kiedy nam się ta inwestycja zwróci, wynosi około 14 miesięcy. Natomiast długoterminowe zwroty wynoszą 36 tysięcy dolarów rocznie, a w przeciągu 5 lat to 138 tysięcy. Nie musimy się skupiać teraz na szczegółach tego kalkulatora, jedynie pokazuję Wam, jak on może działać i jak proste jest zbudowanie takiego kalkulatora, jedynie za pomocą kilku komend. Lovable dodał nasz kalkulator na stronę, ale załóżmy, że chcielibyśmy, żeby kalkulator był osobną podstroną. Spróbujmy poprosić go o to. W tym celu proszę go, aby stworzył podstronę dla naszego kalkulatora i przeniósł go tam. Lovable usunął kalkulator z naszej głównej strony i przeniósł do podstrony Kalkulator. Sprawdźmy, czy ta podstrona działa. W tym celu możemy wpisać tutaj „kalkulator”.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 186.0,
+          "text": "Kalkulator w czasie rzeczywistym wylicza nam poszczególne metryki."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 197.0,
+          "text": "Zakłada, że czas tak zwanego break-even, czyli kiedy nam się ta inwestycja zwróci, wynosi około 14 miesięcy."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 207.0,
+          "text": "Natomiast długoterminowe zwroty wynoszą 36 tysięcy dolarów rocznie, a w przeciągu 5 lat to 138 tysięcy."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 220.0,
+          "text": "Nie musimy się skupiać teraz na szczegółach tego kalkulatora, jedynie pokazuję Wam, jak on może działać i jak proste jest zbudowanie takiego kalkulatora, jedynie za pomocą kilku komend."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 228.0,
+          "text": "Lovable dodał nasz kalkulator na stronę, ale załóżmy, że chcielibyśmy, żeby kalkulator był osobną podstroną."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 231.0,
+          "text": "Spróbujmy poprosić go o to."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 250.0,
+          "text": "W tym celu proszę go, aby stworzył podstronę dla naszego kalkulatora i przeniósł go tam."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 259.0,
+          "text": "Lovable usunął kalkulator z naszej głównej strony i przeniósł do podstrony Kalkulator."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 262.0,
+          "text": "Sprawdźmy, czy ta podstrona działa."
+        },
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 272.0,
+          "text": "W tym celu możemy wpisać tutaj „kalkulator”."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 272.0,
+      "end_seconds": 353.0,
+      "start_time": "00:04:32",
+      "end_time": "00:05:53",
+      "text": "Kalkulator wyświetla się, czyli pod adresem aicariercoach.net/kalkulator, gdzie podpiąłem teraz naszą aplikację, wyświetli się nasz kalkulator. Jest to trochę lepsze rozwiązanie, ponieważ możemy traktować ten kalkulator jako osobny landing page, do którego kierujemy inną grupę naszych potencjalnych użytkowników. Mamy już działający silnik obliczeniowy do naszego kalkulatora, ale same liczby to nie wszystko. Uruchommy więc naszą kreatywność i dodajmy proste wykresy. Zostawmy to jednak w gestii Lovable, aby wybrał jak zwizualizować te dane. W tym celu proszę go o dodanie do kalkulatora wykresów i opcji wizualizacji danych. Zobaczymy co zaproponuje Lovable. Model przygotował dla nas nowy dashboard. Jak widzicie, zmodyfikował troszeczkę układ, tak, żeby zmieścić wykresy, więc przetestujmy, jak działają wykresy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 284.0,
+          "text": "Kalkulator wyświetla się, czyli pod adresem aicariercoach.net/kalkulator, gdzie podpiąłem teraz naszą aplikację, wyświetli się nasz kalkulator."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 296.0,
+          "text": "Jest to trochę lepsze rozwiązanie, ponieważ możemy traktować ten kalkulator jako osobny landing page, do którego kierujemy inną grupę naszych potencjalnych użytkowników."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 303.0,
+          "text": "Mamy już działający silnik obliczeniowy do naszego kalkulatora, ale same liczby to nie wszystko."
+        },
+        {
+          "start_seconds": 303.0,
+          "end_seconds": 309.0,
+          "text": "Uruchommy więc naszą kreatywność i dodajmy proste wykresy."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 316.0,
+          "text": "Zostawmy to jednak w gestii Lovable, aby wybrał jak zwizualizować te dane."
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 322.0,
+          "text": "W tym celu proszę go o dodanie do kalkulatora wykresów i opcji wizualizacji danych."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 340.0,
+          "text": "Zobaczymy co zaproponuje Lovable."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 344.0,
+          "text": "Model przygotował dla nas nowy dashboard."
+        },
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 353.0,
+          "text": "Jak widzicie, zmodyfikował troszeczkę układ, tak, żeby zmieścić wykresy, więc przetestujmy, jak działają wykresy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 353.0,
+      "end_seconds": 438.0,
+      "start_time": "00:05:53",
+      "end_time": "00:07:18",
+      "text": "Wpisujemy naszą obecną pensję, wpisujemy, ile wynosić będzie inwestycja, czyli zakup danego kursu czy studiów. Wpisujemy, ile trwać będzie ten kurs, przyjmujemy 12 miesięcy i jakiej oczekujemy pensji. Kalkulator poprawnie wylicza nam wszystkie liczby. Sprawdźmy jak wyglądają wykresy. Model przygotował nam kilka wykresów, czyli rozbicie inwestycji, jaki jest zwrot inwestycji, jaka jest inwestycja. Widzimy, że nie do końca te wykresy dostarczają jakąś dodatkową wartość. Są bardzo fajnym featurem, możemy zwizualizować sobie, jak wygląda nasza obecna pensja za pomocą prostego wykresu słupkowego, ile będzie wynosić i mniej więcej, w którym momencie jest ten mityczny break-even. Natomiast pokazałem Wam to głównie dlatego, żeby ostrzec Was, ponieważ raz, zostawianie wszystkiego w gestii modelu językowego to jest wciąż ruletka. Model językowy jest niedeterministyczny. Tutaj nie zdefiniowaliśmy, co chcemy zwizualizować. Druga rzecz, że tylko dlatego, że możemy to zrobić, nie zawsze znaczy, że powinniśmy to zrobić.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 367.0,
+          "text": "Wpisujemy naszą obecną pensję, wpisujemy, ile wynosić będzie inwestycja, czyli zakup danego kursu czy studiów."
+        },
+        {
+          "start_seconds": 367.0,
+          "end_seconds": 375.0,
+          "text": "Wpisujemy, ile trwać będzie ten kurs, przyjmujemy 12 miesięcy i jakiej oczekujemy pensji."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 379.0,
+          "text": "Kalkulator poprawnie wylicza nam wszystkie liczby."
+        },
+        {
+          "start_seconds": 379.0,
+          "end_seconds": 381.0,
+          "text": "Sprawdźmy jak wyglądają wykresy."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 392.0,
+          "text": "Model przygotował nam kilka wykresów, czyli rozbicie inwestycji, jaki jest zwrot inwestycji, jaka jest inwestycja."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 398.0,
+          "text": "Widzimy, że nie do końca te wykresy dostarczają jakąś dodatkową wartość."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 413.0,
+          "text": "Są bardzo fajnym featurem, możemy zwizualizować sobie, jak wygląda nasza obecna pensja za pomocą prostego wykresu słupkowego, ile będzie wynosić i mniej więcej, w którym momencie jest ten mityczny break-even."
+        },
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 424.0,
+          "text": "Natomiast pokazałem Wam to głównie dlatego, żeby ostrzec Was, ponieważ raz, zostawianie wszystkiego w gestii modelu językowego to jest wciąż ruletka."
+        },
+        {
+          "start_seconds": 424.0,
+          "end_seconds": 426.0,
+          "text": "Model językowy jest niedeterministyczny."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 430.0,
+          "text": "Tutaj nie zdefiniowaliśmy, co chcemy zwizualizować."
+        },
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 438.0,
+          "text": "Druga rzecz, że tylko dlatego, że możemy to zrobić, nie zawsze znaczy, że powinniśmy to zrobić."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 438.0,
+      "end_seconds": 513.0,
+      "start_time": "00:07:18",
+      "end_time": "00:08:33",
+      "text": "W moim odczuciu prawdopodobnie te wykresy troszeczkę dodają chaosu wizualnego i być może niekoniecznie powinny się znaleźć. Ale na pewno można je przygotować i na pewno model językowy wygeneruje takie wykresy. No dobrze, ale gdy użytkownik widzi konkretne wyniki i nawet ich wizualizację, mamy jego pełną uwagę. Być może to jest dobry moment, żeby zaoferować mu jeszcze więcej wartości i poprosić o kontakt. Czyli jeśli podoba Ci się to wyliczenie, może chciałbyś dowiedzieć się więcej, pobrać głębszy raport, a może skorzystać z naszej aplikacji, którą niebawem będziemy publikować. Spróbujmy więc dodać dedykowaną sekcję do zbierania leadów w tym kalkulatorze. W tym celu wpisuję przygotowany wcześniej prompt, w którym proszę, aby pod wykresami dodał kolejną sekcję z nagłówkiem, czy chcesz bardziej dokładny raport i różne wskazówki dotyczące kariery, razem z formularzem z prostym miejscem na e-mail i przyciskiem Wyślij mi raport.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 449.0,
+          "text": "W moim odczuciu prawdopodobnie te wykresy troszeczkę dodają chaosu wizualnego i być może niekoniecznie powinny się znaleźć."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 455.0,
+          "text": "Ale na pewno można je przygotować i na pewno model językowy wygeneruje takie wykresy."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 462.0,
+          "text": "No dobrze, ale gdy użytkownik widzi konkretne wyniki i nawet ich wizualizację, mamy jego pełną uwagę."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 468.0,
+          "text": "Być może to jest dobry moment, żeby zaoferować mu jeszcze więcej wartości i poprosić o kontakt."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 481.0,
+          "text": "Czyli jeśli podoba Ci się to wyliczenie, może chciałbyś dowiedzieć się więcej, pobrać głębszy raport, a może skorzystać z naszej aplikacji, którą niebawem będziemy publikować."
+        },
+        {
+          "start_seconds": 481.0,
+          "end_seconds": 487.0,
+          "text": "Spróbujmy więc dodać dedykowaną sekcję do zbierania leadów w tym kalkulatorze."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 513.0,
+          "text": "W tym celu wpisuję przygotowany wcześniej prompt, w którym proszę, aby pod wykresami dodał kolejną sekcję z nagłówkiem, czy chcesz bardziej dokładny raport i różne wskazówki dotyczące kariery, razem z formularzem z prostym miejscem na e-mail i przyciskiem Wyślij mi raport."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 513.0,
+      "end_seconds": 602.0,
+      "start_time": "00:08:33",
+      "end_time": "00:10:02",
+      "text": "Lovable nic nie zmienił w naszym frontendzie, czyli w warstwie prezentacyjnej, ale dokonał zmian na zapleczu, czyli stworzył nową tabelę w Supabase, gdzie będziemy gromadzić nasze maile pochodzące ze strony z kalkulatorem i całą logikę, która obsługuje ten formularz. Sprawdźmy, czy faktycznie stworzył tę tabelę. Klikamy przycisk i widzimy, że oprócz beta signups, gdzie gromadziliśmy maile z naszej strony głównej, mamy też tabelę do leadów z kalkulatora. Sprawdźmy więc, czy nasz formularz działa. W tym celu wchodzę na stronę z kalkulatorem, wpisuję przykładowy mail, klikam Send me report i dostajemy informację, że nasz request się zapisał. Sprawdzamy tabelę Calculator Leads i widzimy, że e-mail Anna at example.com zapisał się poprawnie. Zobaczcie, że działa to niemalże perfekcyjnie. Mamy teraz nie tylko listę osób zainteresowanych betą, ale też osobny zbiór bardzo wartościowych leadów, od osób, które aktywnie analizują swoją sytuację zawodową. To oczywiście tylko przykład. Możemy tworzyć znacznie więcej tych leadów i segmentować je sobie. I też w ten sposób możemy łatwo rozbudowywać naszą aplikację o kolejne, coraz bardziej zaawansowane funkcje, zachowując przy tym porządek w naszych danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 534.0,
+          "text": "Lovable nic nie zmienił w naszym frontendzie, czyli w warstwie prezentacyjnej, ale dokonał zmian na zapleczu, czyli stworzył nową tabelę w Supabase, gdzie będziemy gromadzić nasze maile pochodzące ze strony z kalkulatorem i całą logikę, która obsługuje ten formularz."
+        },
+        {
+          "start_seconds": 534.0,
+          "end_seconds": 538.0,
+          "text": "Sprawdźmy, czy faktycznie stworzył tę tabelę."
+        },
+        {
+          "start_seconds": 538.0,
+          "end_seconds": 549.0,
+          "text": "Klikamy przycisk i widzimy, że oprócz beta signups, gdzie gromadziliśmy maile z naszej strony głównej, mamy też tabelę do leadów z kalkulatora."
+        },
+        {
+          "start_seconds": 549.0,
+          "end_seconds": 554.0,
+          "text": "Sprawdźmy więc, czy nasz formularz działa."
+        },
+        {
+          "start_seconds": 554.0,
+          "end_seconds": 569.0,
+          "text": "W tym celu wchodzę na stronę z kalkulatorem, wpisuję przykładowy mail, klikam Send me report i dostajemy informację, że nasz request się zapisał."
+        },
+        {
+          "start_seconds": 569.0,
+          "end_seconds": 577.0,
+          "text": "Sprawdzamy tabelę Calculator Leads i widzimy, że e-mail Anna at example.com zapisał się poprawnie."
+        },
+        {
+          "start_seconds": 577.0,
+          "end_seconds": 580.0,
+          "text": "Zobaczcie, że działa to niemalże perfekcyjnie."
+        },
+        {
+          "start_seconds": 580.0,
+          "end_seconds": 590.0,
+          "text": "Mamy teraz nie tylko listę osób zainteresowanych betą, ale też osobny zbiór bardzo wartościowych leadów, od osób, które aktywnie analizują swoją sytuację zawodową."
+        },
+        {
+          "start_seconds": 590.0,
+          "end_seconds": 592.0,
+          "text": "To oczywiście tylko przykład."
+        },
+        {
+          "start_seconds": 592.0,
+          "end_seconds": 597.0,
+          "text": "Możemy tworzyć znacznie więcej tych leadów i segmentować je sobie."
+        },
+        {
+          "start_seconds": 597.0,
+          "end_seconds": 602.0,
+          "text": "I też w ten sposób możemy łatwo rozbudowywać naszą aplikację o kolejne, coraz bardziej zaawansowane funkcje, zachowując przy tym porządek w naszych danych."
+        }
+      ]
+    }
+  ]
+}

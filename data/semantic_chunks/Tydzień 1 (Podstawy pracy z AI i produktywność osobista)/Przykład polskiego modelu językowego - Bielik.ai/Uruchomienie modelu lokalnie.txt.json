@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Przykład polskiego modelu językowego - Bielik.ai",
+    "video_name": "Uruchomienie modelu lokalnie.txt",
+    "chunks_number": 4,
+    "segments_source_count": 36
+  },
+  "chunking_config": {
+    "initial_segments": 36,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Sprawdziliśmy, że Bielik świetnie sobie radzi w uruchomieniu go przez przeglądarkę w chmurze. Czas sprawdzić, czy tak samo będzie sobie radził w lokalnym środowisku, na naszym komputerze. Mamy trzy możliwości na uruchomienie takich modeli lokalnych, czyli nie tylko Bielika, ale Pluma czy Gemmy. Pierwsze to przez kod, czyli programista musi napisać kilka linijek kodu, żeby uruchomić ten model i skorzystać z jego możliwości. Drugą taką możliwością, opcją, jest uruchomienie go jako serwer modelu. Wtedy korzystamy z również otwartych, open source'owych platform, jak na przykład VLLM lub SGLang, gdzie możemy ten model uruchomić w formie API. No i trzecia możliwość, też bardzo efektywna, to jest uruchomienie jej jako aplikacji desktopowej. Co ważne, będziemy mogli ją używać, uruchomić, czatować, tak jak w chmurze, ale będzie ona lokalnie, a drugi element, to też będziemy mogli uruchomić API i na przykład podłączyć się jakimś skryptem. I teraz, aby uruchomić w tej trzeciej opcji, można skorzystać z wielu programów, na przykład LM Studio, Jan.ai czy Ollama.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Sprawdziliśmy, że Bielik świetnie sobie radzi w uruchomieniu go przez przeglądarkę w chmurze."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 18.0,
+          "text": "Czas sprawdzić, czy tak samo będzie sobie radził w lokalnym środowisku, na naszym komputerze."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 28.0,
+          "text": "Mamy trzy możliwości na uruchomienie takich modeli lokalnych, czyli nie tylko Bielika, ale Pluma czy Gemmy."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 39.0,
+          "text": "Pierwsze to przez kod, czyli programista musi napisać kilka linijek kodu, żeby uruchomić ten model i skorzystać z jego możliwości."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 45.0,
+          "text": "Drugą taką możliwością, opcją, jest uruchomienie go jako serwer modelu."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 58.0,
+          "text": "Wtedy korzystamy z również otwartych, open source'owych platform, jak na przykład VLLM lub SGLang, gdzie możemy ten model uruchomić w formie API."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 65.0,
+          "text": "No i trzecia możliwość, też bardzo efektywna, to jest uruchomienie jej jako aplikacji desktopowej."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 80.0,
+          "text": "Co ważne, będziemy mogli ją używać, uruchomić, czatować, tak jak w chmurze, ale będzie ona lokalnie, a drugi element, to też będziemy mogli uruchomić API i na przykład podłączyć się jakimś skryptem."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 91.0,
+          "text": "I teraz, aby uruchomić w tej trzeciej opcji, można skorzystać z wielu programów, na przykład LM Studio, Jan.ai czy Ollama."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 171.0,
+      "start_time": "00:01:31",
+      "end_time": "00:02:51",
+      "text": "Ja preferuję LM Studio i pokażę wam, jak bardzo szybko można właśnie uruchomić Bielika. Co ważne, podczas uruchomienia tych modeli możemy skorzystać z tak zwanych modeli skwantyzowanych, to jest modeli upakowanych. One mają zapisane swoje wagi w mniejszej precyzji. Dzięki temu z jednej strony potrzebują dużo mniej zasobów, np. nie potrzebujemy kosztownej karty graficznej, ale te modele mają trochę mniejsze możliwości. Warto właśnie zatem sprawdzić na swoim komputerze różne opcje modeli z różnymi precyzjami w zależności od ilości RAM-u, który posiadamy i zobaczyć, który model ma te wystarczające elementy do wykonywania naszych zadań. No dobrze, wchodzimy na stronę lmstudio.ai i pobieramy program, w zależności od naszego systemu operacyjnego. Następnie go instalujemy i pierwsze co robimy, to po lewej stronie wybieramy lupkę, czyli wyszukiwanie, żeby wybrać model do naszych możliwości.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 100.0,
+          "text": "Ja preferuję LM Studio i pokażę wam, jak bardzo szybko można właśnie uruchomić Bielika."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 110.0,
+          "text": "Co ważne, podczas uruchomienia tych modeli możemy skorzystać z tak zwanych modeli skwantyzowanych, to jest modeli upakowanych."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 115.0,
+          "text": "One mają zapisane swoje wagi w mniejszej precyzji."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 126.0,
+          "text": "Dzięki temu z jednej strony potrzebują dużo mniej zasobów, np. nie potrzebujemy kosztownej karty graficznej, ale te modele mają trochę mniejsze możliwości."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 145.0,
+          "text": "Warto właśnie zatem sprawdzić na swoim komputerze różne opcje modeli z różnymi precyzjami w zależności od ilości RAM-u, który posiadamy i zobaczyć, który model ma te wystarczające elementy do wykonywania naszych zadań."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 158.0,
+          "text": "No dobrze, wchodzimy na stronę lmstudio.ai i pobieramy program, w zależności od naszego systemu operacyjnego."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 171.0,
+          "text": "Następnie go instalujemy i pierwsze co robimy, to po lewej stronie wybieramy lupkę, czyli wyszukiwanie, żeby wybrać model do naszych możliwości."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 171.0,
+      "end_seconds": 253.0,
+      "start_time": "00:02:51",
+      "end_time": "00:04:13",
+      "text": "Mamy tu listę wszelkich modeli, ale wpisujemy Bielik i otrzymujemy wszelkie wersje modeli Bielik. Od wersji 1.0 po wersję 2.0, 2.6, 3.0, 2.2. I teraz najlepiej skorzystać z tej najbardziej popularnej wersji. I tak my zrobimy. Wykorzystamy Bielika 2.3. I też drugi jest element, że automatycznie LM Studio dobierze nam wersję Bielika, czyli tą precyzję tego modelu do naszej infrastruktury. Tu akurat zaproponował wersję Q4, ale możemy rozwinąć i możemy też przetestować inne wersje, w zależności od mocy naszego komputera. Wybieramy ten model. On pobiera się w zależności od naszego łącza internetowego. Może to potrwać kilka minut. I następnie uruchamiamy ten model. On się wczytuje do pamięci naszego komputera i już możemy z nim czatować. Więc stworzymy nowy czat. I mamy możliwość podobnego czatowania jak w przeglądarce naszej, jak na czat Bielik AI, ale ten model całkowicie jest lokalny.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 182.0,
+          "text": "Mamy tu listę wszelkich modeli, ale wpisujemy Bielik i otrzymujemy wszelkie wersje modeli Bielik."
+        },
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 189.0,
+          "text": "Od wersji 1.0 po wersję 2.0, 2.6, 3.0, 2.2."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 193.0,
+          "text": "I teraz najlepiej skorzystać z tej najbardziej popularnej wersji."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 195.0,
+          "text": "I tak my zrobimy."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 198.0,
+          "text": "Wykorzystamy Bielika 2.3."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 209.0,
+          "text": "I też drugi jest element, że automatycznie LM Studio dobierze nam wersję Bielika, czyli tą precyzję tego modelu do naszej infrastruktury."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 220.0,
+          "text": "Tu akurat zaproponował wersję Q4, ale możemy rozwinąć i możemy też przetestować inne wersje, w zależności od mocy naszego komputera."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 223.0,
+          "text": "Wybieramy ten model."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 227.0,
+          "text": "On pobiera się w zależności od naszego łącza internetowego."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 228.0,
+          "text": "Może to potrwać kilka minut."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 232.0,
+          "text": "I następnie uruchamiamy ten model."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 238.0,
+          "text": "On się wczytuje do pamięci naszego komputera i już możemy z nim czatować."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 244.0,
+          "text": "Więc stworzymy nowy czat."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 253.0,
+          "text": "I mamy możliwość podobnego czatowania jak w przeglądarce naszej, jak na czat Bielik AI, ale ten model całkowicie jest lokalny."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 253.0,
+      "end_seconds": 320.0,
+      "start_time": "00:04:13",
+      "end_time": "00:05:20",
+      "text": "Teraz jak go pobraliśmy, to możemy być nawet w pociągu z bardzo słabym łączem albo w ogóle tego łącza internetowego nie mieć i też będziemy mogli ćwiczyć promptowanie, czy też rozmowę z naszymi modelami. Wklejamy, tworzymy ten sam prompt dla porównania, jaki używaliśmy w wersji online Bielika. Naciskamy wyślij i proszę zauważyć, wynik jest trochę inny, ale dalej jest zgodny z tekstem, z parametrami naszego sera, który przesłaliśmy i całym promptem. Pozwolimy, żeby dokończył Bielik w całości wygenerować nasz długi opis. Jak widać wszystko działa, cały tekst został już wygenerowany, więc możecie wy zacząć ćwiczyć inne prompty, prowadzić z nim konwersacje, możecie też użyć i poszukać innych modeli. A my spróbujmy teraz trochę zmienić parametry generowania, ponieważ w przeciwieństwie do wszelkich czatów internetowych, my mamy tutaj bardziej takie zaawansowane funkcje i jedną z pierwszych takich funkcji jest prompt systemowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 267.0,
+          "text": "Teraz jak go pobraliśmy, to możemy być nawet w pociągu z bardzo słabym łączem albo w ogóle tego łącza internetowego nie mieć i też będziemy mogli ćwiczyć promptowanie, czy też rozmowę z naszymi modelami."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 276.0,
+          "text": "Wklejamy, tworzymy ten sam prompt dla porównania, jaki używaliśmy w wersji online Bielika."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 293.0,
+          "text": "Naciskamy wyślij i proszę zauważyć, wynik jest trochę inny, ale dalej jest zgodny z tekstem, z parametrami naszego sera, który przesłaliśmy i całym promptem."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 300.0,
+          "text": "Pozwolimy, żeby dokończył Bielik w całości wygenerować nasz długi opis."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 315.0,
+          "text": "Jak widać wszystko działa, cały tekst został już wygenerowany, więc możecie wy zacząć ćwiczyć inne prompty, prowadzić z nim konwersacje, możecie też użyć i poszukać innych modeli."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 320.0,
+          "text": "A my spróbujmy teraz trochę zmienić parametry generowania, ponieważ w przeciwieństwie do wszelkich czatów internetowych, my mamy tutaj bardziej takie zaawansowane funkcje i jedną z pierwszych takich funkcji jest prompt systemowy."
+        }
+      ]
+    }
+  ]
+}

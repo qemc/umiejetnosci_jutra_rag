@@ -1,0 +1,110 @@
+00:06 Jak widzicie, w kilka minut mamy
+gotowy przegląd artykułów naukowych,
+00:11 filmów na YouTube i wartościowych stron.
+00:15 Sprawdźmy teraz przykład biznesowy
+dla małego i średniego przedsiębiorstwa.
+00:21 Wyobraźmy sobie,
+że pracuję dla polskiego producenta rusztowań,
+00:25 który chce rozszerzyć działalność na nowe rynki
+00:28 i zebrać kluczowe informacje
+o potencjalnych rynkach eksportowych.
+00:32 Przykład mi szczególnie bliski,
+00:34 ponieważ moje pierwsze praktyki studenckie
+16 lat temu odbywałem właśnie w takiej firmie.
+00:39 Chcemy przeprowadzić analizę
+rynku rusztowań w Niemczech, Hiszpanii i Włoszech
+00:45 dla polskiego eksportera.
+00:46 Czasami możemy nie wiedzieć, jakie kluczowe
+elementy powinny znaleźć się w prompcie.
+00:51 W skomplikowanych zagadnieniach
+możemy nie wiedzieć,
+00:55 jakie są kluczowe elementy analizy.
+00:57 Wtedy możemy poprosić już na samym wstępie Gemini
+o pomoc w przygotowaniu zapytania i promptu.
+01:03 W tym przypadku również
+przygotowałem sobie już wcześniej gotowy prompt,
+01:07 więc rozpocznijmy wyszukiwanie.
+01:14 Ponownie upewniamy się, że mamy zaznaczoną
+w okienku funkcję Deep Research.
+01:21 Wpisujemy nasz prompt, w którym poprosiłem
+01:25 o analizę atrakcyjności
+rynku rusztowań w Niemczech, Hiszpanii i Włoszech
+01:29 dla polskiego producenta rusztowań
+rozważającego ekspansję.
+01:34 Poprosiłem o uwzględnienie wielkości
+i prognozowanego wzrostu rynku rusztowań,
+01:39 sytuację makroekonomiczną,
+01:42 różnicę w zachowaniach konsumentów,
+01:44 rynek e-commerce
+i logistykę w każdym z tych krajów.
+01:51 Poprosiłem również o wskazanie
+10 największych konkurentów w każdym z krajów.
+01:56 System rozpoczyna
+przygotowanie planu naszego badania
+02:01 i za chwilę będziemy mogli upewnić się,
+że pokrył wszystkie najważniejsze dla nas źródła
+02:08 i plan nam odpowiada.
+02:10 Plan badania jest już gotowy.
+02:14 W tym przypadku wygląda dobrze
+i pozostawimy go bez zmian.
+02:18 Rozpocznijmy wyszukiwanie
+i poczekajmy na finalny efekt.
+02:23 Nasza analiza jest już gotowa.
+02:25 Spójrzmy, jak wygląda przygotowany raport
+na temat atrakcyjności rynków eksportowych.
+02:31 Na początek mamy podsumowanie kluczowych wniosków
+02:35 i rekomendacji strategicznych
+z omówieniem specyfiki każdego z rynków.
+02:41 Przechodzimy przez kluczowe trendy
+oraz możemy spojrzeć na trzy analizowane rynki
+02:47 w formie przystępnej tabeli,
+która przedstawia najważniejsze czynniki,
+02:52 które zostały wzięte pod uwagę.
+02:54 Następnie widzimy pogłębioną analizę
+dla każdego z rynków.
+03:01 Widzimy kontekst makroekonomiczny,
+strukturę rynku,
+03:05 jak również top 10 konkurentów,
+o których poprosiliśmy.
+03:10 Zostały również omówione
+kanały wejścia na dany rynek
+03:14 oraz aspekty logistyczne z Polski.
+03:19 W następnej sekcji
+mamy omówiony rynek hiszpański oraz rynek włoski.
+03:27 Dla każdego z nich
+udało się zidentyfikować top konkurentów,
+03:30 najważniejsze trendy makroekonomiczne
+oraz aspekty logistyczne.
+03:35 W ostatniej sekcji mamy analizę porównawczą
+i finalne rekomendacje strategiczne.
+03:42 Widzimy również proponowane strategiczne
+modele wejścia na dane rynki,
+03:48 ocenę ryzyka dla każdego z krajów
+03:53 oraz potencjalną mapę wejścia na dany rynek.
+03:58 Finalne podsumowanie to również analiza kosztów
+04:01 i wykonania logistycznego
+z Polski dla rynków docelowych.
+04:06 Na koniec możemy zobaczyć źródła,
+04:09 które zostały wykorzystane w tym raporcie
+oraz pogłębić naszą wiedzę
+04:14 i zweryfikować rekomendacje od AI.
+04:17 Aby zaprezentować treści w postaci infografiki,
+04:22 klikamy w prawym górnym rogu raportu utwórz
+04:26 oraz wybieramy infografikę.
+04:31 Ponownie infografika
+zostanie zakodowana w kodzie HTML
+04:36 i będziemy mogli ją wyeksportować,
+04:38 aby udostępnić innym pracownikom w firmie
+lub dodać do naszej prezentacji.
+04:44 Nasza infografika jest już gotowa.
+04:46 Spójrzmy, jak wygląda.
+04:49 Widzimy, że w tym przypadku narzędzie skupiło się
+na przejrzystej wizualnej prezentacji treści
+04:56 oraz syntezie najważniejszych wniosków
+zawartych w raporcie.
+05:01 Taka infografika oraz jej elementy
+mogą być super przydatne,
+05:06 jeżeli chcemy zamieścić ją w mailu,
+załączyć do prezentacji
+05:11 lub udostępnić kluczową pigułkę informacji
+dla innych osób w naszej firmie.

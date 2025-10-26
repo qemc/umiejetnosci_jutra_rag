@@ -1,0 +1,270 @@
+00:06 Cześć!
+00:07 Omówiliśmy pokrótce czym jest RFM.
+00:09 Teraz przyjrzymy się pierwszemu elementowi,
+czyli recency.
+00:13 I zróbmy analizę świeżości klientów,
+00:15 bo tak moglibyśmy to przetłumaczyć
+dla przykładowego sklepu internetowego.
+00:19 Recency to nic innego jak informacja,
+ile czasu minęło od ostatnich zakupów
+00:23 danego klienta w naszym sklepie.
+00:25 Jeżeli Marek złoży zamówienie 7 dni temu,
+to jego recency wyniosłoby 7.
+00:31 Po prostu.
+00:32 Być może możesz się zastanawiać,
+dlaczego recency jest w ogóle ważne.
+00:36 I dlaczego jest w ogóle na pierwszym miejscu
+w tak popularnej metodzie analizy.
+00:43 Już wyjaśniam.
+00:44 Chodzi o to, że klient,
+z którym mamy świeższy kontakt,
+00:48 z większym prawdopodobieństwem
+zrobi u nas kolejne zakupy,
+00:52 niż klient,
+z którym już od dawna nie mamy kontaktu.
+00:54 Mam nadzieję, że się ze mną zgodzisz.
+00:57 Jeżeli wyślesz e-mail z promocją,
+to kto zareaguje z większym prawdopodobieństwem?
+01:01 Ktoś, kto ostatni raz zakupy zrobił 60 dni temu,
+czy 320 dni temu?
+01:06 Ten, nazwijmy to, mniej świeży klient
+może nas już w ogóle nie pamiętać,
+01:11 albo może przeszedł już do konkurencji.
+01:13 Oczywiście nie tyczy się to każdego biznesu,
+bo kupując zlewozmywak czy samochód,
+01:17 pod względem akurat tych produktów
+jesteśmy raczej klientem jednorazowym,
+01:21 ponieważ kiedy przyjdzie nam
+01:23 znowu dokonywać takiego samego
+czy podobnego zakupu,
+01:25 to nasze poszukiwania
+pewnie zaczniemy od początku.
+01:27 Ale dla wielu sklepów
+stała relacja z klientem jest ważna
+01:31 i należy o nią szczególnie dbać.
+01:34 W wielu branżach,
+takich jak moda, elektronika czy subskrypcja,
+01:38 recency jest kluczowa
+dla strategii utrzymania klienta.
+01:41 Dlatego powinniśmy zadać sobie pytanie,
+01:44 ile czasu minęło
+od ostatniego zakupu mojego klienta?
+01:47 Czy jest on w ogóle jeszcze moim klientem?
+01:50 Czy już powinienem
+zareagować z działaniami promocyjnymi?
+01:53 Zastanówcie się, tak dla siebie,
+w myślach, tak, nikt tego nie słyszy –
+01:57 czy kiedykolwiek zadawaliście sobie takie pytania?
+02:01 Jeszcze jedno.
+02:03 Wyobraźcie sobie,
+że prowadzicie zakład fryzjerski.
+02:06 Przychodzi do Was klient, jest strzyżony
+02:08 i po jakiejś godzinie,
+może dwóch, zadowolony wychodzi.
+02:11 Kiedy wrócicie do niego z reklamą strzyżenia?
+02:15 Od razu, za 15 minut, za godzinę?
+02:17 Raczej nie.
+02:19 Właśnie ma ostrzyżone i ułożone włosy,
+02:21 i raczej w ciągu najbliższego czasu
+nie będzie potrzebował kolejnego obcinania.
+02:25 Czy kolejnego strzyżenia.
+02:26 Nawet jeżeli dostałby
+nie wiadomo jak fajny kupon promocyjny.
+02:30 Takie działania marketingowe będą
+tymi pieniędzmi tak zwanymi wyrzuconymi w błoto.
+02:35 Raczej powinniśmy zaplanować
+jakieś działania za 30 albo nawet może za 45 dni,
+02:39 kiedy nasz klient
+będzie znowu potrzebować strzyżenia
+02:41 i będzie się rozglądać za miejscem,
+gdzie może pójść.
+02:44 Widzicie o co chodzi?
+02:45 To jest idea,
+która stoi właśnie za recency
+02:48 i strategią maksymalizacji zwrotu z inwestycji.
+02:52 Dobra, koniec teorii,
+przejdźmy do praktyki
+02:57 i pierwszych analiz ze sztuczną inteligencją.
+03:00 Zapraszam do interfejsu.
+03:01 Mam przygotowany tutaj plik z transakcjami
+z mojego sklepu internetowego.
+03:06 Ten plik załączam tutaj do materiałów,
+03:08 żebyś mógł,
+mogła też samodzielnie sobie z tego skorzystać.
+03:11 To jest taki przykładowy plik z transakcjami.
+03:14 No i żeby policzyć recency,
+czyli tą świeżość naszych klientów,
+03:18 muszę mieć tam oczywiście informację
+o ID transakcji, ID mojego klienta
+03:22 i dacie tej transakcji,
+ponieważ dzięki temu będę mógł sprawdzić,
+03:26 jaka jest
+ostatnia transakcja danego konkretnego klienta,
+03:31 no i kiedy ona była.
+03:32 I później policzyć od dnia dzisiejszego wstecz,
+ile dni od tej transakcji minęło.
+03:37 Robienie tego ręcznie
+wydaje się długie, czasochłonne,
+03:40 trzeba znać odpowiednie pewnie formuły,
+napisać je gdzieś tam w spreadsheet czy w Excelu,
+03:45 żeby to wszystko ładnie dało się policzyć.
+03:46 Co więcej,
+jeżeli nasz plik z klientami byłby bardzo duży,
+03:50 no to zdecydowanie byłoby to czasochłonne,
+trudne i wymagałoby wielu godzin pracy.
+03:56 Skorzystajmy w takim razie
+z pomocy Gemini, żeby to osiągnąć.
+04:00 W momencie, kiedy to nagrywam, akurat Gemini
+nie jest w stanie mi tutaj stworzyć takiego pliku,
+04:07 w sensie w odpowiedzi do mojego promptu,
+nie jest w stanie stworzyć mi pliku,
+04:12 który będzie zawierał informacje
+o właśnie segmencie recency moich użytkowników,
+04:17 ponieważ nie jest w stanie stworzyć samego pliku,
+04:20 dlatego zrobię takie małe obejście,
+które chcę Ci pokazać,
+04:23 jak właśnie można sobie z tym poradzić.
+04:25 Jest takie bardzo fajne narzędzie,
+które nazywa się Colab Google
+04:31 i Colab Google
+to jest taki notatnik, nazwijmy to,
+04:34 który pozwala nam na uruchamianie pewnych kodów,
+04:37 takich kodów, nazwijmy to, programistycznych,
+04:39 przede wszystkim kodów w języku Python.
+04:41 Python w języku Python,
+który służy w programowaniu właśnie do,
+04:45 między innymi do robienia analiz.
+04:47 Dlatego Python jest używany
+bardzo dużo właśnie w analityce, w predykcjach
+04:51 i tutaj możemy sobie z niego skorzystać.
+04:53 Otwieram więc swój właśnie taki nowy colab.
+04:55 To jest strona colab.google.com
+04:58 Utworzyłem nowy colab,
+No i tutaj w tym moim colabie pierwsze co,
+05:03 to muszę dodać plik,
+na którym będę pracował,
+05:05 żeby system miał ten plik z moimi transakcjami,
+żeby go zaciągnąć.
+05:08 Klikam więc ten tutaj folder,
+który jest po lewej stronie,
+05:12 otwieram moje pliki i dodaję tutaj nowy plik
+05:17 właśnie z tymi moimi
+transakcjami ze sklepu internetowego.
+05:26 W systemie jest już mój plik CSV
+i teraz właśnie przechodzę do Gemini'a
+05:32 i chcę skorzystać z pomocy,
+czyli poproszę go o przygotowanie kodu Pythona,
+05:37 który wygeneruje mi plik
+właśnie z gotową analizą RFM.
+05:41 Jeżeli mamy właśnie bardzo duży plik,
+05:43 to nawet inne modele
+mogą sobie też nie poradzić z jego analizą,
+05:48 bo plik może być za duży, a na pewno Colab
+i tutaj język programowania jakim jest Python,
+05:53 bez problemu sobie z tym poradzi,
+dlatego warto znać tę metodę,
+05:55 że takie obejście też mamy
+i w tym też możemy skorzystać z pomocy właśnie AI.
+06:01 Na samym początku
+tutaj do Gemini'a również przesyłam ten plik,
+06:05 żeby on wiedział jak ten plik się nazywa
+i mógł również to uwzględnić w kodzie
+06:12 i wklejam cały taki prompt,
+który również tutaj załączam do materiałów.
+06:16 Mianowicie połącz transakcję
+tego samego klienta po kolumnie ID klienta,
+06:20 zachowując datę
+najnowszej transakcji danego klienta.
+06:23 Oblicz wartość recency jako liczbę
+od daty ostatniej transakcji do dzisiejszej daty.
+06:28 Wartość powinna być podana
+jako liczba całkowita bez jednostek czasowych.
+06:33 Tak, bo chodzi o to,
+żeby on tego później nie formatował.
+06:35 Przypisz każdy rekord do jednego z pięciu
+segmentów recency zgodnie z kwantylami.
+06:40 Segment piąty najbardziej aktualni klienci,
+segment pierwszy najmniej aktualni klienci.
+06:45 No i na końcu proszę go o ten kod Pythona,
+przygotuj mi kod Pythona,
+06:49 tak bym mógł go skopiować
+i wkleić w narzędzie Google Colab
+06:52 i wygenerować nowy plik CSV,
+06:53 który zawiera dodatkowe kolumny
+recency oraz recency segment.
+06:57 No i teraz właśnie tworzę tutaj,
+proszę go o wygenerowanie takiego kodu
+07:04 i za chwilę będę miał ten kod gotowy,
+07:06 który właśnie będę mógł przykleić tutaj
+bezpośrednio do mojego notatnika w Colabie.
+07:18 Udało się.
+07:19 Jak widzicie mam cały kod
+tutaj właśnie wygenerowany.
+07:22 Nie muszę zastanawiać się co om oznacza.
+07:25 Mogę go po prostu skopiować,
+przejść do mojego colaba,
+07:28 wkleić go tutaj i nacisnąć taką ikonkę play.
+07:39 I widzicie, mam sukces.
+07:41 Wyniki zostały zapisane
+do pliku transakcje z recency.
+07:44 I faktycznie taki plik mi się tutaj nowy pojawił.
+07:47 I ten plik zawiera właśnie dwie nowe kolumny,
+konkretnie z recency,
+07:51 czyli z informacją,
+ile dni minęło do ostatniej transakcji
+07:53 oraz z przypisanym segmentem.
+07:55 I teraz mając taki plik mogę go załadować
+już z powrotem do mojego asystenta AI
+08:03 z prośbą o analizę,
+żeby wykonał mi analizę tego,
+08:06 jakich mam klientów, jakich segmentów,
+08:09 czy raczej moje klienci wykonali zakupy
+bardzo dawno temu, czy może niedawno
+08:14 i na przykład poprosić go o to,
+żeby zaproponował mi całe strategie marketingowe
+08:19 w oparciu na przykład o samo recency,
+08:21 na przykład do jakich klientów powinienem wrócić
+z jakimiś działaniami marketingowymi,
+08:25 a których może klientów
+powinienem uznać za straconych.
+08:29 Tutaj takie wszystkie polecenia
+możemy zawrzeć w promptcie,
+08:33 który tutaj do sztucznej inteligencji dodamy,
+08:36 po to,
+żeby właśnie wykonał nam taką analizę.
+08:38 Tutaj zachęcam Ciebie do eksperymentowania,
+do rozbudowania tego promptu,
+08:43 do rozmawiania o swoich klientach
+właśnie ze sztuczną inteligencją,
+08:48 po to,
+żeby jak najwięcej się o nich dowiedzieć.
+08:50 Dzięki temu samemu nie musisz tego analizować,
+nie musisz tworzyć tych wszystkich rzeczy.
+08:55 Niech to zrobi właśnie za Ciebie AI,
+08:56 a po prostu porozmawiaj sobie, jakie ma wnioski
+08:59 i jakie działania marketingowe
+sugeruje na podstawie Twoich danych.
+09:02 Tak właśnie robimy,
+jeżeli chodzi o tę analizę recency,
+09:06 czyli jeszcze raz,
+technicznie chodzi o to,
+09:09 żeby sprawdzić,
+kiedy była ostatnia data,
+09:12 data ostatniej transakcji danego klienta
+09:15 i obliczyć, ile dni minęło, a później
+ich oczywiście tutaj posegmentować po kolei.
+09:20 I tak wykonujemy analizę recency,
+jeżeli chodzi o nasze dane.
+09:24 I tak obeszliśmy sobie problem tego,
+09:26 że akurat Gemini w tym momencie
+nie może wygenerować pliku
+09:28 i zrobiliśmy to za pomocą narzędzia Colab.
+09:31 Zresztą to narzędzie Colab też się przydaje,
+09:33 zwłaszcza jak będziemy pracować
+z bardzo dużymi plikami,
+09:36 albo takimi, które będzie ciężej,
+09:38 albo chcemy zrobić coś,
+czego akurat system sztucznej inteligencji
+09:42 czy czat nie jest w stanie nam wykonać.
+09:44 No dobra, to myślę,
+że mamy to ze sobą i możemy przejść dalej.

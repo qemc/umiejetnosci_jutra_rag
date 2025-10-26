@@ -1,0 +1,778 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Myślenie analityczne w erze AI",
+    "video_name": "Jak budować judgment.txt",
+    "chunks_number": 13,
+    "segments_source_count": 123
+  },
+  "chunking_config": {
+    "initial_segments": 123,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 90.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:30",
+      "text": "Nawet nie wiecie, jak się cieszę, że się spotykamy na tym wyjątkowym kursie. Szczerze gratuluję Wam pozytywnego przyjęcia do naszego programu i mam nadzieję, że emocje już opadły po rekrutacji, bo przed nami jest bardzo intensywny czas teraz. Wszyscy właśnie wsiedliśmy do pociągu, który pędzi w kierunku tak zwanego świata jutra. I tym razem naprawdę, mimo że jestem zawsze sceptyczny do takich górnolotnych stwierdzeń, ale określenie świat jutra wygląda w tym przypadku jak nieprzesadzone stwierdzenie. Ten nowy świat, świat ludzi, którzy będą wykorzystywać na co dzień sztuczną inteligencję w prawie każdym aspekcie życia, może być naprawdę fascynujący, ale jest jeden warunek podstawowy. Ludzie muszą najpierw posiadać odpowiednią wiedzę, żeby się do tego nowego świata odpowiednio przygotować. No i właśnie tak wygląda mi dzisiaj, że to my właśnie będziemy tymi ludźmi. Ale co mam na myśli mówiąc przygotować? Więc chodzi mi tutaj nie tylko o zrozumienie, jak działa sztuczna inteligencja, czy poznanie jej możliwości, ale chyba co najważniejsze nauczenie się korzystania z niej w sposób systemowy. A co to znaczy dla nas systemowy?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 12.0,
+          "text": "Nawet nie wiecie, jak się cieszę, że się spotykamy na tym wyjątkowym kursie."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 22.0,
+          "text": "Szczerze gratuluję Wam pozytywnego przyjęcia do naszego programu i mam nadzieję, że emocje już opadły po rekrutacji, bo przed nami jest bardzo intensywny czas teraz."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 27.0,
+          "text": "Wszyscy właśnie wsiedliśmy do pociągu, który pędzi w kierunku tak zwanego świata jutra."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 39.0,
+          "text": "I tym razem naprawdę, mimo że jestem zawsze sceptyczny do takich górnolotnych stwierdzeń, ale określenie świat jutra wygląda w tym przypadku jak nieprzesadzone stwierdzenie."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 54.0,
+          "text": "Ten nowy świat, świat ludzi, którzy będą wykorzystywać na co dzień sztuczną inteligencję w prawie każdym aspekcie życia, może być naprawdę fascynujący, ale jest jeden warunek podstawowy."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 61.0,
+          "text": "Ludzie muszą najpierw posiadać odpowiednią wiedzę, żeby się do tego nowego świata odpowiednio przygotować."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 67.0,
+          "text": "No i właśnie tak wygląda mi dzisiaj, że to my właśnie będziemy tymi ludźmi."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 70.0,
+          "text": "Ale co mam na myśli mówiąc przygotować?"
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 87.0,
+          "text": "Więc chodzi mi tutaj nie tylko o zrozumienie, jak działa sztuczna inteligencja, czy poznanie jej możliwości, ale chyba co najważniejsze nauczenie się korzystania z niej w sposób systemowy."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 90.0,
+          "text": "A co to znaczy dla nas systemowy?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 90.0,
+      "end_seconds": 180.0,
+      "start_time": "00:01:30",
+      "end_time": "00:03:00",
+      "text": "Systemowe wykorzystanie to wykorzystanie AI w sposób ustrukturyzowany i zorganizowany z logiczną sekwencją działań, tak aby wszystko co robimy, przybliżało nas szybciej i efektywniej do wcześniej jasno określonych celów. Może trochę skomplikowana ta definicja, ale dla mnie to po prostu pełne zrozumienie i umiejętność zastosowania odpowiednich narzędzi AI w konkretnych miejscach w organizacji i naszych sytuacjach życiowych, aby sztuczna inteligencja spełniała nasze założone cele. No i jeszcze jedno, co także jest tutaj bardzo istotne. Musimy wiedzieć, jak pracować z tą technologią w taki sposób, aby móc jak najefektywniej wykorzystać nasze naturalne ludzkie umiejętności i talenty, których maszyny nie mają i długo jeszcze mieć nie będą. No właśnie, AI to dziś synonim postępu, innowacji czy przyszłości, prawda? Słyszymy i oglądamy często filmiki o samojezdnych samochodach, wirtualnych asystentach, algorytmach, które diagnozują choroby lepiej niż lekarze. To wszystko brzmi niesamowicie, prawda? Ale czy AI tak naprawdę to jakaś nowa magia, nowa sezonowa moda? No absolutnie nie. W rzeczywistości sztuczna inteligencja jest z nami już ładnych parę lat i wiele firm wykorzystuje tę technologię w bardzo zaawansowany sposób.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 106.0,
+          "text": "Systemowe wykorzystanie to wykorzystanie AI w sposób ustrukturyzowany i zorganizowany z logiczną sekwencją działań, tak aby wszystko co robimy, przybliżało nas szybciej i efektywniej do wcześniej jasno określonych celów."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 125.0,
+          "text": "Może trochę skomplikowana ta definicja, ale dla mnie to po prostu pełne zrozumienie i umiejętność zastosowania odpowiednich narzędzi AI w konkretnych miejscach w organizacji i naszych sytuacjach życiowych, aby sztuczna inteligencja spełniała nasze założone cele."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 129.0,
+          "text": "No i jeszcze jedno, co także jest tutaj bardzo istotne."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 144.0,
+          "text": "Musimy wiedzieć, jak pracować z tą technologią w taki sposób, aby móc jak najefektywniej wykorzystać nasze naturalne ludzkie umiejętności i talenty, których maszyny nie mają i długo jeszcze mieć nie będą."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 150.0,
+          "text": "No właśnie, AI to dziś synonim postępu, innowacji czy przyszłości, prawda?"
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 160.0,
+          "text": "Słyszymy i oglądamy często filmiki o samojezdnych samochodach, wirtualnych asystentach, algorytmach, które diagnozują choroby lepiej niż lekarze."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 163.0,
+          "text": "To wszystko brzmi niesamowicie, prawda?"
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 168.0,
+          "text": "Ale czy AI tak naprawdę to jakaś nowa magia, nowa sezonowa moda?"
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 169.0,
+          "text": "No absolutnie nie."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 180.0,
+          "text": "W rzeczywistości sztuczna inteligencja jest z nami już ładnych parę lat i wiele firm wykorzystuje tę technologię w bardzo zaawansowany sposób."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 180.0,
+      "end_seconds": 265.0,
+      "start_time": "00:03:00",
+      "end_time": "00:04:25",
+      "text": "Mamy takie znane przykłady firm, jak chociażby PathAI, firma, która wykorzystuje uczenie maszynowe do poprawy dokładności diagnozowania raka i opracowania nowych terapii. Na przykład firma Taranis, która wykorzystuje AI do identyfikacji chorób i szkodników roślin na podstawie zdjęć z dronów, co umożliwia szybką reakcję i minimalizację strat. Lub na przykład system AlphaFold opracowany przez DeepMind, który przewiduje strukturę białek z dużą dokładnością, co ma przełomowe znaczenie dla badań nad lekami i chorobami. Z kolei my w Google też korzystamy szeroko z dobrodziejstw sztucznej inteligencji od paru lat. Na przykład do poprawy efektywności naszych produktów i usług, takich jak wyszukiwarka, Mapy Google, czy program reklamowy Google Ads, no i wiele innych. Dzięki chociażby uczeniu maszynowemu oszczędzamy też masę energii na zasilanie serwerów na całym świecie. To są oszczędności niespotykane nigdy wcześniej, dochodzące do 40% w porównaniu do standardowych metod zarządzania energią. Jak widziałem wyniki tej optymalizacji, to naprawdę byłem pod ogromnym wrażeniem, bo wydawało się to praktycznie niemożliwe. No a jednak się wydarzyło. Więc AI to jest świetna technologia, która potrafi działać cuda, ale ma też ciemniejsze strony.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 193.0,
+          "text": "Mamy takie znane przykłady firm, jak chociażby PathAI, firma, która wykorzystuje uczenie maszynowe do poprawy dokładności diagnozowania raka i opracowania nowych terapii."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 206.0,
+          "text": "Na przykład firma Taranis, która wykorzystuje AI do identyfikacji chorób i szkodników roślin na podstawie zdjęć z dronów, co umożliwia szybką reakcję i minimalizację strat."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 218.0,
+          "text": "Lub na przykład system AlphaFold opracowany przez DeepMind, który przewiduje strukturę białek z dużą dokładnością, co ma przełomowe znaczenie dla badań nad lekami i chorobami."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 225.0,
+          "text": "Z kolei my w Google też korzystamy szeroko z dobrodziejstw sztucznej inteligencji od paru lat."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 235.0,
+          "text": "Na przykład do poprawy efektywności naszych produktów i usług, takich jak wyszukiwarka, Mapy Google, czy program reklamowy Google Ads, no i wiele innych."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 242.0,
+          "text": "Dzięki chociażby uczeniu maszynowemu oszczędzamy też masę energii na zasilanie serwerów na całym świecie."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 250.0,
+          "text": "To są oszczędności niespotykane nigdy wcześniej, dochodzące do 40% w porównaniu do standardowych metod zarządzania energią."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 256.0,
+          "text": "Jak widziałem wyniki tej optymalizacji, to naprawdę byłem pod ogromnym wrażeniem, bo wydawało się to praktycznie niemożliwe."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 258.0,
+          "text": "No a jednak się wydarzyło."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 265.0,
+          "text": "Więc AI to jest świetna technologia, która potrafi działać cuda, ale ma też ciemniejsze strony."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 265.0,
+      "end_seconds": 354.0,
+      "start_time": "00:04:25",
+      "end_time": "00:05:54",
+      "text": "Odkąd światu zostały zaprezentowane pierwsze tzw. czaty AI, cała ludzkość otrzymała nagle dostęp do bardzo potężnego narzędzia, które nie zawsze działa jakby tego oczekiwali użytkownicy. Zwłaszcza ci, co wiedzę o tej technologii czerpali przede wszystkim z filmów science fiction. Prawdą jest też to, że trochę jest tak, jak często określa się pewien okres przy okazji wypuszczania nowego modelu samochodu, czyli tzw. choroby wieku dziecięcego. To trochę też tak można powiedzieć o początkach szerokiego zastosowania sztucznej inteligencji przez miliony ludzi na całym świecie. Każdy, kto trochę interesował się rozwojem i bieżącymi nowinkami ze sfery AI, słyszał albo widział przykłady niedoskonałości tej technologii, takie jak chociażby generowanie grafiki z ludźmi o siedmiu palcach i łyżwami zamiast stóp. Albo publikowanie radykalnych postów i totalnych głupot w mediach społecznościowych, mylenie Shreka z Mona Lisą czy dzielenie się wynikami meczów, które jeszcze się nie odbyły itd. Takie przykłady mogły powodować tworzenie się pewnych subiektywnych opinii o sztucznej inteligencji, w kontrze do naszych rozbujałych oczekiwań, co do tej technologii, na bazie właśnie fikcji lub filmów science fiction. Każdy pewnie się trochę w pewnym momencie na tym też złapał, prawda?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 279.0,
+          "text": "Odkąd światu zostały zaprezentowane pierwsze tzw. czaty AI, cała ludzkość otrzymała nagle dostęp do bardzo potężnego narzędzia, które nie zawsze działa jakby tego oczekiwali użytkownicy."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 285.0,
+          "text": "Zwłaszcza ci, co wiedzę o tej technologii czerpali przede wszystkim z filmów science fiction."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 299.0,
+          "text": "Prawdą jest też to, że trochę jest tak, jak często określa się pewien okres przy okazji wypuszczania nowego modelu samochodu, czyli tzw. choroby wieku dziecięcego."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 308.0,
+          "text": "To trochę też tak można powiedzieć o początkach szerokiego zastosowania sztucznej inteligencji przez miliony ludzi na całym świecie."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 323.0,
+          "text": "Każdy, kto trochę interesował się rozwojem i bieżącymi nowinkami ze sfery AI, słyszał albo widział przykłady niedoskonałości tej technologii, takie jak chociażby generowanie grafiki z ludźmi o siedmiu palcach i łyżwami zamiast stóp."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 337.0,
+          "text": "Albo publikowanie radykalnych postów i totalnych głupot w mediach społecznościowych, mylenie Shreka z Mona Lisą czy dzielenie się wynikami meczów, które jeszcze się nie odbyły itd."
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 350.0,
+          "text": "Takie przykłady mogły powodować tworzenie się pewnych subiektywnych opinii o sztucznej inteligencji, w kontrze do naszych rozbujałych oczekiwań, co do tej technologii, na bazie właśnie fikcji lub filmów science fiction."
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 354.0,
+          "text": "Każdy pewnie się trochę w pewnym momencie na tym też złapał, prawda?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 354.0,
+      "end_seconds": 438.0,
+      "start_time": "00:05:54",
+      "end_time": "00:07:18",
+      "text": "W tym miejscu musimy sobie jasno powiedzieć. AI to przede wszystkim narzędzie. Potężne, o wszechstronnym zastosowaniu, ale jednak tylko narzędzie. Tak jak młotek nie zbuduje sam domu, tak AI nie rozwiąże sama wszystkich naszych problemów osobistych i biznesowych. Podoba mi się tutaj analogia, w której brak umiejętności przy wykorzystaniu łopatki piaskownicy, nie narobi może wielu szkód, ale też nie umożliwi budowy wieżowca. Ale jeśli już weźmiemy do budowy wielką koparkę, to można nie tylko zbudować coś dużego, ale też, jeżeli jest brak umiejętności, przeszkolenia i doświadczenia w wykorzystaniu takiego narzędzia, to można narobić wielu wymiernych szkód. I to jest coś, z czym mamy właśnie do czynienia w obecnym czasie. Do efektywnego wykorzystania AI potrzebujemy oprócz wiedzy i kreatywności, czegoś, co jest tutaj szczególnie istotne. Nazywam to umiejętnością analitycznego myślenia, bo ta właśnie umiejętność szczególnie pozwoli nam okiełznać moc AI, wykorzystać jej potencjał i przekuć jej wykorzystanie w sukces osobisty lub zawodowy. Inaczej to ujmując, to nasze poukładane myślenie o otaczającym nas świecie i interpretacji zdarzeń i informacji, które do nas docierają, będzie naszą przewagą. AI nas w tym nie wyręczy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 354.0,
+          "end_seconds": 357.0,
+          "text": "W tym miejscu musimy sobie jasno powiedzieć."
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 359.0,
+          "text": "AI to przede wszystkim narzędzie."
+        },
+        {
+          "start_seconds": 359.0,
+          "end_seconds": 364.0,
+          "text": "Potężne, o wszechstronnym zastosowaniu, ale jednak tylko narzędzie."
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 374.0,
+          "text": "Tak jak młotek nie zbuduje sam domu, tak AI nie rozwiąże sama wszystkich naszych problemów osobistych i biznesowych."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 383.0,
+          "text": "Podoba mi się tutaj analogia, w której brak umiejętności przy wykorzystaniu łopatki piaskownicy, nie narobi może wielu szkód, ale też nie umożliwi budowy wieżowca."
+        },
+        {
+          "start_seconds": 383.0,
+          "end_seconds": 397.0,
+          "text": "Ale jeśli już weźmiemy do budowy wielką koparkę, to można nie tylko zbudować coś dużego, ale też, jeżeli jest brak umiejętności, przeszkolenia i doświadczenia w wykorzystaniu takiego narzędzia, to można narobić wielu wymiernych szkód."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 401.0,
+          "text": "I to jest coś, z czym mamy właśnie do czynienia w obecnym czasie."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 409.0,
+          "text": "Do efektywnego wykorzystania AI potrzebujemy oprócz wiedzy i kreatywności, czegoś, co jest tutaj szczególnie istotne."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 424.0,
+          "text": "Nazywam to umiejętnością analitycznego myślenia, bo ta właśnie umiejętność szczególnie pozwoli nam okiełznać moc AI, wykorzystać jej potencjał i przekuć jej wykorzystanie w sukces osobisty lub zawodowy."
+        },
+        {
+          "start_seconds": 424.0,
+          "end_seconds": 435.0,
+          "text": "Inaczej to ujmując, to nasze poukładane myślenie o otaczającym nas świecie i interpretacji zdarzeń i informacji, które do nas docierają, będzie naszą przewagą."
+        },
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 438.0,
+          "text": "AI nas w tym nie wyręczy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 438.0,
+      "end_seconds": 522.0,
+      "start_time": "00:07:18",
+      "end_time": "00:08:42",
+      "text": "Analityczne myślenie zawsze było bardzo wartościową umiejętnością, ale teraz jest w świecie AI jeszcze bardziej krytyczną umiejętnością. Dlatego myśląc o AI, często można spotkać takie opinie. To nie AI zmieni branżę, ale to eksperci z branży wykorzystującej AI to zrobią. To nie AI zabierze komuś pracę, ale to ludzie korzystający z AI będą mieć więcej pracy. To nie AI dostanie Oscara, ale reżyserzy wykorzystujący AI. W końcu prawie każdy, kto będzie chciał, będzie miał dostęp do sztucznej inteligencji. To, co będzie przewagą konkurencyjną, to będą właśnie te umiejętności jutra, czyli umiejętności pracy z AI i wykorzystywanie jej do osiągania jasnych celów. Do tego będzie nam potrzebna umiejętność zadawania właściwych pytań, krytyczna ocena odpowiedzi i odpowiednie działanie na podstawie naszego zdrowego osądu. To właśnie jednym słowem to, co nazywam umiejętnością analitycznego myślenia. O myśleniu analitycznym obiecuję, że będziemy więcej mówić także w dalszych częściach tego kursu, aby każdy uczestnik wiedział, jak tę umiejętność nabyć, wyćwiczyć i doskonalić. Z kolei, jeśli przejdziemy do kwestii zawodowych i biznesowych, to AI będzie miała jeszcze większy wpływ na kondycję biznesów czy firm.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 446.0,
+          "text": "Analityczne myślenie zawsze było bardzo wartościową umiejętnością, ale teraz jest w świecie AI jeszcze bardziej krytyczną umiejętnością."
+        },
+        {
+          "start_seconds": 446.0,
+          "end_seconds": 451.0,
+          "text": "Dlatego myśląc o AI, często można spotkać takie opinie."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 456.0,
+          "text": "To nie AI zmieni branżę, ale to eksperci z branży wykorzystującej AI to zrobią."
+        },
+        {
+          "start_seconds": 456.0,
+          "end_seconds": 464.0,
+          "text": "To nie AI zabierze komuś pracę, ale to ludzie korzystający z AI będą mieć więcej pracy."
+        },
+        {
+          "start_seconds": 464.0,
+          "end_seconds": 469.0,
+          "text": "To nie AI dostanie Oscara, ale reżyserzy wykorzystujący AI."
+        },
+        {
+          "start_seconds": 469.0,
+          "end_seconds": 473.0,
+          "text": "W końcu prawie każdy, kto będzie chciał, będzie miał dostęp do sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 485.0,
+          "text": "To, co będzie przewagą konkurencyjną, to będą właśnie te umiejętności jutra, czyli umiejętności pracy z AI i wykorzystywanie jej do osiągania jasnych celów."
+        },
+        {
+          "start_seconds": 485.0,
+          "end_seconds": 495.0,
+          "text": "Do tego będzie nam potrzebna umiejętność zadawania właściwych pytań, krytyczna ocena odpowiedzi i odpowiednie działanie na podstawie naszego zdrowego osądu."
+        },
+        {
+          "start_seconds": 495.0,
+          "end_seconds": 501.0,
+          "text": "To właśnie jednym słowem to, co nazywam umiejętnością analitycznego myślenia."
+        },
+        {
+          "start_seconds": 501.0,
+          "end_seconds": 514.0,
+          "text": "O myśleniu analitycznym obiecuję, że będziemy więcej mówić także w dalszych częściach tego kursu, aby każdy uczestnik wiedział, jak tę umiejętność nabyć, wyćwiczyć i doskonalić."
+        },
+        {
+          "start_seconds": 514.0,
+          "end_seconds": 522.0,
+          "text": "Z kolei, jeśli przejdziemy do kwestii zawodowych i biznesowych, to AI będzie miała jeszcze większy wpływ na kondycję biznesów czy firm."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 522.0,
+      "end_seconds": 608.0,
+      "start_time": "00:08:42",
+      "end_time": "00:10:08",
+      "text": "Według wszelkich przewidywań w budowie przewagi konkurencyjnej będzie miało znaczenie nie walka ceną czy chociażby tylko jakością produktu, ale dostarczanie klientowi tak zwanej całościowej wartości. Całościowa wartość to nie tylko cena, jakość czy obsługa klienta. To całościowe doświadczenie klienta od samego początku ścieżki zakupowej przez nazywanie potrzeby, podejmowanie decyzji o zakupie, aż do doświadczeń posprzedażowych z daną firmą. Takie budowanie ogólnego doświadczenia wartości wymaga specjalnego podejścia firmy do prowadzenia biznesu. Tutaj szczególnie kluczowe znaczenie ma właśnie kreatywność, zwiększenie produktywności oraz efektywności przez trafniejsze wykorzystanie wiedzy o klientach, ich potrzebach i wiedzy o rynku. W tych wszystkich obszarach sztuczna inteligencja może być bardzo ważnym czynnikiem wspierającym, który pomoże nam budować przewagę nad konkurentami na rynku, ale nie zrobi tego sama. To my będziemy musieli nie tylko umieć pracować z tym narzędziem, podejmować finalne decyzje, ale przede wszystkim użyć kreatywności, aby nadać unikalności swoim produktom czy usługom, co pozwoli nam na wyróżnienie się na rynku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 537.0,
+          "text": "Według wszelkich przewidywań w budowie przewagi konkurencyjnej będzie miało znaczenie nie walka ceną czy chociażby tylko jakością produktu, ale dostarczanie klientowi tak zwanej całościowej wartości."
+        },
+        {
+          "start_seconds": 537.0,
+          "end_seconds": 541.0,
+          "text": "Całościowa wartość to nie tylko cena, jakość czy obsługa klienta."
+        },
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 555.0,
+          "text": "To całościowe doświadczenie klienta od samego początku ścieżki zakupowej przez nazywanie potrzeby, podejmowanie decyzji o zakupie, aż do doświadczeń posprzedażowych z daną firmą."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 563.0,
+          "text": "Takie budowanie ogólnego doświadczenia wartości wymaga specjalnego podejścia firmy do prowadzenia biznesu."
+        },
+        {
+          "start_seconds": 563.0,
+          "end_seconds": 578.0,
+          "text": "Tutaj szczególnie kluczowe znaczenie ma właśnie kreatywność, zwiększenie produktywności oraz efektywności przez trafniejsze wykorzystanie wiedzy o klientach, ich potrzebach i wiedzy o rynku."
+        },
+        {
+          "start_seconds": 578.0,
+          "end_seconds": 591.0,
+          "text": "W tych wszystkich obszarach sztuczna inteligencja może być bardzo ważnym czynnikiem wspierającym, który pomoże nam budować przewagę nad konkurentami na rynku, ale nie zrobi tego sama."
+        },
+        {
+          "start_seconds": 591.0,
+          "end_seconds": 608.0,
+          "text": "To my będziemy musieli nie tylko umieć pracować z tym narzędziem, podejmować finalne decyzje, ale przede wszystkim użyć kreatywności, aby nadać unikalności swoim produktom czy usługom, co pozwoli nam na wyróżnienie się na rynku."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 608.0,
+      "end_seconds": 693.0,
+      "start_time": "00:10:08",
+      "end_time": "00:11:33",
+      "text": "Sztuczna inteligencja sama za nas walki konkurencyjnej na rynku nie wygra. Weźmy na przykład kwestie związane z działaniami marketingowymi. Chyba dla każdego jasnym jest, że każda firma, nieważne jaka, musi ciągle pozyskiwać nowych klientów. Jeśli tego nie robi, to z czasem po prostu wypada z rynku. Obecnie pewnie wiele osób się ze mną tutaj zgodzi, że jednym z najbardziej efektywnych metod zdobywania klientów jest reklama w szeroko pojętym Internecie. No bo właściwie to, gdzie się właściwie można reklamować? Gdzie pozyskiwać klientów? W telewizji? No dobra, może omińmy ten temat. Ale jeśli mówię o reklamie w Internecie, to jednym z najpopularniejszych sposobów reklamy i pozyskiwania klientów jest reklama serwowana przez popularne platformy reklamowe, takie jak chociażby Google Ads, które działają na zasadzie aukcji powierzchni reklamowych. Na wszystkich tego typu platformach zasady i metody pozyskiwania nowych klientów są dostępne dla wszystkich użytkowników w takim samym stopniu. Prawie każda firma może założyć konto reklamowe i zacząć się reklamować na całym świecie dosłownie w parę minut. Zatem dostęp do technologii nie jest żadnym wyróżnikiem ani czynnikiem do budowania przewagi konkurencyjnej, prawda?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 608.0,
+          "end_seconds": 614.0,
+          "text": "Sztuczna inteligencja sama za nas walki konkurencyjnej na rynku nie wygra."
+        },
+        {
+          "start_seconds": 614.0,
+          "end_seconds": 617.0,
+          "text": "Weźmy na przykład kwestie związane z działaniami marketingowymi."
+        },
+        {
+          "start_seconds": 617.0,
+          "end_seconds": 624.0,
+          "text": "Chyba dla każdego jasnym jest, że każda firma, nieważne jaka, musi ciągle pozyskiwać nowych klientów."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 628.0,
+          "text": "Jeśli tego nie robi, to z czasem po prostu wypada z rynku."
+        },
+        {
+          "start_seconds": 628.0,
+          "end_seconds": 640.0,
+          "text": "Obecnie pewnie wiele osób się ze mną tutaj zgodzi, że jednym z najbardziej efektywnych metod zdobywania klientów jest reklama w szeroko pojętym Internecie."
+        },
+        {
+          "start_seconds": 640.0,
+          "end_seconds": 645.0,
+          "text": "No bo właściwie to, gdzie się właściwie można reklamować?"
+        },
+        {
+          "start_seconds": 645.0,
+          "end_seconds": 647.0,
+          "text": "Gdzie pozyskiwać klientów? W telewizji?"
+        },
+        {
+          "start_seconds": 647.0,
+          "end_seconds": 650.0,
+          "text": "No dobra, może omińmy ten temat."
+        },
+        {
+          "start_seconds": 650.0,
+          "end_seconds": 668.0,
+          "text": "Ale jeśli mówię o reklamie w Internecie, to jednym z najpopularniejszych sposobów reklamy i pozyskiwania klientów jest reklama serwowana przez popularne platformy reklamowe, takie jak chociażby Google Ads, które działają na zasadzie aukcji powierzchni reklamowych."
+        },
+        {
+          "start_seconds": 668.0,
+          "end_seconds": 678.0,
+          "text": "Na wszystkich tego typu platformach zasady i metody pozyskiwania nowych klientów są dostępne dla wszystkich użytkowników w takim samym stopniu."
+        },
+        {
+          "start_seconds": 678.0,
+          "end_seconds": 686.0,
+          "text": "Prawie każda firma może założyć konto reklamowe i zacząć się reklamować na całym świecie dosłownie w parę minut."
+        },
+        {
+          "start_seconds": 686.0,
+          "end_seconds": 693.0,
+          "text": "Zatem dostęp do technologii nie jest żadnym wyróżnikiem ani czynnikiem do budowania przewagi konkurencyjnej, prawda?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 693.0,
+      "end_seconds": 776.0,
+      "start_time": "00:11:33",
+      "end_time": "00:12:56",
+      "text": "Kiedy zaczynałem pracę w branży marketingu internetowego ponad 15 lat temu, było trochę inaczej. Już sama umiejętność zarządzania reklamami na platformach reklamowych tworzyła przewagę nad konkurencją. Odpowiednie tworzenie struktur kampanii, zarządzanie interfejsami, próby przechytrzenia systemów reklamowych różnymi sztuczkami i trikami to było to, co pozwalało wygrywać z innymi walkę o wartościowego użytkownika. Każdy, kto miał chociaż trochę styczności z kwestiami marketingu internetowego wie, że te różne dobre praktyki, sztuczki i triki pozyskiwane w Internecie. szybko stawały się powszechne i nie można było na nich opierać długotrwałych planów budowania przewagi konkurencyjnej. Tak naprawdę to do tej pory nie byliśmy prawdziwymi marketerami, a byliśmy zarządcami różnych interfejsów, przynajmniej ja się tak czułem i z marketingiem według mnie miało to co najmniej mało wspólnego. A dla mnie marketing to przede wszystkim powinna być kreatywność. Tak jak w tych słynnych latach 70. w USA, gdzie wielkie agencje reklamowe prześcigały się w kreatywności, która miała być czynnikiem przewagi do pozyskiwania klientów przez unikalne pokazywanie wartości produktu czy usługi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 693.0,
+          "end_seconds": 699.0,
+          "text": "Kiedy zaczynałem pracę w branży marketingu internetowego ponad 15 lat temu, było trochę inaczej."
+        },
+        {
+          "start_seconds": 699.0,
+          "end_seconds": 705.0,
+          "text": "Już sama umiejętność zarządzania reklamami na platformach reklamowych tworzyła przewagę nad konkurencją."
+        },
+        {
+          "start_seconds": 705.0,
+          "end_seconds": 720.0,
+          "text": "Odpowiednie tworzenie struktur kampanii, zarządzanie interfejsami, próby przechytrzenia systemów reklamowych różnymi sztuczkami i trikami to było to, co pozwalało wygrywać z innymi walkę o wartościowego użytkownika."
+        },
+        {
+          "start_seconds": 720.0,
+          "end_seconds": 732.0,
+          "text": "Każdy, kto miał chociaż trochę styczności z kwestiami marketingu internetowego wie, że te różne dobre praktyki, sztuczki i triki pozyskiwane w Internecie."
+        },
+        {
+          "start_seconds": 732.0,
+          "end_seconds": 740.0,
+          "text": "szybko stawały się powszechne i nie można było na nich opierać długotrwałych planów budowania przewagi konkurencyjnej."
+        },
+        {
+          "start_seconds": 740.0,
+          "end_seconds": 755.0,
+          "text": "Tak naprawdę to do tej pory nie byliśmy prawdziwymi marketerami, a byliśmy zarządcami różnych interfejsów, przynajmniej ja się tak czułem i z marketingiem według mnie miało to co najmniej mało wspólnego."
+        },
+        {
+          "start_seconds": 755.0,
+          "end_seconds": 760.0,
+          "text": "A dla mnie marketing to przede wszystkim powinna być kreatywność."
+        },
+        {
+          "start_seconds": 760.0,
+          "end_seconds": 776.0,
+          "text": "Tak jak w tych słynnych latach 70. w USA, gdzie wielkie agencje reklamowe prześcigały się w kreatywności, która miała być czynnikiem przewagi do pozyskiwania klientów przez unikalne pokazywanie wartości produktu czy usługi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 776.0,
+      "end_seconds": 860.0,
+      "start_time": "00:12:56",
+      "end_time": "00:14:20",
+      "text": "No i właśnie dzięki AI wygląda na to, że zataczamy koło i możemy wrócić wreszcie do prawdziwego marketingu, gdzie liczy się przede wszystkim właśnie ludzka kreatywność, a nie tylko umiejętność poruszania się po interfejsach różnych narzędzi. W dobie AI techniczne kwestie zarządzania kampaniami reklamowymi już wkrótce będą w pełni zautomatyzowane. Właściwie to już to się dzieje trochę na naszych oczach, właściwie nie trochę. Przykładem mogą być tutaj kampanie dla aplikacji mobilnych w Google Ads, czy kampanie typu Performance Max w Google. Wśród Was wiem, że mamy całkiem spore grono marketingowców, więc wiecie na pewno o czym mówię. Dla tych, którzy nie mają z tym doświadczenia, powiem tylko tyle, że w tego rodzaju kampaniach ustawienia kampanii sprowadzają się tylko do paru podstawowych kwestii, takich jak ustalenie budżetu, ceny jaką jesteśmy w stanie zapłacić za jednego użytkownika czy inny cel kampanii i najważniejsze, dodanie odpowiednich kreacji reklamowych i to jest praktycznie wszystko. Resztę wykona za nas sztuczna inteligencja, poszukując odpowiednich użytkowników Internetu, najlepiej pasujący do naszych preferencji, no i oferty. No to w takim razie, jeżeli mamy taką sytuację, to czym możemy się wyróżnić?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 776.0,
+          "end_seconds": 794.0,
+          "text": "No i właśnie dzięki AI wygląda na to, że zataczamy koło i możemy wrócić wreszcie do prawdziwego marketingu, gdzie liczy się przede wszystkim właśnie ludzka kreatywność, a nie tylko umiejętność poruszania się po interfejsach różnych narzędzi."
+        },
+        {
+          "start_seconds": 794.0,
+          "end_seconds": 801.0,
+          "text": "W dobie AI techniczne kwestie zarządzania kampaniami reklamowymi już wkrótce będą w pełni zautomatyzowane."
+        },
+        {
+          "start_seconds": 801.0,
+          "end_seconds": 805.0,
+          "text": "Właściwie to już to się dzieje trochę na naszych oczach, właściwie nie trochę."
+        },
+        {
+          "start_seconds": 805.0,
+          "end_seconds": 814.0,
+          "text": "Przykładem mogą być tutaj kampanie dla aplikacji mobilnych w Google Ads, czy kampanie typu Performance Max w Google."
+        },
+        {
+          "start_seconds": 814.0,
+          "end_seconds": 822.0,
+          "text": "Wśród Was wiem, że mamy całkiem spore grono marketingowców, więc wiecie na pewno o czym mówię."
+        },
+        {
+          "start_seconds": 822.0,
+          "end_seconds": 844.0,
+          "text": "Dla tych, którzy nie mają z tym doświadczenia, powiem tylko tyle, że w tego rodzaju kampaniach ustawienia kampanii sprowadzają się tylko do paru podstawowych kwestii, takich jak ustalenie budżetu, ceny jaką jesteśmy w stanie zapłacić za jednego użytkownika czy inny cel kampanii i najważniejsze, dodanie odpowiednich kreacji reklamowych i to jest praktycznie wszystko."
+        },
+        {
+          "start_seconds": 844.0,
+          "end_seconds": 855.0,
+          "text": "Resztę wykona za nas sztuczna inteligencja, poszukując odpowiednich użytkowników Internetu, najlepiej pasujący do naszych preferencji, no i oferty."
+        },
+        {
+          "start_seconds": 855.0,
+          "end_seconds": 860.0,
+          "text": "No to w takim razie, jeżeli mamy taką sytuację, to czym możemy się wyróżnić?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 860.0,
+      "end_seconds": 944.0,
+      "start_time": "00:14:20",
+      "end_time": "00:15:44",
+      "text": "Jeśli każdy ma takie same możliwości i dostępność tych samych rozwiązań, jest to tak powszechne, jak budować przewagę konkurencyjną? Odpowiedź brzmi – trzema kwestiami. Kreatywnością, odpowiednim doborem i analizą danych, które mamy lub musimy pozyskać. I trzecie to właśnie umiejętności analitycznego myślenia. Zatrzymajmy się na chwilę w tym miejscu, bo wspomniałem o danych. Dane w przypadku marketingu są bardzo istotne, ale w przypadku AI są o wiele istotniejszym czynnikiem szansy, ale też porażki. Bo nawet najlepsze algorytmy potrzebują najpierw zostać zasilone odpowiednimi informacjami, na podstawie których będą analizować sytuację i wyciągać wnioski. Zwróć uwagę tutaj, dane dla sztucznej inteligencji to na przykład będą właśnie Twoje zapytania, czyli te tak zwane prompty. Jakość i precyzja Twojego pytania będzie determinowała jakość otrzymywanej odpowiedzi. Jakość danych, jakie dasz sztucznej inteligencji do pracy, będzie bardzo korelowała z jakością i precyzją odpowiedzi. Stare, dobre powiedzenia analityków „garbage in, garbage out”, będzie w przypadku sztucznej inteligencji działało ze zdwojoną siłą.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 860.0,
+          "end_seconds": 870.0,
+          "text": "Jeśli każdy ma takie same możliwości i dostępność tych samych rozwiązań, jest to tak powszechne, jak budować przewagę konkurencyjną?"
+        },
+        {
+          "start_seconds": 870.0,
+          "end_seconds": 874.0,
+          "text": "Odpowiedź brzmi – trzema kwestiami."
+        },
+        {
+          "start_seconds": 874.0,
+          "end_seconds": 881.0,
+          "text": "Kreatywnością, odpowiednim doborem i analizą danych, które mamy lub musimy pozyskać."
+        },
+        {
+          "start_seconds": 881.0,
+          "end_seconds": 886.0,
+          "text": "I trzecie to właśnie umiejętności analitycznego myślenia."
+        },
+        {
+          "start_seconds": 886.0,
+          "end_seconds": 890.0,
+          "text": "Zatrzymajmy się na chwilę w tym miejscu, bo wspomniałem o danych."
+        },
+        {
+          "start_seconds": 890.0,
+          "end_seconds": 901.0,
+          "text": "Dane w przypadku marketingu są bardzo istotne, ale w przypadku AI są o wiele istotniejszym czynnikiem szansy, ale też porażki."
+        },
+        {
+          "start_seconds": 901.0,
+          "end_seconds": 911.0,
+          "text": "Bo nawet najlepsze algorytmy potrzebują najpierw zostać zasilone odpowiednimi informacjami, na podstawie których będą analizować sytuację i wyciągać wnioski."
+        },
+        {
+          "start_seconds": 911.0,
+          "end_seconds": 920.0,
+          "text": "Zwróć uwagę tutaj, dane dla sztucznej inteligencji to na przykład będą właśnie Twoje zapytania, czyli te tak zwane prompty."
+        },
+        {
+          "start_seconds": 920.0,
+          "end_seconds": 927.0,
+          "text": "Jakość i precyzja Twojego pytania będzie determinowała jakość otrzymywanej odpowiedzi."
+        },
+        {
+          "start_seconds": 927.0,
+          "end_seconds": 934.0,
+          "text": "Jakość danych, jakie dasz sztucznej inteligencji do pracy, będzie bardzo korelowała z jakością i precyzją odpowiedzi."
+        },
+        {
+          "start_seconds": 934.0,
+          "end_seconds": 944.0,
+          "text": "Stare, dobre powiedzenia analityków „garbage in, garbage out”, będzie w przypadku sztucznej inteligencji działało ze zdwojoną siłą."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 944.0,
+      "end_seconds": 1032.0,
+      "start_time": "00:15:44",
+      "end_time": "00:17:12",
+      "text": "Jeśli chcemy, aby AI wspierało nas w życiu czy biznesie, musimy najpierw zadbać o to, żeby nakarmić ją odpowiednimi wysokiej jakości danymi, które pozwolą nam na formułowanie odpowiednich hipotez, wniosków i na końcu podejmowanie odpowiednich dobrych decyzji. Oczywiście każdy świadomy użytkownik AI po tym kursie będzie mam nadzieję stosował się także do jednej ważnej zasady analitycznej, czyli podejrzliwości do wyników. Musimy pamiętać, że mimo danych jakie podamy sztucznej inteligencji do analizy czy wnioskowania to jest parę pułapek, na które musimy być uważni. Niektóre modele sztucznej inteligencji mogą tzw. halucynować czyli pokazywać fałsz jako prawdę lub po prostu zmyślać. I nie jest to wcale takie rzadkie w tych czasach. AI potrafi być też stronnicza. Na przykład narzędzia AI do rekrutacji mogą faworyzować mężczyzn, jeśli uczyła się na danych o mężczyznach na stanowiskach kierowniczych. To, o czym nie można zapomnieć też, to, że AI ma luki w rozumowaniu. Słabo radzi sobie z zadaniami wymagającymi niuansów, zdrowego rozsądku i oceny etycznej. Niech te ważne kwestie przyświecają Wam cały czas w dalszej drodze na tym kursie i dalej w dalszej pracy ze sztuczną inteligencją. A co teraz?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 944.0,
+          "end_seconds": 961.0,
+          "text": "Jeśli chcemy, aby AI wspierało nas w życiu czy biznesie, musimy najpierw zadbać o to, żeby nakarmić ją odpowiednimi wysokiej jakości danymi, które pozwolą nam na formułowanie odpowiednich hipotez, wniosków i na końcu podejmowanie odpowiednich dobrych decyzji."
+        },
+        {
+          "start_seconds": 961.0,
+          "end_seconds": 974.0,
+          "text": "Oczywiście każdy świadomy użytkownik AI po tym kursie będzie mam nadzieję stosował się także do jednej ważnej zasady analitycznej, czyli podejrzliwości do wyników."
+        },
+        {
+          "start_seconds": 974.0,
+          "end_seconds": 985.0,
+          "text": "Musimy pamiętać, że mimo danych jakie podamy sztucznej inteligencji do analizy czy wnioskowania to jest parę pułapek, na które musimy być uważni."
+        },
+        {
+          "start_seconds": 985.0,
+          "end_seconds": 994.0,
+          "text": "Niektóre modele sztucznej inteligencji mogą tzw. halucynować czyli pokazywać fałsz jako prawdę lub po prostu zmyślać."
+        },
+        {
+          "start_seconds": 994.0,
+          "end_seconds": 999.0,
+          "text": "I nie jest to wcale takie rzadkie w tych czasach."
+        },
+        {
+          "start_seconds": 999.0,
+          "end_seconds": 1002.0,
+          "text": "AI potrafi być też stronnicza."
+        },
+        {
+          "start_seconds": 1002.0,
+          "end_seconds": 1011.0,
+          "text": "Na przykład narzędzia AI do rekrutacji mogą faworyzować mężczyzn, jeśli uczyła się na danych o mężczyznach na stanowiskach kierowniczych."
+        },
+        {
+          "start_seconds": 1011.0,
+          "end_seconds": 1015.0,
+          "text": "To, o czym nie można zapomnieć też, to, że AI ma luki w rozumowaniu."
+        },
+        {
+          "start_seconds": 1015.0,
+          "end_seconds": 1021.0,
+          "text": "Słabo radzi sobie z zadaniami wymagającymi niuansów, zdrowego rozsądku i oceny etycznej."
+        },
+        {
+          "start_seconds": 1021.0,
+          "end_seconds": 1030.0,
+          "text": "Niech te ważne kwestie przyświecają Wam cały czas w dalszej drodze na tym kursie i dalej w dalszej pracy ze sztuczną inteligencją."
+        },
+        {
+          "start_seconds": 1030.0,
+          "end_seconds": 1032.0,
+          "text": "A co teraz?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1032.0,
+      "end_seconds": 1077.0,
+      "start_time": "00:17:12",
+      "end_time": "00:17:57",
+      "text": "Przed Wami największy program edukacyjny o AI w tym kraju, jeśli nie w Europie. Jego ambicją jest to, żebyście byli pionierami i pionierkami AI w swoich firmach i swoim otoczeniu. Żebyście potrafili używać różnych narzędzi AI, wiedzieli, gdzie klikać i jak wnieść biznes na wyższy poziom. Ale też ten program jest o tym, jak się odnaleźć wobec sztucznej inteligencji i jak wykorzystać tą swoją ludzką część, by z niej wyciągnąć jeszcze więcej. Naszą ambicją jest nauczyć Was systemu pracy z AI w życiu prywatnym i zawodowym. A tymczasem dziękuję Wam bardzo za uwagę, no i mam nadzieję do zobaczenia na następnych lekcjach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1032.0,
+          "end_seconds": 1038.0,
+          "text": "Przed Wami największy program edukacyjny o AI w tym kraju, jeśli nie w Europie."
+        },
+        {
+          "start_seconds": 1038.0,
+          "end_seconds": 1046.0,
+          "text": "Jego ambicją jest to, żebyście byli pionierami i pionierkami AI w swoich firmach i swoim otoczeniu."
+        },
+        {
+          "start_seconds": 1046.0,
+          "end_seconds": 1053.0,
+          "text": "Żebyście potrafili używać różnych narzędzi AI, wiedzieli, gdzie klikać i jak wnieść biznes na wyższy poziom."
+        },
+        {
+          "start_seconds": 1053.0,
+          "end_seconds": 1065.0,
+          "text": "Ale też ten program jest o tym, jak się odnaleźć wobec sztucznej inteligencji i jak wykorzystać tą swoją ludzką część, by z niej wyciągnąć jeszcze więcej."
+        },
+        {
+          "start_seconds": 1065.0,
+          "end_seconds": 1072.0,
+          "text": "Naszą ambicją jest nauczyć Was systemu pracy z AI w życiu prywatnym i zawodowym."
+        },
+        {
+          "start_seconds": 1072.0,
+          "end_seconds": 1077.0,
+          "text": "A tymczasem dziękuję Wam bardzo za uwagę, no i mam nadzieję do zobaczenia na następnych lekcjach."
+        }
+      ]
+    }
+  ]
+}

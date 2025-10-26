@@ -1,0 +1,45 @@
+00:05 Jak widać, bez problemu korzystaliśmy
+00:08 zarówno z modelu w chmurze, jak i lokalnie.
+00:11 To daje nam większą elastyczność,
+00:14 szczególnie tam,
+gdzie obowiązują regulacje
+00:17 i chmura jest niedozwolona,
+ale nadal potrzebujemy mocy
+00:21 małych i dużych modeli językowych.
+00:23 Lokalne uruchomienie modeli
+00:25 pozwala pogodzić wymagania prawne,
+prywatność i wydajność,
+00:30 bez konieczności rezygnacji z zaawansowanego AI.
+00:33 Drugą ważną rzeczą to dostęp
+do zaawansowanych parametrów generowania,
+00:38 takich jak poznany
+prompt systemowy czy temperatura.
+00:43 I nawet jeśli wasze produkcyjne rozwiązania
+będą korzystać z modeli w chmurze,
+00:47 to przecież ćwiczenie,
+eksperymentowanie lokalne, bezkosztowe,
+00:52 na własnym komputerze,
+choćby już we wspomnianym pociągu,
+00:55 bez Internetu, to ogromna wartość.
+00:58 No i wreszcie kwestia kontekstu lokalnego.
+01:01 Lokalne modele
+naprawdę lepiej rozumieją nasze tradycje,
+01:05 dania, zwyczaje czy kontekst kulturowy.
+01:08 W codziennym życiu
+i w biznesie to często kluczowe
+01:11 i właśnie wtedy Bielik, Plum,
+mogą być niezastąpione.
+01:15 Oczywiście lokalnych i chmurowych modeli
+nie trzeba traktować jako konkurencja.
+01:19 Można je łączyć w całe łańcuchy,
+wybierając dokładnie takiego agenta,
+01:24 jakiego potrzebujemy w danym zadaniu.
+01:27 Dzięki, że zostaliście do końca
+i poznaliście Bielika
+01:31 i jego możliwości na lokalnym komputerze.
+01:35 Mam nadzieję,
+że będziecie dużo go używać,
+01:37 ćwiczyć, eksperymentować
+i każdą uwagę prześlecie do nas,
+01:41 ponieważ dzięki nim możemy rozwijać go
+i tworzyć nowe wersje.

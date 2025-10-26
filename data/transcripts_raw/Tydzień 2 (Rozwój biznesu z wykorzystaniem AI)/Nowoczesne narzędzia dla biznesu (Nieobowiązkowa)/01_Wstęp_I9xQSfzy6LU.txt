@@ -1,0 +1,104 @@
+00:06 Cześć, nazywam się Kacper Ptasiński
+00:09 i jestem Customer Inżynierem
+do spraw Google Workspace
+00:12 i Upsheet w Google Cloud.
+00:14 Zajmuję się tym w Google już od prawie pięciu lat,
+a łącznie od około piętnastu,
+00:19 pracując wcześniej po stronie partnerów
+00:20 i na co dzień wspomagam klientów
+w wielu, wielu krajach,
+00:25 w wyborze i w decyzji,
+00:27 czy Google Workspace
+jest dokładnie tą ścieżką, którą chcieliby pójść.
+00:30 W ramach cyklu tych lekcji
+postaram się Wam zwizualizować wartość,
+00:35 jaką Gemini i generatywna sztuczna inteligencja
+00:38 pod różnymi postaciami,
+jak na przykład Veo czy Imagine,
+00:42 będzie w stanie wspomóc Waszą codzienną,
+produktywną pracę biznesową.
+00:47 Przejdziemy sobie po kolei przez różne narzędzia,
+00:50 takie jak pełnowymiarowy Gemini App,
+jak Gmail, Chat, Kalendarz, Meet, Dysk,
+00:56 Dokumenty, Arkusze, Vids
+i różne inne tego typu.
+01:01 W każdej lekcji pokażę Wam dema,
+jakie możliwości macie dzisiaj dostępne
+01:06 i co dokładnie możecie GenAI zrobić.
+01:09 Natomiast zanim do tego przejdziemy,
+chciałbym Wam podkreślić kilka elementów.
+01:15 Rzecz numer jeden.
+01:17 Jeżeli dzisiaj używacie Gemini'a w ramach
+Waszych prywatnych skrzynek @gmail.com,
+01:23 to pamiętajcie,
+że to, co wam tutaj będę pokazywał,
+01:26 funkcjonalnie może być podobne,
+01:29 ale ja wam pokazuję funkcjonalności
+dostępne dla klientów biznesowych,
+01:34 czyli to, co możecie kupić
+dla swojej firmy, swojej organizacji.
+01:38 I z tej perspektywy pamiętajcie,
+01:40 że platforma biznesowa
+znajduje się pod polityką prywatności biznesową,
+01:47 co oznacza, że jakiekolwiek dane
+wrzucacie do ekosystemu biznesowego,
+01:51 pozostaje to waszymi danymi,
+a w kontekście GenAI oznacza to,
+01:56 że modele nie uczą się na waszych danych
+i o cokolwiek będziecie pytać,
+02:01 macie pewność, że pozostaje
+bezpieczne w ramach Waszej organizacji
+02:06 i nigdzie tutaj nie wycieknie na zewnątrz.
+02:08 Druga rzecz jest taka,
+że wszystkie dema i lekcje,
+02:13 które będę przeprowadzał,
+będę Wam pokazywał na angielskim interfejsie.
+02:17 Dlaczego?
+02:18 Ponieważ angielski
+jest językiem numer jeden,
+02:21 jeżeli wprowadzamy jakieś nowe funkcjonalności,
+02:24 a jak możecie sobie wyobrazić,
+02:26 w erze GenAI tych nowych funkcjonalności
+jest naprawdę bardzo, bardzo dużo
+02:32 i dopiero w kolejnych etapach dodajemy
+te funkcjonalności w innych językach.
+02:36 Na dzień dzisiejszy język polski
+pokrywa już około 80% funkcjonalności,
+02:42 o których dzisiaj będziemy rozmawiać.
+02:44 Natomiast chciałbym,
+żebyście zobaczyli cały przestrzał tego,
+02:48 co Gemini w Workspace może wam dzisiaj dać.
+I również zachęcam was do tego,
+02:54 żebyście zmienili interfejs swojego
+02:56 konta Google'owego na angielski,
+bo wtedy będziecie też widzieć
+03:00 wszystkie kontrolki Gemini,
+które wychodzą na bieżąco.
+03:04 A pamiętajcie,
+że jeżeli potrzebujecie,
+03:06 żeby jakaś treść była wygenerowana po polsku,
+03:09 to zawsze w promptcie możecie o to poprosić
+03:12 i Gemini w tym momencie
+wygeneruje wam treści w języku polskim.
+03:16 Prompty w większości aplikacji
+też możecie pisać po polsku
+03:20 i też będą one spokojnie akceptowane,
+03:23 a po prostu zobaczycie
+wszystkie nowe rzeczy, jak tylko się pojawią.
+03:27 I jeszcze jedna mała notka.
+03:29 Funkcjonalności na mojej konsoli administracyjnej,
+03:33 na mojej instancji,
+na której dzisiaj Wam będę wszystko pokazywał,
+03:36 są odpalone w trybie tak zwanym alfa,
+03:39 co oznacza, że jeszcze zanim funkcjonalność
+zostanie udostępniona publicznie,
+03:45 ja już mogę na niej pracować,
+już mogę jej używać
+03:49 i mogę działać na takiej wczesnej wersji.
+03:52 Jeżeli również chcielibyście używać Alfy,
+to poproście swojego administratora IT,
+03:57 żeby właśnie w konsoli administracyjnej
+odpalił Alfę dla Gemini'a w Workspace'ie
+04:02 i już te wszystkie funkcjonalności zobaczycie.
+04:05 Tyle ze wstępnych uwag.
+04:08 Zaczynamy i lecimy z Gemini App.

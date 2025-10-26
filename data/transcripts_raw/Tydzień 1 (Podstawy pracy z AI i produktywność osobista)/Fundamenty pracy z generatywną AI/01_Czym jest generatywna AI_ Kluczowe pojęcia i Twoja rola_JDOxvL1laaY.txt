@@ -1,0 +1,239 @@
+00:06 Cześć.
+00:07 To może nie takie oczywiste,
+00:09 ale nikt z nas nie urodził się
+z umiejętnością korzystania z komputera.
+00:14 Każdy miał ten moment, kiedy po raz pierwszy
+posadzony przed klawiaturą i ekranem
+00:20 musiał odpalić komputer,
+stworzyć pierwszy folder,
+00:23 a potem,
+właściwie nie wiedząc kiedy,
+00:27 grał w skomplikowane gry,
+pisał pracę dyplomową
+00:30 i z komputerem już się nie rozstawał.
+00:33 I tak jak każdy z nas
+był w stanie nauczyć się obsługi komputera,
+00:38 tak samo możemy, a nawet powinniśmy nauczyć się
+obsługi generatywnej sztucznej inteligencji.
+00:46 W tej lekcji opowiem Wam,
+jak działa generatywna sztuczna inteligencja,
+00:50 jak korzystać z niej skutecznie w pięciu krokach,
+jak korzystać z niej lepiej niż inni,
+00:59 czyli jak używać jej na poziomie zaawansowanym.
+01:02 I gdybym miał podsumować wszystko, co powinniście
+wiedzieć po tej lekcji w jednym zdaniu,
+01:09 to brzmiałoby ono tak:
+01:12 GEN AI wykorzystuje modele językowe, tzw. LLM-y,
+01:16 które używają różnych technik uczenia maszynowego
+inspirowanych sposobem działania ludzkiego mózgu.
+01:24 Odpowiednio zadając pytania, tzw. prompty,
+01:28 jesteśmy w stanie
+przejąć kontrolę nad tymi modelami,
+01:33 niczym pilot nad samolotem i wykorzystać wiedzę
+zapisaną w modelu w trakcie jego trenowania
+01:41 oraz jego generatywne zdolności,
+do uzyskania odpowiedzi na nasze pytania.
+01:47 Nasza rola jest tutaj kluczowa.
+01:50 To my będziemy konstruować pytania w sposób,
+01:54 który pozwoli modelowi rozpoznać,
+co się za tym pytaniem kryje.
+01:59 Tak zwany kontekst pytania.
+02:02 Na koniec będziemy musieli zweryfikować,
+czy odpowiedź jest merytorycznie poprawna,
+02:08 bowiem tego typu modele
+są stworzone do generowania
+02:14 i generują nawet wtedy,
+kiedy nie są pewne odpowiedzi.
+02:18 I mówimy wtedy o ryzyku halucynacji.
+02:22 Prawda, że proste?
+02:24 Przeróbmy to na spokojnie.
+02:26 Zacznijmy od Gen AI.
+02:28 Skrótowca od Generative Artificial Intelligence,
+02:33 a po polsku generatywnej sztucznej inteligencji.
+02:37 GEN AI to rodzaj sztucznej inteligencji,
+która generuje nowe treści,
+02:42 np. teksty, obrazy lub inne multimedia.
+02:48 Gen AI wykorzystuje LLM,
+czyli Large Language Models,
+02:53 a po polsku duże modele językowe.
+02:57 To rodzaj sztucznej inteligencji,
+trenowanej na dużej ilości tekstu,
+03:03 co sprawia,
+że może rozpoznawać pewne wzorce
+03:06 i zależności pomiędzy słowami i pojęciami,
+a także wyrażeniami w języku naturalnym.
+03:14 Czyli w takim języku,
+jakim posługujemy się na co dzień
+03:19 w rozmowach między sobą.
+03:22 Może nie tylko rozpoznawać, o co nam chodzi,
+ale też dostarczać odpowiedzi.
+03:30 Co konkretnie potrafią LLM?
+03:33 Potrafią podsumowywać złożone i długie teksty,
+03:39 rozwiązywać problemy,
+tłumaczyć na różne języki,
+03:44 edytować teksty, generować pomysły
+lub klasyfikować treści.
+03:50 Modele Gen AI dają lepsze odpowiedzi,
+03:54 jeśli posiadamy umiejętność
+z zakresu tzw. prompt engineeringu.
+03:58 Brzmi skomplikowanie?
+04:00 Niekoniecznie.
+04:02 Prompt engineering polega na opracowaniu
+jak najlepszych podpowiedzi dla modelu.
+04:08 Chodzi o to, żeby ten nasz AI asystent
+po prostu otrzymywał jasne, konkretne polecenia
+04:17 i kontekst.
+04:19 Parę promptów przed chwilą widzieliście.
+04:21 Popraw, przetłumacz maila, popraw tekst.
+04:26 To proste prompty.
+04:27 Da się lepiej, ale to za chwilę.
+04:31 Podsumujmy.
+04:33 Sztuczna inteligencja,
+czyli AI, to najszersze pojęcie.
+04:37 Jedną z metod AI jest uczenie maszynowe,
+czyli tworzenie programów uczących się na danych.
+04:45 A LLM to program,
+który nauczony jest na ogromnych ilościach tekstu,
+04:51 a do tego sam generuje tekst,
+04:54 przez co jest przykładem
+tzw. generatywnej sztucznej inteligencji.
+04:59 Aby uzyskiwać i ulepszać odpowiedzi od Gen AI
+stosujemy prompt engineering.
+05:06 Na czym polega nasza rola w tym procesie?
+05:10 Człowiek jest niezbędny do promptowania,
+weryfikowania odpowiedzi od AI
+05:15 i na koniec
+to on będzie wykorzystywać otrzymane odpowiedzi.
+05:20 Takie podejście pozwala na uniknięcie
+potencjalnych negatywnych skutków halucynacji,
+05:28 przez co wyniki generowane przez AI
+mają szansę być bardziej dokładne i trafne.
+05:35 Wspomniane halucynacje mogą zdarzyć się każdemu.
+05:39 Również Gen AI czasami
+podaje nieprawdziwe, niedokładne wyniki.
+05:45 Może to być spowodowane
+nieprecyzyjnym promptem albo faktem,
+05:51 że model nie posiada wiedzy na dany temat,
+05:54 ale jego generatywna natura sprawia,
+05:58 że zawsze próbuje odpowiedzieć na zadany prompt.
+06:02 Dlatego każda odpowiedź od Gen AI
+powinna być weryfikowana przez człowieka.
+06:10 Tak jak komputer,
+gen AI potrzebuje człowieka.
+06:14 Ale też człowiek,
+tak jak uczy się obsługi komputera,
+06:20 tak samo potrzebuje nauczyć się obsługi Gen AI.
+06:25 Wiecie już,
+jak działają duże modele językowe.
+06:29 Czas przekuć teorię w praktykę.
+06:32 Dobry promt zawiera opis zadania,
+06:36 kontekst problemu
+i przykład rozwiązania zbliżonego zadania.
+06:42 Tak zwane przykłady.
+06:44 Dobrze by było,
+gdybyś podszedł krytycznie do każdej odpowiedzi
+06:48 i jeśli nie jest ona
+wystarczająco dokładna lub satysfakcjonująca,
+06:54 spróbował zadać pytanie jeszcze raz.
+06:56 Ale zanim to zrobisz, zastanów się,
+czego tej odpowiedzi brakuje
+07:01 i zmodyfikuj swoje zapytanie tak,
+07:04 żeby model wiedział,
+że na tych zagadnieniach powinien się skupić.
+07:09 Zobaczmy różnicę między dobrze
+i źle napisanym promptem.
+07:14 Przed nami niezwykle skomplikowane
+i trudne zadanie,
+07:18 które gdybyśmy chcieli wykonać sami,
+07:21 mogłoby oznaczać noce i dnie
+wyrywania sobie włosów z głowy.
+07:26 Czyli co kupić na prezent
+dla 10-letniej siostrzenicy.
+07:30 Użyjemy jednak do tego Gemini.
+07:33 Podaj mi kilka pomysłów
+na prezent poniżej 100 zł.
+07:38 Jak widzicie, brakuje kontekstu,
+07:40 więc model poda różne pomysły
+dla osób z różnymi zainteresowaniami,
+07:45 dorosłych i dzieci.
+07:48 Trochę zbyt szeroko, prawda?
+07:51 Spróbujmy z innym promptem.
+07:53 Podaj mi cztery pomysły na prezent urodzinowy
+dla dziesięcioletniej dziewczynki,
+08:01 która lubi kolor fioletowy
+i jest fanką koni i jednorożców.
+08:07 Mój budżet to 100 zł.
+08:10 Zobaczcie, że tutaj podaliśmy już kontekst.
+08:13 Prezent jest dla dziewczynki,
+08:15 której obiektem zainteresowania
+są konie i jednorożce.
+08:20 W tym obszarze Gemini
+wygenerował nam mnóstwo pomysłów.
+08:25 Od zabawek po książki.
+08:28 Mamy w czym wybierać.
+08:30 Zauważcie, że model wskazał również
+08:32 konkretne miejsca,
+gdzie możecie kupić dany prezent.
+08:36 Chwila i zrobione.
+08:38 No dobrze, ale może się zdarzyć,
+że AI nie poda nam od razu odpowiedzi,
+08:43 która nam pasuje.
+08:44 W końcu nie zna naszej siostrzenicy.
+08:48 W takiej sytuacji zamiast porzucić to wszystko,
+wystarczy zapytać ponownie.
+08:53 Podać więcej przykładów, dodatkowy kontekst.
+08:57 Inaczej mówiąc, iterować prompty.
+09:01 Bo promptowanie to ciągła rozmowa z modelem.
+09:05 Gdy z kimś rozmawiacie,
+naturalne są zatrzymania, przerywniki,
+09:10 dopowiadanie czy strumień myśli.
+09:12 Podobnie jest z promptowaniem.
+09:16 Czasem będziecie musieli zacząć od nowa
+lub wrócić do bardzo podstawowej wersji promptu.
+09:22 To też jest w porządku.
+09:25 Na co zwrócić uwagę przy ocenie odpowiedzi
+09:28 i tego, w którą stronę warto pokierować rozmową,
+09:33 czy też zmienić kolejny prompt.
+09:36 W ocenie pomocne mogą być następujące pytania.
+09:40 Czy wynik jest dokładny?
+09:43 Czy wynik zawiera wystarczające informacje?
+09:48 Czy wynik jest związany
+z moim projektem lub zadaniem?
+09:54 W końcu, czy uzyskuję spójny wynik,
+zadając wielokrotnie to samo pytanie?
+10:01 Jeśli podczas oceny wyników
+zauważysz jakiekolwiek problemy,
+10:06 modyfikowanie początkowego promptu
+może często pomóc w ich rozwiązaniu
+10:12 i uzyskaniu dużo lepszego rezultatu.
+10:16 Tak jak podczas gry komputerowej,
+rzadko przechodzi się ją za pierwszym razem.
+10:22 Warto się nie poddawać
+i próbować aż do skutku.
+10:26 Oczywiście tak jak w grze można też grać na kodach
+i znacząco ułatwić sobie pracę.
+10:33 W tym przypadku nasze kody to w pełni legalne
+i skuteczne metody promptowania.
+10:40 Pierwszą z nich jest few shot prompting.
+10:43 Co to jest?
+10:45 Otóż słowa shot
+czasem używamy jako synonim słowa przykład.
+10:52 Zatem few shot prompting
+10:55 to promptowanie na podstawie kilku przykładów
+rozwiązania zbliżonego problemu.
+11:01 Analogicznie zero shot prompting
+11:05 to promptowanie bez użycia przykładów.
+11:09 Natomiast one shot prompting
+jest użyciem podpowiedzi z jednym przykładem.
+11:15 Proste.
+11:17 Promptowanie bez użycia przykładów jest ok,
+gdy szukasz prostych odpowiedzi na zadane pytanie.
+11:25 Jednak gdy szukasz konkretnego wyniku
+11:28 lub jeśli chcesz,
+żeby model lepiej rozumiał twój tok myślenia,
+11:34 zastosuj one shot lub few shot prompting
+11:38 i podpowiedz modelowi,
+jak ty byś odpowiedział na podobne pytanie.
+11:44 Zwróćcie uwagę,
+że zapewnienie kontekstu i przykładów
+11:50 może znacząco poprawić wyniki.

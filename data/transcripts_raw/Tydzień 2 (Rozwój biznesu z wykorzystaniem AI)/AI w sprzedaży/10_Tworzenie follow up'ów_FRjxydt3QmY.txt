@@ -1,0 +1,248 @@
+00:05 Wysłałeś do potencjalnego klienta ofertę.
+00:08 Poczekałeś chwilę,
+aż klient ją przejrzy, przeanalizuje.
+00:13 Następnie pytasz,
+co klient myśli o tej ofercie.
+00:17 Cisza.
+00:19 Potem znowu pytasz.
+00:20 Znowu cisza.
+00:22 Co w takiej sytuacji zrobić?
+00:25 To, czego dotyczyło będzie to nagranie,
+00:28 to jest według mnie najczęstszy problem sprzedaży.
+00:32 Z tego, co widzę,
+a pracowałem już myślę, że z ponad setką firm,
+00:38 więc widziałem,
+jak sprzedaż wygląda w bardzo dużej liczbie firm,
+00:43 to wcale nie przysłowiowe „za drogo”
+00:46 jest najczęstszym problemem sprzedaży.
+00:48 To, co widzę najczęściej jako problem, to to,
+00:52 że po wysłaniu ofert potencjalni klienci,
+no różnie bywa z ich odpowiadalnością.
+01:00 I w tym nagraniu skupimy się,
+w tej lekcji skupimy się na tym,
+01:03 co w takiej sytuacji możesz zrobić,
+a właściwie jak AI może ułatwić Ci życie.
+01:08 Pokażę Ci,
+jak możesz stworzyć Gema,
+01:11 który będzie tworzył follow-upy,
+które pasują do Twojej firmy.
+01:15 Przy czym dodam tylko, że przede wszystkim
+polecam bardziej zapobiegać niż leczyć.
+01:21 Czyli im dokładniej, będziesz badał proces
+decyzyjny swoich potencjalnych klientów,
+01:26 im dokładniej będziesz pytał,
+w jaki sposób będą analizowali ofertę,
+01:30 na co będą zwracali uwagę,
+01:32 czy na tę ofertę
+będzie musiał zerknąć również ktoś inny
+01:36 i im lepiej będziesz ustalał z nimi kolejne kroki,
+01:39 tym rzadziej będziesz w takiej sytuacji,
+w której wyślesz do kogoś ofertę,
+01:44 a kontakt z tym potencjalnym klientem
+będzie się urywał.
+01:48 No ale wróćmy do follow-upów.
+01:52 To jak działa ten Gem
+możesz zobaczyć na tym przykładzie.
+01:57 I znowu, ja go stworzyłem tak,
+01:59 żeby w wersji podstawowej
+on tworzył szablony wiadomości,
+02:04 które pasują do firmy,
+w imieniu której te szablony będę wysyłał.
+02:12 I to są te treści,
+te szablony follow-upów,
+02:16 które pasują do mojej firmy.
+02:20 One są względnie uniwersalne,
+czyli teoretycznie mogę je wysyłać
+02:25 zarówno wtedy,
+gdy będę rozmawiał z agencją marketingową,
+02:29 jak i wtedy,
+gdy będę rozmawiał na przykład z firmą e-commerce.
+02:33 Ale jest też tak, że okoliczności
+różnych rozmów i różnych firm bywają różne,
+02:37 więc można te szablony poprosić Gema,
+02:41 żeby dostosował
+te wiadomości do konkretnej sytuacji.
+02:45 I załóżmy,
+że rozmawiamy z firmą SEO Przyszłości.
+02:51 To jest agencja marketingowa, która nie istnieje.
+02:54 Wymyśliłem ją
+tylko i wyłącznie o potrzeby tego przykładu.
+02:59 I założyłem też,
+że ta firma wspominała o tym,
+03:03 że chce jesienią
+wziąć udział w targach i konferencjach.
+03:07 Że to jest ważny sezon wyjazdowy dla tej firmy.
+03:11 I szablony wiadomości dostosowane
+poprzez Gemini wyglądają właśnie w taki sposób.
+03:18 Cały zamysł tego Gema jest taki,
+03:21 żeby te follow-upy
+nie wyglądały jak suche pytania,
+03:25 czy udało się wysłać ofertę,
+czy udało się zerknąć na ofertę,
+03:28 czy mamy już decyzję.
+03:30 Ja po prostu chciałem,
+żeby te wiadomości były bardziej dostosowane
+03:37 po pierwsze do przebiegu tych rozmów,
+03:40 a po drugie,
+żeby było w nich coś więcej niż suche pytania.
+03:45 Tego Gema ustawiłem tak,
+żeby on tworzył zawsze 10 propozycji follow-upów.
+03:50 Tak, żeby z tej dziesiątki…
+03:52 O, tu widzę, że nawet 11 stworzył.
+03:54 Tak, żebym z tej dziesiątki
+03:56 mógł wybierać sobie te,
+które najbardziej mi odpowiadają,
+03:59 które według mnie najlepiej pasują
+do sytuacji w danych rozmowach.
+04:03 Są tu follow-upy pytające o to,
+czy klient już się zastanowił,
+04:07 jak podejść do danego problemu,
+04:09 jak i też takie follow-upy,
+04:12 w których serdecznie, ale jednak stanowczo
+chcemy takie rozmowy zakończyć.
+04:18 W jaki sposób stworzyć takiego Gema?
+04:20 Już Ci pokazuję.
+04:23 Ja sobie go nazwałem szablony follow-upów.
+04:28 Wchodzę w ustawienia tego Gema.
+04:31 I tutaj opisałem, do czego służy taki Gem,
+w jaki sposób on powinien działać,
+04:36 co bym chciał widzieć w takich follow-upach,
+04:40 czego nie chciałbym widzieć,
+04:42 czego chciałbym unikać.
+04:47 Oraz załączyłem tutaj kilka przykładów.
+04:52 Jest to z jednej strony instrukcja,
+04:56 w jaki sposób
+takie wiadomości powinny być tworzone.
+05:00 Na zasadzie sytuacja nr 1,
+czyli na przykład chcemy
+05:04 nie tyle zapytać klienta,
+czy widział już naszą ofertę,
+05:08 ale chcemy bardziej zapytać klienta o to,
+czy zastanowił się,
+05:12 w jaki sposób podejdzie do rozwiązania problemu,
+z którym do nas przyszedł.
+05:18 W takiej instrukcji jest też to,
+jak wygląda szablon takiej wiadomości
+05:24 oraz to, jak wygląda
+wypełniony szablon takiej wiadomości,
+05:28 dostosowany pod konkretną firmę.
+05:30 Załączyłem też tutaj
+kilka przykładów follow-upów z życia,
+05:34 takich wiadomości,
+które funkcjonują w rzeczywistości,
+05:38 które bardzo mi się podobały.
+05:41 Można też takiego Gema
+zasilić buyer personą twojej firmy,
+05:47 opisem segmentów klientów,
+05:51 wnioskami z warsztatu Business Model Canvas
+05:54 czy też mocnymi stronami waszej firmy.
+05:56 Im więcej kontekstu będzie w tym Gemie,
+tym bardziej te wiadomości będą dopasowane do was.
+06:03 Więc takiego Gema możesz stworzyć samodzielnie
+06:06 i wtedy będzie tak, że już więcej w przyszłości
+06:10 raczej nie będziesz musiał,
+nie będziesz musiała wysyłać follow-upów typu,
+06:15 czy widział już pan ofertę,
+czy mamy już decyzję.
+06:17 Da się do tego podejść na wiele różnych sposobów.
+06:20 Na przykład tworząc odpowiednio zasilony Gem,
+06:25 który takie wiadomości będzie tworzył.
+06:27 A jeżeli szukasz przykładów tego,
+jak mogą wyglądać takie follow-upy,
+06:33 to odsyłam cię do artykułu,
+co robić, gdy kontakt z klientem się urywa,
+06:38 który jest na stronie internetowej firmy Casbeg.
+06:41 Tam znajdziesz
+prawie że gotowe przykłady takich wiadomości.
+06:45 W sytuacji, gdy musisz
+potencjalnego klienta sfollow-upować,
+06:51 jest na to oczywiście trochę więcej sposobów.
+06:53 Znowu, możesz wesprzeć się na przykład Loomem,
+06:57 nagrać krótkie wideo,
+w którym na przykład załóżmy,
+07:03 że miałeś rozmowę handlową z klientem,
+07:05 wysłałeś ofertę,
+próbowałeś przypomnieć się klientowi.
+07:09 Klient się nie odzywa
+albo na przykład odzywa się,
+07:12 ale ta rozmowa nie jest konstruktywna.
+07:14 Widać, że nie zmierza to
+w kierunku finalizacji.
+07:18 Ale w międzyczasie myślałeś o tym kliencie
+i masz nowe przemyślenia.
+07:22 Albo zauważyłeś coś w branży klienta
+i chcesz to fizycznie pokazać.
+07:27 W takiej sytuacji
+możesz na przykład nagrać Looma,
+07:30 pokazać w nim to, co chcesz pokazać klientowi.
+07:33 I w ten sposób to będzie
+inny follow-up niż suche zapytanie się,
+07:37 czy klient już widział ofertę.
+07:39 Możesz też skorzystać
+z trybu głosowego w Gemini,
+07:44 tak żeby stworzyć maila,
+którego nie będziesz musiał pisać ręcznie,
+07:49 którego powiesz na głos.
+07:51 Czasami jest tak,
+że łatwiej jest coś powiedzieć na głos,
+07:54 a napisanie tego byłoby trudniejsze
+i też zajęłoby dużo więcej czasu.
+08:01 Napisanie maila czasami zajmuje 30-40 minut,
+08:06 a powiedzenie tego maila na głos
+zajmie 3-4 minuty.
+08:10 I to w jaki sposób możemy to zrobić,
+pokażę właśnie teraz.
+08:18 I trzymamy się cały czas tego kontekstu,
+że ja jestem z firmy Casbeg
+08:22 i rozmawiam z nieistniejącą
+fikcyjną firmą SEO przyszłości
+08:27 i mogę na przykład poprosić Gemini,
+08:32 żeby pomogło mi napisać taką wiadomość.
+08:39 Pomóż mi napisać maila o następującej treści.
+08:42 Postaraj się poprawiać literówki,
+powtórzenia i przejęzyczenia.
+08:47 A oprócz tego dosyć dokładnie
+oddawaj to, o czym mówię.
+08:52 Zaczynam dyktować treść.
+08:55 Cześć.
+Nasze rozmowy zaczęły się kilka tygodni temu.
+09:00 Widzę też, że nieubłaganie
+zbliża się jesień i sezon targowy,
+09:05 a wspominaliście,
+że to dla Was bardzo ważny moment w kalendarzu,
+09:10 bo bardzo często
+poznajecie tam nowych klientów.
+09:15 Więc wydaje mi się, że jeżeli na październikowe
+targi chcielibyście pojechać już ze zmienionym,
+09:22 ze zmienioną komunikacją sprzedażową,
+z nowym procesem sprzedaży,
+09:27 to teraz jest de facto ostatni dzwonek na to,
+żeby takie przygotowania zacząć.
+09:33 Więc dajcie proszę znać,
+czy chcecie iść w tym kierunku.
+09:37 Jeśli tak, to oczywiście chętnie pomożemy.
+09:40 A jeżeli jest tak,
+że w międzyczasie coś się zmieniło
+09:42 albo nie macie poczucia,
+że nasz sposób pracy to jest to, czego szukacie,
+09:48 to też otwarcie o tym powiedzcie.
+09:52 Będzie to dla mnie cenny feedback.
+09:55 I zobaczmy, jak Gemini sobie poradzi
+z tworzeniem takiej wiadomości.
+10:04 I w ten sposób można takie wiadomości tworzyć.
+10:07 I analogicznie możemy prosić Gemini,
+10:10 żeby ta treść wiadomości
+dokładniej oddawała to, o czym mówiłem.
+10:15 Widzę, że ta wersja jest dosyć skondensowana,
+10:21 ale może być dłuższa,
+może być dokładniejsza.
+10:24 Może być bardziej serdeczna,
+może być mniej serdeczna,
+10:26 może być bardziej profesjonalna,
+mniej profesjonalna.
+10:30 Ton może być mniej lub bardziej oficjalny.
+10:32 Wszystko to można dostosowywać
+10:34 w zależności od tego,
+jak dane rozmowy się układają
+10:37 i jakiego follow-upa
+w danej sytuacji potrzebujesz.

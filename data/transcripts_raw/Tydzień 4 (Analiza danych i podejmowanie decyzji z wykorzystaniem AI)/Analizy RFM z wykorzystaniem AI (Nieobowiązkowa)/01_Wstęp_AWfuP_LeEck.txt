@@ -1,0 +1,199 @@
+00:06 Cześć!
+Z tej strony Krzysiek Modrzewski.
+00:09 Witaj na kursie,
+w którym wspólnie zgłębimy tajniki analizy danych.
+00:12 Ale nie będziemy analizować jakichkolwiek danych.
+00:15 Skupimy się na tych, które mają
+bezpośredni wpływ na rozwój twojego biznesu,
+00:19 czyli danych Twoich klientów.
+00:20 Jeżeli słysząc klient,
+pomyślałeś/pomyślałeś,
+00:23 że ten kurs dotyczy tylko sklepów internetowych,
+to mam akurat dla Ciebie dobrą wiadomości.
+00:28 To podejście, które tutaj pokażę,
+działa dla każdego, kto ma klientów.
+00:32 Bez względu na to,
+czy prowadzisz salon fryzjerski,
+00:34 firmę budowlaną, wynajmujesz auta
+czy sprzedajesz produkty online,
+00:37 znajdziesz tutaj konkretne wskazówki,
+które pomogą Ci lepiej zrozumieć swoich klientów
+00:43 i zwiększyć sprzedaż.
+00:44 Co ważne, nie skończymy na teorii.
+00:46 Pokażę Ci krok po kroku,
+jak zastosować te metody w praktyce,
+00:50 korzystając ze sztucznej inteligencji.
+00:52 Mam nadzieję, że jesteś gotowy/gotowa
+00:54 i będziesz
+z wielkim zainteresowaniem oglądać dalej.
+00:58 To co? Zaczynajmy.
+01:00 A zacznijmy od bardzo prostego,
+ale trochę podchwytliwego pytania.
+01:04 Kim jest Twój klient?
+01:06 Co to właściwie znaczy,
+że ktoś jest Twoim klientem?
+01:09 Podejrzewam, że pierwsze co mogło Ci
+przyjść do głowy to różne cechy Twoich klientów,
+01:13 takie jak płeć, wiek,
+zainteresowanie, jakieś problemy itp.
+01:18 Ale zauważ,
+że to są dane demograficzne
+01:20 i uwaga, to mnie nie interesuje.
+01:23 Rozmawiając o klientach,
+musimy spojrzeć na to bardziej,
+01:26 powiedzmy, biznesowo, okej?
+01:29 To, że kogoś nazywasz swoim klientem,
+implikuje dwie ważne informacje.
+01:33 Po pierwsze, że taki użytkownik zrobił już
+u Ciebie zakupy lub skorzystał z Twojej oferty,
+01:39 czyli został Twoim klientem.
+01:40 I dwa, że jest duże prawdopodobieństwo,
+że zrobi zakupy w przyszłości, prawda?
+01:46 Jeżeli już nigdy
+nie miałby zamiaru zrobić u Ciebie zakupów,
+01:49 to czy nazwałbyś,
+nazwałabyś go swoim klientem?
+01:52 Pewnie nie.
+01:53 Raczej byłym klientem,
+może utraconym klientem, ale nie klientem.
+01:57 Często też słyszę takie określenie
+jak potencjalny klient,
+02:01 ale w moim przekonaniu jest ono nadużywane.
+02:05 No bo kto to jest ten potencjalny klient?
+02:07 Kobieta w wieku 30+ mieszkająca w dużym mieście?
+02:10 Użytkownik, który był na Twojej stronie
+i widział trzy produkty?
+02:13 Ktoś zapisany na newsletter?
+02:15 Definicji pewnie moglibyśmy tu mnożyć i mnożyć,
+ale jedno jest pewne –
+02:19 jest to ktoś,
+na kim jeszcze nic nie zarobiliśmy.
+02:22 Może oczywiście zarobimy w przyszłości,
+ale pewności co do tego nie mamy.
+02:26 Z kolei ten utracony klient to ktoś,
+na kim raczej już nic nie zarobimy,
+02:31 skoro zakładamy,
+że taka osoba nie zrobi już u nas zakupów,
+02:33 przynajmniej w najbliższej przyszłości.
+02:35 Skupmy się więc na klientach.
+02:38 Osobach, na których już zarobiliśmy
+02:40 i oczekujemy, że zarobimy jeszcze więcej.
+02:43 Co możemy powiedzieć o naszym kliencie?
+02:46 Znowu, nie mam na myśli cech demograficznych,
+ponieważ w obecnych czasach
+02:50 teoretycznie każdy może zostać naszym klientem
+02:52 i moglibyśmy takich różnych person
+tworzyć wiele dla naszego biznesu.
+02:55 Ale skupmy się na zachowaniu.
+02:57 Klient to osoba,
+która weszła na naszą stronę internetową,
+03:01 zobaczyła nasz produkt czy naszą ofertę,
+03:04 zainteresowała się nią,
+zaakceptowała cenę,
+03:07 dodała więc produkt do koszyka
+i na końcu dokonała transakcji,
+03:11 czyli przekazała nam swoje pieniądze.
+03:13 Chyba możemy powiedzieć,
+03:14 że taki użytkownik to jest ktoś,
+kto przeszedł cały proces zakupowy,
+03:18 zaufał nam i już nas zna.
+03:20 Jest to więc zdecydowana różnica
+pomiędzy zwykłym użytkownikiem,
+03:25 albo właśnie jakby niektórzy powiedzieli
+potencjalnym klientem, a faktycznym klientem.
+03:30 To dlaczego tych klientów
+zazwyczaj traktuje się tak samo,
+03:34 zwłaszcza pod względem marketingowym,
+jak każdego innego użytkownika?
+03:39 Dobra, wiem.
+03:41 Już słyszę część podniesionych głosów.
+03:43 Przecież robimy remarketing.
+03:45 Okej, ale do kogo go robicie?
+03:48 Do tych, co byli na stronie?
+03:50 Oglądali u Was garnki, więc teraz przez miesiąc
+będziecie im świecić reklamy garnków?
+03:54 Do klientów?
+03:55 Jak do klientów,
+to co im reklamujecie?
+03:59 Dobrze wiem,
+jak to wygląda w praktyce.
+04:01 Albo może raczej
+powinienem powiedzieć nie wygląda.
+04:04 Przecież większość kampanii
+dzieje się teraz automatycznie.
+04:08 To system wybiera komu
+i gdzie jaką reklamę ma wyświetlić.
+04:11 Więc skąd ma te informacje?
+04:13 Z Waszej strony internetowej?
+04:15 Przecież w systemach reklamowych
+albo nie ma bardzo wielu danych,
+04:19 albo są one niepełne,
+albo zmultiplikowane,
+04:22 albo mogę tak jeszcze wymieniać i wymieniać.
+04:24 Przecież dane o Waszych klientach
+macie w Waszym systemie CRM.
+04:28 W systemie Customer Relationship Management.
+04:31 Czyli systemach
+do zarządzania relacjami z klientami.
+04:34 Kto właściwie w Waszej firmie
+ma dostęp do takich danych?
+04:37 Bo ktoś ma, prawda?
+04:39 No dobrze,
+a jak ma, to jak z nich korzysta?
+04:42 Co Wy w ogóle wiecie o swoich klientach?
+04:45 Zadam Wam teraz kilka pytań,
+a Wy zróbcie rachunek sumienia, dobrze?
+04:50 Możecie odpowiedzieć w głowie, po cichu.
+04:53 Ilu właściwie macie klientów?
+04:55 Nie, nie ile było zamówień czy użytkowników.
+04:58 Ilu macie klientów?
+05:00 Ile takich Marków, Kaś, Ań, Karolów
+05:02 zrobiło u Was zakupy
+w ciągu na przykład ostatnich trzech lat?
+05:05 Konkretna liczba.
+05:09 Drugie pytanie.
+05:10 Ile macie klientów,
+którzy zrobili tylko jedno zamówienie
+05:13 i już nigdy nie wrócili?
+05:14 Ile to procent całości?
+05:17 Jak wielu klientów
+już nigdy do Was nie wróciło?
+05:20 Wiecie to?
+05:22 Trzecie. Ile wydają u Was klienci?
+05:25 Jaka jest ich wartość?
+05:27 Czyli jakie jest
+to dobrze znane określenie lifetime value?
+05:31 I czwarte.
+Jak często Wasi klienci do Was wracają?
+05:35 Co ile robią ponowne zakupy?
+05:37 Raz na miesiąc?
+05:38 Częściej?
+Rzadziej?
+05:40 Dobrze byłoby to wiedzieć.
+05:42 No i na koniec. Skąd wiecie,
+że klient już nie jest właściwie Waszym klientem?
+05:47 Ilu tych klientów,
+którzy zrobili kiedyś u Was zakupy,
+05:49 już nigdy nie wróci?
+05:51 Jak to określić?
+I później, jak duża jest właściwie ta grupa?
+05:57 Aby znaleźć odpowiedzi na te
+i wiele innych kluczowych pytań,
+06:00 powstała analiza RFM.
+06:03 Znana również jako segmentacja RFM.
+06:05 To podejście pozwala odkryć,
+którzy klienci są dla Ciebie najcenniejsi
+06:09 i jak skuteczniej do nich docierać.
+06:11 Jeżeli chcesz dowiedzieć się,
+co kryje się za tym pojęciem,
+06:14 lepiej poznać bazę klientów
+06:17 i prowadzić
+bardziej trafione kampanie marketingowe,
+06:20 to zapraszam Cię do kolejnych lekcji.
+06:22 Pokażę Ci nie tylko jak działa ta metoda,
+06:24 ale też jak łatwo przeprowadzić taką analizę
+krok po kroku wykorzystując sztuczną inteligencję,
+06:28 na przykład Gemini'a.
+06:29 To co?
+Widzimy się za chwilę.
+06:31 Do zobaczenia.

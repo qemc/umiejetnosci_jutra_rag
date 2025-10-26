@@ -1,0 +1,134 @@
+00:05 Cześć.
+00:06 Nazywam się Kamil Sołdacki
+i jestem internistą dźwięku
+00:10 oraz audiodirectorem w Eleven Labs.
+00:12 A dziś…
+00:14 Chwila, chwila.
+00:15 [wypowiedzi w różnych językach]
+00:26 A teraz posłuchaj, jak brzmię,
+gdyby mój głos był odrobinę inny.
+00:32 Czy to nadal ja?
+00:34 Ty to powiedziałeś?
+Czy ja to powiedziałem?
+00:36 Ty, a może ja?
+00:38 To chyba nie ma znaczenia,
+jeśli mówimy jednym głosem.
+00:41 To nie magia.
+00:43 To nie deepfake.
+00:44 To dopiero początek.
+00:46 Witaj w kursie Umiejętności Jutra AI
+w części poświęconej AI Audio.
+00:52 Zobaczymy razem,
+co możesz zrobić,
+00:54 kiedy Twój głos
+i cała przestrzeń dźwiękowa stają się narzędziem.
+00:58 Eleven Labs to firma zajmująca się
+badaniami i wdrażaniem audio AI,
+01:03 a nasze rozwiązania są wykorzystywane
+przez gigantów technologicznych,
+01:07 w tym Nvidia, Perplexity, Synthesia,
+Hagen, ESPN, Time, Cheese.com,
+01:13 The Washington Post
+oraz liczne firmy edukacyjne i gamingowe.
+01:17 By the way,
+czy ty lub twoje dziecko gracie w Fortnite?
+01:21 Tak, tam też jesteśmy.
+01:23 A co potrafimy?
+01:25 Z tekstu tworzymy realistyczny głos,
+01:28 który brzmi tak naturalnie,
+że trudno odróżnić go od prawdziwego człowieka.
+01:32 Możemy też sklonować Twój głos
+lub głos dowolnej osoby,
+01:37 ale tylko jeśli masz na to zgodę
+01:39 i używać go do generowania treści
+nawet w 74 językach.
+01:43 Umożliwiamy tłumaczenie filmów i nagrań
+01:46 z zachowaniem
+oryginalnego brzmienia i stylu mówienia.
+01:49 A to wszystko można zrobić bez studia,
+01:53 bez mikrofonu
+i bez budżetu reklamy jak Super Bowl.
+01:57 Co?
+01:58 Jednak brzmi trochę jak magia?
+02:00 No trochę tak, ale działa
+i to z niewiarygodną skutecznością i jakością.
+02:06 W dzisiejszym świecie czas,
+jakość i skalowalność są kluczowe.
+02:11 A dzięki Eleven Labs możesz tworzyć treści audio
+i wideo szybciej niż kiedykolwiek.
+02:17 Na przykład podcasty, voice-overy,
+spoty reklamowe czy audiobooki.
+02:22 Zautomatyzować kontakt z klientem
+i np. wprowadzić voicebota,
+02:26 który będzie prowadził rozmowy w Twoim stylu.
+02:29 Lub możesz zwiększyć swoją produktywność,
+02:32 bo zamiast godzin nagrań
+w profesjonalnym studio,
+02:35 masz narzędzie, które działa w minutę.
+02:38 Nieważne, czy jesteś menadżerem
+sektora małych i średnich przedsiębiorstw,
+02:42 specjalistą od marketingu
+czy studentem ostatniego roku.
+02:46 Jeśli chcesz być liderem
+wykorzystania AI w swojej branży,
+02:50 Eleven Labs daje Ci konkretne narzędzia.
+02:53 A ja dziś zainspiruję Ciebie,
+jak je wykorzystać.
+02:57 Gotowy by zacząć?
+02:59 Jednak zanim opowiem Ci,
+jak działa Eleven Labs
+03:02 i jakie niesamowite rzeczy możesz z nami robić,
+03:04 chcę zaprosić Cię do historii,
+03:06 która nie ma nic wspólnego z marketingiem,
+skalą czy trendami AI.
+03:11 Posłuchaj.
+03:12 Pewnego dnia budzisz się
+i nie możesz już mówić.
+03:16 Nie możesz powiedzieć
+„kocham Cię” swoim dzieciom.
+03:20 Nie możesz pożegnać się z przyjaciółmi.
+03:22 Nie możesz wyrazić bólu,
+radości, ani nawet „proszę o wodę”.
+03:27 Ale nagle ktoś przychodzi
+i oddaje Ci Twój głos.
+03:32 Twój śmiech, Twoją intonację, Twoją tożsamość.
+03:37 Brzmi jak scenariusz serialu Black Mirror?
+03:40 Nie, to codzienność w Eleven Labs.
+03:43 Impact Program.
+03:44 Ta historia, prawdziwa, pełna emocji i nadziei,
+03:48 to najlepszy dowód,
+że technologia może być dobra z natury.
+03:52 Że AI nie musi być zimna i bezduszna.
+03:55 Że może być jak głos serca,
+03:58 odtworzony z fragmentów przeszłości,
+by znów mówić do najbliższych.
+04:03 Bo nie każdy może mówić,
+04:05 ale każdy zasługuje na to,
+by być usłyszanym.
+04:08 Impact Program to inicjatywa Eleven Labs,
+04:12 która daje prawdziwy,
+osobisty głos ludziom,
+04:15 którzy stracili zdolność mówienia
+w wyniku choroby, wypadku, traumy lub operacji.
+04:21 I nie chodzi o syntetyczny głos AI.
+04:24 Chodzi o ich własny głos,
+zrekonstruowany z wcześniejszych nagrań głosowych,
+04:29 utrwalony we wspomnieniach jak archiwa rodzinne,
+04:31 przywrócony dzięki technologii.
+04:34 To najbardziej emocjonalna
+i sensowna część tego, co robimy.
+04:38 Bo w świecie, który zachwyca się coraz to
+nowszymi możliwościami sztucznej inteligencji,
+04:43 łatwo zapomnieć,
+że za każdą technologią stoi człowiek.
+04:47 Dlatego zanim ruszysz dalej z tym kursem,
+04:50 zanim zaczniesz odkrywać
+konkretne narzędzia, automatyzacje i możliwości,
+04:55 zatrzymaj się na chwilę.
+04:56 Pomyśl, jak mogę użyć tego, czego się nauczę,
+05:00 nie tylko, żeby przyspieszyć moją pracę,
+ale żeby też pomóc komuś innemu.
+05:06 To właśnie wtedy technologia nabiera sensu.
+05:09 Miej serce i patrzaj sercem.
+05:11 To nie tylko cytat.
+05:13 To najlepsza strategia innowacji.

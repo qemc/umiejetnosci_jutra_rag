@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Outro.txt",
+    "chunks_number": 2,
+    "segments_source_count": 19
+  },
+  "chunking_config": {
+    "initial_segments": 19,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Jutro nie zmieniają ci, którzy pytają co jeszcze można zrobić. Jutro tworzą ci, którzy pytają czego jeszcze nie wyobrażono. A w Eleven Labs to pytanie pada codziennie. Rozwijamy się w zawrotnym tempie. Każdego dnia pojawiają się aktualizacje, nowe wersje, świeże możliwości. To oznacza, że w chwili, gdy oglądasz ten materiał, coś może już wyglądać inaczej. Może mieć inną nazwę lub nawet może istnieć całkiem nowe narzędzie, o którym dziś jeszcze nie wspomniałem. Dlatego zachęcam Cię, sprawdzaj dokumentację. Tam znajdziesz odpowiedzi i inspiracje. Zaglądaj na nasz kanał YouTube. Mamy tam świetne i aktualne tutoriale. A przede wszystkim pielęgnuj swoją ciekawość i przesuwaj granice tego, co możliwe. W końcu, kto wie, może to Ty odkryjesz funkcję, której jeszcze nikt nie użył w ten sposób. Pamiętaj, ja tu jestem tylko w roli internisty dźwięku. Odsyłam Cię po zdrową dawkę technologii, kreatywności i czasem drobne recepty na lepszy prompt. A teraz przypominam o tajnym kodzie i pracy domowej. Bawmy się tym razem!",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "Jutro nie zmieniają ci, którzy pytają co jeszcze można zrobić."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 18.0,
+          "text": "Jutro tworzą ci, którzy pytają czego jeszcze nie wyobrażono."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 23.0,
+          "text": "A w Eleven Labs to pytanie pada codziennie."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 26.0,
+          "text": "Rozwijamy się w zawrotnym tempie."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 33.0,
+          "text": "Każdego dnia pojawiają się aktualizacje, nowe wersje, świeże możliwości."
+        },
+        {
+          "start_seconds": 33.0,
+          "end_seconds": 40.0,
+          "text": "To oznacza, że w chwili, gdy oglądasz ten materiał, coś może już wyglądać inaczej."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 48.0,
+          "text": "Może mieć inną nazwę lub nawet może istnieć całkiem nowe narzędzie, o którym dziś jeszcze nie wspomniałem."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 53.0,
+          "text": "Dlatego zachęcam Cię, sprawdzaj dokumentację."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 56.0,
+          "text": "Tam znajdziesz odpowiedzi i inspiracje."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 58.0,
+          "text": "Zaglądaj na nasz kanał YouTube."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 62.0,
+          "text": "Mamy tam świetne i aktualne tutoriale."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 68.0,
+          "text": "A przede wszystkim pielęgnuj swoją ciekawość i przesuwaj granice tego, co możliwe."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 75.0,
+          "text": "W końcu, kto wie, może to Ty odkryjesz funkcję, której jeszcze nikt nie użył w ten sposób."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 81.0,
+          "text": "Pamiętaj, ja tu jestem tylko w roli internisty dźwięku."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 88.0,
+          "text": "Odsyłam Cię po zdrową dawkę technologii, kreatywności i czasem drobne recepty na lepszy prompt."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 94.0,
+          "text": "A teraz przypominam o tajnym kodzie i pracy domowej."
+        },
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 96.0,
+          "text": "Bawmy się tym razem!"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 103.0,
+      "start_time": "00:01:36",
+      "end_time": "00:01:43",
+      "text": "Dziękuję, że byłeś ze mną. Trzymaj się ciepło i do zobaczenia tam, gdzie głos, dźwięk, spotyka się z wyobraźnią.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 98.0,
+          "text": "Dziękuję, że byłeś ze mną."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 103.0,
+          "text": "Trzymaj się ciepło i do zobaczenia tam, gdzie głos, dźwięk, spotyka się z wyobraźnią."
+        }
+      ]
+    }
+  ]
+}

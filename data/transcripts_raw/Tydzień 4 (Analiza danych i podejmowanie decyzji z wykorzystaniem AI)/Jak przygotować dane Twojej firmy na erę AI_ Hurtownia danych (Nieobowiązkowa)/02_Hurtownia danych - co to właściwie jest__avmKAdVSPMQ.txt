@@ -1,0 +1,213 @@
+00:05 Cześć!
+00:07 Mam nadzieję,
+że podobała Ci się historia marketing managera.
+00:09 Mam nadzieję, że była inspirująca
+i pokazała ci, że można przezwyciężyć
+00:13 problemy z raportowaniem
+i wykorzystaniem danych w działaniu,
+00:15 tworząc własną historię danych.
+00:18 Chciałbym jednak to teraz trochę usystematyzować.
+00:20 Wyjaśnijmy sobie więc,
+czym dokładnie jest ta hurtownia danych,
+00:23 jakie problemy rozwiązuje
+i jak w praktyce powinna działać.
+00:27 Zacznijmy od tego, że powiedziałem,
+że hurtownia danych rozwiązuje problem z danymi.
+00:32 Ale jaki właściwie problem, możesz spytać.
+00:35 No właśnie, jeżeli mamy małą firmę,
+mamy stronę internetową,
+00:39 może podłączone Google Analytics,
+może jeszcze robimy jakieś działania w Google Ads,
+00:43 ale nie inwestujemy jeszcze
+większych pieniędzy w marketing,
+00:46 pozyskujemy na razie niewielu użytkowników,
+00:48 to faktycznie
+jakiegoś większego problemu z danymi nie mamy.
+00:52 Wszystko, co potrzebujemy
+raczej jest łatwo i szybko dostępne.
+00:55 Znajdziemy to w poszczególnych panelach.
+00:57 Jednak, jeżeli zaczniemy się rozkręcać,
+będziemy wydawać coraz więcej na reklamę,
+01:01 pojawią się kolejne kanały marketingowe,
+na przykład Facebook, TikTok,
+01:05 zaczniemy współprace afiliacyjne,
+nasz CRM zacznie tak puchnąć od użytkowników,
+01:09 to podejmowanie decyzji
+na podstawie danych będzie coraz trudniejsze.
+01:13 A ten problem będzie jeszcze narastać,
+jak wyjdziemy z naszymi działaniami za granicę.
+01:18 Kiedy będziemy podbijać kolejne rynki,
+czy to w Europie, czy w ogóle na świecie,
+01:22 ponieważ systemy
+będą nam się już wtedy multiplikować.
+01:25 Działamy na trzech rynkach,
+na przykład w Polsce, w Niemczech i w Rumunii,
+01:29 to pewnie mamy trzy konta Google Ads,
+trzy konta Facebook Ads, trzy bazy CRM itd.
+01:34 W takim przypadku
+będziemy mówić już o problemie przez duże P.
+01:38 Oczywiście w kontekście
+podejmowania decyzji opartych na danych.
+01:43 To jak możemy sobie z tym poradzić?
+01:45 Jednym z popularniejszych rozwiązań,
+które pewnie większości przychodzi na myśl,
+01:49 to połączenie
+potrzebnych danych w arkuszu kalkulacyjnym,
+01:52 na przykład Excelu czy Spreadsheet.
+01:54 Nic trudnego, wystarczy zalogować się
+do poszczególnych systemów,
+01:56 pobrać potrzebne dane do pliku CSV
+i później to wszystko skopiować do jednej tabeli.
+02:01 Żadna większa filozofia.
+02:03 I tak, znam firmy,
+które naprawdę tak pracują.
+02:06 Mają wręcz dedykowanych pracowników,
+którzy zajmują się tylko tym.
+02:10 Ale posłuchajcie,
+to nie jest rozwiązanie.
+02:13 Po pierwsze,
+zajmuje to bardzo dużo czasu.
+02:15 W końcu trzeba się zalogować
+oddzielnie do każdego narzędzia,
+02:18 tam wybrać odpowiedni raport,
+pobrać, a później jeszcze jakoś połączyć.
+02:22 Przecież to może zająć nawet kilka godzin pracy.
+02:25 Bez sensu.
+02:27 Słuchajcie, no żyjemy w 25 roku, w świecie AI,
+02:30 a większość firm
+bazuje na ręcznej pracy wyciągania danych?
+02:33 Czy to nie jest jakiś absurd?
+02:34 To trochę tak, jakbyśmy mieli przepis
+na przykład na pierogi z jagodami,
+02:38 ale nie mamy w domu ani mąki,
+ani jagód, ani cukru, ani śmietany,
+02:41 generalnie niczego.
+02:43 I po wszystko musielibyśmy iść do sklepu,
+02:45 tylko na dodatek nie do jednego,
+tylko każdy produkt byłby gdzieś indziej.
+02:49 No zdecydowanie przygotowanie takiego posiłku
+zajęłoby nam dużo, dużo więcej czasu.
+02:53 No jak tu gotować, jak nic nie mamy?
+02:55 Ale właśnie tak to podobnie wygląda
+w wielu firmach działających w Internecie.
+03:00 Powinno to jednak wyglądać inaczej.
+03:02 Wszystkie potrzebne dane z naszych systemów,
+z których korzystamy, powinny na bieżąco spływać
+03:06 i być przechowywane
+w jednej bazie danych w chmurze.
+03:09 To jest właśnie idea,
+która stoi za hurtownią danych.
+03:12 Nawet jak spojrzymy na definicję
+tego pojęcia na Wikipedii,
+03:15 to możemy tam m.in. przeczytać,
+że dane te pochodzą z wielu źródeł,
+03:19 ale są zintegrowane.
+03:20 Hurtownie są bazami danych, integrującymi dane
+ze wszystkich pozostałych systemów.
+03:25 Ta integracja polega
+na cyklicznym zasilaniu hurtowni danymi.
+03:30 I na koniec, przechowują
+olbrzymią ilość danych zbieranych w czasie.
+03:35 To ma być nasze jedyne źródło prawdy.
+03:38 Ale oprócz
+samego zbierania i przechowywania danych,
+03:41 dobrze zbudowana hurtownia
+rozwiązuje jeszcze kilka innych problemów.
+03:45 Zauważ, że dane pobierane z systemów,
+czy to ręcznie do Excela,
+03:48 czy nawet za pomocą
+jakichś połączeń do bazy danych w chmurze,
+03:51 potrzebują odpowiedniego przygotowania,
+03:54 przerobienia, tak aby można było
+wykorzystać te dane do zrobienia raportu
+03:58 lub do przesłania
+dalej do systemów marketingowych.
+04:00 To tak jak z tymi naszymi pierogami.
+04:02 Mając już mąkę, jagody, cukier
+i tam wszystko inne, co jest potrzebne,
+04:06 nie daje nam to od razu gotowego obiadu.
+04:08 To są surowe składniki,
+które trzeba ugotować, trzeba to przyrządzić.
+04:12 A o jakim przetwarzaniu danych
+mówimy w przypadku biznesu?
+04:16 Np. powinniśmy mieć
+połączone dane o działaniach marketingowych,
+04:20 żeby od razu wiedzieć,
+ile i w co zainwestowaliśmy
+04:22 i jaki to przyniosło efekt.
+04:24 Z kolei ogromna tabela
+surowych danych Google Analytics,
+04:27 powinna być podzielona na mniejsze części,
+aby łatwiej było wyciągać z niej informacje.
+04:30 Albo dane o klientach z naszej bazy CRM
+powinny być połączone ze źródłem
+04:35 i kosztem ich pozyskania z innych systemów.
+04:38 Możliwości mamy bardzo, bardzo dużo.
+04:41 Dlatego budując hurtownię danych,
+04:43 najpierw zbieramy dane w jednym miejscu,
+a następnie je przetwarzamy.
+04:46 Zbieramy składniki i gotujemy obiad.
+04:49 Ale to jeszcze nie koniec.
+04:50 Z tych danych trzeba przecież jakoś skorzystać.
+04:52 I tutaj przechodzimy do tematu wizualizacji.
+04:54 Potrzebny jest raport.
+04:56 To tak jakbyśmy zamówili jedzenie w restauracji,
+04:58 zostało ono przygotowane,
+ale nikt go nie dostarczył nam do stolika.
+05:02 Dane w tabelach,
+które przechowujemy w chmurze,
+05:05 nawet jak są już przygotowane i gotowe,
+05:07 muszą zostać stamtąd
+wyciągnięte i pokazane jakoś światu.
+05:12 Z jednej strony, żeby wyciągnąć dane,
+nikt przecież nie będzie logował się
+05:16 za każdym razem
+do całego tego interfejsu narzędzi chmurowych,
+05:19 na przykład Google Clouda.
+05:21 A z drugiej, trzeba pamiętać,
+że wszystkie przechowywane dane
+05:24 są w postaci tabel.
+05:26 Nie znajdziemy tam wykresów liniowych,
+jakichś podsumowań, słupków itd.
+05:30 Dlatego tym ostatnim krokiem
+jest zrobienie raportu.
+05:33 I tutaj najlepiej skorzystać z narzędzia,
+które daje nam pełną swobodę wizualizacji danych,
+05:38 np. Looker Studio.
+05:40 Chodzi o to, że każda firma jest inna,
+05:42 każda ma inne potrzeby tego,
+co i jak chce raportować.
+05:45 Co więcej,
+każdy pracownik może mieć inne potrzeby.
+05:48 Dlatego żadne gotowe szablony,
+których nie możemy dopasować do siebie,
+05:52 w praktyce się nie sprawdzą.
+05:53 Dane muszą być uwolnione.
+05:56 To my sami mamy decydować,
+co potrzebujemy i jak chcemy to widzieć.
+06:00 Czyli podsumowując,
+hurtownia danych jest miejscem w chmurze,
+06:04 gdzie dane z naszych systemów
+są automatycznie przesyłane i przetwarzane,
+06:07 tak abyśmy później mogli z tych danych skorzystać,
+06:10 tworząc raporty lub przesyłając je
+dalej do systemów marketingowych.
+06:15 Na sam koniec
+zwrócę jeszcze uwagę na jedną rzecz,
+06:18 która pokazuje jaką przewagę konkurencyjną
+daje dobra hurtownia danych.
+06:22 Jeżeli wszystko działa poprawnie, to dane
+w naszym systemie powinny być zbierane na bieżąco
+06:27 i odświeżane nawet co godzinę.
+06:29 Pomyśl, jaką daje to możliwość
+podejmowania szybkich decyzji w biznesie
+06:33 czy optymalizacji kampanii.
+06:35 Brzmi dobrze, prawda?
+06:37 To teraz, gdy już wiesz,
+czym jest hurtownia danych
+06:40 i jaką potęgę w sobie kryje,
+06:42 pojawia się kluczowe pytanie,
+które powinniśmy sobie zadać.
+06:45 Czy akurat my potrzebujemy już hurtowni danych?
+06:49 Odpowiedzmy sobie na to w kolejnej lekcji.
+06:51 Do zobaczenia.

@@ -1,0 +1,744 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Studio + AN.txt",
+    "chunks_number": 9,
+    "segments_source_count": 125
+  },
+  "chunking_config": {
+    "initial_segments": 125,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Eleven Labs Studio to zaawansowane centrum dowodzenia kreatywnością i narracją audio. Miejsce, gdzie tekst zamienia się w emocjonalną historię, głos staje się narzędziem ekspresji, a dźwięk buduje więź z odbiorcą. Studio zaprojektowano z myślą o twórcach, edukatorach, marketerach, reżyserach i innowatorach, takich jak Ty. Umożliwia ono pracę z długimi treściami oraz wykorzystanie wielu głosów, efektów, muzyki, języków i stylów, w jednym intuicyjnym środowisku. Studio to narzędzie pozbawione sztucznych ograniczeń długości nagrania. Możesz tworzyć projekty audio trwające nawet kilka godzin, od modułów e-learningowych, przez audiobooki po całe podcasty. Wirtualne studio umożliwia łatwe podzielenie obszernego tekstu na mniejsze segmenty, np. rozdziały, sceny, paragrafy. Dla każdego segmentu możesz przypisać inny głos lub nawet język, a także dostosować tempo czy emocje lektora, co ułatwia tworzenie zróżnicowanych dialogów i scen. Piszesz, odsłuchujesz, edytujesz, znowu odsłuchujesz, aż do uzyskania idealnego efektu. W kilka chwil zamienisz zwykły tekst w audiobook, głosowy newsletter, czy nawet w pełni reżyserowaną superprodukcję audio.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Eleven Labs Studio to zaawansowane centrum dowodzenia kreatywnością i narracją audio."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 21.0,
+          "text": "Miejsce, gdzie tekst zamienia się w emocjonalną historię, głos staje się narzędziem ekspresji, a dźwięk buduje więź z odbiorcą."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 28.0,
+          "text": "Studio zaprojektowano z myślą o twórcach, edukatorach, marketerach, reżyserach i innowatorach, takich jak Ty."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 38.0,
+          "text": "Umożliwia ono pracę z długimi treściami oraz wykorzystanie wielu głosów, efektów, muzyki, języków i stylów, w jednym intuicyjnym środowisku."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 42.0,
+          "text": "Studio to narzędzie pozbawione sztucznych ograniczeń długości nagrania."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 51.0,
+          "text": "Możesz tworzyć projekty audio trwające nawet kilka godzin, od modułów e-learningowych, przez audiobooki po całe podcasty."
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 61.0,
+          "text": "Wirtualne studio umożliwia łatwe podzielenie obszernego tekstu na mniejsze segmenty, np. rozdziały, sceny, paragrafy."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 74.0,
+          "text": "Dla każdego segmentu możesz przypisać inny głos lub nawet język, a także dostosować tempo czy emocje lektora, co ułatwia tworzenie zróżnicowanych dialogów i scen."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 81.0,
+          "text": "Piszesz, odsłuchujesz, edytujesz, znowu odsłuchujesz, aż do uzyskania idealnego efektu."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 91.0,
+          "text": "W kilka chwil zamienisz zwykły tekst w audiobook, głosowy newsletter, czy nawet w pełni reżyserowaną superprodukcję audio."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:31",
+      "end_time": "00:03:01",
+      "text": "Studio oferuje również funkcję Audio Native, czyli możliwość przekształcania treści pisanych od razu w formę audio, przeznaczoną do słuchania. Audio Native to sztuka tworzenia treści, które od początku powstają z myślą o słuchaniu, a nie o czytaniu. To nie tylko przerobienie tekstu na głos. To forma, która brzmi dobrze, angażuje słuchacza emocjonalnie, buduje intymność i zaufanie. Co najważniejsze, jest przystosowana do sytuacji życia codziennego. Na spacerze, w kuchni, w korku w samochodzie. W świecie przebodźcowania wizualnego, dźwięk wraca do łask jako najbardziej ludzka forma komunikacji. To, co wchodzi przez uszy, zostaje z nami na dłużej niż to, co przemyka przez ekran. Audio Native to narzędzie, które zamienia dowolny tekst na stronie internetowej w naturalnie brzmiące nagranie audio. W wybranym przez Ciebie głosie, języku i stylu. Działa całkowicie automatycznie. Odwiedzający Twoją stronę klika przycisk odsłuchaj i od razu słyszy treść. Bez żadnych dodatkowych kroków. To jak dodanie narratora do Twojej strony. Jak to działa od środka? Integracja jest banalnie prosta. Na stronie umieszczasz krótki fragment kodu, tak zwany script tag, który łączy Twoją treść z Eleven Labs.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 102.0,
+          "text": "Studio oferuje również funkcję Audio Native, czyli możliwość przekształcania treści pisanych od razu w formę audio, przeznaczoną do słuchania."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 109.0,
+          "text": "Audio Native to sztuka tworzenia treści, które od początku powstają z myślą o słuchaniu, a nie o czytaniu."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 112.0,
+          "text": "To nie tylko przerobienie tekstu na głos."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 121.0,
+          "text": "To forma, która brzmi dobrze, angażuje słuchacza emocjonalnie, buduje intymność i zaufanie."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 126.0,
+          "text": "Co najważniejsze, jest przystosowana do sytuacji życia codziennego."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 130.0,
+          "text": "Na spacerze, w kuchni, w korku w samochodzie."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 137.0,
+          "text": "W świecie przebodźcowania wizualnego, dźwięk wraca do łask jako najbardziej ludzka forma komunikacji."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 143.0,
+          "text": "To, co wchodzi przez uszy, zostaje z nami na dłużej niż to, co przemyka przez ekran."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 151.0,
+          "text": "Audio Native to narzędzie, które zamienia dowolny tekst na stronie internetowej w naturalnie brzmiące nagranie audio."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 154.0,
+          "text": "W wybranym przez Ciebie głosie, języku i stylu."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 157.0,
+          "text": "Działa całkowicie automatycznie."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 163.0,
+          "text": "Odwiedzający Twoją stronę klika przycisk odsłuchaj i od razu słyszy treść."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 166.0,
+          "text": "Bez żadnych dodatkowych kroków."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 168.0,
+          "text": "To jak dodanie narratora do Twojej strony."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 170.0,
+          "text": "Jak to działa od środka?"
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 173.0,
+          "text": "Integracja jest banalnie prosta."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 181.0,
+          "text": "Na stronie umieszczasz krótki fragment kodu, tak zwany script tag, który łączy Twoją treść z Eleven Labs."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 271.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:31",
+      "text": "Generacja głosu odbywa się w locie, gdy wrzucasz nowy artykuł na stronę. A kiedy użytkownik kliknie odsłuchaj, zaczyna grać od razu, bez czekania, na żądanie. Masz całkowitą personalizację głosu. To może być Twój głos, głos lektora, a nawet specjalnie zaprojektowany głos. Twój content przestaje być tylko do czytania. Dostajesz nowy kanał komunikacji, audio, który zwiększa dostępność. Osoby niewidome lub niedowidzące, ludzie z dysleksją, a także ci, którzy wolą słuchać niż czytać. Wydłuża czas spędzony na stronie. Użytkownicy zostają z Twoimi treściami audio dłużej. Głos jest bardziej osobisty niż tekst. Buduje zaufanie i więź z odbiorcą. Twoje treści mogą wyjść poza ekran, do podcastów, newsletterów audio, czy aplikacji mobilnych. Audio Native to rozwiązanie, jak szwajcarski scyzoryk w marketingu i edukacji. Sprawdzi się w wielu branżach. A oto kilka pomysłów ode mnie. Automatyczne dodanie lektora do każdego artykułu na stronie. Użytkownik może słuchać wiadomości podczas biegania. W e-commerce opisy produktów mogą być czytane głosem sprzedawcy lub ambasadora marki. Klient słucha opisu nowego telefonu, a nie tylko czyta specyfikacje. A w edukacji?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 186.0,
+          "text": "Generacja głosu odbywa się w locie, gdy wrzucasz nowy artykuł na stronę."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 193.0,
+          "text": "A kiedy użytkownik kliknie odsłuchaj, zaczyna grać od razu, bez czekania, na żądanie."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 196.0,
+          "text": "Masz całkowitą personalizację głosu."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 203.0,
+          "text": "To może być Twój głos, głos lektora, a nawet specjalnie zaprojektowany głos."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 206.0,
+          "text": "Twój content przestaje być tylko do czytania."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 211.0,
+          "text": "Dostajesz nowy kanał komunikacji, audio, który zwiększa dostępność."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 218.0,
+          "text": "Osoby niewidome lub niedowidzące, ludzie z dysleksją, a także ci, którzy wolą słuchać niż czytać."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 220.0,
+          "text": "Wydłuża czas spędzony na stronie."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 224.0,
+          "text": "Użytkownicy zostają z Twoimi treściami audio dłużej."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 227.0,
+          "text": "Głos jest bardziej osobisty niż tekst."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 232.0,
+          "text": "Buduje zaufanie i więź z odbiorcą."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 239.0,
+          "text": "Twoje treści mogą wyjść poza ekran, do podcastów, newsletterów audio, czy aplikacji mobilnych."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 245.0,
+          "text": "Audio Native to rozwiązanie, jak szwajcarski scyzoryk w marketingu i edukacji."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 247.0,
+          "text": "Sprawdzi się w wielu branżach."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 249.0,
+          "text": "A oto kilka pomysłów ode mnie."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 254.0,
+          "text": "Automatyczne dodanie lektora do każdego artykułu na stronie."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 258.0,
+          "text": "Użytkownik może słuchać wiadomości podczas biegania."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 265.0,
+          "text": "W e-commerce opisy produktów mogą być czytane głosem sprzedawcy lub ambasadora marki."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 269.0,
+          "text": "Klient słucha opisu nowego telefonu, a nie tylko czyta specyfikacje."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 271.0,
+          "text": "A w edukacji?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 271.0,
+      "end_seconds": 360.0,
+      "start_time": "00:04:31",
+      "end_time": "00:06:00",
+      "text": "Studenci mogą słuchać dodatkowych materiałów w drodze na uczelnię. Dla blogerów i twórców treści to świetny sposób, by zamienić blog może w serię podcastów. Tak jak inne narzędzia Eleven Labs, Audio Native obsługuje dziesiątki języków w jednym wdrożeniu. Możesz też całkowicie personalizować styl playera treści. Podam Ci kilka przykładów od naszych klientów. Prawdziwe, z życia wzięte. Portal informacyjny zwiększył średni czas spędzony na stronie o 38%, po dodaniu Audio Native. Sklep online odnotował 17% wyższy współczynnik konwersji przy produktach z opcją odsłuchu opisu. Bloger podróżniczy uruchomił wersję audio, zdobywając nowych odbiorców w formie podcastu na Spotify i Apple Podcasts. Wypróbuj Audio Native, bo wdrożenie jest naprawdę proste. A kiedy zobaczysz, jak rośnie zaangażowanie użytkowników, zaczniesz zastanawiać się, czemu nie zrobiłeś tego wcześniej. Technologia jest wtedy najlepsza, gdy przybliża nas do ludzi. Audio Native to sposób, aby Twój przekaz dotarł do każdego, nawet gdy nie ma czasu czytać. Bo głos jest drzwiami do duszy. Eleven Labs Studio świetnie sprawdza się przy tworzeniu generatywnych podcastów. Od pomysłu do publikacji. Bez potrzeby użycia mikrofonu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 275.0,
+          "text": "Studenci mogą słuchać dodatkowych materiałów w drodze na uczelnię."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 282.0,
+          "text": "Dla blogerów i twórców treści to świetny sposób, by zamienić blog może w serię podcastów."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 289.0,
+          "text": "Tak jak inne narzędzia Eleven Labs, Audio Native obsługuje dziesiątki języków w jednym wdrożeniu."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 293.0,
+          "text": "Możesz też całkowicie personalizować styl playera treści."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 296.0,
+          "text": "Podam Ci kilka przykładów od naszych klientów."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 298.0,
+          "text": "Prawdziwe, z życia wzięte."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 307.0,
+          "text": "Portal informacyjny zwiększył średni czas spędzony na stronie o 38%, po dodaniu Audio Native."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 315.0,
+          "text": "Sklep online odnotował 17% wyższy współczynnik konwersji przy produktach z opcją odsłuchu opisu."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 324.0,
+          "text": "Bloger podróżniczy uruchomił wersję audio, zdobywając nowych odbiorców w formie podcastu na Spotify i Apple Podcasts."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 329.0,
+          "text": "Wypróbuj Audio Native, bo wdrożenie jest naprawdę proste."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 336.0,
+          "text": "A kiedy zobaczysz, jak rośnie zaangażowanie użytkowników, zaczniesz zastanawiać się, czemu nie zrobiłeś tego wcześniej."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 340.0,
+          "text": "Technologia jest wtedy najlepsza, gdy przybliża nas do ludzi."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 348.0,
+          "text": "Audio Native to sposób, aby Twój przekaz dotarł do każdego, nawet gdy nie ma czasu czytać."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 351.0,
+          "text": "Bo głos jest drzwiami do duszy."
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 356.0,
+          "text": "Eleven Labs Studio świetnie sprawdza się przy tworzeniu generatywnych podcastów."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 358.0,
+          "text": "Od pomysłu do publikacji."
+        },
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 360.0,
+          "text": "Bez potrzeby użycia mikrofonu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 360.0,
+      "end_seconds": 450.0,
+      "start_time": "00:06:00",
+      "end_time": "00:07:30",
+      "text": "Masz temat na podcast? Wskakujesz do wirtualnego studia, wprowadzasz swój skrypt, wybierasz głosy i Twój podcast jest gotowy do odsłuchu. A jeśli chcesz dodać intro, podkład muzyczny, efekty dźwiękowe, dżingiel czy inne przejście, wszystko to zrobisz w studio w ramach jednego projektu. Możesz wczytać własne pliki audio, np. ulubioną muzykę tła, lub skorzystać z narzędzi Eleven Labs do generowania efektów dźwiękowych. Wystarczy wpisać tekstową sugestię, a studio stworzy potrzebny odgłos. Co więcej, studio ma także dostępny model Eleven Music, generator muzyki, który pozwala tworzyć od podstaw oryginalne podkłady muzyczne do Twoich projektów audio. Dzięki temu możesz w pełni samodzielnie wykreować cały pejzaż dźwiękowy. Od głosów postaci, przez efekty, aż po muzykę, bez opuszczania platformy kreatywnej Studio. Studio oferuje szereg zaawansowanych funkcji, które naprawdę robią różnicę w jakości i wygodzie produkcji audio. Najważniejsze z nich to, w jednym widoku wygenerujesz naraz kilka wersji tej samej kwestii dialogowej, by porównać interpretację i wybrać najlepszą. Nie musisz pobierać wielu plików i żonglować folderami. Wszystko odsłuchujesz na bieżąco w studio. Wielogłosowość, czyli każda postać może mówić innym głosem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 362.0,
+          "text": "Masz temat na podcast?"
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 372.0,
+          "text": "Wskakujesz do wirtualnego studia, wprowadzasz swój skrypt, wybierasz głosy i Twój podcast jest gotowy do odsłuchu."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 382.0,
+          "text": "A jeśli chcesz dodać intro, podkład muzyczny, efekty dźwiękowe, dżingiel czy inne przejście, wszystko to zrobisz w studio w ramach jednego projektu."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 391.0,
+          "text": "Możesz wczytać własne pliki audio, np. ulubioną muzykę tła, lub skorzystać z narzędzi Eleven Labs do generowania efektów dźwiękowych."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 397.0,
+          "text": "Wystarczy wpisać tekstową sugestię, a studio stworzy potrzebny odgłos."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 409.0,
+          "text": "Co więcej, studio ma także dostępny model Eleven Music, generator muzyki, który pozwala tworzyć od podstaw oryginalne podkłady muzyczne do Twoich projektów audio."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 414.0,
+          "text": "Dzięki temu możesz w pełni samodzielnie wykreować cały pejzaż dźwiękowy."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 421.0,
+          "text": "Od głosów postaci, przez efekty, aż po muzykę, bez opuszczania platformy kreatywnej Studio."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 429.0,
+          "text": "Studio oferuje szereg zaawansowanych funkcji, które naprawdę robią różnicę w jakości i wygodzie produkcji audio."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 438.0,
+          "text": "Najważniejsze z nich to, w jednym widoku wygenerujesz naraz kilka wersji tej samej kwestii dialogowej, by porównać interpretację i wybrać najlepszą."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 442.0,
+          "text": "Nie musisz pobierać wielu plików i żonglować folderami."
+        },
+        {
+          "start_seconds": 442.0,
+          "end_seconds": 445.0,
+          "text": "Wszystko odsłuchujesz na bieżąco w studio."
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 450.0,
+          "text": "Wielogłosowość, czyli każda postać może mówić innym głosem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 450.0,
+      "end_seconds": 539.0,
+      "start_time": "00:07:30",
+      "end_time": "00:08:59",
+      "text": "W jednym projekcie możesz przypisać różne głosy do różnych ról lub narratorów. Studio obsługuje nieograniczoną liczbę głosów, co pozwala tworzyć w pełni obsadzone słuchowiska czy dialogi. Co więcej, nowy model Eleven Labs V3 umożliwia nawet dynamiczne dialogi wielu postaci w jednym pliku, z realistycznymi przerwami i nakładającymi się kwestiami. Dzięki najnowszemu modelowi głosowemu Eleven V3 masz możliwość precyzyjnego sterowania tempem, akcentem i emocjonalnym wydźwiękiem nawet pojedynczych słów. Ta funkcja to prawdziwy przełom, pozwalający kształtować brzmienie narracji z kinową precyzją. Chcesz, żeby tekst zabrzmiał dokładnie tak, jak go sobie wyobrażasz w głowie? Actor Mode pozwala użyć nagrania wzorcowego jako modelu dla AI. Wystarczy, że zaznaczysz fragment skryptu i nagrasz siebie mówiącego ten tekst lub wgrasz wcześniej nagrany plik audio, a studio automatycznie zaadaptuje styl Twojej mowy do generowanego głosu lektora. AI naśladuje Twoją intonację, tempo i emocje, ale wypowiada tekst głosem wybranego narratora. To jak reżyserowanie samego siebie. Mówisz próbkę, a głos wiernie oddaje Twój performance. Studio wspiera pracę w zespole poprzez współdzielone projekty, tak zwane workspaces.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 455.0,
+          "text": "W jednym projekcie możesz przypisać różne głosy do różnych ról lub narratorów."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 463.0,
+          "text": "Studio obsługuje nieograniczoną liczbę głosów, co pozwala tworzyć w pełni obsadzone słuchowiska czy dialogi."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 475.0,
+          "text": "Co więcej, nowy model Eleven Labs V3 umożliwia nawet dynamiczne dialogi wielu postaci w jednym pliku, z realistycznymi przerwami i nakładającymi się kwestiami."
+        },
+        {
+          "start_seconds": 475.0,
+          "end_seconds": 487.0,
+          "text": "Dzięki najnowszemu modelowi głosowemu Eleven V3 masz możliwość precyzyjnego sterowania tempem, akcentem i emocjonalnym wydźwiękiem nawet pojedynczych słów."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 494.0,
+          "text": "Ta funkcja to prawdziwy przełom, pozwalający kształtować brzmienie narracji z kinową precyzją."
+        },
+        {
+          "start_seconds": 494.0,
+          "end_seconds": 498.0,
+          "text": "Chcesz, żeby tekst zabrzmiał dokładnie tak, jak go sobie wyobrażasz w głowie?"
+        },
+        {
+          "start_seconds": 498.0,
+          "end_seconds": 503.0,
+          "text": "Actor Mode pozwala użyć nagrania wzorcowego jako modelu dla AI."
+        },
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 518.0,
+          "text": "Wystarczy, że zaznaczysz fragment skryptu i nagrasz siebie mówiącego ten tekst lub wgrasz wcześniej nagrany plik audio, a studio automatycznie zaadaptuje styl Twojej mowy do generowanego głosu lektora."
+        },
+        {
+          "start_seconds": 518.0,
+          "end_seconds": 525.0,
+          "text": "AI naśladuje Twoją intonację, tempo i emocje, ale wypowiada tekst głosem wybranego narratora."
+        },
+        {
+          "start_seconds": 525.0,
+          "end_seconds": 528.0,
+          "text": "To jak reżyserowanie samego siebie."
+        },
+        {
+          "start_seconds": 528.0,
+          "end_seconds": 532.0,
+          "text": "Mówisz próbkę, a głos wiernie oddaje Twój performance."
+        },
+        {
+          "start_seconds": 532.0,
+          "end_seconds": 539.0,
+          "text": "Studio wspiera pracę w zespole poprzez współdzielone projekty, tak zwane workspaces."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 539.0,
+      "end_seconds": 625.0,
+      "start_time": "00:08:59",
+      "end_time": "00:10:25",
+      "text": "Możesz zaprosić do projektu inne osoby, np. redaktora, tłumacza czy członka zespołu kreatywnego i wspólnie edytować oraz odsłuchiwać zmiany w czasie rzeczywistym. Wszystkie zasoby, takie jak głosy, skrypty, całe audio, są współdzielone. Taka funkcjonalność upraszcza komunikację i zarządzanie produkcją audio w firmach i zespołach, bo wszyscy pracują w jednej platformie, bez wysyłania setek plików mailem. Ale nie samym audio człowiek żyje. Studio obsługuje import video. Bez wychodzenia z platformy możesz idealnie synchronizować narrację z obrazem. Dynamiczne napisy, captions, dodajesz jednym kliknięciem. To nie tylko zwiększa dostępność treści, ale także znacząco podbija ich zasięg w social mediach. A co jeśli w Twoim materiale wkradło się przejęzyczenie lub drobny błąd? Wystarczy wrzucić plik wideo, podmienić fragment tekstu i wygenerować nową kwestię. Głos perfekcyjnie wpasuje się w barwę i rytm nagrania, bez konieczności ponownego nagrywania całej sceny. Jak praktycznie wykorzystać możliwości Eleven Labs Studio? Oto kilka inspirujących przykładów z różnych dziedzin. Jeśli wydajesz książki lub e-booki, łatwo rozszerzysz ofertę o audiobooki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 539.0,
+          "end_seconds": 552.0,
+          "text": "Możesz zaprosić do projektu inne osoby, np. redaktora, tłumacza czy członka zespołu kreatywnego i wspólnie edytować oraz odsłuchiwać zmiany w czasie rzeczywistym."
+        },
+        {
+          "start_seconds": 552.0,
+          "end_seconds": 557.0,
+          "text": "Wszystkie zasoby, takie jak głosy, skrypty, całe audio, są współdzielone."
+        },
+        {
+          "start_seconds": 557.0,
+          "end_seconds": 570.0,
+          "text": "Taka funkcjonalność upraszcza komunikację i zarządzanie produkcją audio w firmach i zespołach, bo wszyscy pracują w jednej platformie, bez wysyłania setek plików mailem."
+        },
+        {
+          "start_seconds": 570.0,
+          "end_seconds": 573.0,
+          "text": "Ale nie samym audio człowiek żyje."
+        },
+        {
+          "start_seconds": 573.0,
+          "end_seconds": 576.0,
+          "text": "Studio obsługuje import video."
+        },
+        {
+          "start_seconds": 576.0,
+          "end_seconds": 581.0,
+          "text": "Bez wychodzenia z platformy możesz idealnie synchronizować narrację z obrazem."
+        },
+        {
+          "start_seconds": 581.0,
+          "end_seconds": 585.0,
+          "text": "Dynamiczne napisy, captions, dodajesz jednym kliknięciem."
+        },
+        {
+          "start_seconds": 585.0,
+          "end_seconds": 592.0,
+          "text": "To nie tylko zwiększa dostępność treści, ale także znacząco podbija ich zasięg w social mediach."
+        },
+        {
+          "start_seconds": 592.0,
+          "end_seconds": 597.0,
+          "text": "A co jeśli w Twoim materiale wkradło się przejęzyczenie lub drobny błąd?"
+        },
+        {
+          "start_seconds": 597.0,
+          "end_seconds": 604.0,
+          "text": "Wystarczy wrzucić plik wideo, podmienić fragment tekstu i wygenerować nową kwestię."
+        },
+        {
+          "start_seconds": 604.0,
+          "end_seconds": 612.0,
+          "text": "Głos perfekcyjnie wpasuje się w barwę i rytm nagrania, bez konieczności ponownego nagrywania całej sceny."
+        },
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 616.0,
+          "text": "Jak praktycznie wykorzystać możliwości Eleven Labs Studio?"
+        },
+        {
+          "start_seconds": 616.0,
+          "end_seconds": 619.0,
+          "text": "Oto kilka inspirujących przykładów z różnych dziedzin."
+        },
+        {
+          "start_seconds": 619.0,
+          "end_seconds": 625.0,
+          "text": "Jeśli wydajesz książki lub e-booki, łatwo rozszerzysz ofertę o audiobooki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 625.0,
+      "end_seconds": 712.0,
+      "start_time": "00:10:25",
+      "end_time": "00:11:52",
+      "text": "Wyobraź sobie premierę powieści jednocześnie po polsku, angielsku i hiszpańsku z zachowaniem spójnego klimatu narracji. Studio pozwoli Ci wykorzystać ten sam styl głosu do wszystkich wersji językowych, dzięki czemu audiobooki oddadzą charakter oryginału niezależnie od języka. A co jeśli pracujesz w marketingu? Przekształć nudną prezentację produktu w porywającą opowieść dźwiękową. Za pomocą wielogłosowości i efektów stworzysz na przykład mini słuchowisko reklamowe. Głos narratora przedstawi historię marki. Postaci dodadzą dialogi, a tło muzyczne zbuduje emocje. Taka angażująca forma content marketingu wciągnie klienta jak dobry serial i wyróżni Twoją komunikację na tle konkurencji. A może właśnie szukasz pracy? Lub chcesz uatrakcyjnić proces rekrutacji? Dodaj do swojego CV element audio. Wygeneruj przy pomocy Eleven Labs Studio krótkie nagranie, w którym osobiście opowiadasz o sobie i swoich osiągnięciach. Taki audio biogram, np. udostępniony przez link lub kod QR w CV, pozwoli rekruterowi dosłownie usłyszeć Twój głos i osobowość, jeszcze zanim zaprosi Cię na rozmowę. To świeże podejście może pozytywnie zaskoczyć i zaciekawić pracodawcę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 625.0,
+          "end_seconds": 634.0,
+          "text": "Wyobraź sobie premierę powieści jednocześnie po polsku, angielsku i hiszpańsku z zachowaniem spójnego klimatu narracji."
+        },
+        {
+          "start_seconds": 634.0,
+          "end_seconds": 646.0,
+          "text": "Studio pozwoli Ci wykorzystać ten sam styl głosu do wszystkich wersji językowych, dzięki czemu audiobooki oddadzą charakter oryginału niezależnie od języka."
+        },
+        {
+          "start_seconds": 646.0,
+          "end_seconds": 648.0,
+          "text": "A co jeśli pracujesz w marketingu?"
+        },
+        {
+          "start_seconds": 648.0,
+          "end_seconds": 653.0,
+          "text": "Przekształć nudną prezentację produktu w porywającą opowieść dźwiękową."
+        },
+        {
+          "start_seconds": 653.0,
+          "end_seconds": 659.0,
+          "text": "Za pomocą wielogłosowości i efektów stworzysz na przykład mini słuchowisko reklamowe."
+        },
+        {
+          "start_seconds": 659.0,
+          "end_seconds": 663.0,
+          "text": "Głos narratora przedstawi historię marki."
+        },
+        {
+          "start_seconds": 663.0,
+          "end_seconds": 668.0,
+          "text": "Postaci dodadzą dialogi, a tło muzyczne zbuduje emocje."
+        },
+        {
+          "start_seconds": 668.0,
+          "end_seconds": 676.0,
+          "text": "Taka angażująca forma content marketingu wciągnie klienta jak dobry serial i wyróżni Twoją komunikację na tle konkurencji."
+        },
+        {
+          "start_seconds": 676.0,
+          "end_seconds": 679.0,
+          "text": "A może właśnie szukasz pracy?"
+        },
+        {
+          "start_seconds": 679.0,
+          "end_seconds": 682.0,
+          "text": "Lub chcesz uatrakcyjnić proces rekrutacji?"
+        },
+        {
+          "start_seconds": 682.0,
+          "end_seconds": 684.0,
+          "text": "Dodaj do swojego CV element audio."
+        },
+        {
+          "start_seconds": 684.0,
+          "end_seconds": 692.0,
+          "text": "Wygeneruj przy pomocy Eleven Labs Studio krótkie nagranie, w którym osobiście opowiadasz o sobie i swoich osiągnięciach."
+        },
+        {
+          "start_seconds": 692.0,
+          "end_seconds": 706.0,
+          "text": "Taki audio biogram, np. udostępniony przez link lub kod QR w CV, pozwoli rekruterowi dosłownie usłyszeć Twój głos i osobowość, jeszcze zanim zaprosi Cię na rozmowę."
+        },
+        {
+          "start_seconds": 706.0,
+          "end_seconds": 712.0,
+          "text": "To świeże podejście może pozytywnie zaskoczyć i zaciekawić pracodawcę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 712.0,
+      "end_seconds": 742.0,
+      "start_time": "00:11:52",
+      "end_time": "00:12:22",
+      "text": "Eleven Labs Studio to mentalna zmiana w myśleniu o treści. To swoiste centrum kreatywności. Tworzysz dla ucha, nie dla oka. Tworzysz głosem, nie tylko słowem. Tworzysz sam, ale brzmisz jak zespół ekspertów. To twój system audio storytellingu, gotowy do pracy. Bez czekania, bez studia nagraniowego, bez kosztów produkcji, bez kompromisów. Z narratorem, postaciami, efektami dźwiękowymi i muzyką.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 712.0,
+          "end_seconds": 716.0,
+          "text": "Eleven Labs Studio to mentalna zmiana w myśleniu o treści."
+        },
+        {
+          "start_seconds": 716.0,
+          "end_seconds": 718.0,
+          "text": "To swoiste centrum kreatywności."
+        },
+        {
+          "start_seconds": 718.0,
+          "end_seconds": 721.0,
+          "text": "Tworzysz dla ucha, nie dla oka."
+        },
+        {
+          "start_seconds": 721.0,
+          "end_seconds": 723.0,
+          "text": "Tworzysz głosem, nie tylko słowem."
+        },
+        {
+          "start_seconds": 723.0,
+          "end_seconds": 727.0,
+          "text": "Tworzysz sam, ale brzmisz jak zespół ekspertów."
+        },
+        {
+          "start_seconds": 727.0,
+          "end_seconds": 731.0,
+          "text": "To twój system audio storytellingu, gotowy do pracy."
+        },
+        {
+          "start_seconds": 731.0,
+          "end_seconds": 737.0,
+          "text": "Bez czekania, bez studia nagraniowego, bez kosztów produkcji, bez kompromisów."
+        },
+        {
+          "start_seconds": 737.0,
+          "end_seconds": 742.0,
+          "text": "Z narratorem, postaciami, efektami dźwiękowymi i muzyką."
+        }
+      ]
+    }
+  ]
+}

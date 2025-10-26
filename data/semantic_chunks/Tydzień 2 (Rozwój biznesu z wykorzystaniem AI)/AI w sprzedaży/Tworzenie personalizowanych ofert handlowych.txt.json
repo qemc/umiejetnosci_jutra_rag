@@ -1,0 +1,555 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Tworzenie personalizowanych ofert handlowych.txt",
+    "chunks_number": 10,
+    "segments_source_count": 85
+  },
+  "chunking_config": {
+    "initial_segments": 85,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 88.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:28",
+      "text": "Porozmawialiśmy z naszym potencjalnym klientem, poznaliśmy jego sytuację. Opowiedzieliśmy, co moglibyśmy mu zaproponować. Teraz warto by było to przełożyć na ładną propozycję, na ładną ofertę. Oczywiście chcielibyśmy i to jak najbardziej jest w naszym interesie, żeby ta oferta była maksymalnie dopasowana do sytuacji klienta, żeby te unikalne rzeczy, które nasza firma może dla tego potencjalnego klienta zrobić, żeby to wszystko wybrzmiało z oferty. Więc chcemy, żeby ona była dokładna, dopieszczona, ale też wszystko to zajmuje czas. I do tej pory było tak, że tworzenie personalizowanych ofert to często było balansowanie pomiędzy czasem, a właśnie stopniem tej personalizacji. I to jest kolejne miejsce, w którym AI przychodzi z pomocą, bo jeżeli korzysta się z narzędzia do transkrypcji spotkań, na przykład takiego narzędzia jak Tactiq, to potem dużo łatwiej będzie tworzyć personalizowane oferty handlowe dla potencjalnych klientów. Można to zrobić na kilka sposobów. Zacznę od pokazania Gema stworzonego właśnie na tę okoliczność.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Porozmawialiśmy z naszym potencjalnym klientem, poznaliśmy jego sytuację."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 14.0,
+          "text": "Opowiedzieliśmy, co moglibyśmy mu zaproponować."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 20.0,
+          "text": "Teraz warto by było to przełożyć na ładną propozycję, na ładną ofertę."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 37.0,
+          "text": "Oczywiście chcielibyśmy i to jak najbardziej jest w naszym interesie, żeby ta oferta była maksymalnie dopasowana do sytuacji klienta, żeby te unikalne rzeczy, które nasza firma może dla tego potencjalnego klienta zrobić, żeby to wszystko wybrzmiało z oferty."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 45.0,
+          "text": "Więc chcemy, żeby ona była dokładna, dopieszczona, ale też wszystko to zajmuje czas."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 56.0,
+          "text": "I do tej pory było tak, że tworzenie personalizowanych ofert to często było balansowanie pomiędzy czasem, a właśnie stopniem tej personalizacji."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 76.0,
+          "text": "I to jest kolejne miejsce, w którym AI przychodzi z pomocą, bo jeżeli korzysta się z narzędzia do transkrypcji spotkań, na przykład takiego narzędzia jak Tactiq, to potem dużo łatwiej będzie tworzyć personalizowane oferty handlowe dla potencjalnych klientów."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 81.0,
+          "text": "Można to zrobić na kilka sposobów."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 88.0,
+          "text": "Zacznę od pokazania Gema stworzonego właśnie na tę okoliczność."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 88.0,
+      "end_seconds": 169.0,
+      "start_time": "00:01:28",
+      "end_time": "00:02:49",
+      "text": "Załóżmy, że rozmowa handlowa dotyczyła mnie, Jacka z Casbeg, z firmą SEO Przyszłości. Firma SEO Przyszłości to agencja marketingowa, która nie istnieje. Ona została wymyślona tylko i wyłącznie na potrzeby tego przykładu, żebyśmy mogli właśnie wybrane zastosowania narzędzia na przykładzie tej nieistniejącej firmy pokazywać. Zwróć uwagę, że jedyne co zrobiłem to przesłałem do tego Gema transkrypcję rozmowy handlowej, a następnie ten Gem przygotował maila ofertowego we wskazanym przeze mnie formacie. Te rzeczy rzeczywiście przewijały się przez naszą rozmowę. Ta wiadomość wygląda właśnie tak. Teraz pokażę Ci, jak takiego Gema możesz stworzyć samodzielnie. Wchodzimy w Gema, w miejsce, w którym możemy takie Gemy przeglądać. Wchodzimy w Gema oferty, bo tak go sobie nazwałem, i wejdziemy właściwie w ustawienia tego Gema.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 97.0,
+          "text": "Załóżmy, że rozmowa handlowa dotyczyła mnie, Jacka z Casbeg, z firmą SEO Przyszłości."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 103.0,
+          "text": "Firma SEO Przyszłości to agencja marketingowa, która nie istnieje."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 115.0,
+          "text": "Ona została wymyślona tylko i wyłącznie na potrzeby tego przykładu, żebyśmy mogli właśnie wybrane zastosowania narzędzia na przykładzie tej nieistniejącej firmy pokazywać."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 133.0,
+          "text": "Zwróć uwagę, że jedyne co zrobiłem to przesłałem do tego Gema transkrypcję rozmowy handlowej, a następnie ten Gem przygotował maila ofertowego we wskazanym przeze mnie formacie."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 137.0,
+          "text": "Te rzeczy rzeczywiście przewijały się przez naszą rozmowę."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 142.0,
+          "text": "Ta wiadomość wygląda właśnie tak."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 148.0,
+          "text": "Teraz pokażę Ci, jak takiego Gema możesz stworzyć samodzielnie."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 155.0,
+          "text": "Wchodzimy w Gema, w miejsce, w którym możemy takie Gemy przeglądać."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 169.0,
+          "text": "Wchodzimy w Gema oferty, bo tak go sobie nazwałem, i wejdziemy właściwie w ustawienia tego Gema."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 169.0,
+      "end_seconds": 259.0,
+      "start_time": "00:02:49",
+      "end_time": "00:04:19",
+      "text": "I w tym Gemie opisałem, czym zajmuje się firma, którą reprezentuję, dodałem link do strony internetowej, żeby w ten sposób Gem mógł czerpać kontekst o tym, w imieniu kogo wysyłane są te oferty. Opisałem, co jest w załącznikach, które załączyłem do tego modelu. Napisałem też, co jest oczekiwane od takiego maila ofertowego, jaka powinna być struktura oferty, co powinno być w pierwszej sekcji, w drugiej sekcji, w kolejnych sekcjach itd., itd. Wszystkie te rzeczy, które chciałbym, żeby były w mailu ofertowym zawarte, można tutaj do instrukcji wrzucić. Można też jeszcze takiego Gema wesprzeć kolejnymi materiałami, które pomogą czerpać AI-owi właściwy kontekst. Na przykład, jeżeli macie przepracowane buyer persony w waszej firmie, albo segmenty klientów, albo macie wypisane mocne strony waszej firmy, albo mocne strony wybranych usług, wszystko to możesz do takiego modelu, do takiego Gema dołączyć, żeby treści ofertowe, treść oferty, która zostanie wyprodukowana, żeby ona była jeszcze bardziej dopasowana do waszego kontekstu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 183.0,
+          "text": "I w tym Gemie opisałem, czym zajmuje się firma, którą reprezentuję, dodałem link do strony internetowej, żeby w ten sposób Gem mógł czerpać kontekst o tym, w imieniu kogo wysyłane są te oferty."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 194.0,
+          "text": "Opisałem, co jest w załącznikach, które załączyłem do tego modelu."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 207.0,
+          "text": "Napisałem też, co jest oczekiwane od takiego maila ofertowego, jaka powinna być struktura oferty, co powinno być w pierwszej sekcji, w drugiej sekcji, w kolejnych sekcjach itd., itd."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 218.0,
+          "text": "Wszystkie te rzeczy, które chciałbym, żeby były w mailu ofertowym zawarte, można tutaj do instrukcji wrzucić."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 227.0,
+          "text": "Można też jeszcze takiego Gema wesprzeć kolejnymi materiałami, które pomogą czerpać AI-owi właściwy kontekst."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 259.0,
+          "text": "Na przykład, jeżeli macie przepracowane buyer persony w waszej firmie, albo segmenty klientów, albo macie wypisane mocne strony waszej firmy, albo mocne strony wybranych usług, wszystko to możesz do takiego modelu, do takiego Gema dołączyć, żeby treści ofertowe, treść oferty, która zostanie wyprodukowana, żeby ona była jeszcze bardziej dopasowana do waszego kontekstu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 259.0,
+      "end_seconds": 336.0,
+      "start_time": "00:04:19",
+      "end_time": "00:05:36",
+      "text": "I w ten sposób taki mail ofertowy powstanie, no ale powstanie mail ofertowy, to wszystko będzie w mailu, ale można to popchnąć jeszcze krok dalej. Możemy zamiast maila np. wysłać do kogoś ofertę w Loomie. W krótkim wideo, które też poruszaliśmy podczas tej części kursu. Zamiast samych treści w mailu możemy nagrać krótkie wideo, w którym opowiemy jak rozumiemy sytuację klienta, opowiemy, co na miejscu tego klienta byśmy zrobili, opowiemy o kolejnych krokach, pokażemy przykłady wybranych realizacji nagrywając wideo, na przykład pokazując przykład jakiegoś klienta podobnego do firmy, z którym właśnie rozmawiacie, możecie nie tylko wspomnieć o tej firmie, ale na przykład pokazać na tym wideo to case studies albo pokazać stronę internetową tej firmy. Video pod tym kątem będzie tworzyło dla was trochę więcej możliwości. Więc drugi sposób na stworzenie takiej oferty to nagranie oferty w Loomie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 277.0,
+          "text": "I w ten sposób taki mail ofertowy powstanie, no ale powstanie mail ofertowy, to wszystko będzie w mailu, ale można to popchnąć jeszcze krok dalej."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 284.0,
+          "text": "Możemy zamiast maila np. wysłać do kogoś ofertę w Loomie."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 289.0,
+          "text": "W krótkim wideo, które też poruszaliśmy podczas tej części kursu."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 321.0,
+          "text": "Zamiast samych treści w mailu możemy nagrać krótkie wideo, w którym opowiemy jak rozumiemy sytuację klienta, opowiemy, co na miejscu tego klienta byśmy zrobili, opowiemy o kolejnych krokach, pokażemy przykłady wybranych realizacji nagrywając wideo, na przykład pokazując przykład jakiegoś klienta podobnego do firmy, z którym właśnie rozmawiacie, możecie nie tylko wspomnieć o tej firmie, ale na przykład pokazać na tym wideo to case studies albo pokazać stronę internetową tej firmy."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 327.0,
+          "text": "Video pod tym kątem będzie tworzyło dla was trochę więcej możliwości."
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 336.0,
+          "text": "Więc drugi sposób na stworzenie takiej oferty to nagranie oferty w Loomie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 336.0,
+      "end_seconds": 424.0,
+      "start_time": "00:05:36",
+      "end_time": "00:07:04",
+      "text": "Można też zakładając, że ta propozycja, którą chcesz wysłać do tej konkretnej firmy będzie bardzo spersonalizowana albo po rozmowie okazało się, że masz bardzo dużo przemyśleń, to możesz dużą część tej oferty nagrać za pomocą trybu głosowego. Opowiedzieć o tym, co byś zrobił z tą firmą, opowiedzieć jak rozumiesz ich sytuację, opowiedzieć o nowych pomysłach, które w międzyczasie się pojawiły. W ten sposób też możesz taką ofertę stworzyć. I załóżmy jeszcze czwarty sposób. Chcielibyśmy, żeby ta oferta była przedstawiona nie w treści wiadomości, ale żeby była przedstawiona za pomocą slajdów. Za pomocą slajdów, ale takich slajdów, których nie będziemy ręcznie tworzyć. I tutaj z pomocą przychodzi kolejne narzędzie, czyli Gamma. Na początku pokażę Ci, jak takie narzędzie funkcjonuje, żebyśmy zobaczyli to sobie na przykładzie. I załóżmy, że to jest ta treść, którą ja bym chciał, żeby ona była pokazana na slajdach. Więc sobie tę treść skopiuję. W Gammie możemy podejść do tworzenia tego typu materiałów na kilka różnych sposobów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 354.0,
+          "text": "Można też zakładając, że ta propozycja, którą chcesz wysłać do tej konkretnej firmy będzie bardzo spersonalizowana albo po rozmowie okazało się, że masz bardzo dużo przemyśleń, to możesz dużą część tej oferty nagrać za pomocą trybu głosowego."
+        },
+        {
+          "start_seconds": 354.0,
+          "end_seconds": 365.0,
+          "text": "Opowiedzieć o tym, co byś zrobił z tą firmą, opowiedzieć jak rozumiesz ich sytuację, opowiedzieć o nowych pomysłach, które w międzyczasie się pojawiły."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 368.0,
+          "text": "W ten sposób też możesz taką ofertę stworzyć."
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 372.0,
+          "text": "I załóżmy jeszcze czwarty sposób."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 383.0,
+          "text": "Chcielibyśmy, żeby ta oferta była przedstawiona nie w treści wiadomości, ale żeby była przedstawiona za pomocą slajdów."
+        },
+        {
+          "start_seconds": 383.0,
+          "end_seconds": 389.0,
+          "text": "Za pomocą slajdów, ale takich slajdów, których nie będziemy ręcznie tworzyć."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 394.0,
+          "text": "I tutaj z pomocą przychodzi kolejne narzędzie, czyli Gamma."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 404.0,
+          "text": "Na początku pokażę Ci, jak takie narzędzie funkcjonuje, żebyśmy zobaczyli to sobie na przykładzie."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 413.0,
+          "text": "I załóżmy, że to jest ta treść, którą ja bym chciał, żeby ona była pokazana na slajdach."
+        },
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 417.0,
+          "text": "Więc sobie tę treść skopiuję."
+        },
+        {
+          "start_seconds": 417.0,
+          "end_seconds": 424.0,
+          "text": "W Gammie możemy podejść do tworzenia tego typu materiałów na kilka różnych sposobów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 424.0,
+      "end_seconds": 510.0,
+      "start_time": "00:07:04",
+      "end_time": "00:08:30",
+      "text": "Załóżmy, że ja chcę zacząć od wklejenia samego tekstu. Możemy tutaj sobie wybrać układ, który nas interesuje, czy to będzie prezentacja, czy dokument, czy może strona internetowa, jaki ma być format tych slajdów. I załóżmy, że te ustawienia, które tutaj wybraliśmy są OK. Tutaj możemy jeszcze wybrać, jak chcemy do tego tekstu, który wkleiliśmy podejść. Czy chcemy, żeby na przykład Gamma skróciła, przerobiła ten tekst, czy może na przykład chcemy, żeby ten tekst został dokładnie taki, jakim go wkleiliśmy. Ja wybieram tę opcję i przechodzimy dalej. Tutaj wkleił nam się, przeszliśmy do kolejnego okna. Tutaj możemy wybrać język oferty. Możemy znowu wybrać podejście do tekstu, czy on ma być dokładnie taki jaki wkleiliśmy, czy może chcemy, żeby na przykład AI go skondensowało.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 424.0,
+          "end_seconds": 430.0,
+          "text": "Załóżmy, że ja chcę zacząć od wklejenia samego tekstu."
+        },
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 445.0,
+          "text": "Możemy tutaj sobie wybrać układ, który nas interesuje, czy to będzie prezentacja, czy dokument, czy może strona internetowa, jaki ma być format tych slajdów."
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 452.0,
+          "text": "I załóżmy, że te ustawienia, które tutaj wybraliśmy są OK."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 463.0,
+          "text": "Tutaj możemy jeszcze wybrać, jak chcemy do tego tekstu, który wkleiliśmy podejść."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 476.0,
+          "text": "Czy chcemy, żeby na przykład Gamma skróciła, przerobiła ten tekst, czy może na przykład chcemy, żeby ten tekst został dokładnie taki, jakim go wkleiliśmy."
+        },
+        {
+          "start_seconds": 476.0,
+          "end_seconds": 488.0,
+          "text": "Ja wybieram tę opcję i przechodzimy dalej."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 497.0,
+          "text": "Tutaj wkleił nam się, przeszliśmy do kolejnego okna."
+        },
+        {
+          "start_seconds": 497.0,
+          "end_seconds": 500.0,
+          "text": "Tutaj możemy wybrać język oferty."
+        },
+        {
+          "start_seconds": 500.0,
+          "end_seconds": 510.0,
+          "text": "Możemy znowu wybrać podejście do tekstu, czy on ma być dokładnie taki jaki wkleiliśmy, czy może chcemy, żeby na przykład AI go skondensowało."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 510.0,
+      "end_seconds": 595.0,
+      "start_time": "00:08:30",
+      "end_time": "00:09:55",
+      "text": "Tutaj możemy też wybrać formę wizualną takiej prezentacji. Do form wizualnych jeszcze wrócę pod koniec tego nagrania. I gdy klikniemy „card-by-card”, no to Gamma podzieliła nam tekst na slajdy. Możemy sobie przejrzeć, jak to wygląda, co będzie na konkretnych slajdach. Jeżeli stwierdzimy, że to, co Gamma zaproponowała jest ok, to możemy sobie wtedy kliknąć „generate” i wtedy zostanie przygotowana taka wersja slajdów. Ja takie slajdy już przygotowałem wcześniej, żeby nie tracić, drogi uczestniku kursu, Twojego czasu na oglądanie tego, jak te slajdy się tworzą, to od razu pokażę Ci efekt końcowy. To może trwać od kilkunastu do kilkudziesięciu sekund. To jest to, co Gamma przygotowała. Te slajdy wyglądają w taki sposób. To, o czym warto pamiętać, jak będziesz korzystał na co dzień z tego narzędzia, to po pierwsze, jeżeli chodzi o dobór zdjęć, o dobór grafik, z tym różnie bywa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 516.0,
+          "text": "Tutaj możemy też wybrać formę wizualną takiej prezentacji."
+        },
+        {
+          "start_seconds": 516.0,
+          "end_seconds": 523.0,
+          "text": "Do form wizualnych jeszcze wrócę pod koniec tego nagrania."
+        },
+        {
+          "start_seconds": 523.0,
+          "end_seconds": 535.0,
+          "text": "I gdy klikniemy „card-by-card”, no to Gamma podzieliła nam tekst na slajdy."
+        },
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 540.0,
+          "text": "Możemy sobie przejrzeć, jak to wygląda, co będzie na konkretnych slajdach."
+        },
+        {
+          "start_seconds": 540.0,
+          "end_seconds": 555.0,
+          "text": "Jeżeli stwierdzimy, że to, co Gamma zaproponowała jest ok, to możemy sobie wtedy kliknąć „generate” i wtedy zostanie przygotowana taka wersja slajdów."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 569.0,
+          "text": "Ja takie slajdy już przygotowałem wcześniej, żeby nie tracić, drogi uczestniku kursu, Twojego czasu na oglądanie tego, jak te slajdy się tworzą, to od razu pokażę Ci efekt końcowy."
+        },
+        {
+          "start_seconds": 569.0,
+          "end_seconds": 572.0,
+          "text": "To może trwać od kilkunastu do kilkudziesięciu sekund."
+        },
+        {
+          "start_seconds": 572.0,
+          "end_seconds": 577.0,
+          "text": "To jest to, co Gamma przygotowała."
+        },
+        {
+          "start_seconds": 577.0,
+          "end_seconds": 582.0,
+          "text": "Te slajdy wyglądają w taki sposób."
+        },
+        {
+          "start_seconds": 582.0,
+          "end_seconds": 595.0,
+          "text": "To, o czym warto pamiętać, jak będziesz korzystał na co dzień z tego narzędzia, to po pierwsze, jeżeli chodzi o dobór zdjęć, o dobór grafik, z tym różnie bywa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 595.0,
+      "end_seconds": 680.0,
+      "start_time": "00:09:55",
+      "end_time": "00:11:20",
+      "text": "Większość zdjęć, które proponuje Gamma automatycznie, większość jest okej, ale to 10-20%, to czasami trzeba poprawić, poprosić Gammę, żeby takie zdjęcie zmieniła. Na coś innego, co według nas będzie pasowało lepiej. Można też poprosić Gammę o to, żeby za nas edytowała wybrane slajdy. Na przykład jeżeli stwierdzimy, że w tym miejscu chcielibyśmy, żeby było więcej nie tyle o przychodach, co o zyskach albo żeby było więcej o uwolnieniu czasu, no to w ten sposób możemy poprosić AI, żeby właśnie takiej zmiany dokonała, żeby w tym kontekście ten slajd zmieniła. Jak to działa, raz lepiej, raz gorzej, jak to będzie działało u Ciebie, no to już w zależności od tego, co będziesz chciał zmieniać i w jaki sposób będziesz z tego korzystał, czyli po prostu do potestowania. Ostatnia rzecz związana z Gammą to to, że ta jakość wizualna tych slajdów. To co ja teraz stworzyłem było stworzone bezpośrednio z gotowego szablonu, który już wcześniej w Gammie był wgrany przez twórców tego narzędzia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 595.0,
+          "end_seconds": 612.0,
+          "text": "Większość zdjęć, które proponuje Gamma automatycznie, większość jest okej, ale to 10-20%, to czasami trzeba poprawić, poprosić Gammę, żeby takie zdjęcie zmieniła."
+        },
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 620.0,
+          "text": "Na coś innego, co według nas będzie pasowało lepiej."
+        },
+        {
+          "start_seconds": 620.0,
+          "end_seconds": 627.0,
+          "text": "Można też poprosić Gammę o to, żeby za nas edytowała wybrane slajdy."
+        },
+        {
+          "start_seconds": 627.0,
+          "end_seconds": 649.0,
+          "text": "Na przykład jeżeli stwierdzimy, że w tym miejscu chcielibyśmy, żeby było więcej nie tyle o przychodach, co o zyskach albo żeby było więcej o uwolnieniu czasu, no to w ten sposób możemy poprosić AI, żeby właśnie takiej zmiany dokonała, żeby w tym kontekście ten slajd zmieniła."
+        },
+        {
+          "start_seconds": 649.0,
+          "end_seconds": 661.0,
+          "text": "Jak to działa, raz lepiej, raz gorzej, jak to będzie działało u Ciebie, no to już w zależności od tego, co będziesz chciał zmieniać i w jaki sposób będziesz z tego korzystał, czyli po prostu do potestowania."
+        },
+        {
+          "start_seconds": 661.0,
+          "end_seconds": 669.0,
+          "text": "Ostatnia rzecz związana z Gammą to to, że ta jakość wizualna tych slajdów."
+        },
+        {
+          "start_seconds": 669.0,
+          "end_seconds": 680.0,
+          "text": "To co ja teraz stworzyłem było stworzone bezpośrednio z gotowego szablonu, który już wcześniej w Gammie był wgrany przez twórców tego narzędzia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 680.0,
+      "end_seconds": 766.0,
+      "start_time": "00:11:20",
+      "end_time": "00:12:46",
+      "text": "To według mnie wygląda schludnie, ale to nie wygląda tak dobrze, jak nasza prezentacja tworzona przez naszego grafika. No i co w takiej sytuacji zrobić? Jeżeli jest tak, że chcielibyście w waszej firmie wysyłać slajdy ofertowe, ale nie macie ładnego wzoru slajdów, no to dużo nie tracicie, jeżeli będziecie korzystali z tych slajdów, które są w Gammie. Ale jest też tak, że Gamma pozwala na tworzenie własnych slajdów, własnych wzorów wizualnych i na Twoim miejscu, to jest dokładnie to, od czego bym zaczął korzystanie z tego narzędzia, czyli jeżeli masz grafika, współpracujesz z jakimś grafikiem, poproś go, żeby poświęcił godzinę czasu na to, żeby wyklikać ładny szablon dostosowany do waszej firmy. Jeżeli efekt tego cię zadowoli, korzystaj dalej z Gammy, jeżeli cię nie zadowoli, no to być może jest tak, że trzeba jeszcze poczekać kilka miesięcy na to, aż te wzory wizualne w Gammie będą trochę lepsze. I gdy już masz ten kształt slajdów, który Cię interesuje, to możesz go udostępnić. Możesz go udostępnić jako po prostu np. PDF, jako wersję w Google Slides. Możesz też udostępnić jako link.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 680.0,
+          "end_seconds": 691.0,
+          "text": "To według mnie wygląda schludnie, ale to nie wygląda tak dobrze, jak nasza prezentacja tworzona przez naszego grafika."
+        },
+        {
+          "start_seconds": 691.0,
+          "end_seconds": 693.0,
+          "text": "No i co w takiej sytuacji zrobić?"
+        },
+        {
+          "start_seconds": 693.0,
+          "end_seconds": 707.0,
+          "text": "Jeżeli jest tak, że chcielibyście w waszej firmie wysyłać slajdy ofertowe, ale nie macie ładnego wzoru slajdów, no to dużo nie tracicie, jeżeli będziecie korzystali z tych slajdów, które są w Gammie."
+        },
+        {
+          "start_seconds": 707.0,
+          "end_seconds": 732.0,
+          "text": "Ale jest też tak, że Gamma pozwala na tworzenie własnych slajdów, własnych wzorów wizualnych i na Twoim miejscu, to jest dokładnie to, od czego bym zaczął korzystanie z tego narzędzia, czyli jeżeli masz grafika, współpracujesz z jakimś grafikiem, poproś go, żeby poświęcił godzinę czasu na to, żeby wyklikać ładny szablon dostosowany do waszej firmy."
+        },
+        {
+          "start_seconds": 732.0,
+          "end_seconds": 745.0,
+          "text": "Jeżeli efekt tego cię zadowoli, korzystaj dalej z Gammy, jeżeli cię nie zadowoli, no to być może jest tak, że trzeba jeszcze poczekać kilka miesięcy na to, aż te wzory wizualne w Gammie będą trochę lepsze."
+        },
+        {
+          "start_seconds": 745.0,
+          "end_seconds": 752.0,
+          "text": "I gdy już masz ten kształt slajdów, który Cię interesuje, to możesz go udostępnić."
+        },
+        {
+          "start_seconds": 752.0,
+          "end_seconds": 760.0,
+          "text": "Możesz go udostępnić jako po prostu np. PDF, jako wersję w Google Slides."
+        },
+        {
+          "start_seconds": 760.0,
+          "end_seconds": 766.0,
+          "text": "Możesz też udostępnić jako link."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 766.0,
+      "end_seconds": 832.0,
+      "start_time": "00:12:46",
+      "end_time": "00:13:52",
+      "text": "Jeżeli chcesz przetestować Gammę, to wersja bezpłatna w zupełności ci wystarczy. Względnie dużo można potestować na tej bezpłatnej wersji. Na przykład te slajdy, które ja stworzyłem i kilka innych prezentacji, one wszystkie były tworzone na bezpłatnej wersji, więc nie musisz się bać tego, że najpierw musisz zacząć płacić za to narzędzie, żeby przekonać się do tego, czy ono w ogóle będzie się dobrze sprawdzało w twojej sytuacji. Więc jeżeli chcesz, żeby w twojej firmie oferty były tworzone szybciej albo żeby były bardziej spersonalizowane, albo jedno i drugie, to na ten moment AI daje Ci kilka różnych możliwości. Możesz stworzyć sobie Gema, który będzie tworzył treści ofertowe do Twoich maili. Możesz tworzyć te maile ofertowe za pomocą trybu głosowego. Możesz przedstawiać oferty za pomocą nagrania w Loomie. Możesz też tworzyć takie slajdy w Gammie. Masz kilka różnych możliwości. Wybierz tę wersję, z którą czujesz się najlepiej i zacznij z niej korzystać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 766.0,
+          "end_seconds": 771.0,
+          "text": "Jeżeli chcesz przetestować Gammę, to wersja bezpłatna w zupełności ci wystarczy."
+        },
+        {
+          "start_seconds": 771.0,
+          "end_seconds": 776.0,
+          "text": "Względnie dużo można potestować na tej bezpłatnej wersji."
+        },
+        {
+          "start_seconds": 776.0,
+          "end_seconds": 793.0,
+          "text": "Na przykład te slajdy, które ja stworzyłem i kilka innych prezentacji, one wszystkie były tworzone na bezpłatnej wersji, więc nie musisz się bać tego, że najpierw musisz zacząć płacić za to narzędzie, żeby przekonać się do tego, czy ono w ogóle będzie się dobrze sprawdzało w twojej sytuacji."
+        },
+        {
+          "start_seconds": 793.0,
+          "end_seconds": 807.0,
+          "text": "Więc jeżeli chcesz, żeby w twojej firmie oferty były tworzone szybciej albo żeby były bardziej spersonalizowane, albo jedno i drugie, to na ten moment AI daje Ci kilka różnych możliwości."
+        },
+        {
+          "start_seconds": 807.0,
+          "end_seconds": 814.0,
+          "text": "Możesz stworzyć sobie Gema, który będzie tworzył treści ofertowe do Twoich maili."
+        },
+        {
+          "start_seconds": 814.0,
+          "end_seconds": 818.0,
+          "text": "Możesz tworzyć te maile ofertowe za pomocą trybu głosowego."
+        },
+        {
+          "start_seconds": 818.0,
+          "end_seconds": 822.0,
+          "text": "Możesz przedstawiać oferty za pomocą nagrania w Loomie."
+        },
+        {
+          "start_seconds": 822.0,
+          "end_seconds": 825.0,
+          "text": "Możesz też tworzyć takie slajdy w Gammie."
+        },
+        {
+          "start_seconds": 825.0,
+          "end_seconds": 827.0,
+          "text": "Masz kilka różnych możliwości."
+        },
+        {
+          "start_seconds": 827.0,
+          "end_seconds": 832.0,
+          "text": "Wybierz tę wersję, z którą czujesz się najlepiej i zacznij z niej korzystać."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Dubbing.txt",
+    "chunks_number": 5,
+    "segments_source_count": 67
+  },
+  "chunking_config": {
+    "initial_segments": 67,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Czy wyobrażasz sobie, że nagrywasz film po polsku, a kilka minut później możesz mówić w wersji po angielsku, hiszpańsku, a nawet japońsku? Twoim głosem, w twoim stylu i z zachowaniem emocji, intonacji i timingu. Brzmi jak produkcja z Hollywood? To Eleven Labs Dubbing. Narzędzie, które łamie bariery językowe i otwiera drzwi na świat dla każdego. Na czym polega Dubbing AI? To inteligentne tłumaczenie nagrań audio lub wideo na inne języki. Przy zachowaniu stylu i barwy oryginalnego głosu, również sklonowanego, pauz i emocji mówcy, naturalnego tempa i brzmienia wypowiedzi. Wrzucasz film lub nagranie, a narzędzie dubbing od Eleven Labs rozpoznaje język, rozdziela głosy, tłumaczy treść i generuje nową wersję audio. Tak jakby tą samą wypowiedź nagrano w innym języku, z tą samą energią. Ale pamiętaj, to Ty decydujesz o ostatecznym efekcie. Możesz poprawić tekst, potwierdzić z ekspertem językowym jakość tłumaczenia, zmienić timing. Wszystko jest w Twoich rękach, w jednym projekcie. Dubbing to narzędzie, które pomaga Ci osiągnąć profesjonalny efekt szybciej. Ale to Ty nadajesz mu charakter, bo najlepsze efekty powstają tam, gdzie AI współpracuje razem z Tobą.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 16.0,
+          "text": "Czy wyobrażasz sobie, że nagrywasz film po polsku, a kilka minut później możesz mówić w wersji po angielsku, hiszpańsku, a nawet japońsku?"
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 22.0,
+          "text": "Twoim głosem, w twoim stylu i z zachowaniem emocji, intonacji i timingu."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 25.0,
+          "text": "Brzmi jak produkcja z Hollywood?"
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 27.0,
+          "text": "To Eleven Labs Dubbing."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 33.0,
+          "text": "Narzędzie, które łamie bariery językowe i otwiera drzwi na świat dla każdego."
+        },
+        {
+          "start_seconds": 33.0,
+          "end_seconds": 35.0,
+          "text": "Na czym polega Dubbing AI?"
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 40.0,
+          "text": "To inteligentne tłumaczenie nagrań audio lub wideo na inne języki."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 51.0,
+          "text": "Przy zachowaniu stylu i barwy oryginalnego głosu, również sklonowanego, pauz i emocji mówcy, naturalnego tempa i brzmienia wypowiedzi."
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 62.0,
+          "text": "Wrzucasz film lub nagranie, a narzędzie dubbing od Eleven Labs rozpoznaje język, rozdziela głosy, tłumaczy treść i generuje nową wersję audio."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 67.0,
+          "text": "Tak jakby tą samą wypowiedź nagrano w innym języku, z tą samą energią."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 72.0,
+          "text": "Ale pamiętaj, to Ty decydujesz o ostatecznym efekcie."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 79.0,
+          "text": "Możesz poprawić tekst, potwierdzić z ekspertem językowym jakość tłumaczenia, zmienić timing."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 82.0,
+          "text": "Wszystko jest w Twoich rękach, w jednym projekcie."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 87.0,
+          "text": "Dubbing to narzędzie, które pomaga Ci osiągnąć profesjonalny efekt szybciej."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 95.0,
+          "text": "Ale to Ty nadajesz mu charakter, bo najlepsze efekty powstają tam, gdzie AI współpracuje razem z Tobą."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:02",
+      "text": "Dlaczego warto wypróbować narzędzie Dubbing od Eleven Labs? Bo Dubbing nie brzmi jak syntezator głosowy. Brzmi jak Ty, tylko w innym języku. Nie potrzebujesz studia, aktorów i budżetu filmowego. Dubbingujesz całe filmy, webinary, tiktoki, kursy, podcasty, reklamy i zostajesz zrozumiany na całym świecie. Powiem Ci teraz, co możesz zyskać dubbingując swoje treści. Masz produkt, który działa lokalnie? Dubbing pozwala Ci sprzedać tę samą ofertę na nowym rynku. Bez zmieniania strategii. Twoje wideo sprzedażowe, onboarding klienta czy case study, może zacząć pracować na Ciebie w Niemczech, we Francji czy tam, gdzie już jest jutro, czyli w Tokio. To nie nowa kampania. To ta sama kampania, ale z nowym życiem. Większy zasięg, nowe rynki, spójna komunikacja marki w wielu językach. A może jesteś specjalistą ds. marketingu, kontentu czy wideo? Na pewno tworzysz storytelling, który działa. Z dubbingiem AI możesz sprawdzić, jak brzmi Twoja historia w innych językach, zanim ruszysz z kampanią. Może masz pięć wersji spotu reklamowego lub viralowego reelsa. Porównaj reakcje widzów z różnych krajów. Testuj, optymalizuj, skaluj.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 99.0,
+          "text": "Dlaczego warto wypróbować narzędzie Dubbing od Eleven Labs?"
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 101.0,
+          "text": "Bo Dubbing nie brzmi jak syntezator głosowy."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 105.0,
+          "text": "Brzmi jak Ty, tylko w innym języku."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 110.0,
+          "text": "Nie potrzebujesz studia, aktorów i budżetu filmowego."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 119.0,
+          "text": "Dubbingujesz całe filmy, webinary, tiktoki, kursy, podcasty, reklamy i zostajesz zrozumiany na całym świecie."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 122.0,
+          "text": "Powiem Ci teraz, co możesz zyskać dubbingując swoje treści."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 124.0,
+          "text": "Masz produkt, który działa lokalnie?"
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 129.0,
+          "text": "Dubbing pozwala Ci sprzedać tę samą ofertę na nowym rynku."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 131.0,
+          "text": "Bez zmieniania strategii."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 142.0,
+          "text": "Twoje wideo sprzedażowe, onboarding klienta czy case study, może zacząć pracować na Ciebie w Niemczech, we Francji czy tam, gdzie już jest jutro, czyli w Tokio."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 144.0,
+          "text": "To nie nowa kampania."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 149.0,
+          "text": "To ta sama kampania, ale z nowym życiem."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 154.0,
+          "text": "Większy zasięg, nowe rynki, spójna komunikacja marki w wielu językach."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 159.0,
+          "text": "A może jesteś specjalistą ds. marketingu, kontentu czy wideo?"
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 161.0,
+          "text": "Na pewno tworzysz storytelling, który działa."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 170.0,
+          "text": "Z dubbingiem AI możesz sprawdzić, jak brzmi Twoja historia w innych językach, zanim ruszysz z kampanią."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 175.0,
+          "text": "Może masz pięć wersji spotu reklamowego lub viralowego reelsa."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 178.0,
+          "text": "Porównaj reakcje widzów z różnych krajów."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 182.0,
+          "text": "Testuj, optymalizuj, skaluj."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 272.0,
+      "start_time": "00:03:02",
+      "end_time": "00:04:32",
+      "text": "Dubbing od Eleven Labs to szybsze iteracje, większe zaangażowanie, konkretne wyniki kampanii globalnej. A co dla edukatorów, trenerów czy twórców kursów? Nagranie webinaru, szkolenia BHP czy instrukcji obsługi, może być używane w wielu krajach tej samej organizacji. Z dubbingiem zrobisz je w wersji dla np. Ukrainy, Czech czy Litwy bez potrzeby tworzenia wszystkiego od nowa. Uczniowie i słuchacze dostają treści dopasowane językowo, emocjonalnie i kulturowo. Globalne podejście to większa dostępność wiedzy, lepsze zaangażowanie, efektywna skalowalność edukacji. Może jesteś niezależnym twórcą aplikacji lub gier. Możesz przetestować jak działa Twoja gra po hiszpańsku, niemiecku czy japońsku, bez angażowania całych zespołów lokalizacyjnych. Dialogi Twoich postaci mogą teraz mówić głosem oryginału, ale w dowolnym języku. Wersja demo, trailer, komunikaty w grze. Wszystko staje się natywne dla odbiorcy, gdziekolwiek jesteś. Głębsze zanurzenie gracza, tańsze testy, szybsze wejście na nowe rynki. Dubbing w Eleven Labs to nie tylko tłumaczenie. To technologiczna supermoc, dzięki której Twój głos, Twoje idee i Twoja marka przekraczają granice, języki i kontynenty. Bez barier i bez wymówek.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 190.0,
+          "text": "Dubbing od Eleven Labs to szybsze iteracje, większe zaangażowanie, konkretne wyniki kampanii globalnej."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 194.0,
+          "text": "A co dla edukatorów, trenerów czy twórców kursów?"
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 205.0,
+          "text": "Nagranie webinaru, szkolenia BHP czy instrukcji obsługi, może być używane w wielu krajach tej samej organizacji."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 214.0,
+          "text": "Z dubbingiem zrobisz je w wersji dla np. Ukrainy, Czech czy Litwy bez potrzeby tworzenia wszystkiego od nowa."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 220.0,
+          "text": "Uczniowie i słuchacze dostają treści dopasowane językowo, emocjonalnie i kulturowo."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 227.0,
+          "text": "Globalne podejście to większa dostępność wiedzy, lepsze zaangażowanie, efektywna skalowalność edukacji."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 231.0,
+          "text": "Może jesteś niezależnym twórcą aplikacji lub gier."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 239.0,
+          "text": "Możesz przetestować jak działa Twoja gra po hiszpańsku, niemiecku czy japońsku, bez angażowania całych zespołów lokalizacyjnych."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 244.0,
+          "text": "Dialogi Twoich postaci mogą teraz mówić głosem oryginału, ale w dowolnym języku."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 247.0,
+          "text": "Wersja demo, trailer, komunikaty w grze."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 253.0,
+          "text": "Wszystko staje się natywne dla odbiorcy, gdziekolwiek jesteś."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 258.0,
+          "text": "Głębsze zanurzenie gracza, tańsze testy, szybsze wejście na nowe rynki."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 261.0,
+          "text": "Dubbing w Eleven Labs to nie tylko tłumaczenie."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 270.0,
+          "text": "To technologiczna supermoc, dzięki której Twój głos, Twoje idee i Twoja marka przekraczają granice, języki i kontynenty."
+        },
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 272.0,
+          "text": "Bez barier i bez wymówek."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 272.0,
+      "end_seconds": 356.0,
+      "start_time": "00:04:32",
+      "end_time": "00:05:56",
+      "text": "Nie wiem, czy wiesz, podcaster i naukowiec Lex Friedman przeprowadził w ostatnich miesiącach wywiady. Między innymi z prezydentem Zełenskim, prezydentem Argentyny, czy też z indyjskim politykiem i premierem Indii, Modi. Dzięki Eleven Labs możesz odsłuchać te rozmowy w wielu językach, z tymi samymi głosami, z tym samym przekazem. Podczas targów Computex w czerwcu ubiegłego roku CEO NVIDIA wystąpił zarówno po angielsku, jak i po mandaryńsku, korzystając z technologii Eleven Labs. To rewolucyjne rozwiązanie pokazuje, że przemówienia też mogą być dostępne w wielu językach i bez kompromisów. Albo na pewno słyszałeś o MrBeast, znanym z epickich wyzwań i ogromnych produkcji wideo. On także korzysta z Eleven Labs. W jego filmach lokalizacje generowane głosem AI wprowadzają tempo, emocje i profesjonalny przekaz, bez względu na język czy styl. To przykład, jak globalny twórca może zachować charakter i energię swojego przekazu, jednocześnie skalując zasięg na międzynarodową widownię. A twórca podróżniczy, Drew Binsky, wykorzystuje dubbing od Eleven Labs, by dubbingować swoje filmy podróżnicze, dzięki czemu jego treści nabrały zasięgu o dodatkowe miliony odsłon. A z polskiego podwórka? W tym roku współpracowaliśmy także z polską prezydencją w Radzie Unii Europejskiej.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 278.0,
+          "text": "Nie wiem, czy wiesz, podcaster i naukowiec Lex Friedman przeprowadził w ostatnich miesiącach wywiady."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 285.0,
+          "text": "Między innymi z prezydentem Zełenskim, prezydentem Argentyny, czy też z indyjskim politykiem i premierem Indii, Modi."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 293.0,
+          "text": "Dzięki Eleven Labs możesz odsłuchać te rozmowy w wielu językach, z tymi samymi głosami, z tym samym przekazem."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 303.0,
+          "text": "Podczas targów Computex w czerwcu ubiegłego roku CEO NVIDIA wystąpił zarówno po angielsku, jak i po mandaryńsku, korzystając z technologii Eleven Labs."
+        },
+        {
+          "start_seconds": 303.0,
+          "end_seconds": 311.0,
+          "text": "To rewolucyjne rozwiązanie pokazuje, że przemówienia też mogą być dostępne w wielu językach i bez kompromisów."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 317.0,
+          "text": "Albo na pewno słyszałeś o MrBeast, znanym z epickich wyzwań i ogromnych produkcji wideo."
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 320.0,
+          "text": "On także korzysta z Eleven Labs."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 329.0,
+          "text": "W jego filmach lokalizacje generowane głosem AI wprowadzają tempo, emocje i profesjonalny przekaz, bez względu na język czy styl."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 338.0,
+          "text": "To przykład, jak globalny twórca może zachować charakter i energię swojego przekazu, jednocześnie skalując zasięg na międzynarodową widownię."
+        },
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 350.0,
+          "text": "A twórca podróżniczy, Drew Binsky, wykorzystuje dubbing od Eleven Labs, by dubbingować swoje filmy podróżnicze, dzięki czemu jego treści nabrały zasięgu o dodatkowe miliony odsłon."
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 351.0,
+          "text": "A z polskiego podwórka?"
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 356.0,
+          "text": "W tym roku współpracowaliśmy także z polską prezydencją w Radzie Unii Europejskiej."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 356.0,
+      "end_seconds": 411.0,
+      "start_time": "00:05:56",
+      "end_time": "00:06:51",
+      "text": "Nasza technologia wspierała dostępność i innowacyjność przekazu, umożliwiając tłumaczenie i dubbing przemówień europejskich ministrów w języku angielskim, francuskim i polskim, zachowując ten sam głos i emocje polityków. Szanowni Państwo, to wielkie, tak naprawdę historyczne wydarzenie. Dubbing Eleven Labs to nie tylko narzędzie do komunikacji, ale i pomost między kulturami, który pozwala Polsce mówić jednym, spójnym głosem do całej Europy i świata. Bo kiedy głos staje się uniwersalny, przekaz nie ma granic. Na co więc czekasz? Nie szukaj wymówek, rób dubbing, przyjacielu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 373.0,
+          "text": "Nasza technologia wspierała dostępność i innowacyjność przekazu, umożliwiając tłumaczenie i dubbing przemówień europejskich ministrów w języku angielskim, francuskim i polskim, zachowując ten sam głos i emocje polityków."
+        },
+        {
+          "start_seconds": 373.0,
+          "end_seconds": 389.0,
+          "text": "Szanowni Państwo, to wielkie, tak naprawdę historyczne wydarzenie."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 400.0,
+          "text": "Dubbing Eleven Labs to nie tylko narzędzie do komunikacji, ale i pomost między kulturami, który pozwala Polsce mówić jednym, spójnym głosem do całej Europy i świata."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 404.0,
+          "text": "Bo kiedy głos staje się uniwersalny, przekaz nie ma granic."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 406.0,
+          "text": "Na co więc czekasz?"
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 411.0,
+          "text": "Nie szukaj wymówek, rób dubbing, przyjacielu."
+        }
+      ]
+    }
+  ]
+}

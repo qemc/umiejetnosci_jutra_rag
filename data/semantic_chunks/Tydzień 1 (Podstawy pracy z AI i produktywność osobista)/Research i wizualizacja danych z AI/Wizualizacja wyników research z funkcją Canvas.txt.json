@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Research i wizualizacja danych z AI",
+    "video_name": "Wizualizacja wyników research z funkcją Canvas.txt",
+    "chunks_number": 5,
+    "segments_source_count": 48
+  },
+  "chunking_config": {
+    "initial_segments": 48,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Pokażę Wam teraz, co możemy zrobić z takim gotowym raportem, wykorzystując narzędzie Google Canvas. Chciałbym zweryfikowaną analizę zaprezentować do zarządu. Raport udostępnić w przejrzystej formie całej mojej firmie, w postaci wewnętrznej strony internetowej. Jednym kliknięciem mogę w tej chwili przejść do narzędzia Canvas, w którym w kilka minut automatycznie stworzę infografikę z podsumowaniem dokumentu i stroną internetową. Canvas w Gemini to taka cyfrowa tablica, na której możecie tworzyć i edytować tekst, strony internetowe, aplikacje czy infografiki za pomocą prostych poleceń tekstowych. Spójrzcie, jak działa to w praktyce. Nasza strona jest już gotowa. Gemini w Canvas napisał dla nas kod strony w HTML-u oraz możemy zobaczyć podgląd, jak wygląda ona na żywo. W ramach strony mamy kilka zakładek podsumowujących najważniejsze wnioski z raportu. Na początek rekomendacja strategiczna, następnie interaktywne porównanie atrakcyjności rynków, zarówno wzrost, jak i perspektywę budownictwa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "Pokażę Wam teraz, co możemy zrobić z takim gotowym raportem, wykorzystując narzędzie Google Canvas."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 18.0,
+          "text": "Chciałbym zweryfikowaną analizę zaprezentować do zarządu."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 24.0,
+          "text": "Raport udostępnić w przejrzystej formie całej mojej firmie, w postaci wewnętrznej strony internetowej."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 38.0,
+          "text": "Jednym kliknięciem mogę w tej chwili przejść do narzędzia Canvas, w którym w kilka minut automatycznie stworzę infografikę z podsumowaniem dokumentu i stroną internetową."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 50.0,
+          "text": "Canvas w Gemini to taka cyfrowa tablica, na której możecie tworzyć i edytować tekst, strony internetowe, aplikacje czy infografiki za pomocą prostych poleceń tekstowych."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 55.0,
+          "text": "Spójrzcie, jak działa to w praktyce."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 59.0,
+          "text": "Nasza strona jest już gotowa."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 72.0,
+          "text": "Gemini w Canvas napisał dla nas kod strony w HTML-u oraz możemy zobaczyć podgląd, jak wygląda ona na żywo."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 77.0,
+          "text": "W ramach strony mamy kilka zakładek podsumowujących najważniejsze wnioski z raportu."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 91.0,
+          "text": "Na początek rekomendacja strategiczna, następnie interaktywne porównanie atrakcyjności rynków, zarówno wzrost, jak i perspektywę budownictwa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:31",
+      "end_time": "00:03:01",
+      "text": "Następnie podsumowanie głównych motorów napędowych, głównych wyzwań rynkowych oraz szczegółową interaktywną analizę dla każdego z rynków. Taka strona świetnie przyda się jako przejrzyste podsumowanie informacji, które możemy zamieścić na wewnętrznych serwerach w swojej firmie, aby każdy miał dostęp do przeglądu najważniejszych informacji. Narzędzie samo zaprojektowało strukturę strony, rozmieściło treści i zakodowało całość w HTML-u. Także możemy bezpośrednio zamieścić stronę na naszym serwerze, pobierając plik HTML. Możemy również dokonać zmiany w wyglądzie i funkcjonalności strony za pomocą poleceń tekstowych. Spróbujmy dodać asystenta Gemini, z którym będziemy mogli porozmawiać na temat treści zawartych na stronie. Wpiszę proste polecenie. Dodaj asystenta Gemini na stronie, z którym mogę porozmawiać o treściach zawartych na stronie. Widzę, że już na stronie pojawił się nasz interaktywny asystent. Zobaczmy, jak działa w praktyce. Klikając na chmurkę w prawym górnym rogu mogę zapytać asystenta o treści zawarte na stronie. Spytajmy, który rynek jest najbardziej stabilny.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 101.0,
+          "text": "Następnie podsumowanie głównych motorów napędowych, głównych wyzwań rynkowych oraz szczegółową interaktywną analizę dla każdego z rynków."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 115.0,
+          "text": "Taka strona świetnie przyda się jako przejrzyste podsumowanie informacji, które możemy zamieścić na wewnętrznych serwerach w swojej firmie, aby każdy miał dostęp do przeglądu najważniejszych informacji."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 123.0,
+          "text": "Narzędzie samo zaprojektowało strukturę strony, rozmieściło treści i zakodowało całość w HTML-u."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 129.0,
+          "text": "Także możemy bezpośrednio zamieścić stronę na naszym serwerze, pobierając plik HTML."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 136.0,
+          "text": "Możemy również dokonać zmiany w wyglądzie i funkcjonalności strony za pomocą poleceń tekstowych."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 144.0,
+          "text": "Spróbujmy dodać asystenta Gemini, z którym będziemy mogli porozmawiać na temat treści zawartych na stronie."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 147.0,
+          "text": "Wpiszę proste polecenie."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 155.0,
+          "text": "Dodaj asystenta Gemini na stronie, z którym mogę porozmawiać o treściach zawartych na stronie."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 160.0,
+          "text": "Widzę, że już na stronie pojawił się nasz interaktywny asystent."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 164.0,
+          "text": "Zobaczmy, jak działa w praktyce."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 172.0,
+          "text": "Klikając na chmurkę w prawym górnym rogu mogę zapytać asystenta o treści zawarte na stronie."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 181.0,
+          "text": "Spytajmy, który rynek jest najbardziej stabilny."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 267.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:27",
+      "text": "Widzę, że asystent działa, odpowiada na moje pytania. Jak widzicie, posługując się wyłącznie prostymi poleceniami tekstowymi, możemy edytować kod strony i tworzyć proste strony internetowe. Kilka praktycznych porad na podsumowanie lekcji. Po utworzeniu raportu pamiętajcie, aby zawsze sprawdzić podlinkowane źródła i zweryfikować kluczowe informacje. Podobny głęboki research możecie przeprowadzić dla dowolnego wyzwania biznesowego, zawodowego, akademickiego czy osobistego. Z Deep Research sprawnie stworzycie, na przykład analizę konkurencji swojego potencjalnego klienta, którą możecie załączyć do przygotowanej oferty. Porównanie modeli samochodów, które najlepiej spełnią indywidualne wymagania Waszej floty, wraz z podsumowaniem wszystkich testów i opinii użytkowników. Przegląd dostępnej wiedzy do stworzenia raportu, napisania artykułu czy pogłębienia wiedzy na dowolny temat. Ja sam obecnie planuję wszystkie wakacje korzystając z Deep Research, który pomaga mi odkryć wszystkie atrakcje danego regionu i zaplanować całą logistykę. Narzędzie najlepiej sprawdza się również wtedy, kiedy wyniki, które otrzymujecie korzystając ze zwykłego czatu AI są dla Was zbyt powierzchowne lub ogólne. Podsumowując, cztery tipy na koniec.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 185.0,
+          "text": "Widzę, że asystent działa, odpowiada na moje pytania."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 194.0,
+          "text": "Jak widzicie, posługując się wyłącznie prostymi poleceniami tekstowymi, możemy edytować kod strony i tworzyć proste strony internetowe."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 198.0,
+          "text": "Kilka praktycznych porad na podsumowanie lekcji."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 205.0,
+          "text": "Po utworzeniu raportu pamiętajcie, aby zawsze sprawdzić podlinkowane źródła i zweryfikować kluczowe informacje."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 213.0,
+          "text": "Podobny głęboki research możecie przeprowadzić dla dowolnego wyzwania biznesowego, zawodowego, akademickiego czy osobistego."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 223.0,
+          "text": "Z Deep Research sprawnie stworzycie, na przykład analizę konkurencji swojego potencjalnego klienta, którą możecie załączyć do przygotowanej oferty."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 233.0,
+          "text": "Porównanie modeli samochodów, które najlepiej spełnią indywidualne wymagania Waszej floty, wraz z podsumowaniem wszystkich testów i opinii użytkowników."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 241.0,
+          "text": "Przegląd dostępnej wiedzy do stworzenia raportu, napisania artykułu czy pogłębienia wiedzy na dowolny temat."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 253.0,
+          "text": "Ja sam obecnie planuję wszystkie wakacje korzystając z Deep Research, który pomaga mi odkryć wszystkie atrakcje danego regionu i zaplanować całą logistykę."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 263.0,
+          "text": "Narzędzie najlepiej sprawdza się również wtedy, kiedy wyniki, które otrzymujecie korzystając ze zwykłego czatu AI są dla Was zbyt powierzchowne lub ogólne."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 267.0,
+          "text": "Podsumowując, cztery tipy na koniec."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 267.0,
+      "end_seconds": 356.0,
+      "start_time": "00:04:27",
+      "end_time": "00:05:56",
+      "text": "Pamiętajcie o dobrym prompcie, nadajcie rolę, określcie jasny cel i zawrzyjcie jak najszerszy kontekst. 2. Dostosujcie badanie do własnych potrzeb. Poproście narzędzie o dodanie brakujących źródeł lub załączcie swoje własne dane lub raporty. 3. Nie poprzestawajcie na pierwszej wersji, która może być daleka od ideału. Zadawajcie kolejne pytania i polecenia, aby osiągnąć pożądany efekt. 4. Zawsze pamiętajcie o weryfikacji źródeł. Jeśli chodzi o pozostałe narzędzia, o których wspomniałem na początku, do szybkiego researchu polecam również wypróbowanie Perplexity, a do zastosowań akademickich eksperymentalnego Storm z Uniwersytetu Stanforda. Co po lekcji? Zachęcam już teraz do uruchomienia Gemini Deep Research i przetestowania go dla wyzwania, z którym obecnie mierzycie się w pracy. Lub które od zawsze chcieliście zgłębić, ale brakowało Wam czasu. Po wygenerowaniu raportu spróbujcie wygenerować podsumowanie audio i stworzyć swoją własną stronę lub infografikę. Gemini 2.5 Pro z funkcją Deep Research możecie przetestować bezpłatnie przez pierwszy miesiąc w ramach subskrypcji Google AI Pro. W opisie szkolenia znajdziecie również przykłady raportów wygenerowane z wykorzystaniem wszystkich czterech wspomnianych narzędzi, dla tych samych zapytań.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 274.0,
+          "text": "Pamiętajcie o dobrym prompcie, nadajcie rolę, określcie jasny cel i zawrzyjcie jak najszerszy kontekst."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 278.0,
+          "text": "2. Dostosujcie badanie do własnych potrzeb."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 285.0,
+          "text": "Poproście narzędzie o dodanie brakujących źródeł lub załączcie swoje własne dane lub raporty."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 290.0,
+          "text": "3. Nie poprzestawajcie na pierwszej wersji, która może być daleka od ideału."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 295.0,
+          "text": "Zadawajcie kolejne pytania i polecenia, aby osiągnąć pożądany efekt."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 299.0,
+          "text": "4. Zawsze pamiętajcie o weryfikacji źródeł."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 312.0,
+          "text": "Jeśli chodzi o pozostałe narzędzia, o których wspomniałem na początku, do szybkiego researchu polecam również wypróbowanie Perplexity, a do zastosowań akademickich eksperymentalnego Storm z Uniwersytetu Stanforda."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 314.0,
+          "text": "Co po lekcji?"
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 322.0,
+          "text": "Zachęcam już teraz do uruchomienia Gemini Deep Research i przetestowania go dla wyzwania, z którym obecnie mierzycie się w pracy."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 326.0,
+          "text": "Lub które od zawsze chcieliście zgłębić, ale brakowało Wam czasu."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 335.0,
+          "text": "Po wygenerowaniu raportu spróbujcie wygenerować podsumowanie audio i stworzyć swoją własną stronę lub infografikę."
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 345.0,
+          "text": "Gemini 2.5 Pro z funkcją Deep Research możecie przetestować bezpłatnie przez pierwszy miesiąc w ramach subskrypcji Google AI Pro."
+        },
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 356.0,
+          "text": "W opisie szkolenia znajdziecie również przykłady raportów wygenerowane z wykorzystaniem wszystkich czterech wspomnianych narzędzi, dla tych samych zapytań."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 356.0,
+      "end_seconds": 365.0,
+      "start_time": "00:05:56",
+      "end_time": "00:06:05",
+      "text": "Dzięki temu możecie łatwo prześledzić różnice w wygenerowanych treściach. Ja już Wam dziękuję i życzę powodzenia w poskramianiu AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 360.0,
+          "text": "Dzięki temu możecie łatwo prześledzić różnice w wygenerowanych treściach."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 365.0,
+          "text": "Ja już Wam dziękuję i życzę powodzenia w poskramianiu AI."
+        }
+      ]
+    }
+  ]
+}

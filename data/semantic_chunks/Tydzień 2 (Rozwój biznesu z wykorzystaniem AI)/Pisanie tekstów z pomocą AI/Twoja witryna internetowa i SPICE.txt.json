@@ -1,0 +1,495 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "Twoja witryna internetowa i SPICE.txt",
+    "chunks_number": 5,
+    "segments_source_count": 84
+  },
+  "chunking_config": {
+    "initial_segments": 84,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:33",
+      "text": "Meta-prompting będzie nam się przydawał jeszcze wielokrotnie, więc warto go przećwiczyć na jeszcze jednym frameworku. Ale zanim zaczniemy, ważna lekcja. Copywriting wspomagany AI działa, jeśli wiesz, które rzeczy można wymyślić, a które są obowiązkowe. Przyciągnięcie uwagi na początku posta w mediach społecznościowych można osiągnąć na różne sposoby, ale nie da się tego pominąć. Inaczej Twoje teksty, jak dobre by nie były, nie będą czytane. O obowiązkowych elementach warto myśleć jako o funkcjach, które mogą być realizowane za pomocą różnych mechanizmów. A poszczególne elementy Twojego marketingu mają różne funkcje do spełnienia. Zajmijmy się funkcjami Twojej strony internetowej. Jestem wielkim fanem konstruowania marketingu w taki sposób, by był to centralny punkt styczności z Twoją marką. Co to oznacza? Przede wszystkim to jest Twoja baza komunikacyjna. Wszystkie inne miejsca, profile w mediach społecznościowych, płatne reklamy online czy offline, korzystają z zasobów zgromadzonych w tej bazie. Kopiują z niej zdjęcia, logo, hasła reklamowe, teksty, bo markę buduje się spójnością. Kolejna rzecz - centralny punkt styczności z marką to miejsce, do którego prowadzą użytkowników Twoje działania marketingowe. Czyli billboard na mieście kieruje ludzi na stronę, posty w social media zachęcają do zajrzenia na stronę itd.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 13.0,
+          "text": "Meta-prompting będzie nam się przydawał jeszcze wielokrotnie, więc warto go przećwiczyć na jeszcze jednym frameworku."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 15.0,
+          "text": "Ale zanim zaczniemy, ważna lekcja."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 23.0,
+          "text": "Copywriting wspomagany AI działa, jeśli wiesz, które rzeczy można wymyślić, a które są obowiązkowe."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 30.0,
+          "text": "Przyciągnięcie uwagi na początku posta w mediach społecznościowych można osiągnąć na różne sposoby, ale nie da się tego pominąć."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 34.0,
+          "text": "Inaczej Twoje teksty, jak dobre by nie były, nie będą czytane."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 42.0,
+          "text": "O obowiązkowych elementach warto myśleć jako o funkcjach, które mogą być realizowane za pomocą różnych mechanizmów."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 48.0,
+          "text": "A poszczególne elementy Twojego marketingu mają różne funkcje do spełnienia."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 52.0,
+          "text": "Zajmijmy się funkcjami Twojej strony internetowej."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 60.0,
+          "text": "Jestem wielkim fanem konstruowania marketingu w taki sposób, by był to centralny punkt styczności z Twoją marką."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 61.0,
+          "text": "Co to oznacza?"
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 64.0,
+          "text": "Przede wszystkim to jest Twoja baza komunikacyjna."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 72.0,
+          "text": "Wszystkie inne miejsca, profile w mediach społecznościowych, płatne reklamy online czy offline, korzystają z zasobów zgromadzonych w tej bazie."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 78.0,
+          "text": "Kopiują z niej zdjęcia, logo, hasła reklamowe, teksty, bo markę buduje się spójnością."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 86.0,
+          "text": "Kolejna rzecz - centralny punkt styczności z marką to miejsce, do którego prowadzą użytkowników Twoje działania marketingowe."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 93.0,
+          "text": "Czyli billboard na mieście kieruje ludzi na stronę, posty w social media zachęcają do zajrzenia na stronę itd."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:57",
+      "text": "No i tutaj dochodzi do transakcji. Tu ludzie pytają Cię o ofertę i zgłaszają chęć zakupu. Dlaczego akurat witryna internetowa, a nie np. konto na Instagramie? Odpowiedź jest krótka. Konto na Instagramie nie jest Twoją własnością. Myśl o nim jak o wynajmowanym mieszkaniu. Możesz je stracić i nic na to nie poradzisz. W przypadku witryny internetowej czy maila w Twojej własnej domenie możesz się czuć o wiele bezpieczniej. No dobrze, jakie zatem funkcje powinna spełniać porządna witryna internetowa? Po pierwsze identyfikacja. Ludzie, którzy wchodzą na stronę, powinni widzieć Twoją nazwę, logo, być może twarz, jeśli pracujesz nad marką osobistą. Powinni potrafić powtórzyć, na czyją stronę trafili. Po drugie, przypisanie do kategorii. Jeśli już wiedzą, gdzie są, powinni też stwierdzić, czy Twoja oferta jest przeznaczona dla nich. Możesz w tym celu użyć dwóch argumentów – potrzeby oraz tożsamości. Obie te rzeczy już przerobiliśmy. Potrzeba to np. potrzeba bycia zdrowszą czy silniejszą, a tożsamość to młoda mama. Po trzecie transfer autorytetu. Kiedy już wiedzą, że coś jest dla nich, powinni zaufać Twoim argumentom. Zaufają nie dlatego, że są mądre, ale dlatego, że są im znane. Masz do wyboru trzy źródła transferu autorytetu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 96.0,
+          "text": "No i tutaj dochodzi do transakcji."
+        },
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 100.0,
+          "text": "Tu ludzie pytają Cię o ofertę i zgłaszają chęć zakupu."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 104.0,
+          "text": "Dlaczego akurat witryna internetowa, a nie np. konto na Instagramie?"
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 106.0,
+          "text": "Odpowiedź jest krótka."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 109.0,
+          "text": "Konto na Instagramie nie jest Twoją własnością."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 112.0,
+          "text": "Myśl o nim jak o wynajmowanym mieszkaniu."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 115.0,
+          "text": "Możesz je stracić i nic na to nie poradzisz."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 120.0,
+          "text": "W przypadku witryny internetowej czy maila w Twojej własnej domenie możesz się czuć o wiele bezpieczniej."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 126.0,
+          "text": "No dobrze, jakie zatem funkcje powinna spełniać porządna witryna internetowa?"
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 128.0,
+          "text": "Po pierwsze identyfikacja."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 136.0,
+          "text": "Ludzie, którzy wchodzą na stronę, powinni widzieć Twoją nazwę, logo, być może twarz, jeśli pracujesz nad marką osobistą."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 140.0,
+          "text": "Powinni potrafić powtórzyć, na czyją stronę trafili."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 142.0,
+          "text": "Po drugie, przypisanie do kategorii."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 148.0,
+          "text": "Jeśli już wiedzą, gdzie są, powinni też stwierdzić, czy Twoja oferta jest przeznaczona dla nich."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 153.0,
+          "text": "Możesz w tym celu użyć dwóch argumentów – potrzeby oraz tożsamości."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 155.0,
+          "text": "Obie te rzeczy już przerobiliśmy."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 160.0,
+          "text": "Potrzeba to np. potrzeba bycia zdrowszą czy silniejszą, a tożsamość to młoda mama."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 162.0,
+          "text": "Po trzecie transfer autorytetu."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 168.0,
+          "text": "Kiedy już wiedzą, że coś jest dla nich, powinni zaufać Twoim argumentom."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 174.0,
+          "text": "Zaufają nie dlatego, że są mądre, ale dlatego, że są im znane."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 177.0,
+          "text": "Masz do wyboru trzy źródła transferu autorytetu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 265.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:25",
+      "text": "Ludzie, czyli osoby znane Twoim odbiorcom, znaczki, logotypy firmy, instytucji, które rozpoznają Twoi odbiorcy oraz liczby. Te ostatnie muszą być naprawdę imponujące, żeby działały. Po czwarte, unikalność oferty. Ludzie kupią od Ciebie w momencie, kiedy nabiorą przekonania, że nie opłaca im się szukać podobnych rzeczy. Dlatego słowa takie jak pierwszy, jedyny czy naj, mają wielką moc przekonywania. Zwróć uwagę, że nie ma tu słowa unikalny czy wysokiej jakości, dlatego że to można obiecać właściwie bezkosztowo. A bycie pierwszym czy jedynym jest weryfikowalne i trudniej na to zapracować. No i w końcu musimy mieć wezwanie do akcji. Co chcesz, żeby zrobili ludzie, którzy weszli na Twoją stronę i dali się przekonać? Mają się umówić na rozmowę wstępną? Mają kupić produkt? Napisać maila? Zdefiniuj akcję podstawową i namawiaj do niej bardzo konsekwentnie. Dopasujmy do tego prompt. Szablon, którego będziemy używać nazywa się SPICE i oczywiście jest skrótowcem. Doskonale nadaje się do tworzenia dłuższych rzeczy, takich jak na przykład struktura i tekst na stronę internetową. Oto jego składowe. Po pierwsze sections. Sekcje, czyli struktura, na której będziemy pracować. Z jakich elementów powinien się składać nasz efekt końcowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 186.0,
+          "text": "Ludzie, czyli osoby znane Twoim odbiorcom, znaczki, logotypy firmy, instytucji, które rozpoznają Twoi odbiorcy oraz liczby."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 190.0,
+          "text": "Te ostatnie muszą być naprawdę imponujące, żeby działały."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 193.0,
+          "text": "Po czwarte, unikalność oferty."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 200.0,
+          "text": "Ludzie kupią od Ciebie w momencie, kiedy nabiorą przekonania, że nie opłaca im się szukać podobnych rzeczy."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 206.0,
+          "text": "Dlatego słowa takie jak pierwszy, jedyny czy naj, mają wielką moc przekonywania."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 214.0,
+          "text": "Zwróć uwagę, że nie ma tu słowa unikalny czy wysokiej jakości, dlatego że to można obiecać właściwie bezkosztowo."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 220.0,
+          "text": "A bycie pierwszym czy jedynym jest weryfikowalne i trudniej na to zapracować."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 223.0,
+          "text": "No i w końcu musimy mieć wezwanie do akcji."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 229.0,
+          "text": "Co chcesz, żeby zrobili ludzie, którzy weszli na Twoją stronę i dali się przekonać?"
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 231.0,
+          "text": "Mają się umówić na rozmowę wstępną?"
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 233.0,
+          "text": "Mają kupić produkt? Napisać maila?"
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 239.0,
+          "text": "Zdefiniuj akcję podstawową i namawiaj do niej bardzo konsekwentnie."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 242.0,
+          "text": "Dopasujmy do tego prompt."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 247.0,
+          "text": "Szablon, którego będziemy używać nazywa się SPICE i oczywiście jest skrótowcem."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 254.0,
+          "text": "Doskonale nadaje się do tworzenia dłuższych rzeczy, takich jak na przykład struktura i tekst na stronę internetową."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 256.0,
+          "text": "Oto jego składowe."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 257.0,
+          "text": "Po pierwsze sections."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 261.0,
+          "text": "Sekcje, czyli struktura, na której będziemy pracować."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 265.0,
+          "text": "Z jakich elementów powinien się składać nasz efekt końcowy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 265.0,
+      "end_seconds": 353.0,
+      "start_time": "00:04:25",
+      "end_time": "00:05:53",
+      "text": "W naszym przypadku wylistowaliśmy je wcześniej. Po drugie, prompt variables, czyli zmienne promptu. Tutaj pojawią się informacje, których chcemy używać stale. Twoja marka, imię, nazwisko, twoje zdjęcie, twój slogan reklamowy, potrzeby twoich odbiorców, twoje USP, czyli unikalna propozycja sprzedaży. I w sekcji SPICE to jest instructions. Instrukcje, jak konstruować poszczególne sekcje, na co zwracać uwagę, czego unikać. Sekcja po sekcji programujesz to, co chcesz zobaczyć na wyjściu. Dalej jest kontekst, czyli wszystko, co może się przydać, a nie jest instrukcją. Linki, do których warto zajrzeć, jeśli LLM ma funkcję zaglądania na strony internetowe. Miejsce, w którym wylądują Twoje teksty, bo możesz na przykład powiedzieć, że tworzysz je na potrzeby katalogu do targów fitness, które odbywają się w Częstochowie. Przykłady, na których chcesz się wzorować. Przerabialiśmy to już w prompcie Delta, więc wiesz, skąd możesz wziąć przykłady. Jak widzisz, robi się z tego dość skomplikowany algorytm. Dlatego fajnie tu użyć też meta-promptowania. Poproś LLM o wygenerowanie całego promptu, podrzucając z jednej strony instrukcję obsługi, czyli SPICE, z drugiej obowiązkowe elementy struktury i to, co opracowaliśmy wcześniej. Przykładowy meta-prompt mógłby brzmieć choćby tak.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 269.0,
+          "text": "W naszym przypadku wylistowaliśmy je wcześniej."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 273.0,
+          "text": "Po drugie, prompt variables, czyli zmienne promptu."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 277.0,
+          "text": "Tutaj pojawią się informacje, których chcemy używać stale."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 287.0,
+          "text": "Twoja marka, imię, nazwisko, twoje zdjęcie, twój slogan reklamowy, potrzeby twoich odbiorców, twoje USP, czyli unikalna propozycja sprzedaży."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 290.0,
+          "text": "I w sekcji SPICE to jest instructions."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 295.0,
+          "text": "Instrukcje, jak konstruować poszczególne sekcje, na co zwracać uwagę, czego unikać."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 300.0,
+          "text": "Sekcja po sekcji programujesz to, co chcesz zobaczyć na wyjściu."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 306.0,
+          "text": "Dalej jest kontekst, czyli wszystko, co może się przydać, a nie jest instrukcją."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 311.0,
+          "text": "Linki, do których warto zajrzeć, jeśli LLM ma funkcję zaglądania na strony internetowe."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 321.0,
+          "text": "Miejsce, w którym wylądują Twoje teksty, bo możesz na przykład powiedzieć, że tworzysz je na potrzeby katalogu do targów fitness, które odbywają się w Częstochowie."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 323.0,
+          "text": "Przykłady, na których chcesz się wzorować."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 328.0,
+          "text": "Przerabialiśmy to już w prompcie Delta, więc wiesz, skąd możesz wziąć przykłady."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 332.0,
+          "text": "Jak widzisz, robi się z tego dość skomplikowany algorytm."
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 336.0,
+          "text": "Dlatego fajnie tu użyć też meta-promptowania."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 349.0,
+          "text": "Poproś LLM o wygenerowanie całego promptu, podrzucając z jednej strony instrukcję obsługi, czyli SPICE, z drugiej obowiązkowe elementy struktury i to, co opracowaliśmy wcześniej."
+        },
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 353.0,
+          "text": "Przykładowy meta-prompt mógłby brzmieć choćby tak."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 353.0,
+      "end_seconds": 443.0,
+      "start_time": "00:05:53",
+      "end_time": "00:07:23",
+      "text": "Przygotuj mi prompt według frameworku SPICE, tu wklejasz obraz frameworku, opis frameworku, dlatego że nie wszystkie LLM-y mają te frameworki, o których my tutaj rozmawiamy, zaprogramowane. Więc warto to, o czym mówiliśmy w lekcji, też wpisać w prompt. Czyli wklejasz opis frameworku, który generuje teksty na stronę internetową. Struktura tej strony to, no i tutaj wrzucamy to, o czym rozmawialiśmy, czyli funkcję strony internetowej. Moje zmienne, to jest lista Twoich zmiennych. Tu idzie persona, tu idzie Twoje USP. Dopracuj instrukcję i kontekst, jako przykładów użyj… i tu mamy listę przykładów. I teraz ja Wam tutaj robię meta-prompting, dlatego, że do tego promptu będziemy musieli wkleić kilka rzeczy, które już wcześniej wygenerowaliśmy albo użyć konwersacji, którą mieliśmy wcześniej. Jeśli wszystkie ćwiczenia robicie w jednej konwersacji, jest spora szansa, że system pamięta kontekst i taki prompt można szybko zrobić. Spróbujmy zrobić to teraz. Widzieliście, jak wygląda opis, który wygenerował mój Gemini? Całkiem niezły, prawda? Dobra, idziemy do kolejnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 366.0,
+          "text": "Przygotuj mi prompt według frameworku SPICE, tu wklejasz obraz frameworku, opis frameworku, dlatego że nie wszystkie LLM-y mają te frameworki, o których my tutaj rozmawiamy, zaprogramowane."
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 370.0,
+          "text": "Więc warto to, o czym mówiliśmy w lekcji, też wpisać w prompt."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 374.0,
+          "text": "Czyli wklejasz opis frameworku, który generuje teksty na stronę internetową."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 380.0,
+          "text": "Struktura tej strony to, no i tutaj wrzucamy to, o czym rozmawialiśmy, czyli funkcję strony internetowej."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 383.0,
+          "text": "Moje zmienne, to jest lista Twoich zmiennych."
+        },
+        {
+          "start_seconds": 383.0,
+          "end_seconds": 385.0,
+          "text": "Tu idzie persona, tu idzie Twoje USP."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 390.0,
+          "text": "Dopracuj instrukcję i kontekst, jako przykładów użyj… i tu mamy listę przykładów."
+        },
+        {
+          "start_seconds": 390.0,
+          "end_seconds": 402.0,
+          "text": "I teraz ja Wam tutaj robię meta-prompting, dlatego, że do tego promptu będziemy musieli wkleić kilka rzeczy, które już wcześniej wygenerowaliśmy albo użyć konwersacji, którą mieliśmy wcześniej."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 411.0,
+          "text": "Jeśli wszystkie ćwiczenia robicie w jednej konwersacji, jest spora szansa, że system pamięta kontekst i taki prompt można szybko zrobić."
+        },
+        {
+          "start_seconds": 411.0,
+          "end_seconds": 433.0,
+          "text": "Spróbujmy zrobić to teraz."
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 436.0,
+          "text": "Widzieliście, jak wygląda opis, który wygenerował mój Gemini?"
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 438.0,
+          "text": "Całkiem niezły, prawda?"
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 443.0,
+          "text": "Dobra, idziemy do kolejnej lekcji."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1171 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Zarządzanie projektami AI",
+    "video_name": "Cykl życia projeku AI_ Znajdź dane.txt",
+    "chunks_number": 11,
+    "segments_source_count": 206
+  },
+  "chunking_config": {
+    "initial_segments": 206,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Zejdźmy z poziomu teorii. Kiedy już potwierdzicie, że wasz projekt spełnia wszystkie te kryteria, co dalej? To prowadzi nas do najważniejszego kroku we wdrażaniu AI – przygotowania danych. Tutaj zatrzymajmy się na chwilę i odpowiedzmy sobie na pytanie - w jaki sposób uczą się modele uczenia maszynowego? Wyobraźcie sobie, że jesteście nauczycielem, który ma przygotować ucznia do egzaminu końcowego. Macie dwa kluczowe narzędzia. Pierwsze to tzw. zbiór treningowy. To jak stare egzaminy z poprzednich lat, na których uczycie ucznia. Na ich podstawie uczeń, w naszym przypadku model, uczy się rozpoznawać wzorce i podejmować decyzje. A drugi to zbiór testowy. To jak próbny egzamin, którego uczeń wcześniej nie widział. Używacie go, żeby sprawdzić, czy faktycznie się nauczył, czy tylko zapamiętał odpowiedzi. Pozwólcie, że pokażę to na konkretnym przykładzie. Załóżmy, że jesteśmy bankiem i chcemy stworzyć model przewidujący, czy klient weźmie kredyt. Spójrzcie na tabelę. W kolumnach A mamy dane wejściowe. To wszystkie informacje o kliencie. Jego wiek, dochód roczny, stan cywilny, historia kredytowa. W kolumnie B mamy to, co chcemy przewidzieć. Czy klient faktycznie wziął kredyt czy nie? To są nasze etykiety, czyli tzw. labels.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Zejdźmy z poziomu teorii."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 13.0,
+          "text": "Kiedy już potwierdzicie, że wasz projekt spełnia wszystkie te kryteria, co dalej?"
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 19.0,
+          "text": "To prowadzi nas do najważniejszego kroku we wdrażaniu AI – przygotowania danych."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 27.0,
+          "text": "Tutaj zatrzymajmy się na chwilę i odpowiedzmy sobie na pytanie - w jaki sposób uczą się modele uczenia maszynowego?"
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 32.0,
+          "text": "Wyobraźcie sobie, że jesteście nauczycielem, który ma przygotować ucznia do egzaminu końcowego."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 35.0,
+          "text": "Macie dwa kluczowe narzędzia."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 37.0,
+          "text": "Pierwsze to tzw. zbiór treningowy."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 42.0,
+          "text": "To jak stare egzaminy z poprzednich lat, na których uczycie ucznia."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 48.0,
+          "text": "Na ich podstawie uczeń, w naszym przypadku model, uczy się rozpoznawać wzorce i podejmować decyzje."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 51.0,
+          "text": "A drugi to zbiór testowy."
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 54.0,
+          "text": "To jak próbny egzamin, którego uczeń wcześniej nie widział."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 60.0,
+          "text": "Używacie go, żeby sprawdzić, czy faktycznie się nauczył, czy tylko zapamiętał odpowiedzi."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 63.0,
+          "text": "Pozwólcie, że pokażę to na konkretnym przykładzie."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 69.0,
+          "text": "Załóżmy, że jesteśmy bankiem i chcemy stworzyć model przewidujący, czy klient weźmie kredyt."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 71.0,
+          "text": "Spójrzcie na tabelę."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 73.0,
+          "text": "W kolumnach A mamy dane wejściowe."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 75.0,
+          "text": "To wszystkie informacje o kliencie."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 80.0,
+          "text": "Jego wiek, dochód roczny, stan cywilny, historia kredytowa."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 83.0,
+          "text": "W kolumnie B mamy to, co chcemy przewidzieć."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 87.0,
+          "text": "Czy klient faktycznie wziął kredyt czy nie?"
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 91.0,
+          "text": "To są nasze etykiety, czyli tzw. labels."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:31",
+      "end_time": "00:02:59",
+      "text": "Model uczy się znajdować zależności między danymi w kolumnach A a wynikiem w kolumnie B. Np. może odkryć, że osoby z wysokim dochodem i pozytywną historią kredytową częściej biorą kredyty. Później, gdy przyjdzie nowy klient, model dostanie tylko dane z kolumn A i na ich podstawie będzie musiał przewidzieć wartość B. Czy ten klient prawdopodobnie weźmie kredyt. Na drugim slajdzie widzicie te same dane, ale bez kolumny B. Dokładnie tak, jak model widzi nowego klienta. Bazując na wzorcach, których nauczył się z danych treningowych, musi przewidzieć brakującą wartość. To dlatego jakość i reprezentatywność danych treningowych jest tak kluczowa. Jeśli np. w danych treningowych mielibyśmy same młode osoby, model mógłby się nauczyć błędnych wzorców dotyczących starszych klientów. Dane to absolutna podstawa każdego projektu AI. Możecie mieć najlepszy zespół i nieograniczony budżet, ale bez odpowiednich danych daleko nie zajedziecie. Jest kilka kluczowych kryteriów, które muszą spełniać Wasze dane. Muszą być relewantne, czyli faktycznie związane z problemem, który chcecie rozwiązać. Często widzę, jak firmy próbują budować systemy rekomendacji w oparciu o dane z logów systemowych zamiast faktycznych zachowań użytkowników. To jak próba przewidzenia, co klient kupi na podstawie tego, ile razy kliknął w przycisk menu. Możecie znaleźć jakieś korelacje, ale prawdopodobnie będą bez znaczenia biznesowego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 97.0,
+          "text": "Model uczy się znajdować zależności między danymi w kolumnach A a wynikiem w kolumnie B."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 103.0,
+          "text": "Np. może odkryć, że osoby z wysokim dochodem i pozytywną historią kredytową częściej biorą kredyty."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 111.0,
+          "text": "Później, gdy przyjdzie nowy klient, model dostanie tylko dane z kolumn A i na ich podstawie będzie musiał przewidzieć wartość B."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 115.0,
+          "text": "Czy ten klient prawdopodobnie weźmie kredyt."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 118.0,
+          "text": "Na drugim slajdzie widzicie te same dane, ale bez kolumny B."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 121.0,
+          "text": "Dokładnie tak, jak model widzi nowego klienta."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 127.0,
+          "text": "Bazując na wzorcach, których nauczył się z danych treningowych, musi przewidzieć brakującą wartość."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 132.0,
+          "text": "To dlatego jakość i reprezentatywność danych treningowych jest tak kluczowa."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 141.0,
+          "text": "Jeśli np. w danych treningowych mielibyśmy same młode osoby, model mógłby się nauczyć błędnych wzorców dotyczących starszych klientów."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 144.0,
+          "text": "Dane to absolutna podstawa każdego projektu AI."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 150.0,
+          "text": "Możecie mieć najlepszy zespół i nieograniczony budżet, ale bez odpowiednich danych daleko nie zajedziecie."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 155.0,
+          "text": "Jest kilka kluczowych kryteriów, które muszą spełniać Wasze dane."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 160.0,
+          "text": "Muszą być relewantne, czyli faktycznie związane z problemem, który chcecie rozwiązać."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 168.0,
+          "text": "Często widzę, jak firmy próbują budować systemy rekomendacji w oparciu o dane z logów systemowych zamiast faktycznych zachowań użytkowników."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 174.0,
+          "text": "To jak próba przewidzenia, co klient kupi na podstawie tego, ile razy kliknął w przycisk menu."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 179.0,
+          "text": "Możecie znaleźć jakieś korelacje, ale prawdopodobnie będą bez znaczenia biznesowego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 263.0,
+      "start_time": "00:02:59",
+      "end_time": "00:04:23",
+      "text": "Dane muszą być też opisane, czyli olabelkowane, czyli wiemy, co te dane właściwie znaczą. Wyobraźcie sobie, że macie milion zdjęć produktów, ale nie macie informacji, które przedstawiają buty, a które kurtki. Model może się nauczyć rozpoznawać wzory, ale bez tych etykiet nie będzie wiedział, co te wzory oznaczają. To jak próba nauczenia się języka obcego tylko słuchając go, bez tłumaczenia, co poszczególne słowa znaczą. Dane muszą być kompletne, czyli wszystkie potrzebne informacje muszą być dostępne i spójne. Częsty problem to brakujące wartości lub niespójne formaty. Na przykład część użytkowników ma wpisany wiek, a część nie, albo daty są raz w formacie europejskim, a raz w amerykańskim. Z takimi danymi model albo się nie nauczy, albo nauczy się błędnych wzorców. I wreszcie muszą być zróżnicowane, czyli reprezentujące różne przypadki i scenariusze. Jeśli trenujecie model rozpoznawania spamu tylko na przykładach ze starego typu oszustw, nie poradzi sobie z nowymi technikami. Potrzebujecie danych pokazujących różne sytuacje, edge case'y, wyjątki. To jak uczenie się jazdy samochodem. Nie wystarczy poćwiczyć na pustym parkingu. Trzeba też doświadczyć różnych sytuacji drogowych. Zacznijmy od relewantności. Wyobraźcie sobie, że budujecie model do oceny jakości zdjęć produktowych w e-commerce. Patrząc na surowe dane możecie osiągnąć dokładność około 45%.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 185.0,
+          "text": "Dane muszą być też opisane, czyli olabelkowane, czyli wiemy, co te dane właściwie znaczą."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 192.0,
+          "text": "Wyobraźcie sobie, że macie milion zdjęć produktów, ale nie macie informacji, które przedstawiają buty, a które kurtki."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 199.0,
+          "text": "Model może się nauczyć rozpoznawać wzory, ale bez tych etykiet nie będzie wiedział, co te wzory oznaczają."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 205.0,
+          "text": "To jak próba nauczenia się języka obcego tylko słuchając go, bez tłumaczenia, co poszczególne słowa znaczą."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 211.0,
+          "text": "Dane muszą być kompletne, czyli wszystkie potrzebne informacje muszą być dostępne i spójne."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 215.0,
+          "text": "Częsty problem to brakujące wartości lub niespójne formaty."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 222.0,
+          "text": "Na przykład część użytkowników ma wpisany wiek, a część nie, albo daty są raz w formacie europejskim, a raz w amerykańskim."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 227.0,
+          "text": "Z takimi danymi model albo się nie nauczy, albo nauczy się błędnych wzorców."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 233.0,
+          "text": "I wreszcie muszą być zróżnicowane, czyli reprezentujące różne przypadki i scenariusze."
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 240.0,
+          "text": "Jeśli trenujecie model rozpoznawania spamu tylko na przykładach ze starego typu oszustw, nie poradzi sobie z nowymi technikami."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 244.0,
+          "text": "Potrzebujecie danych pokazujących różne sytuacje, edge case'y, wyjątki."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 246.0,
+          "text": "To jak uczenie się jazdy samochodem."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 249.0,
+          "text": "Nie wystarczy poćwiczyć na pustym parkingu."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 252.0,
+          "text": "Trzeba też doświadczyć różnych sytuacji drogowych."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 253.0,
+          "text": "Zacznijmy od relewantności."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 258.0,
+          "text": "Wyobraźcie sobie, że budujecie model do oceny jakości zdjęć produktowych w e-commerce."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 263.0,
+          "text": "Patrząc na surowe dane możecie osiągnąć dokładność około 45%."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 263.0,
+      "end_seconds": 351.0,
+      "start_time": "00:04:23",
+      "end_time": "00:05:51",
+      "text": "Ale gdy skupicie się tylko na kluczowych cechach wskazanych przez ekspertów, np. czystość tła i ostrość głównego obiektu, dokładność skacze do 85%. To dlatego, że przy budowaniu zbiorów treningowych kluczowe jest pytanie, jakie dane naprawdę mają znaczenie. I tu warto sięgnąć po wiedzę ekspercką. Po pierwsze eksperci dziedzinowi. Co według nich wpływa na skuteczność sprzedaży? Na przykład czy białe tło faktycznie zwiększa konwersję? Po drugie UX researcherzy i obsługa klienta. Jakie problemy zgłaszają nasi użytkownicy? Może okazać się, że liczba klików w ofertę jest mniej istotna niż to, czy użytkownik widzi wyraźnie detale produktu. I po trzecie, trendy i badania naukowe. Czy są jakieś sprawdzone wzorce, które możemy wykorzystać? Często popełniony błąd to próba wpakowania do modelu wszystkiego, co się da, licząc, że AI samo się nauczy. To jak próba nauczenia kogoś gotowania, dając mu książkę kucharską plus podręcznik do fizyki kwantowej. Więcej danych nie zawsze znaczy lepiej. Lepiej skupić się na mniejszej liczbie naprawdę istotnych sygnałów, niż zbierać setki metryk o małym znaczeniu. To nie tylko oszczędza czas i zasoby, ale często prowadzi do lepszych wyników. W praktyce oznacza to ścisłą współpracę między zespołem machine learning a ekspertami biznesowymi, już na etapie definiowania danych treningowych. Pozwólcie, że opowiem Wam o jednym z najsprytniejszych rozwiązań w historii oznaczania danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 273.0,
+          "text": "Ale gdy skupicie się tylko na kluczowych cechach wskazanych przez ekspertów, np. czystość tła i ostrość głównego obiektu, dokładność skacze do 85%."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 281.0,
+          "text": "To dlatego, że przy budowaniu zbiorów treningowych kluczowe jest pytanie, jakie dane naprawdę mają znaczenie."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 283.0,
+          "text": "I tu warto sięgnąć po wiedzę ekspercką."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 285.0,
+          "text": "Po pierwsze eksperci dziedzinowi."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 288.0,
+          "text": "Co według nich wpływa na skuteczność sprzedaży?"
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 291.0,
+          "text": "Na przykład czy białe tło faktycznie zwiększa konwersję?"
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 294.0,
+          "text": "Po drugie UX researcherzy i obsługa klienta."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 296.0,
+          "text": "Jakie problemy zgłaszają nasi użytkownicy?"
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 303.0,
+          "text": "Może okazać się, że liczba klików w ofertę jest mniej istotna niż to, czy użytkownik widzi wyraźnie detale produktu."
+        },
+        {
+          "start_seconds": 303.0,
+          "end_seconds": 305.0,
+          "text": "I po trzecie, trendy i badania naukowe."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 309.0,
+          "text": "Czy są jakieś sprawdzone wzorce, które możemy wykorzystać?"
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 316.0,
+          "text": "Często popełniony błąd to próba wpakowania do modelu wszystkiego, co się da, licząc, że AI samo się nauczy."
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 322.0,
+          "text": "To jak próba nauczenia kogoś gotowania, dając mu książkę kucharską plus podręcznik do fizyki kwantowej."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 324.0,
+          "text": "Więcej danych nie zawsze znaczy lepiej."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 331.0,
+          "text": "Lepiej skupić się na mniejszej liczbie naprawdę istotnych sygnałów, niż zbierać setki metryk o małym znaczeniu."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 336.0,
+          "text": "To nie tylko oszczędza czas i zasoby, ale często prowadzi do lepszych wyników."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 345.0,
+          "text": "W praktyce oznacza to ścisłą współpracę między zespołem machine learning a ekspertami biznesowymi, już na etapie definiowania danych treningowych."
+        },
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 351.0,
+          "text": "Pozwólcie, że opowiem Wam o jednym z najsprytniejszych rozwiązań w historii oznaczania danych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 351.0,
+      "end_seconds": 440.0,
+      "start_time": "00:05:51",
+      "end_time": "00:07:20",
+      "text": "Te irytujące testy, gdzie klikacie w światła uliczne albo wpisujecie pokręcone teksty? Za każdym razem, gdy je rozwiązujecie, trenujecie modele AI Google. Od 2011 roku wykorzystali to do zdigitalizowania całego archiwum Google Books i 13 milionów artykułów New York Times, sięgających aż do 1851 roku. To jest crowdsourcing na genialnym poziomie. Ale dochodzimy do sedna sprawy. Opisywanie danych to nie jest tylko kwestia tego, żeby ludzie coś oznaczali. Chodzi o to, żeby oznaczenia faktycznie miały znaczenie dla Waszego problemu biznesowego. Pokażę Wam, o co mi chodzi. Spójrzmy na prosty przykład, który świetnie pokazuje różne podejścia do oznaczenia danych. Mamy obrazki kotów i psów. Wydawałoby się prosta sprawa. Ale zobaczcie, jak różnie możemy to zrobić. Pierwszy sposób to podstawowa klasyfikacja. To jest pies, to jest kot. Ale często mało użyteczne biznesowo. To jak mówienie, to jest produkt, a to jest inny produkt. Technicznie prawdziwe, ale co dalej? Drugi sposób to oznaczenie konkretnych cech. 18 funtów, 14 funtów, 12 funtów, 9 funtów. Teraz nasz model nie tylko wie, co widzi, ale ma konkretne dane metryczne. To jak w e-commerce. Nie wystarczy wiedzieć, że coś jest bluzką, trzeba znać rozmiar, materiał, styl. A co z trzecią sytuacją, gdy nie mamy żadnych oznaczeń? To jest rzeczywistość większości firm. Masa nieopisanych danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 357.0,
+          "text": "Te irytujące testy, gdzie klikacie w światła uliczne albo wpisujecie pokręcone teksty?"
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 361.0,
+          "text": "Za każdym razem, gdy je rozwiązujecie, trenujecie modele AI Google."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 372.0,
+          "text": "Od 2011 roku wykorzystali to do zdigitalizowania całego archiwum Google Books i 13 milionów artykułów New York Times, sięgających aż do 1851 roku."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 375.0,
+          "text": "To jest crowdsourcing na genialnym poziomie."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 378.0,
+          "text": "Ale dochodzimy do sedna sprawy."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 382.0,
+          "text": "Opisywanie danych to nie jest tylko kwestia tego, żeby ludzie coś oznaczali."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 387.0,
+          "text": "Chodzi o to, żeby oznaczenia faktycznie miały znaczenie dla Waszego problemu biznesowego."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 390.0,
+          "text": "Pokażę Wam, o co mi chodzi."
+        },
+        {
+          "start_seconds": 390.0,
+          "end_seconds": 394.0,
+          "text": "Spójrzmy na prosty przykład, który świetnie pokazuje różne podejścia do oznaczenia danych."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 396.0,
+          "text": "Mamy obrazki kotów i psów."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 398.0,
+          "text": "Wydawałoby się prosta sprawa."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 402.0,
+          "text": "Ale zobaczcie, jak różnie możemy to zrobić."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 404.0,
+          "text": "Pierwszy sposób to podstawowa klasyfikacja."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 408.0,
+          "text": "To jest pies, to jest kot."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 410.0,
+          "text": "Ale często mało użyteczne biznesowo."
+        },
+        {
+          "start_seconds": 410.0,
+          "end_seconds": 414.0,
+          "text": "To jak mówienie, to jest produkt, a to jest inny produkt."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 416.0,
+          "text": "Technicznie prawdziwe, ale co dalej?"
+        },
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 419.0,
+          "text": "Drugi sposób to oznaczenie konkretnych cech."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 423.0,
+          "text": "18 funtów, 14 funtów, 12 funtów, 9 funtów."
+        },
+        {
+          "start_seconds": 423.0,
+          "end_seconds": 427.0,
+          "text": "Teraz nasz model nie tylko wie, co widzi, ale ma konkretne dane metryczne."
+        },
+        {
+          "start_seconds": 427.0,
+          "end_seconds": 428.0,
+          "text": "To jak w e-commerce."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 432.0,
+          "text": "Nie wystarczy wiedzieć, że coś jest bluzką, trzeba znać rozmiar, materiał, styl."
+        },
+        {
+          "start_seconds": 432.0,
+          "end_seconds": 436.0,
+          "text": "A co z trzecią sytuacją, gdy nie mamy żadnych oznaczeń?"
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 438.0,
+          "text": "To jest rzeczywistość większości firm."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 440.0,
+          "text": "Masa nieopisanych danych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 440.0,
+      "end_seconds": 530.0,
+      "start_time": "00:07:20",
+      "end_time": "00:08:50",
+      "text": "I tu właśnie wchodzi sztuka efektywnego oznaczania. Zamiast próbować oznaczać wszystko, zadajcie sobie pytanie. Jakie cechy naprawdę wpływają na decyzje Waszych klientów? W przypadku sklepu zoologicznego może to być nie tyle gatunek zwierzęcia, co jego rozmiar, bo to determinuje, jakie akcesoria powinien klient kupić. To jest właśnie różnica między teoretycznym a praktycznym podejściem do AI. Teoretycznie możemy oznaczać wszystkie możliwe cechy. Praktycznie skupiamy się tylko na tych, które przekładają się na konkretne decyzje zakupowe i wartość biznesową. I jeszcze jedno. Zauważcie, że oznaczanie danych to nie jednorazowa akcja. To ciągły proces, gdzie Wasze oznaczenia ewoluują wraz z potrzebami biznesu. Dziś ważny może być rozmiar zwierzęcia, jutro jego wiek, a pojutrze preferencje żywieniowe. Elastyczność w podejściu do oznaczenia danych jest kluczowa dla długoterminowego sukcesu. Ten przykład świetnie pokazuje praktyczne podejście do oznaczenia danych. To, co widzicie, to narzędzie do oznaczenia treści w kontekście kosmetyków pielęgnacji skóry. Zauważcie, jak różne elementy są oznaczane. Marki są wyróżnione na niebiesko, co pozwala modelowi uczyć się rozpoznawać nazwy marek. Nazwy produktów są zaznaczone na zielono, To pomaga w identyfikacji konkretnych linii produktowych. Po prawej stronie widzicie kategorie i relacje pomiędzy produktami. To właśnie struktura, której uczy się model. Na przykład Product to Brand pokazuje rozwiązanie między produktem a marką.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 443.0,
+          "text": "I tu właśnie wchodzi sztuka efektywnego oznaczania."
+        },
+        {
+          "start_seconds": 443.0,
+          "end_seconds": 446.0,
+          "text": "Zamiast próbować oznaczać wszystko, zadajcie sobie pytanie."
+        },
+        {
+          "start_seconds": 446.0,
+          "end_seconds": 450.0,
+          "text": "Jakie cechy naprawdę wpływają na decyzje Waszych klientów?"
+        },
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 457.0,
+          "text": "W przypadku sklepu zoologicznego może to być nie tyle gatunek zwierzęcia, co jego rozmiar, bo to determinuje, jakie akcesoria powinien klient kupić."
+        },
+        {
+          "start_seconds": 457.0,
+          "end_seconds": 462.0,
+          "text": "To jest właśnie różnica między teoretycznym a praktycznym podejściem do AI."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 465.0,
+          "text": "Teoretycznie możemy oznaczać wszystkie możliwe cechy."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 472.0,
+          "text": "Praktycznie skupiamy się tylko na tych, które przekładają się na konkretne decyzje zakupowe i wartość biznesową."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 474.0,
+          "text": "I jeszcze jedno."
+        },
+        {
+          "start_seconds": 474.0,
+          "end_seconds": 477.0,
+          "text": "Zauważcie, że oznaczanie danych to nie jednorazowa akcja."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 482.0,
+          "text": "To ciągły proces, gdzie Wasze oznaczenia ewoluują wraz z potrzebami biznesu."
+        },
+        {
+          "start_seconds": 482.0,
+          "end_seconds": 487.0,
+          "text": "Dziś ważny może być rozmiar zwierzęcia, jutro jego wiek, a pojutrze preferencje żywieniowe."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 492.0,
+          "text": "Elastyczność w podejściu do oznaczenia danych jest kluczowa dla długoterminowego sukcesu."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 496.0,
+          "text": "Ten przykład świetnie pokazuje praktyczne podejście do oznaczenia danych."
+        },
+        {
+          "start_seconds": 496.0,
+          "end_seconds": 500.0,
+          "text": "To, co widzicie, to narzędzie do oznaczenia treści w kontekście kosmetyków pielęgnacji skóry."
+        },
+        {
+          "start_seconds": 500.0,
+          "end_seconds": 503.0,
+          "text": "Zauważcie, jak różne elementy są oznaczane."
+        },
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 510.0,
+          "text": "Marki są wyróżnione na niebiesko, co pozwala modelowi uczyć się rozpoznawać nazwy marek."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 519.0,
+          "text": "Nazwy produktów są zaznaczone na zielono, To pomaga w identyfikacji konkretnych linii produktowych."
+        },
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 523.0,
+          "text": "Po prawej stronie widzicie kategorie i relacje pomiędzy produktami."
+        },
+        {
+          "start_seconds": 523.0,
+          "end_seconds": 525.0,
+          "text": "To właśnie struktura, której uczy się model."
+        },
+        {
+          "start_seconds": 525.0,
+          "end_seconds": 530.0,
+          "text": "Na przykład Product to Brand pokazuje rozwiązanie między produktem a marką."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 530.0,
+      "end_seconds": 617.0,
+      "start_time": "00:08:50",
+      "end_time": "00:10:17",
+      "text": "Co ciekawe, ten system nie tylko oznacza oczywiste elementy jak nazwy, ale też buduje relacje pomiędzy nimi. To kluczowe w e-commerce, gdzie często chcemy wiedzieć nie tylko co widzimy, ale jak te elementy są ze sobą powiązane. To jest właśnie różnica między prostym tagowaniem a inteligentnym oznaczaniem danych. Nie tylko opisujemy to, co widzimy, ale też budujemy kontekst i relacje, które później mogą być wykorzystane w rekomendacjach produktowych czy w wyszukiwaniu. Współczesne podejście do oznaczania danych opiera się na zasadzie pętli zwrotnej. Działa to tak. Zaczynacie od jakichś oznaczonych danych, budujecie model, a potem, i to jest kluczowe, identyfikujecie, gdzie Wasz model ma problemy. Te trudne przypadki to jest Wasza kopalnia złota. To właśnie na nich powinniście skupić wysiłki przy oznaczaniu. Oto praktyczny framework, który wielokrotnie sprawdził się w praktyce. Po pierwsze zaczyna się od oznaczeń o wysokiej pewności, przypadków, gdzie klasyfikacja jest absolutnie jasna. Po drugie używa się modelu do zidentyfikowania niepewnych przypadków. To są sytuacje, gdzie Wasza AI nie jest pewna, co widzi. Po trzecie, i to jest kluczowe, zdobądźcie ekspercką opinię właśnie dla tych trudnych przypadków. Nie dla wszystkiego, tylko dla tych skrajnych sytuacji, gdzie model ma problemy. I wreszcie ciągle powtarzajcie ten proces. Wasz model się poprawia, identyfikuje nowe przypadki i cykl trwa dalej. Spójrzmy na dwa zestawy danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 537.0,
+          "text": "Co ciekawe, ten system nie tylko oznacza oczywiste elementy jak nazwy, ale też buduje relacje pomiędzy nimi."
+        },
+        {
+          "start_seconds": 537.0,
+          "end_seconds": 544.0,
+          "text": "To kluczowe w e-commerce, gdzie często chcemy wiedzieć nie tylko co widzimy, ale jak te elementy są ze sobą powiązane."
+        },
+        {
+          "start_seconds": 544.0,
+          "end_seconds": 549.0,
+          "text": "To jest właśnie różnica między prostym tagowaniem a inteligentnym oznaczaniem danych."
+        },
+        {
+          "start_seconds": 549.0,
+          "end_seconds": 561.0,
+          "text": "Nie tylko opisujemy to, co widzimy, ale też budujemy kontekst i relacje, które później mogą być wykorzystane w rekomendacjach produktowych czy w wyszukiwaniu."
+        },
+        {
+          "start_seconds": 561.0,
+          "end_seconds": 565.0,
+          "text": "Współczesne podejście do oznaczania danych opiera się na zasadzie pętli zwrotnej."
+        },
+        {
+          "start_seconds": 565.0,
+          "end_seconds": 566.0,
+          "text": "Działa to tak."
+        },
+        {
+          "start_seconds": 566.0,
+          "end_seconds": 573.0,
+          "text": "Zaczynacie od jakichś oznaczonych danych, budujecie model, a potem, i to jest kluczowe, identyfikujecie, gdzie Wasz model ma problemy."
+        },
+        {
+          "start_seconds": 573.0,
+          "end_seconds": 576.0,
+          "text": "Te trudne przypadki to jest Wasza kopalnia złota."
+        },
+        {
+          "start_seconds": 576.0,
+          "end_seconds": 579.0,
+          "text": "To właśnie na nich powinniście skupić wysiłki przy oznaczaniu."
+        },
+        {
+          "start_seconds": 579.0,
+          "end_seconds": 582.0,
+          "text": "Oto praktyczny framework, który wielokrotnie sprawdził się w praktyce."
+        },
+        {
+          "start_seconds": 582.0,
+          "end_seconds": 588.0,
+          "text": "Po pierwsze zaczyna się od oznaczeń o wysokiej pewności, przypadków, gdzie klasyfikacja jest absolutnie jasna."
+        },
+        {
+          "start_seconds": 588.0,
+          "end_seconds": 591.0,
+          "text": "Po drugie używa się modelu do zidentyfikowania niepewnych przypadków."
+        },
+        {
+          "start_seconds": 591.0,
+          "end_seconds": 594.0,
+          "text": "To są sytuacje, gdzie Wasza AI nie jest pewna, co widzi."
+        },
+        {
+          "start_seconds": 594.0,
+          "end_seconds": 599.0,
+          "text": "Po trzecie, i to jest kluczowe, zdobądźcie ekspercką opinię właśnie dla tych trudnych przypadków."
+        },
+        {
+          "start_seconds": 599.0,
+          "end_seconds": 603.0,
+          "text": "Nie dla wszystkiego, tylko dla tych skrajnych sytuacji, gdzie model ma problemy."
+        },
+        {
+          "start_seconds": 603.0,
+          "end_seconds": 605.0,
+          "text": "I wreszcie ciągle powtarzajcie ten proces."
+        },
+        {
+          "start_seconds": 605.0,
+          "end_seconds": 613.0,
+          "text": "Wasz model się poprawia, identyfikuje nowe przypadki i cykl trwa dalej."
+        },
+        {
+          "start_seconds": 613.0,
+          "end_seconds": 617.0,
+          "text": "Spójrzmy na dwa zestawy danych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 617.0,
+      "end_seconds": 706.0,
+      "start_time": "00:10:17",
+      "end_time": "00:11:46",
+      "text": "Każda kolumna zawiera pełne informacje, wszystko jest jednolite, brak pustych wartości. Brakuje kluczowych danych, w niektórych miejscach są dziwne znaki, w innych niepoprawne wartości. I teraz kluczowe pytanie. Który zestaw sprawi, że model AI podejmie lepsze decyzje? Odpowiedź jest oczywista. Bez kompletnych i poprawnych danych AI jest jak kucharz, który próbuje ugotować obiad bez połowy składników. Może coś z tego wyjdzie, ale na pewno nie to, czego oczekiwaliśmy. Jeśli model AI opiera się na niekompletnych danych, to jego decyzje mogą być po prostu błędne. A błędne decyzje w banku? Dla firmy może to oznaczać kosztowne straty. OK, czyli wiemy, że kompletność danych jest kluczowa. Ale co z tym możemy zrobić? Po pierwsze, walidacja na wejściu. Sprawdzajmy dane już w momencie ich zbierania. Po drugie, standaryzacja. Nie może być tak, że w jednej kolumnie mamy kawaler, a w drugiej kaw z kropką. AI nie wie, że to to samo. Po trzecie, automatyczna detekcja anomalii. Systemy powinny wychwytywać brakujące lub dziwne wartości. I wreszcie świadomość. Jeśli ludzie w zespole wiedzą, że złe dane oznaczają złe decyzje, to będą bardziej na nie uważać. Przejdźmy teraz do zróżnicowania danych. Wyobraźcie sobie, że budujemy model AI do rozpoznawania obrazów i chcemy, żeby potrafił identyfikować ludzi w różnych kontekstach. Trenujemy go na dużym zbiorze zdjęć. Po jakimś czasie model zaczyna działać i dostajemy pierwsze wyniki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 617.0,
+          "end_seconds": 624.0,
+          "text": "Każda kolumna zawiera pełne informacje, wszystko jest jednolite, brak pustych wartości."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 629.0,
+          "text": "Brakuje kluczowych danych, w niektórych miejscach są dziwne znaki, w innych niepoprawne wartości."
+        },
+        {
+          "start_seconds": 629.0,
+          "end_seconds": 631.0,
+          "text": "I teraz kluczowe pytanie."
+        },
+        {
+          "start_seconds": 631.0,
+          "end_seconds": 634.0,
+          "text": "Który zestaw sprawi, że model AI podejmie lepsze decyzje?"
+        },
+        {
+          "start_seconds": 634.0,
+          "end_seconds": 636.0,
+          "text": "Odpowiedź jest oczywista."
+        },
+        {
+          "start_seconds": 636.0,
+          "end_seconds": 642.0,
+          "text": "Bez kompletnych i poprawnych danych AI jest jak kucharz, który próbuje ugotować obiad bez połowy składników."
+        },
+        {
+          "start_seconds": 642.0,
+          "end_seconds": 645.0,
+          "text": "Może coś z tego wyjdzie, ale na pewno nie to, czego oczekiwaliśmy."
+        },
+        {
+          "start_seconds": 645.0,
+          "end_seconds": 650.0,
+          "text": "Jeśli model AI opiera się na niekompletnych danych, to jego decyzje mogą być po prostu błędne."
+        },
+        {
+          "start_seconds": 650.0,
+          "end_seconds": 653.0,
+          "text": "A błędne decyzje w banku?"
+        },
+        {
+          "start_seconds": 653.0,
+          "end_seconds": 655.0,
+          "text": "Dla firmy może to oznaczać kosztowne straty."
+        },
+        {
+          "start_seconds": 655.0,
+          "end_seconds": 659.0,
+          "text": "OK, czyli wiemy, że kompletność danych jest kluczowa."
+        },
+        {
+          "start_seconds": 659.0,
+          "end_seconds": 662.0,
+          "text": "Ale co z tym możemy zrobić?"
+        },
+        {
+          "start_seconds": 662.0,
+          "end_seconds": 664.0,
+          "text": "Po pierwsze, walidacja na wejściu."
+        },
+        {
+          "start_seconds": 664.0,
+          "end_seconds": 666.0,
+          "text": "Sprawdzajmy dane już w momencie ich zbierania."
+        },
+        {
+          "start_seconds": 666.0,
+          "end_seconds": 668.0,
+          "text": "Po drugie, standaryzacja."
+        },
+        {
+          "start_seconds": 668.0,
+          "end_seconds": 673.0,
+          "text": "Nie może być tak, że w jednej kolumnie mamy kawaler, a w drugiej kaw z kropką."
+        },
+        {
+          "start_seconds": 673.0,
+          "end_seconds": 675.0,
+          "text": "AI nie wie, że to to samo."
+        },
+        {
+          "start_seconds": 675.0,
+          "end_seconds": 678.0,
+          "text": "Po trzecie, automatyczna detekcja anomalii."
+        },
+        {
+          "start_seconds": 678.0,
+          "end_seconds": 681.0,
+          "text": "Systemy powinny wychwytywać brakujące lub dziwne wartości."
+        },
+        {
+          "start_seconds": 681.0,
+          "end_seconds": 683.0,
+          "text": "I wreszcie świadomość."
+        },
+        {
+          "start_seconds": 683.0,
+          "end_seconds": 690.0,
+          "text": "Jeśli ludzie w zespole wiedzą, że złe dane oznaczają złe decyzje, to będą bardziej na nie uważać."
+        },
+        {
+          "start_seconds": 690.0,
+          "end_seconds": 692.0,
+          "text": "Przejdźmy teraz do zróżnicowania danych."
+        },
+        {
+          "start_seconds": 692.0,
+          "end_seconds": 700.0,
+          "text": "Wyobraźcie sobie, że budujemy model AI do rozpoznawania obrazów i chcemy, żeby potrafił identyfikować ludzi w różnych kontekstach."
+        },
+        {
+          "start_seconds": 700.0,
+          "end_seconds": 703.0,
+          "text": "Trenujemy go na dużym zbiorze zdjęć."
+        },
+        {
+          "start_seconds": 703.0,
+          "end_seconds": 706.0,
+          "text": "Po jakimś czasie model zaczyna działać i dostajemy pierwsze wyniki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 706.0,
+      "end_seconds": 795.0,
+      "start_time": "00:11:46",
+      "end_time": "00:13:15",
+      "text": "Patrzymy na klasyfikację i widzimy coś dziwnego. Zdjęcia kobiet w kuchni są oznaczane jako kobieta. Zdjęcia mężczyzn w kuchni również są oznaczane jako kobieta. Co się stało? AI nie myśli tak jak my, nie rozumie kontekstu. Działa na podstawie wzorców danych. A jeśli w zbiorze treningowym większość zdjęć przedstawia kobiety gotujące, to model uczy się, że osoba gotująca to najprawdopodobniej kobieta. To klasyczny przykład błędu poznawczego w danych, który AI tylko wzmacnia. Dokładnie to widzimy na tym przykładzie. Jeśli w zbiorze treningowym większość przykładów osób kuchni to kobiety, model będzie zawsze przypisywał kobietę, nawet jeśli na zdjęciu ewidentnie gotuje mężczyzna. Model nie ma złych intencji, on tylko powiela to, co zostało mu dostarczone. I to pokazuje, dlaczego zróżnicowanie danych jest kluczowe. Jeśli trenujemy AI na jednostronnych, niepełnych lub stronniczych danych, model nie tylko powieli te błędy, ale wręcz je wzmocni. Może prowadzić do dyskryminacji, błędnych decyzji i w skrajnych przypadkach realnych zagrożeń dla ludzi. Jak temu zapobiegać? Po pierwsze, zespół pracujący nad danymi musi sprawdzać, czy reprezentowane są różne grupy użytkowników. Po drugie, warto testować model na danych, które nie były używane do jego treningu, żeby wykryć potencjalne błędy. Po trzecie, AI nie może być jedynym decydentem w sprawach wysokiego ryzyka. Modele muszą być nadzorowane i stale aktualizowane, bo jeśli raz nauczą się błędnych wzorców, będą je powielać bez końca.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 706.0,
+          "end_seconds": 709.0,
+          "text": "Patrzymy na klasyfikację i widzimy coś dziwnego."
+        },
+        {
+          "start_seconds": 709.0,
+          "end_seconds": 712.0,
+          "text": "Zdjęcia kobiet w kuchni są oznaczane jako kobieta."
+        },
+        {
+          "start_seconds": 712.0,
+          "end_seconds": 716.0,
+          "text": "Zdjęcia mężczyzn w kuchni również są oznaczane jako kobieta."
+        },
+        {
+          "start_seconds": 716.0,
+          "end_seconds": 718.0,
+          "text": "Co się stało?"
+        },
+        {
+          "start_seconds": 718.0,
+          "end_seconds": 721.0,
+          "text": "AI nie myśli tak jak my, nie rozumie kontekstu."
+        },
+        {
+          "start_seconds": 721.0,
+          "end_seconds": 723.0,
+          "text": "Działa na podstawie wzorców danych."
+        },
+        {
+          "start_seconds": 723.0,
+          "end_seconds": 731.0,
+          "text": "A jeśli w zbiorze treningowym większość zdjęć przedstawia kobiety gotujące, to model uczy się, że osoba gotująca to najprawdopodobniej kobieta."
+        },
+        {
+          "start_seconds": 731.0,
+          "end_seconds": 736.0,
+          "text": "To klasyczny przykład błędu poznawczego w danych, który AI tylko wzmacnia."
+        },
+        {
+          "start_seconds": 736.0,
+          "end_seconds": 738.0,
+          "text": "Dokładnie to widzimy na tym przykładzie."
+        },
+        {
+          "start_seconds": 738.0,
+          "end_seconds": 746.0,
+          "text": "Jeśli w zbiorze treningowym większość przykładów osób kuchni to kobiety, model będzie zawsze przypisywał kobietę, nawet jeśli na zdjęciu ewidentnie gotuje mężczyzna."
+        },
+        {
+          "start_seconds": 746.0,
+          "end_seconds": 751.0,
+          "text": "Model nie ma złych intencji, on tylko powiela to, co zostało mu dostarczone."
+        },
+        {
+          "start_seconds": 751.0,
+          "end_seconds": 754.0,
+          "text": "I to pokazuje, dlaczego zróżnicowanie danych jest kluczowe."
+        },
+        {
+          "start_seconds": 754.0,
+          "end_seconds": 762.0,
+          "text": "Jeśli trenujemy AI na jednostronnych, niepełnych lub stronniczych danych, model nie tylko powieli te błędy, ale wręcz je wzmocni."
+        },
+        {
+          "start_seconds": 762.0,
+          "end_seconds": 768.0,
+          "text": "Może prowadzić do dyskryminacji, błędnych decyzji i w skrajnych przypadkach realnych zagrożeń dla ludzi."
+        },
+        {
+          "start_seconds": 768.0,
+          "end_seconds": 770.0,
+          "text": "Jak temu zapobiegać?"
+        },
+        {
+          "start_seconds": 770.0,
+          "end_seconds": 776.0,
+          "text": "Po pierwsze, zespół pracujący nad danymi musi sprawdzać, czy reprezentowane są różne grupy użytkowników."
+        },
+        {
+          "start_seconds": 776.0,
+          "end_seconds": 783.0,
+          "text": "Po drugie, warto testować model na danych, które nie były używane do jego treningu, żeby wykryć potencjalne błędy."
+        },
+        {
+          "start_seconds": 783.0,
+          "end_seconds": 788.0,
+          "text": "Po trzecie, AI nie może być jedynym decydentem w sprawach wysokiego ryzyka."
+        },
+        {
+          "start_seconds": 788.0,
+          "end_seconds": 795.0,
+          "text": "Modele muszą być nadzorowane i stale aktualizowane, bo jeśli raz nauczą się błędnych wzorców, będą je powielać bez końca."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 795.0,
+      "end_seconds": 884.0,
+      "start_time": "00:13:15",
+      "end_time": "00:14:44",
+      "text": "Zróżnicowanie danych to nietechniczny szczegół. To fundament tworzenia odpowiedzialnych systemów AI. Jeśli zapomnimy o tej zasadzie, możemy stworzyć model, który będzie podejmować logiczne, ale katastrofalnie błędne decyzje. Zanim zaczniemy trenować model, warto zadać sobie jedno kluczowe pytanie. Czy nasze dane w ogóle się do tego nadają? To, że mamy dużą ilość informacji jeszcze nic nie znaczy. Ważne jest, żeby dane spełniały cztery podstawowe kryteria. Po pierwsze, relewantność. Czy te dane rzeczywiście odnoszą się do problemu, który chcemy rozwiązać? Możemy mieć tony informacji, ale jeśli nie są istotne dla naszego modelu, to są po prostu bezużyteczne. Po drugie, opisanie. Jeśli mamy zestaw danych, ale nie wiemy, co oznaczają poszczególne kolumny, to mamy duży problem. AI nie zrozumie kontekstu, jeśli nie dostarczymy mu dobrze opisanych, jasno oznaczonych danych. Po trzecie kompletność. Braki w danych mogą sprawić, że model będzie je zgadywał, a jeśli model zgaduje, to jego decyzje są losowe. A jeśli jego decyzje są losowe, to po co właściwie nam AI? I po czwarte zróżnicowanie. Jeśli model trenujemy tylko na jednej grupie użytkowników, to nie możemy oczekiwać, że będzie działał dobrze dla wszystkich. Stronnicze dane równa się stronnicze AI. Jeśli nie jesteśmy pewni, czy nasze dane spełniają te kryteria, najlepsza rada jest prosta. Porozmawiajmy z człowiekiem od danych. Zespół Data Science pomoże nam przeanalizować dane, sprawdzić ich jakość i ewentualnie je ulepszyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 795.0,
+          "end_seconds": 798.0,
+          "text": "Zróżnicowanie danych to nietechniczny szczegół."
+        },
+        {
+          "start_seconds": 798.0,
+          "end_seconds": 802.0,
+          "text": "To fundament tworzenia odpowiedzialnych systemów AI."
+        },
+        {
+          "start_seconds": 802.0,
+          "end_seconds": 811.0,
+          "text": "Jeśli zapomnimy o tej zasadzie, możemy stworzyć model, który będzie podejmować logiczne, ale katastrofalnie błędne decyzje."
+        },
+        {
+          "start_seconds": 811.0,
+          "end_seconds": 815.0,
+          "text": "Zanim zaczniemy trenować model, warto zadać sobie jedno kluczowe pytanie."
+        },
+        {
+          "start_seconds": 815.0,
+          "end_seconds": 818.0,
+          "text": "Czy nasze dane w ogóle się do tego nadają?"
+        },
+        {
+          "start_seconds": 818.0,
+          "end_seconds": 821.0,
+          "text": "To, że mamy dużą ilość informacji jeszcze nic nie znaczy."
+        },
+        {
+          "start_seconds": 821.0,
+          "end_seconds": 825.0,
+          "text": "Ważne jest, żeby dane spełniały cztery podstawowe kryteria."
+        },
+        {
+          "start_seconds": 825.0,
+          "end_seconds": 826.0,
+          "text": "Po pierwsze, relewantność."
+        },
+        {
+          "start_seconds": 826.0,
+          "end_seconds": 830.0,
+          "text": "Czy te dane rzeczywiście odnoszą się do problemu, który chcemy rozwiązać?"
+        },
+        {
+          "start_seconds": 830.0,
+          "end_seconds": 835.0,
+          "text": "Możemy mieć tony informacji, ale jeśli nie są istotne dla naszego modelu, to są po prostu bezużyteczne."
+        },
+        {
+          "start_seconds": 835.0,
+          "end_seconds": 837.0,
+          "text": "Po drugie, opisanie."
+        },
+        {
+          "start_seconds": 837.0,
+          "end_seconds": 842.0,
+          "text": "Jeśli mamy zestaw danych, ale nie wiemy, co oznaczają poszczególne kolumny, to mamy duży problem."
+        },
+        {
+          "start_seconds": 842.0,
+          "end_seconds": 847.0,
+          "text": "AI nie zrozumie kontekstu, jeśli nie dostarczymy mu dobrze opisanych, jasno oznaczonych danych."
+        },
+        {
+          "start_seconds": 847.0,
+          "end_seconds": 848.0,
+          "text": "Po trzecie kompletność."
+        },
+        {
+          "start_seconds": 848.0,
+          "end_seconds": 855.0,
+          "text": "Braki w danych mogą sprawić, że model będzie je zgadywał, a jeśli model zgaduje, to jego decyzje są losowe."
+        },
+        {
+          "start_seconds": 855.0,
+          "end_seconds": 859.0,
+          "text": "A jeśli jego decyzje są losowe, to po co właściwie nam AI?"
+        },
+        {
+          "start_seconds": 859.0,
+          "end_seconds": 861.0,
+          "text": "I po czwarte zróżnicowanie."
+        },
+        {
+          "start_seconds": 861.0,
+          "end_seconds": 868.0,
+          "text": "Jeśli model trenujemy tylko na jednej grupie użytkowników, to nie możemy oczekiwać, że będzie działał dobrze dla wszystkich."
+        },
+        {
+          "start_seconds": 868.0,
+          "end_seconds": 871.0,
+          "text": "Stronnicze dane równa się stronnicze AI."
+        },
+        {
+          "start_seconds": 871.0,
+          "end_seconds": 876.0,
+          "text": "Jeśli nie jesteśmy pewni, czy nasze dane spełniają te kryteria, najlepsza rada jest prosta."
+        },
+        {
+          "start_seconds": 876.0,
+          "end_seconds": 878.0,
+          "text": "Porozmawiajmy z człowiekiem od danych."
+        },
+        {
+          "start_seconds": 878.0,
+          "end_seconds": 884.0,
+          "text": "Zespół Data Science pomoże nam przeanalizować dane, sprawdzić ich jakość i ewentualnie je ulepszyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 884.0,
+      "end_seconds": 901.0,
+      "start_time": "00:14:44",
+      "end_time": "00:15:01",
+      "text": "I jeszcze jedno. Im szybciej zaczniemy rozmawiać o danych, tym lepiej. Nie warto czekać do momentu, aż coś pójdzie nie tak. Bo jeśli model dostanie złe dane, to na pewno da nam złe wyniki. A potem zostaje nam tylko pytanie – co poszło nie tak?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 884.0,
+          "end_seconds": 886.0,
+          "text": "I jeszcze jedno."
+        },
+        {
+          "start_seconds": 886.0,
+          "end_seconds": 889.0,
+          "text": "Im szybciej zaczniemy rozmawiać o danych, tym lepiej."
+        },
+        {
+          "start_seconds": 889.0,
+          "end_seconds": 892.0,
+          "text": "Nie warto czekać do momentu, aż coś pójdzie nie tak."
+        },
+        {
+          "start_seconds": 892.0,
+          "end_seconds": 896.0,
+          "text": "Bo jeśli model dostanie złe dane, to na pewno da nam złe wyniki."
+        },
+        {
+          "start_seconds": 896.0,
+          "end_seconds": 901.0,
+          "text": "A potem zostaje nam tylko pytanie – co poszło nie tak?"
+        }
+      ]
+    }
+  ]
+}

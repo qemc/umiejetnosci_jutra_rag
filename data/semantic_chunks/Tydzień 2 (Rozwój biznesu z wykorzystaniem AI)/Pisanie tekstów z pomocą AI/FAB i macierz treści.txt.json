@@ -1,0 +1,439 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "FAB i macierz treści.txt",
+    "chunks_number": 4,
+    "segments_source_count": 75
+  },
+  "chunking_config": {
+    "initial_segments": 75,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:35",
+      "text": "Wiesz w czym modele językowe są o wiele lepsze od ludzi? W łączeniu kropek. No bo zobacz, jeśli poproszę Cię o przygotowanie tabeli porównawczej majonezu i promu kosmicznego Challenger, najpierw zrobisz oczy w słup. Bo porównanie dwóch tak odległych rzeczy wydaje się trudne, jeśli nie niemożliwe. A potem, kiedy zdecydujesz, że jednak jest możliwe, okaże się, że nie wiesz zbyt wiele ani o majonezie, ani o promie kosmicznym Challenger. Tymczasem model językowy usiądzie do pracy bez mrugnięcia okiem. Również dlatego, że tego oka nie ma. Ale nie o majonezie jest ta lekcja. Jeśli mamy tworzyć treści do mediów społecznościowych, fajnie byłoby mieć jakiś plan. Ten plan będzie wynikiem kombinacji, a kombinacja to nic innego jak łączenie kropek, czyli robota dla AI. Ustawmy zatem kropki na miejscu. Twoja obecność w social media ma określony zestaw celów. Nie publikujesz dlatego, że masz takie widzimisię. Masz biznesową misję do spełnienia, a cele tej misji są określone przez lejek sprzedaży, w którym mamy po kolei poinformować ludzi, że istniejesz, wzbudzić zainteresowanie właściwych osób, pokazać czym się wyróżniasz, dać się polubić. I w końcu sprzedaż. Przełóżmy to na formaty, które nadają się na media społecznościowe. Po pierwsze to rozrywka. Pokazuje ludziom, nawet niezainteresowanym Twoim produktem, że istniejesz. To format na samą górę lejka.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 9.0,
+          "text": "Wiesz w czym modele językowe są o wiele lepsze od ludzi?"
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 11.0,
+          "text": "W łączeniu kropek."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 19.0,
+          "text": "No bo zobacz, jeśli poproszę Cię o przygotowanie tabeli porównawczej majonezu i promu kosmicznego Challenger, najpierw zrobisz oczy w słup."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 23.0,
+          "text": "Bo porównanie dwóch tak odległych rzeczy wydaje się trudne, jeśli nie niemożliwe."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 31.0,
+          "text": "A potem, kiedy zdecydujesz, że jednak jest możliwe, okaże się, że nie wiesz zbyt wiele ani o majonezie, ani o promie kosmicznym Challenger."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 36.0,
+          "text": "Tymczasem model językowy usiądzie do pracy bez mrugnięcia okiem."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 38.0,
+          "text": "Również dlatego, że tego oka nie ma."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 40.0,
+          "text": "Ale nie o majonezie jest ta lekcja."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 45.0,
+          "text": "Jeśli mamy tworzyć treści do mediów społecznościowych, fajnie byłoby mieć jakiś plan."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 52.0,
+          "text": "Ten plan będzie wynikiem kombinacji, a kombinacja to nic innego jak łączenie kropek, czyli robota dla AI."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 56.0,
+          "text": "Ustawmy zatem kropki na miejscu."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 60.0,
+          "text": "Twoja obecność w social media ma określony zestaw celów."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 63.0,
+          "text": "Nie publikujesz dlatego, że masz takie widzimisię."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 80.0,
+          "text": "Masz biznesową misję do spełnienia, a cele tej misji są określone przez lejek sprzedaży, w którym mamy po kolei poinformować ludzi, że istniejesz, wzbudzić zainteresowanie właściwych osób, pokazać czym się wyróżniasz, dać się polubić."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 82.0,
+          "text": "I w końcu sprzedaż."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 86.0,
+          "text": "Przełóżmy to na formaty, które nadają się na media społecznościowe."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 88.0,
+          "text": "Po pierwsze to rozrywka."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 93.0,
+          "text": "Pokazuje ludziom, nawet niezainteresowanym Twoim produktem, że istniejesz."
+        },
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 95.0,
+          "text": "To format na samą górę lejka."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 183.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:03",
+      "text": "Tu będziemy mieli memy, trendy, zabawne historie zza kulis i tak dalej. Pokazujesz dziedzinę, którą się zajmujesz. To mogą być case studies, o których rozmawialiśmy, cytaty, omówienie sukcesów innych, generalnie rozmowy o Twojej branży jako o całości. Tu pokazujesz swoją ekspertyzę, budujesz autorytet. Tu wchodzą wszelkiego rodzaju poradniki, tutoriale, obalanie mitów, porady, takie rzeczy. Typowe posty sprzedażowe, ale także opis produktów z korzyściami, specjalne oferty, opinie klientów. No i zostaje jeszcze interakcja. Tu angażujesz ludzi, którzy już Cię znają i od Ciebie kupili. Pytania, ankiety, prośby o opinię. Dbasz o swoich. To jest pierwsza oś Twojej macierzy treści. Na drugiej osi wrócimy do FAB, cechy, przewagi, korzyści. Features, czyli co robisz. Opowiadasz o treningach personalnych lub klockach. Treści bezpośrednio związane z Twoją ofertą. Advantages, czyli jak robisz. Opowiadasz o Twoich przewagach, unikalnych cechach. To są treści związane z tym, w co wierzysz i o co walczysz, Twoje wartości. Benefits, czyli dlaczego Cię to obchodzi. Treści zorientowane na zainteresowanie Twojej persony. Rezonują z ich codziennością, nawet jeśli nie są bezpośrednio związane z produktem. Teraz wystarczy zaprząc AI do połączenia kropek.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 100.0,
+          "text": "Tu będziemy mieli memy, trendy, zabawne historie zza kulis i tak dalej."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 103.0,
+          "text": "Pokazujesz dziedzinę, którą się zajmujesz."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 112.0,
+          "text": "To mogą być case studies, o których rozmawialiśmy, cytaty, omówienie sukcesów innych, generalnie rozmowy o Twojej branży jako o całości."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 115.0,
+          "text": "Tu pokazujesz swoją ekspertyzę, budujesz autorytet."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 122.0,
+          "text": "Tu wchodzą wszelkiego rodzaju poradniki, tutoriale, obalanie mitów, porady, takie rzeczy."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 129.0,
+          "text": "Typowe posty sprzedażowe, ale także opis produktów z korzyściami, specjalne oferty, opinie klientów."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 131.0,
+          "text": "No i zostaje jeszcze interakcja."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 135.0,
+          "text": "Tu angażujesz ludzi, którzy już Cię znają i od Ciebie kupili."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 138.0,
+          "text": "Pytania, ankiety, prośby o opinię."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 140.0,
+          "text": "Dbasz o swoich."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 143.0,
+          "text": "To jest pierwsza oś Twojej macierzy treści."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 147.0,
+          "text": "Na drugiej osi wrócimy do FAB, cechy, przewagi, korzyści."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 149.0,
+          "text": "Features, czyli co robisz."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 152.0,
+          "text": "Opowiadasz o treningach personalnych lub klockach."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 155.0,
+          "text": "Treści bezpośrednio związane z Twoją ofertą."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 158.0,
+          "text": "Advantages, czyli jak robisz."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 161.0,
+          "text": "Opowiadasz o Twoich przewagach, unikalnych cechach."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 165.0,
+          "text": "To są treści związane z tym, w co wierzysz i o co walczysz, Twoje wartości."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 168.0,
+          "text": "Benefits, czyli dlaczego Cię to obchodzi."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 172.0,
+          "text": "Treści zorientowane na zainteresowanie Twojej persony."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 178.0,
+          "text": "Rezonują z ich codziennością, nawet jeśli nie są bezpośrednio związane z produktem."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 183.0,
+          "text": "Teraz wystarczy zaprząc AI do połączenia kropek."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 183.0,
+      "end_seconds": 272.0,
+      "start_time": "00:03:03",
+      "end_time": "00:04:32",
+      "text": "Powyższe, to jest to, co wkleisz na prompt, opisuje macierz treści na media społecznościowe. Przygotuj mi pomysły, które łączą poszczególne osie macierzy. Nadawcą jest producent ekologicznych drewnianych klocków dla dzieci. Odbiorcami mamy dzieci w wieku przedszkolnym, które dbają o ich rozwój i zwracają uwagę na ekologię. Nieskończona liczba pomysłów. Tutaj jest kilka pierwszych przykładów. Edukacja, cechy o produkcie. Karuzela na Instagramie pt. 5 nietypowych zastosowań naszych klocków, o których nie pomyślałeś. Absolutnie bym to zrobił. Na przykład jako stempelki do farb, rekwizyty w teatrzyku, czy elementy do nauki liczenia. Pokazujesz wszechstronność produktu. To jest coś, co wymyśliło AI. Przewagi – o Twoich wartościach. Artykuł na blogu lub dłuższy post na Facebooka pt. Dlaczego certyfikat FSC ma znaczenie? Opowieść o drewnie, z którego tworzymy nasze zabawki. Edukujesz o ekologii i uzasadniasz, dlaczego Twoje klocki są wyjątkowe. Korzyści – o świecie Twojej persony. Krótki poradnik, na przykład w formie estetycznego PDF-a, jak w trzech prostych krokach stworzyć w pokoju dziecka strefę wyciszenia sprzyjającą kreatywnej zabawie. Świetny pomysł, prawda? Sam bym na to nie wpadł. Pomagasz mamie rozwiązywać szerszy problem, pozycjonując się jako ekspert od rozwoju dziecka, nie tylko od klocków. Drugi dział, inspiracja. Pokazujesz wizję i wartości.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 188.0,
+          "text": "Powyższe, to jest to, co wkleisz na prompt, opisuje macierz treści na media społecznościowe."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 192.0,
+          "text": "Przygotuj mi pomysły, które łączą poszczególne osie macierzy."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 197.0,
+          "text": "Nadawcą jest producent ekologicznych drewnianych klocków dla dzieci."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 205.0,
+          "text": "Odbiorcami mamy dzieci w wieku przedszkolnym, które dbają o ich rozwój i zwracają uwagę na ekologię."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 208.0,
+          "text": "Nieskończona liczba pomysłów."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 210.0,
+          "text": "Tutaj jest kilka pierwszych przykładów."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 213.0,
+          "text": "Edukacja, cechy o produkcie."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 219.0,
+          "text": "Karuzela na Instagramie pt. 5 nietypowych zastosowań naszych klocków, o których nie pomyślałeś."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 220.0,
+          "text": "Absolutnie bym to zrobił."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 226.0,
+          "text": "Na przykład jako stempelki do farb, rekwizyty w teatrzyku, czy elementy do nauki liczenia."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 228.0,
+          "text": "Pokazujesz wszechstronność produktu."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 230.0,
+          "text": "To jest coś, co wymyśliło AI."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 231.0,
+          "text": "Przewagi – o Twoich wartościach."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 237.0,
+          "text": "Artykuł na blogu lub dłuższy post na Facebooka pt. Dlaczego certyfikat FSC ma znaczenie?"
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 241.0,
+          "text": "Opowieść o drewnie, z którego tworzymy nasze zabawki."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 245.0,
+          "text": "Edukujesz o ekologii i uzasadniasz, dlaczego Twoje klocki są wyjątkowe."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 248.0,
+          "text": "Korzyści – o świecie Twojej persony."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 259.0,
+          "text": "Krótki poradnik, na przykład w formie estetycznego PDF-a, jak w trzech prostych krokach stworzyć w pokoju dziecka strefę wyciszenia sprzyjającą kreatywnej zabawie."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 260.0,
+          "text": "Świetny pomysł, prawda?"
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 261.0,
+          "text": "Sam bym na to nie wpadł."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 267.0,
+          "text": "Pomagasz mamie rozwiązywać szerszy problem, pozycjonując się jako ekspert od rozwoju dziecka, nie tylko od klocków."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 269.0,
+          "text": "Drugi dział, inspiracja."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 272.0,
+          "text": "Pokazujesz wizję i wartości."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 272.0,
+      "end_seconds": 315.0,
+      "start_time": "00:04:32",
+      "end_time": "00:05:15",
+      "text": "Piękne, artystyczne zdjęcia niezwykłej budowli z klocków skąpanej w słońcu. Podpis: Wasze dzieci nie budują wieży z klocków, one budują fundamenty swojej wyobraźni. Inspirujesz i pokazujesz potencjał produktu. O Twoich wartościach. Krótki, klimatyczny filmik, na przykład reels, z pracowni. Ujęcia dłoni szlifujących drewno, zapach trocin. Nie wiem, jak zrobić zapach trocin na filmie, ale to wygenerował AI. Podpis: W każdym klocku zostawiamy kawałek serca i spokoju. To nasza definicja slow manufacturing. Inspirujesz, pokazując pasję i autentyczność. Mając taki zestaw pomysłów, mało tego, zestaw pomysłów, który jesteście w stanie generować codziennie, dlatego że codziennie możecie wrzucić ten prompt, jesteśmy w stanie przejść do produkcji treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 279.0,
+          "text": "Piękne, artystyczne zdjęcia niezwykłej budowli z klocków skąpanej w słońcu."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 284.0,
+          "text": "Podpis: Wasze dzieci nie budują wieży z klocków, one budują fundamenty swojej wyobraźni."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 288.0,
+          "text": "Inspirujesz i pokazujesz potencjał produktu."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 289.0,
+          "text": "O Twoich wartościach."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 292.0,
+          "text": "Krótki, klimatyczny filmik, na przykład reels, z pracowni."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 295.0,
+          "text": "Ujęcia dłoni szlifujących drewno, zapach trocin."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 301.0,
+          "text": "Nie wiem, jak zrobić zapach trocin na filmie, ale to wygenerował AI."
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 305.0,
+          "text": "Podpis: W każdym klocku zostawiamy kawałek serca i spokoju."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 307.0,
+          "text": "To nasza definicja slow manufacturing."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 310.0,
+          "text": "Inspirujesz, pokazując pasję i autentyczność."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 315.0,
+          "text": "Mając taki zestaw pomysłów, mało tego, zestaw pomysłów, który jesteście w stanie generować codziennie, dlatego że codziennie możecie wrzucić ten prompt, jesteśmy w stanie przejść do produkcji treści."
+        }
+      ]
+    }
+  ]
+}

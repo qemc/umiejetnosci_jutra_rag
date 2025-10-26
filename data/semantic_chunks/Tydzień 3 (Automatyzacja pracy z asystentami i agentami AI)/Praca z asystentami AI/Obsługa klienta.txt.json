@@ -1,0 +1,701 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Praca z asystentami AI",
+    "video_name": "Obsługa klienta.txt",
+    "chunks_number": 11,
+    "segments_source_count": 112
+  },
+  "chunking_config": {
+    "initial_segments": 112,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Przed nami kolejna lekcja, a to oznacza, że zanurkujemy w CustomerOS, czyli przestrzeń, na której z kolei nasz dział obsługi klienta, customer success, delivery, różnie to się w firmach nazywa, ale wspomaga się w kontaktach z naszymi klientami. Jak być może zdajecie sobie sprawę, w firmach, szczególnie pracujących jako B2B, to jakość tych analiz, przewidywania kolejnych kroków, informowania o swojej pracy i w ogóle zbudowanej relacji z klientem, jest absolutnym kluczem do sukcesu i dla nas jest bardzo ważne, żeby uszczelniać to przy pomocy właśnie AI. I tutaj możecie zobaczyć również jeszcze taką nieuczesaną, że tak powiem, przestrzeń, w której powstało dużo różnego rodzaju Gemów, których wykorzystujemy po to, by właśnie poradzić sobie w różnego rodzaju sytuacjach. Jakie to są sytuacje? No to wyobraźmy sobie konkretną sytuację. Chciałbym jako menedżer zespołu Customer Success dowiedzieć się, jak przebiegały albo spotkania z konkretnym klientem, albo jak na ostatnich spotkaniach radziła sobie na przykład nowa osoba. I tutaj właśnie za zgodą jednej z tych osób, czyli Marty, uzyskałem zgodę na to, żeby przeanalizować jej spotkania ze stycznia 2025. To był bardzo intensywny, ważny czas.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 22.0,
+          "text": "Przed nami kolejna lekcja, a to oznacza, że zanurkujemy w CustomerOS, czyli przestrzeń, na której z kolei nasz dział obsługi klienta, customer success, delivery, różnie to się w firmach nazywa, ale wspomaga się w kontaktach z naszymi klientami."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 45.0,
+          "text": "Jak być może zdajecie sobie sprawę, w firmach, szczególnie pracujących jako B2B, to jakość tych analiz, przewidywania kolejnych kroków, informowania o swojej pracy i w ogóle zbudowanej relacji z klientem, jest absolutnym kluczem do sukcesu i dla nas jest bardzo ważne, żeby uszczelniać to przy pomocy właśnie AI."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 63.0,
+          "text": "I tutaj możecie zobaczyć również jeszcze taką nieuczesaną, że tak powiem, przestrzeń, w której powstało dużo różnego rodzaju Gemów, których wykorzystujemy po to, by właśnie poradzić sobie w różnego rodzaju sytuacjach."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 64.0,
+          "text": "Jakie to są sytuacje?"
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 66.0,
+          "text": "No to wyobraźmy sobie konkretną sytuację."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 79.0,
+          "text": "Chciałbym jako menedżer zespołu Customer Success dowiedzieć się, jak przebiegały albo spotkania z konkretnym klientem, albo jak na ostatnich spotkaniach radziła sobie na przykład nowa osoba."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 89.0,
+          "text": "I tutaj właśnie za zgodą jednej z tych osób, czyli Marty, uzyskałem zgodę na to, żeby przeanalizować jej spotkania ze stycznia 2025."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 91.0,
+          "text": "To był bardzo intensywny, ważny czas."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 180.0,
+      "start_time": "00:01:31",
+      "end_time": "00:03:00",
+      "text": "I tutaj jest pewnego rodzaju specyficzny prompt, który musi spełniać konkretne wytyczne. No bo zwróćcie uwagę, wybieram sobie prompt i żeby upewnić się, że on dobrze działa i że automatyzacja, którą zbudowaliśmy, żeby przeszukiwać bazę spotkań dobrze działała, muszę wskazać, której firmy w naszym holdingu to się tyczy, jaki to był typ spotkań, jaki to był zakres dat i jakie jest moje pytanie, co chcę konkretnie w tych notatkach przeanalizować. Ogólnie jest to związane z tym, że przeszukiwanie przez AI bardzo dużej bazy danych z ogromną ilością tekstu jest nieskuteczne i drogie przede wszystkim. Bo taki ogrom danych powoduje ryzyko halucynacji, a drogie dlatego, że przetwarzanie dużej ilości danych przy pomocy właśnie tego modelu po API, który wam opisywałem w pierwszej lekcji, jest po prostu dość kosztowne. No i teraz, żeby to ograniczyć, ja właśnie wskazuję, której firmy, jaki typ spotkań, jakiej osoby być może, w jakim zakresie dat mamy przeszukać podsumowania spotkań i automatyzacja jest skonstruowana tak, że jak znajdzie relewantne spotkanie na podstawie podsumowania, to już nie analizuje tylko podsumowania, tylko wchodzi do środka i analizuje całe spotkanie. Wypełniony taki prompt wygląda w taki sposób, czyli w takiej firmie, czyli mojej agencji Tigers, spotkania zewnętrzne w styczniu 2025, jak na bazie notatek ze spotkań oceniasz performance Marty na spotkaniach z klientami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 97.0,
+          "text": "I tutaj jest pewnego rodzaju specyficzny prompt, który musi spełniać konkretne wytyczne."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 120.0,
+          "text": "No bo zwróćcie uwagę, wybieram sobie prompt i żeby upewnić się, że on dobrze działa i że automatyzacja, którą zbudowaliśmy, żeby przeszukiwać bazę spotkań dobrze działała, muszę wskazać, której firmy w naszym holdingu to się tyczy, jaki to był typ spotkań, jaki to był zakres dat i jakie jest moje pytanie, co chcę konkretnie w tych notatkach przeanalizować."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 129.0,
+          "text": "Ogólnie jest to związane z tym, że przeszukiwanie przez AI bardzo dużej bazy danych z ogromną ilością tekstu jest nieskuteczne i drogie przede wszystkim."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 141.0,
+          "text": "Bo taki ogrom danych powoduje ryzyko halucynacji, a drogie dlatego, że przetwarzanie dużej ilości danych przy pomocy właśnie tego modelu po API, który wam opisywałem w pierwszej lekcji, jest po prostu dość kosztowne."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 164.0,
+          "text": "No i teraz, żeby to ograniczyć, ja właśnie wskazuję, której firmy, jaki typ spotkań, jakiej osoby być może, w jakim zakresie dat mamy przeszukać podsumowania spotkań i automatyzacja jest skonstruowana tak, że jak znajdzie relewantne spotkanie na podstawie podsumowania, to już nie analizuje tylko podsumowania, tylko wchodzi do środka i analizuje całe spotkanie."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 180.0,
+          "text": "Wypełniony taki prompt wygląda w taki sposób, czyli w takiej firmie, czyli mojej agencji Tigers, spotkania zewnętrzne w styczniu 2025, jak na bazie notatek ze spotkań oceniasz performance Marty na spotkaniach z klientami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 180.0,
+      "end_seconds": 255.0,
+      "start_time": "00:03:00",
+      "end_time": "00:04:15",
+      "text": "I tu, żeby to zadziałało, ja muszę wybrać toola, czyli taką integrację, którą w Gemini po prostu wybieracie integrację. To jest customowa integracja, więc ona działa troszeczkę inaczej, ale mechanizm działania jest podobny. I wrzucę sobie to. W sumie nigdy nie robiłem tego z GPT-4. O, zobaczmy, czy sobie poradzi. Tutaj ten fragment prawdopodobnie zostanie skrócony, ale ogólnie wykorzystywanie różnego rodzaju integracji zazwyczaj trochę trwa, więc znowu minie jeszcze trochę czasu, upłynie trochę wody w Wiśle, zanim te rzeczy będą dostępne ot tak na wyciągnięcie ręki w sekundy, ale udało się wygenerować odpowiedzi. Zatem jest jasna ocena, jest wysoki poziom efektywności podczas spotkań z klientami. Oto kluczowe aspekty tego performance'u. Dobre przygotowanie organizacja, zaangażowanie i budowanie relacji, umiejętność komunikacji. Jest to bardzo jasno opisane, w jaki sposób to jest ocenione. I teraz, żeby wam zobrazować, w jaki sposób to działa, to wy tutaj nie widzicie ani wybranego Gema, ani wiedzy, jak oceniać te rozmowy. Bo to jest już zaszyte w promptach, które oceniają te rozmowy i tworzą ich podsumowania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 189.0,
+          "text": "I tu, żeby to zadziałało, ja muszę wybrać toola, czyli taką integrację, którą w Gemini po prostu wybieracie integrację."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 194.0,
+          "text": "To jest customowa integracja, więc ona działa troszeczkę inaczej, ale mechanizm działania jest podobny."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 196.0,
+          "text": "I wrzucę sobie to."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 199.0,
+          "text": "W sumie nigdy nie robiłem tego z GPT-4."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 201.0,
+          "text": "O, zobaczmy, czy sobie poradzi."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 222.0,
+          "text": "Tutaj ten fragment prawdopodobnie zostanie skrócony, ale ogólnie wykorzystywanie różnego rodzaju integracji zazwyczaj trochę trwa, więc znowu minie jeszcze trochę czasu, upłynie trochę wody w Wiśle, zanim te rzeczy będą dostępne ot tak na wyciągnięcie ręki w sekundy, ale udało się wygenerować odpowiedzi."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 229.0,
+          "text": "Zatem jest jasna ocena, jest wysoki poziom efektywności podczas spotkań z klientami."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 231.0,
+          "text": "Oto kluczowe aspekty tego performance'u."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 236.0,
+          "text": "Dobre przygotowanie organizacja, zaangażowanie i budowanie relacji, umiejętność komunikacji."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 239.0,
+          "text": "Jest to bardzo jasno opisane, w jaki sposób to jest ocenione."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 249.0,
+          "text": "I teraz, żeby wam zobrazować, w jaki sposób to działa, to wy tutaj nie widzicie ani wybranego Gema, ani wiedzy, jak oceniać te rozmowy."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 255.0,
+          "text": "Bo to jest już zaszyte w promptach, które oceniają te rozmowy i tworzą ich podsumowania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 255.0,
+      "end_seconds": 343.0,
+      "start_time": "00:04:15",
+      "end_time": "00:05:43",
+      "text": "Czyli tak naprawdę goły AI przeanalizował podsumowania rozmów, które już są według naszej metodologii, według czegoś, co my nazywamy Customer OS, czyli sposób obsługi klienta, co jest ważne, zgodne z wartościami firmowymi, jak to ma wyglądać, jakie to są postawy. I tutaj ta ocena jest jednoznacznie pozytywna. No dobrze, to teraz było bardzo pozytywnie, więc zmieńmy przykład na bardziej negatywny. Wyobraźmy sobie sytuację, gdzie hipotetycznie, co nie jest prawdą, naszym klientem byłby zespół Google Cloud i byłby, co jest praktycznie niemożliwe, niezadowolony ze współpracy z Automation House. W związku z tym wklejam tutaj maila od fikcyjnej dyrektorki Anny Kowalskiej, która pisze, że narastają jakieś problemy, że to jakość rozwiązań i integracja z BigQuery i Lookerem są nieakceptowalne. Nie dotrzymujemy terminów. Komunikacja w ogóle nie działa. Są jasne prośby. Proszę o dostarczenie planu naprawczego, wyznaczenie dedykowanego zespołu wsparcia. Tutaj dziękuję za pomoc. No i teraz, gdybym poprosił gołego Gemini, czy nie wiem, model z dowolnej gdzieś tam rodziny, to pewnie dostałbym jakąś w miarę niezłą odpowiedź, jak odpowiedzieć na tego maila. I to by było całkiem okej i korzystajcie tak z tego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 273.0,
+          "text": "Czyli tak naprawdę goły AI przeanalizował podsumowania rozmów, które już są według naszej metodologii, według czegoś, co my nazywamy Customer OS, czyli sposób obsługi klienta, co jest ważne, zgodne z wartościami firmowymi, jak to ma wyglądać, jakie to są postawy."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 278.0,
+          "text": "I tutaj ta ocena jest jednoznacznie pozytywna."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 284.0,
+          "text": "No dobrze, to teraz było bardzo pozytywnie, więc zmieńmy przykład na bardziej negatywny."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 297.0,
+          "text": "Wyobraźmy sobie sytuację, gdzie hipotetycznie, co nie jest prawdą, naszym klientem byłby zespół Google Cloud i byłby, co jest praktycznie niemożliwe, niezadowolony ze współpracy z Automation House."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 314.0,
+          "text": "W związku z tym wklejam tutaj maila od fikcyjnej dyrektorki Anny Kowalskiej, która pisze, że narastają jakieś problemy, że to jakość rozwiązań i integracja z BigQuery i Lookerem są nieakceptowalne."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 316.0,
+          "text": "Nie dotrzymujemy terminów."
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 318.0,
+          "text": "Komunikacja w ogóle nie działa."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 320.0,
+          "text": "Są jasne prośby."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 326.0,
+          "text": "Proszę o dostarczenie planu naprawczego, wyznaczenie dedykowanego zespołu wsparcia."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 329.0,
+          "text": "Tutaj dziękuję za pomoc."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 341.0,
+          "text": "No i teraz, gdybym poprosił gołego Gemini, czy nie wiem, model z dowolnej gdzieś tam rodziny, to pewnie dostałbym jakąś w miarę niezłą odpowiedź, jak odpowiedzieć na tego maila."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 343.0,
+          "text": "I to by było całkiem okej i korzystajcie tak z tego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 343.0,
+      "end_seconds": 430.0,
+      "start_time": "00:05:43",
+      "end_time": "00:07:10",
+      "text": "Ale z racji tego, że staramy się, by nasze rozwiązania odnosiły się do tego, jak działają procesy w naszej firmie, jak chcemy, żeby adresować takie tematy i mamy opisane te standardy, to wykorzystam tutaj tak zwanego CX Asystenta. Tu widzę, że są dwa rozwiązania w ogóle, odkąd ostatni raz tutaj patrzyłem, to widzę, że Martyna stworzyła z jednej strony asystenta, który skupia się na odpowiedzi klientom, a drugi z tego, co widzę, odnosi się do identyfikacji ich profilu psychologicznego na podstawie odpowiedzi w metodologii DISC, czyli znowu wracamy do tego, jak ważne są metodologie. No i wtedy może przeanalizować ten styl odpowiedzi i dostosować go do klienta. Pozwólmy sobie na eksperyment i skorzystajmy z obydwu. No właśnie, i teraz porównajmy sobie jakość tych dwóch odpowiedzi, no bo tutaj mam odpowiedź, która zaraz ją zreferuję, ale jest dużo wyższej jakości. A tutaj mamy odpowiedź, ta z analizą stylu psychologicznego, gdzie, no umówmy się, jeśli ktoś pisze tak formalnym tonem i używa list punktowych i samego ostrego, wojowniczego języka, no okej, można uznać, że jest bardzo wściekły, ale jednak mocno to świadczy o tym stylu, który jest takim typowym, dominująco-analitycznym stylem myślenia po prostu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 361.0,
+          "text": "Ale z racji tego, że staramy się, by nasze rozwiązania odnosiły się do tego, jak działają procesy w naszej firmie, jak chcemy, żeby adresować takie tematy i mamy opisane te standardy, to wykorzystam tutaj tak zwanego CX Asystenta."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 381.0,
+          "text": "Tu widzę, że są dwa rozwiązania w ogóle, odkąd ostatni raz tutaj patrzyłem, to widzę, że Martyna stworzyła z jednej strony asystenta, który skupia się na odpowiedzi klientom, a drugi z tego, co widzę, odnosi się do identyfikacji ich profilu psychologicznego na podstawie odpowiedzi w metodologii DISC, czyli znowu wracamy do tego, jak ważne są metodologie."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 388.0,
+          "text": "No i wtedy może przeanalizować ten styl odpowiedzi i dostosować go do klienta."
+        },
+        {
+          "start_seconds": 388.0,
+          "end_seconds": 391.0,
+          "text": "Pozwólmy sobie na eksperyment i skorzystajmy z obydwu."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 402.0,
+          "text": "No właśnie, i teraz porównajmy sobie jakość tych dwóch odpowiedzi, no bo tutaj mam odpowiedź, która zaraz ją zreferuję, ale jest dużo wyższej jakości."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 430.0,
+          "text": "A tutaj mamy odpowiedź, ta z analizą stylu psychologicznego, gdzie, no umówmy się, jeśli ktoś pisze tak formalnym tonem i używa list punktowych i samego ostrego, wojowniczego języka, no okej, można uznać, że jest bardzo wściekły, ale jednak mocno to świadczy o tym stylu, który jest takim typowym, dominująco-analitycznym stylem myślenia po prostu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 430.0,
+      "end_seconds": 515.0,
+      "start_time": "00:07:10",
+      "end_time": "00:08:35",
+      "text": "Ale jednak zaadaptowanie się tutaj bezmyślnie do tego stylu, czyli po prostu rozumiem plan naprawczy, krótkie informacje. Intencja jest dobra, ale AI tutaj zbyt precyzyjnie trzyma się instrukcji. No ja bym nie wysłał czegoś takiego do klienta. I teraz płyną z tego dwie lekcje. Pierwsza jest taka, że AI nie ma inteligencji. To jest tylko mechaniczne ramię. I jeśli wy poinstruujecie, że ma np. znaleźć słabe strony w waszym planie, to może to być najlepszy plan na świecie i tak znajdzie w nim luki. I w naukach humanistycznych jest to ciężko zidentyfikować, czy w jakichś relacjach, tego typu rzeczach. Ale wyobraźcie sobie to może na wysyłaniu rakiety w kosmos. No jest to rakieta, która poleci w kosmos. Ale jak zapytacie AI, dlaczego ten silnik nie poleci w kosmos, no to on wam odpowie, no dlatego, że coś tam, coś tam. Nawet jeżeli by poleciał. I musicie mieć to na uwadze, że za każdym razem, kiedy prosicie o krytykę, dostaniecie krytykę. Jak prosicie o pochwałę, dostaniecie pochwałę. Dlatego ważne jest, żeby zadawać pytania z otwartym takim zakończeniem, w którym zostawiamy AI przestrzeń na odpowiedź pozytywną lub negatywną.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 440.0,
+          "text": "Ale jednak zaadaptowanie się tutaj bezmyślnie do tego stylu, czyli po prostu rozumiem plan naprawczy, krótkie informacje."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 445.0,
+          "text": "Intencja jest dobra, ale AI tutaj zbyt precyzyjnie trzyma się instrukcji."
+        },
+        {
+          "start_seconds": 445.0,
+          "end_seconds": 449.0,
+          "text": "No ja bym nie wysłał czegoś takiego do klienta."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 451.0,
+          "text": "I teraz płyną z tego dwie lekcje."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 456.0,
+          "text": "Pierwsza jest taka, że AI nie ma inteligencji."
+        },
+        {
+          "start_seconds": 456.0,
+          "end_seconds": 459.0,
+          "text": "To jest tylko mechaniczne ramię."
+        },
+        {
+          "start_seconds": 459.0,
+          "end_seconds": 471.0,
+          "text": "I jeśli wy poinstruujecie, że ma np. znaleźć słabe strony w waszym planie, to może to być najlepszy plan na świecie i tak znajdzie w nim luki."
+        },
+        {
+          "start_seconds": 471.0,
+          "end_seconds": 477.0,
+          "text": "I w naukach humanistycznych jest to ciężko zidentyfikować, czy w jakichś relacjach, tego typu rzeczach."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 480.0,
+          "text": "Ale wyobraźcie sobie to może na wysyłaniu rakiety w kosmos."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 482.0,
+          "text": "No jest to rakieta, która poleci w kosmos."
+        },
+        {
+          "start_seconds": 482.0,
+          "end_seconds": 492.0,
+          "text": "Ale jak zapytacie AI, dlaczego ten silnik nie poleci w kosmos, no to on wam odpowie, no dlatego, że coś tam, coś tam."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 494.0,
+          "text": "Nawet jeżeli by poleciał."
+        },
+        {
+          "start_seconds": 494.0,
+          "end_seconds": 499.0,
+          "text": "I musicie mieć to na uwadze, że za każdym razem, kiedy prosicie o krytykę, dostaniecie krytykę."
+        },
+        {
+          "start_seconds": 499.0,
+          "end_seconds": 502.0,
+          "text": "Jak prosicie o pochwałę, dostaniecie pochwałę."
+        },
+        {
+          "start_seconds": 502.0,
+          "end_seconds": 515.0,
+          "text": "Dlatego ważne jest, żeby zadawać pytania z otwartym takim zakończeniem, w którym zostawiamy AI przestrzeń na odpowiedź pozytywną lub negatywną."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 515.0,
+      "end_seconds": 605.0,
+      "start_time": "00:08:35",
+      "end_time": "00:10:05",
+      "text": "Jeśli zależy nam na tym, żeby nas nie tutaj cukierkował, nie przygładzał, to również musimy to bardzo jasno powiedzieć i tego się nauczycie tylko przez głęboką praktykę, dzień po dniu, dzień po dniu, cierpliwie, konsekwentnie, skutecznie. I zobaczcie, porównajcie sobie tę jakość odpowiedzi. Z czego ona w ogóle wynika? Bo drugim wnioskiem z tej sytuacji jest to, że opisany tutaj proces, czyli jakieś standardy customer success, które są wgrane, prezentacja z pierwszymi 100 dniami klienta, czyli naszym takim procesem obsługi klienta. Jakimś poradnikiem budowania relacji, pewnie po jednym z naszych szkoleń wewnętrznych czy onboardingów do firmy. No tu już mamy przygotowaną odpowiedź. Strategia opiera się na dwóch krokach. Natychmiastowa odpowiedź pokazująca, że traktujemy sprawę z najwyższym priorytetem i wewnętrzny plan działania, kiedy już klient wie, że zabraliśmy się do tej pracy. To są w ogóle niby podstawy obsługi klienta, ale powiem wam szczerze, że nie zliczę, ile razy czekałem wkurzony na odpowiedź od podwykonawcy i on tam może nawet coś robił, ale ja tego nie wiedziałem. I z każdą sekundą zwiększały się kary umowne w mojej głowie, które im po prostu wlepię i moja złość. Szczególnie, że ja również mam ten charakter dominująco-analityczny i po prostu bardzo mnie interesuje taki język faktów. Więc jaka jest proponowana odpowiedź do pani Anny Kowalskiej? Odpowiadamy – dziękujemy, przepraszamy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 515.0,
+          "end_seconds": 530.0,
+          "text": "Jeśli zależy nam na tym, żeby nas nie tutaj cukierkował, nie przygładzał, to również musimy to bardzo jasno powiedzieć i tego się nauczycie tylko przez głęboką praktykę, dzień po dniu, dzień po dniu, cierpliwie, konsekwentnie, skutecznie."
+        },
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 533.0,
+          "text": "I zobaczcie, porównajcie sobie tę jakość odpowiedzi."
+        },
+        {
+          "start_seconds": 533.0,
+          "end_seconds": 535.0,
+          "text": "Z czego ona w ogóle wynika?"
+        },
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 548.0,
+          "text": "Bo drugim wnioskiem z tej sytuacji jest to, że opisany tutaj proces, czyli jakieś standardy customer success, które są wgrane, prezentacja z pierwszymi 100 dniami klienta, czyli naszym takim procesem obsługi klienta."
+        },
+        {
+          "start_seconds": 548.0,
+          "end_seconds": 554.0,
+          "text": "Jakimś poradnikiem budowania relacji, pewnie po jednym z naszych szkoleń wewnętrznych czy onboardingów do firmy."
+        },
+        {
+          "start_seconds": 554.0,
+          "end_seconds": 557.0,
+          "text": "No tu już mamy przygotowaną odpowiedź."
+        },
+        {
+          "start_seconds": 557.0,
+          "end_seconds": 559.0,
+          "text": "Strategia opiera się na dwóch krokach."
+        },
+        {
+          "start_seconds": 559.0,
+          "end_seconds": 569.0,
+          "text": "Natychmiastowa odpowiedź pokazująca, że traktujemy sprawę z najwyższym priorytetem i wewnętrzny plan działania, kiedy już klient wie, że zabraliśmy się do tej pracy."
+        },
+        {
+          "start_seconds": 569.0,
+          "end_seconds": 581.0,
+          "text": "To są w ogóle niby podstawy obsługi klienta, ale powiem wam szczerze, że nie zliczę, ile razy czekałem wkurzony na odpowiedź od podwykonawcy i on tam może nawet coś robił, ale ja tego nie wiedziałem."
+        },
+        {
+          "start_seconds": 581.0,
+          "end_seconds": 587.0,
+          "text": "I z każdą sekundą zwiększały się kary umowne w mojej głowie, które im po prostu wlepię i moja złość."
+        },
+        {
+          "start_seconds": 587.0,
+          "end_seconds": 596.0,
+          "text": "Szczególnie, że ja również mam ten charakter dominująco-analityczny i po prostu bardzo mnie interesuje taki język faktów."
+        },
+        {
+          "start_seconds": 596.0,
+          "end_seconds": 600.0,
+          "text": "Więc jaka jest proponowana odpowiedź do pani Anny Kowalskiej?"
+        },
+        {
+          "start_seconds": 600.0,
+          "end_seconds": 605.0,
+          "text": "Odpowiadamy – dziękujemy, przepraszamy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 605.0,
+      "end_seconds": 692.0,
+      "start_time": "00:10:05",
+      "end_time": "00:11:32",
+      "text": "To jest poniżej standardów, zakładając oczywiście, że klient ma rację, co tutaj jest założone. Traktujemy to z najwyższym priorytetem. Podjęliśmy już następujące kroki. Jest plan naprawczy, ja osobiście zobowiązuję się bez rozmycia do dostarczenia tego planu w ciągu 48 godzin. Dedykowany zespół działań – wpisujemy konkretne osoby. Jak najbardziej zgadzamy się na codzienne stand-upy o określonej porze, by była pełna transparentność. Rozumiem, że słowa to za mało. Chcemy pokazać nasze zaangażowanie przez działania. Czy byłaby pani dostępna na krótką rozmowę? Chciałbym osobiście tam przedstawić… itd. Jeszcze raz przepraszam, zapewniam, że zrobimy wszystko. Krok drugi – wewnętrzny plan działania. No i tu jest jasno powiedziane, kto ma tam być, jaki jest cel spotkania, kto musi zidentyfikować, jakie problemy techniczne. Agresywny, ale realistyczny harmonogram. Na rozmowy musicie iść z konkretami. Musimy już wiedzieć, co zidentyfikowaliśmy i że pokażcie, że instalujecie też system przeciwpożarowy na przyszłość. Podsumowując, działamy dwutorowo. Na zewnątrz pełna odpowiedzialność, empatia i proaktywna komunikacja.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 605.0,
+          "end_seconds": 611.0,
+          "text": "To jest poniżej standardów, zakładając oczywiście, że klient ma rację, co tutaj jest założone."
+        },
+        {
+          "start_seconds": 611.0,
+          "end_seconds": 614.0,
+          "text": "Traktujemy to z najwyższym priorytetem."
+        },
+        {
+          "start_seconds": 614.0,
+          "end_seconds": 617.0,
+          "text": "Podjęliśmy już następujące kroki."
+        },
+        {
+          "start_seconds": 617.0,
+          "end_seconds": 627.0,
+          "text": "Jest plan naprawczy, ja osobiście zobowiązuję się bez rozmycia do dostarczenia tego planu w ciągu 48 godzin."
+        },
+        {
+          "start_seconds": 627.0,
+          "end_seconds": 633.0,
+          "text": "Dedykowany zespół działań – wpisujemy konkretne osoby."
+        },
+        {
+          "start_seconds": 633.0,
+          "end_seconds": 640.0,
+          "text": "Jak najbardziej zgadzamy się na codzienne stand-upy o określonej porze, by była pełna transparentność."
+        },
+        {
+          "start_seconds": 640.0,
+          "end_seconds": 642.0,
+          "text": "Rozumiem, że słowa to za mało."
+        },
+        {
+          "start_seconds": 642.0,
+          "end_seconds": 644.0,
+          "text": "Chcemy pokazać nasze zaangażowanie przez działania."
+        },
+        {
+          "start_seconds": 644.0,
+          "end_seconds": 647.0,
+          "text": "Czy byłaby pani dostępna na krótką rozmowę?"
+        },
+        {
+          "start_seconds": 647.0,
+          "end_seconds": 650.0,
+          "text": "Chciałbym osobiście tam przedstawić… itd."
+        },
+        {
+          "start_seconds": 650.0,
+          "end_seconds": 654.0,
+          "text": "Jeszcze raz przepraszam, zapewniam, że zrobimy wszystko."
+        },
+        {
+          "start_seconds": 654.0,
+          "end_seconds": 659.0,
+          "text": "Krok drugi – wewnętrzny plan działania."
+        },
+        {
+          "start_seconds": 659.0,
+          "end_seconds": 669.0,
+          "text": "No i tu jest jasno powiedziane, kto ma tam być, jaki jest cel spotkania, kto musi zidentyfikować, jakie problemy techniczne."
+        },
+        {
+          "start_seconds": 669.0,
+          "end_seconds": 676.0,
+          "text": "Agresywny, ale realistyczny harmonogram."
+        },
+        {
+          "start_seconds": 676.0,
+          "end_seconds": 679.0,
+          "text": "Na rozmowy musicie iść z konkretami."
+        },
+        {
+          "start_seconds": 679.0,
+          "end_seconds": 687.0,
+          "text": "Musimy już wiedzieć, co zidentyfikowaliśmy i że pokażcie, że instalujecie też system przeciwpożarowy na przyszłość."
+        },
+        {
+          "start_seconds": 687.0,
+          "end_seconds": 689.0,
+          "text": "Podsumowując, działamy dwutorowo."
+        },
+        {
+          "start_seconds": 689.0,
+          "end_seconds": 692.0,
+          "text": "Na zewnątrz pełna odpowiedzialność, empatia i proaktywna komunikacja."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 692.0,
+      "end_seconds": 778.0,
+      "start_time": "00:11:32",
+      "end_time": "00:12:58",
+      "text": "Wewnątrz bezwzględna mobilizacja, analiza przyczyn i egzekucja planu naprawczego. Pamiętajcie, że firmy usługowe służą po to, żeby realizować cele klientów i to jest bardzo ważna prokliencka postawa, która staramy się tutaj ją w ten sposób egzekwować. To jest jakaś wyjątkowo kryzysowa sytuacja, są wyjątkowo takie dynamiczne, zdecydowane działania i to wszystko jest zabezpieczone przez asystentów AI. Pamiętajcie, że być może ten kontekst jest niewystarczający. Przecież tu również mógłbym wgrać, nie wiem, scope projektu. Jeśli go tylko gdzieś mam. Tu mógłbym wgrać notatki z ostatnich trzech spotkań. Tu mógłbym wgrać postępy prac. Tu mógłbym skomentować na wstępie, że klientka na przykład nie mówi prawdy, bo coś tam dostała. I teraz ten asystent pomógłby mi się zastanowić, czemu w sumie nie zdaje sobie z tego sprawy, że mówi nieprawdę. To znaczy, że nie ma jakiejś informacji i tego typu rzeczy. Czyli znowu AI nie zastąpi naszej inteligencji. Jak widać, może przyspieszać, może doradzać, ale w ramach tego, że ktoś z odpowiednim poziomem doświadczenia, inteligencji, czutki, przygotował ku temu odpowiednie rozwiązania. I teraz zobaczcie, jak powoli łączą nam się kropki. Mówiliśmy o inżynierii kontekstu, w kolejnych lekcjach o pierwszych integracjach. Tu widzieliśmy kolejne integracje w akcji, coraz bardziej zaawansowane automatyzacje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 692.0,
+          "end_seconds": 696.0,
+          "text": "Wewnątrz bezwzględna mobilizacja, analiza przyczyn i egzekucja planu naprawczego."
+        },
+        {
+          "start_seconds": 696.0,
+          "end_seconds": 708.0,
+          "text": "Pamiętajcie, że firmy usługowe służą po to, żeby realizować cele klientów i to jest bardzo ważna prokliencka postawa, która staramy się tutaj ją w ten sposób egzekwować."
+        },
+        {
+          "start_seconds": 708.0,
+          "end_seconds": 718.0,
+          "text": "To jest jakaś wyjątkowo kryzysowa sytuacja, są wyjątkowo takie dynamiczne, zdecydowane działania i to wszystko jest zabezpieczone przez asystentów AI."
+        },
+        {
+          "start_seconds": 718.0,
+          "end_seconds": 721.0,
+          "text": "Pamiętajcie, że być może ten kontekst jest niewystarczający."
+        },
+        {
+          "start_seconds": 721.0,
+          "end_seconds": 726.0,
+          "text": "Przecież tu również mógłbym wgrać, nie wiem, scope projektu."
+        },
+        {
+          "start_seconds": 726.0,
+          "end_seconds": 729.0,
+          "text": "Jeśli go tylko gdzieś mam."
+        },
+        {
+          "start_seconds": 729.0,
+          "end_seconds": 734.0,
+          "text": "Tu mógłbym wgrać notatki z ostatnich trzech spotkań."
+        },
+        {
+          "start_seconds": 734.0,
+          "end_seconds": 737.0,
+          "text": "Tu mógłbym wgrać postępy prac."
+        },
+        {
+          "start_seconds": 737.0,
+          "end_seconds": 743.0,
+          "text": "Tu mógłbym skomentować na wstępie, że klientka na przykład nie mówi prawdy, bo coś tam dostała."
+        },
+        {
+          "start_seconds": 743.0,
+          "end_seconds": 750.0,
+          "text": "I teraz ten asystent pomógłby mi się zastanowić, czemu w sumie nie zdaje sobie z tego sprawy, że mówi nieprawdę."
+        },
+        {
+          "start_seconds": 750.0,
+          "end_seconds": 753.0,
+          "text": "To znaczy, że nie ma jakiejś informacji i tego typu rzeczy."
+        },
+        {
+          "start_seconds": 753.0,
+          "end_seconds": 756.0,
+          "text": "Czyli znowu AI nie zastąpi naszej inteligencji."
+        },
+        {
+          "start_seconds": 756.0,
+          "end_seconds": 766.0,
+          "text": "Jak widać, może przyspieszać, może doradzać, ale w ramach tego, że ktoś z odpowiednim poziomem doświadczenia, inteligencji, czutki, przygotował ku temu odpowiednie rozwiązania."
+        },
+        {
+          "start_seconds": 766.0,
+          "end_seconds": 769.0,
+          "text": "I teraz zobaczcie, jak powoli łączą nam się kropki."
+        },
+        {
+          "start_seconds": 769.0,
+          "end_seconds": 773.0,
+          "text": "Mówiliśmy o inżynierii kontekstu, w kolejnych lekcjach o pierwszych integracjach."
+        },
+        {
+          "start_seconds": 773.0,
+          "end_seconds": 778.0,
+          "text": "Tu widzieliśmy kolejne integracje w akcji, coraz bardziej zaawansowane automatyzacje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 778.0,
+      "end_seconds": 865.0,
+      "start_time": "00:12:58",
+      "end_time": "00:14:25",
+      "text": "Ponownie w kolejnych sytuacjach wychodzi nam sytuacja, w której zasilenie AI odpowiednimi danymi, daje nam dużo wyższej jakości odpowiedź. Czyli opisanie tego, jak działacie, świadomość tego, jak działacie, sprawia, że firmy działają coraz bardziej jak fabryki, które muszą znać swój proces, udoskonalać go, uszczelniać, opisywać, opomiarowywać i moim zdaniem w tę stronę zmierza tak zwany knowledge work, czyli praca intelektualna. Jako małe przedsiębiorstwa, jako freelancerzy, również możecie wykorzystać tę wiedzę, jeśli powtarzalnie robicie dowolny proces, czy to strategie marketingowe, czy to cokolwiek, wyceny dla klientów, to wszystko aż się prosi o to, żeby utrwalić te kryteria, budować swoje AI workflows krok po kroku, co trzeba zrobić, żeby zrobić dobrą wycenę. Zastępujcie siebie w tej pracy takim mechanicznym ramieniem i uwolnijcie czas na to, by mieć więcej bezpośredniego kontaktu z klientami, którzy w dobie tych czasów będą oczekiwać większej szybkości, a jeśli jej nie dostarczycie, to prędzej czy później oni zobaczą, że jak to jest, że w firmie Grzesia to ja czekam 5 dni na wycenę, a w firmie Ani dostaję wycenę 30 minut po rozmowie i ona jest jeszcze wyższej jakości i mamy czas, żeby sobie porozmawiać, co tam u naszych dzieci, czy gdzie planujemy pojechać na wakacje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 778.0,
+          "end_seconds": 786.0,
+          "text": "Ponownie w kolejnych sytuacjach wychodzi nam sytuacja, w której zasilenie AI odpowiednimi danymi, daje nam dużo wyższej jakości odpowiedź."
+        },
+        {
+          "start_seconds": 786.0,
+          "end_seconds": 806.0,
+          "text": "Czyli opisanie tego, jak działacie, świadomość tego, jak działacie, sprawia, że firmy działają coraz bardziej jak fabryki, które muszą znać swój proces, udoskonalać go, uszczelniać, opisywać, opomiarowywać i moim zdaniem w tę stronę zmierza tak zwany knowledge work, czyli praca intelektualna."
+        },
+        {
+          "start_seconds": 806.0,
+          "end_seconds": 830.0,
+          "text": "Jako małe przedsiębiorstwa, jako freelancerzy, również możecie wykorzystać tę wiedzę, jeśli powtarzalnie robicie dowolny proces, czy to strategie marketingowe, czy to cokolwiek, wyceny dla klientów, to wszystko aż się prosi o to, żeby utrwalić te kryteria, budować swoje AI workflows krok po kroku, co trzeba zrobić, żeby zrobić dobrą wycenę."
+        },
+        {
+          "start_seconds": 830.0,
+          "end_seconds": 865.0,
+          "text": "Zastępujcie siebie w tej pracy takim mechanicznym ramieniem i uwolnijcie czas na to, by mieć więcej bezpośredniego kontaktu z klientami, którzy w dobie tych czasów będą oczekiwać większej szybkości, a jeśli jej nie dostarczycie, to prędzej czy później oni zobaczą, że jak to jest, że w firmie Grzesia to ja czekam 5 dni na wycenę, a w firmie Ani dostaję wycenę 30 minut po rozmowie i ona jest jeszcze wyższej jakości i mamy czas, żeby sobie porozmawiać, co tam u naszych dzieci, czy gdzie planujemy pojechać na wakacje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 865.0,
+      "end_seconds": 881.0,
+      "start_time": "00:14:25",
+      "end_time": "00:14:41",
+      "text": "Ja już obserwuję pierwsze takie ślady, a teraz wyobraźcie sobie, jaką przewagę możecie uzyskać, jak zaczniecie wdrażać te wszystkie rozwiązania, nawet punktowo w jednym wybranym miejscu. Tyle na teraz, przechodzimy do kolejnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 865.0,
+          "end_seconds": 876.0,
+          "text": "Ja już obserwuję pierwsze takie ślady, a teraz wyobraźcie sobie, jaką przewagę możecie uzyskać, jak zaczniecie wdrażać te wszystkie rozwiązania, nawet punktowo w jednym wybranym miejscu."
+        },
+        {
+          "start_seconds": 876.0,
+          "end_seconds": 881.0,
+          "text": "Tyle na teraz, przechodzimy do kolejnej lekcji."
+        }
+      ]
+    }
+  ]
+}

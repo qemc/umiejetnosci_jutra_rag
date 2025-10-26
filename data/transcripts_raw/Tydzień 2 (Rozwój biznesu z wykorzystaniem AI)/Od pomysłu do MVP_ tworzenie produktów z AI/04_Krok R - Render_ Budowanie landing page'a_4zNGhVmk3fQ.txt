@@ -1,0 +1,56 @@
+00:06 Pierwszy krok,
+czyli planowanie, mamy już za sobą.
+00:08 Z pomocą Gemini
+stworzyliśmy profesjonalną specyfikację
+00:12 i co najważniejsze,
+mamy gotowy szczegółowy prompt.
+00:15 Teraz czas na drugi krok naszego frameworku,
+czyli R jak Render.
+00:19 Zamienimy nasz plan w namacalną,
+działającą stronę internetową.
+00:23 Wracamy więc do Lovable
+i wklejamy tutaj nasz wygenerowany prompt.
+00:43 Zauważcie, że to nie jest już proste,
+00:46 jednozdaniowe polecenie,
+jak w przypadku kawiarni.
+00:48 To jest kompletny brief,
+który zawiera informacje o grupie docelowej,
+00:53 kluczowych funkcjach, strukturze strony,
+nawet wytyczne dotyczące designu.
+00:58 Teraz zobaczymy,
+jak Loveable zinterpretuje tę wizję.
+01:02 I zobaczcie, to jest moment,
+w którym dzieje się przysłowiowa magia.
+01:06 W ciągu kilkudziesięciu sekund
+na podstawie jednego bloku tekstu
+01:09 Lovable buduje dla nas
+w pełni profesjonalną stronę.
+01:13 To jest proces, który tradycyjnie zająłby
+zespołowi projektantów i deweloperów
+01:17 może kilka godzin, dni,
+kiedyś może tygodnie pracy.
+01:21 Przyjrzyjmy się, co otrzymaliśmy.
+01:24 Mamy tu wyraźnie zarysowaną sekcję główną,
+czyli hero z mocnym nagłówkiem,
+01:29 krótkim opisem
+i kluczowym przyciskiem wzywającym do działania.
+01:34 Wygląda to dosyć profesjonalnie.
+01:37 Dalej AI wygenerowało sekcję,
+która wyjaśnia, jak działa nasza aplikacja,
+01:41 często w prostych krokach z pasującymi ikonami,
+01:45 co ułatwia zrozumienie produktu.
+01:48 Mamy też blok poświęcony korzyściom,
+jakie daje nasze narzędzie,
+01:52 a także miejsce na opinię klientów,
+co jest kluczowe dla zbudowania zaufania.
+01:56 Zwróćcie uwagę,
+że AI nie tylko stworzył strukturę,
+01:59 ale również zadbało o spójny design,
+dobrało kolorystykę i odpowiednią typografię.
+02:05 Właśnie stworzyliśmy
+solidny fundament dla naszego produktu,
+02:09 czyli krok R jak Render
+możemy uznać za zakończony sukcesem.
+02:14 Teraz jednak musimy sprawić,
+by ta strona była nie tylko piękna,
+02:18 ale też użyteczna.

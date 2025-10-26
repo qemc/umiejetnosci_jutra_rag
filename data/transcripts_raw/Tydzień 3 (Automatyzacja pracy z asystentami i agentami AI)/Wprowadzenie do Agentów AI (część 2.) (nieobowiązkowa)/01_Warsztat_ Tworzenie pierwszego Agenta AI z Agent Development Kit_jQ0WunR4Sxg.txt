@@ -1,0 +1,1018 @@
+00:06 No dobrze, koniec teorii, czas na praktykę.
+00:09 Krok po kroku przejdziemy przez cały proces,
+00:11 od konfiguracji środowiska,
+00:14 po uruchomienie i testowanie prostego,
+ale w pełni funkcjonalnego agenta AI.
+00:18 Zaczynajmy.
+00:19 Możecie się zastanawiać,
+gdzie będziemy pracować.
+00:22 Naszym narzędziem będzie Firebase Studio.
+00:25 Wyobraźcie sobie
+w pełni skonfigurowany komputer programisty,
+00:28 dostępny z poziomu przeglądarki internetowej.
+00:31 Firebase Studio to właśnie takie narzędzie,
+00:34 chmurowe środowisko deweloperskie,
+00:36 idealne do szybkiego tworzenia
+i testowania aplikacji AI.
+00:39 Jego największą zaletą dla nas jest to,
+00:42 że nie musimy
+niczego instalować na własnym komputerze.
+00:45 No dobrze,
+zacznijmy pracę w takim razie w Firebase Studio.
+00:48 Tak jak powiedziałem,
+Firebase Studio oferuje bardzo wiele możliwości.
+00:52 Możecie tu tworzyć aplikacje mobilne,
+aplikacje webowe, aplikacje z AI.
+00:57 Ja, tak jak widzicie po prawej stronie,
+stworzyłem już parę środowisk,
+01:02 w których pisałem różne rzeczy.
+01:04 Ale na nasze potrzeby
+stworzymy od samego początku takie środowisko.
+01:07 W tym celu kliknijcie ikonkę NEW WORKSPACE,
+następnie wybierzcie BACKEND,
+01:13 ponieważ dzisiaj będziemy taką aplikację pisali,
+i wybierzcie PYTHON FLASK,
+01:19 ponieważ naszych agentów
+będziemy pisali w Pythonie.
+01:25 Nadajcie nazwę waszemu środowisku,
+01:28 mogą być to Umiejętności Jutra 2025
+01:39 Wybierzcie PIP jako PACKAGE MANAGER,
+a następnie SERVER TYPE, wybierzcie API SERVER.
+01:46 Po kliknięciu CREATE stworzy się środowisko pracy.
+01:50 No dobrze,
+ja przygotowałem to środowisko trochę wcześniej,
+01:54 żeby nie trwało to aż tak długo.
+01:56 Ale przejdziemy przez setup krok po kroku.
+02:00 Tak jak widzicie,
+jesteśmy w naszej konsoli.
+02:02 Ona składa się
+z listy elementów po lewej stronie,
+02:07 którą my stworzyliśmy
+02:09 lub została zaimportowana przy tworzeniu
+02:14 terminala oraz edytora tekstu.
+02:20 Żeby zacząć budować pierwszych agentów,
+musimy wykonać parę kroków.
+02:24 Przede wszystkim stwórzmy wirtualne środowisko,
+02:27 żeby nasz kod agentowy
+nie mieszał się być może z jakimś innym kodem.
+02:34 W tym celu uruchommy tę komendę w terminalu.
+02:46 Jeżeli terminal
+np. z jakiegoś powodu się nie pojawił,
+02:49 zawsze możecie kliknąć w menu na górze,
+02:53 a następnie przejść do zakładki terminal
+i kliknąć nowy terminal.
+02:58 No dobrze,
+stworzyliśmy nasze wirtualne środowisko,
+03:01 ale teraz musimy je aktywować.
+03:02 Korzystając z tej komendy sprawimy,
+że środowisko będzie zaktywowane.
+03:10 No dobrze,
+jesteśmy już w naszym środowisku,
+03:14 w którym będziemy teraz pracowali.
+03:17 Tak jak widzicie,
+będziemy pracowali w Pythonie.
+03:19 I żeby pracować w Pythonie,
+03:22 w tym projekcie lub w każdym innym,
+potrzebne nam są biblioteki.
+03:25 Jedną z takich bibliotek właśnie jest ADK,
+o którym rozmawialiśmy.
+03:31 W tym celu powinniśmy stworzyć plik,
+który nazwiemy requirements.txt.
+03:39 Jeżeli chcecie ten plik stworzyć od zera,
+kliknijcie w tę ikonkę, NEW FILE.
+03:45 Następnie nadajcie nazwę i kliknijcie enter.
+03:59 Klikając w dowolny element po lewej stronie,
+wyświetlą wam się jego elementy.
+04:11 Do budowy agentów
+będą nam potrzebne trzy biblioteki.
+04:14 Google ADK, czyli to, o czym rozmawialiśmy
+przez ostatnie kilkanaście minut.
+04:21 Python Dotenv, jest to biblioteka,
+04:23 która pomaga nam
+w zarządzaniu lokalnymi zmiennymi.
+04:27 Oraz Google Gen AI,
+jest to biblioteka,
+04:30 która pomaga nam
+w zarządzaniu oraz konfigurowaniu Gemini.
+04:36 Czyli tu zdefiniowaliśmy,
+jakiej biblioteki będziemy korzystać.
+04:40 Nie oznacza to,
+że te biblioteki już są w naszym środowisku.
+04:44 Tak jak widzicie,
+nasze pliki mają strukturę drzewa.
+04:49 Żeby dostać się do odpowiedniego elementu,
+musimy wskazać do niego ścieżkę.
+04:55 Obecnie znajdujemy się
+na ścieżce home/user/uj-ai-2025.
+05:02 Potrzebujemy dostać się do folderu uj_ai_agents.
+05:07 Żeby to zrobić, wpisujemy komendę cd,
+następnie wpisujemy Umiejętności Jutra,
+05:13 czyli pierwszy folder,
+a następnie uj_ai_agents,
+05:18 czyli folder docelowy.
+05:20 Możemy wyświetlić, jakie mamy pliki.
+05:23 Z tego miejsca
+będziemy instalowali nasze biblioteki.
+05:28 W tym celu korzystamy z następującej komendy.
+05:33 Klikając Enter,
+05:36 biblioteki powoli,
+albo nawet szybko,
+05:40 zaczynają nam się instalować.
+05:43 Jeżeli instalacja trwa długo,
+nie przejmujcie się, poczekajcie do końca.
+05:47 Tak jak widzicie, ekran,
+który teraz możecie zobaczyć, oznacza,
+05:51 że wszystkie biblioteki zostały zainstalowane.
+05:55 Więc możemy przejść już do budowy naszego agenta,
+pierwszego agenta.
+06:01 W tym celu w folderze uj_ai_agents
+06:08 albo tak jak go sobie nazwiecie,
+06:12 stwórzmy nowy podfolder
+06:16 i nazwijmy go basic_agent.
+06:23 Każdy agent ma zawsze trzy pliki.
+06:28 Pierwszy plik
+jest to plik agent.py.
+06:34 Jest to plik,
+w którym definiujemy naszego agenta,
+06:37 jego logikę, narzędzia
+oraz wszystko z czego korzysta.
+06:49 Kolejnym plikiem jest plik .env,
+07:01 plik, za pomocą którego skonfigurujemy,
+z jakich zasobów nasz LLM,
+07:06 w tym wypadku Gemini, ma korzystać.
+07:12 Oraz ostatni plik,
+czyli __init__.py
+07:21 Jest to plik, który wskazuje,
+że to, co wszystko się znajduje w tym folderze,
+07:25 jest pakietem.
+07:27 Zacznijmy od konfigurowania,
+skąd nasz agent ma brać resource’y.
+07:32 Czyli przejdźmy do naszego pliku .env.
+07:37 Reource’y w ADK mogą być brane z dwóch źródeł.
+07:40 Pierwsze ze źródeł,
+jest to Google AI Studio.
+07:43 Super narzędzie do developowania
+07:46 i prototypowania
+rozwiązań związanych z agentowością,
+07:51 związanych ze sztuczną inteligencją.
+07:54 Drugim rozwiązaniem jest Google Cloud Platform,
+07:58 czyli miejsce,
+w którym możecie rozwijać produkty,
+08:01 developować bazy danych,
+tworzyć własne rozwiązania w chmurze Google.
+08:08 Jeżeli jesteś przedsiębiorstwem,
+08:11 Google Cloud Platform najprawdopodobniej
+będzie rozwiązaniem dla Ciebie.
+08:15 Jeżeli jesteś deweloperem,
+prototypujesz swoją aplikację,
+08:18 Google AI Studio
+będzie również dobrym rozwiązaniem.
+08:22 Dlaczego o tym wspominam?
+08:24 Ponieważ musimy wskazać naszemu agentowi,
+skąd ma brać resource’y
+08:28 takie jak dostęp do bazy danych,
+08:30 ale przede wszystkim,
+skąd ma brać naszą sztuczną inteligencję.
+08:34 Żeby korzystać z Google AI Studio i ADK,
+potrzebny będzie klucz.
+08:41 Jeżeli jesteście w Google AI Studio,
+08:45 powinniście zobaczyć tutaj
+w lewym dolnym rogu,
+08:49 Get API Key.
+08:51 Przechodząc do tego panelu
+i klikając CREATE API KEY,
+09:00 wybierając projekt
+lub tworząc nowy projekt cloudowy,
+09:05 wygenerujecie klucz,
+który będzie potrzebny w ADK.
+09:10 To jest jedna z możliwości.
+09:14 Następnie posiadając taki klucz,
+tworzycie zmienną Google API Key
+09:20 i przeklejacie ten klucz.
+09:26 Jeżeli korzystacie z Google AI Studio,
+to będą interesowały Was dwa parametry.
+09:39 Wtedy parametr
+albo zmienna Google Gen AI Use Vertex AI
+09:43 powinniście ustawić jako 0,
+09:46 ponieważ nie korzystacie
+z Google Cloud Platform lub też Vertex AI,
+09:52 czyli platformy AI na GCP,
+tylko z Google AI Studio.
+09:56 Wtedy te dwa parametry Wam są potrzebne.
+09:59 Jeżeli korzystacie z GCP,
+10:02 konfiguracja powinna wyglądać
+w następujący sposób.
+10:05 Pierwsza zmienna oznacza,
+że tak korzystacie z GCP/Vertex AI.
+10:12 Następnie wskazujecie projekt
+w Google Cloud Platform,
+10:17 z których resource'ów będziecie korzystać.
+10:19 Następnie wskazujecie,
+w jakiej lokalizacji.
+10:22 To wszystko będzie się działo.
+10:24 W moim przypadku
+wybrałem lokalizację US Central 1.
+10:31 No dobrze,
+mamy zdefiniowany nasz pierwszy plik.
+10:37 Przejdźmy do pliku __init__.py,
+w którym tak naprawdę importujemy naszego agenta.
+10:46 Mówimy Pythonowi,
+to jest cały pakiet,
+10:49 w którym teraz importujemy naszego agenta.
+10:53 No dobrze,
+ale jeszcze agenta nie mamy.
+10:55 Dlatego przejdźmy do pliku agent.py.
+10:59 I teraz krok po kroku
+zbudujemy sobie naszego pierwszego agenta.
+11:04 Żeby zbudować agenta,
+potrzebne nam są biblioteki,
+11:08 czyli funkcje, moduły, metody,
+z których będziemy korzystać.
+11:12 Tak jak widzicie, ja tutaj
+z biblioteki Google ADK ściągam funkcję AGENT
+11:20 oraz korzystam z biblioteki,
+którą wcześniej ściągnęliśmy, dot-env.
+11:30 Podświetlona linijka oznacza,
+że zdefiniowane w pliku .env zmienne,
+11:37 zaciągam do mojego modelu, do mojego agenta
+11:41 i ten agent będzie korzystał z tych resource'ów.
+11:44 No dobrze.
+11:47 Widzieliśmy na prezentacji, jak wygląda kod,
+11:52 który potrzebny jest
+do stworzenia naszego agenta.
+11:57 Nazwijmy sobie naszego agenta root agent.
+12:02 Tak jak pamiętamy z prezentacji,
+to jest nasz główny agent.
+12:07 Następnie wybierzmy funkcję AGENT.
+12:10 I tak jak w prezentacji,
+musimy podać parę parametrów.
+12:13 Parametry nazwa,
+12:17 description,
+12:23 model
+12:26 oraz instruction.
+12:31 Jako nazwę
+dajmy sobie na przykład pomocnik ADK.
+12:35 Dlaczego nie?
+12:38 W opisie, czyli w description, napiszemy,
+12:44 że to będzie pierwszy agent ADK
+zbudowany podczas Umiejętności Jutra AI.
+12:51 No dobrze, teraz kwestia modelu.
+12:54 Jaki model wybrać?
+12:56 Stwórzmy sobie zmienną,
+12:59 w której powiemy,
+że będziemy korzystać z modelu Gemini 2.5 Flash.
+13:08 W agentach możecie korzystać z wielu modeli.
+13:13 Ja w tym wypadku korzystam z Flash,
+13:15 ponieważ wydaje mi się,
+że on do naszego zadania będzie odpowiedni.
+13:20 Zdefiniowaną tutaj zmienną
+przypisuję do parametru.
+13:28 Została nam instrukcja.
+13:29 Tak jak pamiętacie ze slajdów,
+13:32 instrukcja definiuje nam, kim jest agent,
+13:37 jaki jest cel, jaka jest rola,
+jakie są kolejne kroki, które powinien wykonywać.
+13:46 To co ja stwierdziłem,
+że nasz agent będzie robił,
+13:49 to będzie w prosty, jasny sposób
+13:52 odpowiadał na pytanie na temat agentów AI
+oraz Agent Development Kit.
+14:05 No dobrze, słuchajcie.
+14:06 Tak naprawdę zbudowaliśmy już
+naszego pierwszego agenta.
+14:10 Możemy go przetestować.
+14:12 Podczas prezentacji widzieliście,
+14:14 że możemy wchodzić
+w interakcję z agentami na wiele sposobów.
+14:17 Że było to CLI, był to UI,
+był to API lub API Server.
+14:23 W tym wypadku,
+przed pierwszym uruchomieniem naszego agenta,
+14:28 skorzystajmy z metody CLI.
+14:31 Czyli wpisujemy ADK RUN,
+14:35 a następnie podajemy nazwę naszego agenta,
+14:39 czyli nazwę folderu, w którym się znajduje.
+14:46 W tym wypadku jest to Basic Agent,
+czyli ADK RUN BASIC AGENT.
+14:51 Uruchamiamy go w ten sposób, żeby zobaczyć,
+14:54 czy przypadkiem nie wyskoczą jakieś autoryzacje,
+wyrażanie zgód lub inne takie rzeczy.
+15:02 Okej.
+15:04 Wszystko wygląda, jakby zadziałało.
+15:07 Przejdźmy może w takim razie
+do bardziej atrakcyjnego interfejsu.
+15:14 Żeby przejść do interfejsu graficznego,
+15:17 wpisujemy ADK WEB.
+15:20 I czekamy chwilę,
+aż uruchomi się nasz interfejs.
+15:27 No dobrze,
+nasz interfejs wystartował lokalnie.
+15:33 W tym boksie, który tutaj widzicie,
+mamy nasz lokalny adres.
+15:37 I klikając w niego,
+otwieramy nasz interfejs ADK.
+15:45 W lewym górnym rogu
+znajdziecie wszystkich dostępnych agentów.
+15:50 Przejdźmy do naszego agenta,
+którego przed chwileczką razem zbudowaliśmy,
+15:53 czyli Basic Agent.
+15:55 Tak jak widzicie,
+po prawej stronie otworzył nam się chat,
+16:02 w którym będziemy rozmawiali z naszym agentem.
+16:04 Spytajmy go się, w czym może nam pomóc.
+16:14 Ekran, który mógł Wam wyskoczyć w Firebase Studio,
+16:18 oznacza, że dajecie agentowi
+dostęp do Waszych resoruce’ów.
+16:31 Resoruce’ów, które wcześniej
+definiowaliśmy w naszym pliku ‘.env’.
+16:41 Dobrze, spróbujmy jeszcze raz.
+16:48 Cześć.
+16:49 Jak możesz mi pomóc?
+17:01 Tak jak widzicie,
+dostaliśmy naszą odpowiedź.
+17:05 Czyli nasz agent może odpowiadać
+na pytania odnośnie agentów AI
+17:09 lub Agent Development Kit.
+17:11 No dobrze,
+ale w takim razie tutaj jest wspomniane,
+17:17 że jest pierwszym agentem
+zbudowanym w ramach Umiejętności Jutra.
+17:20 Więc spytajmy się,
+czym są Umiejętności Jutra.
+17:35 Dobrze, dostaliśmy odpowiedź,
+17:38 ale zadajmy, czy może nam podać link na przykład,
+17:41 w którym będziemy mogli więcej poczytać.
+17:52 Zobaczcie – agent dał nam odpowiedź,
+17:56 jednak przeprosił,
+ponieważ nie ma dostępu do Internetu.
+18:01 I to wszystko jest OK.
+18:04 To jest zamierzony efekt.
+18:06 Dlaczego tak się stało?
+18:08 Ponieważ póki co
+korzystamy z modelu Gemini 2.5 Flash,
+18:12 który został przetrenowany, stworzony
+przez Google w jakimś momencie czasu, prawda?
+18:19 Ale model sam siebie nie ma dostępu do Internetu.
+18:24 Żeby dać mu ten dostęp do Internetu,
+musimy skorzystać z narzędzia.
+18:30 I teraz przejdziemy do dorzucania narzędzia,
+18:35 w tym wypadku Google Searcha,
+do naszego agenta,
+18:37 żeby dostał wgląd w Internet.
+18:39 Zamknijmy nasz interfejs graficzny,
+ponieważ będziemy zmieniać naszego agenta.
+18:44 Zakończmy tutaj jego pracę,
+naciskając CTRL+C dwa razy.
+18:51 Teraz są jeszcze dwie komendy,
+18:54 które, jeżeli korzystamy
+z zasobów Google Cloud Platform,
+18:57 powinniśmy na samym początku wykonać.
+19:07 Są to komendy
+gcloud auth application default login,
+19:12 oraz ta druga, która jest dłuższa.
+19:16 Puśćmy pierwszą.
+19:19 Jest to komenda, która zaloguje nas
+do naszego projektu Google Cloud Platform.
+19:28 Ułatwi to nam interakcję z naszym agentem,
+19:31 ponieważ za każdym razem
+nie będziemy musieli potwierdzać,
+19:34 z jakich zasobów korzystamy.
+19:42 Ok.
+19:47 Druga komenda pozwoli nam
+na przypisanie billingu,
+19:53 czyli naszych rozliczeń,
+do konkretnego projektu.
+19:59 No dobra, to jesteśmy w tym naszym agencie,
+którego stworzyliśmy,
+20:03 który działa, ale nie ma dostępu do Internetu.
+20:07 W tym celu,
+skorzystajmy z biblioteki Google ADK.
+20:20 Tylko w tym wypadku
+nie będziemy ściągali agentów, ale narzędzia.
+20:24 W ramach narzędzi skorzystamy z Google Searcha.
+20:28 I znowu wracam do naszej prezentacji,
+w której przechodząc przez różnych agentów,
+20:33 widzieliśmy, że mają name, description,
+model, instruction oraz tool.
+20:43 Czyli dodajemy kolejny parametr.
+20:46 W ramach tego parametru dodamy Google Search.
+20:56 No dobrze.
+20:58 Mamy naszego agenta,
+który dostał dodatkowe narzędzie.
+21:02 Sprawdźmy czy działa.
+21:04 W tym celu otwórzmy nasz interfejs.
+21:06 Czyli znowu wpisujemy ADK web.
+21:15 I czekamy aż interfejs się otworzy.
+21:22 Tak jak widzimy,
+lokalny host wystartował.
+21:26 Przechodzimy do naszego agenta.
+21:29 Wybieramy Basic Agent.
+21:32 Pytamy się „Cześć, co możesz
+21:38 mi powiedzieć o Umiejętnościach Jutra AI?
+21:51 Zobaczcie, dostaliśmy odpowiedź.
+21:53 Jest ona dużo bardziej rozbudowana niż ta,
+którą otrzymaliśmy za pierwszym razem.
+21:58 Dodatkowo w tej odpowiedzi widzimy,
+22:01 z których zasobów,
+w tym wypadku stron internetowych
+22:05 lub odpowiedzi z Google Searcha,
+nasz agent skorzystał.
+22:11 I zatrzymajmy się w tym miejscu.
+22:14 Ponieważ póki co skupiliśmy się na prawej stronie,
+22:17 ale po lewej stronie możecie obserwować to,
+22:21 co się dzieje pod maską naszego agenta.
+22:25 Przede wszystkim
+jak każda z interakcji jest interpretowana
+22:30 i jak długo się wykonuje.
+22:32 Jeżeli agent jest prosty,
+22:34 to wiadomo,
+aż tak nie przywiązujemy do tego wagi.
+22:38 Ale jeżeli zaczynamy budować
+multi agentowe systemy,
+22:41 okazuje się, że długi czas wykonywania
+któregoś z agentów być może jest bottleneckiem,
+22:47 który sprawi,
+że nasz agent nie będzie działał tak jak chcemy.
+22:55 Dodatkowo możemy obserwować
+jakie eventy są odkładane,
+22:59 czy są jakieś stany,
+o stanach sobie jeszcze porozmawiamy.
+23:03 Sesje w ramach naszego agenta,
+23:05 bo każda taka interakcja
+z naszym agentem wywołuje sesje.
+23:09 Oraz jeżeli chcemy ewaluować naszego agenta,
+23:15 czyli sprawdzać jego odpowiedzi
+z odpowiedziami faktycznymi,
+23:20 w tym wypadku ta zakładka.
+23:23 No dobrze, słuchajcie,
+mamy naszego pierwszego agenta.
+23:27 Klikając za każdym razem
+w tę ikonkę, która tu się wyświetla,
+23:32 możemy zobaczyć, co się również działo pod spodem,
+23:37 z jakich domen nam korzystał
+nasz agent do zbierania informacji,
+23:46 jakie było pytanie
+i jaka była odpowiedź, którą dostaliśmy.
+23:54 No dobrze,
+czyli nasz agent dostał wgląd w świat,
+23:57 w świat Internetu.
+24:00 Chciałbym Wam pokazać teraz agenta,
+którego po przejściu przez wszystkie etapy,
+24:07 razem ze mną zbudujecie.
+24:10 To co teraz widzicie, jest to agent,
+24:13 który zbiera dane z systemów wewnętrznych,
+w tym wypadku bazy danych,
+24:18 oraz przeszukuje Internet w celu zestawienia
+24:22 i stworzenia raportu dla marki Carhartt.
+24:27 Tak ten raport będzie wyglądał,
+kiedy skończymy budować naszego agenta.
+24:36 I teraz krok po kroku będziemy starali się
+24:40 rozbudowywać to co już mamy.
+24:42 Mamy agenta,
+który przeszukuje Google Searcha,
+24:45 więc to już jest
+jedna z części naszego agenta docelowego.
+24:54 Wspomniałem o agencie,
+który odpytuje bazę danych.
+24:59 Na potrzeby tego kursu
+stworzyłem sobie bazę danych,
+25:05 fikcyjną, z fikcyjnego sklepu
+25:07 dostępnego w publicznym projekcie BigQuery.
+25:13 BigQuery jest to hurtownia danych
+na platformie GCP,
+25:18 która ma takie e-commerce'owe dane
+25:22 odnośnie sprzedaży produktów, zamówień.
+25:28 Stworzyłem sobie taki dataset.
+25:30 Właściwie korzystam z tego datasetu.
+25:34 Być może część z Was
+również pracuje na podobnych danych.
+25:39 I teraz chcę stworzyć agenta,
+który będzie odpytywał te dane.
+25:43 Który będzie na moje pytanie,
+25:46 jakie jest top 3
+najlepiej sprzedających się produktów,
+25:50 łączył się z moją bazą danych,
+tworzył zapytania w języku SQL,
+25:54 wykonywał je,
+a następnie dawał mi odpowiedź.
+26:03 No dobrze.
+26:04 Przejdźmy sobie w takim razie
+do budowania takiego agenta.
+26:07 Ja wcześniej stworzyłem sobie tutaj
+folder bq_agent, BQ od Big Query,
+26:14 w którym będę budował tego agenta.
+26:19 Tak jak widzicie,
+część rzeczy już mam pouzupełnianych,
+26:24 ale samego agenta będziemy budowali razem.
+26:26 Zaczynamy od importowania bibliotek.
+26:31 Dobrze nam znany agent,
+czyli nasz agent LLM-owy,
+26:35 narzędzie w postaci Google Search,
+26:37 ale w tym wypadku
+również ściągniemy drugie narzędzie,
+26:43 którym będzie BigQuery,
+czyli połączenie z naszą bazą danych.
+26:59 Z naszego poprzedniego agenta
+ściągnijmy również bibliotekę,
+27:04 która nam ładuje dane z pliku.
+27:10 Teraz je załadujmy.
+27:15 Teraz ściągnijmy ten sam model.
+27:19 Tworzymy naszego agenta,
+który będzie odpytywał w taki sam sposób,
+27:25 jak tworzyliśmy poprzedniego,
+czyli będzie nam potrzebne name,
+27:29 description,
+27:33 model,
+27:36 instruction
+27:40 oraz tools.
+27:49 Jako nazwę wybierzmy sobie BigQuery Agent.
+27:56 Jako opis
+28:02 damy agent do interakcji z bazą danych BigQuery.
+28:06 Swoją drogą, o BigQuery
+możecie usłyszeć w kolejnym module,
+28:11 gdzie Krzysiek Modrzewski
+opowie Wam więcej na temat możliwości BigQuery.
+28:20 Wskazujemy model,
+z którego będzie nasz agent korzystał,
+28:23 a następnie dajemy mu instrukcję.
+28:26 Tak jak podkreślałem to podczas prezentacji,
+tak podkreślę i tutaj,
+28:30 instrukcja jest jednym
+z bardziej kluczowych elementów,
+28:34 ponieważ ona definiuje kim,
+czym nasz agent jest i co może wykonywać.
+28:41 W tym wypadku dajemy mu dłuższą instrukcję.
+28:44 Mówimy, że jest agentem, który potrafi
+wyciągać i analizować dane z BigQuery.
+28:48 Na podstawie pytań użytkownika
+28:50 ma sformułować
+odpowiednie zapytanie do bazy danych.
+28:53 Po trzymaniu wyników dokonać analizy
+28:55 oraz przedstawić wyniki
+w zwięzły i czytelny sposób.
+28:58 Co ważne, wskazujemy jasno
+z jakich zasobów ma nasz agent korzystać,
+29:06 czyli z projektu
+na Google Cloud Platform o takiej nazwie
+29:10 i datasetu o takiej nazwie.
+29:13 To czego nam brakuje,
+29:16 to tu samego narzędzia,
+czyli połączenia z BigQuery.
+29:27 W tym celu tworzymy obiekt,
+w którym skorzystamy z funkcji BigQuery Tool Set
+29:34 i ten obiekt załączymy do narzędzi.
+29:43 No dobra, nasz agent wygląda na gotowego.
+29:54 Posprzątajmy trochę
+i odpalmy nasz interfejs jeszcze raz.
+30:05 Ok, nasz interfejs się odpalił.
+30:09 Przejdźmy do naszego agenta,
+którego przed chwileczką stworzyliśmy,
+30:14 czyli BigQuery Agent.
+30:16 Spytajmy się na sam początek,
+jak może nam pomóc.
+30:29 No i opisał nam z jakich zasobów
+może korzystać oraz co może wykonać.
+30:35 No dobrze, w takim razie,
+skoro jest to e-commerce, sprzedaje produkty,
+30:41 spytajmy się jakie są top 5
+30:48 najlepiej sprzedających się
+30:57 produktów w 2025 roku.
+31:07 Ok, po krótkiej chwili
+otrzymaliśmy nasze wyniki.
+31:10 Możemy prześledzić krok po kroku,
+co nasz agent robił.
+31:15 Zobaczcie, na samym początku
+możemy podejrzeć, z czego może korzystać.
+31:20 Nasz agent może sprawdzić,
+jakie są tabele w naszym datasecie,
+31:26 jakie są informacje
+na temat datasetu i samych tabel
+31:30 oraz wykonać SQL-a,
+czyli wykonać zapytanie w języku SQL,
+31:38 czyli zapytanie do bazy danych.
+31:40 I tak jak widzimy,
+agent postępuje metodycznie krok po kroku.
+31:44 Na samym początku wylistowuje sobie tabelę.
+31:50 Następnie decyduje się, które tabele odpowiedzą
+nam w najlepszy sposób na nasze pytanie.
+31:59 Następnie sprawdza
+informacje na temat tych tabel.
+32:03 W tym wypadku na temat tabeli products.
+32:08 Sprawdził też tabelę order items,
+w której odnalazł kolumny
+32:14 product id i sales price,
+32:17 czyli kluczowe z naszego punktu widzenia,
+32:19 ponieważ chcemy znaleźć produkty,
+które najlepiej się sprzedają.
+32:23 Kiedy znalazł już,
+zlokalizował odpowiednie tabele,
+32:27 przeszedł do konstrukcji zapytania SQL-owego.
+32:30 Klikając w ikonkę
+po lewej stronie możemy zobaczyć,
+32:34 jak to zapytanie SQL-owe wyglądało.
+32:37 I tutaj widzimy, że agent bez naszej pomocy
+skonstruował takie zapytanie,
+32:41 po czym wykonał je w BigQuery,
+32:45 dostał wyniki i je nam zwrócił.
+32:48 Ale nie zwrócił je nam
+w sposób tabelaryczny jako tabelkę,
+32:52 ale jako czytelny dla nas opis,
+który znajdziecie tutaj.
+32:57 Czyli najlepiej
+sprzedające się produkty w 2025 roku,
+33:01 wraz z ich całkowitą wartością sprzedaży.
+33:04 Jak to wyglądało.
+33:07 Oczywiście, tutaj warto zaznaczyć,
+33:09 że im lepsze dane,
+tym lepiej każdy agent będzie pracował.
+33:14 Jeżeli będziemy mieli dane,
+które są uporządkowane i dobrze opisane,
+33:18 a następnie agent
+posiada skrupulatnie napisaną instrukcję,
+33:23 w której jasno opiszemy, co ma robić,
+wtedy cały system będzie działał lepiej.
+33:28 Ale zadbajmy przede wszystkim o to,
+żeby dane, z których korzystacie,
+33:33 były posprzątane.
+33:35 No dobrze,
+stworzyliśmy już tak naprawdę trzech agentów.
+33:39 Agenta pierwszego,
+który korzystał z samych możliwości LLM-a.
+33:43 Agenta drugiego, który korzystał
+z Google Searcha do znajdowania odpowiedzi.
+33:48 Agenta trzeciego,
+który odpytuje naszą bazę danych.
+33:52 Już powoli zaczynamy widzieć,
+że budowanie agentów nie jest takie straszne.
+33:58 Nawet jeżeli nie zna się Pythona,
+34:04 to sam kod do budowania agentów przy pomocy ADK
+34:09 zawsze jest powtarzalny.
+34:10 Zawsze występują te same
+34:12 albo prawie zawsze
+występują te same elementy.
+34:15 Więc bardzo Was zachęcam
+do przetestowania w ramach Firebase Studio,
+34:19 gdzie każdy może mieć dostęp,
+34:21 do przetestowania i sprawdzenia,
+jak takich agentów możecie budować.
+34:28 No dobrze, ale zapowiedziałem Wam,
+że dojdziemy do momentu,
+34:31 w którym nasz agent będzie budował nam raporty.
+34:36 W tym celu zacznijmy rozwijać sobie agenta,
+który będzie nie pojedynczym agentem,
+34:42 ale multiagentowym systemem.
+34:53 Tak jak widzicie, znajduje się
+w moim Firebase Studio folder final_agent.
+34:59 To będzie folder,
+w którym budujemy naszego docelowego agenta.
+35:05 Tak też będzie.
+35:07 Ale przed nami dość długa droga,
+ponieważ tych agentów,
+35:10 jak zobaczycie za chwileczkę, trochę narobimy.
+35:17 Ściągnijmy biblioteki,
+35:19 które będą nam potrzebne w całym procesie.
+35:22 Tak jak widzicie,
+troszeczkę tutaj tego doszło.
+35:31 Naszą zmienną,
+w której przetrzymujemy nazwę modelu.
+35:38 Możemy skorzystać ze stworzonych już agentów.
+35:43 Więc przekopiujmy agenta BigQuery.
+35:51 Nasz agent BigQuery.
+35:55 Tak jak pamiętacie z prezentacji,
+root agent, czyli to, co skorzystaliśmy,
+36:02 jak nazywaliśmy naszego agenta,
+jest to agent docelowy.
+36:05 Jest to agent, który orkiestruje,
+który zarządza wszystkimi agentami.
+36:08 Więc to jest agent końcowy.
+36:10 Jeżeli budujemy pośrednich agentów, subagentów,
+36:15 możemy nadawać im inne nazwy.
+36:16 Root agent rezerwujemy dla agenta,
+który jest agentem końcowym,
+36:21 który zbiera, zrzesza innych agentów.
+36:24 I ta nazwa jest niezmienna.
+36:26 Ona zawsze musi wystąpić.
+36:30 No dobrze.
+36:32 Mamy naszego agenta BigQuery.
+36:36 Skorzystajmy z agenta,
+który przeszukuje Google Search
+36:43 w celu znajdowania informacji
+na temat w tym wypadku być może produktów.
+36:51 Więc budujemy drugiego agenta,
+36:58 którego w tym wypadku nazwiemy Insights Finder.
+37:01 To jest agent znajdujący Insighty w internecie.
+37:06 Jego instrukcja to jest –
+37:09 ma za zadanie
+znajdowanie insightów w Google Search
+37:13 na temat danych marek,
+produktów, trendów, o które pyta użytkownik.
+37:16 Przykładowo,
+jeżeli dane są odnośnikiem marek,
+37:20 poszukaj newsów, raportów, danych na ich temat.
+37:23 Czyli tutaj opisujemy,
+w jaki sposób nasz agent ma się zachowywać.
+37:30 No dobrze,
+więc mamy dwóch agentów.
+37:32 Jeżeli chcemy zbudować nasz raport,
+który zarówno bierze informacje z wewnątrz,
+37:39 czyli z naszych baz danych,
+37:41 jak i z zewnątrz,
+czyli na przykład z Google Search'a,
+37:43 musimy tych dwóch agentów jakoś ze sobą spiąć.
+37:45 Nie wiem, czy pamiętacie,
+mamy agentów LLM-owych, tych myślących,
+37:52 ale też agentów workflow'owych.
+37:55 Czyli agentów,
+którzy nam porządkują pewne procesy,
+37:58 które mówią nam,
+co po kolei ma się wykonywać.
+38:01 I tutaj skorzystamy z pierwszego agenta
+38:14 i nazwiemy go data_harvester,
+czyli zbieracz danych.
+38:18 Będzie on paralelnym agentem,
+38:21 czyli agentem,
+który uruchamia dwóch agentów jednocześnie.
+38:25 W tym wypadku naszego agenta BigQuery,
+którego zdefiniowaliśmy powyżej,
+38:31 oraz agenta Insights Finder.
+38:33 Chcemy, żeby ta część
+była uruchamiana równolegle.
+38:38 Nie chcemy czekać, aż najpierw
+pierwszy agent przeszuka zbiory danych,
+38:43 dopiero drugi agent się odpali.
+38:45 Nie.
+38:46 Dlaczego mamy marnować czas?
+38:48 Niech jeden agent
+przeszukuje wewnętrzne zbiory danych,
+38:50 bazy danych w BigQuery,
+drugi agent niech szuka informacji w sieci.
+38:56 No i tutaj za pomocą tej funkcji Parallel Agent,
+38:59 którą ściągnęliśmy, w tym miejscu
+39:04 ustawiamy naszych agentów gotowych do pracy.
+39:08 No dobrze.
+39:12 Ale teraz, jak wiecie szukanie danych,
+szukanie informacji jest żmudne
+39:17 i bardzo często te nasze informacje
+są rozproszone w formie tabelek,
+39:21 być może nie do końca
+bardzo czytelnych formatów
+39:27 lub samej składni.
+39:29 Dlatego stwórzmy agenta, który będzie nam
+te dane zbierał w jedno, porządkował,
+39:36 a następnie strukturyzował,
+39:38 żeby ten raport
+był jak najbardziej dla nas czytelny
+39:40 i jak najbardziej
+odpowiadał na nasze biznesowe potrzeby.
+39:44 Tworzymy trzeciego agenta,
+którego nazwiemy Report Builderem,
+39:50 czyli agent,
+który ma za zadanie stworzenie raportu,
+39:55 który będzie posiadał
+dane wewnętrzne i zewnętrzne,
+39:59 a następnie ustrukturyzowanie go
+w jasny i czytelny sposób.
+40:04 Podkreślam tutaj to jasny i czytelny sposób,
+40:06 ponieważ takie instrukcje damy naszemu agentowi.
+40:14 Udało mi się znaleźć dobre praktyki
+tworzenia skutecznych raportów biznesowych
+40:22 albo przy pomocy Gemini takie stworzyć.
+40:27 Które sobie teraz tu przekleję.
+40:29 Tak jak widzicie nasza instrukcja się rozrosła.
+40:33 W tym miejscu mówimy naszemu agentowi,
+40:37 jakie są dobre praktyki
+tworzenia raportów biznesowych,
+40:42 na czym ma się skupić,
+jakie mają być kolejne kroki.
+40:47 No dobrze, ale skąd nasz agent,
+który zajmuje się budowaniem raportów,
+40:53 ma wiedzieć z jakich danych
+ma ten raport zbudować?
+40:58 Musimy mu wskazać.
+41:04 Dorzućmy parę zdań.
+41:06 Przede wszystkim powiedzmy jakim agentem jest.
+41:09 Agentem, który buduje raporty biznesowe.
+41:12 Mówimy, wskazujemy,
+że dostarczone przez BigQuery agenta,
+41:17 które są danymi wewnętrznymi, sprzedażowymi.
+41:21 Oraz dane dostarczone przez Insight Findera,
+które są danymi zewnętrznymi.
+41:30 I ok, dobrze to wygląda.
+41:32 Tylko znowu,
+tu w instrukcji podajemy, co ten model ma robić.
+41:37 Brać dane wewnętrzne, zewnętrzne.
+41:39 Ale jak mamy mu te dane zewnętrzne
+i wewnętrzne przekazać?
+41:43 Otóż istnieje coś takiego jak output key.
+41:46 Jest to kolejny z parametrów naszego modelu,
+który możemy podać.
+41:53 Output key przypisuje nam,
+41:57 a tak naprawdę zbiera nam dane z tego modelu
+42:00 i przypisuje do tej zmiennej.
+42:02 I będzie przechowywał w ramach jednej sesji.
+42:06 Sesji, czyli jednej pełnej rozmowy,
+42:09 jednej długiej interakcji z naszym agentem.
+42:16 W tym wypadku wszystko to,
+co ten agent wyprodukuje,
+42:20 będzie przypisane do zmiennej BigQuery output.
+42:25 W przypadku naszego agenta Insights Findera
+42:30 stworzymy inną zmienną,
+czyli Insight Output.
+42:35 I teraz, skoro już wiemy, że output
+z naszych agentów jest gdzieś przechowywany,
+42:42 jest gdzieś przypisywany,
+42:44 to możemy z niego skorzystać
+w naszym Report Builderze.
+42:49 W tym celu otwieramy nawias bracketowy.
+42:57 W tym miejscu wpisujemy BigQuery Output,
+43:00 natomiast w tym miejscu wpisujemy Insight Output.
+43:14 Dzięki temu nasz agent Report Builder
+43:17 będzie wiedział, że dane w tym miejscu
+będą pochodziły od naszego agenta Big Query Agent,
+43:25 a dane w tym miejscu
+będą pochodziły od naszego agenta Insights Finder.
+43:36 Dobrze, czyli mamy już czterech agentów.
+43:39 Dwóch agentów, który przeszukuje nam
+dane zewnętrzne i wewnętrzne.
+43:46 Agenta, który uruchamia
+tych dwóch naszych agentów jednocześnie.
+43:52 I agenta, który ma skompilować,
+zbudować ten raport na podstawie tych danych.
+43:56 Ale skąd ten agent Report Builder
+ma wiedzieć, w którym miejscu wkroczyć,
+44:02 w którym miejscu on ma zacząć ten raport budować?
+44:07 W tym celu skorzystamy
+z drugiego typu agenta typu workflow,
+44:12 czyli z agenta sekwencyjnego.
+44:18 Jego, tak jak mogliście zauważyć,
+ściągnęliśmy również na samym początku.
+44:24 Agent sekwencyjny będzie nam mówił,
+jak po kolei mają się poszczególni agenci
+44:31 odpalać, uruchamiać.
+44:33 Dajmy mu nazwę.
+44:37 Nazwiemy go Report Generatorem.
+44:42 A następnie w parametrze Subagents
+44:46 podamy mu agentów,
+których ma on uruchomić.
+44:52 I kolejność, w jakiej podamy tych agentów,
+44:57 będzie wyznaczała kolejność,
+w jakiej oni będą się uruchamiali.
+45:01 I zobaczcie, jako pierwszy
+uruchomi nam się nasz agent Data Harvester,
+45:06 który jest naszym agentem równoczesnym,
+zbierającym dane wewnętrzne i zewnętrzne.
+45:13 A następnie, kiedy te dane są zebrane,
+45:17 odpali się nasz agent Report Builder,
+45:21 którego zdefiniowaliśmy tutaj.
+45:25 I ten agent będzie wiedział,
+że agenci wykonali swoją pracę,
+45:29 dane zostały zapisane
+i że może z nich korzystać.
+45:34 Czyli on się dopiero uruchomi,
+45:36 kiedy ten nasz Data Harvester Agent
+zakończy swoją pracę.
+45:42 Więc zobaczcie,
+skorzystaliśmy już z agenta LLM-owego.
+45:49 Którego raz podłączyliśmy do Google Searcha,
+raz do naszej bazy danych.
+45:54 Skorzystaliśmy z agenta workflowowego,
+paralelnego, równoczesnego,
+45:59 a teraz z agenta sekwencyjnego.
+46:03 To co nam zostało do zrobienia,
+to stworzenie finalnego agenta,
+46:12 który będzie tym wszystkim zarządzał.
+46:16 Tak jak pamiętacie,
+finalny agent zawsze musi mieć nazwę root agent.
+46:23 Czyli taką mu nadajmy.
+46:34 I przeklejając kod, tak jak widzicie,
+46:37 za każdym razem tych agentów definiujemy
+w bardzo, bardzo podobny sposób.
+46:41 Więc raz, jak to załapiecie, to zobaczycie,
+jak prosto tych agentów można budować.
+46:48 Definiujemy model,
+definiujemy nazwę naszego agenta,
+46:52 czyli asystent danych.
+46:54 Opis – agent odpowiadający
+na pytania odnośnie danych.
+47:00 I instrukcje.
+47:08 Jako subagenta,
+z którego będzie korzystał nasz agent docelowy,
+47:13 podajemy do tego naszego report generatora.
+47:17 Agenta, który najpierw odpala nam
+naszego agenta równoczesnego,
+47:23 który równocześnie odpala nam
+insight findera oraz agenta BigQuery.
+47:30 A następnie,
+jeżeli oba agenty wykonają swoją pracę,
+47:37 odpala nam agenta report buildera.
+47:42 No i dobrze,
+wygląda jakbyśmy mieli naszego agenta zbudowanego.
+47:46 Sprawdźmy, czy wszystko jest na swoim miejscu.
+47:49 Czy wszystkie moduły,
+wszystkie funkcje zostały ściągnięte.
+47:52 Zauważamy, że mamy zmienną BigQuery toolset,
+ale ona nigdzie nie została zdefiniowana.
+47:59 Dlatego ją zdefiniujmy,
+48:01 tak jak to robiliśmy w naszym poprzednim agencie.
+48:09 Definiujemy.
+48:16 Uruchommy nasz interfejs ADK WEB.
+48:23 I przejdźmy do naszego agenta.
+48:30 Dobra, trzymamy kciuki.
+48:41 Wpisujemy –
+stwórz raport o marce Carhartt za rok 2025
+48:45 i czekamy, aż agent wykona swoją pracę.
+48:49 Jak zobaczycie,
+będzie się tutaj sporo działo.
+48:53 W międzyczasie,
+jak nasz agent wykonuje pracę,
+48:56 możecie podejrzeć,
+jak cały nasz multiagentowy system wygląda.
+49:01 Czyli nasz root agent asystent danych.
+49:05 Następnie nasz data harvester,
+49:07 z czego się składa report generator,
+49:10 z czego się składa
+oraz z jakich tooli nasi agenci korzystają.
+49:15 No dobrze.
+49:17 Tak jak widzicie,
+nasz agent dotarł do końca.
+49:20 Stworzył nam kompleksowy raport,
+w którym skorzystał z danych wewnętrznych.
+49:26 Gdzie widzimy, jaka była całkowita sprzedaż
+tej marki w ramach naszego datasetu,
+49:34 który jest fikcyjną firmą.
+49:38 Liczba sprzedanych produktów, całkowity zysk,
+średni zysk na produkcie, itd. itd.
+49:44 Analiza trendów.
+49:45 Być może agent mógł wskazać jakieś okresy,
+w których ta sprzedaż była lepsza.
+49:52 Następnie zaciągnął
+dane zewnętrzne na temat marki
+49:56 i skompilował nam ten obszerny raport.
+50:03 W którym są nasze dane,
+tak jak powiedziałem, wewnętrzne, zewnętrzne,
+50:06 wnioski, rekomendacje.
+50:09 No więc jest to coś,
+co biznesowo na pewno nam się przyda.
+50:15 Jeżeli chcecie prześledzić,
+co po kolei ten nasz agent robi,
+50:21 możecie przewinąć czat do góry
+50:24 i zobaczyć, w którym momencie
+nasz agent zaczął poszczególne procesy wykonywać.
+50:30 Tak jak widzicie,
+parę razy on się zastanawiał,
+50:32 sprawdzał na przykład schemat tabeli.
+50:34 Sprawdzał, jakie dane
+w kolumnach są w naszych tabelach.
+50:41 Więc tak jak widzimy,
+podchodzi do tego w iteracyjny sposób.
+50:47 Wcześniej zaciągnął nam informacje
+z Google Search na temat marki
+50:52 i skompilował nam ostateczny raport.
+50:59 No dobrze, słuchajcie, dotarliśmy do końca.
+51:01 Zbudowaliśmy naszego asystenta danych,
+czyli multi agentowy system,
+51:06 który sprawdza dane wewnętrzne, zewnętrzne
+51:10 i buduje nam biznesowy raport
+oparty o best practices.
+51:15 Ja wiem, że wszystkim teraz może parować głowa.
+51:18 Na pewno mi paruje.
+51:19 Ale jestem przekonany,
+że jeżeli zaczniecie budować agentów z ADK,
+51:26 zobaczycie jakie to proste,
+51:28 będziecie mogli
+je zaimplementować w waszych firmach.
+51:31 Ale to jeszcze nie koniec.
+51:33 To, co zobaczyliście podczas tego kursu,
+to jest część możliwości ADK.
+51:38 Jeżeli przejdziecie
+do dokumentacji Agent Development Kit,
+51:42 zobaczycie mnogość opcji
+albo możliwość rozwoju tych opcji.
+51:47 Możecie zobaczyć, jak agenci mogą rozmawiać
+zbudowani w różnych frameworkach ze sobą.
+51:53 Możecie zobaczyć, jakie inne możliwości
+łączenia się z waszymi bazami danych są możliwe.
+51:58 Na przykład tutaj wskazuję na protokół MCP.
+52:03 Dodatkowo, co jest istotne,
+jeżeli myślicie o agentach
+52:06 w kontekście produkcyjnym, czyli nie tylko
+żyjących gdzieś w waszym lokalnym ekosystemie,
+52:15 czy to na komputerze,
+czy właśnie tak jak my tu sobie dewelopowaliśmy,
+52:18 tylko chcecie, żeby ten agent
+był dostępny w całej waszej organizacji,
+52:22 to możecie się zastanowić,
+jaką technologię wybrać.
+52:25 I tutaj co do wyboru?
+52:27 Agent Engine, czyli dedykowane
+narzędzie do hostowania agentów.
+52:33 Czy np. Cloud Run, który jest
+uniwersalnym produktem do rozwoju aplikacji.
+52:40 To nie koniec.
+52:42 Moim zdaniem to dopiero początek
+waszej przygody z budowaniem agentów.
+52:45 Jeżeli zbudujecie ciekawego agenta,
+ciekawe rozwiązanie, ciekawego toola,
+52:52 podzielcie się na grupie
+na Discordzie z innymi uczestnikami.
+52:56 Trzymam kciuki i powodzenia.

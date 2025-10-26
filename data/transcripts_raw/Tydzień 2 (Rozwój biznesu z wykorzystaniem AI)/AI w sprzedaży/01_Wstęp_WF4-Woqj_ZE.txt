@@ -1,0 +1,139 @@
+00:06 Dzień dobry, nazywam się Bartosz Majewski
+i od kilkunastu lat pomagam firmom B2B, nie tylko,
+00:12 zwiększać sprzedaż,
+wdrażając CRM, układając procesy
+00:15 i szkoląc zespoły handlowe –
+między innymi oczywiście.
+00:19 Ważne jest to,
+że jestem praktykiem.
+00:21 Przeszedłem drogę od szeregowego handlowca
+do zarządzającego sprzedażą,
+00:26 aż po sprzedającego prezesa firmy doradczej,
+która nazywa się Casbeg.
+00:31 Teraz jestem partnerem
+w funduszu Momentum Capital Partners,
+00:35 ale pozostaję na bieżąco
+z nowinkami w świecie sprzedaży.
+00:38 Przygotowałem dla Was tę pigułkę wiedzy
+razem z Jackiem Bartczakiem,
+00:42 moim wieloletnim współpracownikiem.
+00:45 Jacek zaczynał jako handlowiec w moim zespole,
+gdy byłem jeszcze dyrektorem sprzedaży,
+00:49 a od siedmiu lat zajmuje się
+poprawą rezultatów osiąganych przez siły sprzedaży
+00:54 w firmach klientów firmy doradczej,
+w której razem pracujemy.
+00:58 Ostatnimi czasy
+praca konsultantów sprzedażowych Casbeg
+01:02 skupia się coraz bardziej
+na szeroko pojętych automatyzacjach.
+01:06 Szczególnie Jacek siedzi
+w tym temacie naprawdę głęboko,
+01:09 dlatego poprosiłem go
+o udział w przygodzie z Google.
+01:14 A teraz zapraszam do tej przygody również Ciebie.
+01:17 Przedstawimy Wam praktyczne podejście
+do zagadnienia AI w sprzedaży
+01:22 oraz automatyzacji tego obszaru firm.
+01:26 Chodzi o to,
+żeby przedstawić to w taki sposób,
+01:28 żeby poradził sobie z tym menedżer,
+właściciel czy przedsiębiorca,
+01:32 który chce poprawić wynik
+małej czy średniej firmy.
+01:35 Z użyciem uwaga, uwaga,
+niewielkich lub zerowych zasobów IT.
+01:40 Za niewielkie pieniądze,
+a czasami nawet za darmo.
+01:43 Jesteśmy praktykami,
+więc nasze podejście będzie bardzo konkretne.
+01:48 A lekcje pewnie jednymi z krótszych.
+01:50 Właściwie każdą z lekcji,
+które chcemy Wam przedstawić,
+01:53 da się zrealizować w ciągu tygodnia,
+będąc Wami, czyli słuchaczami.
+01:57 Ba, przygotowaliśmy nawet takie,
+które da się zrealizować właściwie od razu,
+02:02 nawet w niecałą godzinę.
+02:04 Chcemy pokazać Wam, jak technologia może zdjąć
+z barków handlowców sporą część uciążliwych zadań,
+02:11 które dzisiaj
+odbierają im czas na pracę z klientami.
+02:15 Odkąd pamiętamy z Jackiem,
+jedna rzecz się nie zmienia w działach handlowych,
+02:20 z którymi pracujemy.
+02:21 Ponad połowa czasu handlowców ucieka
+na rzeczy inne niż bezpośrednia praca z klientami.
+02:27 Przygotowania do spotkań,
+procesowanie dokumentów,
+02:30 tworzenie ofert, szkolenia wewnętrzne,
+pisanie maili, podróże,
+02:34 spotkania w firmie,
+raportowanie do CRM.
+02:37 Wszystko to pochłania długie godziny,
+które mogłyby zostać przeznaczone na sprzedaż.
+02:42 Jeśli dałoby się spowodować,
+że uwolnimy 25% czasu handlowców,
+02:47 to moglibyśmy poświęcić ich wysiłek
+02:49 na pozyskiwanie
+nowych rozmów sprzedażowych z klientami.
+02:54 Albo obsłużyć tych samych klientów
+o 1/4 mniejszą ilością handlowców,
+03:00 co przełożyłoby się na wzrost satysfakcji klienta.
+03:04 A może nawet wzrost satysfakcji handlowca.
+03:07 Tak więc, automatyzacje,
+które tutaj poznacie, mają jeden główny cel.
+03:12 Uwolnić czas handlowców,
+by mogli poświęcić go klientom.
+03:17 Efekt?
+03:18 Najlepsi sprzedawcy będą mieli
+większą przepustowość do pracy z klientami,
+03:23 a to powinno przełożyć się
+na wymierne korzyści w firmach.
+03:27 Co konkretnie?
+03:29 Redukcja kosztów sprzedaży.
+03:31 Skrócenie długości cykli sprzedaży.
+03:35 Wzrost konwersji z lida na transakcje
+oraz wzrost średniej wartości zamówienia.
+03:42 Oraz, co być może najważniejsze,
+poprawę doświadczenia zakupowego klienta.
+03:47 Całkiem możliwe, że wyjdziemy z tego modułu
+nawet z bardziej szczęśliwymi handlowcami.
+03:53 To jako bonus.
+03:54 Zakończę ten wstęp istotnym zastrzeżeniem.
+03:57 Uchwycenie produktywności
+wynikającej ze zmiany technologicznej
+04:01 jest odpowiedzialnością
+każdej osoby w organizacji.
+04:04 Od prezesa po najmłodszego stażem
+stażystę w dziale handlowym.
+04:09 Jeśli zdołasz zwiększyć swoją produktywność,
+04:11 powiedz o tym innym
+i pomóż im zrobić to samo.
+04:14 Liczenie na to,
+że firma zrobi coś za ciebie
+04:17 albo na to, że zarząd weźmie i wdroży,
+nie da ci progresu w karierze,
+04:22 którego byś sobie mógł życzyć.
+04:24 Idzie duża fala zmiany technologicznej.
+04:27 I jak na każdej tego typu fali,
+będą wygrani i będą przegrani.
+04:32 Tak było w czasach rewolucji IT,
+potem rewolucji internetowej,
+04:36 następnie mobilnej
+i oczywiście social mediów.
+04:38 Tym razem nie będzie inaczej.
+04:41 Myślę, że to, co powiedziałem,
+to duża obietnica.
+04:44 I mam nadzieję, że mam Twoją uwagę,
+wraz z Jackiem, na następne kilkadziesiąt minut.
+04:49 Gdy mówię do Was te słowa,
+jest sierpień 2025 roku.
+04:53 Póki co nie żyjemy w świecie,
+04:56 w którym AI może całkowicie zautomatyzować
+całość interakcji z handlowcami w Twojej firmie.
+05:01 Ale możemy zautomatyzować wiele z tego,
+co dzieje się dookoła.
+05:04 I już to może radykalnie poprawić Wasze wyniki.
+05:07 A teraz zapraszam Was do pierwszej lekcji
+i dziękuję za Waszą uwagę.

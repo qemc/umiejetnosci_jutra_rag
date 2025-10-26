@@ -1,0 +1,196 @@
+00:06 Teraz będziemy tworzyć
+własny notatnik od zera.
+00:10 - Jesteśmy na stronie głównej
+i klikamy „utwórz nowy notatnik.
+00:14 Narzędzie od razu prosi nas o dodanie źródeł.
+00:17 - To kluczowe, ponieważ Notebook
+działa na podstawie tego, co mu dostarczysz.
+00:23 Jakość informacji, które otrzymasz w odpowiedzi
+00:26 zależy bezpośrednio od jakości źródeł.
+00:29 - No więc co możemy przesłać?
+00:31 To pliki z komputera w różnych formatach
+jak PDF-y czy pliki audio,
+00:35 dowolny dokument
+i prezentacje z Dysku Google,
+00:39 konkretne strony internetowe czy linki do blogów
+oraz filmy na YouTube.
+00:45 I na koniec możemy wrzucić jeszcze
+00:47 dowolne skopiowane fragmenty tekstu
+lub nawet luźno spisane notatki.
+00:52 - Powiedzmy jeszcze o tym,
+ile takich źródeł możemy wgrać do notatnika.
+00:57 - Możecie dodać maksymalnie
+do 50 źródeł w notatniku.
+01:00 Każde z nich może zawierać do 500 tysięcy słów
+01:04 lub do 200 MB danych
+w przypadku przesyłanych plików.
+01:08 Wspomniałem też o filmach na YouTube.
+01:11 - I tutaj ważna uwaga,
+z którą unikniecie niepotrzebnych frustracji,
+01:16 gdy jakiegoś źródła nie uda się Wam wgrać.
+01:19 Notebook obsługuje
+tylko publiczne filmy na YouTube,
+01:23 z napisami wygenerowanymi automatycznie
+lub dodanymi przez użytkowników.
+01:28 A co jeśli nie mam pod ręką żadnego źródła,
+które moglibyśmy użyć?
+01:33 - W takiej sytuacji
+możecie skorzystać z opcji „Odkryj źródła”,
+01:37 którą widzicie teraz w prawym górnym rogu.
+01:40 Wystarczy, że napiszecie, co Was interesuje
+01:42 i Notebook sam zaproponuje źródła.
+01:45 Działa trochę to jak funkcja deep research.
+01:48 My jednak polecamy
+tworzenie notatników w oparciu o własne materiały.
+01:52 - No właśnie,
+dlatego skupmy się teraz na naszych źródłach.
+01:56 Wyobraźmy sobie,
+że przed nami ważne negocjacje,
+01:59 na przykład z klientem w sprawie dużej umowy
+lub z naszym przełożonym na temat podwyżki.
+02:06 - Nie mamy jednak doświadczenia
+w negocjacjach ani czasu na długie szkolenia.
+02:11 Wydaje się, że coś już potrafimy,
+ale brakuje nam podstaw teoretycznych
+02:15 i znajomości chociażby
+najistotniejszych technik negocjacyjnych.
+02:20 Co możemy więc zrobić?
+02:21 - Po pierwsze, zbudujmy bazę materiałów
+dla naszego notatnika.
+02:25 Jak pamiętacie, magia Notebooka
+tkwi właśnie w źródłach,
+02:30 ich jakości i odpowiednim doborze.
+02:32 To nasza odpowiedzialność,
+co wprowadzamy do narzędzia.
+02:36 My poświęciliśmy chwilę,
+żeby wybrać źródła, którym ufamy.
+02:41 - Wybraliśmy rozmowę z Chrisem Vossem,
+światowej sławy ekspertem do spraw negocjacji,
+02:47 materiały na YouTube
+polskiego specjalisty do spraw negocjacji
+02:52 oraz artykuł naukowy
+z metaanalizą strategii negocjacyjnych,
+02:56 a także film analizujący
+naukowe podejście do negocjacji.
+03:01 - Na pierwszy rzut oka
+nie wydaje się to aż tak dużo,
+03:04 ale z drugiej strony przyswojenie
+tych wszystkich materiałów ze zrozumieniem,
+03:08 zajęłoby naprawdę sporo czasu.
+03:11 - Dodajmy więc te materiały teraz
+krok po kroku do notatnika.
+03:15 Pierwszy materiał już wylądował
+i jest analizowany.
+03:19 W panelu zatytułowanym „źródła”
+wybieramy przycisk dodaj
+03:23 i wgrywamy kolejne zebrane materiały.
+03:26 - Na koniec moglibyśmy dodać
+cokolwiek innego od siebie,
+03:30 na przykład własne notatki,
+linki do dokumentów w Google
+03:34 czy stron internetowych.
+03:35 Ale spójrzmy już ponownie na nasz notatnik.
+03:38 - Na wstępie możemy zmienić jego nazwę,
+aby łatwiej nawigować po narzędziu w przyszłości.
+03:44 Nazwijmy go „trener negocjacji”.
+03:47 Widzimy już automatyczne wygenerowane
+podsumowanie materiałów na środku.
+03:52 I ponownie przechodzimy do okna czatu.
+03:56 Wrzucamy wcześniej przygotowany prompt
+z prośbą o podsumowanie wszystkich materiałów.
+04:01 - Notebook LM zwięźle je podsumował,
+wskazując kluczowe informacje.
+04:06 Wygląda to na tyle dobrze,
+że chcielibyśmy to zapisać.
+04:10 Warto podkreślić w tym miejscu,
+04:12 że narzędzie nie jest trenowane
+na podstawie Waszych danych osobowych,
+04:16 w tym przesyłanych przez Was źródeł,
+promptów, ani odpowiedzi modelu.
+04:21 Co więcej, po zamknięciu notatnika
+lub odświeżeniu ekranu,
+04:26 historia konwersacji się nie zapisuje.
+04:28 - Dlatego właśnie najlepsze odpowiedzi,
+do których chcecie potem wrócić,
+04:32 warto zapisać w formie notatki.
+04:34 Możecie to zrobić klikając
+pod odpowiedzią przycisk „Zapisz w notatce”.
+04:38 Jak widzicie, jest przypięta po prawej stronie
+w dolnej części sekcji studio.
+04:45 Możemy roboczo mówić o tym
+jako o takiej tablicy notatek.
+04:49 Z czasem tworzy się w ten sposób własna,
+04:52 spersonalizowana biblioteka
+kluczowych informacji,
+04:55 do której możemy wracać w każdej chwili.
+04:57 - No ale wróćmy do naszego use case'u
+05:00 i sprawdźmy, jak jeszcze inaczej
+Notebook LM może nam pomóc.
+05:04 Spróbujmy dostosować tę wiedzę
+z zebranych źródeł, do konkretnego przypadku.
+05:10 W tym celu wcielmy się w rolę
+menadżera agencji marketingowej,
+05:14 który negocjuje
+współpracę z dużym sklepem internetowym.
+05:18 - Okej, wprowadźmy
+przygotowany przez nas wcześniej prompt
+05:22 z prośbą o najważniejsze techniki negocjacyjne,
+05:26 które mogę wykorzystać w omówieniu
+zakresu współpracy na kolejny rok.
+05:31 - Notebook LM dostosował rekomendacje
+do naszej sytuacji,
+05:35 proponując konkretne techniki
+i przykłady pytań,
+05:39 które możemy zadawać klientowi.
+05:41 To tak,
+jakbyśmy mieli indywidualnego trenera negocjacji.
+05:45 Wykorzystajmy to.
+05:47 - I ponownie,
+jeśli jesteśmy zadowoleni z tej odpowiedzi,
+05:50 ją również możemy zapisać.
+05:52 - Taką notatkę nazwę
+negocjowanie strategii marketingowej – porady.
+05:57 - A jeśli negocjowanie strategii marketingowej
+to dla nas powtarzalny motyw
+06:02 i ta odpowiedź wydaje się szczególnie dobra,
+06:05 możemy przekształcić stworzoną notatkę w źródło,
+wybierając opcję przekonwertuj na źródło.
+06:12 - Wtedy taka notatka,
+jak widać, pojawia się w panelu „Źródła”.
+06:17 Wróćmy teraz na chwilę do okna czatu
+i wypróbujmy jeszcze jeden prompt.
+06:21 Jestem na spotkaniu z klientem,
+06:23 który właśnie pokazał mi
+ofertę innej agencji marketingowej.
+06:27 Jego zdaniem jest korzystniejsza.
+06:30 Jak zareagować i co zrobić?
+06:32 - Notebook LM zaproponował nam
+kilka scenariuszy reakcji,
+06:36 które pozwalają
+obrócić taką sytuację na naszą korzyść.
+06:40 To jak mieć przy sobie
+doświadczonego doradcę w czasie rzeczywistym
+06:45 lub trenera, z którym mogę
+przygotować się na każdą okoliczność.
+06:49 - Ta odpowiedź podsunęła mi pewien pomysł,
+06:52 żeby zawsze mieć go pod ręką
+jak dostanę jakąś nową ofertę,
+06:55 aby zastanowić się,
+jak mogę uzyskać lepszy deal.
+06:59 Zapiszę więc sobie
+taką notatkę jako przypomnienie.
+07:02 Pamiętaj o sprawdzeniu
+nowych ofert od klienta tutaj.
+07:06 - Notebook oferuje też
+szablony do tworzenia notatek,
+07:10 które pomagają ustrukturyzować wiedzę.
+07:13 Sprawdźmy na przykład konspekt kursu.
+07:15 Taka notatka zawiera
+m.in. kluczowe pojęcia, pytania kontrolne,
+07:20 czy nawet propozycje dalszej eksploracji
+tematu omawianego w wybranych źródłach.
+07:26 To swego rodzaju przewodnik do nauki.
+07:29 - No a co jeszcze oferuje studio?
+07:31 Przejdźcie do kolejnego materiału,
+w którym wspólnie wygenerujemy pierwszy podcast
+07:35 i podsumowanie wideo.

@@ -1,0 +1,47 @@
+00:06 AI to nie tylko tekst.
+00:07 Coraz lepiej radzi sobie
+z generowaniem grafiki i wideo,
+00:11 co otwiera zupełnie nowe możliwości.
+00:13 - Zgadza się.
+00:14 Możemy poprosić o stworzenie
+fotorealistycznej ilustracji nowoczesnej fabryki.
+00:20 - Albo ikonografiki w stylu komiksu.
+00:23 Jak żyć w Warszawie.
+00:25 Albo jak myć ręce będąc T-Rexem.
+00:27 - Kluczem jest tu oczywiście dobry prompt.
+00:30 Jak wiecie z poprzedniej lekcji,
+musimy określić styl, obiekty, kolory,
+00:35 a nawet nastrój czy kompozycję.
+00:37 Oczywiście czasem pojawiają się błędy,
+na przykład w generowanym tekście na grafice.
+00:43 Ale technologia rozwija się błyskawicznie.
+00:46 - A co z wideo?
+00:47 To wciąż nowość,
+ale już teraz robi wrażenie.
+00:50 Możemy poprosić o wygenerowanie
+krótkiej sekwencji na podstawie opisu,
+00:53 np. przygotuj trailer kursu o AI,
+00:56 którego akcja będzie działa się na Marsie.
+01:00 Tutaj ponownie
+kluczem jest dobra instrukcja dla modelu.
+01:03 - Opiszę na czym mi zależy i poproszę Gemini
+o propozycję odpowiedniego prompta dla Veo,
+01:10 czyli modelu do generowania wideo,
+01:12 z poleceniem przygotowania
+8-sekundowego materiału.
+01:16 - Następnie wybieram funkcjonalność wideo
+i wklejam przygotowany wcześniej prompt,
+01:21 a następnie generuję wideo.
+01:23 Na moment kiedy nagrywamy
+ta funkcja jest dostępna w wersji płatnej Gemini.
+01:28 Ale jeśli chcecie przetestować
+bezpłatnie starszy model Veo,
+01:32 otwórzcie EA Studio
+i tam spróbujcie model Veo bezpłatnie.
+01:45 - Generowanie wideo nie jest jeszcze idealne,
+01:48 ale to, co pokazaliśmy,
+obrazuje kierunek, w jakim zmierzamy.
+01:53 Więcej informacji o tym,
+01:55 jak wykorzystać generowanie wideo
+i grafik z AI w celach biznesowych,
+01:59 poznacie już w kolejnym tygodniu.

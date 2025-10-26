@@ -1,0 +1,387 @@
+00:06 Pomyślcie o własnych doświadczeniach
+z mediami społecznościowymi.
+00:10 Kiedy ostatni raz zatrzymaliście się
+dłużej przy jakimś poście?
+00:14 Myślę, że duża szansa,
+że to był właśnie materiał video.
+00:19 I nie jest to przypadek.
+00:20 Nasze mózgi są tak zaprogramowane,
+by zwracać szczególną uwagę na ruch,
+00:26 dźwięk i dynamiczną narrację.
+00:29 To wszystko łączy się w materiale wideo.
+00:32 Ale wiem, co teraz myślicie.
+00:34 Ale ja nie mam budżetu
+na profesjonalną produkcję wideo.
+00:38 Nie jestem dobry w występowaniu przed kamerą.
+00:41 I właśnie dlatego jesteśmy tutaj.
+00:45 Bo dzięki AI tworzenie materiałów wideo
+stało się dostępne dla każdego.
+00:50 Dziś pokażę Wam,
+jak wykorzystać tę technologię,
+00:53 by Wasze historie ożyły w formie wideo,
+00:56 bez potrzeby wielkich budżetów
+czy specjalistycznej wiedzy technicznej.
+01:01 Dzięki temu jesteśmy też w stanie
+obniżyć koszty produkcji filmowych,
+01:06 bo możemy przetestować jak cały film czy reklama
+będzie wcześniej wyglądała
+01:11 i na planie filmowym
+skupimy się na produkcji właściwych ujęć.
+01:15 Pamiętacie schemat tworzenia obrazu,
+o którym mówiliśmy wcześniej?
+01:20 Te same zasady
+będą nam służyć w tworzeniu wideo.
+01:24 Ale teraz dodamy do nich ruch.
+01:27 To jak przejście
+od czytania książki do oglądania filmu.
+01:31 Te same historie nabierają nowego wymiaru.
+01:34 A w przypadku VEO 3,
+oprócz samego ruchu,
+01:38 mamy też możliwość, aby wygenerować dźwięk.
+01:49 Tu widzicie jedno z ujęć,
+które stworzyłem w VEO 2
+01:53 na potrzeby filmu o akcjach specjalnych,
+01:56 który będzie można obejrzeć
+w Muzeum II Wojny Światowej w Gdańsku.
+02:00 Później do tego filmu w postprodukcji
+dźwiękowiec pracował nad efektami dźwiękowymi.
+02:06 A w zapowiedzi do nowego cyklu programu,
+korzystając już z VEO 3,
+02:12 mogłem całość wygenerować z dźwiękiem.
+02:15 To co?
+Idziemy za głosem Stevena Spielberga?
+02:18 Jesteście gotowi
+przestać marzyć i zacząć tworzyć?
+02:21 Pokażę Wam, jak w kilku prostych krokach
+zamienić pomysły w materiały wideo.
+02:27 Zaczynamy?
+02:28 Najnowszy model od Google
+do generowania wideo to VEO 3.
+02:32 Model ten daje jedne z najbardziej realistycznych
+i zgodnych z promptem animacji.
+02:38 Chcąc z niego skorzystać,
+mamy kilka możliwości.
+02:41 Od najprostszej,
+czyli skorzystanie z Gemini,
+02:45 które znacie już z poprzednich lekcji.
+02:48 Włączenie przycisku film
+przełącza czat w tryb generowania wideo.
+02:53 Drugim miejscem jest platforma Flow,
+02:56 która niewiele różni się
+od typowej platformy do generowania wideo.
+03:01 Pozwala wybrać
+w jakiej formie chcesz generować wideo.
+03:05 O tym opowiem szerzej później.
+03:07 Oraz okno do wpisywania promptów.
+03:10 Mamy też Flow TV, w którym możemy obejrzeć
+materiały wygenerowane przez innych
+03:15 i inspirować się ich promptami.
+03:18 Kolejną platformą jest AI Studio,
+która udostępnia szereg funkcji,
+03:24 jak tryb porównywania modeli,
+streaming w czasie rzeczywistym,
+03:29 czy generowanie obrazów,
+dźwięków oraz wideo przez VEO.
+03:34 W AI Studio mamy możliwość
+ustawienia czasu generowania wideo,
+03:39 ustawienia formatu,
+03:40 czy też wpisanie promptu negatywnego,
+03:43 czyli tego, czego nie chcemy,
+aby było generowane w wideo.
+03:47 Kolejną platformą
+i najbardziej zaawansowaną jest Vertex,
+03:51 o którym dowiecie się w kolejnych lekcjach.
+03:54 Mamy dostęp do różnych narzędzi,
+03:57 z których część jest darmowa,
+a część jest płatna.
+04:00 Jak możecie zauważyć,
+podobnie jak przy generowaniu obrazu,
+04:03 najlepszą formą komunikacji z modelem
+jest używanie struktury promptu.
+04:08 Pozwala to uporządkować informacje,
+04:11 które mają być przekazane do modelu.
+04:14 Podstawowym elementem jest podmiot,
+czyli kto lub co jest centralnym punktem sceny.
+04:21 Precyzja jest tutaj kluczowa.
+04:24 Zamiast pies, lepiej napisać
+szczeniak rasy golden retriever.
+04:28 W reklamie może to być
+elegancki srebrny samochód sportowy
+04:33 lub kobieta po trzydziestce z rudymi włosami.
+04:36 Kolejnym elementem jest sama akcja,
+która ma się dziać na naszej animacji.
+04:41 Co robi nasz podmiot?
+04:44 Używaj jasnych,
+dynamicznych czasowników.
+04:46 Szczeniak macha ogonem.
+04:48 Samochód pędzi krętą nadmorską drogą.
+04:50 Akcja nadaje scenie narracyjny impet
+i odróżnia prompt wideo od promptu graficznego.
+04:57 Scena, czyli gdzie rozgrywa się cała akcja.
+05:01 Czy jest to na ośnieżonym terenie,
+05:04 czy w oświetlonym neonami
+cyberpunkowym mieście o północy.
+05:09 Kontekst pomaga modelowi
+zrozumieć atmosferę i otoczenie.
+05:13 Kamera.
+05:14 Z jakiej perspektywy filmowana jest scena?
+05:17 Ujęcie z niskiego kąta sprawia,
+że postać wydaje się potężniejsza.
+05:21 Ujęcie z lotu ptaka pokazuje skalę.
+05:24 Zbliżenie podkreśla detale.
+05:26 Dynamiczne ruchy kamery,
+jak najazd czy panoramowanie,
+05:30 ujęcie śledzące,
+dodają energii i profesjonalizmu.
+05:35 Kolejnym punktem jest sam styl i estetyka.
+05:38 Jaki jest ogólny wygląd?
+05:40 Używaj odniesień stylistycznych,
+podobnie jak przy grafice.
+05:44 Styl kinowy, film 35 mm,
+anime, może fotorealistyczny.
+05:50 No i też określ oświetlenie.
+05:52 Czy ma być to właśnie złota godzina,
+05:54 czy jakieś ciepłe tony.
+05:57 No i opcjonalnie dźwięk.
+06:00 Można określić dialogi.
+06:02 Mężczyzna mówi: „gdzie jest królik?”,
+06:04 efekty dźwiękowe,
+że np. w tle słychać plusk wody lub muzykę.
+06:09 Zaawansowane modele właśnie takie jak VEO 3
+potrafią generować dźwięk natywnie,
+06:14 włączając w to precyzyjną synchronizację ust.
+06:19 Pamiętacie zasady dotyczące tworzenia obrazów?
+06:22 To tutaj one są rozbudowane o dodatkowe elementy.
+06:25 Mianowicie właśnie ruch kamery,
+06:27 czyli cała akcja
+oraz w przypadku VEO 3 jest to dźwięk.
+06:32 Bardzo popularne jest tworzenie wszelakich
+materiałów wideo w formie wywiadów czy vlogów.
+06:37 Spróbujmy zrobić coś takiego na początek.
+06:44 Wpisujemy nasz rozbudowany prompt.
+07:05 Generowanie materiałów video
+z reguły trwa dłużej niż samych zdjęć,
+07:10 ponieważ modele muszą wygenerować
+około 25 klatek na każdą sekundę.
+07:20 I mamy wygenerowany już materiał wideo.
+07:26 Welcome back to Yeti Adventures.
+07:31 Today we're learning how to prompt.
+07:33 W ten sposób poznaliście pierwszą technikę
+generowania materiałów wideo.
+07:38 Przy generowaniu animacji
+wyróżniamy trzy możliwości.
+07:42 To jest właśnie text to video,
+07:45 czyli wystarczy
+wprowadzić odpowiedni prompt tekstowy,
+07:48 aby wygenerować materiał wideo.
+07:50 Ten tryb potrafi dostarczyć bardzo ciekawe efekty.
+07:53 Jednak nie mamy nad nim zbytniej kontroli,
+jak to finalnie będzie wyglądało.
+07:58 Dlatego najlepiej jest to
+wykorzystywać do materiałów ogólnych,
+08:02 bez wyraźnego kontekstu.
+08:04 Takich, co pojawiają się
+jako przerywniki albo jakieś dodatkowe tło.
+08:08 No i mamy tutaj możliwość
+wykorzystania różnych ruchów kamery.
+08:12 Możemy poruszać w prawo-lewo,
+możemy zrobić właśnie panoramę,
+08:18 możemy poruszyć kamerę po orbicie,
+możemy przybliżyć, czyli push in,
+08:24 albo crane,
+czyli podnieść nasz obraz do góry albo do dołu.
+08:30 Pierwszy materiał tekstu video mamy już za sobą,
+to chodźmy dalej.
+08:35 Image to video, czyli gdy chcemy
+poruszyć nasze zdjęcie
+08:39 lub przez nas wygenerowany obraz.
+08:42 Daje nam to większą kontrolę nad tym,
+jak będzie faktycznie wyglądał film.
+08:47 Użyjemy wygenerowanego naszego obrazu.
+08:50 Prześlemy sobie nasze zdjęcie lodów.
+09:21 Wgraliśmy zdjęcie
+i teraz wpisujemy prompt.
+09:46 I dostaliśmy dwie propozycje materiałów wideo.
+09:54 No w tym drugim zjedzenie
+całej kulki lodów to odważnie.
+09:58 Wykorzystanie obrazu referencyjnego pomaga
+precyzyjnie określić pożądany styl wizualny,
+10:04 kolorystykę i atmosferę generowanego wideo.
+10:08 To upraszcza nam promptowanie materiałów wideo
+10:10 i generuje animacje
+na bazie czy to naszego zdjęcia, czy grafiki.
+10:15 I mamy tutaj dwie możliwości,
+czyli ustawienie tylko pierwszej klatki
+10:20 i dalej już model sam dopasowuje ruch,
+10:23 a drugi to jest
+dodanie pierwszej i ostatniej klatki.
+10:28 Dzięki temu model będzie się starał dopasować
+przejście pomiędzy poszczególnymi klatkami.
+10:34 Do tego najczęściej
+wykorzystuję narzędzie Luma Dream Machine.
+10:39 W narzędziu Luma tworzymy swój nowy board,
+10:45 do tego żeby wgrać zdjęcia.
+10:49 I tu wybierzmy jedno ujęcie z góry,
+drugie ujęcie już na wprost psa.
+11:02 I potrzebujemy,
+żeby stworzył nam wideo,
+11:05 tak więc zobaczymy, co się wydarzy.
+11:16 Narzędzie Luma też ma
+bardzo dużo podpowiedzi do ruchów kamery,
+11:20 tak więc możecie się inspirować
+po prostu wybierając obraz z reprezentacją ruchu.
+11:31 Ale w naszym wypadku zależało nam,
+11:34 aby było
+czyste przejście pomiędzy dwoma zdjęciami.
+11:43 Tutaj też możecie zauważyć,
+jak model pracuje nad wydobyciem szczegółów –
+11:48 to co pokazywałem wam przy grafice.
+12:01 I dostaliśmy już materiały wideo.
+12:19 Dodatkową możliwością
+w przypadku np. Veo, jest opisanie na obrazku,
+12:25 jak ma dokładnie poruszać się cała animacja.
+12:28 Wystarczy użyć
+chociażby Paint'a czy Canvy do tego,
+12:33 a następnie wprowadzić prosty prompt,
+aby stworzyć konkretną animację.
+12:38 Zwróćcie uwagę,
+że na obrazie nie ma kibica po prawej stronie.
+12:43 Dopiero pojawia się w opisie
+i już model to odczytał
+12:48 i go wygenerował w odpowiednim czasie.
+12:51 Kolejnym protipem
+jest wpisywanie promptu na grafikę,
+12:55 oznaczając obszary,
+które chcemy, aby się zmieniły.
+13:14 I teraz wpisujemy prosty prompt.
+13:34 No i widzicie,
+w animacji pojawił się nasz kibic,
+13:38 którego nie było na grafice,
+a był opisany w prompcie.
+13:44 Zobaczmy jeszcze drugą naszą propozycję.
+13:53 W tym miejscu chciałbym pokazać Wam narzędzie,
+13:56 które ma w sobie wbudowany
+cały szereg najróżniejszych
+13:59 ruchów kamery oraz efektów specjalnych.
+14:03 Jest to Higgsfield.
+14:05 Dzięki temu możemy z naszego filmu wyciąć klatkę
+14:10 i dalej kontynuować film
+z wybranym efektem lub mixem kilku efektów.
+14:16 Bardzo ciekawym narzędziem jest Higgsfield,
+14:19 który daje nam mnóstwo
+różnych typów ruchów kamer,
+14:24 takich bardziej złożonych,
+czy też efektów do generowania w wideo.
+14:31 Wystarczy, że damy swoje zdjęcie
+i wybierzemy sobie któryś z dostępnych,
+14:38 przygotowanych efektów.
+14:41 Jak widzicie mamy wybuchy,
+mamy rozpływający się metal,
+14:45 niczym bohater z terminatora.
+14:51 No i w ten sposób wybrałem,
+gdy tworzyłem materiał dla Umiejętności Jutra,
+15:03 to wgrałem ostatnią klatkę
+15:06 i dorobiłem dodatkowy ruch dookoła kadru.
+15:11 I trzecim sposobem jest video to video.
+15:15 W tym wypadku mamy cały szereg narzędzi i funkcji,
+15:19 które oferują modyfikację gotowych nagrań.
+15:22 Pozwala to na zmianę stylu,
+atmosfery czy charakteru materiału wideo,
+15:27 przy zachowaniu jego oryginalnej dynamiki ruchu.
+15:32 To wszystko możemy np. przetestować
+we wcześniej pokazanym narzędziu,
+15:36 czyli Luma Dream Machine.
+15:38 Inny model, Runway,
+ma też świetną funkcję Expand Video,
+15:42 która daje nam możliwość przekształcenia
+materiału poziomego w pionowy lub na odwrót.
+15:48 W przypadku tworzenia materiałów na social media
+to jest niezastąpione narzędzie.
+15:53 W tym samym narzędziu mamy funkcję,
+która nazywa się Aleph
+15:58 i pozwala w dowolny sposób zmienić ujęcie w filmie
+16:04 tylko poprzez opisanie efektu,
+jaki chcemy uzyskać.
+16:08 Runway ma bardzo fajną funkcję
+w starszym modelu, czyli w Gen3.
+16:17 Wybieramy sobie Expand Video
+16:23 i teraz możemy wybrać materiał wideo,
+który wcześniej wygenerowaliśmy, ten z psem
+16:29 i zamienić jego pionowy format na poziomy.
+16:38 Co jest bardzo przydatną funkcją,
+16:40 jeżeli chodzi
+o tworzenie materiałów na social media.
+16:53 Jak widzicie, w tym ujęciu bardzo dobrze
+dopasował w szczególności linię horyzontu,
+16:57 która jest bardziej pozioma,
+a już linia morza jest pod pewnym kątem.
+17:02 Odróżnienie tego materiału jest dość trudne
+i jeżeli chodzi o social media,
+17:07 podejrzewam, że prawie niemożliwe,
+17:10 czy to było nagrane w pionie, czy w poziomie.
+17:13 Trzecim narzędziem jest HeyGen
+i zmiana wersji językowej naszego filmu.
+17:20 W tym momencie
+nie musimy już się uczyć języków 10-15,
+17:26 aby stworzyć materiał np. po japońsku czy fińsku.
+17:30 Teraz możemy się uczyć
+dla samej przyjemności i własnej satysfakcji.
+17:34 Kolejnym narzędziem jest HeyGen,
+17:37 w którym w bardzo prosty sposób
+możemy stworzyć swojego awatara,
+17:43 którego później możemy wykorzystywać
+do nagrywania krótkich materiałów filmowych.
+17:49 Mam już przygotowanego
+takiego swojego awatara wideo
+17:54 i teraz potrzebuję
+tylko wygenerować jakiś krótki tekst.
+18:05 Napiszmy „witajcie w Umiejętnościach Jutra”.
+18:36 Po stworzeniu takich materiałów,
+możemy przerobić na różne wersje językowe.
+18:43 I mamy je już przygotowane,
+możecie je odsłuchać.
+18:46 Przejdźmy do finalnego zadania.
+18:48 Teraz to ty stworzysz
+już samodzielnie materiały wideo.
+18:52 Stwórz dwa filmy,
+zaczynając od prostych opisów,
+18:56 a następnie je rozbuduj
+dodając kolejne elementy do promptu
+19:00 i obserwuj co się zmienia.
+19:02 Wybierz najlepsze grafiki z poprzedniego zadania
+19:04 lub wykorzystaj swoje zdjęcia.
+19:07 Może masz coś w planie do publikacji.
+19:09 Przetestuj różne ruchy kamery.
+19:12 No i zadanie trzecie.
+19:13 Może masz jakiś film lub wywiad,
+który jest za długi na social media?
+19:18 Stwórz z niego teasery, zapowiedzi.
+19:22 Przygotuj też z niego różne formaty –
+19:24 pion, kwadrat,
+poziom oraz dodaj napisy.
+19:28 Podsumowując, co zyskujesz w wykorzystaniu AI
+w tworzeniu materiałów wideo?
+19:33 Większe zaangażowanie odbiorców
+to pierwsza i kluczowa korzyść.
+19:37 W świecie,
+gdzie konkurencja o uwagę jest ogromna,
+19:40 AI pomaga tworzyć treści,
+które rzeczywiście przyciągają
+19:44 i utrzymują zainteresowanie widzów.
+19:46 Optymalizacja przekazu
+umożliwia dostosowanie treści tak,
+19:50 aby były jak najbardziej skuteczne.
+19:53 AI pomaga analizować, co działa najlepiej
+i odpowiednio modyfikować materiały.
+19:59 Łatwa adaptacja do różnych formatów,
+20:01 odpowiada na potrzeby obecności
+w wielu kanałach społecznościowych.
+20:05 Ten sam materiał można szybko dostosować
+do różnych platform od Instagrama po YouTube.
+20:11 Oszczędność czasu i budżetu na wideo,
+to praktyczny wymiar korzyści.
+20:15 AI sprawia, że tworzenie materiałów wideo
+20:18 staje się dostępne również
+dla małych firm z ograniczonym budżetem.
+20:23 Dziękuję za uwagę,
+życzę Wam powodzenia i do zobaczenia.

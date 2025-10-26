@@ -1,0 +1,456 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "NotebookLM - narzędzie do analizy źródeł, pozyskiwania wiedzy i rozumienia rzeczy",
+    "video_name": "Tworzenie notatników i praca z własną bazą wiedzy.txt",
+    "chunks_number": 6,
+    "segments_source_count": 74
+  },
+  "chunking_config": {
+    "initial_segments": 74,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "Teraz będziemy tworzyć własny notatnik od zera. - Jesteśmy na stronie głównej i klikamy „utwórz nowy notatnik. Narzędzie od razu prosi nas o dodanie źródeł. - To kluczowe, ponieważ Notebook działa na podstawie tego, co mu dostarczysz. Jakość informacji, które otrzymasz w odpowiedzi zależy bezpośrednio od jakości źródeł. - No więc co możemy przesłać? To pliki z komputera w różnych formatach jak PDF-y czy pliki audio, dowolny dokument i prezentacje z Dysku Google, konkretne strony internetowe czy linki do blogów oraz filmy na YouTube. I na koniec możemy wrzucić jeszcze dowolne skopiowane fragmenty tekstu lub nawet luźno spisane notatki. - Powiedzmy jeszcze o tym, ile takich źródeł możemy wgrać do notatnika. - Możecie dodać maksymalnie do 50 źródeł w notatniku. Każde z nich może zawierać do 500 tysięcy słów lub do 200 MB danych w przypadku przesyłanych plików. Wspomniałem też o filmach na YouTube. - I tutaj ważna uwaga, z którą unikniecie niepotrzebnych frustracji, gdy jakiegoś źródła nie uda się Wam wgrać. Notebook obsługuje tylko publiczne filmy na YouTube, z napisami wygenerowanymi automatycznie lub dodanymi przez użytkowników. A co jeśli nie mam pod ręką żadnego źródła, które moglibyśmy użyć?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Teraz będziemy tworzyć własny notatnik od zera."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 14.0,
+          "text": "- Jesteśmy na stronie głównej i klikamy „utwórz nowy notatnik."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 17.0,
+          "text": "Narzędzie od razu prosi nas o dodanie źródeł."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 23.0,
+          "text": "- To kluczowe, ponieważ Notebook działa na podstawie tego, co mu dostarczysz."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 29.0,
+          "text": "Jakość informacji, które otrzymasz w odpowiedzi zależy bezpośrednio od jakości źródeł."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 31.0,
+          "text": "- No więc co możemy przesłać?"
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 45.0,
+          "text": "To pliki z komputera w różnych formatach jak PDF-y czy pliki audio, dowolny dokument i prezentacje z Dysku Google, konkretne strony internetowe czy linki do blogów oraz filmy na YouTube."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 52.0,
+          "text": "I na koniec możemy wrzucić jeszcze dowolne skopiowane fragmenty tekstu lub nawet luźno spisane notatki."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 57.0,
+          "text": "- Powiedzmy jeszcze o tym, ile takich źródeł możemy wgrać do notatnika."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 60.0,
+          "text": "- Możecie dodać maksymalnie do 50 źródeł w notatniku."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 68.0,
+          "text": "Każde z nich może zawierać do 500 tysięcy słów lub do 200 MB danych w przypadku przesyłanych plików."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 71.0,
+          "text": "Wspomniałem też o filmach na YouTube."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 79.0,
+          "text": "- I tutaj ważna uwaga, z którą unikniecie niepotrzebnych frustracji, gdy jakiegoś źródła nie uda się Wam wgrać."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 88.0,
+          "text": "Notebook obsługuje tylko publiczne filmy na YouTube, z napisami wygenerowanymi automatycznie lub dodanymi przez użytkowników."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 93.0,
+          "text": "A co jeśli nie mam pod ręką żadnego źródła, które moglibyśmy użyć?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:33",
+      "end_time": "00:03:01",
+      "text": "- W takiej sytuacji możecie skorzystać z opcji „Odkryj źródła”, którą widzicie teraz w prawym górnym rogu. Wystarczy, że napiszecie, co Was interesuje i Notebook sam zaproponuje źródła. Działa trochę to jak funkcja deep research. My jednak polecamy tworzenie notatników w oparciu o własne materiały. - No właśnie, dlatego skupmy się teraz na naszych źródłach. Wyobraźmy sobie, że przed nami ważne negocjacje, na przykład z klientem w sprawie dużej umowy lub z naszym przełożonym na temat podwyżki. - Nie mamy jednak doświadczenia w negocjacjach ani czasu na długie szkolenia. Wydaje się, że coś już potrafimy, ale brakuje nam podstaw teoretycznych i znajomości chociażby najistotniejszych technik negocjacyjnych. Co możemy więc zrobić? - Po pierwsze, zbudujmy bazę materiałów dla naszego notatnika. Jak pamiętacie, magia Notebooka tkwi właśnie w źródłach, ich jakości i odpowiednim doborze. To nasza odpowiedzialność, co wprowadzamy do narzędzia. My poświęciliśmy chwilę, żeby wybrać źródła, którym ufamy. - Wybraliśmy rozmowę z Chrisem Vossem, światowej sławy ekspertem do spraw negocjacji, materiały na YouTube polskiego specjalisty do spraw negocjacji oraz artykuł naukowy z metaanalizą strategii negocjacyjnych, a także film analizujący naukowe podejście do negocjacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 100.0,
+          "text": "- W takiej sytuacji możecie skorzystać z opcji „Odkryj źródła”, którą widzicie teraz w prawym górnym rogu."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 105.0,
+          "text": "Wystarczy, że napiszecie, co Was interesuje i Notebook sam zaproponuje źródła."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 108.0,
+          "text": "Działa trochę to jak funkcja deep research."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 112.0,
+          "text": "My jednak polecamy tworzenie notatników w oparciu o własne materiały."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 116.0,
+          "text": "- No właśnie, dlatego skupmy się teraz na naszych źródłach."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 126.0,
+          "text": "Wyobraźmy sobie, że przed nami ważne negocjacje, na przykład z klientem w sprawie dużej umowy lub z naszym przełożonym na temat podwyżki."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 131.0,
+          "text": "- Nie mamy jednak doświadczenia w negocjacjach ani czasu na długie szkolenia."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 140.0,
+          "text": "Wydaje się, że coś już potrafimy, ale brakuje nam podstaw teoretycznych i znajomości chociażby najistotniejszych technik negocjacyjnych."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 141.0,
+          "text": "Co możemy więc zrobić?"
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 145.0,
+          "text": "- Po pierwsze, zbudujmy bazę materiałów dla naszego notatnika."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 152.0,
+          "text": "Jak pamiętacie, magia Notebooka tkwi właśnie w źródłach, ich jakości i odpowiednim doborze."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 156.0,
+          "text": "To nasza odpowiedzialność, co wprowadzamy do narzędzia."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 161.0,
+          "text": "My poświęciliśmy chwilę, żeby wybrać źródła, którym ufamy."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 181.0,
+          "text": "- Wybraliśmy rozmowę z Chrisem Vossem, światowej sławy ekspertem do spraw negocjacji, materiały na YouTube polskiego specjalisty do spraw negocjacji oraz artykuł naukowy z metaanalizą strategii negocjacyjnych, a także film analizujący naukowe podejście do negocjacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 268.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:28",
+      "text": "- Na pierwszy rzut oka nie wydaje się to aż tak dużo, ale z drugiej strony przyswojenie tych wszystkich materiałów ze zrozumieniem, zajęłoby naprawdę sporo czasu. - Dodajmy więc te materiały teraz krok po kroku do notatnika. Pierwszy materiał już wylądował i jest analizowany. W panelu zatytułowanym „źródła” wybieramy przycisk dodaj i wgrywamy kolejne zebrane materiały. - Na koniec moglibyśmy dodać cokolwiek innego od siebie, na przykład własne notatki, linki do dokumentów w Google czy stron internetowych. Ale spójrzmy już ponownie na nasz notatnik. - Na wstępie możemy zmienić jego nazwę, aby łatwiej nawigować po narzędziu w przyszłości. Nazwijmy go „trener negocjacji”. Widzimy już automatyczne wygenerowane podsumowanie materiałów na środku. I ponownie przechodzimy do okna czatu. Wrzucamy wcześniej przygotowany prompt z prośbą o podsumowanie wszystkich materiałów. - Notebook LM zwięźle je podsumował, wskazując kluczowe informacje. Wygląda to na tyle dobrze, że chcielibyśmy to zapisać. Warto podkreślić w tym miejscu, że narzędzie nie jest trenowane na podstawie Waszych danych osobowych, w tym przesyłanych przez Was źródeł, promptów, ani odpowiedzi modelu. Co więcej, po zamknięciu notatnika lub odświeżeniu ekranu, historia konwersacji się nie zapisuje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 191.0,
+          "text": "- Na pierwszy rzut oka nie wydaje się to aż tak dużo, ale z drugiej strony przyswojenie tych wszystkich materiałów ze zrozumieniem, zajęłoby naprawdę sporo czasu."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 195.0,
+          "text": "- Dodajmy więc te materiały teraz krok po kroku do notatnika."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 199.0,
+          "text": "Pierwszy materiał już wylądował i jest analizowany."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 206.0,
+          "text": "W panelu zatytułowanym „źródła” wybieramy przycisk dodaj i wgrywamy kolejne zebrane materiały."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 215.0,
+          "text": "- Na koniec moglibyśmy dodać cokolwiek innego od siebie, na przykład własne notatki, linki do dokumentów w Google czy stron internetowych."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 218.0,
+          "text": "Ale spójrzmy już ponownie na nasz notatnik."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 224.0,
+          "text": "- Na wstępie możemy zmienić jego nazwę, aby łatwiej nawigować po narzędziu w przyszłości."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 227.0,
+          "text": "Nazwijmy go „trener negocjacji”."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 232.0,
+          "text": "Widzimy już automatyczne wygenerowane podsumowanie materiałów na środku."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 236.0,
+          "text": "I ponownie przechodzimy do okna czatu."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 241.0,
+          "text": "Wrzucamy wcześniej przygotowany prompt z prośbą o podsumowanie wszystkich materiałów."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 246.0,
+          "text": "- Notebook LM zwięźle je podsumował, wskazując kluczowe informacje."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 250.0,
+          "text": "Wygląda to na tyle dobrze, że chcielibyśmy to zapisać."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 261.0,
+          "text": "Warto podkreślić w tym miejscu, że narzędzie nie jest trenowane na podstawie Waszych danych osobowych, w tym przesyłanych przez Was źródeł, promptów, ani odpowiedzi modelu."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 268.0,
+          "text": "Co więcej, po zamknięciu notatnika lub odświeżeniu ekranu, historia konwersacji się nie zapisuje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 268.0,
+      "end_seconds": 357.0,
+      "start_time": "00:04:28",
+      "end_time": "00:05:57",
+      "text": "- Dlatego właśnie najlepsze odpowiedzi, do których chcecie potem wrócić, warto zapisać w formie notatki. Możecie to zrobić klikając pod odpowiedzią przycisk „Zapisz w notatce”. Jak widzicie, jest przypięta po prawej stronie w dolnej części sekcji studio. Możemy roboczo mówić o tym jako o takiej tablicy notatek. Z czasem tworzy się w ten sposób własna, spersonalizowana biblioteka kluczowych informacji, do której możemy wracać w każdej chwili. - No ale wróćmy do naszego use case'u i sprawdźmy, jak jeszcze inaczej Notebook LM może nam pomóc. Spróbujmy dostosować tę wiedzę z zebranych źródeł, do konkretnego przypadku. W tym celu wcielmy się w rolę menadżera agencji marketingowej, który negocjuje współpracę z dużym sklepem internetowym. - Okej, wprowadźmy przygotowany przez nas wcześniej prompt z prośbą o najważniejsze techniki negocjacyjne, które mogę wykorzystać w omówieniu zakresu współpracy na kolejny rok. - Notebook LM dostosował rekomendacje do naszej sytuacji, proponując konkretne techniki i przykłady pytań, które możemy zadawać klientowi. To tak, jakbyśmy mieli indywidualnego trenera negocjacji. - I ponownie, jeśli jesteśmy zadowoleni z tej odpowiedzi, ją również możemy zapisać. - Taką notatkę nazwę negocjowanie strategii marketingowej – porady.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 274.0,
+          "text": "- Dlatego właśnie najlepsze odpowiedzi, do których chcecie potem wrócić, warto zapisać w formie notatki."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 278.0,
+          "text": "Możecie to zrobić klikając pod odpowiedzią przycisk „Zapisz w notatce”."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 285.0,
+          "text": "Jak widzicie, jest przypięta po prawej stronie w dolnej części sekcji studio."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 289.0,
+          "text": "Możemy roboczo mówić o tym jako o takiej tablicy notatek."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 297.0,
+          "text": "Z czasem tworzy się w ten sposób własna, spersonalizowana biblioteka kluczowych informacji, do której możemy wracać w każdej chwili."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 304.0,
+          "text": "- No ale wróćmy do naszego use case'u i sprawdźmy, jak jeszcze inaczej Notebook LM może nam pomóc."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 310.0,
+          "text": "Spróbujmy dostosować tę wiedzę z zebranych źródeł, do konkretnego przypadku."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 318.0,
+          "text": "W tym celu wcielmy się w rolę menadżera agencji marketingowej, który negocjuje współpracę z dużym sklepem internetowym."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 331.0,
+          "text": "- Okej, wprowadźmy przygotowany przez nas wcześniej prompt z prośbą o najważniejsze techniki negocjacyjne, które mogę wykorzystać w omówieniu zakresu współpracy na kolejny rok."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 341.0,
+          "text": "- Notebook LM dostosował rekomendacje do naszej sytuacji, proponując konkretne techniki i przykłady pytań, które możemy zadawać klientowi."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 347.0,
+          "text": "To tak, jakbyśmy mieli indywidualnego trenera negocjacji."
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 352.0,
+          "text": "- I ponownie, jeśli jesteśmy zadowoleni z tej odpowiedzi, ją również możemy zapisać."
+        },
+        {
+          "start_seconds": 352.0,
+          "end_seconds": 357.0,
+          "text": "- Taką notatkę nazwę negocjowanie strategii marketingowej – porady."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 357.0,
+      "end_seconds": 446.0,
+      "start_time": "00:05:57",
+      "end_time": "00:07:26",
+      "text": "- A jeśli negocjowanie strategii marketingowej to dla nas powtarzalny motyw i ta odpowiedź wydaje się szczególnie dobra, możemy przekształcić stworzoną notatkę w źródło, wybierając opcję przekonwertuj na źródło. - Wtedy taka notatka, jak widać, pojawia się w panelu „Źródła”. Wróćmy teraz na chwilę do okna czatu i wypróbujmy jeszcze jeden prompt. Jestem na spotkaniu z klientem, który właśnie pokazał mi ofertę innej agencji marketingowej. Jego zdaniem jest korzystniejsza. Jak zareagować i co zrobić? - Notebook LM zaproponował nam kilka scenariuszy reakcji, które pozwalają obrócić taką sytuację na naszą korzyść. To jak mieć przy sobie doświadczonego doradcę w czasie rzeczywistym lub trenera, z którym mogę przygotować się na każdą okoliczność. - Ta odpowiedź podsunęła mi pewien pomysł, żeby zawsze mieć go pod ręką jak dostanę jakąś nową ofertę, aby zastanowić się, jak mogę uzyskać lepszy deal. Zapiszę więc sobie taką notatkę jako przypomnienie. Pamiętaj o sprawdzeniu nowych ofert od klienta tutaj. - Notebook oferuje też szablony do tworzenia notatek, które pomagają ustrukturyzować wiedzę. Sprawdźmy na przykład konspekt kursu. Taka notatka zawiera m.in. kluczowe pojęcia, pytania kontrolne, czy nawet propozycje dalszej eksploracji tematu omawianego w wybranych źródłach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 372.0,
+          "text": "- A jeśli negocjowanie strategii marketingowej to dla nas powtarzalny motyw i ta odpowiedź wydaje się szczególnie dobra, możemy przekształcić stworzoną notatkę w źródło, wybierając opcję przekonwertuj na źródło."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 377.0,
+          "text": "- Wtedy taka notatka, jak widać, pojawia się w panelu „Źródła”."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 381.0,
+          "text": "Wróćmy teraz na chwilę do okna czatu i wypróbujmy jeszcze jeden prompt."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 387.0,
+          "text": "Jestem na spotkaniu z klientem, który właśnie pokazał mi ofertę innej agencji marketingowej."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 390.0,
+          "text": "Jego zdaniem jest korzystniejsza."
+        },
+        {
+          "start_seconds": 390.0,
+          "end_seconds": 392.0,
+          "text": "Jak zareagować i co zrobić?"
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 400.0,
+          "text": "- Notebook LM zaproponował nam kilka scenariuszy reakcji, które pozwalają obrócić taką sytuację na naszą korzyść."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 409.0,
+          "text": "To jak mieć przy sobie doświadczonego doradcę w czasie rzeczywistym lub trenera, z którym mogę przygotować się na każdą okoliczność."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 419.0,
+          "text": "- Ta odpowiedź podsunęła mi pewien pomysł, żeby zawsze mieć go pod ręką jak dostanę jakąś nową ofertę, aby zastanowić się, jak mogę uzyskać lepszy deal."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 422.0,
+          "text": "Zapiszę więc sobie taką notatkę jako przypomnienie."
+        },
+        {
+          "start_seconds": 422.0,
+          "end_seconds": 426.0,
+          "text": "Pamiętaj o sprawdzeniu nowych ofert od klienta tutaj."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 433.0,
+          "text": "- Notebook oferuje też szablony do tworzenia notatek, które pomagają ustrukturyzować wiedzę."
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 435.0,
+          "text": "Sprawdźmy na przykład konspekt kursu."
+        },
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 446.0,
+          "text": "Taka notatka zawiera m.in. kluczowe pojęcia, pytania kontrolne, czy nawet propozycje dalszej eksploracji tematu omawianego w wybranych źródłach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 446.0,
+      "end_seconds": 456.0,
+      "start_time": "00:07:26",
+      "end_time": "00:07:36",
+      "text": "To swego rodzaju przewodnik do nauki. - No a co jeszcze oferuje studio? Przejdźcie do kolejnego materiału, w którym wspólnie wygenerujemy pierwszy podcast i podsumowanie wideo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 446.0,
+          "end_seconds": 449.0,
+          "text": "To swego rodzaju przewodnik do nauki."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 451.0,
+          "text": "- No a co jeszcze oferuje studio?"
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 456.0,
+          "text": "Przejdźcie do kolejnego materiału, w którym wspólnie wygenerujemy pierwszy podcast i podsumowanie wideo."
+        }
+      ]
+    }
+  ]
+}

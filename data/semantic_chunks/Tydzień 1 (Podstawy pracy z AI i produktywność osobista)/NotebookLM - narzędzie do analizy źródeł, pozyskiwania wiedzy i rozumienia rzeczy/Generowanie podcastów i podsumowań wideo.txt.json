@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "NotebookLM - narzędzie do analizy źródeł, pozyskiwania wiedzy i rozumienia rzeczy",
+    "video_name": "Generowanie podcastów i podsumowań wideo.txt",
+    "chunks_number": 6,
+    "segments_source_count": 84
+  },
+  "chunking_config": {
+    "initial_segments": 84,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 90.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:30",
+      "text": "Teraz przejdźmy do naszej ulubionej funkcji tego narzędzia, czyli możliwości generowania podcastów na podstawie naszych materiałów w sekcji \"Podsumowanie audio\". - Zrobimy to na przykładzie już wykorzystywanego notatnika poświęconego technikom negocjacji. - W studio klikamy przycisk „wygeneruj”. Może to zająć kilka minut, dlatego przejdę teraz do tak samo przygotowanego wcześniej notatnika, gdzie już taki podcast wygenerowaliśmy. Dzisiaj zagłębiamy się w temat trudnych rozmów, no i negocjacji. - Tak, mamy sporo ciekawych materiałów. - Mamy wywiad z Chrisem Vossem, wiesz, tym byłym negocjatorem z FBI i do tego trochę badań akademickich, o strategiach w zarządzaniu konfliktem. - Jak widzicie, podsumowanie audio to ożywione dyskusje między wygenerowanymi przez AI głosami, które podsumowują najważniejsze tematy z dodanych źródeł. - Dzięki temu macie możliwość posłuchania podcastu na dowolny temat, gdziekolwiek jesteście. W podróży, w drodze do pracy, w domu czy w trakcie treningu. Jest to szczególnie łatwe, jeśli posiadacie aplikację mobilną Notebooka. - No i jak jeszcze można wykorzystać podsumowanie audio? - Jeżeli macie pod ręką, wykorzystajcie swoje CV.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 17.0,
+          "text": "Teraz przejdźmy do naszej ulubionej funkcji tego narzędzia, czyli możliwości generowania podcastów na podstawie naszych materiałów w sekcji \"Podsumowanie audio\"."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 23.0,
+          "text": "- Zrobimy to na przykładzie już wykorzystywanego notatnika poświęconego technikom negocjacji."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 26.0,
+          "text": "- W studio klikamy przycisk „wygeneruj”."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 39.0,
+          "text": "Może to zająć kilka minut, dlatego przejdę teraz do tak samo przygotowanego wcześniej notatnika, gdzie już taki podcast wygenerowaliśmy."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 43.0,
+          "text": "Dzisiaj zagłębiamy się w temat trudnych rozmów, no i negocjacji."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 46.0,
+          "text": "- Tak, mamy sporo ciekawych materiałów."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 55.0,
+          "text": "- Mamy wywiad z Chrisem Vossem, wiesz, tym byłym negocjatorem z FBI i do tego trochę badań akademickich, o strategiach w zarządzaniu konfliktem."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 66.0,
+          "text": "- Jak widzicie, podsumowanie audio to ożywione dyskusje między wygenerowanymi przez AI głosami, które podsumowują najważniejsze tematy z dodanych źródeł."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 72.0,
+          "text": "- Dzięki temu macie możliwość posłuchania podcastu na dowolny temat, gdziekolwiek jesteście."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 77.0,
+          "text": "W podróży, w drodze do pracy, w domu czy w trakcie treningu."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 82.0,
+          "text": "Jest to szczególnie łatwe, jeśli posiadacie aplikację mobilną Notebooka."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 86.0,
+          "text": "- No i jak jeszcze można wykorzystać podsumowanie audio?"
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 90.0,
+          "text": "- Jeżeli macie pod ręką, wykorzystajcie swoje CV."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 90.0,
+      "end_seconds": 180.0,
+      "start_time": "00:01:30",
+      "end_time": "00:03:00",
+      "text": "Dodajcie je do Notebooka i sprawdźcie, jak dwie osoby z ekscytacją rozmawiają o waszej podróży zawodowej. A jak chcecie zrobić komuś miłą niespodziankę, poproście ich o CV. Wygenerujcie na tej podstawie podcast i podeślijcie im go. - Gwarantuję Wam, że będzie im miło. Mi osobiście do tego zadania trochę bardziej sprawdza się wersja podcastów po angielsku. Głosy są wtedy jeszcze bardziej podekscytowane. - No a teraz ważne pytanie. Czy mamy wpływ na długość lub kierunek dyskusji podcastu? Oczywiście, że tak. Taką możliwość daje nam funkcja „Dostosuj”. Możemy określić w niej na przykład na jakich źródłach lub na jakim zagadnieniu mają skupić się prowadzący rozmowę, do jakiej grupy odbiorców powinni dostosowywać treść rozmowy lub wskazać, czy podcast powinien być długi czy krótki. - No dobra, a co się stanie, jak Notebook dostanie pusty plik? Dodajemy do źródeł pusty dokument bez jakiejkolwiek treści. Nawet nazwijmy go pustka. - Cześć, witamy w naszej dzisiejszej rozmowie. Mamy przed sobą zadanie dość nietypowe. Chodzi o materiał źródłowy opisany jako zbiór fragmentów, tytuł „Pustka”. I co najważniejsze, nie mamy dostępu do treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 97.0,
+          "text": "Dodajcie je do Notebooka i sprawdźcie, jak dwie osoby z ekscytacją rozmawiają o waszej podróży zawodowej."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 102.0,
+          "text": "A jak chcecie zrobić komuś miłą niespodziankę, poproście ich o CV."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 106.0,
+          "text": "Wygenerujcie na tej podstawie podcast i podeślijcie im go."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 108.0,
+          "text": "- Gwarantuję Wam, że będzie im miło."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 113.0,
+          "text": "Mi osobiście do tego zadania trochę bardziej sprawdza się wersja podcastów po angielsku."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 117.0,
+          "text": "Głosy są wtedy jeszcze bardziej podekscytowane."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 118.0,
+          "text": "- No a teraz ważne pytanie."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 123.0,
+          "text": "Czy mamy wpływ na długość lub kierunek dyskusji podcastu?"
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 125.0,
+          "text": "Oczywiście, że tak."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 128.0,
+          "text": "Taką możliwość daje nam funkcja „Dostosuj”."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 143.0,
+          "text": "Możemy określić w niej na przykład na jakich źródłach lub na jakim zagadnieniu mają skupić się prowadzący rozmowę, do jakiej grupy odbiorców powinni dostosowywać treść rozmowy lub wskazać, czy podcast powinien być długi czy krótki."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 150.0,
+          "text": "- No dobra, a co się stanie, jak Notebook dostanie pusty plik?"
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 156.0,
+          "text": "Dodajemy do źródeł pusty dokument bez jakiejkolwiek treści."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 162.0,
+          "text": "Nawet nazwijmy go pustka."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 165.0,
+          "text": "- Cześć, witamy w naszej dzisiejszej rozmowie."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 169.0,
+          "text": "Mamy przed sobą zadanie dość nietypowe."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 176.0,
+          "text": "Chodzi o materiał źródłowy opisany jako zbiór fragmentów, tytuł „Pustka”."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 180.0,
+          "text": "I co najważniejsze, nie mamy dostępu do treści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 180.0,
+      "end_seconds": 264.0,
+      "start_time": "00:03:00",
+      "end_time": "00:04:24",
+      "text": "Więc dzisiaj spróbujemy zbadać, co właściwie… co można wywnioskować, jakie pytania się rodzą, kiedy mamy tylko tyle – tytuł i formę. - Mówią, że z pustego i Salomon nie naleje, ale Notebook podcast już wygeneruje. - Czuję Cezary, że to stwierdzenie, jakże potężne, będzie nam jeszcze długo towarzyszyć. Ale teraz wróćmy już do naszego notatnika. Pokażemy wam coś, co wydaje nam się naprawdę magiczne. - Bo jak inaczej określić to, że możemy dołączyć do rozmowy z prowadzącymi podcast i dopytać o coś, co szczególnie nas interesuje? Aby to zrobić, zmienimy język na angielski. Wygenerujemy nasz podcast i tak jak poprzednio, zajmie to nam kilka minut. Dlatego przenosimy się do identycznego notatnika, w którym już mamy ten podcast wygenerowany. Okay, so when you think about negotiation what pops into your head like what's the metaphor? Is it, you know like going to the dentist something you just dread a necessary evil. - Yeah, or maybe something else. - Or is it more like, I don't know, playing a game, a fun challenge. Maybe where you strategize to win? Sprawdźmy w takim razie, co się stanie, gdy klikniemy funkcję tryb interaktywny. - Pojawia nam się nowy widok.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 190.0,
+          "text": "Więc dzisiaj spróbujemy zbadać, co właściwie… co można wywnioskować, jakie pytania się rodzą, kiedy mamy tylko tyle – tytuł i formę."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 196.0,
+          "text": "- Mówią, że z pustego i Salomon nie naleje, ale Notebook podcast już wygeneruje."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 202.0,
+          "text": "- Czuję Cezary, że to stwierdzenie, jakże potężne, będzie nam jeszcze długo towarzyszyć."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 207.0,
+          "text": "Ale teraz wróćmy już do naszego notatnika."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 210.0,
+          "text": "Pokażemy wam coś, co wydaje nam się naprawdę magiczne."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 219.0,
+          "text": "- Bo jak inaczej określić to, że możemy dołączyć do rozmowy z prowadzącymi podcast i dopytać o coś, co szczególnie nas interesuje?"
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 223.0,
+          "text": "Aby to zrobić, zmienimy język na angielski."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 229.0,
+          "text": "Wygenerujemy nasz podcast i tak jak poprzednio, zajmie to nam kilka minut."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 236.0,
+          "text": "Dlatego przenosimy się do identycznego notatnika, w którym już mamy ten podcast wygenerowany."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 241.0,
+          "text": "Okay, so when you think about negotiation what pops into your head like what's the metaphor?"
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 246.0,
+          "text": "Is it, you know like going to the dentist something you just dread a necessary evil."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 248.0,
+          "text": "- Yeah, or maybe something else."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 251.0,
+          "text": "- Or is it more like, I don't know, playing a game, a fun challenge."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 255.0,
+          "text": "Maybe where you strategize to win?"
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 261.0,
+          "text": "Sprawdźmy w takim razie, co się stanie, gdy klikniemy funkcję tryb interaktywny."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "- Pojawia nam się nowy widok."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 346.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:46",
+      "text": "Klikamy „odtwórz dźwięk” i zadajmy mu pytanie w języku angielskim. Negotiation starts in a few minutes. What is the one thing to remember? - Oh wow, ok, this is an excellent question and perfect timing. - Absolutely, if you've only got a few minutes, what's that one essential thing to lock in? - So we were just about to dive into this, but for right now, the absolute quickest win you can get. - It's all about your mindset. Believe you can be better. - Mamy to. Podsumowanie audio to funkcja, która robi na mnie i na Cezarym, chyba największe wrażenie. - Tak, szczególnie, że spora część źródeł, z których czerpiemy naszą wiedzę, jest dostępna głównie w formie tekstowej, a czasami po prostu wolimy posłuchać jakiegoś materiału, kiedy idziemy lub jedziemy na trening albo do pracy. Co więcej, w tradycyjnym chatbocie AI to ty prowadzisz rozmowę. Powinieneś lub powinnaś wiedzieć, o co zapytać. A tutaj, w trybie podcastu, rozmowa toczy się sama. Hostowie prowadzą cię przez temat krok po kroku. - I na koniec bonus, czyli podsumowania wideo. - Bo jak nie chce wam się czytać ani słuchać tylko podcastu, ale lubicie uczyć się przy wykorzystaniu materiałów wizualnych, to tutaj sprawdzą się właśnie podsumowania wideo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 274.0,
+          "text": "Klikamy „odtwórz dźwięk” i zadajmy mu pytanie w języku angielskim."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 276.0,
+          "text": "Negotiation starts in a few minutes."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 280.0,
+          "text": "What is the one thing to remember?"
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 283.0,
+          "text": "- Oh wow, ok, this is an excellent question and perfect timing."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 286.0,
+          "text": "- Absolutely, if you've only got a few minutes, what's that one essential thing to lock in?"
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 291.0,
+          "text": "- So we were just about to dive into this, but for right now, the absolute quickest win you can get."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 292.0,
+          "text": "- It's all about your mindset."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 293.0,
+          "text": "Believe you can be better."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 294.0,
+          "text": "- Mamy to."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 301.0,
+          "text": "Podsumowanie audio to funkcja, która robi na mnie i na Cezarym, chyba największe wrażenie."
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 314.0,
+          "text": "- Tak, szczególnie, że spora część źródeł, z których czerpiemy naszą wiedzę, jest dostępna głównie w formie tekstowej, a czasami po prostu wolimy posłuchać jakiegoś materiału, kiedy idziemy lub jedziemy na trening albo do pracy."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 318.0,
+          "text": "Co więcej, w tradycyjnym chatbocie AI to ty prowadzisz rozmowę."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 322.0,
+          "text": "Powinieneś lub powinnaś wiedzieć, o co zapytać."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 325.0,
+          "text": "A tutaj, w trybie podcastu, rozmowa toczy się sama."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 329.0,
+          "text": "Hostowie prowadzą cię przez temat krok po kroku."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 334.0,
+          "text": "- I na koniec bonus, czyli podsumowania wideo."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 346.0,
+          "text": "- Bo jak nie chce wam się czytać ani słuchać tylko podcastu, ale lubicie uczyć się przy wykorzystaniu materiałów wizualnych, to tutaj sprawdzą się właśnie podsumowania wideo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 346.0,
+      "end_seconds": 435.0,
+      "start_time": "00:05:46",
+      "end_time": "00:07:15",
+      "text": "- Generując podsumowanie, weźcie pod uwagę, że narzędzie wykonuje to w tle, więc możecie w tym czasie generować inne elementy lub nawet przechodzić do innych ekranów. - Generowanie zajmuje zazwyczaj kilka minut, więc zajrzyjmy do materiału, który wcześniej przygotowaliśmy. - Trudne rozmowy to coś, co, no cóż, zdarza się każdemu, ale istnieje pewna sztuka, żeby prowadzić je naprawdę skutecznie. W tym materiale rozłożymy na czynniki pierwsze sprawdzone taktyki i zajrzymy do nauki, która za nimi stoi. Zmienimy złożony temat w proste i praktyczne wskazówki. A to jest myśl, która pochodzi, uwaga, od byłego negocjatora FBI do spraw zakładników. - Okej, jak widzimy, przypomina to coś w stylu prezentacji na zajęciach. Podcastowy głos ze slajdami. - Przeszliśmy przez to, jak używać Notebooka do zewnętrznych materiałów dostępnych w Internecie, które możecie sobie wyszukać. Ale co z naszymi materiałami? W kolejnej części skupimy się już na wybranych use case'ach, które wypracowaliśmy podczas wielu szkoleń i warsztatów prowadzonych przeze mnie i Cezarego właśnie dla firm. - A teraz, jeśli jeszcze nie zrobiliście Notebooka z CV, spróbujcie. Alternatywnie zróbcie Notebooka z pustą kartką. - Dlaczego do tego zachęcamy w ten sposób? Jeśli czujecie, że dopiero zgłębiacie podstawy narzędzi AI, mamy dla Was szybkie przemyślenie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 357.0,
+          "text": "- Generując podsumowanie, weźcie pod uwagę, że narzędzie wykonuje to w tle, więc możecie w tym czasie generować inne elementy lub nawet przechodzić do innych ekranów."
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 364.0,
+          "text": "- Generowanie zajmuje zazwyczaj kilka minut, więc zajrzyjmy do materiału, który wcześniej przygotowaliśmy."
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 372.0,
+          "text": "- Trudne rozmowy to coś, co, no cóż, zdarza się każdemu, ale istnieje pewna sztuka, żeby prowadzić je naprawdę skutecznie."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 378.0,
+          "text": "W tym materiale rozłożymy na czynniki pierwsze sprawdzone taktyki i zajrzymy do nauki, która za nimi stoi."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 382.0,
+          "text": "Zmienimy złożony temat w proste i praktyczne wskazówki."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 387.0,
+          "text": "A to jest myśl, która pochodzi, uwaga, od byłego negocjatora FBI do spraw zakładników."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 391.0,
+          "text": "- Okej, jak widzimy, przypomina to coś w stylu prezentacji na zajęciach."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 394.0,
+          "text": "Podcastowy głos ze slajdami."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 402.0,
+          "text": "- Przeszliśmy przez to, jak używać Notebooka do zewnętrznych materiałów dostępnych w Internecie, które możecie sobie wyszukać."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 405.0,
+          "text": "Ale co z naszymi materiałami?"
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 416.0,
+          "text": "W kolejnej części skupimy się już na wybranych use case'ach, które wypracowaliśmy podczas wielu szkoleń i warsztatów prowadzonych przeze mnie i Cezarego właśnie dla firm."
+        },
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 421.0,
+          "text": "- A teraz, jeśli jeszcze nie zrobiliście Notebooka z CV, spróbujcie."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 425.0,
+          "text": "Alternatywnie zróbcie Notebooka z pustą kartką."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 428.0,
+          "text": "- Dlaczego do tego zachęcamy w ten sposób?"
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 435.0,
+          "text": "Jeśli czujecie, że dopiero zgłębiacie podstawy narzędzi AI, mamy dla Was szybkie przemyślenie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 435.0,
+      "end_seconds": 468.0,
+      "start_time": "00:07:15",
+      "end_time": "00:07:48",
+      "text": "- Ethan Mollick, jeden z badaczy AI na Wharton, ukłuł tezę o tym, że aby przekonać się do stosowania w długim okresie i na naszą korzyść narzędzie AI, potrzebujemy spędzić z nimi około 10 godzin, żeby się przyzwyczaić. To może być zabawa, grunt, żeby się oswoić. Wrzucanie CV czy pustej kartki to taka właśnie zabawa, takie oswajanie smoka. - I pozostaje nam życzyć Wam miłej zabawy. Dajcie znać na Discordzie, jakie macie przemyślenia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 450.0,
+          "text": "- Ethan Mollick, jeden z badaczy AI na Wharton, ukłuł tezę o tym, że aby przekonać się do stosowania w długim okresie i na naszą korzyść narzędzie AI, potrzebujemy spędzić z nimi około 10 godzin, żeby się przyzwyczaić."
+        },
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 453.0,
+          "text": "To może być zabawa, grunt, żeby się oswoić."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 459.0,
+          "text": "Wrzucanie CV czy pustej kartki to taka właśnie zabawa, takie oswajanie smoka."
+        },
+        {
+          "start_seconds": 459.0,
+          "end_seconds": 463.0,
+          "text": "- I pozostaje nam życzyć Wam miłej zabawy."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 468.0,
+          "text": "Dajcie znać na Discordzie, jakie macie przemyślenia."
+        }
+      ]
+    }
+  ]
+}

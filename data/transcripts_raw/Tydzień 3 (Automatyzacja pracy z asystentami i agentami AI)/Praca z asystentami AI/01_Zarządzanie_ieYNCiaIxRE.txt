@@ -1,0 +1,394 @@
+00:06 Na pewno wiele z was pamięta serial Black Mirror,
+00:08 w którym dystopijna wizja przyszłości,
+po prostu wgniatała nas w fotel,
+00:14 powodując wiele naprawdę mrocznych myśli.
+00:17 Tymczasem jesteśmy blisko 10 lat później
+00:20 i okazuje się,
+że rzeczy, które oglądaliśmy w tym serialu,
+00:25 nie tylko są już między nami w wielu przypadkach,
+00:29 ale nie tylko nie stwarzają dla nas zagrożenia,
+00:32 ale przede wszystkim sprawiają,
+że nasze życie jako managerów, przedsiębiorców,
+00:37 staje się lepsze.
+00:39 I teraz zamiast zastanawiać się,
+czy to jest tam koniec hype’u na AI,
+00:43 co akurat teraz, kiedy to nagrywam,
+jest jedną z głównych narracji,
+00:47 czy tutaj nasze oczekiwania
+nie były zbyt wygórowane,
+00:51 to gdybyście powiedzieli,
+że kilka lat temu ktoś by nam powiedział,
+00:54 że będziemy robić takie magiczne rzeczy,
+jakie dzisiaj wam pokażę,
+00:57 przy pomocy dosłownie paru zdań,
+00:59 dzięki temu,
+że odzwierciedliliśmy swój proces myślowy
+01:02 w procesach sztucznej inteligencji,
+która nie myśli za nas,
+01:06 a jest co-inteligencją,
+którą wykorzystujemy dzięki swojemu intelektowi,
+01:11 doświadczeniu i kreatywności,
+to nikt by w to naprawdę nie uwierzył.
+01:17 Ja nazywam się Franciszek Georgiew,
+jestem właścicielem kilku firm,
+01:22 firm głównie położonych w Polsce,
+ale także w Hongkongu czy w Dubaju,
+01:27 gdzie dzięki uprzejmości Google
+mam okazję znowu dla Was nagrywać.
+01:31 I mnie możliwości sztucznej inteligencji
+absolutnie zafascynowały
+01:37 i sprawiły, że dzisiaj
+chciałbym się podzielić z Wami kilkoma kwestiami,
+01:42 które wykorzystuję w swojej codziennej pracy,
+jako właśnie przedsiębiorca, menedżer,
+01:47 często wizjoner produktu,
+01:49 przeróżne, przeróżne role,
+w które muszę dynamicznie wchodzić,
+01:52 pod natłokiem ogromnej liczby bodźców,
+01:54 w ramach osobnych przestrzeni,
+które stworzyłem sobie ze sztuczną inteligencją,
+01:58 korzystając z różnego rodzaju modeli językowych,
+02:01 po to, by rozwiązywać problemy
+marketingowe, sprzedażowe, obsługi klienta,
+02:05 administracji firmy,
+przeróżne, przeróżne rzeczy,
+02:09 dzięki którym moje zespoły są szybsze,
+bardziej zwinne i bardziej efektywne.
+02:14 I zanim przejdę
+do fundamentów sztucznej inteligencji,
+02:17 na których staram się budować,
+pokażę wam szybkie demo,
+02:20 które jest autentyczną sytuacją,
+02:22 która wydarzyła mi się
+przy pierwszym programie Umiejętności Jutra,
+02:26 który tak entuzjastycznie odebraliście.
+02:28 To była sytuacja z rana,
+w której okazało się,
+02:34 że mój zespół pokazał jakieś bardzo źle,
+02:38 zaforcastował wyniki.
+02:40 Czyli przewidywanie wyników w biznesie
+jest bardzo ważne.
+02:43 Ja potrzebowałem
+wiarygodnych informacji na temat finansów.
+02:47 Zaczynamy nowy rok,
+pewne systemy się nie przełączyły na nowy rok.
+02:50 Ja potrzebuję wiedzieć,
+czy my generujemy duże zyski,
+02:53 czy może straty,
+jaka jest sytuacja.
+02:55 I potrzebowałem tej informacji szybko.
+02:57 I zwróć uwagę, że tutaj w aplikacji,
+03:00 w której korzystam z modeli Google
+w trochę inny sposób,
+03:05 o czym opowiem później,
+mam po prostu wpisany szybki prompt,
+03:08 który równie dobrze mogłem przedyktować
+tutaj wiadomością głosową,
+03:12 mogłem sobie opowiadać,
+opowiadać o tym czego teraz nie robię
+03:15 i cały problem, który tutaj opisuję
+dotyczy tego,
+03:19 że właśnie nie wiemy, gdzie jesteśmy finansowo.
+03:22 Proszę AI o ustalenie planu do działania,
+by wyjść tutaj na prostą.
+03:26 Tłumaczę trochę potencjalne przyczyny tego,
+dlaczego to się stało,
+03:30 czyli właśnie przepinanie się na nowe narzędzia.
+03:31 No i mówię, że mam dzisiaj nagrania
+dla Umiejętności Jutra, dla Google,
+03:36 że zależy mi na tym,
+żeby przekazać jak najbardziej wartościową wiedzę,
+03:39 ale muszę szybko zlecić
+zespołowi właściwe działania,
+03:43 we właściwy sposób, w klarowny sposób.
+03:47 No a troszeczkę jestem w biegu, tak?
+03:49 I w jaki sposób mogę to zrobić?
+03:50 Tutaj jest to dosyć ładnie sformatowane,
+ale wtedy w rzeczywistości
+03:54 przedyktowałem tę wiadomość
+po prostu szybką głosówką
+03:58 i wykorzystałem stworzonego wcześniej
+Gema czy też asystenta,
+04:01 będę tych nazw używać zamiennie.
+04:04 I żeby wykorzystać tutaj
+jeszcze większe przyspieszenie swojej pracy,
+04:09 zawczasu miałem przygotowanych asystentów
+do różnego rodzaju właśnie sytuacji,
+04:13 które często mnie spotykają.
+04:16 I tutaj wywołuję swojego doradcę biznesowego
+i wysyłam, czy masz jakiś pomysł,
+04:23 jak uruchomić pracę zespołu
+w trakcie naprawy tej sytuacji,
+04:27 bez odciągania mnie na dłużej niż 15 minut
+od przygotowań materiału wideo,
+04:32 który jest dla mnie priorytetem.
+04:33 Tu jak widać automatycznie załączyły się
+różnego rodzaju informacje o moich firmach,
+04:38 budowanie kontekstu jest niesłychanie istotne
+i o tym sobie osobno porozmawiamy.
+04:43 Na razie pokażę Wam tylko szybkie demo.
+04:45 Moim zdaniem dobrym wyborem
+do tego typu pracy będzie model Gemini 2.5 Flash,
+04:51 bo jest szybki.
+04:53 Gdybym wszedł
+w dłuższą dyskusję z modelem Gemini 2.5 Pro,
+04:57 który obecnie jest
+moim zdaniem najmocniejszym modelem na rynku
+05:00 i moim personalnie ulubionym,
+05:02 nie zmienia to faktu,
+że nie używam modeli tzw. Chain of Thought
+05:06 do tego, żeby rozwiązywać szybkie problemy,
+które nie są tak skomplikowane,
+05:10 bo to nie jest
+jakieś wielkie równanie matematyczne,
+05:12 to jest prosta prośba o radę.
+05:14 Zatem wysyłam tę wiadomość do szybkiego modelu.
+05:19 On przeszukuje teraz moje pliki po to,
+05:22 żeby udzielić mi porady w sprawie,
+która bardzo mnie pali.
+05:31 No i teraz zwróćcie uwagę.
+05:34 Zostało uwzględnione,
+że mam 15 minut, więc działamy chirurgicznie.
+05:38 Tutaj Ewa, która jest u nas
+Head of Operations, mówiąc najprościej,
+05:43 to jest osoba, która ogarnia finanse.
+05:47 I jest tutaj informacja,
+że potrzebuje wszystkich wyników.
+05:51 To jest absolutny priorytet.
+05:53 Jest jasno wytłumaczone,
+dlaczego to ona powinna za to odpowiadać
+05:58 i tego typu rzeczy.
+06:00 Sugerowane jest to, żeby inne osoby,
+które odpowiadają na przykład za sprzedaż,
+06:03 również, jeśli to konieczne,
+dostarczyły swoje prognozy,
+06:07 a rzeczywiście AI zwraca uwagę na to,
+że nie zrobię prognozy naprzód w firmie,
+06:12 jeżeli nie zbiorę danych sprzedażowych.
+06:14 To co jest dla mnie bardzo ważne to jest to,
+06:17 że ja wiedząc, że zdarza mi się
+mówić do zespołu w taki ogólny sposób,
+06:21 czasem brakuje w tym
+takiej specyficzności, konkretu,
+06:25 bo często robię wiele rzeczy naraz,
+w wielu firmach i tak dalej,
+06:28 AI zawsze mnie pilnuję,
+bo tak je zaprogramowałem,
+06:31 żeby jasno podawać definition of done.
+06:34 Czyli jest dla mnie jasna definicja,
+czego ja oczekuję,
+06:39 czyli przychody i koszty za styczeń,
+stan cashflow na koniec stycznia,
+06:43 kluczowe metryki,
+realistyczny forecast na luty itd.
+06:48 Wskazanie narzędzi.
+06:50 Tutaj narzędzie Aion
+zostało uwzględnione przez AI,
+06:54 czyli w ogóle aplikacja,
+z której właśnie korzystam,
+06:57 bo korzystamy z niej w firmie.
+06:58 No i tutaj jest jasne wskazanie narzędzi w firmie,
+07:02 ponieważ AI również wie,
+na jakich narzędziach pracujemy u nas w firmie.
+07:06 No i jasne określenie kryteriów.
+07:10 Bardzo mi się to podoba.
+07:11 Uważam, że jest to dokładnie to,
+czego bym oczekiwał od zespołu.
+07:16 Przy czym wysłanie
+np. takiej szybkiej głosówki do zespołu
+07:21 bez tej obróbki niestarannie,
+mogłoby wprowadzić nerwowość,
+07:24 niezrozumienie,
+co jest naprawdę do zrobienia,
+07:28 pewnego rodzaju skróty myślowe.
+07:29 Dlatego zwróćcie uwagę, że wywołałem sobie
+tutaj drugiego asystenta do delegowania zadań.
+07:35 Ja mu piszę –
+pomóż mi zatem delegować to zadanie w ClickUp,
+07:38 czyli naszym narzędziu do zarządzania zadaniami,
+zgodnie z naszymi dobrymi standardami.
+07:43 I teraz zwróćcie uwagę,
+ja znowu nie muszę opowiadać, jakie są standardy.
+07:46 Tutaj, jeżeli już dostałem poradę
+od mojego doradcy biznesowego,
+07:51 który ma myśleć właśnie zdecydowanie,
+mocno, szybko, do celu, konkretnie,
+07:56 konkretne role, konkretne odpowiedzialności,
+07:58 zero wymówek,
+zero jakiejś przesadnej poprawności politycznej,
+08:02 to teraz trzeba to ładnie opakować.
+08:03 I tutaj jest asystent do delegowania zadań,
+który pilnuje mnie, żeby mnie nie poniosło.
+08:09 Czyli że ma być klarownie,
+ma być non-violent communication,
+08:13 ma być odpowiednie standardy delegowania zadań
+i po prostu naciskam Enter.
+08:26 No i zwróćcie uwagę, mam wszystko.
+08:29 Jasny tytuł zadania,
+jasny cel biznesowy,
+08:32 czyli tłumaczę po co to jest.
+08:34 Zwróćcie uwagę,
+że często liderzy wrzucają jakieś zadania
+08:37 i ktoś nie rozumie większego obrazka,
+po co robi te rzeczy.
+08:41 Jest to niepotrzebne zabijanie motywacji ludzi.
+08:44 Krótka wzmianka o tym,
+po co coś robimy jest tutaj bardzo istotna.
+08:48 Idąc dalej jest jasno opisany kontekst.
+08:51 Szczerze pewnie jakbym się nie spieszył,
+a udawajmy, że się bardzo spieszę,
+08:56 to jeszcze bym wysłał do niego wiadomość,
+08:58 że wiesz co, ten cel biznesowy i kontekst
+to możesz w sumie upchnąć do jednego i skrócić.
+09:02 Ale okej, niech będzie.
+09:04 Tu są wypisane te wszystkie rzeczy,
+do której godziny potrzebuję update'u,
+09:08 w jaki sposób to ma być zrobione,
+09:11 które godziny, jakie dane,
+09:14 czyli to wszystko,
+co potwierdziliśmy sobie wyżej.
+09:17 Faktycznie jest wskazane,
+gdzie przechowujemy dane w firmie,
+09:21 więc to jest kolejne trafione spostrzeżenie.
+09:26 Są tutaj słowa zachęty, czyli miłe słowa,
+które mówią, że zależy mi na tym.
+09:31 Pewnie dzisiaj,
+jakbym z tego korzystał bardzo często,
+09:36 gdybym na przykład miał dużo ludzi,
+którzy do mnie raportują,
+09:39 to pewnie bym jeszcze dokręcał,
+żeby to było coraz bardziej moim tonem.
+09:42 Na przykład wgrałbym próbkę moich wiadomości,
+żeby ten ton brzmiał jak najbardziej jak ja,
+09:47 co jest po prostu fajne.
+09:49 To jest bardzo prosty patent.
+09:52 Wystarczy sobie wgrać
+do swojego Gema czy też asystenta
+09:55 plik z próbkami swoich tekstów
+i w instrukcji tego asystenta, Gema,
+09:59 wrzucić informacje o tym,
+żeby korzystał z tego stylu.
+10:06 Nie z zawartości, pamiętajcie,
+nie z zawartości tej treści,
+10:10 bo AI może mieć taką tendencję.
+10:12 Potrzebne są precyzyjne instrukcje,
+żeby wykorzystywać styl tych wypowiedzi,
+10:18 strukturę wypowiedzi, składnię.
+10:20 Im bardziej jesteście precyzyjni, tym bardziej
+precyzyjnie dostaniecie to, co chcecie.
+10:25 No i tutaj to jest zrobione.
+10:28 Ja mogę stąd sobie wywołać toola, czyli narzędzie.
+10:32 Zwróćcie uwagę,
+że tu już zaczynamy wchodzić w integrację waszego,
+10:35 czy też Gemini, czy innych narzędzi AI
+z waszym toolstackiem w firmie,
+10:41 z waszą siecią narzędzi,
+z których korzystacie.
+10:43 No i ja na przykład mogę wysłać
+od razu to zadanie do ClickUp'a.
+10:48 Wystarczy, że napiszę „wyślij do ClickUp'a”
+10:51 i nacisnę Enter
+i wtedy odpali się ta integracja.
+10:56 Ale to, co chciałem zrobić,
+to chciałbym jeszcze zwizualizować to zadanie,
+11:01 ponieważ wiele osób zauważyłem,
+że dużo łatwiej jest im zrozumieć,
+11:07 wczuć się w zadanie,
+zrozumieć jego konkretne kolejne kroki,
+11:10 kiedy ma wizualizację zadania przed swoimi oczami.
+11:14 Teraz wywołam sobie
+asystenta do mapowania procesów.
+11:18 Jednego z moich ulubionych,
+ponieważ on pozwala mi
+11:22 właśnie przedstawić wizualnie rzeczy,
+które wydawały się wcześniej skomplikowane.
+11:27 Ja opowiadam o tym procesie
+i to jest moja wiedza,
+11:31 przy czym wiedza,
+która dopóki jej nie rozrysuję,
+11:34 nie napiszę, nie przedstawię wizualnie,
+11:37 ona jest ciężko dostępna dla innych,
+11:39 a nawet w mojej własnej głowie
+wydaje się to być bardziej chaotyczne.
+11:42 I teraz zobaczcie,
+jeżeli ja do niego napiszę,
+11:45 że przełóż to zadanie teraz na mapę w Mermaid,
+11:48 pamiętaj, że on nie akceptuje polskich znaków
+i uważaj na składnię.
+11:55 Chodzi o to,
+że teraz użyjemy sobie specjalnej notacji do tego,
+12:00 żeby wizualizować takie procesy,
+kto, co, na kiedy.
+12:03 Tylko tam się zdarza,
+że AI generuje niepoprawny kod,
+12:08 na przykład wrzucając polskie znaki,
+których ta notacja nie respektuje.
+12:14 Więc tutaj AI jeszcze potrafi tego nie wyłapać.
+12:18 Zwróćcie w ogóle uwagę,
+że domyślnie ten asystent nie tylko generuje to,
+12:23 ale też proponuje mi taki cykl,
+że gdybym nie był z tego zadowolony,
+12:29 albo chciałbym to zrobić jeszcze lepiej,
+to od razu dostaję kolejne pytania,
+12:32 na które jak odpowiem,
+to dostanę jeszcze bardziej zaktualizowaną,
+12:36 jeszcze bardziej szczelną mapę tego procesu.
+12:38 No ale teraz spieszymy się, tak jak mówiłem.
+12:41 Więc wchodzę sobie na stronę Mermaid Live,
+12:44 Wchodzę sobie tutaj, wrzucam.
+12:47 Okej, udało mi się to poprawnie zwizualizować.
+12:49 No i przyjrzyjmy się,
+co tutaj zaproponował.
+12:52 No dobrze.
+12:55 Mamy zatem problem z forecastingiem,
+delegowanie zadań.
+13:00 Wykorzystujemy Aion,
+czyli mówiąc w skrócie AI do analizy.
+13:05 Jeśli dane są kompletne,
+to Ewa przygotowuje raport.
+13:09 Jeśli nie,
+to do szefa sprzedaży uderza po dane sprzedażowe.
+13:13 Następnie po przygotowaniu
+raportu rachunku zysków i strat
+13:18 analizujemy cash flow.
+13:20 Wyliczamy ekonomię jednostkową,
+czyli takie wskaźniki
+13:24 jak koszt pozyskania klienta,
+lifetime value klienta,
+13:27 to nie jest materiał biznesowy,
+więc w skrócie tylko to są wskaźniki,
+13:30 które monitorujemy u mnie w firmach
+13:33 i rzeczywiście są dla mnie
+bardzo ważne w mojej strategii,
+13:36 żeby zwracać właśnie na to uwagę jak największą
+13:39 i wy też możecie customizować swoich asystentów,
+13:42 swoje Gemy po to, żeby dostarczali wam to,
+co jest ważne u was w firmach.
+13:46 Być może macie e-commerce
+i musicie śledzić codziennie liczbę zamówień,
+13:51 zmianę trendu w waszych reklamach,
+wrzucając tam eksporty.
+13:54 Mam nadzieję,
+że już wam iskrzą takie inspiracje,
+13:57 w jaki sposób możemy z tego wszystkiego korzystać.
+14:00 No i jeśli raport,
+który mam dostać jutro o 8 rano spełnia wymagania,
+14:06 no to podejmujemy decyzję,
+co tam jest do ewentualnego poprawienia.
+14:09 Jeśli nie,
+to wracamy do rewizji raportu,
+14:12 ale już jesteśmy
+na pewno dużo dalej po takim dniu,
+14:15 gdzie mamy te dane,
+widzimy co mamy, widzimy czego nie mamy.
+14:18 No łącznie tak szczerze zwróćcie uwagę,
+jak błyskawiczne to było.
+14:22 Tak naprawdę to były dwie,
+trzy wiadomości głosowe,
+14:25 niektóre po dwa, trzy zdania,
+a mam zwizualizowane bardzo skomplikowane zadanie,
+14:29 które wymaga
+zaangażowania więcej niż jednej osoby.
+14:33 Jest jasno rozpisane kto co,
+jest wrzucone do ClickUpa, jest zwizualizowane.
+14:38 Zatem bardzo duża pomoc w bardzo gorącej sytuacji.

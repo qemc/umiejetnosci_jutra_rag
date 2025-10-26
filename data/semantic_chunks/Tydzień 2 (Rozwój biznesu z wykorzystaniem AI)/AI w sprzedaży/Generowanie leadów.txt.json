@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Generowanie leadów.txt",
+    "chunks_number": 4,
+    "segments_source_count": 36
+  },
+  "chunking_config": {
+    "initial_segments": 36,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 80.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:20",
+      "text": "Cold mailing jest trudny i z roku na rok pewnie będzie coraz trudniejszy. Dlatego, że gdy kilka lat temu nastąpiło coś, co ja nazywam odrodzeniem cold mailingu, to coraz więcej firm zaczęło z tego kanału korzystać. Bardzo często wiadomości wysyłane przez te firmy wyglądały dosyć podobnie, więc z punktu widzenia odbiorców tych wiadomości zaczęło to wyglądać tak, że na ich skrzynki trafia coraz więcej wiadomości, które wyglądają dosyć podobnie i wszystkie te wiadomości są napisane tekstem. Na szczęście obecnie jest tak, że technologia pozwala na to, żeby taka wiadomość, taka próba dotarcia do potencjalnego klienta, który jeszcze nie wie o tym, że my chcemy się do niego odezwać, taka wiadomość nie musi być wcale tekstem. Można ją wesprzeć krótkim wideo, które da się nagrać w bardzo prosty sposób. Jak można nagrać takie wideo? Na przykład za pomocą narzędzia Loom. Czym jest Loom? Loom jest właśnie tym, co teraz, drogi widzu oglądasz. Tę lekcję, jak i każdą kolejną, którą przygotowałem dla ciebie w ramach tego kursu, nagrałem za pomocą narzędzia Loom.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Cold mailing jest trudny i z roku na rok pewnie będzie coraz trudniejszy."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 22.0,
+          "text": "Dlatego, że gdy kilka lat temu nastąpiło coś, co ja nazywam odrodzeniem cold mailingu, to coraz więcej firm zaczęło z tego kanału korzystać."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 40.0,
+          "text": "Bardzo często wiadomości wysyłane przez te firmy wyglądały dosyć podobnie, więc z punktu widzenia odbiorców tych wiadomości zaczęło to wyglądać tak, że na ich skrzynki trafia coraz więcej wiadomości, które wyglądają dosyć podobnie i wszystkie te wiadomości są napisane tekstem."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 55.0,
+          "text": "Na szczęście obecnie jest tak, że technologia pozwala na to, żeby taka wiadomość, taka próba dotarcia do potencjalnego klienta, który jeszcze nie wie o tym, że my chcemy się do niego odezwać, taka wiadomość nie musi być wcale tekstem."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 61.0,
+          "text": "Można ją wesprzeć krótkim wideo, które da się nagrać w bardzo prosty sposób."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 63.0,
+          "text": "Jak można nagrać takie wideo?"
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 65.0,
+          "text": "Na przykład za pomocą narzędzia Loom."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 66.0,
+          "text": "Czym jest Loom?"
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 71.0,
+          "text": "Loom jest właśnie tym, co teraz, drogi widzu oglądasz."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 80.0,
+          "text": "Tę lekcję, jak i każdą kolejną, którą przygotowałem dla ciebie w ramach tego kursu, nagrałem za pomocą narzędzia Loom."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 80.0,
+      "end_seconds": 169.0,
+      "start_time": "00:01:20",
+      "end_time": "00:02:49",
+      "text": "I to narzędzie działa w taki sposób, że gdy już mamy na ekranie to, co chcielibyśmy pokazać potencjalnemu klientowi, na przykład nawiązać do czegoś na jego stronie internetowej, pokazać któryś z naszych produktów, pokazać case studies z naszym klientem, który jest podobny do firmy, do której właśnie chciałbyś się odezwać. Możesz to pokazać na ekranie. Następnie Looma możesz zacząć nagrywać na dwa sposoby. Klikasz wchodząc do tego narzędzia z przeglądarki i klikając właśnie tutaj New Video albo korzystając z pluginu wpiętego do przeglądarki internetowej. Klikniesz tutaj, pojawi się informacja, że za trzy sekundy nagranie zacznie się nagrywać i następnie to, co będzie, to co się zadzieje, to jest właśnie to, co teraz widzisz na ekranie. Będzie udostępniony ekran. W większości loomów też jest tak, że jest tuż obok twój awatar. Możesz go dowolnie przesuwać z góry na dół, w lewo, w prawo, tak, żeby nawet, jeżeli chcesz potencjalnemu klientowi coś pokazać, żeby też widział jak wyglądasz i też żeby twój potencjalny klient widział i ciebie, i to, co potencjalnie temu klientowi chciałbyś pokazać. Następnie te nagrania są, możesz znaleźć w zakładce My Library w narzędziu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 103.0,
+          "text": "I to narzędzie działa w taki sposób, że gdy już mamy na ekranie to, co chcielibyśmy pokazać potencjalnemu klientowi, na przykład nawiązać do czegoś na jego stronie internetowej, pokazać któryś z naszych produktów, pokazać case studies z naszym klientem, który jest podobny do firmy, do której właśnie chciałbyś się odezwać."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 105.0,
+          "text": "Możesz to pokazać na ekranie."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 111.0,
+          "text": "Następnie Looma możesz zacząć nagrywać na dwa sposoby."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 122.0,
+          "text": "Klikasz wchodząc do tego narzędzia z przeglądarki i klikając właśnie tutaj New Video albo korzystając z pluginu wpiętego do przeglądarki internetowej."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 134.0,
+          "text": "Klikniesz tutaj, pojawi się informacja, że za trzy sekundy nagranie zacznie się nagrywać i następnie to, co będzie, to co się zadzieje, to jest właśnie to, co teraz widzisz na ekranie."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 135.0,
+          "text": "Będzie udostępniony ekran."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 142.0,
+          "text": "W większości loomów też jest tak, że jest tuż obok twój awatar."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 159.0,
+          "text": "Możesz go dowolnie przesuwać z góry na dół, w lewo, w prawo, tak, żeby nawet, jeżeli chcesz potencjalnemu klientowi coś pokazać, żeby też widział jak wyglądasz i też żeby twój potencjalny klient widział i ciebie, i to, co potencjalnie temu klientowi chciałbyś pokazać."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 169.0,
+          "text": "Następnie te nagrania są, możesz znaleźć w zakładce My Library w narzędziu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 169.0,
+      "end_seconds": 255.0,
+      "start_time": "00:02:49",
+      "end_time": "00:04:15",
+      "text": "Tutaj widzisz krótki awatar tego nagrania, ile to nagranie trwało i możesz w ten sposób sobie te nagrania potem przeglądać, usuwać, wycinać niektóre fragmenty, a także na przykład korzystać, sprawdzać z transkrypcji tego nagrania, która w kontekście pracy z AI według mnie jest bardzo ważna, ale do tego nawiążę za chwilę. Samo narzędzie, samo w sobie pozwala na bezpłatnym planie dosyć mocno je przetestować. W momencie nagrywania tego wideo było tak, że na bezpłatnym planie można było miesięcznie nagrać 25 pięciominutowych nagrań. Sam dokładnie w taki sposób to narzędzie testowałem i to jest wystarczająco dużo, żeby po pierwsze się z tym oswoić, a po drugie, żeby sprawdzić, jak to działa. Obecnie jestem na planie nieco wyższym, który pozwala na tworzenie nagrań bez limitu i mi to w zupełności wystarcza. W jaki sposób ty możesz korzystać z tego narzędzia? Wtedy, gdy po pierwsze będziesz chciał dotrzeć do potencjalnych klientów i w jakiś sposób się wyróżnić. Nie wysyłać tylko samego tekstu, ale wysłać wideo, podczas którego na przykład pokażesz coś na stronie internetowej twojego klienta, pokażesz przykład twojej podobnej realizacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 194.0,
+          "text": "Tutaj widzisz krótki awatar tego nagrania, ile to nagranie trwało i możesz w ten sposób sobie te nagrania potem przeglądać, usuwać, wycinać niektóre fragmenty, a także na przykład korzystać, sprawdzać z transkrypcji tego nagrania, która w kontekście pracy z AI według mnie jest bardzo ważna, ale do tego nawiążę za chwilę."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 200.0,
+          "text": "Samo narzędzie, samo w sobie pozwala na bezpłatnym planie dosyć mocno je przetestować."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 211.0,
+          "text": "W momencie nagrywania tego wideo było tak, że na bezpłatnym planie można było miesięcznie nagrać 25 pięciominutowych nagrań."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 222.0,
+          "text": "Sam dokładnie w taki sposób to narzędzie testowałem i to jest wystarczająco dużo, żeby po pierwsze się z tym oswoić, a po drugie, żeby sprawdzić, jak to działa."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 231.0,
+          "text": "Obecnie jestem na planie nieco wyższym, który pozwala na tworzenie nagrań bez limitu i mi to w zupełności wystarcza."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 234.0,
+          "text": "W jaki sposób ty możesz korzystać z tego narzędzia?"
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 241.0,
+          "text": "Wtedy, gdy po pierwsze będziesz chciał dotrzeć do potencjalnych klientów i w jakiś sposób się wyróżnić."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 255.0,
+          "text": "Nie wysyłać tylko samego tekstu, ale wysłać wideo, podczas którego na przykład pokażesz coś na stronie internetowej twojego klienta, pokażesz przykład twojej podobnej realizacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 255.0,
+      "end_seconds": 337.0,
+      "start_time": "00:04:15",
+      "end_time": "00:05:37",
+      "text": "Wszystko to, co w mailu wymagałoby połączenia tekstu i screenshotów, dużo łatwiej jest pokazać za pomocą krótkiego wideo. I właśnie w takich sytuacjach Loom powinien Ci się przydać. I teraz bardzo ważna rzecz, zakładając, że rzeczywiście chcesz w swojej pracy sprzedażowej na co dzień korzystać z AI, no to ważne jest to, żeby to, co wyprodukuje dla Ciebie AI, brzmiało tak jak Ty. Żeby to zrobić, możesz to narzędzie zasilać transkrypcjami tego, co mówisz, Twoich prawdziwych nagrań, Twoich prawdziwych rozmów i te transkrypcje znajdziesz w rozwinięciu każdego wideo. Gdy klikniesz w avatar któregoś z tych nagrań, to po prawej stronie będzie sekcja Transcript i ten transkrypt możesz skopiować, zasilać potem projekty AI, które tworzysz i w ten sposób ten gem, którego stworzysz, jest większa szansa, że będzie tworzył takie treści, które brzmią właśnie tak jak ty. Samo narzędzie jest bardzo proste. W instalacji zajmuje to dwie minuty. Wystarczy jeszcze wpiąć wtyczkę do przeglądarki i gotowe. Klikasz nowe wideo, zaczyna się nagrywać, a gdy już dojdziesz do końca tego, co chcesz przekazać, no to wystarczy, że klikniesz pauza, czyli dokładnie to, co ja teraz zrobię.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 265.0,
+          "text": "Wszystko to, co w mailu wymagałoby połączenia tekstu i screenshotów, dużo łatwiej jest pokazać za pomocą krótkiego wideo."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 271.0,
+          "text": "I właśnie w takich sytuacjach Loom powinien Ci się przydać."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 284.0,
+          "text": "I teraz bardzo ważna rzecz, zakładając, że rzeczywiście chcesz w swojej pracy sprzedażowej na co dzień korzystać z AI, no to ważne jest to, żeby to, co wyprodukuje dla Ciebie AI, brzmiało tak jak Ty."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 298.0,
+          "text": "Żeby to zrobić, możesz to narzędzie zasilać transkrypcjami tego, co mówisz, Twoich prawdziwych nagrań, Twoich prawdziwych rozmów i te transkrypcje znajdziesz w rozwinięciu każdego wideo."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 321.0,
+          "text": "Gdy klikniesz w avatar któregoś z tych nagrań, to po prawej stronie będzie sekcja Transcript i ten transkrypt możesz skopiować, zasilać potem projekty AI, które tworzysz i w ten sposób ten gem, którego stworzysz, jest większa szansa, że będzie tworzył takie treści, które brzmią właśnie tak jak ty."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 324.0,
+          "text": "Samo narzędzie jest bardzo proste."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 328.0,
+          "text": "W instalacji zajmuje to dwie minuty."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 332.0,
+          "text": "Wystarczy jeszcze wpiąć wtyczkę do przeglądarki i gotowe."
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 337.0,
+          "text": "Klikasz nowe wideo, zaczyna się nagrywać, a gdy już dojdziesz do końca tego, co chcesz przekazać, no to wystarczy, że klikniesz pauza, czyli dokładnie to, co ja teraz zrobię."
+        }
+      ]
+    }
+  ]
+}

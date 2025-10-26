@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Praca z asystentami AI",
+    "video_name": "Dwa modele korzystania z LLM.txt",
+    "chunks_number": 6,
+    "segments_source_count": 36
+  },
+  "chunking_config": {
+    "initial_segments": 36,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Jeżeli teraz widzicie, co jesteśmy w stanie robić z tą sztuczną inteligencją, to może przejdźmy sobie do tego, w jaki sposób ja z niej skorzystałem. Bo jak widzieliście, mimo tego, że sam jestem subskrybentem Google Gemni i tego ultraplanu, bo bardzo lubię model DeepThink, którego używam do najgłębszych, najgłębszych rozkmin, ten specjalny tryb, który pozwala nam przetworzyć największe ilości informacji, to jest coś, co długo trwa. Ja na przykład używam tego modelu do tego, by wrzucić tam swoje przemyślenia z całego roku, bo prowadzę również dziennik z AI i przeanalizować np. wzorce w moim zachowaniu, to ten model jest do tego w chwili obecnej najlepszym modelem na rynku. A jak wiecie, właśnie w ramach zwykłej subskrypcji Gemini czy w ramach Google Workspace macie dostęp do tych narzędzi w wersji takiej bazującej właśnie na subskrypcji, bazującej na pakiecie, w którym zostało wam to dodane. A to, co ja wam pokazuję, jest bliższe Google AI Studio, tylko opakowane w swoją własną aplikację do użytku wewnętrznego czy też użytku naszych klientów. Google AI Studio to już jest troszeczkę bardziej zaawansowana zabawka, w której ja dzisiaj nie będę siedzieć, ale zwróćcie uwagę, że tutaj macie do dyspozycji nowe parametry. Możecie zmieniać temperaturę modeli, czyli możecie bawić się kreatywnością tych modeli.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 16.0,
+          "text": "Jeżeli teraz widzicie, co jesteśmy w stanie robić z tą sztuczną inteligencją, to może przejdźmy sobie do tego, w jaki sposób ja z niej skorzystałem."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 36.0,
+          "text": "Bo jak widzieliście, mimo tego, że sam jestem subskrybentem Google Gemni i tego ultraplanu, bo bardzo lubię model DeepThink, którego używam do najgłębszych, najgłębszych rozkmin, ten specjalny tryb, który pozwala nam przetworzyć największe ilości informacji, to jest coś, co długo trwa."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 52.0,
+          "text": "Ja na przykład używam tego modelu do tego, by wrzucić tam swoje przemyślenia z całego roku, bo prowadzę również dziennik z AI i przeanalizować np. wzorce w moim zachowaniu, to ten model jest do tego w chwili obecnej najlepszym modelem na rynku."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 67.0,
+          "text": "A jak wiecie, właśnie w ramach zwykłej subskrypcji Gemini czy w ramach Google Workspace macie dostęp do tych narzędzi w wersji takiej bazującej właśnie na subskrypcji, bazującej na pakiecie, w którym zostało wam to dodane."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 78.0,
+          "text": "A to, co ja wam pokazuję, jest bliższe Google AI Studio, tylko opakowane w swoją własną aplikację do użytku wewnętrznego czy też użytku naszych klientów."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 90.0,
+          "text": "Google AI Studio to już jest troszeczkę bardziej zaawansowana zabawka, w której ja dzisiaj nie będę siedzieć, ale zwróćcie uwagę, że tutaj macie do dyspozycji nowe parametry."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 96.0,
+          "text": "Możecie zmieniać temperaturę modeli, czyli możecie bawić się kreatywnością tych modeli."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 184.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:04",
+      "text": "Tego mi osobiście troszeczkę brakowało w tej wersji subskrypcyjnej, takiej bardziej powiedzmy podstawowej. W związku z tym ja upewniam się, że jeżeli mam np. asystenta do mapowania procesów, to na przykład mogę sobie ustalić jego właśnie kreatywność, która tutaj została specjalnie obniżona, nie po to, żeby był taki zero-jedynkowy, ale żeby troszeczkę nie odlatywał z tymi procesami. Dla mnie na przykład ustawienie tej temperatury było właśnie istotnym elementem, którym lubię się personalnie bawić, jeszcze bardziej wpływając na to, jak sztuczna inteligencja mi odpowiada. Chociaż jest to końcowe 5% różnicy, które nie jest aż tak kluczowe. A to z czego ja korzystam tutaj, czyli z naszej aplikacji AION, to jest po prostu interfejs, który rozlicza się z big techami przez pryzmat płacenia za tokeny, za zużycie. I teraz bardzo ważne jest dla mnie, że nawet jeżeli w zeszłych materiałach padło to sformułowanie, to chciałbym się upewnić, że rozumiecie, że tokeny są pewnego rodzaju jednostką rozliczeniową z AI. Czyli jeżeli wejdziemy sobie w te różne modele rozliczeń i teraz główna różnica jest taka, że ja właśnie podpinając się do modeli Gemini czy tych od innych firm, mogę płacić za zużycie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 104.0,
+          "text": "Tego mi osobiście troszeczkę brakowało w tej wersji subskrypcyjnej, takiej bardziej powiedzmy podstawowej."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 124.0,
+          "text": "W związku z tym ja upewniam się, że jeżeli mam np. asystenta do mapowania procesów, to na przykład mogę sobie ustalić jego właśnie kreatywność, która tutaj została specjalnie obniżona, nie po to, żeby był taki zero-jedynkowy, ale żeby troszeczkę nie odlatywał z tymi procesami."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 134.0,
+          "text": "Dla mnie na przykład ustawienie tej temperatury było właśnie istotnym elementem, którym lubię się personalnie bawić, jeszcze bardziej wpływając na to, jak sztuczna inteligencja mi odpowiada."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 139.0,
+          "text": "Chociaż jest to końcowe 5% różnicy, które nie jest aż tak kluczowe."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 152.0,
+          "text": "A to z czego ja korzystam tutaj, czyli z naszej aplikacji AION, to jest po prostu interfejs, który rozlicza się z big techami przez pryzmat płacenia za tokeny, za zużycie."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 166.0,
+          "text": "I teraz bardzo ważne jest dla mnie, że nawet jeżeli w zeszłych materiałach padło to sformułowanie, to chciałbym się upewnić, że rozumiecie, że tokeny są pewnego rodzaju jednostką rozliczeniową z AI."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 184.0,
+          "text": "Czyli jeżeli wejdziemy sobie w te różne modele rozliczeń i teraz główna różnica jest taka, że ja właśnie podpinając się do modeli Gemini czy tych od innych firm, mogę płacić za zużycie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 184.0,
+      "end_seconds": 260.0,
+      "start_time": "00:03:04",
+      "end_time": "00:04:20",
+      "text": "Czyli jeśli uznamy dla uproszczenia, że token to jest sylaba wysyłanego lub generowanego tekstu w ramach modelu językowego, no to ja płacę za to, ile zużywam. I nie robię tego bynajmniej dla oszczędności, bo koszty wychodzą podobnie, ale jest to po prostu inny model rozliczenia, jeżeli podpinamy się do jakiejś aplikacji. Więc wszystkie te aplikacje, z których korzystacie w Internecie, które u spodu swojego mają takie modele, jak na przykład modele z rodziny Gemini, one płacą właśnie za tokeny. I teraz po co wam o tym mówię? Przede wszystkim dlatego, że kiedy zrozumiecie, że jest to jednostka rozliczeniowa w sztucznej inteligencji, to zaczniecie też zwracać większą uwagę na tak zwane okna kontekstowe. Czyli jeżeli będziecie mieli tendencję do zapychania AI ogromną ilością danych, to zobaczycie, że jakość odpowiedzi paradoksalnie spada. Tak samo jeżeli piszecie w nieskończoność w jakimś jednym czacie, bo uważacie, że AI się robi wtedy inteligentniejszy, to tak przez pewien czas jest, ale po osiągnięciu 200-300 tysięcy, powiedzmy w uproszczeniu sylab, ten czat zaczyna gubić informacje. Nie macie nad tym kontroli.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 198.0,
+          "text": "Czyli jeśli uznamy dla uproszczenia, że token to jest sylaba wysyłanego lub generowanego tekstu w ramach modelu językowego, no to ja płacę za to, ile zużywam."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 206.0,
+          "text": "I nie robię tego bynajmniej dla oszczędności, bo koszty wychodzą podobnie, ale jest to po prostu inny model rozliczenia, jeżeli podpinamy się do jakiejś aplikacji."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 217.0,
+          "text": "Więc wszystkie te aplikacje, z których korzystacie w Internecie, które u spodu swojego mają takie modele, jak na przykład modele z rodziny Gemini, one płacą właśnie za tokeny."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 219.0,
+          "text": "I teraz po co wam o tym mówię?"
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 230.0,
+          "text": "Przede wszystkim dlatego, że kiedy zrozumiecie, że jest to jednostka rozliczeniowa w sztucznej inteligencji, to zaczniecie też zwracać większą uwagę na tak zwane okna kontekstowe."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 243.0,
+          "text": "Czyli jeżeli będziecie mieli tendencję do zapychania AI ogromną ilością danych, to zobaczycie, że jakość odpowiedzi paradoksalnie spada."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 258.0,
+          "text": "Tak samo jeżeli piszecie w nieskończoność w jakimś jednym czacie, bo uważacie, że AI się robi wtedy inteligentniejszy, to tak przez pewien czas jest, ale po osiągnięciu 200-300 tysięcy, powiedzmy w uproszczeniu sylab, ten czat zaczyna gubić informacje."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 260.0,
+          "text": "Nie macie nad tym kontroli."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 260.0,
+      "end_seconds": 345.0,
+      "start_time": "00:04:20",
+      "end_time": "00:05:45",
+      "text": "Ja wolę mieć większą kontrolę, dlatego w kolejnej lekcji skupimy się bardzo mocno na tym, jak właśnie wgrać dobre informacje do sztucznej inteligencji, żeby nie musieć prowadzić długich czatów, które zbierają te informacje w nieprzewidywalny sposób, tylko przy każdej najświeższej rozmowie z jednym z wielu Gemów, których mam nadzieję po Umiejętnościach Jutra sobie stworzycie i będziecie wykorzystywać w swojej codziennej pracy, będziecie dostawać wysokiej jakości odpowiedzi. Zatem albo płacimy za subskrypcję, albo podpinamy się w takiej aplikacji jak właśnie nasz Aion do różnego rodzaju modeli. Tu jak widzimy mamy bardzo różne modele od różnych dostawców, których tak naprawdę możemy wykorzystywać wedle uznania. To na co patrzę to jest tak naprawdę interfejs, nakładka na właśnie modele AI, po to bym mógł z nimi rozmawiać w takim designie, jaki mi się podoba, z takimi funkcjami, jakie mi się podobają. I tak jak Gemini oferuje szereg wspaniałych, naprawdę przeróżnych informacji w ramach całego ekosystemu Google, tak ja tutaj dla odmiany tworzę sobie takie bardziej customowe integracje z moimi narzędziami. Więc ja będę starał się odnosić do tego, w jaki sposób możecie odtwarzać dokładnie te same rzeczy na Gemini, ale chciałem wam wytłumaczyć, że są jednak te dwa różne modele korzystania z AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 290.0,
+          "text": "Ja wolę mieć większą kontrolę, dlatego w kolejnej lekcji skupimy się bardzo mocno na tym, jak właśnie wgrać dobre informacje do sztucznej inteligencji, żeby nie musieć prowadzić długich czatów, które zbierają te informacje w nieprzewidywalny sposób, tylko przy każdej najświeższej rozmowie z jednym z wielu Gemów, których mam nadzieję po Umiejętnościach Jutra sobie stworzycie i będziecie wykorzystywać w swojej codziennej pracy, będziecie dostawać wysokiej jakości odpowiedzi."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 299.0,
+          "text": "Zatem albo płacimy za subskrypcję, albo podpinamy się w takiej aplikacji jak właśnie nasz Aion do różnego rodzaju modeli."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 307.0,
+          "text": "Tu jak widzimy mamy bardzo różne modele od różnych dostawców, których tak naprawdę możemy wykorzystywać wedle uznania."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 321.0,
+          "text": "To na co patrzę to jest tak naprawdę interfejs, nakładka na właśnie modele AI, po to bym mógł z nimi rozmawiać w takim designie, jaki mi się podoba, z takimi funkcjami, jakie mi się podobają."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 334.0,
+          "text": "I tak jak Gemini oferuje szereg wspaniałych, naprawdę przeróżnych informacji w ramach całego ekosystemu Google, tak ja tutaj dla odmiany tworzę sobie takie bardziej customowe integracje z moimi narzędziami."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 345.0,
+          "text": "Więc ja będę starał się odnosić do tego, w jaki sposób możecie odtwarzać dokładnie te same rzeczy na Gemini, ale chciałem wam wytłumaczyć, że są jednak te dwa różne modele korzystania z AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 345.0,
+      "end_seconds": 433.0,
+      "start_time": "00:05:45",
+      "end_time": "00:07:13",
+      "text": "Jeżeli kiedykolwiek założycie swój własny startup AI-owy albo swoją własną aplikację AI-ową, to nie będziecie płacić za subskrypcję. Będziecie się właśnie podpinać do modeli przez API i tam będziecie płacić za każde zapytanie wysłane do sztucznej inteligencji i wtedy nauczycie się większej dyscypliny w tym, żeby nie wysyłać tam za dużo śmieci, żeby nie odbierać śmieci z powrotem, bo jest takie powiedzenie, że jeśli słabe dane wchodzą do sztucznej inteligencji, to też odpowiednio słabe są te odpowiedzi. Mam nadzieję, że już zrozumieliście potencjał sztucznej inteligencji w pracy menedżera i powiem wam, że też jako osoba, która tworzy treści na swoje własne kanały social media, bardzo dużo czasu spędziłem na tym, by dokręcać to pod marketing. Dlatego w następnej lekcji zaproszę was do bardzo konkretnych zastosowań sztucznej inteligencji w marketingu, dzięki którym np. niedawno, żeby zadbać trochę o swoje zdrowie, chodziłem sobie na spacerze i dyktowałem, co mniej więcej chciałbym przekazać i scenariusze moich nagrań, wpisów, long form video na YouTube, to wszystko powstawało w zasadzie na podstawie rozmowy ze sztuczną inteligencją, w sposób, który pozwalał mi jednocześnie dbać o swoje zdrowie, spacerując sobie i zwiedzając tutaj Nowe Miasto. Zatem zaczęliśmy od Black Mirror, pierwszą lekcję, a kończymy już na tym, że zobaczcie, zero zagrożeń.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 351.0,
+          "text": "Jeżeli kiedykolwiek założycie swój własny startup AI-owy albo swoją własną aplikację AI-ową, to nie będziecie płacić za subskrypcję."
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 377.0,
+          "text": "Będziecie się właśnie podpinać do modeli przez API i tam będziecie płacić za każde zapytanie wysłane do sztucznej inteligencji i wtedy nauczycie się większej dyscypliny w tym, żeby nie wysyłać tam za dużo śmieci, żeby nie odbierać śmieci z powrotem, bo jest takie powiedzenie, że jeśli słabe dane wchodzą do sztucznej inteligencji, to też odpowiednio słabe są te odpowiedzi."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 392.0,
+          "text": "Mam nadzieję, że już zrozumieliście potencjał sztucznej inteligencji w pracy menedżera i powiem wam, że też jako osoba, która tworzy treści na swoje własne kanały social media, bardzo dużo czasu spędziłem na tym, by dokręcać to pod marketing."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 427.0,
+          "text": "Dlatego w następnej lekcji zaproszę was do bardzo konkretnych zastosowań sztucznej inteligencji w marketingu, dzięki którym np. niedawno, żeby zadbać trochę o swoje zdrowie, chodziłem sobie na spacerze i dyktowałem, co mniej więcej chciałbym przekazać i scenariusze moich nagrań, wpisów, long form video na YouTube, to wszystko powstawało w zasadzie na podstawie rozmowy ze sztuczną inteligencją, w sposób, który pozwalał mi jednocześnie dbać o swoje zdrowie, spacerując sobie i zwiedzając tutaj Nowe Miasto."
+        },
+        {
+          "start_seconds": 427.0,
+          "end_seconds": 433.0,
+          "text": "Zatem zaczęliśmy od Black Mirror, pierwszą lekcję, a kończymy już na tym, że zobaczcie, zero zagrożeń."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 433.0,
+      "end_seconds": 449.0,
+      "start_time": "00:07:13",
+      "end_time": "00:07:29",
+      "text": "Jakieś, nie czuję to, żebyśmy musnęli chociaż jakieś straszne rzeczy. Za to pokazałem wam parę fajnych rzeczy, dwa modele korzystania z AI. I przechodźmy dalej, bo przed nami dużo wartościowych informacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 440.0,
+          "text": "Jakieś, nie czuję to, żebyśmy musnęli chociaż jakieś straszne rzeczy."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 444.0,
+          "text": "Za to pokazałem wam parę fajnych rzeczy, dwa modele korzystania z AI."
+        },
+        {
+          "start_seconds": 444.0,
+          "end_seconds": 449.0,
+          "text": "I przechodźmy dalej, bo przed nami dużo wartościowych informacji."
+        }
+      ]
+    }
+  ]
+}

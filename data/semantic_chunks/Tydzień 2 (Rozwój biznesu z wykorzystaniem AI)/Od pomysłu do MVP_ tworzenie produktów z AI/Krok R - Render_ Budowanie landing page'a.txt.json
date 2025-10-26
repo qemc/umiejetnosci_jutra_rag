@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Krok R - Render_ Budowanie landing page'a.txt",
+    "chunks_number": 2,
+    "segments_source_count": 19
+  },
+  "chunking_config": {
+    "initial_segments": 19,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "Pierwszy krok, czyli planowanie, mamy już za sobą. Z pomocą Gemini stworzyliśmy profesjonalną specyfikację i co najważniejsze, mamy gotowy szczegółowy prompt. Teraz czas na drugi krok naszego frameworku, czyli R jak Render. Zamienimy nasz plan w namacalną, działającą stronę internetową. Wracamy więc do Lovable i wklejamy tutaj nasz wygenerowany prompt. Zauważcie, że to nie jest już proste, jednozdaniowe polecenie, jak w przypadku kawiarni. To jest kompletny brief, który zawiera informacje o grupie docelowej, kluczowych funkcjach, strukturze strony, nawet wytyczne dotyczące designu. Teraz zobaczymy, jak Loveable zinterpretuje tę wizję. I zobaczcie, to jest moment, w którym dzieje się przysłowiowa magia. W ciągu kilkudziesięciu sekund na podstawie jednego bloku tekstu Lovable buduje dla nas w pełni profesjonalną stronę. To jest proces, który tradycyjnie zająłby zespołowi projektantów i deweloperów może kilka godzin, dni, kiedyś może tygodnie pracy. Przyjrzyjmy się, co otrzymaliśmy. Mamy tu wyraźnie zarysowaną sekcję główną, czyli hero z mocnym nagłówkiem, krótkim opisem i kluczowym przyciskiem wzywającym do działania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Pierwszy krok, czyli planowanie, mamy już za sobą."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 15.0,
+          "text": "Z pomocą Gemini stworzyliśmy profesjonalną specyfikację i co najważniejsze, mamy gotowy szczegółowy prompt."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 19.0,
+          "text": "Teraz czas na drugi krok naszego frameworku, czyli R jak Render."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 23.0,
+          "text": "Zamienimy nasz plan w namacalną, działającą stronę internetową."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 43.0,
+          "text": "Wracamy więc do Lovable i wklejamy tutaj nasz wygenerowany prompt."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 48.0,
+          "text": "Zauważcie, że to nie jest już proste, jednozdaniowe polecenie, jak w przypadku kawiarni."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 58.0,
+          "text": "To jest kompletny brief, który zawiera informacje o grupie docelowej, kluczowych funkcjach, strukturze strony, nawet wytyczne dotyczące designu."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 62.0,
+          "text": "Teraz zobaczymy, jak Loveable zinterpretuje tę wizję."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 66.0,
+          "text": "I zobaczcie, to jest moment, w którym dzieje się przysłowiowa magia."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 73.0,
+          "text": "W ciągu kilkudziesięciu sekund na podstawie jednego bloku tekstu Lovable buduje dla nas w pełni profesjonalną stronę."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 81.0,
+          "text": "To jest proces, który tradycyjnie zająłby zespołowi projektantów i deweloperów może kilka godzin, dni, kiedyś może tygodnie pracy."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 84.0,
+          "text": "Przyjrzyjmy się, co otrzymaliśmy."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 94.0,
+          "text": "Mamy tu wyraźnie zarysowaną sekcję główną, czyli hero z mocnym nagłówkiem, krótkim opisem i kluczowym przyciskiem wzywającym do działania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 139.0,
+      "start_time": "00:01:34",
+      "end_time": "00:02:19",
+      "text": "Wygląda to dosyć profesjonalnie. Dalej AI wygenerowało sekcję, która wyjaśnia, jak działa nasza aplikacja, często w prostych krokach z pasującymi ikonami, co ułatwia zrozumienie produktu. Mamy też blok poświęcony korzyściom, jakie daje nasze narzędzie, a także miejsce na opinię klientów, co jest kluczowe dla zbudowania zaufania. Zwróćcie uwagę, że AI nie tylko stworzył strukturę, ale również zadbało o spójny design, dobrało kolorystykę i odpowiednią typografię. Właśnie stworzyliśmy solidny fundament dla naszego produktu, czyli krok R jak Render możemy uznać za zakończony sukcesem. Teraz jednak musimy sprawić, by ta strona była nie tylko piękna, ale też użyteczna.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 97.0,
+          "text": "Wygląda to dosyć profesjonalnie."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 108.0,
+          "text": "Dalej AI wygenerowało sekcję, która wyjaśnia, jak działa nasza aplikacja, często w prostych krokach z pasującymi ikonami, co ułatwia zrozumienie produktu."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 116.0,
+          "text": "Mamy też blok poświęcony korzyściom, jakie daje nasze narzędzie, a także miejsce na opinię klientów, co jest kluczowe dla zbudowania zaufania."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 125.0,
+          "text": "Zwróćcie uwagę, że AI nie tylko stworzył strukturę, ale również zadbało o spójny design, dobrało kolorystykę i odpowiednią typografię."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 134.0,
+          "text": "Właśnie stworzyliśmy solidny fundament dla naszego produktu, czyli krok R jak Render możemy uznać za zakończony sukcesem."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 139.0,
+          "text": "Teraz jednak musimy sprawić, by ta strona była nie tylko piękna, ale też użyteczna."
+        }
+      ]
+    }
+  ]
+}

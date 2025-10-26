@@ -1,0 +1,455 @@
+00:06 Witam na kolejnej lekcji poświęconej wdrażaniu
+sztucznej inteligencji w Waszych firmach.
+00:11 Celem lekcji jest wyposażenie Was
+w praktyczne narzędzia i strategie
+00:15 niezbędne do skutecznego komunikowania wizji AI,
+00:19 przeprowadzenia pracowników przez proces zmiany
+oraz utrwalania nowych standardów opartych na AI.
+00:26 W tej lekcji mocno skupimy się na roli lidera AI
+00:29 jako kluczowego czynnika sukcesu we wdrażaniu
+innowacji technologicznych w organizacji.
+00:36 Na koniec omówimy
+konkretne metody utrwalenia zmian
+00:40 w celu zachowania
+planowanych wskaźników efektywności.
+00:44 Należy zaznaczyć,
+że lider AI może to być właściciel,
+00:48 menedżer, project manager, agent zmiany,
+00:52 odgrywa kluczową rolę
+w procesie wdrażania sztucznej inteligencji,
+00:56 wyznaczając cele, zapewniając zasoby
+i wspierając pracowników w procesie adaptacji.
+01:02 Wy jako uczestnicy tego kursu,
+01:04 przygotowani do wykorzystywania
+narzędzi AI w biznesie,
+01:08 jesteście naturalnie predystynowani
+do pełnienia roli lidera AI w swoich firmach.
+01:15 Lider musi brać aktywny udział
+w procesie wdrażania AI,
+01:19 musi budować koalicję na rzecz zmiany
+i zarządzać oporem, który na pewno się pojawi.
+01:26 Może wydawać się nudne
+moje ciągłe powtarzanie tego samego,
+01:30 ale jeszcze raz muszę podkreślić,
+01:33 że każda zmiana zaczyna się
+od sformułowania klarownej wizji
+01:37 określającej kierunek planowanych zmian
+i korzyści, jakie AI ma przynieść organizacji.
+01:44 Aby to zrobić w swoich firmach,
+01:46 musicie określić,
+jakie narzędzie AI chcecie wdrożyć
+01:50 i do czego ma ono służyć.
+01:52 Jaki będzie skutek tego wdrożenia?
+01:54 Czy to obniżenie kosztów, poprawa jakości,
+a może budowa nowych kompetencji?
+01:59 I w jaki sposób zakomunikujecie zmiany?
+02:02 Kiedy odbędą się spotkania
+i jaka będzie treść przekazywanych komunikatów.
+02:07 Aby to dobrze przygotować, sięgnijcie proszę
+02:11 do materiałów omawianych na lekcji
+dotyczącej wyzwań i ryzyk wdrożeniowych.
+02:16 Przygotujcie odpowiedzi na powyższe pytania
+dla jednej wybranej technologii AI,
+02:21 którą chcecie wdrożyć u siebie w organizacji.
+02:24 To pomoże Wam lepiej zrozumieć
+rolę lidera w procesie wdrażania AI.
+02:29 Jakie znaczenie ma lider
+w procesie wprowadzania zmian?
+02:33 Po pierwsze, ma za zadanie
+wykreować wizję i skutecznie ją komunikować.
+02:39 Lider jest odpowiedzialny za stworzenie jasnej
+i porywającej wizji wykorzystania AI w firmie,
+02:45 która będzie zrozumiała
+i akceptowalna przez wszystkich pracowników.
+02:49 Musi komunikować tę wizję w sposób przekonujący,
+02:53 wyjaśniając korzyści dla firmy
+i poszczególnych pracowników.
+02:58 Po drugie,
+lider buduje poczucie potrzeby zmiany.
+03:01 Lider musi wytworzyć
+wśród pracowników poczucie pilności zmiany,
+03:05 pokazując konkretne dowody na to,
+03:07 dlaczego wdrożenie AI
+jest niezbędne dla przyszłości firmy.
+03:12 Powinien przedstawić korzyści, jakie przyniesie
+wdrożenie AI oraz konsekwencje braku zmian.
+03:19 Lider musi zrozumieć
+i odpowiednio zaadresować obawy pracowników.
+03:23 Lider powinien aktywnie słuchać
+obaw i wątpliwości pracowników
+03:28 związanych z wdrożeniem AI.
+03:30 Musi zrozumieć,
+jak zmiana wpłynie na ich pracę
+03:34 i jakie kompetencje będą musieli nabyć.
+03:37 Ważne jest, aby lider
+potrafił odpowiedzieć na pytania pracowników
+03:42 i rozwiać ich obawy.
+03:45 Szczególnie istotne jest
+wspieranie i motywowanie pracowników.
+03:48 Lider powinien wspierać pracowników
+w procesie adaptacji do nowych technologii
+03:52 i metod pracy.
+03:55 Powinien motywować ich do nauki i rozwoju,
+03:58 oferując odpowiednie szkolenia i zasoby.
+04:01 Ważne jest, aby lider doceniał i nagradzał
+wysiłki pracowników w dążeniu do zmiany.
+04:07 Czy jesteście przygotowani
+do wykonywania tych zadań?
+04:13 Zadania lidera mogą być realizowane
+przez różne role w procesie zmiany.
+04:17 Najważniejsza z nich to sponsor zmiany.
+04:21 Sponsor zmiany
+jest odpowiedzialny za zapewnienie zasobów
+04:25 i wsparcia dla projektu wdrożenia AI.
+04:27 Musi aktywnie promować zmianę w całej organizacji
+04:31 i usuwać przeszkody,
+które mogą utrudniać jej realizację.
+04:36 Taką rolę powinna pełnić osoba,
+która ma realną władzę w organizacji.
+04:41 Dobrze w tej roli odnajdzie się szef,
+04:43 dlatego kluczowe jest,
+aby go przekonać do zmian, które chcecie wdrożyć.
+04:49 Druga rola lidera to agent zmiany.
+04:52 Agent zmiany inspiruje i przekonuje innych
+do akceptacji i wdrożenia AI.
+04:58 Powinien być przykładem dla innych,
+05:00 demonstrując korzyści
+z wykorzystania nowych technologii.
+05:04 Wasze uczestnictwo w kursie
+czyni Was w sposób naturalny liderami,
+05:08 agentami zmian.
+05:10 Lider to też sprawny komunikator.
+05:14 Lider projektu jest odpowiedzialny
+za skuteczną komunikację na temat wdrożenia AI.
+05:19 Musi regularnie informować pracowników
+o postępach projektu,
+05:23 wyjaśniać cele i korzyści zmiany
+oraz odpowiadać na pytania i obawy.
+05:29 Komunikacja powinna być
+transparentna i angażująca.
+05:33 Wreszcie lider to osoba rozwiązująca problemy.
+05:36 Lider musi być gotowy
+do rozwiązania problemów i konfliktów,
+05:40 które mogą pojawić się w trakcie wdrażania AI.
+05:43 Powinien aktywnie monitorować przebieg projektu
+i identyfikować potencjalne ryzyka.
+05:50 Ważne jest, aby lider potrafił podejmować
+szybkie i skuteczne decyzje.
+05:57 Wróćmy do znanego już nam przypadku firmy eBlink
+06:01 i prześledźmy,
+jak powinien zachować się dobry lider zmiany.
+06:06 Pierwsze zadanie to kreowanie wizji i komunikacja.
+06:10 Teraz zamiast odgórnego ogłoszenia
+o wdrożeniu chatbota bez wyjaśnień,
+06:16 powinno być działanie nakierowane
+na skuteczne przekazanie zamysłu właścicieli.
+06:21 Po pierwsze, powinno być zorganizowane
+spotkanie ze wszystkimi pracownikami.
+06:28 Lider, na przykład jeden z właścicieli,
+zaprasza na spotkanie z całym zespołem eBlinku.
+06:34 Zamiast suchego komunikatu
+przedstawia wizję firmy,
+06:37 w której chatbot jest narzędziem
+wspierającym pracowników, a nie ich zastępujących.
+06:43 Wizja ta mogłaby brzmieć – chcemy, aby eBlink
+był znany nie tylko z szybkiej,
+06:48 ale i z najbardziej spersonalizowanej
+obsługi klienta w branży.
+06:52 Chatbot pomoże nam obsłużyć rutynowe zapytania,
+a Wy, drodzy pracownicy,
+06:57 będziecie mogli skupić się
+na budowaniu prawdziwych relacji z klientami,
+07:02 doradzaniu im i rozwiązywaniu ich problemów.
+07:06 Jedno spotkanie zazwyczaj nie wystarczy.
+07:08 Potrzebne są regularne newslettery i maile.
+07:12 Lider wysyła regularne aktualizacje,
+np. co tydzień,
+07:15 dotyczące postępu we wdrożeniu,
+dzieląc się sukcesami,
+07:19 wyzwaniami i planami na przyszłość.
+07:22 Komunikacja jest dwukierunkowa.
+07:25 Zachęca do zadawania pytań i zgłaszania uwag.
+07:29 Bardzo użyteczna będzie też tablica wizji.
+07:32 W widocznym miejscu w biurze
+umieszczona jest tablica,
+07:35 na której wizualizowane są cele wdrożenia
+korzyści dla firmy i dla pracowników,
+07:41 a także etapy realizacji projektu.
+07:44 Należy pamiętać, że kluczem udanej komunikacji
+jest transparentność.
+07:49 Uczciwe przedstawianie wyzwań.
+07:52 Zamiast ukrywania trudności,
+lider otwarcie mówi o potencjalnych problemach
+07:57 i sposobach ich rozwiązywania.
+08:00 Sama komunikacja wizji
+nie pociągnie ludzi do działania.
+08:04 Potrzebne jest jeszcze
+budowanie poczucia potrzeby zmiany.
+08:08 I tak, zamiast ignorowania zmian
+w sposobie obsługi klienta w całej branży,
+08:14 lider eBlink powinien zadbać
+o liczbową prezentację danych.
+08:19 Przedstawia zespołowi konkretne dane
+ilustrujące problemy w obsłudze klienta,
+08:24 np. rosnący czas oczekiwania na odpowiedź,
+08:27 spadek satysfakcji klientów,
+np. na podstawie ankiet,
+08:31 wzrost liczby negatywnych opinii
+w mediach społecznościowych
+08:34 czy rosnące koszty utrzymania zespołu obsługi,
+przy jednoczesnym spadku sprzedaży.
+08:41 Przekaz ten wzmocni też głos klienta.
+08:45 Lider dzieli się z zespołem
+autentycznymi opiniami klientów,
+08:49 oczywiście anonimowymi,
+które pokazują ich problemy.
+08:53 Mogą być to cytaty z e-maili,
+komentarze z mediów społecznościowych,
+08:58 a nawet nagrania rozmów telefonicznych,
+oczywiście za zgodą klientów.
+09:03 Dobrze jest też odnieść się
+do sposobu działania rywali.
+09:07 Analizując konkurencję, lider prezentuje,
+09:10 jak konkurencyjne firmy wykorzystują chatboty
+do usprawniania obsługi klienta,
+09:16 podkreślając, że eBlink
+musi się rozwijać, aby nie zostać w tyle.
+09:20 Nie chodzi o straszenie konkurencją,
+ale o pokazanie, że zmiana jest niezbędna
+09:26 dla przetrwania i rozwoju firmy.
+09:28 Aby wykrzesać wolę działania wśród pracowników,
+można też zorganizować warsztaty burza mózgów.
+09:34 Są to organizowane przez lidera warsztaty,
+09:37 na których pracownicy sami mogą
+zidentyfikować problemy w obecnym systemie obsługi
+09:43 i zaproponować innowacyjne rozwiązania.
+09:46 To buduje poczucie
+współodpowiedzialności za zmianę.
+09:50 Lider musi być wrażliwy na postawy
+i zachowanie swoich pracowników,
+09:55 dlatego powinien zrozumieć
+i odpowiednio reagować na obawy pracowników.
+10:00 I tak, zamiast ignorowania obaw pracowników
+i postawienia ich przed faktem dokonanym,
+10:06 lider w eBlink powinien za pomocą
+anonimowych ankiet poznać obawy pracowników,
+10:12 ich oczekiwania
+i sugestie dotyczące wdrożenia chatbota.
+10:17 Pytania powinny być otwarte,
+10:20 np. czego najbardziej obawiasz się
+w związku z wdrożeniem chatbota?
+10:24 Jakie umiejętności chciałbyś rozwinąć,
+aby lepiej radzić sobie z nowymi zadaniami.
+10:29 Nie powinien też stronić od indywidualnych rozmów.
+10:33 Lider przeprowadza indywidualne rozmowy
+z każdym pracownikiem działu obsługi klienta,
+10:38 aby wysłuchać ich obaw
+i odpowiedzieć na pytania.
+10:43 Ważne jest, aby te rozmowy były prowadzone
+w atmosferze zaufania i otwartości.
+10:49 Dla wzmocnienia
+otwartości firmy na głos pracowników,
+10:53 warto zorganizować w eBlink grupy dyskusyjne.
+10:58 To lider organizuje małe grupy dyskusyjne,
+11:00 w których pracownicy mogą swobodnie
+wymieniać się swoimi obawami i spostrzeżeniami.
+11:06 Dobrym rozwiązaniem
+jest też skrzynka pytań i odpowiedzi.
+11:10 Lider tworzy fizyczną lub wirtualną skrzynkę,
+11:13 do której pracownicy mogą anonimowo
+wrzucać swoje pytania i wątpliwości.
+11:18 Lider regularnie
+odpowiada na te pytania publicznie,
+11:21 np. na spotkaniach zespołu lub w biuletynie.
+11:26 Uzyskane opinie i obawy
+lider powinien wykorzystać podczas wspierania
+11:31 i motywowania pracowników.
+11:33 I tak zamiast braku szkoleń
+i wsparcia po wdrożeniu chatbota,
+11:37 lider w eBlink powinien zadbać
+o kompleksowe szkolenia.
+11:42 Lider organizuje profesjonalne szkolenia
+dla pracowników z obsługi chatbota,
+11:46 obejmujące zarówno
+aspekty obsługi panelu administracyjnego,
+11:52 jak i miękkie – komunikacja z klientami,
+przejmowanie rozmów od chatbota.
+11:59 Wspierać pracowników może też system mentorów.
+12:03 Lider wyznacza doświadczonych pracowników,
+na przykład agentów zmiany,
+12:07 którzy będą mentorami
+dla swoich kolegów i koleżanek,
+12:11 pomagając im w adaptacji do nowego narzędzia.
+12:15 Trzeba też zadbać o wsparcie techniczne.
+12:19 Lider zapewnia pracownikom
+stały dostęp do wsparcia technicznego
+12:23 ze strony dostawcy chatbota
+lub zewnętrznego działu IT.
+12:27 Lider musi budować motywację pracowników
+poprzez system nagród i wyróżnień.
+12:34 Lider wprowadza system nagród
+i wyróżnień dla tych pracowników,
+12:37 którzy aktywnie angażują się we wdrożenie,
+12:40 osiągają dobre wyniki w obsłudze chatbota
+lub zgłaszają innowacyjne pomysły.
+12:47 Nagrody mogą być zarówno finansowe,
+np. premie, jak i niefinansowe,
+12:52 np. dodatkowe dni wolne od pracy, vouchery.
+12:57 Mało co tak motywuje ludzi do działań
+jak świętowanie sukcesów.
+13:03 Lider regularnie celebruje
+małe sukcesy związane z wdrożeniem,
+13:07 np. osiągnięcie określonego
+wskaźnika satysfakcji klientów
+13:11 czy skrócenie czasu odpowiedzi,
+13:14 aby podtrzymać motywację zespołu.
+13:18 Dla wielu pracowników
+możliwość rozwoju będzie najlepszym motywatorem.
+13:23 Lider pokazuje pracownikom, że wdrożenie chatbota
+13:27 to dla nich szansa na zdobycie nowych,
+cennych umiejętności i rozwój zawodowy.
+13:33 Na przykład szkolenia z zakresu analizy danych,
+komunikacji, zarządzania projektami.
+13:40 Jak widzicie, te działania pokazują,
+że lider aktywnie zarządza zmianą,
+13:44 słucha pracowników i dba o ich potrzeby.
+13:47 To klucz do sukcesu każdego wdrożenia,
+nie tylko technologicznego.
+13:55 Wdrożenie zmiany
+wymaga nie tylko dobrego przygotowania,
+13:59 ale także szczegółowego zaplanowania,
+co i kiedy będziemy robili.
+14:03 Ważne jest,
+abyśmy stworzyli sobie harmonogram wdrożenia,
+14:08 czyli uporządkowany zakres działań na osi czasu.
+14:12 Nie zapominajmy,
+że w harmonogramie powinny znaleźć się
+14:16 zarówno czynności
+odpowiadające za techniczną stronę wdrożenia,
+14:20 jak również te
+związane z przeprowadzeniem ludzi przez zmiany.
+14:24 Klasyczny harmonogram projektu
+składa się z rozpoczęcia, planowania,
+14:28 projektowania, opracowania i wdrożenia projektu.
+14:31 Podczas rozpoczęcia
+podejmujemy decyzję o wdrożeniu AI
+14:35 i powołujemy zespół odpowiedzialny za wdrożenie.
+14:39 Wtedy też ustalamy cele wdrożenia narzędzi AI.
+14:42 Potem następuje planowanie.
+14:45 Szczegółowe wyróżnienie czynności,
+które mają nas doprowadzić do celu,
+14:50 a w fazie projektowania
+tworzymy szczegóły rozwiązań,
+14:53 które będą opracowywane w kolejnym kroku.
+14:57 Równolegle z początkiem projektu
+powinniśmy uruchomić działania
+15:01 związane z przygotowaniem ludzi do zmiany.
+15:04 Powinniśmy poznać ich obawy,
+zaplanować szczegóły komunikacji,
+15:08 szkoleń i przeciwdziałania oporem,
+15:11 tak aby podczas projektowania
+można było wdrażać je w życie.
+15:16 Wtedy równolegle
+pracujemy nad technologią i ludźmi,
+15:19 aby byli gotowi do pełnego wdrożenia.
+15:23 Posiadanie harmonogramu
+ułatwia monitorować ryzyko.
+15:27 Mimo szczegółowego planowania
+zawsze istnieje ryzyko niepowodzenia,
+15:31 dlatego konieczne jest
+stałe monitorowanie przebiegu projektu
+15:36 i identyfikowanie potencjalnych zagrożeń.
+15:39 W tym odchyleń od planów na osi czasu.
+15:42 Pamiętajmy,
+że każdą zmianę trzeba utrwalić, zakorzenić,
+15:45 aby stała się normą w codziennej pracy.
+15:49 Dlatego utrwalanie zmiany
+możemy osiągnąć przez świętowanie sukcesów,
+15:54 nagradzanie wyróżniających się pracowników
+i formułowanie nowych norm pracy.
+16:02 Przedstawię Wam kilka przykładów
+i pomysłów na utrwalanie zmiany,
+16:07 które możecie
+z powodzeniem wykorzystać w Waszej praktyce.
+16:10 Zacznijmy od wspólnego świętowania sukcesów.
+16:14 Regularne świętowanie
+sukcesów związanych z wdrożeniem AI,
+16:18 poprawia spójność zespołu
+i buduje większe zaangażowanie.
+16:23 Można organizować spotkania,
+na których prezentowane są osiągnięcia
+16:27 i nagradzani są wyróżniający się pracownicy.
+16:30 Takie świętowanie
+może przyjmować postać comiesięcznych spotkań,
+16:34 na których prezentowane są
+konkretne przykłady oszczędności kosztów,
+16:38 poprawy jakości lub nowych kompetencji
+uzyskanych dzięki wdrożeniu AI.
+16:44 Utrwalanie zmiany następuje też poprzez
+formułowanie nowych norm pracy i standardów.
+16:51 Wprowadzanie nowych norm pracy i standardów,
+które uwzględniają wykorzystanie AI,
+16:56 pomaga w utrwalaniu zmiany.
+16:59 Należy zdefiniować jasne oczekiwania
+17:01 dotyczące sposobu wykorzystania AI
+w codziennych zadaniach ludzi.
+17:05 Aby to zrealizować,
+należy zaktualizować regulaminy pracy
+17:09 i procedur wewnętrznych,
+aby uwzględnić wykorzystanie narzędzi AI.
+17:15 Kolejny sposób na utrwalenie zmiany
+to systemy motywacyjne.
+17:20 Wprowadzenie nowych systemów motywacyjnych,
+17:22 które nagradzają pracowników
+za efektywne wykorzystanie AI,
+17:27 może przyczynić się do utrwalenia zmiany.
+17:30 Można stosować premie,
+nagrody rzeczowe lub inne formy uznania.
+17:35 Jako przykład można tu podać
+wprowadzenie systemu premiowego,
+17:39 który nagradza pracowników za oszczędności kosztów
+17:43 lub poprawę jakości pracy dzięki wykorzystaniu AI.
+17:48 Nie zapominajmy też o monitorowaniu i feedbacku.
+17:52 Regularne monitorowanie efektów wdrożenia AI
+i zbieranie feedbacku od pracowników
+17:58 pozwala na bieżąco
+wprowadzać działania korygujące.
+18:01 Należy analizować dane dotyczące efektywności,
+jakości i satysfakcji pracowników.
+18:07 Wprowadzenie systemu regularnych ankiet,
+które pozwalają na zbieranie
+18:12 opinii pracowników na temat
+wykorzystania AI w ich pracy,
+18:15 jest dobrym przykładem
+monitoringu procesu wdrażania zmiany.
+18:21 Ze względu na wprowadzane zmiany podczas wdrożenia
+warto zaplanować szkolenia utrwalające.
+18:28 Organizacja cyklicznych szkoleń
+przypominających i aktualizujących
+18:32 wiedzę na temat wykorzystania AI
+będzie utrwalała nowy sposób pracy.
+18:38 Ważną rolę w utrwalaniu zmian
+odgrywa mentoring i wsparcie.
+18:43 Ustanowienie programów mentoringowych,
+18:45 w których doświadczeni użytkownicy AI
+wspierają mniej doświadczonych kolegów,
+18:50 pozwoli docenić wyróżniających się pracowników
+i rozwiąże problemy mniej zaawansowanych.
+18:57 Dochodzimy do końca naszych rozważań.
+19:00 Proszę pamiętać,
+że wdrożenie AI to nie tylko kwestia technologii,
+19:05 ale przede wszystkim kwestia zarządzania zmianą,
+a lider AI odgrywa kluczową rolę w tym procesie.
+19:12 Poznany wcześniej model ADKAR
+stanowi skuteczne narzędzie do planowania,
+19:17 wdrażania i monitorowania inicjatyw zmian.
+19:20 Omawiane treści wielokrotnie podkreślały,
+że efektywna komunikacja, prowadzenie projektu,
+19:26 utrwalanie zmian i systematyczny pomiar efektów
+są niezbędne do sukcesu wdrożenia AI.
+19:33 Zachęcam Was do wdrażania sztucznej inteligencji
+w swoich organizacjach,
+19:37 dzielenia się swoimi doświadczeniami
+i uczenia się od innych.
+19:41 Na tym skorzystają wszyscy – my klienci,
+Wy pracownicy i Wasze firmy.

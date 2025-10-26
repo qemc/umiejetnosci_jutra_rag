@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Voice Changer.txt",
+    "chunks_number": 2,
+    "segments_source_count": 23
+  },
+  "chunking_config": {
+    "initial_segments": 23,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "Wyobraź sobie, że mówisz coś raz, a potem to samo zdanie wypowiada kobieta z ciepłym głosem, mężczyzna z angielskim akcentem, a nawet zupełnie wymyślona postać głosowa, która brzmi jak z bajki, ale mówi Twoje słowa. To właśnie Voice Changer – narzędzie Eleven Labs, które zamienia Twoje nagrania audio, mówione, w nowy głos. Z tą samą treścią, z tą samą intonacją, ale w zupełnie nowym brzmieniu. Jak działa Voice Changer? Nagrywasz się, może być to rozmowa, monolog, fragment kursu, live, wideo z TikToka, podcast. Wrzucasz nagranie do Voice Changer jako plik MP3, WAV lub jakiś inny. Wybierasz głos docelowy, może to być dowolny głos z biblioteki, profesjonalny voice clone, czyli np. Twój głos, lub głos zaprojektowany specjalnie na potrzeby kampanii. Nasz system przekształca twoją mowę w tę samą treść, tylko z innym głosem. To nie jest klasyczny syntezator. Voice Changer zachowuje tempo, rytm, intencje mówcy, więc efekt końcowy brzmi naturalnie, jakby nowy głos naprawdę powiedział to samo. Co to daje? Możesz stworzyć wiele wersji tej samej wypowiedzi. Możesz odzyskać nieudane nagranie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 22.0,
+          "text": "Wyobraź sobie, że mówisz coś raz, a potem to samo zdanie wypowiada kobieta z ciepłym głosem, mężczyzna z angielskim akcentem, a nawet zupełnie wymyślona postać głosowa, która brzmi jak z bajki, ale mówi Twoje słowa."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 31.0,
+          "text": "To właśnie Voice Changer – narzędzie Eleven Labs, które zamienia Twoje nagrania audio, mówione, w nowy głos."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 37.0,
+          "text": "Z tą samą treścią, z tą samą intonacją, ale w zupełnie nowym brzmieniu."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 39.0,
+          "text": "Jak działa Voice Changer?"
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 47.0,
+          "text": "Nagrywasz się, może być to rozmowa, monolog, fragment kursu, live, wideo z TikToka, podcast."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 52.0,
+          "text": "Wrzucasz nagranie do Voice Changer jako plik MP3, WAV lub jakiś inny."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 65.0,
+          "text": "Wybierasz głos docelowy, może to być dowolny głos z biblioteki, profesjonalny voice clone, czyli np. Twój głos, lub głos zaprojektowany specjalnie na potrzeby kampanii."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 71.0,
+          "text": "Nasz system przekształca twoją mowę w tę samą treść, tylko z innym głosem."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 74.0,
+          "text": "To nie jest klasyczny syntezator."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 85.0,
+          "text": "Voice Changer zachowuje tempo, rytm, intencje mówcy, więc efekt końcowy brzmi naturalnie, jakby nowy głos naprawdę powiedział to samo."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 86.0,
+          "text": "Co to daje?"
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 89.0,
+          "text": "Możesz stworzyć wiele wersji tej samej wypowiedzi."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 93.0,
+          "text": "Możesz odzyskać nieudane nagranie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 135.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:15",
+      "text": "Zamienisz swój chropowaty głos z porannego Zooma w gładką narrację. Masz nagrany głos z telefonu? Zamień go w bardziej wyrazistą wersję. Na przykład głos lektora, influencera, eksperta. Bez konieczności nagrywania od nowa. Możesz usunąć barierę głosu, jeśli nie lubisz brzmienia swojego głosu. Voice Changer zrobi to wszystko za Ciebie. Voice Changer to sposoby na mówienie inaczej, z większą swobodą imitacji i zabawą. Możesz brzmieć jak ty albo jak ktoś zupełnie inny. I to jest w porządku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 98.0,
+          "text": "Zamienisz swój chropowaty głos z porannego Zooma w gładką narrację."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 100.0,
+          "text": "Masz nagrany głos z telefonu?"
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 103.0,
+          "text": "Zamień go w bardziej wyrazistą wersję."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 107.0,
+          "text": "Na przykład głos lektora, influencera, eksperta."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 110.0,
+          "text": "Bez konieczności nagrywania od nowa."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 116.0,
+          "text": "Możesz usunąć barierę głosu, jeśli nie lubisz brzmienia swojego głosu."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 119.0,
+          "text": "Voice Changer zrobi to wszystko za Ciebie."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 126.0,
+          "text": "Voice Changer to sposoby na mówienie inaczej, z większą swobodą imitacji i zabawą."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 130.0,
+          "text": "Możesz brzmieć jak ty albo jak ktoś zupełnie inny."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 135.0,
+          "text": "I to jest w porządku."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Automatyzacja jako umiejętność jutra",
+    "video_name": "Scenariusz #1_ Automatyczna obsługa formularzy kontaktowych.txt",
+    "chunks_number": 6,
+    "segments_source_count": 58
+  },
+  "chunking_config": {
+    "initial_segments": 58,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 82.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:22",
+      "text": "Interfejs Make jest niezwykle prosty. Cała magia dzieje się na tej dużej, pustej przestrzeni, którą nazywamy scenariuszem. To tutaj będziemy budować nasze automatyzacje. Zaczniemy od czegoś bardzo prostego, żebyście poczuli jego moc. Zbudujmy system, który automatycznie wyśle maila po wypełnieniu formularza Google Forms. Zaczynamy od stworzenia nowego scenariusza. Pierwszą rzeczą, którą musimy zdefiniować jest tak zwany trigger, czyli zdarzenie, które uruchomi całą naszą automatyzację. W naszym przypadku będzie to nowe zgłoszenie w formularzu Google. Wybieramy więc Watch Responses. Make teraz poprosi nas o połączenie z kontem Google i wybranie konkretnego formularza. W tym celu klikam po prostu przycisk Create a connections.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 8.0,
+          "text": "Interfejs Make jest niezwykle prosty."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 14.0,
+          "text": "Cała magia dzieje się na tej dużej, pustej przestrzeni, którą nazywamy scenariuszem."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 17.0,
+          "text": "To tutaj będziemy budować nasze automatyzacje."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 21.0,
+          "text": "Zaczniemy od czegoś bardzo prostego, żebyście poczuli jego moc."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 28.0,
+          "text": "Zbudujmy system, który automatycznie wyśle maila po wypełnieniu formularza Google Forms."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 31.0,
+          "text": "Zaczynamy od stworzenia nowego scenariusza."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 40.0,
+          "text": "Pierwszą rzeczą, którą musimy zdefiniować jest tak zwany trigger, czyli zdarzenie, które uruchomi całą naszą automatyzację."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 45.0,
+          "text": "W naszym przypadku będzie to nowe zgłoszenie w formularzu Google."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 53.0,
+          "text": "Wybieramy więc Watch Responses."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 58.0,
+          "text": "Make teraz poprosi nas o połączenie z kontem Google i wybranie konkretnego formularza."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 82.0,
+          "text": "W tym celu klikam po prostu przycisk Create a connections."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 82.0,
+      "end_seconds": 169.0,
+      "start_time": "00:01:22",
+      "end_time": "00:02:49",
+      "text": "Ja mam już przygotowany prosty formularz „Zapis na webinar”. Make znalazł mój formularz i zidentyfikował jego numer ID. Trigger jest już gotowy. Teraz musimy dodać akcję, czyli to, co ma się wydarzyć po otrzymaniu zgłoszenia. Przez zgłoszenie rozumiemy nowy wypełniony formularz, który pojawił się w naszym Google Forms. W tym celu dodajemy kolejny klocek naszego scenariusza, czyli Gmail z akcją Send Email. I teraz najważniejsza część. Musimy połączyć dane z formularza z treścią naszego maila. I to nazywa się mapowaniem. W polu odbiorcy zamiast wpisywać adres ręcznie, wybieramy dynamiczną wartość z naszego formularza.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 100.0,
+          "text": "Ja mam już przygotowany prosty formularz „Zapis na webinar”."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 111.0,
+          "text": "Make znalazł mój formularz i zidentyfikował jego numer ID."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 113.0,
+          "text": "Trigger jest już gotowy."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 119.0,
+          "text": "Teraz musimy dodać akcję, czyli to, co ma się wydarzyć po otrzymaniu zgłoszenia."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 133.0,
+          "text": "Przez zgłoszenie rozumiemy nowy wypełniony formularz, który pojawił się w naszym Google Forms."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 146.0,
+          "text": "W tym celu dodajemy kolejny klocek naszego scenariusza, czyli Gmail z akcją Send Email."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 148.0,
+          "text": "I teraz najważniejsza część."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 152.0,
+          "text": "Musimy połączyć dane z formularza z treścią naszego maila."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 155.0,
+          "text": "I to nazywa się mapowaniem."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 169.0,
+          "text": "W polu odbiorcy zamiast wpisywać adres ręcznie, wybieramy dynamiczną wartość z naszego formularza."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 169.0,
+      "end_seconds": 258.0,
+      "start_time": "00:02:49",
+      "end_time": "00:04:18",
+      "text": "W temacie wpisujemy „Dziękujemy za dołączenie na webinar”. A w polu Content możemy wpisać dowolną treść i możemy ją spersonalizować. Podam Wam przykład. Przygotowując temat czy treść maila, znowu sięgamy po dane z formularza i wstawiamy poszczególne bąbelki, po to żeby operować zmiennymi. I w tak przygotowanym scenariuszu mamy następujący flow. W momencie, kiedy pojawi się nowa odpowiedź w formularzu, zostanie uruchomiony następny klocek, czyli wysyłka e-maila z mojego konta, do osoby, która się zapisała, lekko spersonalizowana. Mamy ten sam temat, natomiast w treści zwracamy się po imieniu, o ile w formularzu, tak jak tu widzicie, poprosiłem również o wskazanie imienia i nazwiska. Przetestujmy więc teraz ten prosty scenariusz. W pierwszej kolejności wypełnię formularz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 180.0,
+          "text": "W temacie wpisujemy „Dziękujemy za dołączenie na webinar”."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 187.0,
+          "text": "A w polu Content możemy wpisać dowolną treść i możemy ją spersonalizować."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 205.0,
+          "text": "Podam Wam przykład."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 218.0,
+          "text": "Przygotowując temat czy treść maila, znowu sięgamy po dane z formularza i wstawiamy poszczególne bąbelki, po to żeby operować zmiennymi."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 223.0,
+          "text": "I w tak przygotowanym scenariuszu mamy następujący flow."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 238.0,
+          "text": "W momencie, kiedy pojawi się nowa odpowiedź w formularzu, zostanie uruchomiony następny klocek, czyli wysyłka e-maila z mojego konta, do osoby, która się zapisała, lekko spersonalizowana."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 250.0,
+          "text": "Mamy ten sam temat, natomiast w treści zwracamy się po imieniu, o ile w formularzu, tak jak tu widzicie, poprosiłem również o wskazanie imienia i nazwiska."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 254.0,
+          "text": "Przetestujmy więc teraz ten prosty scenariusz."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 258.0,
+          "text": "W pierwszej kolejności wypełnię formularz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 258.0,
+      "end_seconds": 343.0,
+      "start_time": "00:04:18",
+      "end_time": "00:05:43",
+      "text": "Wchodzę więc w Formularz Google. Wypełniam formularz i zapisuje się. Widzicie, że odpowiedź spłynęła do formularza. Make wykonał cały scenariusz. Możecie w każdym momencie podglądnąć poszczególny klocek, czy wykonał dane zadanie. W przypadku Google Forms miał pobrać najnowszy rekord. Tu możecie zawsze podejrzeć poszczególne wartości. Możemy zawsze przetestować i odpalić pojedynczy moduł. Nie musimy całego scenariusza testować od razu. W podglądzie widzimy, czy wysłał maila, jakie parametry użył. Widzimy tutaj, że poprawnie zastosował adresata, stworzył treść maila. Podglądnijmy więc teraz, czy w mojej skrzynce faktycznie czeka potwierdzenie. W tym wypadku wypełniłem to swoimi danymi, swoim mailem, więc wysłałem maila do siebie. Ale pamiętajcie, to jest na potrzeby testu. Przechodzę więc do skrzynki i proszę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 267.0,
+          "text": "Wchodzę więc w Formularz Google."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 276.0,
+          "text": "Wypełniam formularz i zapisuje się."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 281.0,
+          "text": "Widzicie, że odpowiedź spłynęła do formularza."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 284.0,
+          "text": "Make wykonał cały scenariusz."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 290.0,
+          "text": "Możecie w każdym momencie podglądnąć poszczególny klocek, czy wykonał dane zadanie."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 295.0,
+          "text": "W przypadku Google Forms miał pobrać najnowszy rekord."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 300.0,
+          "text": "Tu możecie zawsze podejrzeć poszczególne wartości."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 304.0,
+          "text": "Możemy zawsze przetestować i odpalić pojedynczy moduł."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 308.0,
+          "text": "Nie musimy całego scenariusza testować od razu."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 314.0,
+          "text": "W podglądzie widzimy, czy wysłał maila, jakie parametry użył."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 323.0,
+          "text": "Widzimy tutaj, że poprawnie zastosował adresata, stworzył treść maila."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 329.0,
+          "text": "Podglądnijmy więc teraz, czy w mojej skrzynce faktycznie czeka potwierdzenie."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 337.0,
+          "text": "W tym wypadku wypełniłem to swoimi danymi, swoim mailem, więc wysłałem maila do siebie."
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 340.0,
+          "text": "Ale pamiętajcie, to jest na potrzeby testu."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 343.0,
+          "text": "Przechodzę więc do skrzynki i proszę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 343.0,
+      "end_seconds": 432.0,
+      "start_time": "00:05:43",
+      "end_time": "00:07:12",
+      "text": "W mojej skrzynce czeka już automatycznie wygenerowany, spersonalizowany mail. Zobaczyliście, że w niecałe 3 minuty zbudowaliśmy w pełni działającą, prostą, ale wciąż automatyzację, która potrafi zaoszczędzić trochę czasu. I teraz na koniec najważniejsze, zapisujemy naszą automatyzację. Ona wyświetla się w naszej liście scenariuszy i możemy ją aktywować. Oraz ustalić interwał. Wspominam o tym, ponieważ Make ma swoje ograniczenia. Prawdopodobnie do webinaru, zapisów na webinar, być może lepszym rozwiązaniem byłoby użyć dedykowanego rozwiązania pod to. Mówię o tym dlatego, że Make działa na zasadzie interwałów. To znaczy minimalny interwał, kiedy Make uruchamia się i sprawdza, czy w naszym Google Forms, czy w innej aplikacji nie pojawił się wspomniany trigger, to jest 15 minut. Co to oznacza? To oznacza, że w najlepszym scenariuszu, co 15 minut próbkowany jest nasz Google Forms, czy nie pojawiła się tam nowa odpowiedź.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 349.0,
+          "text": "W mojej skrzynce czeka już automatycznie wygenerowany, spersonalizowany mail."
+        },
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 360.0,
+          "text": "Zobaczyliście, że w niecałe 3 minuty zbudowaliśmy w pełni działającą, prostą, ale wciąż automatyzację, która potrafi zaoszczędzić trochę czasu."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 377.0,
+          "text": "I teraz na koniec najważniejsze, zapisujemy naszą automatyzację."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 384.0,
+          "text": "Ona wyświetla się w naszej liście scenariuszy i możemy ją aktywować."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 388.0,
+          "text": "Oraz ustalić interwał."
+        },
+        {
+          "start_seconds": 388.0,
+          "end_seconds": 392.0,
+          "text": "Wspominam o tym, ponieważ Make ma swoje ograniczenia."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 401.0,
+          "text": "Prawdopodobnie do webinaru, zapisów na webinar, być może lepszym rozwiązaniem byłoby użyć dedykowanego rozwiązania pod to."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 406.0,
+          "text": "Mówię o tym dlatego, że Make działa na zasadzie interwałów."
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 420.0,
+          "text": "To znaczy minimalny interwał, kiedy Make uruchamia się i sprawdza, czy w naszym Google Forms, czy w innej aplikacji nie pojawił się wspomniany trigger, to jest 15 minut."
+        },
+        {
+          "start_seconds": 420.0,
+          "end_seconds": 421.0,
+          "text": "Co to oznacza?"
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 432.0,
+          "text": "To oznacza, że w najlepszym scenariuszu, co 15 minut próbkowany jest nasz Google Forms, czy nie pojawiła się tam nowa odpowiedź."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 432.0,
+      "end_seconds": 446.0,
+      "start_time": "00:07:12",
+      "end_time": "00:07:26",
+      "text": "Nie ma więc gwarancji, że będzie to system, w którym od razu uczestnik czy ktoś kto zapisuje się, otrzymuje takiego maila. Więc przypominam znów, że w tym module chcemy Wam pokazać pewne możliwości Make'a oraz zainspirować Was do tworzenia własnych automatyzacji i eksperymentowania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 432.0,
+          "end_seconds": 441.0,
+          "text": "Nie ma więc gwarancji, że będzie to system, w którym od razu uczestnik czy ktoś kto zapisuje się, otrzymuje takiego maila."
+        },
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 446.0,
+          "text": "Więc przypominam znów, że w tym module chcemy Wam pokazać pewne możliwości Make'a oraz zainspirować Was do tworzenia własnych automatyzacji i eksperymentowania."
+        }
+      ]
+    }
+  ]
+}

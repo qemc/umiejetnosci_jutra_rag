@@ -1,0 +1,107 @@
+00:05 Porozmawiajmy o bezpieczeństwie.
+00:09 Sztuczna inteligencja potrafi dziś wiele.
+00:12 Może mówić twoim głosem,
+tłumaczyć w locie na inny język,
+00:17 opowiadać historie,
+prowadzić narrację, ale z wielką mocą.
+00:23 No wiesz, bo głos to coś więcej niż dźwięk.
+00:27 To tożsamość, zaufanie, wiarygodność.
+00:31 Dlatego w Eleven Labs od początku istnienia firmy
+budujemy swoją technologię na trzech filarach.
+00:38 Bezpieczeństwo, przejrzystość, etyka.
+00:43 W Eleven Labs istnieje jasna polityka
+zero tolerancji wobec nadużyć.
+00:48 Zakazane są próby generacji,
+które służą dezinformacji,
+00:53 nienawiści, przemocy lub oszustwom.
+00:56 Nie zgadzamy się na generowanie rzeczy,
+00:58 które naruszają prawa autorskie
+lub prawa do wizerunku.
+01:03 Oraz takich, które mogą prowadzić
+do manipulacji emocjonalnej lub psychicznej.
+01:07 Na przykład fake newsy z głosem eksperta.
+01:11 Krótko mówiąc, nie możesz wygenerować
+wypowiedzi w stylu Morgana Freemana
+01:16 i opublikować jej tak, jakby była prawdziwa.
+01:19 Nie możesz udawać znanej osoby nawet dla zabawy,
+01:23 jeśli robisz to bez zgody.
+01:26 Pamiętaj, że musisz mieć
+zgodę osoby, której głos klonujesz.
+01:30 Musisz jasno oznaczać,
+że głos jest wygenerowany AI,
+01:35 gdy używasz go publicznie.
+01:37 Musisz korzystać z platformy
+zgodnie z jej przeznaczeniem.
+01:40 Do narracji, podcastów,
+dubbingu, edukacji – nie do manipulacji.
+01:46 W Eleven Labs obowiązuje regulamin
+oraz warunki korzystania,
+01:50 z którymi każdy użytkownik musi się zapoznać
+i je zaakceptować.
+01:56 A jak Eleven Labs chroni Ciebie i innych?
+01:58 AI Speech Classifier to nasze własne narzędzie,
+02:02 które potrafi
+z bardzo wysoką dokładnością rozpoznać,
+02:05 czy dany głos został wygenerowany przez AI,
+02:09 nawet jeśli brzmi naturalnie.
+02:11 Dzięki temu możliwe
+jest wykrywanie nadużyć, np. podszywania się.
+02:16 Możliwy jest audyt materiałów audio.
+02:19 Ochrona osób,
+których głosy mogą być wykorzystywane nielegalnie.
+02:24 Narzędzie to jest stale aktualizowane.
+02:27 Możesz z niego korzystać bezpośrednio
+02:30 i za darmo
+oraz działa w tle jako system prewencji.
+02:34 Każdy użytkownik,
+który chce tworzyć klony głosu,
+02:37 musi przejść proces weryfikacji,
+02:40 potwierdzenie zgody głosowej
+lub ręczne sprawdzenie przez zespół.
+02:45 Wszystkie projekty mogą być objęte moderacją,
+02:49 np. jeśli zgłoszona zostanie próba nadużycia.
+02:52 Eleven Labs
+stosuje automatyczne i manualne filtry,
+02:57 które blokują lub oznaczają podejrzane działania.
+03:01 Eleven Labs działa zgodnie
+z najwyższymi standardami branży technologicznej
+03:05 i przepisami dotyczącymi ochrony danych osobowych.
+03:09 Posiadamy zgodność z RODO,
+wdrożone są procedury bezpieczeństwa danych.
+03:15 Posiadamy certyfikowaną infrastrukturę chmurową
+z mechanizmami szyfrowania dostępu.
+03:21 Prowadzimy też audyty
+i testy penetracyjne systemów.
+03:25 Dzięki temu możesz spokojnie pracować
+z treściami wrażliwymi,
+03:29 np. dla klientów korporacyjnych,
+edukacji czy medycyny.
+03:34 Na poziomie globalnym Eleven Labs
+wprowadza listę nazwisk, postaci i głosów,
+03:40 które są wyłączone z użycia.
+03:42 Są to m.in. politycy i urzędnicy państwowi,
+by uniknąć dezinformacji.
+03:48 Aktorzy i celebryci,
+którzy nie wyrazili zgody.
+03:52 Osoby, których głos był już wcześniej nadużywany.
+03:55 To oznacza, że nawet jeśli
+spróbujesz wygenerować te głosy,
+04:00 system nie pozwoli Ci tego zrobić.
+04:02 A jak możesz pomóc dbać o bezpieczeństwo?
+04:06 Ty też jesteś częścią
+tej odpowiedzialnej społeczności.
+04:10 Zgłaszaj nadużycia.
+04:12 Oznaczaj głosy jako AI generated w publikacjach.
+04:17 Ucz innych jako pionier,
+lider, edukator, twórca.
+04:21 AI to potężne narzędzie,
+04:24 ale największe wrażenie robi wtedy,
+gdy używasz go mądrze.
+04:28 Zaufanie nie buduje się samym głosem.
+04:32 Buduje się odpowiedzialnością.
+04:35 Eleven Labs to firma,
+która od początku łączy innowacje z etyką
+04:40 i udowadnia, że AI
+może być bezpieczna, przejrzysta i ludzka.
+04:45 A Ty, jako użytkownik tej technologii,
+jesteś ambasadorem dobrych praktyk.

@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Voice Design.txt",
+    "chunks_number": 3,
+    "segments_source_count": 33
+  },
+  "chunking_config": {
+    "initial_segments": 33,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:33",
+      "text": "Co to jest właściwie voice design? Wyobraź sobie, że głos to logo albo interfejs, albo osobowość Twojej marki, podcastu, aplikacji. Voice design to świadomy proces tworzenia brzmienia, stylu, tonu i charakteru głosu, który pasuje do danego kontekstu, wzbudza określone emocje, wzmacnia komunikat i zapada w pamięć. To jak UX, tyle że w audio. I to ty możesz się tym zająć. Ale po co projektować głos? Bo ludzie słyszą emocje i reagują na głos tak samo silnie jak na twarz, zapach czy logo. A dobrze zaprojektowany głos zwiększa zapamiętywalność treści, buduje zaufanie do marki, poprawia zrozumienie przekazu, zmniejsza zmęczenie słuchacza, sprawia, że Twoja komunikacja brzmi, jak Ty to sobie wyobrazisz. Z czego składa się dobrze zaprojektowany głos? Voice Design to kompozycja kilku warstw, takich jak ton, np. naturalny, ciepły, dynamiczny, przyjacielski. Tempo – może być spokojne, dostojne, szybkie, pełne energii. Też intonacja – płynna i naturalna, albo wyrazista i radiowa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 9.0,
+          "text": "Co to jest właściwie voice design?"
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 20.0,
+          "text": "Wyobraź sobie, że głos to logo albo interfejs, albo osobowość Twojej marki, podcastu, aplikacji."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 36.0,
+          "text": "Voice design to świadomy proces tworzenia brzmienia, stylu, tonu i charakteru głosu, który pasuje do danego kontekstu, wzbudza określone emocje, wzmacnia komunikat i zapada w pamięć."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 39.0,
+          "text": "To jak UX, tyle że w audio."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 41.0,
+          "text": "I to ty możesz się tym zająć."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 43.0,
+          "text": "Ale po co projektować głos?"
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 52.0,
+          "text": "Bo ludzie słyszą emocje i reagują na głos tak samo silnie jak na twarz, zapach czy logo."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 72.0,
+          "text": "A dobrze zaprojektowany głos zwiększa zapamiętywalność treści, buduje zaufanie do marki, poprawia zrozumienie przekazu, zmniejsza zmęczenie słuchacza, sprawia, że Twoja komunikacja brzmi, jak Ty to sobie wyobrazisz."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 76.0,
+          "text": "Z czego składa się dobrze zaprojektowany głos?"
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 84.0,
+          "text": "Voice Design to kompozycja kilku warstw, takich jak ton, np. naturalny, ciepły, dynamiczny, przyjacielski."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 89.0,
+          "text": "Tempo – może być spokojne, dostojne, szybkie, pełne energii."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 93.0,
+          "text": "Też intonacja – płynna i naturalna, albo wyrazista i radiowa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 180.0,
+      "start_time": "00:01:33",
+      "end_time": "00:03:00",
+      "text": "Styl mówienia – opowiadający, wyjaśniający, narracyjny. Głos to też pauzy i rytm. Czy zdania mają mieć przestrzeń, czy mają mieć kadencję. No i osobowość głosu. Czy brzmi jak mentor? Jak kumpel? Bohater? Przewodnik? A może jak postać z bajki? Możesz też określić kontekst, czyli do czego posłuży Ci zaprojektowany głos. Czy to krótka reklama? Intro do podcastu, komunikat w aplikacji, a może storytelling marki. Kontekst wpływa na wszystkie te decyzje. Zadaj sobie pytanie. Jak ma się czuć odbiorca po usłyszeniu tej treści? Ma być zaintrygowany, zrelaksowany, gotowy do działania, zainspirowany, a może tylko poinformowany? To wszystko jeszcze możesz kontrolować promptem, czyli briefem jakiego głosu oczekujesz. Być może voice design to zawód przyszłości? W miarę jak firmy, aplikacje, podcasty i systemy stają się mówiące, potrzeba kogoś, kto wie, jak zaprojektować głos. To nowa kompetencja dla marketerów, UX designerów, edukatorów, liderów AI, twórców treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 98.0,
+          "text": "Styl mówienia – opowiadający, wyjaśniający, narracyjny."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 100.0,
+          "text": "Głos to też pauzy i rytm."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 104.0,
+          "text": "Czy zdania mają mieć przestrzeń, czy mają mieć kadencję."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 106.0,
+          "text": "No i osobowość głosu."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 107.0,
+          "text": "Czy brzmi jak mentor?"
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 111.0,
+          "text": "Jak kumpel? Bohater? Przewodnik?"
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 113.0,
+          "text": "A może jak postać z bajki?"
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 119.0,
+          "text": "Możesz też określić kontekst, czyli do czego posłuży Ci zaprojektowany głos."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 124.0,
+          "text": "Czy to krótka reklama?"
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 129.0,
+          "text": "Intro do podcastu, komunikat w aplikacji, a może storytelling marki."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 133.0,
+          "text": "Kontekst wpływa na wszystkie te decyzje."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 138.0,
+          "text": "Zadaj sobie pytanie. Jak ma się czuć odbiorca po usłyszeniu tej treści?"
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 148.0,
+          "text": "Ma być zaintrygowany, zrelaksowany, gotowy do działania, zainspirowany, a może tylko poinformowany?"
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 157.0,
+          "text": "To wszystko jeszcze możesz kontrolować promptem, czyli briefem jakiego głosu oczekujesz."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 162.0,
+          "text": "Być może voice design to zawód przyszłości?"
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 171.0,
+          "text": "W miarę jak firmy, aplikacje, podcasty i systemy stają się mówiące, potrzeba kogoś, kto wie, jak zaprojektować głos."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 180.0,
+          "text": "To nowa kompetencja dla marketerów, UX designerów, edukatorów, liderów AI, twórców treści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 180.0,
+      "end_seconds": 197.0,
+      "start_time": "00:03:00",
+      "end_time": "00:03:17",
+      "text": "Voice Design to umiejętność jutra i Ty możesz ją rozwijać dziś. Z Eleven Labs masz wszystko, by to zrobić. Nie musisz być internistą dźwięku. Wystarczy, że słuchasz uważnie i projektujesz świadomie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 186.0,
+          "text": "Voice Design to umiejętność jutra i Ty możesz ją rozwijać dziś."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 190.0,
+          "text": "Z Eleven Labs masz wszystko, by to zrobić."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 192.0,
+          "text": "Nie musisz być internistą dźwięku."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 197.0,
+          "text": "Wystarczy, że słuchasz uważnie i projektujesz świadomie."
+        }
+      ]
+    }
+  ]
+}

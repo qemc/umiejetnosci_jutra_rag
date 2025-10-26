@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "STT.txt",
+    "chunks_number": 3,
+    "segments_source_count": 33
+  },
+  "chunking_config": {
+    "initial_segments": 33,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Większość ludzi myśli – speech to text? Przecież to transkrypcja. Ale w Umiejętnościach Jutra AI, nie jesteśmy większością, prawda? Dla ciebie zmiana mowy na tekst, może stać się narzędziem strategicznym. Tak, to jest technologia, która zmienia mowę w tekst, ale z dbałością o intonację i znaczenie, z uwzględnieniem kontekstu, emocji, z precyzją osiągalną dla klasycznych notatek z mikrofonu. Co potrafi Speech to Text w Eleven Labs? Rozpoznaje mowę z nagrań audio lub wideo bez względu na jakość, długość czy tempo. Zamienia dźwięk w uporządkowany tekst gotowy do edycji, podziału, archiwizacji lub dalszej obróbki. Działa w wielu językach z rozpoznaniem kontekstu i słownictwa branżowego. Może być częścią automatycznego workflow, np. przekształcenie nagrania z webinaru w zapis rozmowy, podcast z opisem, gotowy artykuł do publikacji. A w praktyce? To Twój asystent słuchający w tle, gotowy w każdej chwili przekształcić wypowiedziane słowa, w gotowe do działania dane, treści, dokumenty czy polecenia. Dzięki Speech to Text, możesz łapać pomysły w biegu, porządkować chaotyczne spotkania i przyspieszyć decyzje. To inteligentny sposób na uchwycenie wiedzy, która już została wypowiedziana i zrobienie z niej czegoś więcej. Nagrywasz rozmowę z klientem, np. spotkanie sprzedażowe?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 9.0,
+          "text": "Większość ludzi myśli – speech to text?"
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 10.0,
+          "text": "Przecież to transkrypcja."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 14.0,
+          "text": "Ale w Umiejętnościach Jutra AI, nie jesteśmy większością, prawda?"
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 19.0,
+          "text": "Dla ciebie zmiana mowy na tekst, może stać się narzędziem strategicznym."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 34.0,
+          "text": "Tak, to jest technologia, która zmienia mowę w tekst, ale z dbałością o intonację i znaczenie, z uwzględnieniem kontekstu, emocji, z precyzją osiągalną dla klasycznych notatek z mikrofonu."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 37.0,
+          "text": "Co potrafi Speech to Text w Eleven Labs?"
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 43.0,
+          "text": "Rozpoznaje mowę z nagrań audio lub wideo bez względu na jakość, długość czy tempo."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 50.0,
+          "text": "Zamienia dźwięk w uporządkowany tekst gotowy do edycji, podziału, archiwizacji lub dalszej obróbki."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 54.0,
+          "text": "Działa w wielu językach z rozpoznaniem kontekstu i słownictwa branżowego."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 66.0,
+          "text": "Może być częścią automatycznego workflow, np. przekształcenie nagrania z webinaru w zapis rozmowy, podcast z opisem, gotowy artykuł do publikacji."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 67.0,
+          "text": "A w praktyce?"
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 77.0,
+          "text": "To Twój asystent słuchający w tle, gotowy w każdej chwili przekształcić wypowiedziane słowa, w gotowe do działania dane, treści, dokumenty czy polecenia."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 85.0,
+          "text": "Dzięki Speech to Text, możesz łapać pomysły w biegu, porządkować chaotyczne spotkania i przyspieszyć decyzje."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 92.0,
+          "text": "To inteligentny sposób na uchwycenie wiedzy, która już została wypowiedziana i zrobienie z niej czegoś więcej."
+        },
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 96.0,
+          "text": "Nagrywasz rozmowę z klientem, np. spotkanie sprzedażowe?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 184.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:04",
+      "text": "Speech to Text od Eleven Labs transkrybuje nagranie, rozpoznaje wypowiedzi poszczególnych osób i wyłapuje momenty napięcia lub zainteresowania. Gemini analizuje transkrypcję i przygotowuje streszczenie. Podział na tematy, a nawet propozycje kolejnych kroków w komunikacji. Nagrywasz szybki voice memo ze swoją koncepcją kampanii? Speech to Text zamienia Twoje słowa na tekst, dokładnie i z zachowaniem rytmu wypowiedzi. A Gemini formatuje to jako gotowy brief z hasłami, call to action i przewidywanymi emocjami odbiorców. Lub wrzucasz nagranie z wykładu lub własnej prezentacji. Speech to Text generuje wiernie transkrypcję z oznaczeniem mówców, a Gemini zamienia to w notatki z podsumowaniem, pytaniami kontrolnymi i propozycją quizu dla innych uczestników kursu. Podcasterze, to też idealne narzędzie dla Ciebie. Wrzucasz nowy odcinek z gościem. Speech to Text dokładnie rozpoznaje, kto mówi, kiedy i jak. Emocje, pauzy, intonacje. Przy pomocy Gemini tworzysz artykuł blogowy z wybranymi cytatami, teaserami do social mediów i wstępem do newslettera. Czy też to zauważyłeś? Eleven Labs plus Gemini równa się, jak to mówi moja córka „BFF”? Eleven Labs słucha, Gemini podsumowuje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 106.0,
+          "text": "Speech to Text od Eleven Labs transkrybuje nagranie, rozpoznaje wypowiedzi poszczególnych osób i wyłapuje momenty napięcia lub zainteresowania."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 110.0,
+          "text": "Gemini analizuje transkrypcję i przygotowuje streszczenie."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 115.0,
+          "text": "Podział na tematy, a nawet propozycje kolejnych kroków w komunikacji."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 118.0,
+          "text": "Nagrywasz szybki voice memo ze swoją koncepcją kampanii?"
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 124.0,
+          "text": "Speech to Text zamienia Twoje słowa na tekst, dokładnie i z zachowaniem rytmu wypowiedzi."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 131.0,
+          "text": "A Gemini formatuje to jako gotowy brief z hasłami, call to action i przewidywanymi emocjami odbiorców."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 136.0,
+          "text": "Lub wrzucasz nagranie z wykładu lub własnej prezentacji."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 147.0,
+          "text": "Speech to Text generuje wiernie transkrypcję z oznaczeniem mówców, a Gemini zamienia to w notatki z podsumowaniem, pytaniami kontrolnymi i propozycją quizu dla innych uczestników kursu."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 152.0,
+          "text": "Podcasterze, to też idealne narzędzie dla Ciebie."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 154.0,
+          "text": "Wrzucasz nowy odcinek z gościem."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 159.0,
+          "text": "Speech to Text dokładnie rozpoznaje, kto mówi, kiedy i jak."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 162.0,
+          "text": "Emocje, pauzy, intonacje."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 171.0,
+          "text": "Przy pomocy Gemini tworzysz artykuł blogowy z wybranymi cytatami, teaserami do social mediów i wstępem do newslettera."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 174.0,
+          "text": "Czy też to zauważyłeś?"
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 180.0,
+          "text": "Eleven Labs plus Gemini równa się, jak to mówi moja córka „BFF”?"
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 184.0,
+          "text": "Eleven Labs słucha, Gemini podsumowuje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 184.0,
+      "end_seconds": 195.0,
+      "start_time": "00:03:04",
+      "end_time": "00:03:15",
+      "text": "Razem tworzą duet, który oszczędza Twój czas i daje Ci kontrolę nad informacją. Niezależnie od tego, czy jesteś w biurze, w podróży, czy w trakcie pracy kreatywnej.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 190.0,
+          "text": "Razem tworzą duet, który oszczędza Twój czas i daje Ci kontrolę nad informacją."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 195.0,
+          "text": "Niezależnie od tego, czy jesteś w biurze, w podróży, czy w trakcie pracy kreatywnej."
+        }
+      ]
+    }
+  ]
+}

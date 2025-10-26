@@ -1,0 +1,161 @@
+00:06 Ogarnęliśmy stronę internetową,
+reklamy oraz opisy produktów.
+00:10 Czas wziąć się za media społecznościowe.
+00:13 Tu wachlarz możliwości jest bardzo szeroki,
+00:15 ale zacznijmy od czegoś,
+czego będzie potrzebować każdy biznes.
+00:19 Od opinii i case studies.
+00:21 Dlaczego ich potrzebujemy?
+00:22 Bo budują zaufanie i wiarygodność.
+00:25 Ludzie, którzy trafiają na Ciebie
+w mediach społecznościowych są dalej od zakupów.
+00:31 Nie mają jeszcze palącego problemu,
+od którego aktywnie szukają rozwiązania.
+00:35 Raczej szukają przyjemności i rozrywki.
+00:39 Jak połączyć ten fakt
+z formatem opinii i case studies?
+00:43 Zacznijmy od podstawowej struktury,
+którą się będziemy posługiwać,
+00:46 czyli BAB,
+od angielskiego Before, After, Bridge,
+00:50 czyli przed, po i most.
+00:52 BAB bardzo mocno czerpie ze storytellingu.
+00:55 Im bardziej barwny jest świat,
+00:58 który namalujesz po jednej
+i drugiej stronie mostu,
+01:00 tym chętniej Twoi odbiorcy
+będą chcieli go przejść.
+01:04 A case study, czy testimoniale,
+to doskonałe scenariusze do tego malowania.
+01:09 W końcu sercem każdego case study
+01:12 jest pokazanie różnicy
+pomiędzy tym jak było i jak jest teraz.
+01:16 To także bardzo ważna lekcja
+do pisania testimoniali.
+01:20 Ludzie, którzy je czytają, wiedzą już,
+że Krysia czy Franek skorzystali z Twoich usług.
+01:26 Jeśli więc testimonial
+składa się tylko z tej informacji,
+01:30 korzystałam i byłam zadowolona,
+01:32 nikt go nie będzie czytał.
+01:33 Pokaż transformację Krysi i Franka,
+a będzie o wiele ciekawiej.
+01:38 Before to opis świata bez Twojego produktu.
+01:41 Skupiasz się na stagnacji,
+chaosie, niepewności, zmęczeniu.
+01:46 Słowem, wyciągasz na wierzch wszystko,
+01:48 co sprawia,
+że nie warto pozostać po tamtej stronie mostu.
+01:52 Mów o emocjach, wynajduj problemy,
+01:54 odnieś się jak najmocniej
+do obecnej sytuacji Twojego odbiorcy.
+01:59 W momencie, kiedy po przeczytaniu powie sobie –
+02:02 to jest o mnie,
+możesz sobie przybić mentalną piątkę.
+02:06 After to sprzedawanie przyszłości.
+02:08 Odkrywasz przed klientem świat możliwości.
+02:11 Uczucia tutaj są przeciwieństwem
+tych z drugiej strony mostu.
+02:15 Szczęście, spokój, poczucie kontroli.
+02:18 To jest to,
+czego ludzie pragną.
+02:20 Jeśli potrzebujesz drogi na skróty,
+02:22 przypomnij sobie,
+co o obiecywaniu mówił Alex Hormozi,
+02:26 autor książki „Oferty za 100 milionów dolarów”.
+02:28 Ludzie pragną w życiu bogactwa,
+zdrowia i lepszych relacji.
+02:33 Obiecaj im więcej tego po drugiej stronie mostu.
+02:36 Bridge to bardzo bezpośredni sposób
+na zamknięcie tych dwóch przeciwnych opisów.
+02:42 Pokazujesz,
+że transformacja jest nie tylko możliwa,
+02:46 ale i łatwo dostępna.
+02:48 Nie rozpisuj się.
+02:49 Twój produkt ma być jasną i logiczną decyzją.
+02:52 Mamy to?
+02:53 To jeszcze dorzucę bonus.
+02:55 Technikę budowania nagłówków lub haków,
+jeśli piszesz pod social media.
+03:00 Nazywa się od-do-w
+i składa się dokładnie z tych trzech elementów.
+03:05 Od jest opisem złego stanu.
+03:08 Do jest opisem dobrego stanu.
+03:10 A W jest mierzalną jednostką czasu.
+03:13 To taki BAB w pigułce.
+03:15 Brzmi mniej więcej tak.
+03:17 Od frustracji formą
+do siły Wonder Woman w trzy miesiące.
+03:21 W tym nagłówku
+zastosowałem dwie techniki zwracania uwagi,
+03:24 które też możesz wrzucić na prompt.
+03:26 Pierwsza to aliteracja.
+03:28 Frustracja formą.
+03:30 Kilka słów po sobie,
+zaczynających się na tę samą literę.
+03:33 Zdania, które używają aliteracji,
+tworzą wrażenie skonstruowanych z rozmysłem.
+03:38 Korzystaj z tego.
+03:39 Druga technika zwracania uwagi
+03:41 to powołanie się na coś lub kogoś,
+co nasz odbiorca zna.
+03:46 W tym przypadku Wonder Woman.
+03:48 Myślę, że jesteśmy gotowi
+na skonstruowanie opinii klientki.
+03:53 Oto prompt.
+03:54 Napisz mi krótki testimonial od klientki,
+03:57 która po urodzeniu dziecka
+przyszła na trening dla mam.
+04:00 Użyj BAB jako szkieletu.
+04:02 Nadaj chwytliwy tytuł zgodnie z formatem od-do-w.
+04:05 Przykład od frustracji formą
+do siły Wonder Woman w trzy miesiące.
+04:09 Oto co wygenerował mój Gemini.
+04:11 Od poczucia bycia w obcym ciele
+do siły Wonder Woman w sześć tygodni.
+04:16 Before, przed.
+04:17 Pamiętam jak patrzyłam w lustro po ciąży
+i po prostu czułam się obco we własnym ciele.
+04:21 Byłam zmęczona, sfrustrowana
+i miałam wrażenie, że utknęłam w miejscu.
+04:25 Każda próba założenia dżinsów sprzed ciąży
+kończyła się porażką,
+04:29 a myśl o siłowni,
+gdzie ktoś patrzyłby na mój brak formy,
+04:32 była dla mnie paraliżująca.
+04:34 Czułam, że cała moja energia
+idzie w macierzyństwo,
+04:37 a ja jako kobieta staję się niewidzialna.
+04:39 Dzisiaj to ja jestem
+Wonder Woman dla mojego dziecka.
+04:42 Mam siłę,
+aby biegać za nim po placu zabaw,
+04:44 nosić go na rękach bez zadyszki,
+04:46 a co najważniejsze, znów czuję się
+pewnie i atrakcyjnie w swoich ubraniach.
+04:50 Odzyskałem energię,
+a codzienność przestała być wyzwaniem.
+04:52 W końcu czuję, że mam kontrolę
+nad swoim ciałem i swoim życiem.
+04:56 Bridge.
+04:57 A to wszystko dzięki treningom w domu,
+bez stresu i zbędnych oczekiwań.
+05:02 Po prostu dałam sobie szansę
+i okazało się, że to była najlepsza decyzja.
+05:06 Jeśli czujesz to samo co ja,
+zrób ten pierwszy krok.
+05:08 Naprawdę warto.
+05:10 Mamy to?
+05:11 To czekaj, jeszcze jeden prompt,
+który brzmi tak.
+05:14 Przekształć tę historię w case study,
+05:17 czyli napisz mi ją w trzeciej osobie,
+tym razem z punktu widzenia trenerki.
+05:21 Skróć część bridge,
+bo esencją tej historii jest metamorfoza Ani.
+05:26 Będą jej towarzyszyć zdjęcia,
+więc sekcja o trenerce nie jest potrzebna.
+05:30 Dzięki temu macie wygenerowaną case study,
+05:35 którą możecie wrzucić na blog,
+na media społecznościowe,
+05:39 czy do jakiejś karuzeli na Instagramie.

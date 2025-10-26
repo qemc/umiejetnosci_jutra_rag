@@ -1,0 +1,158 @@
+00:05 Wiesz w czym modele językowe
+są o wiele lepsze od ludzi?
+00:09 W łączeniu kropek.
+00:11 No bo zobacz, jeśli poproszę Cię
+o przygotowanie tabeli porównawczej
+00:14 majonezu i promu kosmicznego Challenger,
+najpierw zrobisz oczy w słup.
+00:19 Bo porównanie dwóch
+tak odległych rzeczy wydaje się trudne,
+00:22 jeśli nie niemożliwe.
+00:23 A potem, kiedy zdecydujesz,
+że jednak jest możliwe,
+00:25 okaże się,
+że nie wiesz zbyt wiele ani o majonezie,
+00:29 ani o promie kosmicznym Challenger.
+00:31 Tymczasem model językowy
+usiądzie do pracy bez mrugnięcia okiem.
+00:36 Również dlatego,
+że tego oka nie ma.
+00:38 Ale nie o majonezie jest ta lekcja.
+00:40 Jeśli mamy tworzyć
+treści do mediów społecznościowych,
+00:43 fajnie byłoby mieć jakiś plan.
+00:45 Ten plan będzie wynikiem kombinacji,
+a kombinacja to nic innego jak łączenie kropek,
+00:50 czyli robota dla AI.
+00:52 Ustawmy zatem kropki na miejscu.
+00:55 Pierwsza sprawa.
+00:56 Twoja obecność w social media
+ma określony zestaw celów.
+01:00 Nie publikujesz dlatego,
+że masz takie widzimisię.
+01:03 Masz biznesową misję do spełnienia,
+01:05 a cele tej misji
+są określone przez lejek sprzedaży,
+01:09 w którym mamy po kolei
+poinformować ludzi, że istniejesz,
+01:13 wzbudzić zainteresowanie właściwych osób,
+pokazać czym się wyróżniasz, dać się polubić.
+01:20 I w końcu sprzedaż.
+01:22 Przełóżmy to na formaty,
+które nadają się na media społecznościowe.
+01:26 Po pierwsze to rozrywka.
+01:28 Pokazuje ludziom,
+nawet niezainteresowanym Twoim produktem,
+01:32 że istniejesz.
+01:33 To format na samą górę lejka.
+01:35 Tu będziemy mieli memy,
+trendy, zabawne historie zza kulis i tak dalej.
+01:39 Inspiracja.
+01:40 Pokazujesz dziedzinę,
+którą się zajmujesz.
+01:43 To mogą być case studies,
+o których rozmawialiśmy,
+01:45 cytaty, omówienie sukcesów innych,
+01:48 generalnie rozmowy o Twojej branży jako o całości.
+01:51 Edukacja.
+01:52 Tu pokazujesz swoją ekspertyzę,
+budujesz autorytet.
+01:55 Tu wchodzą wszelkiego rodzaju poradniki,
+tutoriale, obalanie mitów, porady, takie rzeczy.
+02:01 Sprzedaż.
+02:02 Typowe posty sprzedażowe,
+ale także opis produktów z korzyściami,
+02:07 specjalne oferty, opinie klientów.
+02:09 No i zostaje jeszcze interakcja.
+02:11 Tu angażujesz ludzi,
+którzy już Cię znają i od Ciebie kupili.
+02:15 Pytania, ankiety, prośby o opinię.
+02:18 Dbasz o swoich.
+02:20 To jest pierwsza oś Twojej macierzy treści.
+02:23 Na drugiej osi wrócimy do FAB,
+cechy, przewagi, korzyści.
+02:27 Features, czyli co robisz.
+02:29 Opowiadasz o treningach personalnych lub klockach.
+02:32 Treści bezpośrednio związane z Twoją ofertą.
+02:35 Advantages, czyli jak robisz.
+02:38 Opowiadasz o Twoich przewagach,
+unikalnych cechach.
+02:41 To są treści związane z tym,
+w co wierzysz i o co walczysz, Twoje wartości.
+02:45 Benefits,
+czyli dlaczego Cię to obchodzi.
+02:48 Treści zorientowane
+na zainteresowanie Twojej persony.
+02:52 Rezonują z ich codziennością,
+02:54 nawet jeśli nie są
+bezpośrednio związane z produktem.
+02:58 Teraz wystarczy zaprząc AI do połączenia kropek.
+03:03 Powyższe, to jest to, co wkleisz na prompt,
+03:06 opisuje macierz treści na media społecznościowe.
+03:08 Przygotuj mi pomysły,
+które łączą poszczególne osie macierzy.
+03:12 Nadawcą jest producent
+ekologicznych drewnianych klocków dla dzieci.
+03:17 Odbiorcami mamy dzieci w wieku przedszkolnym,
+03:20 które dbają o ich rozwój
+i zwracają uwagę na ekologię.
+03:24 Efekt?
+03:25 Nieskończona liczba pomysłów.
+03:28 Tutaj jest kilka pierwszych przykładów.
+03:30 Edukacja, cechy o produkcie.
+03:33 Karuzela na Instagramie
+pt. 5 nietypowych zastosowań naszych klocków,
+03:37 o których nie pomyślałeś.
+03:39 Absolutnie bym to zrobił.
+03:40 Na przykład jako stempelki do farb,
+rekwizyty w teatrzyku,
+03:43 czy elementy do nauki liczenia.
+03:45 Super, prawda?
+03:46 Pokazujesz wszechstronność produktu.
+03:48 To jest coś, co wymyśliło AI.
+03:50 Przewagi – o Twoich wartościach.
+03:51 Artykuł na blogu lub dłuższy post na Facebooka
+pt. Dlaczego certyfikat FSC ma znaczenie?
+03:57 Opowieść o drewnie,
+z którego tworzymy nasze zabawki.
+04:01 Edukujesz o ekologii i uzasadniasz,
+dlaczego Twoje klocki są wyjątkowe.
+04:05 Korzyści – o świecie Twojej persony.
+04:08 Krótki poradnik,
+na przykład w formie estetycznego PDF-a,
+04:12 jak w trzech prostych krokach
+stworzyć w pokoju dziecka
+04:16 strefę wyciszenia sprzyjającą kreatywnej zabawie.
+04:19 Świetny pomysł, prawda?
+04:20 Sam bym na to nie wpadł.
+04:21 Pomagasz mamie rozwiązywać szerszy problem,
+pozycjonując się jako ekspert od rozwoju dziecka,
+04:26 nie tylko od klocków.
+04:27 Drugi dział, inspiracja.
+04:29 Pokazujesz wizję i wartości.
+04:31 O produkcie.
+04:32 Piękne, artystyczne zdjęcia
+niezwykłej budowli z klocków skąpanej w słońcu.
+04:37 Do zrobienia.
+04:39 Podpis: Wasze dzieci nie budują wieży z klocków,
+one budują fundamenty swojej wyobraźni.
+04:43 Świetne, nie?
+04:44 Inspirujesz i pokazujesz potencjał produktu.
+04:46 Przewagi.
+04:48 O Twoich wartościach.
+04:49 Krótki, klimatyczny filmik,
+na przykład reels, z pracowni.
+04:52 Ujęcia dłoni szlifujących drewno, zapach trocin.
+04:55 Nie wiem,
+jak zrobić zapach trocin na filmie,
+04:58 ale to wygenerował AI.
+05:00 Skupienie rzemieślnika.
+05:01 Podpis: W każdym klocku
+zostawiamy kawałek serca i spokoju.
+05:05 To nasza definicja slow manufacturing.
+05:07 Inspirujesz, pokazując pasję i autentyczność.
+05:10 Mając taki zestaw pomysłów,
+mało tego, zestaw pomysłów,
+05:14 który jesteście w stanie generować codziennie,
+05:16 dlatego że codziennie możecie wrzucić ten prompt,
+05:19 jesteśmy w stanie przejść do produkcji treści.

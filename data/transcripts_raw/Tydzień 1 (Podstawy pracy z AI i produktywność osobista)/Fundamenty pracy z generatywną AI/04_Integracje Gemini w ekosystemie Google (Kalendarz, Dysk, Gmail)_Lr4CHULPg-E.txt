@@ -1,0 +1,73 @@
+00:05 A teraz przechodzimy do funkcjonalności,
+które może znacząco uprościć nam życie.
+00:10 Mówimy o integracji z narzędziami,
+których używamy na co dzień.
+00:14 W AI kluczowy jest kontekst,
+00:16 a teraz możemy go dostarczyć
+bezpośrednio z naszych aplikacji.
+00:19 - W ustawieniach Gemini w sekcji Aplikacje
+00:22 możemy włączyć integrację
+z naszym ekosystemem Google.
+00:26 Gmailem, Kalendarzem, Dokumentami.
+00:30 Zobaczcie jak to działa.
+00:32 Wybieram aplikację Gmail i wpisuję –
+streść w trzech punktach,
+00:38 na czym najbardziej zależy klientowi,
+na podstawie naszej ostatniej korespondencji.
+00:43 Po chwili bez szukania w mailach mam odpowiedź.
+00:47 Albo możecie poprosić
+o podsumowanie waszych maili z dzisiaj
+00:51 i rekomendacje, które wydają się kluczowe.
+00:55 - A teraz spójrzmy, jak Gemini może pomóc nam
+z organizacją naszego kalendarza.
+01:00 - Wybieramy Kalendarz Google
+i pytamy jak wygląda mój plan dnia
+01:06 i ile mam dziś wolnego czasu
+na spotkania przed 17.
+01:13 Dodatkowo możecie przeszukać cały dysk.
+01:15 Na przykład wiem,
+że mam się odezwać z follow-upem do kilku klientów
+01:20 i mam to gdzieś zapisane w CRM,
+01:22 ale nie mogę na szybko znaleźć,
+do których klientów
+01:24 i w sumie nie pamiętam,
+czy było to do zrobienia dzisiaj czy jutro.
+01:27 Sprawdzam więc z Dyskiem Google,
+do kogo mam się dzisiaj odezwać.
+01:31 - Dostajemy odpowiedź.
+01:33 Gemini przeanalizował dysk i znalazł dokument,
+01:37 w którym miałem zorganizowane coś
+właśnie na kształt tego CRM-a.
+01:40 - I zobaczcie, że nie powiedzieliśmy
+ani słowa o CRM-ie w prompcie,
+01:44 a Gemini szukając Dysk Google
+znalazł ten dokument
+01:48 i odnalazł konkretne informacje,
+na których nam zależało.
+01:51 - Myślę,
+że to wprowadza nową jakość naszej pracy.
+01:55 Chatbot staje się naszym osobistym asystentem,
+który ma dostęp do naszego kontekstu pracy.
+02:02 Warto dodać, że podobne integracje
+są też dostępne w innych narzędziach,
+02:06 na przykład Claude z kalendarzem Google.
+02:08 - Na koniec chcemy Wam zasygnalizować,
+o czym będziemy mówić w kolejnych lekcjach.
+02:13 Widząc te wszystkie możliwości, naturalnie
+nasuwa się pytanie o produktywność osobistą,
+02:19 więcej use case'ów i automatyzację.
+02:21 - O tym, jak jeszcze lepiej
+promptować, definiować kontekst,
+02:26 do jakich zadań i jak tworzyć Gemy,
+czyli asystentów AI
+02:30 oraz jak organizować swoją pracę wokół tego,
+w czym AI może nam pomóc,
+02:35 powiemy już w kolejnych lekcjach.
+02:37 - Wasze zadanie na dziś to wybranie
+jednego z pokazowanych use case'ów
+02:42 i przetestowanie go na własnych zadaniach.
+02:45 Zachęcamy Was do eksperymentowania,
+02:47 bo to najlepsza droga,
+żeby nauczyć się pracy z AI.
+02:50 - Dzięki i do usłyszenia.
+- Dzięki.

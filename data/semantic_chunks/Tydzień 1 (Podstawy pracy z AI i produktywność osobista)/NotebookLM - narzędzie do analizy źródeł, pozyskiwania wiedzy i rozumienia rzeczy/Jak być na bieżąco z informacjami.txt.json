@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "NotebookLM - narzędzie do analizy źródeł, pozyskiwania wiedzy i rozumienia rzeczy",
+    "video_name": "Jak być na bieżąco z informacjami.txt",
+    "chunks_number": 6,
+    "segments_source_count": 65
+  },
+  "chunking_config": {
+    "initial_segments": 65,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "W ostatnim czasie pod różnymi postami o nowinkach w świecie AI, wychodzącymi niemal każdego dnia, widzę liczne komentarze \"jak za tym nadążyć i co to tak naprawdę znaczy?\". Szczerze, bardzo dobrze to rozumiem, szczególnie po ostatnich miesiącach pracy nad stworzeniem możliwie najlepszego programu nauczania w Umiejętnościach Jutra AI. Dlatego teraz, wspólnie z Cezarym, pokażemy Wam jeden z naszych sposobów, jak być na bieżąco w świecie, w którym jesteśmy przesyceni informacjami. - Dokładnie, zaczynamy. Aby być ekspertami w swojej branży musimy regularnie śledzić nowości. Co mówią eksperci, co pojawia się w analizach rynkowych czy w mediach. - To ogromna ilość informacji, a lista źródeł do przejrzenia, takich jak filmy na YouTube, podcasty czy artykuły, ciągle rośnie. Łatwo się w tym pogubić. - To prawda, a tym bardziej wyłapywać to, co naprawdę ważne. Co zrozumieć, co zapamiętać. Za dużo treści, a za mało czasu. - A co gdyby wszystkie te informacje, o których mówiliśmy, były podane w formie jednego, przejrzystego streszczenia albo angażującego podcastu? - Czyli możecie dodać do Notebooka linki do filmów, artykułów, newslettery czy raporty i wyciągać z nich to, co ważne. A gdy czegoś nie rozumiecie, możecie odpytywać źródła do skutku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 18.0,
+          "text": "W ostatnim czasie pod różnymi postami o nowinkach w świecie AI, wychodzącymi niemal każdego dnia, widzę liczne komentarze \"jak za tym nadążyć i co to tak naprawdę znaczy?\"."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 29.0,
+          "text": "Szczerze, bardzo dobrze to rozumiem, szczególnie po ostatnich miesiącach pracy nad stworzeniem możliwie najlepszego programu nauczania w Umiejętnościach Jutra AI."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 39.0,
+          "text": "Dlatego teraz, wspólnie z Cezarym, pokażemy Wam jeden z naszych sposobów, jak być na bieżąco w świecie, w którym jesteśmy przesyceni informacjami."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 41.0,
+          "text": "- Dokładnie, zaczynamy."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 45.0,
+          "text": "Aby być ekspertami w swojej branży musimy regularnie śledzić nowości."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 49.0,
+          "text": "Co mówią eksperci, co pojawia się w analizach rynkowych czy w mediach."
+        },
+        {
+          "start_seconds": 49.0,
+          "end_seconds": 60.0,
+          "text": "- To ogromna ilość informacji, a lista źródeł do przejrzenia, takich jak filmy na YouTube, podcasty czy artykuły, ciągle rośnie."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 61.0,
+          "text": "Łatwo się w tym pogubić."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 66.0,
+          "text": "- To prawda, a tym bardziej wyłapywać to, co naprawdę ważne."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 68.0,
+          "text": "Co zrozumieć, co zapamiętać."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 71.0,
+          "text": "Za dużo treści, a za mało czasu."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 81.0,
+          "text": "- A co gdyby wszystkie te informacje, o których mówiliśmy, były podane w formie jednego, przejrzystego streszczenia albo angażującego podcastu?"
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 90.0,
+          "text": "- Czyli możecie dodać do Notebooka linki do filmów, artykułów, newslettery czy raporty i wyciągać z nich to, co ważne."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 95.0,
+          "text": "A gdy czegoś nie rozumiecie, możecie odpytywać źródła do skutku."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:05",
+      "text": "- Na potrzeby demo zdecydowaliśmy się, że pokażemy ciekawe materiały, które pojawiły się w temacie AI na przestrzeni wakacji. Nazwaliśmy je „Wakacje w Technologii”. Ale oczywiście możecie takie podsumowanie robić w ujęciu dziennym, tygodniowym, dwutygodniowym, miesięcznym – jak potrzebujecie. Przygotowaliśmy sobie dedykowany notatnik. Odpalamy go i załączyliśmy w nim ostatni wywiad z CEO Google DeepMind, udziela ich dosyć rzadko, rozmowę z badaczem AI na temat potencjalnej świadomości modeli AI, przewodnik o tym, jak promptować modele wideo, bo VEO 3 w wakacje było dużym tematem oraz podsumowanie nowości AI z jednego z newsletterów. W skrócie to, co między innymi było na mojej i Michała liście do zapoznania się w ostatnim czasie. - Chcemy zrozumieć teraz najważniejsze wnioski, więc poprośmy Notebooka o analizę i syntezę najistotniejszych informacji. Dostajemy odpowiedź z podsumowaniem, ale co dalej? Na przykładzie z mojego podwórka poprosiłbym Notebooka o wyciągnięcie informacji, które mogą być wartościowe z perspektywy uczestników i uczestniczek programu Umiejętności Jutra. - I Notebook oferuje również świetną funkcję tworzenia mapy myśli, która może być bardzo pomocna w strukturyzacji wiedzy i jej wizualizacji. Zobaczmy, jak to działa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 104.0,
+          "text": "- Na potrzeby demo zdecydowaliśmy się, że pokażemy ciekawe materiały, które pojawiły się w temacie AI na przestrzeni wakacji."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 107.0,
+          "text": "Nazwaliśmy je „Wakacje w Technologii”."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 116.0,
+          "text": "Ale oczywiście możecie takie podsumowanie robić w ujęciu dziennym, tygodniowym, dwutygodniowym, miesięcznym – jak potrzebujecie."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 119.0,
+          "text": "Przygotowaliśmy sobie dedykowany notatnik."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 143.0,
+          "text": "Odpalamy go i załączyliśmy w nim ostatni wywiad z CEO Google DeepMind, udziela ich dosyć rzadko, rozmowę z badaczem AI na temat potencjalnej świadomości modeli AI, przewodnik o tym, jak promptować modele wideo, bo VEO 3 w wakacje było dużym tematem oraz podsumowanie nowości AI z jednego z newsletterów."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 149.0,
+          "text": "W skrócie to, co między innymi było na mojej i Michała liście do zapoznania się w ostatnim czasie."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 158.0,
+          "text": "- Chcemy zrozumieć teraz najważniejsze wnioski, więc poprośmy Notebooka o analizę i syntezę najistotniejszych informacji."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 162.0,
+          "text": "Dostajemy odpowiedź z podsumowaniem, ale co dalej?"
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 174.0,
+          "text": "Na przykładzie z mojego podwórka poprosiłbym Notebooka o wyciągnięcie informacji, które mogą być wartościowe z perspektywy uczestników i uczestniczek programu Umiejętności Jutra."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 183.0,
+          "text": "- I Notebook oferuje również świetną funkcję tworzenia mapy myśli, która może być bardzo pomocna w strukturyzacji wiedzy i jej wizualizacji."
+        },
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 185.0,
+          "text": "Zobaczmy, jak to działa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 270.0,
+      "start_time": "00:03:05",
+      "end_time": "00:04:30",
+      "text": "Klikamy mapę myśli. Jak widzimy, Notebook generuje graficzne przedstawienie głównych zagadnień i powiązań między nimi, co ułatwia zrozumienie całości tematu. A gdy klikniemy wybrane zagadnienie, Notebook rozwinie je w oknie czatu. - Jak jeszcze być na bieżąco z pomocą AI? - Ja osobiście mam pewien problem. Bardzo dużo korzystam z filmów na YouTube. Są to wywiady, instrukcje, podcasty oraz dyskusje branżowe, no ale niestety nie ma czasu, żeby to wszystko obejrzeć, a nawet jeśli to obejrzę albo część z tego, to gdzieś ta wiedza szybko ulatuje. I brakowało mi miejsca na zapisywanie wniosków. Przygotowałem więc sobie dedykowany notatnik, który nazwałem podsumowania YouTube. To moje miejsce do zarządzania tym, co mnie ciekawi na YouTube, co chciałbym obejrzeć, zrozumieć i jakie są wnioski z tych filmów. Jak to wygląda? Otwórzmy notatnik i do Notebooka wrzucamy na bieżąco lub na raz filmy, które są dla nas ciekawe. Następnie prosimy go o przekrojowe przeanalizowanie tematów poruszanych w filmach. Wykorzystam do tego ten sam prompt co poprzednio. Przeanalizuj załączone materiały i stwórz przekrojową syntezę z wartościowymi informacjami. Wyszczególnij obszary tematyczne oraz najciekawsze wnioski per obszar tematyczny.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 187.0,
+          "text": "Klikamy mapę myśli."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 196.0,
+          "text": "Jak widzimy, Notebook generuje graficzne przedstawienie głównych zagadnień i powiązań między nimi, co ułatwia zrozumienie całości tematu."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 201.0,
+          "text": "A gdy klikniemy wybrane zagadnienie, Notebook rozwinie je w oknie czatu."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 204.0,
+          "text": "- Jak jeszcze być na bieżąco z pomocą AI?"
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 206.0,
+          "text": "- Ja osobiście mam pewien problem."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 209.0,
+          "text": "Bardzo dużo korzystam z filmów na YouTube."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 221.0,
+          "text": "Są to wywiady, instrukcje, podcasty oraz dyskusje branżowe, no ale niestety nie ma czasu, żeby to wszystko obejrzeć, a nawet jeśli to obejrzę albo część z tego, to gdzieś ta wiedza szybko ulatuje."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 224.0,
+          "text": "I brakowało mi miejsca na zapisywanie wniosków."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 229.0,
+          "text": "Przygotowałem więc sobie dedykowany notatnik, który nazwałem podsumowania YouTube."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 238.0,
+          "text": "To moje miejsce do zarządzania tym, co mnie ciekawi na YouTube, co chciałbym obejrzeć, zrozumieć i jakie są wnioski z tych filmów."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 239.0,
+          "text": "Jak to wygląda?"
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 248.0,
+          "text": "Otwórzmy notatnik i do Notebooka wrzucamy na bieżąco lub na raz filmy, które są dla nas ciekawe."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 254.0,
+          "text": "Następnie prosimy go o przekrojowe przeanalizowanie tematów poruszanych w filmach."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 258.0,
+          "text": "Wykorzystam do tego ten sam prompt co poprzednio."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 264.0,
+          "text": "Przeanalizuj załączone materiały i stwórz przekrojową syntezę z wartościowymi informacjami."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 270.0,
+          "text": "Wyszczególnij obszary tematyczne oraz najciekawsze wnioski per obszar tematyczny."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 270.0,
+      "end_seconds": 350.0,
+      "start_time": "00:04:30",
+      "end_time": "00:05:50",
+      "text": "Widzimy odpowiedź i możemy ją zapisać do notatki, tylko dodajmy do niej datę dla utrzymania porządku. To, w czym Notebook jest również niezły, to, jak już wiecie, wyłapanie wzorców i powiązań między źródłami. Sprawdźmy to, pytając, jak omawiane w źródłach tematy łączą się ze sobą, jakie wzorce się przenikają. Dla mnie osobiście to chyba najciekawsze, jak sprawnie Notebook łączy te źródła i podaje ich przenikające się myśli przewodnie. Zapisujemy to do notatki, tylko ponownie pamiętajmy o dodaniu daty. A jeśli pojawi się jakieś nowe wideo i chcę mieć syntezę tylko tego konkretnego materiału, odznaczam wszystkie poprzednie materiały i wybieram tylko to nowe wideo i proszę o podanie mi głównych wniosków z tego materiału. To jest coś, do czego w sumie chyba najczęściej, czasami kilka razy dziennie używam Notebooka. I tutaj ciekawostka. Jeśli chcecie lepiej zrozumieć wzorce w tym, co sprawia, że jesteście zainteresowani danymi tematami i chcecie lepiej poznać samych siebie, wypróbujcie następujący prompt. Co łączy tematy, które są tutaj wrzucone? Co może sprawiać, że jedna osoba jest nimi wszystkimi zainteresowana?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 278.0,
+          "text": "Widzimy odpowiedź i możemy ją zapisać do notatki, tylko dodajmy do niej datę dla utrzymania porządku."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 284.0,
+          "text": "To, w czym Notebook jest również niezły, to, jak już wiecie, wyłapanie wzorców i powiązań między źródłami."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 292.0,
+          "text": "Sprawdźmy to, pytając, jak omawiane w źródłach tematy łączą się ze sobą, jakie wzorce się przenikają."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 300.0,
+          "text": "Dla mnie osobiście to chyba najciekawsze, jak sprawnie Notebook łączy te źródła i podaje ich przenikające się myśli przewodnie."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 306.0,
+          "text": "Zapisujemy to do notatki, tylko ponownie pamiętajmy o dodaniu daty."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 322.0,
+          "text": "A jeśli pojawi się jakieś nowe wideo i chcę mieć syntezę tylko tego konkretnego materiału, odznaczam wszystkie poprzednie materiały i wybieram tylko to nowe wideo i proszę o podanie mi głównych wniosków z tego materiału."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 328.0,
+          "text": "To jest coś, do czego w sumie chyba najczęściej, czasami kilka razy dziennie używam Notebooka."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 330.0,
+          "text": "I tutaj ciekawostka."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 341.0,
+          "text": "Jeśli chcecie lepiej zrozumieć wzorce w tym, co sprawia, że jesteście zainteresowani danymi tematami i chcecie lepiej poznać samych siebie, wypróbujcie następujący prompt."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 344.0,
+          "text": "Co łączy tematy, które są tutaj wrzucone?"
+        },
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 350.0,
+          "text": "Co może sprawiać, że jedna osoba jest nimi wszystkimi zainteresowana?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 350.0,
+      "end_seconds": 439.0,
+      "start_time": "00:05:50",
+      "end_time": "00:07:19",
+      "text": "- Na koniec pomyślcie, co, gdyby wszystkie informacje na wybrany temat, które docierają do Was każdego dnia, podsumować np. raz w tygodniu w formie jednego, piętnastominutowego podcastu? Mówię o tych wszystkich informacjach w newsletterach, do których jesteście zapisani, w filmach na YouTube, artykułach czy wpisach twórców, których śledzicie w mediach społecznościowych. - W instrukcji do generowania podcastu możecie wskazać dokładnie to, na czym prowadzący powinni się skupić. A co więcej, możecie wejść z nimi w interakcję i dopytywać o szczegóły. - Wypróbujcie to na własnym przykładzie. Stwórzcie swój notatnik z materiałami, z którymi chcielibyście się zapoznać. - Możecie pójść nawet nieco szerzej, dodając źródła, które wydają wam się sensowne, ale może nie mieliście w przyszłości czasu, by się z nimi zapoznać. Może były zbyt szczegółowe, a może nie odpowiadała wam po prostu ich forma albo były zbyt długie. - I zadawajcie pytania. Poproście Notebooka, aby wcielił się w waszą rolę, dając mu dodatkowy kontekst, kim jesteście oraz jakich informacji i do czego możecie ich potrzebować. - I teraz zachęcamy Was do przetestowania takiego notatnika. Dajcie znać na Discordzie, jak jeszcze wykorzystujecie Notebooka lub inne narzędzia AI, do bycia na bieżąco w dzisiejszym, przesyconym informacjami świecie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 364.0,
+          "text": "- Na koniec pomyślcie, co, gdyby wszystkie informacje na wybrany temat, które docierają do Was każdego dnia, podsumować np. raz w tygodniu w formie jednego, piętnastominutowego podcastu?"
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 377.0,
+          "text": "Mówię o tych wszystkich informacjach w newsletterach, do których jesteście zapisani, w filmach na YouTube, artykułach czy wpisach twórców, których śledzicie w mediach społecznościowych."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 384.0,
+          "text": "- W instrukcji do generowania podcastu możecie wskazać dokładnie to, na czym prowadzący powinni się skupić."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 389.0,
+          "text": "A co więcej, możecie wejść z nimi w interakcję i dopytywać o szczegóły."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 391.0,
+          "text": "- Wypróbujcie to na własnym przykładzie."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 397.0,
+          "text": "Stwórzcie swój notatnik z materiałami, z którymi chcielibyście się zapoznać."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 404.0,
+          "text": "- Możecie pójść nawet nieco szerzej, dodając źródła, które wydają wam się sensowne, ale może nie mieliście w przyszłości czasu, by się z nimi zapoznać."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 411.0,
+          "text": "Może były zbyt szczegółowe, a może nie odpowiadała wam po prostu ich forma albo były zbyt długie."
+        },
+        {
+          "start_seconds": 411.0,
+          "end_seconds": 414.0,
+          "text": "- I zadawajcie pytania."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 425.0,
+          "text": "Poproście Notebooka, aby wcielił się w waszą rolę, dając mu dodatkowy kontekst, kim jesteście oraz jakich informacji i do czego możecie ich potrzebować."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 429.0,
+          "text": "- I teraz zachęcamy Was do przetestowania takiego notatnika."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 439.0,
+          "text": "Dajcie znać na Discordzie, jak jeszcze wykorzystujecie Notebooka lub inne narzędzia AI, do bycia na bieżąco w dzisiejszym, przesyconym informacjami świecie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 439.0,
+      "end_seconds": 444.0,
+      "start_time": "00:07:19",
+      "end_time": "00:07:24",
+      "text": "- I dzięki za uwagę. Do zobaczenia w kolejnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 439.0,
+          "end_seconds": 444.0,
+          "text": "- I dzięki za uwagę. Do zobaczenia w kolejnej lekcji."
+        }
+      ]
+    }
+  ]
+}

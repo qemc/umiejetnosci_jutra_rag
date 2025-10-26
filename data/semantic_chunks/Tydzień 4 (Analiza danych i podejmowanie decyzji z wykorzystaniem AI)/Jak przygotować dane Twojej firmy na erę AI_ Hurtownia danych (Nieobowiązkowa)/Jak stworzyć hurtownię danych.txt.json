@@ -1,0 +1,319 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Jak przygotować dane Twojej firmy na erę AI_ Hurtownia danych (Nieobowiązkowa)",
+    "video_name": "Jak stworzyć hurtownię danych.txt",
+    "chunks_number": 4,
+    "segments_source_count": 51
+  },
+  "chunking_config": {
+    "initial_segments": 51,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 97.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:37",
+      "text": "Witaj w kolejnej lekcji, w której przechodzimy od „dlaczego?”, do konkretnego „jak?”. Wiesz już, dlaczego łączenie wszystkich danych jest kluczowe dla rozwoju firmy. Dziś otrzymasz praktyczną mapę drogową, która pokaże Ci krok po kroku, jak zbudować to właśnie własne, centralne repozytorium danych. Proces ten możemy podzielić na trzy fundamentalne etapy. Potraktuj je jak plan architekta, który projektuje nowoczesny i wydajny system analityczny dla Twojej firmy. Etap pierwszy to fundamenty, czyli odpowiedzmy sobie na pytanie, gdzie będą przechowywane nasze dane. Każdy solidny projekt zaczyna się właśnie od fundamentów, od podstaw. W tym przypadku tym fundamentem jest miejsce, w którym wszystkie Twoje dane są bezpiecznie przechowywane i przetwarzane. Tym miejscem są technologie chmurowe. Dzięki chmurze zyskujesz praktycznie nieograniczoną przestrzeń, bezpieczeństwo i moc obliczeniową, uwaga, płacąc tylko za to, z czego faktycznie korzystasz. Na rynku istnieje kilku głównych dostawców, takich jak Amazon Web Services, w skrócie AWS, czy Microsoft Azure. W ramach tego kursu skupimy się na rozwiązaniach Google Cloud Platform, a naszą docelową bazą danych będzie Google BigQuery. Niezwykle wydajne narzędzie, stworzone do analizy ogromnych zbiorów informacji. Ale Ty oczywiście możesz wybrać to, co najlepiej odpowiada Twoim potrzebom. Ok. Mamy solidny fundament.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 13.0,
+          "text": "Witaj w kolejnej lekcji, w której przechodzimy od „dlaczego?”, do konkretnego „jak?”."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 18.0,
+          "text": "Wiesz już, dlaczego łączenie wszystkich danych jest kluczowe dla rozwoju firmy."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 27.0,
+          "text": "Dziś otrzymasz praktyczną mapę drogową, która pokaże Ci krok po kroku, jak zbudować to właśnie własne, centralne repozytorium danych."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 31.0,
+          "text": "Proces ten możemy podzielić na trzy fundamentalne etapy."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 38.0,
+          "text": "Potraktuj je jak plan architekta, który projektuje nowoczesny i wydajny system analityczny dla Twojej firmy."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 45.0,
+          "text": "Etap pierwszy to fundamenty, czyli odpowiedzmy sobie na pytanie, gdzie będą przechowywane nasze dane."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 49.0,
+          "text": "Każdy solidny projekt zaczyna się właśnie od fundamentów, od podstaw."
+        },
+        {
+          "start_seconds": 49.0,
+          "end_seconds": 56.0,
+          "text": "W tym przypadku tym fundamentem jest miejsce, w którym wszystkie Twoje dane są bezpiecznie przechowywane i przetwarzane."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 59.0,
+          "text": "Tym miejscem są technologie chmurowe."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 69.0,
+          "text": "Dzięki chmurze zyskujesz praktycznie nieograniczoną przestrzeń, bezpieczeństwo i moc obliczeniową, uwaga, płacąc tylko za to, z czego faktycznie korzystasz."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 77.0,
+          "text": "Na rynku istnieje kilku głównych dostawców, takich jak Amazon Web Services, w skrócie AWS, czy Microsoft Azure."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 83.0,
+          "text": "W ramach tego kursu skupimy się na rozwiązaniach Google Cloud Platform, a naszą docelową bazą danych będzie Google BigQuery."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 89.0,
+          "text": "Niezwykle wydajne narzędzie, stworzone do analizy ogromnych zbiorów informacji."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 94.0,
+          "text": "Ale Ty oczywiście możesz wybrać to, co najlepiej odpowiada Twoim potrzebom."
+        },
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 97.0,
+          "text": "Ok. Mamy solidny fundament."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 97.0,
+      "end_seconds": 183.0,
+      "start_time": "00:01:37",
+      "end_time": "00:03:03",
+      "text": "Czas na kolejny krok. Etap drugi to infrastruktura, czyli jak połączyć źródła danych. Gdy mamy już miejsce, musimy doprowadzić do niego dane ze wszystkich systemów, z których korzystamy, czyli np. Google Ads, Facebook Ads, naszego systemu CRM, systemu magazynowego, może Allegro i wielu innych. Musimy zbudować solidne i zautomatyzowane takie mosty, które połączą te wszystkie źródła z naszym właśnie centrum, z naszym repozytorium. Taka infrastruktura do przesyłania danych musi spełniać takie dwa kluczowe warunki. Przede wszystkim automatyzacja. Procesy muszą działać samodzielnie. Dane powinny przepływać bez potrzeby ręcznej interwencji, oszczędzając cenny czas Twój czy Twoich pracowników. Druga rzecz to częste odświeżanie. Aby podejmować decyzję na podstawie aktualnej sytuacji dane muszą być odświeżane regularnie, co kilka godzin, a w niektórych przypadkach nawet częściej. Gdy dane płyną już automatycznie do tego jednego miejsca, przechodzimy do ostatniego etapu budowy. Etap trzeci to porządek i logika. Właściwie jak nadać danym sens. Dane, które trafiają do hurtowni z różnych systemów, są jak surowe, nieobrobione materiały. Aby można było z nich zbudować wartościowe raporty i analizy, trzeba je najpierw przygotować, uporządkować. Ten proces nazywamy transformacją lub modelowaniem danych. W praktyce polega to na przykład na konsolidacji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 99.0,
+          "text": "Czas na kolejny krok."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 104.0,
+          "text": "Etap drugi to infrastruktura, czyli jak połączyć źródła danych."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 116.0,
+          "text": "Gdy mamy już miejsce, musimy doprowadzić do niego dane ze wszystkich systemów, z których korzystamy, czyli np. Google Ads, Facebook Ads, naszego systemu CRM, systemu magazynowego, może Allegro i wielu innych."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 125.0,
+          "text": "Musimy zbudować solidne i zautomatyzowane takie mosty, które połączą te wszystkie źródła z naszym właśnie centrum, z naszym repozytorium."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 130.0,
+          "text": "Taka infrastruktura do przesyłania danych musi spełniać takie dwa kluczowe warunki."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 132.0,
+          "text": "Przede wszystkim automatyzacja."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 134.0,
+          "text": "Procesy muszą działać samodzielnie."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 141.0,
+          "text": "Dane powinny przepływać bez potrzeby ręcznej interwencji, oszczędzając cenny czas Twój czy Twoich pracowników."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 144.0,
+          "text": "Druga rzecz to częste odświeżanie."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 152.0,
+          "text": "Aby podejmować decyzję na podstawie aktualnej sytuacji dane muszą być odświeżane regularnie, co kilka godzin, a w niektórych przypadkach nawet częściej."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 159.0,
+          "text": "Gdy dane płyną już automatycznie do tego jednego miejsca, przechodzimy do ostatniego etapu budowy."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 161.0,
+          "text": "Etap trzeci to porządek i logika."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 164.0,
+          "text": "Właściwie jak nadać danym sens."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 170.0,
+          "text": "Dane, które trafiają do hurtowni z różnych systemów, są jak surowe, nieobrobione materiały."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 175.0,
+          "text": "Aby można było z nich zbudować wartościowe raporty i analizy, trzeba je najpierw przygotować, uporządkować."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 179.0,
+          "text": "Ten proces nazywamy transformacją lub modelowaniem danych."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 183.0,
+          "text": "W praktyce polega to na przykład na konsolidacji."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 183.0,
+      "end_seconds": 269.0,
+      "start_time": "00:03:03",
+      "end_time": "00:04:29",
+      "text": "Dane o kosztach z różnych systemów reklamowych łączymy w jedną taką spójną tabelę, aby mieć pełen obraz wydatków marketingowych. To może polegać na przykład na selekcji. Z Twojego systemu CRM, który zawiera setki różnych pól, wybieramy tylko te najważniejsze, na przykład informacje o kliencie i historię jego transakcji. Możemy też oczyszczać i łączyć dane. Upewniamy się, że dane są spójne, np. nazwy kanałów marketingowych są ujednolicone i łączymy je ze sobą, np. przypisując koszty marketingowe do konkretnych transakcji. Dopiero po tym etapie surowe dane stają się prawdziwym zasobem, uporządkowanym i gotowym do działania. To teraz kluczowa decyzja. Budować od zera, czy użyć gotowego rozwiązania? Proces już znasz, więc teraz przed Tobą i Twoją firmą najważniejszy wybór – jak zrealizować te trzy etapy. Tradycyjna ścieżka polega na zatrudnieniu zespołu specjalistów, inżynierów danych i programistów, którzy ręcznie napiszą kody do każdego połączenia z systemem, a następnie zaprogramują wszystkie reguły transformacji danych i będą dbać o utrzymanie całej tej infrastruktury. To podejście jest niezwykle drogie. Czasochłonne i skomplikowane, ale praktykowane przez największe firmy, które mogą sobie na to pozwolić. Jest jednak nowoczesne, znacznie prostsze podejście. Po co wyważać otwarte drzwi, skoro można skorzystać z gotowych, wyspecjalizowanych narzędzi, które wykonają całą tą ciężką pracę jakby za nas.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 190.0,
+          "text": "Dane o kosztach z różnych systemów reklamowych łączymy w jedną taką spójną tabelę, aby mieć pełen obraz wydatków marketingowych."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 192.0,
+          "text": "To może polegać na przykład na selekcji."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 200.0,
+          "text": "Z Twojego systemu CRM, który zawiera setki różnych pól, wybieramy tylko te najważniejsze, na przykład informacje o kliencie i historię jego transakcji."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 203.0,
+          "text": "Możemy też oczyszczać i łączyć dane."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 212.0,
+          "text": "Upewniamy się, że dane są spójne, np. nazwy kanałów marketingowych są ujednolicone i łączymy je ze sobą, np. przypisując koszty marketingowe do konkretnych transakcji."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 219.0,
+          "text": "Dopiero po tym etapie surowe dane stają się prawdziwym zasobem, uporządkowanym i gotowym do działania."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 221.0,
+          "text": "To teraz kluczowa decyzja."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 225.0,
+          "text": "Budować od zera, czy użyć gotowego rozwiązania?"
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 231.0,
+          "text": "Proces już znasz, więc teraz przed Tobą i Twoją firmą najważniejszy wybór – jak zrealizować te trzy etapy."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 247.0,
+          "text": "Tradycyjna ścieżka polega na zatrudnieniu zespołu specjalistów, inżynierów danych i programistów, którzy ręcznie napiszą kody do każdego połączenia z systemem, a następnie zaprogramują wszystkie reguły transformacji danych i będą dbać o utrzymanie całej tej infrastruktury."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 249.0,
+          "text": "To podejście jest niezwykle drogie."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 256.0,
+          "text": "Czasochłonne i skomplikowane, ale praktykowane przez największe firmy, które mogą sobie na to pozwolić."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 259.0,
+          "text": "Jest jednak nowoczesne, znacznie prostsze podejście."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 269.0,
+          "text": "Po co wyważać otwarte drzwi, skoro można skorzystać z gotowych, wyspecjalizowanych narzędzi, które wykonają całą tą ciężką pracę jakby za nas."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 269.0,
+      "end_seconds": 309.0,
+      "start_time": "00:04:29",
+      "end_time": "00:05:09",
+      "text": "Zrobią to automatycznie za ułamek kwoty, którą musielibyśmy zapłacić za pracę zespołu specjalistów i właśnie jedno z tych narzędzi pokażę Ci w dalszej części kursu. Zrobimy to po to, abyś mógł/mogła od razu przejść do działania i faktycznie stworzyć swoją hurtownię danych, a nie tylko o tym marzyć. W następnej lekcji przejdziemy już do konkretów i zobaczysz, jak za pomocą takiego gotowego rozwiązania możesz rozpocząć ten proces praktycznie od zaraz. Ale najpierw zacznijmy od przygotowania środowiska, gdzie będziemy przekonywać dane. Do zobaczenia w Google Cloud.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 280.0,
+          "text": "Zrobią to automatycznie za ułamek kwoty, którą musielibyśmy zapłacić za pracę zespołu specjalistów i właśnie jedno z tych narzędzi pokażę Ci w dalszej części kursu."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 290.0,
+          "text": "Zrobimy to po to, abyś mógł/mogła od razu przejść do działania i faktycznie stworzyć swoją hurtownię danych, a nie tylko o tym marzyć."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 298.0,
+          "text": "W następnej lekcji przejdziemy już do konkretów i zobaczysz, jak za pomocą takiego gotowego rozwiązania możesz rozpocząć ten proces praktycznie od zaraz."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 304.0,
+          "text": "Ale najpierw zacznijmy od przygotowania środowiska, gdzie będziemy przekonywać dane."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 309.0,
+          "text": "Do zobaczenia w Google Cloud."
+        }
+      ]
+    }
+  ]
+}

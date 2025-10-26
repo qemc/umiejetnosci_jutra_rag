@@ -1,0 +1,2748 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Myślenie analityczne w erze AI",
+    "video_name": "O myśleniu analitycznym.txt",
+    "chunks_number": 28,
+    "segments_source_count": 484
+  },
+  "chunking_config": {
+    "initial_segments": 484,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Dzień dobry wszystkim. Cieszę się, że widzimy się na kolejnej lekcji naszego kursu. Na naszej pierwszej lekcji, którą mam nadzieję wszyscy pamiętacie, położyliśmy fundamenty pod całą naszą podróż po świecie AI. Mówiliśmy o tym, że AI to nie magia, a potężne narzędzie. I jak każde narzędzie, wymaga ono odpowiednich umiejętności, żeby efektywnie z niego korzystać. Podkreślałem wtedy, i chcę to też zrobić ponownie, że kluczową umiejętnością nie tylko w przypadku AI, ale ogólnie pojętego prowadzenia biznesu, jest tak zwane analityczne myślenie. To właśnie ono pozwala nam zadawać właściwe pytania, krytycznie oceniać odpowiedzi, które uzyskujemy od AI i co najważniejsze podejmować mądre decyzje. Zajmiemy się nie tylko samym myśleniem analitycznym, ale też kluczowymi zasadami analizy danych. Pokażę Wam, jak wykorzystywać te zasady do podejmowania lepszych decyzji i do efektywnego osiągania celów. Oczywiście zasady te są dość uniwersalne. Można je stosować swobodnie zarówno w życiu prywatnym, jak i zawodowym. W tej lekcji będę się skupiał na kwestiach biznesowych, ale na pewno przekonacie się, jak łatwo można przełożyć te rozważania na każdy aspekt życia. Gotowi? No to startujemy. Zacznijmy od wyjaśnienia sobie jednej fundamentalnej kwestii, bo jest to w tej chwili dla nas wszystkich super istotne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 7.0,
+          "text": "Dzień dobry wszystkim."
+        },
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 11.0,
+          "text": "Cieszę się, że widzimy się na kolejnej lekcji naszego kursu."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 19.0,
+          "text": "Na naszej pierwszej lekcji, którą mam nadzieję wszyscy pamiętacie, położyliśmy fundamenty pod całą naszą podróż po świecie AI."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 24.0,
+          "text": "Mówiliśmy o tym, że AI to nie magia, a potężne narzędzie."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 30.0,
+          "text": "I jak każde narzędzie, wymaga ono odpowiednich umiejętności, żeby efektywnie z niego korzystać."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 43.0,
+          "text": "Podkreślałem wtedy, i chcę to też zrobić ponownie, że kluczową umiejętnością nie tylko w przypadku AI, ale ogólnie pojętego prowadzenia biznesu, jest tak zwane analityczne myślenie."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 54.0,
+          "text": "To właśnie ono pozwala nam zadawać właściwe pytania, krytycznie oceniać odpowiedzi, które uzyskujemy od AI i co najważniejsze podejmować mądre decyzje."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 60.0,
+          "text": "Zajmiemy się nie tylko samym myśleniem analitycznym, ale też kluczowymi zasadami analizy danych."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 67.0,
+          "text": "Pokażę Wam, jak wykorzystywać te zasady do podejmowania lepszych decyzji i do efektywnego osiągania celów."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 70.0,
+          "text": "Oczywiście zasady te są dość uniwersalne."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 74.0,
+          "text": "Można je stosować swobodnie zarówno w życiu prywatnym, jak i zawodowym."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 84.0,
+          "text": "W tej lekcji będę się skupiał na kwestiach biznesowych, ale na pewno przekonacie się, jak łatwo można przełożyć te rozważania na każdy aspekt życia."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 86.0,
+          "text": "Gotowi? No to startujemy."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 92.0,
+          "text": "Zacznijmy od wyjaśnienia sobie jednej fundamentalnej kwestii, bo jest to w tej chwili dla nas wszystkich super istotne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 178.0,
+      "start_time": "00:01:32",
+      "end_time": "00:02:58",
+      "text": "Co tak naprawdę jest tym paliwem, które staje się motorem sukcesu większości firm w naszych czasach? Odpowiedź jest jedna i jest to kapitał intelektualny. Kapitał intelektualny ma swoje filary, a co się na nie składa? Przede wszystkim ludzie – ludzie w organizacji. Mam tu na myśli ich wiedzę, umiejętności, doświadczenie, kreatywność, innowacyjność, zaangażowanie i zdolności. Można powiedzieć, że to wszystko, co oni mają w głowach. Z kolei drugi filar, taki główny filar kapitału intelektualnego, to kwestie strukturalne, czyli procesy. Pamiętacie nasze podejście do systemowego nauczania AI, prawda? To właśnie to jest też proces. Dalej w tych strukturalnych kwestiach mamy takie rzeczy jak właśnie technologie. Na pewno wiecie teraz, co mam na myśli. Oraz uwaga – dane. Zanim przejdziemy dalej i wyjaśnimy, dlaczego dane są aż tak kluczowe dla kapitału intelektualnego i sukcesu firmy, zatrzymajmy się na chwilę i uporządkujmy sobie takie podstawowe pojęcia, bo kiedy mówimy dane, to tak naprawdę o czym właściwie konkretnie mówimy? Co tutaj mamy na myśli? Dane to nie jest jakiś jednolity byt. Możemy je podzielić na różne rodzaje i możemy je też pozyskiwać z różnych źródeł. I tutaj rozumienie tego jest bardzo ważne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 99.0,
+          "text": "Co tak naprawdę jest tym paliwem, które staje się motorem sukcesu większości firm w naszych czasach?"
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 102.0,
+          "text": "Odpowiedź jest jedna i jest to kapitał intelektualny."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 108.0,
+          "text": "Kapitał intelektualny ma swoje filary, a co się na nie składa?"
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 111.0,
+          "text": "Przede wszystkim ludzie – ludzie w organizacji."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 118.0,
+          "text": "Mam tu na myśli ich wiedzę, umiejętności, doświadczenie, kreatywność, innowacyjność, zaangażowanie i zdolności."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 122.0,
+          "text": "Można powiedzieć, że to wszystko, co oni mają w głowach."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 128.0,
+          "text": "Z kolei drugi filar, taki główny filar kapitału intelektualnego, to kwestie strukturalne, czyli procesy."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 133.0,
+          "text": "Pamiętacie nasze podejście do systemowego nauczania AI, prawda?"
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 134.0,
+          "text": "To właśnie to jest też proces."
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 141.0,
+          "text": "Dalej w tych strukturalnych kwestiach mamy takie rzeczy jak właśnie technologie."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 143.0,
+          "text": "Na pewno wiecie teraz, co mam na myśli."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 146.0,
+          "text": "Oraz uwaga – dane."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 164.0,
+          "text": "Zanim przejdziemy dalej i wyjaśnimy, dlaczego dane są aż tak kluczowe dla kapitału intelektualnego i sukcesu firmy, zatrzymajmy się na chwilę i uporządkujmy sobie takie podstawowe pojęcia, bo kiedy mówimy dane, to tak naprawdę o czym właściwie konkretnie mówimy?"
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 167.0,
+          "text": "Co tutaj mamy na myśli?"
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 169.0,
+          "text": "Dane to nie jest jakiś jednolity byt."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 175.0,
+          "text": "Możemy je podzielić na różne rodzaje i możemy je też pozyskiwać z różnych źródeł."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 178.0,
+          "text": "I tutaj rozumienie tego jest bardzo ważne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 178.0,
+      "end_seconds": 266.0,
+      "start_time": "00:02:58",
+      "end_time": "00:04:26",
+      "text": "Bo różne rodzaje danych wymagają różnych metod analizy, a różne źródła mają różny poziom wiarygodności i dostępności. Przyjrzyjmy się zatem najpierw tym rodzajom danych. Możemy wyróżnić na przykład dane ilościowe. To dane, które można wyrazić liczbowo. Co to może na przykład być? Na przykład przychody ze sprzedaży albo liczba klientów, wiek użytkowników, czas spędzony na stronie, wyniki pomiarów, takie jak temperatura czy wilgotność. To wszystko są dane ilościowe. Z kolei mamy też dane jakościowe. Te dane opisują cechy, właściwości, których nie da się łatwo zmierzyć liczbowo. Jakie to mogą być dane? Na przykład opinie klientów wyrażone w ankietach, opisy produktów, treści postów w mediach społecznościowych, różne kategorie jak kolor czy na przykład typ produktu. Warto dodać, że dane jakościowe są często analizowane za pomocą metod takich jak analiza treści czy analiza sentymentu. O tej ostatniej mówiliśmy przy okazji też omawiania AI. Jeśli mówimy o danych, to warto też dodać, że dzielą się one na różne typy. Główne z nich dzielą się na dane tzw. ustrukturyzowane i nieustrukturyzowane. Wyobraźcie sobie tabelkę w Excelu, wiersze, kolumny, wszystko na swoim miejscu. To właśnie są dane ustrukturyzowane. Gdzie je spotkacie?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 186.0,
+          "text": "Bo różne rodzaje danych wymagają różnych metod analizy, a różne źródła mają różny poziom wiarygodności i dostępności."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 191.0,
+          "text": "Przyjrzyjmy się zatem najpierw tym rodzajom danych."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 194.0,
+          "text": "Możemy wyróżnić na przykład dane ilościowe."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 197.0,
+          "text": "To dane, które można wyrazić liczbowo."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 199.0,
+          "text": "Co to może na przykład być?"
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 209.0,
+          "text": "Na przykład przychody ze sprzedaży albo liczba klientów, wiek użytkowników, czas spędzony na stronie, wyniki pomiarów, takie jak temperatura czy wilgotność."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 212.0,
+          "text": "To wszystko są dane ilościowe."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 214.0,
+          "text": "Z kolei mamy też dane jakościowe."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 219.0,
+          "text": "Te dane opisują cechy, właściwości, których nie da się łatwo zmierzyć liczbowo."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 221.0,
+          "text": "Jakie to mogą być dane?"
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 231.0,
+          "text": "Na przykład opinie klientów wyrażone w ankietach, opisy produktów, treści postów w mediach społecznościowych, różne kategorie jak kolor czy na przykład typ produktu."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 238.0,
+          "text": "Warto dodać, że dane jakościowe są często analizowane za pomocą metod takich jak analiza treści czy analiza sentymentu."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 243.0,
+          "text": "O tej ostatniej mówiliśmy przy okazji też omawiania AI."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 249.0,
+          "text": "Jeśli mówimy o danych, to warto też dodać, że dzielą się one na różne typy."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 257.0,
+          "text": "Główne z nich dzielą się na dane tzw. ustrukturyzowane i nieustrukturyzowane."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 263.0,
+          "text": "Wyobraźcie sobie tabelkę w Excelu, wiersze, kolumny, wszystko na swoim miejscu."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 265.0,
+          "text": "To właśnie są dane ustrukturyzowane."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 266.0,
+          "text": "Gdzie je spotkacie?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 266.0,
+      "end_seconds": 355.0,
+      "start_time": "00:04:26",
+      "end_time": "00:05:55",
+      "text": "W bazach danych, takich jak SQL, w arkuszach kalkulacyjnych, w plikach CSV. A wiecie co jest w nich fajnego? Że bardzo łatwo się je przeszukuje i analizuje. Właśnie dlatego, że są to dane uporządkowane. Z kolei dane nieustrukturyzowane to dane, które nie mają żadnej określonej formy. Co to może być? Pomyślcie o mailach, które piszecie albo o dokumentach tekstowych, o postach na blogu, o zdjęciach, o filmach na YouTube albo o nagranych dźwiękach. Nawet dane z różnych czujników, np. z tych wszystkich urządzeń Internetu rzeczy. To też dane nieustrukturyzowane. Widzicie tutaj jak duża jest różnorodność danych, prawda? Analiza takich danych nieustrukturyzowanych jest znacznie trudniejsza. I to często wymaga użycia zaawansowanych technik, takich jak przetwarzanie języka naturalnego NLP czy analiza obrazu. Jeśli omawiamy kwestie danych, to musimy także wspomnieć o ich pochodzeniu. Źródła danych są bardzo istotnym czynnikiem determinującym ich jakość. Dane mogą pochodzić rzeczywiście z wielu źródeł, ale generalnie można je podzielić na takie dwie kategorie. Źródła danych wewnętrzne i zewnętrzne. Źródła wewnętrzne to np. systemy CRM do zarządzania relacjami z klientami, systemy ERP do planowania zasobów przedsiębiorstwa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 271.0,
+          "text": "W bazach danych, takich jak SQL, w arkuszach kalkulacyjnych, w plikach CSV."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 273.0,
+          "text": "A wiecie co jest w nich fajnego?"
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 277.0,
+          "text": "Że bardzo łatwo się je przeszukuje i analizuje."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 280.0,
+          "text": "Właśnie dlatego, że są to dane uporządkowane."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 285.0,
+          "text": "Z kolei dane nieustrukturyzowane to dane, które nie mają żadnej określonej formy."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 286.0,
+          "text": "Co to może być?"
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 298.0,
+          "text": "Pomyślcie o mailach, które piszecie albo o dokumentach tekstowych, o postach na blogu, o zdjęciach, o filmach na YouTube albo o nagranych dźwiękach."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 304.0,
+          "text": "Nawet dane z różnych czujników, np. z tych wszystkich urządzeń Internetu rzeczy."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 307.0,
+          "text": "To też dane nieustrukturyzowane."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 311.0,
+          "text": "Widzicie tutaj jak duża jest różnorodność danych, prawda?"
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 315.0,
+          "text": "Analiza takich danych nieustrukturyzowanych jest znacznie trudniejsza."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 325.0,
+          "text": "I to często wymaga użycia zaawansowanych technik, takich jak przetwarzanie języka naturalnego NLP czy analiza obrazu."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 330.0,
+          "text": "Jeśli omawiamy kwestie danych, to musimy także wspomnieć o ich pochodzeniu."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 335.0,
+          "text": "Źródła danych są bardzo istotnym czynnikiem determinującym ich jakość."
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 341.0,
+          "text": "Dane mogą pochodzić rzeczywiście z wielu źródeł, ale generalnie można je podzielić na takie dwie kategorie."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 346.0,
+          "text": "Źródła danych wewnętrzne i zewnętrzne."
+        },
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 355.0,
+          "text": "Źródła wewnętrzne to np. systemy CRM do zarządzania relacjami z klientami, systemy ERP do planowania zasobów przedsiębiorstwa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 355.0,
+      "end_seconds": 440.0,
+      "start_time": "00:05:55",
+      "end_time": "00:07:20",
+      "text": "Dane z produkcji, dane z logistyki, dane z systemów sprzedaży, systemów transakcyjnych itd. Bardzo ważne jest, że dane wewnętrzne to także dane ze strony internetowej lub aplikacji mobilnej. I tu zbieramy je dzięki np. takim narzędziom jak Google Analytics. Drugim ważnym zbiorem są źródła zewnętrzne, czyli pozyskiwane źródła spoza firmy. Co to może być? Na przykład badania rynku, raporty branżowe, analizy konkurencji, informacje o trendach rynkowych. Do źródeł zewnętrznych zaliczyłbym też dane pochodzące z mediów społecznościowych. Posty, komentarze, recenzje i inne. Pamiętajcie, że różne źródła danych mają różną jakość i wiarygodność. Dlatego zawsze należy krytycznie oceniać dane, zanim zaczniemy je analizować. I to jest bardzo ważna zasada. Wiemy już jakie są rodzaje danych i skąd je brać. Wróćmy więc do kluczowego pytania. Dlaczego dane są tak ważne dla kapitału intelektualnego? Dlaczego w ogóle o nich tyle mówimy? Powód jest prosty – dane są fundamentem sukcesu. Ponieważ po pierwsze stanowią podstawę wiedzy. Pomyślcie o danych jako surowcu i z tego surowca dzięki analizie powstaje informacja. A informacja, ta z kolei przekształca się w wiedzę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 361.0,
+          "text": "Dane z produkcji, dane z logistyki, dane z systemów sprzedaży, systemów transakcyjnych itd."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 366.0,
+          "text": "Bardzo ważne jest, że dane wewnętrzne to także dane ze strony internetowej lub aplikacji mobilnej."
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 371.0,
+          "text": "I tu zbieramy je dzięki np. takim narzędziom jak Google Analytics."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 378.0,
+          "text": "Drugim ważnym zbiorem są źródła zewnętrzne, czyli pozyskiwane źródła spoza firmy."
+        },
+        {
+          "start_seconds": 378.0,
+          "end_seconds": 379.0,
+          "text": "Co to może być?"
+        },
+        {
+          "start_seconds": 379.0,
+          "end_seconds": 387.0,
+          "text": "Na przykład badania rynku, raporty branżowe, analizy konkurencji, informacje o trendach rynkowych."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 392.0,
+          "text": "Do źródeł zewnętrznych zaliczyłbym też dane pochodzące z mediów społecznościowych."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 395.0,
+          "text": "Posty, komentarze, recenzje i inne."
+        },
+        {
+          "start_seconds": 395.0,
+          "end_seconds": 402.0,
+          "text": "Pamiętajcie, że różne źródła danych mają różną jakość i wiarygodność."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 407.0,
+          "text": "Dlatego zawsze należy krytycznie oceniać dane, zanim zaczniemy je analizować."
+        },
+        {
+          "start_seconds": 407.0,
+          "end_seconds": 409.0,
+          "text": "I to jest bardzo ważna zasada."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 412.0,
+          "text": "Wiemy już jakie są rodzaje danych i skąd je brać."
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 414.0,
+          "text": "Wróćmy więc do kluczowego pytania."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 417.0,
+          "text": "Dlaczego dane są tak ważne dla kapitału intelektualnego?"
+        },
+        {
+          "start_seconds": 417.0,
+          "end_seconds": 420.0,
+          "text": "Dlaczego w ogóle o nich tyle mówimy?"
+        },
+        {
+          "start_seconds": 420.0,
+          "end_seconds": 426.0,
+          "text": "Powód jest prosty – dane są fundamentem sukcesu."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 430.0,
+          "text": "Ponieważ po pierwsze stanowią podstawę wiedzy."
+        },
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 436.0,
+          "text": "Pomyślcie o danych jako surowcu i z tego surowca dzięki analizie powstaje informacja."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 440.0,
+          "text": "A informacja, ta z kolei przekształca się w wiedzę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 440.0,
+      "end_seconds": 527.0,
+      "start_time": "00:07:20",
+      "end_time": "00:08:47",
+      "text": "Firma, która potrafi zbierać, przetwarzać i analizować dane, zdobywa wiedzę. A ta wiedza pozwala jej lepiej zrozumieć rynek, lepiej zrozumieć klientów, konkurencję, no własne procesy też, prawda? To jest fundament działania każdej firmy. A po drugie dane dają firmom przewagę konkurencyjną. Żyjemy w czasach, gdy wiedza to potęga. W takiej gospodarce opartej na wiedzy, dane to strategiczny zasób. Jak złoto prawie. Firmy, które mają unikalne i wartościowe dane i potrafią je wykorzystać, zyskują ogromną przewagę. Mogą podejmować lepsze decyzje, bo oparte na danych, mogą szybciej reagować na zmiany, bo widzą trendy, mogą tworzyć bardziej spersonalizowane oferty i innowacyjne produkty, bo znają swoich klientów, prawda? Dane to klucz do sukcesu w dzisiejszym świecie i tutaj nie ma żadnych wątpliwości. Trzecią taką rzeczą, dlaczego dane są tak ważne – bo dane wspierają podejmowanie decyzji. Koniec z intuicją i jakimiś przeczuciami. Dane to po prostu fakty. Decyzje oparte na danych są obiektywne i racjonalne. Dane pozwalają nam oceniać sytuację taką jaka jest, bez jakichś zniekształceń. Pozwalają zobaczyć, gdzie są problemy, a gdzie szanse. I co równie ważne, pozwalają monitorować efekty podjętych działań.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 446.0,
+          "text": "Firma, która potrafi zbierać, przetwarzać i analizować dane, zdobywa wiedzę."
+        },
+        {
+          "start_seconds": 446.0,
+          "end_seconds": 455.0,
+          "text": "A ta wiedza pozwala jej lepiej zrozumieć rynek, lepiej zrozumieć klientów, konkurencję, no własne procesy też, prawda?"
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 458.0,
+          "text": "To jest fundament działania każdej firmy."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 462.0,
+          "text": "A po drugie dane dają firmom przewagę konkurencyjną."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 466.0,
+          "text": "Żyjemy w czasach, gdy wiedza to potęga."
+        },
+        {
+          "start_seconds": 466.0,
+          "end_seconds": 470.0,
+          "text": "W takiej gospodarce opartej na wiedzy, dane to strategiczny zasób."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 472.0,
+          "text": "Jak złoto prawie."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 477.0,
+          "text": "Firmy, które mają unikalne i wartościowe dane i potrafią je wykorzystać, zyskują ogromną przewagę."
+        },
+        {
+          "start_seconds": 477.0,
+          "end_seconds": 492.0,
+          "text": "Mogą podejmować lepsze decyzje, bo oparte na danych, mogą szybciej reagować na zmiany, bo widzą trendy, mogą tworzyć bardziej spersonalizowane oferty i innowacyjne produkty, bo znają swoich klientów, prawda?"
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 497.0,
+          "text": "Dane to klucz do sukcesu w dzisiejszym świecie i tutaj nie ma żadnych wątpliwości."
+        },
+        {
+          "start_seconds": 497.0,
+          "end_seconds": 504.0,
+          "text": "Trzecią taką rzeczą, dlaczego dane są tak ważne – bo dane wspierają podejmowanie decyzji."
+        },
+        {
+          "start_seconds": 504.0,
+          "end_seconds": 506.0,
+          "text": "Koniec z intuicją i jakimiś przeczuciami."
+        },
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 508.0,
+          "text": "Dane to po prostu fakty."
+        },
+        {
+          "start_seconds": 508.0,
+          "end_seconds": 513.0,
+          "text": "Decyzje oparte na danych są obiektywne i racjonalne."
+        },
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 518.0,
+          "text": "Dane pozwalają nam oceniać sytuację taką jaka jest, bez jakichś zniekształceń."
+        },
+        {
+          "start_seconds": 518.0,
+          "end_seconds": 522.0,
+          "text": "Pozwalają zobaczyć, gdzie są problemy, a gdzie szanse."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 527.0,
+          "text": "I co równie ważne, pozwalają monitorować efekty podjętych działań."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 527.0,
+      "end_seconds": 613.0,
+      "start_time": "00:08:47",
+      "end_time": "00:10:13",
+      "text": "Mówiąc krótko, dane umożliwiają świadome zarządzanie firmą. Po czwarte, to też istotne, dane napędzają innowacje. Mogą być one prawdziwym źródłem inspiracji. Skąd te pomysły? No z analizy danych. Analiza może ujawniać ukryte wzorce, trendy, o których nikt wcześniej nie pomyślał. Może pokazać niezaspokojone potrzeby klientów na przykład też. A to wszystko można wykorzystać do tworzenia nowych produktów, nowych usług. No i nowych modeli biznesowych. I wreszcie, po piąte, dane są paliwem dla AI. Pamiętajcie, z naszej pierwszej lekcji mówiliśmy, że dane to fundament działania sztucznej inteligencji. Bez danych AI jest bezradne. Nie może się uczyć, nie może działać. Można powiedzieć, że dane są dla AI jak benzyna dla samochodu – niezbędna do funkcjonowania. Zwróćcie uwagę, że to wszystko, co składa się na kapitał intelektualny, zmieniło całkowicie oblicze świata i biznesu. W ciągu ostatnich 50 lat z dziesiątki najbardziej wartościowych firm na świecie, zniknęły praktycznie firmy z tak zwanego sektora tradycyjnych biznesów, a zastąpiły je firmy z sektora wysokich technologii. Nie węgiel, stal czy inne dobra fizyczne, no może oprócz ropy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 527.0,
+          "end_seconds": 532.0,
+          "text": "Mówiąc krótko, dane umożliwiają świadome zarządzanie firmą."
+        },
+        {
+          "start_seconds": 532.0,
+          "end_seconds": 536.0,
+          "text": "Po czwarte, to też istotne, dane napędzają innowacje."
+        },
+        {
+          "start_seconds": 536.0,
+          "end_seconds": 541.0,
+          "text": "Mogą być one prawdziwym źródłem inspiracji."
+        },
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 542.0,
+          "text": "Skąd te pomysły?"
+        },
+        {
+          "start_seconds": 542.0,
+          "end_seconds": 544.0,
+          "text": "No z analizy danych."
+        },
+        {
+          "start_seconds": 544.0,
+          "end_seconds": 550.0,
+          "text": "Analiza może ujawniać ukryte wzorce, trendy, o których nikt wcześniej nie pomyślał."
+        },
+        {
+          "start_seconds": 550.0,
+          "end_seconds": 555.0,
+          "text": "Może pokazać niezaspokojone potrzeby klientów na przykład też."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 559.0,
+          "text": "A to wszystko można wykorzystać do tworzenia nowych produktów, nowych usług."
+        },
+        {
+          "start_seconds": 559.0,
+          "end_seconds": 563.0,
+          "text": "No i nowych modeli biznesowych."
+        },
+        {
+          "start_seconds": 563.0,
+          "end_seconds": 567.0,
+          "text": "I wreszcie, po piąte, dane są paliwem dla AI."
+        },
+        {
+          "start_seconds": 567.0,
+          "end_seconds": 575.0,
+          "text": "Pamiętajcie, z naszej pierwszej lekcji mówiliśmy, że dane to fundament działania sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 575.0,
+          "end_seconds": 577.0,
+          "text": "Bez danych AI jest bezradne."
+        },
+        {
+          "start_seconds": 577.0,
+          "end_seconds": 580.0,
+          "text": "Nie może się uczyć, nie może działać."
+        },
+        {
+          "start_seconds": 580.0,
+          "end_seconds": 587.0,
+          "text": "Można powiedzieć, że dane są dla AI jak benzyna dla samochodu – niezbędna do funkcjonowania."
+        },
+        {
+          "start_seconds": 587.0,
+          "end_seconds": 596.0,
+          "text": "Zwróćcie uwagę, że to wszystko, co składa się na kapitał intelektualny, zmieniło całkowicie oblicze świata i biznesu."
+        },
+        {
+          "start_seconds": 596.0,
+          "end_seconds": 608.0,
+          "text": "W ciągu ostatnich 50 lat z dziesiątki najbardziej wartościowych firm na świecie, zniknęły praktycznie firmy z tak zwanego sektora tradycyjnych biznesów, a zastąpiły je firmy z sektora wysokich technologii."
+        },
+        {
+          "start_seconds": 608.0,
+          "end_seconds": 613.0,
+          "text": "Nie węgiel, stal czy inne dobra fizyczne, no może oprócz ropy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 613.0,
+      "end_seconds": 702.0,
+      "start_time": "00:10:13",
+      "end_time": "00:11:42",
+      "text": "a technologia oparta na kapitale intelektualnym, tworzy największe firmy na świecie. Weźmy taki przykład, bardzo ciekawy zresztą. Sieć hoteli Hilton. Tej sieci zajęło ponad 100 lat, aby osiągnąć taki zasięg i wycenę rynkową, co firmie Airbnb w niecałe 10 lat. Przecież Airbnb nie posiadała własnych, czy nie posiada własnych nieruchomości. Miała jedynie zespół ludzi, pomysł, dane i technologię jaką jest Internet. Tak że żyjemy w bardzo dynamicznych czasach. A te czasy jeszcze bardziej przyspieszą, dlatego że zmiany będą jeszcze szybciej następować ze względu na rewolucję sztucznej inteligencji. A wracając do meritum, czyli najważniejszych elementów kapitału intelektualnego firm, czyli ludzi i danych. Ludzie jako najważniejsza część kapitału intelektualnego to właśnie tacy ludzie jak wy. Osoby dla których wezwania, wizje rozwoju i nowinki techniczne to paliwo do działania. Z kolei druga bardzo istotna część tej układanki to nasze wspomniane dane. Dane to taki drugi główny składnik mikstury potrzebnej do wszelkiego rodzaju podejmowania decyzji. Decyzji podejmowanych oczywiście na podstawie analizy danych. Biorąc teraz to wszystko razem, dane, analizę danych, wyciąganie wniosków i działanie na podstawie tych wniosków, nazywamy procesem analitycznym. Podam wam prosty przykład.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 613.0,
+          "end_seconds": 619.0,
+          "text": "a technologia oparta na kapitale intelektualnym, tworzy największe firmy na świecie."
+        },
+        {
+          "start_seconds": 619.0,
+          "end_seconds": 622.0,
+          "text": "Weźmy taki przykład, bardzo ciekawy zresztą."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 624.0,
+          "text": "Sieć hoteli Hilton."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 632.0,
+          "text": "Tej sieci zajęło ponad 100 lat, aby osiągnąć taki zasięg i wycenę rynkową, co firmie Airbnb w niecałe 10 lat."
+        },
+        {
+          "start_seconds": 632.0,
+          "end_seconds": 636.0,
+          "text": "Przecież Airbnb nie posiadała własnych, czy nie posiada własnych nieruchomości."
+        },
+        {
+          "start_seconds": 636.0,
+          "end_seconds": 641.0,
+          "text": "Miała jedynie zespół ludzi, pomysł, dane i technologię jaką jest Internet."
+        },
+        {
+          "start_seconds": 641.0,
+          "end_seconds": 644.0,
+          "text": "Tak że żyjemy w bardzo dynamicznych czasach."
+        },
+        {
+          "start_seconds": 644.0,
+          "end_seconds": 652.0,
+          "text": "A te czasy jeszcze bardziej przyspieszą, dlatego że zmiany będą jeszcze szybciej następować ze względu na rewolucję sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 652.0,
+          "end_seconds": 658.0,
+          "text": "A wracając do meritum, czyli najważniejszych elementów kapitału intelektualnego firm, czyli ludzi i danych."
+        },
+        {
+          "start_seconds": 658.0,
+          "end_seconds": 664.0,
+          "text": "Ludzie jako najważniejsza część kapitału intelektualnego to właśnie tacy ludzie jak wy."
+        },
+        {
+          "start_seconds": 664.0,
+          "end_seconds": 670.0,
+          "text": "Osoby dla których wezwania, wizje rozwoju i nowinki techniczne to paliwo do działania."
+        },
+        {
+          "start_seconds": 670.0,
+          "end_seconds": 675.0,
+          "text": "Z kolei druga bardzo istotna część tej układanki to nasze wspomniane dane."
+        },
+        {
+          "start_seconds": 675.0,
+          "end_seconds": 682.0,
+          "text": "Dane to taki drugi główny składnik mikstury potrzebnej do wszelkiego rodzaju podejmowania decyzji."
+        },
+        {
+          "start_seconds": 682.0,
+          "end_seconds": 687.0,
+          "text": "Decyzji podejmowanych oczywiście na podstawie analizy danych."
+        },
+        {
+          "start_seconds": 687.0,
+          "end_seconds": 700.0,
+          "text": "Biorąc teraz to wszystko razem, dane, analizę danych, wyciąganie wniosków i działanie na podstawie tych wniosków, nazywamy procesem analitycznym."
+        },
+        {
+          "start_seconds": 700.0,
+          "end_seconds": 702.0,
+          "text": "Podam wam prosty przykład."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 702.0,
+      "end_seconds": 792.0,
+      "start_time": "00:11:42",
+      "end_time": "00:13:12",
+      "text": "Jeśli widzę, że rano za oknem są chmury. To stawiam tezę, że z dużym prawdopodobieństwem będzie padać. Jakie działania podejmę na podstawie analizy widoku za oknem? Wezmę na przykład ze sobą parasol. I to jest właśnie najprostsza forma procesu analitycznego. Z kolei w organizacji analityka jest zawsze bardziej skomplikowanym, ale także podobnym procesem. Procesem, który jeśli jest dobrze prowadzony daje firmie szansę na osiągnięcie maksymalnej efektywności. Wykorzystania danych w optymalizacji biznesu. Przyjrzyjmy się zatem jak taki proces analityczny w firmie powinien wyglądać. Zaczynamy od pierwszego punktu, czyli zbieramy dane z różnych źródeł. I gromadzimy je w jednym miejscu tworząc tzw. jedno źródło prawdy w organizacji. Dlaczego to jest takie ważne? Dzięki temu cała firma korzysta z tych samych danych wspólnych. Jest to bardzo ważny element w procesie likwidacji tzw. silosów danych w firmie. Co to są te silosy? To jest zjawisko dość powszechne cały czas i występuje, gdy poszczególne części organizacji posługują się tylko swoimi danymi, zamiast korzystać ze wspólnego źródła. Wtedy poszczególne działy nie widzą całego obrazu sytuacji i podejmują decyzje na podstawie tylko fragmentu informacji. A to często prowadzi do błędnych decyzji. Nie tylko optymalizacyjnych, ale co gorsza strategicznych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 702.0,
+          "end_seconds": 705.0,
+          "text": "Jeśli widzę, że rano za oknem są chmury."
+        },
+        {
+          "start_seconds": 705.0,
+          "end_seconds": 710.0,
+          "text": "To stawiam tezę, że z dużym prawdopodobieństwem będzie padać."
+        },
+        {
+          "start_seconds": 710.0,
+          "end_seconds": 714.0,
+          "text": "Jakie działania podejmę na podstawie analizy widoku za oknem?"
+        },
+        {
+          "start_seconds": 714.0,
+          "end_seconds": 716.0,
+          "text": "Wezmę na przykład ze sobą parasol."
+        },
+        {
+          "start_seconds": 716.0,
+          "end_seconds": 721.0,
+          "text": "I to jest właśnie najprostsza forma procesu analitycznego."
+        },
+        {
+          "start_seconds": 721.0,
+          "end_seconds": 728.0,
+          "text": "Z kolei w organizacji analityka jest zawsze bardziej skomplikowanym, ale także podobnym procesem."
+        },
+        {
+          "start_seconds": 728.0,
+          "end_seconds": 734.0,
+          "text": "Procesem, który jeśli jest dobrze prowadzony daje firmie szansę na osiągnięcie maksymalnej efektywności."
+        },
+        {
+          "start_seconds": 734.0,
+          "end_seconds": 737.0,
+          "text": "Wykorzystania danych w optymalizacji biznesu."
+        },
+        {
+          "start_seconds": 737.0,
+          "end_seconds": 742.0,
+          "text": "Przyjrzyjmy się zatem jak taki proces analityczny w firmie powinien wyglądać."
+        },
+        {
+          "start_seconds": 742.0,
+          "end_seconds": 747.0,
+          "text": "Zaczynamy od pierwszego punktu, czyli zbieramy dane z różnych źródeł."
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 753.0,
+          "text": "I gromadzimy je w jednym miejscu tworząc tzw. jedno źródło prawdy w organizacji."
+        },
+        {
+          "start_seconds": 753.0,
+          "end_seconds": 755.0,
+          "text": "Dlaczego to jest takie ważne?"
+        },
+        {
+          "start_seconds": 755.0,
+          "end_seconds": 759.0,
+          "text": "Dzięki temu cała firma korzysta z tych samych danych wspólnych."
+        },
+        {
+          "start_seconds": 759.0,
+          "end_seconds": 765.0,
+          "text": "Jest to bardzo ważny element w procesie likwidacji tzw. silosów danych w firmie."
+        },
+        {
+          "start_seconds": 765.0,
+          "end_seconds": 768.0,
+          "text": "Co to są te silosy?"
+        },
+        {
+          "start_seconds": 768.0,
+          "end_seconds": 778.0,
+          "text": "To jest zjawisko dość powszechne cały czas i występuje, gdy poszczególne części organizacji posługują się tylko swoimi danymi, zamiast korzystać ze wspólnego źródła."
+        },
+        {
+          "start_seconds": 778.0,
+          "end_seconds": 785.0,
+          "text": "Wtedy poszczególne działy nie widzą całego obrazu sytuacji i podejmują decyzje na podstawie tylko fragmentu informacji."
+        },
+        {
+          "start_seconds": 785.0,
+          "end_seconds": 787.0,
+          "text": "A to często prowadzi do błędnych decyzji."
+        },
+        {
+          "start_seconds": 787.0,
+          "end_seconds": 792.0,
+          "text": "Nie tylko optymalizacyjnych, ale co gorsza strategicznych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 792.0,
+      "end_seconds": 881.0,
+      "start_time": "00:13:12",
+      "end_time": "00:14:41",
+      "text": "Jeśli mówimy tutaj o danych do działań marketingowych. To dobrze, aby takim jednym źródłem prawdy w firmie były rozwiązania chmurowe. I żeby było to wszystko połączone np. z narzędziem typu Google Analytics. Bo dzięki temu możemy dowolnie i wygodnie dystrybuować dane w organizacji. I wykorzystywać je do optymalizacji marketingu i biznesu na wszystkich poziomach zarządzania. Kolejny krok w procesie analitycznym to analiza zebranych danych. No i wyciąganie oczywiście wniosków. To jest krytyczny element całego procesu i do tego właśnie potrzebujemy ujednoliconych i oczyszczonych danych. No i wreszcie na końcu całego procesu analitycznego, najważniejszy element, czyli wdrażanie i testowanie zmian. Bo bez tak zwanej akcji, czyli jakiegoś działania czy zmiany po analizie, cały nasz wysiłek do tej pory jaki ponieśliśmy, jest praktycznie bezużyteczny dla naszej organizacji. Pamiętajmy, że dane to nie tylko analiza. To jest cały proces. Proces składający się z co najmniej kilku elementów. I ten proces zawsze powinien kończyć się jakimś konkretnym działaniem albo zmianą. Czy to wszystko wydaje się jakieś bardzo skomplikowane? No chyba raczej nie, prawda? Jeśli już zrozumiemy, co to jest proces analityczny, to spójrzmy, jak możemy go wzbogacić poprzez wykorzystanie takich narzędzi jak sztuczna inteligencja.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 792.0,
+          "end_seconds": 795.0,
+          "text": "Jeśli mówimy tutaj o danych do działań marketingowych."
+        },
+        {
+          "start_seconds": 795.0,
+          "end_seconds": 801.0,
+          "text": "To dobrze, aby takim jednym źródłem prawdy w firmie były rozwiązania chmurowe."
+        },
+        {
+          "start_seconds": 801.0,
+          "end_seconds": 808.0,
+          "text": "I żeby było to wszystko połączone np. z narzędziem typu Google Analytics."
+        },
+        {
+          "start_seconds": 808.0,
+          "end_seconds": 810.0,
+          "text": "Bo dzięki temu możemy dowolnie i wygodnie dystrybuować dane w organizacji."
+        },
+        {
+          "start_seconds": 810.0,
+          "end_seconds": 817.0,
+          "text": "I wykorzystywać je do optymalizacji marketingu i biznesu na wszystkich poziomach zarządzania."
+        },
+        {
+          "start_seconds": 817.0,
+          "end_seconds": 821.0,
+          "text": "Kolejny krok w procesie analitycznym to analiza zebranych danych."
+        },
+        {
+          "start_seconds": 821.0,
+          "end_seconds": 824.0,
+          "text": "No i wyciąganie oczywiście wniosków."
+        },
+        {
+          "start_seconds": 824.0,
+          "end_seconds": 831.0,
+          "text": "To jest krytyczny element całego procesu i do tego właśnie potrzebujemy ujednoliconych i oczyszczonych danych."
+        },
+        {
+          "start_seconds": 831.0,
+          "end_seconds": 839.0,
+          "text": "No i wreszcie na końcu całego procesu analitycznego, najważniejszy element, czyli wdrażanie i testowanie zmian."
+        },
+        {
+          "start_seconds": 839.0,
+          "end_seconds": 851.0,
+          "text": "Bo bez tak zwanej akcji, czyli jakiegoś działania czy zmiany po analizie, cały nasz wysiłek do tej pory jaki ponieśliśmy, jest praktycznie bezużyteczny dla naszej organizacji."
+        },
+        {
+          "start_seconds": 851.0,
+          "end_seconds": 854.0,
+          "text": "Pamiętajmy, że dane to nie tylko analiza."
+        },
+        {
+          "start_seconds": 854.0,
+          "end_seconds": 856.0,
+          "text": "To jest cały proces."
+        },
+        {
+          "start_seconds": 856.0,
+          "end_seconds": 858.0,
+          "text": "Proces składający się z co najmniej kilku elementów."
+        },
+        {
+          "start_seconds": 858.0,
+          "end_seconds": 863.0,
+          "text": "I ten proces zawsze powinien kończyć się jakimś konkretnym działaniem albo zmianą."
+        },
+        {
+          "start_seconds": 863.0,
+          "end_seconds": 865.0,
+          "text": "Czy to wszystko wydaje się jakieś bardzo skomplikowane?"
+        },
+        {
+          "start_seconds": 865.0,
+          "end_seconds": 867.0,
+          "text": "No chyba raczej nie, prawda?"
+        },
+        {
+          "start_seconds": 867.0,
+          "end_seconds": 881.0,
+          "text": "Jeśli już zrozumiemy, co to jest proces analityczny, to spójrzmy, jak możemy go wzbogacić poprzez wykorzystanie takich narzędzi jak sztuczna inteligencja."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 881.0,
+      "end_seconds": 969.0,
+      "start_time": "00:14:41",
+      "end_time": "00:16:09",
+      "text": "AI może znacząco przyspieszyć i usprawnić wiele etapów tego procesu analitycznego. Ale musimy pamiętać o kluczowej roli jakości danych i o tym powiemy sobie też już za chwilę. Rozumiemy już, jak działa tradycyjny proces analityczny, A teraz zobaczmy jak sztuczna inteligencja może go usprawnić. I to nie tylko usprawnić, ale też bardzo przyspieszyć na każdym kroku. Pamiętajcie jednak, że AI to nie jest magiczna różdżka i to nie jest tak, że AI zrobi wszystko za nas. Jest to narzędzie, potężne narzędzie, ale jak każde narzędzie użyte mądrze może zdziałać cuda, ale może też być odwrotnie. Dlatego zawsze potrzeba naszego nadzoru i naszego krytycznego myślenia. Zobaczmy teraz jak w praktyce krok po kroku AI może nam pomóc na poszczególnych etapach procesu analitycznego. Zacznijmy od pierwszego elementu, czyli zbierania danych. I tu od razu możemy wspomóc się AI. Wyobraźcie sobie taką sytuację. Musicie zebrać dane ręcznie, przeglądać dziesiątki np. stron internetowych, raportów, baz danych. To jest zazwyczaj koszmar analityka. Jest to nudne, czasochłonne i nudne. Ale AI może nam tutaj pomóc. I tu mamy do dyspozycji różne techniki. Np. automatyczne zbieranie danych przy pomocy API. Tutaj wiele stron i serwisów udostępnia API, czyli Application Programming Interface.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 881.0,
+          "end_seconds": 887.0,
+          "text": "AI może znacząco przyspieszyć i usprawnić wiele etapów tego procesu analitycznego."
+        },
+        {
+          "start_seconds": 887.0,
+          "end_seconds": 893.0,
+          "text": "Ale musimy pamiętać o kluczowej roli jakości danych i o tym powiemy sobie też już za chwilę."
+        },
+        {
+          "start_seconds": 893.0,
+          "end_seconds": 900.0,
+          "text": "Rozumiemy już, jak działa tradycyjny proces analityczny, A teraz zobaczmy jak sztuczna inteligencja może go usprawnić."
+        },
+        {
+          "start_seconds": 900.0,
+          "end_seconds": 905.0,
+          "text": "I to nie tylko usprawnić, ale też bardzo przyspieszyć na każdym kroku."
+        },
+        {
+          "start_seconds": 905.0,
+          "end_seconds": 912.0,
+          "text": "Pamiętajcie jednak, że AI to nie jest magiczna różdżka i to nie jest tak, że AI zrobi wszystko za nas."
+        },
+        {
+          "start_seconds": 912.0,
+          "end_seconds": 921.0,
+          "text": "Jest to narzędzie, potężne narzędzie, ale jak każde narzędzie użyte mądrze może zdziałać cuda, ale może też być odwrotnie."
+        },
+        {
+          "start_seconds": 921.0,
+          "end_seconds": 926.0,
+          "text": "Dlatego zawsze potrzeba naszego nadzoru i naszego krytycznego myślenia."
+        },
+        {
+          "start_seconds": 926.0,
+          "end_seconds": 935.0,
+          "text": "Zobaczmy teraz jak w praktyce krok po kroku AI może nam pomóc na poszczególnych etapach procesu analitycznego."
+        },
+        {
+          "start_seconds": 935.0,
+          "end_seconds": 938.0,
+          "text": "Zacznijmy od pierwszego elementu, czyli zbierania danych."
+        },
+        {
+          "start_seconds": 938.0,
+          "end_seconds": 940.0,
+          "text": "I tu od razu możemy wspomóc się AI."
+        },
+        {
+          "start_seconds": 940.0,
+          "end_seconds": 942.0,
+          "text": "Wyobraźcie sobie taką sytuację."
+        },
+        {
+          "start_seconds": 942.0,
+          "end_seconds": 949.0,
+          "text": "Musicie zebrać dane ręcznie, przeglądać dziesiątki np. stron internetowych, raportów, baz danych."
+        },
+        {
+          "start_seconds": 949.0,
+          "end_seconds": 951.0,
+          "text": "To jest zazwyczaj koszmar analityka."
+        },
+        {
+          "start_seconds": 951.0,
+          "end_seconds": 953.0,
+          "text": "Jest to nudne, czasochłonne i nudne."
+        },
+        {
+          "start_seconds": 953.0,
+          "end_seconds": 956.0,
+          "text": "Ale AI może nam tutaj pomóc."
+        },
+        {
+          "start_seconds": 956.0,
+          "end_seconds": 959.0,
+          "text": "I tu mamy do dyspozycji różne techniki."
+        },
+        {
+          "start_seconds": 959.0,
+          "end_seconds": 963.0,
+          "text": "Np. automatyczne zbieranie danych przy pomocy API."
+        },
+        {
+          "start_seconds": 963.0,
+          "end_seconds": 969.0,
+          "text": "Tutaj wiele stron i serwisów udostępnia API, czyli Application Programming Interface."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 969.0,
+      "end_seconds": 1057.0,
+      "start_time": "00:16:09",
+      "end_time": "00:17:37",
+      "text": "I to jest taki specjalny interfejs, który pozwala programom, w tym AI, automatycznie pobierać dane. AI może się łączyć z API regularnie i pobierać najnowsze informacje. Takie jak ceny konkurencji, kursy walut, dane z naszych systemów CRM czy ERP. A jeżeli jest taka sytuacja, że strona nie posiada API? Spokojnie, jest np. web scraping i to jest takie przeczesywanie stron internetowych przez specjalne programy, takie pajączki czy crawlery. One wyciągają potrzebne informacje ze stron, które nie mają np. API. A AI w tym może nam pomóc np. identyfikować dane na tych stronach, te które potrzebujemy, nawet jeżeli strona jest skomplikowana albo po prostu często się zmienia. Kolejnym rozwiązaniem jest przetwarzanie języka naturalnego NLP. AI potrafi analizować tekst. Teksty z dokumentów, maili, postów na Facebooku, transkryptów rozmów. Żeby wyciągać kluczowe informacje i porządkować je. Zamienić w dane takie, które będą się nadawały do analizy. Okej, idźmy dalej z naszym procesem analitycznym. Kolejny etap to czyszczenie i przygotowanie danych. Jak mamy już dane, to dane są surowe. Rzadko one są gotowe do analiz. No bo często są w nich błędy, braki, duplikaty. Znowu koszmar analityka.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 969.0,
+          "end_seconds": 975.0,
+          "text": "I to jest taki specjalny interfejs, który pozwala programom, w tym AI, automatycznie pobierać dane."
+        },
+        {
+          "start_seconds": 975.0,
+          "end_seconds": 981.0,
+          "text": "AI może się łączyć z API regularnie i pobierać najnowsze informacje."
+        },
+        {
+          "start_seconds": 981.0,
+          "end_seconds": 989.0,
+          "text": "Takie jak ceny konkurencji, kursy walut, dane z naszych systemów CRM czy ERP."
+        },
+        {
+          "start_seconds": 989.0,
+          "end_seconds": 993.0,
+          "text": "A jeżeli jest taka sytuacja, że strona nie posiada API?"
+        },
+        {
+          "start_seconds": 993.0,
+          "end_seconds": 1002.0,
+          "text": "Spokojnie, jest np. web scraping i to jest takie przeczesywanie stron internetowych przez specjalne programy, takie pajączki czy crawlery."
+        },
+        {
+          "start_seconds": 1002.0,
+          "end_seconds": 1007.0,
+          "text": "One wyciągają potrzebne informacje ze stron, które nie mają np. API."
+        },
+        {
+          "start_seconds": 1007.0,
+          "end_seconds": 1017.0,
+          "text": "A AI w tym może nam pomóc np. identyfikować dane na tych stronach, te które potrzebujemy, nawet jeżeli strona jest skomplikowana albo po prostu często się zmienia."
+        },
+        {
+          "start_seconds": 1017.0,
+          "end_seconds": 1021.0,
+          "text": "Kolejnym rozwiązaniem jest przetwarzanie języka naturalnego NLP."
+        },
+        {
+          "start_seconds": 1021.0,
+          "end_seconds": 1024.0,
+          "text": "AI potrafi analizować tekst."
+        },
+        {
+          "start_seconds": 1024.0,
+          "end_seconds": 1030.0,
+          "text": "Teksty z dokumentów, maili, postów na Facebooku, transkryptów rozmów."
+        },
+        {
+          "start_seconds": 1030.0,
+          "end_seconds": 1034.0,
+          "text": "Żeby wyciągać kluczowe informacje i porządkować je."
+        },
+        {
+          "start_seconds": 1034.0,
+          "end_seconds": 1038.0,
+          "text": "Zamienić w dane takie, które będą się nadawały do analizy."
+        },
+        {
+          "start_seconds": 1038.0,
+          "end_seconds": 1041.0,
+          "text": "Okej, idźmy dalej z naszym procesem analitycznym."
+        },
+        {
+          "start_seconds": 1041.0,
+          "end_seconds": 1045.0,
+          "text": "Kolejny etap to czyszczenie i przygotowanie danych."
+        },
+        {
+          "start_seconds": 1045.0,
+          "end_seconds": 1048.0,
+          "text": "Jak mamy już dane, to dane są surowe."
+        },
+        {
+          "start_seconds": 1048.0,
+          "end_seconds": 1051.0,
+          "text": "Rzadko one są gotowe do analiz."
+        },
+        {
+          "start_seconds": 1051.0,
+          "end_seconds": 1056.0,
+          "text": "No bo często są w nich błędy, braki, duplikaty."
+        },
+        {
+          "start_seconds": 1056.0,
+          "end_seconds": 1057.0,
+          "text": "Znowu koszmar analityka."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1057.0,
+      "end_seconds": 1144.0,
+      "start_time": "00:17:37",
+      "end_time": "00:19:04",
+      "text": "No i znowu mamy tutaj do pomocy AI. Na przykład wykrywanie anomalii. AI potrafi znaleźć w danych nietypowe rzeczy, które odstają od normy. Na przykład wiek klienta 200 lat albo ujemna cena to błędy, ale tu AI bardzo nam pomoże. Kolejny przykład wykorzystania? Uzupełnianie braków, czyli tak zwana imputacja. AI umie się uczyć wzorców, a na tej podstawie zgadywać czego brakuje. Brakuje wieku klienta? AI spróbuje go oszacować na podstawie np. historii zakupów albo danych demograficznych. No ale uwaga, tu trzeba to robić bardzo ostrożnie. Kolejny przykład, automatyczna kategoryzacja i tagowanie AI za pomocą NLP. AI potrafi porządkować tekst, przypisywać kategorie. Można na przykład podzielić opinie klientów na pozytywne, negatywne albo neutralne i otagować artykuły, na przykład też według tematów. Kolejny przykład, deduplikacja, czyli usuwanie duplikatów. AI znajduje i usuwa powtarzające się dane. To jest bardzo ważne przy dużych zbiorach danych zwłaszcza, bo duplikaty zniekształcają totalnie wyniki. Przejdźmy teraz do sedna całego procesu analitycznego, czyli analizy danych. I tu AI pokazuje swoją prawdziwą moc. Na przykład uczenie maszynowe, machine learning. To jest totalna magia AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1057.0,
+          "end_seconds": 1060.0,
+          "text": "No i znowu mamy tutaj do pomocy AI."
+        },
+        {
+          "start_seconds": 1060.0,
+          "end_seconds": 1062.0,
+          "text": "Na przykład wykrywanie anomalii."
+        },
+        {
+          "start_seconds": 1062.0,
+          "end_seconds": 1066.0,
+          "text": "AI potrafi znaleźć w danych nietypowe rzeczy, które odstają od normy."
+        },
+        {
+          "start_seconds": 1066.0,
+          "end_seconds": 1075.0,
+          "text": "Na przykład wiek klienta 200 lat albo ujemna cena to błędy, ale tu AI bardzo nam pomoże."
+        },
+        {
+          "start_seconds": 1075.0,
+          "end_seconds": 1076.0,
+          "text": "Kolejny przykład wykorzystania?"
+        },
+        {
+          "start_seconds": 1076.0,
+          "end_seconds": 1079.0,
+          "text": "Uzupełnianie braków, czyli tak zwana imputacja."
+        },
+        {
+          "start_seconds": 1079.0,
+          "end_seconds": 1084.0,
+          "text": "AI umie się uczyć wzorców, a na tej podstawie zgadywać czego brakuje."
+        },
+        {
+          "start_seconds": 1084.0,
+          "end_seconds": 1086.0,
+          "text": "Brakuje wieku klienta?"
+        },
+        {
+          "start_seconds": 1086.0,
+          "end_seconds": 1091.0,
+          "text": "AI spróbuje go oszacować na podstawie np. historii zakupów albo danych demograficznych."
+        },
+        {
+          "start_seconds": 1091.0,
+          "end_seconds": 1096.0,
+          "text": "No ale uwaga, tu trzeba to robić bardzo ostrożnie."
+        },
+        {
+          "start_seconds": 1096.0,
+          "end_seconds": 1102.0,
+          "text": "Kolejny przykład, automatyczna kategoryzacja i tagowanie AI za pomocą NLP."
+        },
+        {
+          "start_seconds": 1102.0,
+          "end_seconds": 1106.0,
+          "text": "AI potrafi porządkować tekst, przypisywać kategorie."
+        },
+        {
+          "start_seconds": 1106.0,
+          "end_seconds": 1115.0,
+          "text": "Można na przykład podzielić opinie klientów na pozytywne, negatywne albo neutralne i otagować artykuły, na przykład też według tematów."
+        },
+        {
+          "start_seconds": 1115.0,
+          "end_seconds": 1119.0,
+          "text": "Kolejny przykład, deduplikacja, czyli usuwanie duplikatów."
+        },
+        {
+          "start_seconds": 1119.0,
+          "end_seconds": 1123.0,
+          "text": "AI znajduje i usuwa powtarzające się dane."
+        },
+        {
+          "start_seconds": 1123.0,
+          "end_seconds": 1131.0,
+          "text": "To jest bardzo ważne przy dużych zbiorach danych zwłaszcza, bo duplikaty zniekształcają totalnie wyniki."
+        },
+        {
+          "start_seconds": 1131.0,
+          "end_seconds": 1136.0,
+          "text": "Przejdźmy teraz do sedna całego procesu analitycznego, czyli analizy danych."
+        },
+        {
+          "start_seconds": 1136.0,
+          "end_seconds": 1139.0,
+          "text": "I tu AI pokazuje swoją prawdziwą moc."
+        },
+        {
+          "start_seconds": 1139.0,
+          "end_seconds": 1142.0,
+          "text": "Na przykład uczenie maszynowe, machine learning."
+        },
+        {
+          "start_seconds": 1142.0,
+          "end_seconds": 1144.0,
+          "text": "To jest totalna magia AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1144.0,
+      "end_seconds": 1231.0,
+      "start_time": "00:19:04",
+      "end_time": "00:20:31",
+      "text": "Komputery uczą się z danych bez potrzeby programowania. I takie algorytmy uczenia maszynowego potrafią na przykład znajdować wzorce czy odkrywać zależności, których człowiek by nie zauważył. Prognozować, czyli przewidywać co się stanie. Na przykład, którzy klienci prawdopodobnie odejdą albo co się będzie najlepiej sprzedawać w danym czasie. Potrafi dzielić klientów na grupy, czyli segmentacja – sedno marketingu, sedno analizy marketingowej, czyli znajdować klientów podobnych do siebie. Po co? Żeby tworzyć lepsze, dopasowane oferty. Potrafi też analizować emocje. Czyli rozpoznawać, czy tekst jest pozytywny, negatywny, czy może neutralny. Na przykład w takich miejscach, jak opinie w mediach społecznościowych. I to pozwala nam szybciej reagować na to, co się dzieje. Potrafi też analizować obrazy i wideo. No i nie tylko liczby czy tekst. Na przykład potrafi AI analizować obrazy i filmy na przykład z monitoringu, co też pozwala nam na szybsze reagowanie w różnych przypadkach. Istotnym elementem procesu analitycznego jest też przedstawianie wyników. Czyli tak zwana wizualizacja danych. Wyniki analizy trzeba pokazać w przystępny sposób, żeby każdy zrozumiał i żeby można było szybko podejmować decyzje. I tu właśnie też pomaga AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1144.0,
+          "end_seconds": 1148.0,
+          "text": "Komputery uczą się z danych bez potrzeby programowania."
+        },
+        {
+          "start_seconds": 1148.0,
+          "end_seconds": 1157.0,
+          "text": "I takie algorytmy uczenia maszynowego potrafią na przykład znajdować wzorce czy odkrywać zależności, których człowiek by nie zauważył."
+        },
+        {
+          "start_seconds": 1157.0,
+          "end_seconds": 1160.0,
+          "text": "Prognozować, czyli przewidywać co się stanie."
+        },
+        {
+          "start_seconds": 1160.0,
+          "end_seconds": 1167.0,
+          "text": "Na przykład, którzy klienci prawdopodobnie odejdą albo co się będzie najlepiej sprzedawać w danym czasie."
+        },
+        {
+          "start_seconds": 1167.0,
+          "end_seconds": 1177.0,
+          "text": "Potrafi dzielić klientów na grupy, czyli segmentacja – sedno marketingu, sedno analizy marketingowej, czyli znajdować klientów podobnych do siebie."
+        },
+        {
+          "start_seconds": 1177.0,
+          "end_seconds": 1181.0,
+          "text": "Po co? Żeby tworzyć lepsze, dopasowane oferty."
+        },
+        {
+          "start_seconds": 1181.0,
+          "end_seconds": 1184.0,
+          "text": "Potrafi też analizować emocje."
+        },
+        {
+          "start_seconds": 1184.0,
+          "end_seconds": 1189.0,
+          "text": "Czyli rozpoznawać, czy tekst jest pozytywny, negatywny, czy może neutralny."
+        },
+        {
+          "start_seconds": 1189.0,
+          "end_seconds": 1193.0,
+          "text": "Na przykład w takich miejscach, jak opinie w mediach społecznościowych."
+        },
+        {
+          "start_seconds": 1193.0,
+          "end_seconds": 1197.0,
+          "text": "I to pozwala nam szybciej reagować na to, co się dzieje."
+        },
+        {
+          "start_seconds": 1197.0,
+          "end_seconds": 1200.0,
+          "text": "Potrafi też analizować obrazy i wideo."
+        },
+        {
+          "start_seconds": 1200.0,
+          "end_seconds": 1202.0,
+          "text": "No i nie tylko liczby czy tekst."
+        },
+        {
+          "start_seconds": 1202.0,
+          "end_seconds": 1213.0,
+          "text": "Na przykład potrafi AI analizować obrazy i filmy na przykład z monitoringu, co też pozwala nam na szybsze reagowanie w różnych przypadkach."
+        },
+        {
+          "start_seconds": 1213.0,
+          "end_seconds": 1218.0,
+          "text": "Istotnym elementem procesu analitycznego jest też przedstawianie wyników."
+        },
+        {
+          "start_seconds": 1218.0,
+          "end_seconds": 1220.0,
+          "text": "Czyli tak zwana wizualizacja danych."
+        },
+        {
+          "start_seconds": 1220.0,
+          "end_seconds": 1228.0,
+          "text": "Wyniki analizy trzeba pokazać w przystępny sposób, żeby każdy zrozumiał i żeby można było szybko podejmować decyzje."
+        },
+        {
+          "start_seconds": 1228.0,
+          "end_seconds": 1231.0,
+          "text": "I tu właśnie też pomaga AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1231.0,
+      "end_seconds": 1319.0,
+      "start_time": "00:20:31",
+      "end_time": "00:21:59",
+      "text": "Np. możemy posłużyć się AI przy automatycznych raportach i dashboardach. AI potrafi sama stworzyć raporty właśnie z najważniejszymi informacjami. Możemy nawet prosić AI o raport tak zwanym ludzkim językiem. AI potrafi stworzyć interaktywne wizualizacje. Na przykład tworzyć takie wizualizacje, z którymi można pracować, samemu przeglądać dane, filtrować, odkrywać zależności. No i wreszcie etap finalny, czyli wdrażanie i testowanie zmian. Sama analiza to za mało, tak jak rozmawialiśmy. Trzeba wdrożyć zmiany na podstawie wniosków i sprawdzić, czy to działa wszystko. Jak w tym nam może pomóc AI? No na przykład może nam pomóc w przygotowaniu testów A-B. AI może optymalizować takie testy, czyli porównywać na przykład dwie wersje lub więcej wersji, strony internetowej, reklam. I tutaj AI może kierować ruch na odpowiednie wersje, analizować wyniki, podpowiadać co lepsze. AI może też personalizować w czasie rzeczywistym ofertę. Na przykład dopasować produkty do każdego klienta na bieżąco. No to są dużo lepsze i bardziej efektywne rozwiązania, niż stare statyczne testy A-B, które robiliśmy. Pamiętajcie, że to tylko przykłady. Możliwości wykorzystania AI w procesie analitycznym są ogromne i też się stale rozwijają.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1231.0,
+          "end_seconds": 1238.0,
+          "text": "Np. możemy posłużyć się AI przy automatycznych raportach i dashboardach."
+        },
+        {
+          "start_seconds": 1238.0,
+          "end_seconds": 1243.0,
+          "text": "AI potrafi sama stworzyć raporty właśnie z najważniejszymi informacjami."
+        },
+        {
+          "start_seconds": 1243.0,
+          "end_seconds": 1247.0,
+          "text": "Możemy nawet prosić AI o raport tak zwanym ludzkim językiem."
+        },
+        {
+          "start_seconds": 1247.0,
+          "end_seconds": 1249.0,
+          "text": "AI potrafi stworzyć interaktywne wizualizacje."
+        },
+        {
+          "start_seconds": 1249.0,
+          "end_seconds": 1260.0,
+          "text": "Na przykład tworzyć takie wizualizacje, z którymi można pracować, samemu przeglądać dane, filtrować, odkrywać zależności."
+        },
+        {
+          "start_seconds": 1260.0,
+          "end_seconds": 1265.0,
+          "text": "No i wreszcie etap finalny, czyli wdrażanie i testowanie zmian."
+        },
+        {
+          "start_seconds": 1265.0,
+          "end_seconds": 1268.0,
+          "text": "Sama analiza to za mało, tak jak rozmawialiśmy."
+        },
+        {
+          "start_seconds": 1268.0,
+          "end_seconds": 1273.0,
+          "text": "Trzeba wdrożyć zmiany na podstawie wniosków i sprawdzić, czy to działa wszystko."
+        },
+        {
+          "start_seconds": 1273.0,
+          "end_seconds": 1275.0,
+          "text": "Jak w tym nam może pomóc AI?"
+        },
+        {
+          "start_seconds": 1275.0,
+          "end_seconds": 1280.0,
+          "text": "No na przykład może nam pomóc w przygotowaniu testów A-B."
+        },
+        {
+          "start_seconds": 1280.0,
+          "end_seconds": 1288.0,
+          "text": "AI może optymalizować takie testy, czyli porównywać na przykład dwie wersje lub więcej wersji, strony internetowej, reklam."
+        },
+        {
+          "start_seconds": 1288.0,
+          "end_seconds": 1295.0,
+          "text": "I tutaj AI może kierować ruch na odpowiednie wersje, analizować wyniki, podpowiadać co lepsze."
+        },
+        {
+          "start_seconds": 1295.0,
+          "end_seconds": 1298.0,
+          "text": "AI może też personalizować w czasie rzeczywistym ofertę."
+        },
+        {
+          "start_seconds": 1298.0,
+          "end_seconds": 1301.0,
+          "text": "Na przykład dopasować produkty do każdego klienta na bieżąco."
+        },
+        {
+          "start_seconds": 1301.0,
+          "end_seconds": 1310.0,
+          "text": "No to są dużo lepsze i bardziej efektywne rozwiązania, niż stare statyczne testy A-B, które robiliśmy."
+        },
+        {
+          "start_seconds": 1310.0,
+          "end_seconds": 1313.0,
+          "text": "Pamiętajcie, że to tylko przykłady."
+        },
+        {
+          "start_seconds": 1313.0,
+          "end_seconds": 1319.0,
+          "text": "Możliwości wykorzystania AI w procesie analitycznym są ogromne i też się stale rozwijają."
+        }
+      ]
+    },
+    {
+      "chunk_index": 16,
+      "start_seconds": 1319.0,
+      "end_seconds": 1398.0,
+      "start_time": "00:21:59",
+      "end_time": "00:23:18",
+      "text": "Kluczowe jest, abyśmy my jako analitycy i osoby podejmujące decyzje, rozumieli jak te narzędzia działają. Jakie są też ich ograniczenia i jak możemy je wykorzystać w sposób etyczny i odpowiedzialny. Bo to jest bardzo, bardzo ważne. Przykłady analizy i segmentacji użytkowników z wykorzystaniem AI będą przez nas też omawiane bardziej dogłębnie w dalszej części naszego kursu. A teraz podsumujmy sobie, co do tej pory powiedzieliśmy. Jakie są krytyczne czynniki, które mogą dawać nam szansę na budowanie przewagi konkurencyjnej? Oczywiście pomijając super krytyczną tutaj kreatywność. Przede wszystkim dane. Wysokiej jakości dane, ich interpretacja i działanie na ich podstawie. I tutaj możemy płynnie przejść wreszcie do naszego rozwinięcia zagadnienia jakim jest to nasze myślenie analityczne. Powtórzmy sobie to jeszcze raz, bo jest to naprawdę szczególnie istotne. Czym jest zatem to myślenie analityczne w erze AI?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1319.0,
+          "end_seconds": 1326.0,
+          "text": "Kluczowe jest, abyśmy my jako analitycy i osoby podejmujące decyzje, rozumieli jak te narzędzia działają."
+        },
+        {
+          "start_seconds": 1326.0,
+          "end_seconds": 1331.0,
+          "text": "Jakie są też ich ograniczenia i jak możemy je wykorzystać w sposób etyczny i odpowiedzialny."
+        },
+        {
+          "start_seconds": 1331.0,
+          "end_seconds": 1334.0,
+          "text": "Bo to jest bardzo, bardzo ważne."
+        },
+        {
+          "start_seconds": 1334.0,
+          "end_seconds": 1348.0,
+          "text": "Przykłady analizy i segmentacji użytkowników z wykorzystaniem AI będą przez nas też omawiane bardziej dogłębnie w dalszej części naszego kursu."
+        },
+        {
+          "start_seconds": 1348.0,
+          "end_seconds": 1354.0,
+          "text": "A teraz podsumujmy sobie, co do tej pory powiedzieliśmy."
+        },
+        {
+          "start_seconds": 1354.0,
+          "end_seconds": 1362.0,
+          "text": "Jakie są krytyczne czynniki, które mogą dawać nam szansę na budowanie przewagi konkurencyjnej?"
+        },
+        {
+          "start_seconds": 1362.0,
+          "end_seconds": 1366.0,
+          "text": "Oczywiście pomijając super krytyczną tutaj kreatywność."
+        },
+        {
+          "start_seconds": 1366.0,
+          "end_seconds": 1369.0,
+          "text": "Przede wszystkim dane."
+        },
+        {
+          "start_seconds": 1369.0,
+          "end_seconds": 1377.0,
+          "text": "Wysokiej jakości dane, ich interpretacja i działanie na ich podstawie."
+        },
+        {
+          "start_seconds": 1377.0,
+          "end_seconds": 1387.0,
+          "text": "I tutaj możemy płynnie przejść wreszcie do naszego rozwinięcia zagadnienia jakim jest to nasze myślenie analityczne."
+        },
+        {
+          "start_seconds": 1387.0,
+          "end_seconds": 1393.0,
+          "text": "Powtórzmy sobie to jeszcze raz, bo jest to naprawdę szczególnie istotne."
+        },
+        {
+          "start_seconds": 1393.0,
+          "end_seconds": 1398.0,
+          "text": "Czym jest zatem to myślenie analityczne w erze AI?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 17,
+      "start_seconds": 1398.0,
+      "end_seconds": 1485.0,
+      "start_time": "00:23:18",
+      "end_time": "00:24:45",
+      "text": "To umiejętność rozłożenia problemu na czynniki pierwsze, zidentyfikowanie kluczowych zależności, zadanie właściwych pytań i wyciąganie wniosków. Wniosków na podstawie zarówno danych, jak i intuicji oczywiście. I to jest też bardzo ważne połączenie. To jest zdolność do krytycznej oceny informacji. Odróżnienia faktów od opinii i podejmowanie decyzji w oparciu o logiczne rozumowanie. To całe analityczne myślenie, to trochę takie inne podejście do świata, ale bardzo przydatne. I to nie tylko w pracy. Analityczne myślenie nakazuje nam być nieufnym. Nieufnym wobec takich prawd objawionych bez wcześniejszej weryfikacji. Podam wam przykład. Ktoś kiedyś powiedział na korytarzu i to nie są odosobnione przypadki w jednej firmie, że na przykład baner czerwony jest lepszy niż zielony, no i w związku z tym od 3 lat firma reklamuje się tylko na czerwono. Czy to ma w ogóle sens? Albo na przykład inny przykład. Średnia pensja w naszym kraju. Czy ona mówi nam coś o naszym w ogóle dobrobycie? No raczej nie sądzę. Nie ma z tym w ogóle wiele wspólnego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1398.0,
+          "end_seconds": 1412.0,
+          "text": "To umiejętność rozłożenia problemu na czynniki pierwsze, zidentyfikowanie kluczowych zależności, zadanie właściwych pytań i wyciąganie wniosków."
+        },
+        {
+          "start_seconds": 1412.0,
+          "end_seconds": 1417.0,
+          "text": "Wniosków na podstawie zarówno danych, jak i intuicji oczywiście."
+        },
+        {
+          "start_seconds": 1417.0,
+          "end_seconds": 1421.0,
+          "text": "I to jest też bardzo ważne połączenie."
+        },
+        {
+          "start_seconds": 1421.0,
+          "end_seconds": 1425.0,
+          "text": "To jest zdolność do krytycznej oceny informacji."
+        },
+        {
+          "start_seconds": 1425.0,
+          "end_seconds": 1432.0,
+          "text": "Odróżnienia faktów od opinii i podejmowanie decyzji w oparciu o logiczne rozumowanie."
+        },
+        {
+          "start_seconds": 1432.0,
+          "end_seconds": 1439.0,
+          "text": "To całe analityczne myślenie, to trochę takie inne podejście do świata, ale bardzo przydatne."
+        },
+        {
+          "start_seconds": 1439.0,
+          "end_seconds": 1441.0,
+          "text": "I to nie tylko w pracy."
+        },
+        {
+          "start_seconds": 1441.0,
+          "end_seconds": 1445.0,
+          "text": "Analityczne myślenie nakazuje nam być nieufnym."
+        },
+        {
+          "start_seconds": 1445.0,
+          "end_seconds": 1451.0,
+          "text": "Nieufnym wobec takich prawd objawionych bez wcześniejszej weryfikacji."
+        },
+        {
+          "start_seconds": 1451.0,
+          "end_seconds": 1453.0,
+          "text": "Podam wam przykład."
+        },
+        {
+          "start_seconds": 1453.0,
+          "end_seconds": 1467.0,
+          "text": "Ktoś kiedyś powiedział na korytarzu i to nie są odosobnione przypadki w jednej firmie, że na przykład baner czerwony jest lepszy niż zielony, no i w związku z tym od 3 lat firma reklamuje się tylko na czerwono."
+        },
+        {
+          "start_seconds": 1467.0,
+          "end_seconds": 1470.0,
+          "text": "Czy to ma w ogóle sens?"
+        },
+        {
+          "start_seconds": 1470.0,
+          "end_seconds": 1473.0,
+          "text": "Albo na przykład inny przykład."
+        },
+        {
+          "start_seconds": 1473.0,
+          "end_seconds": 1475.0,
+          "text": "Średnia pensja w naszym kraju."
+        },
+        {
+          "start_seconds": 1475.0,
+          "end_seconds": 1480.0,
+          "text": "Czy ona mówi nam coś o naszym w ogóle dobrobycie?"
+        },
+        {
+          "start_seconds": 1480.0,
+          "end_seconds": 1482.0,
+          "text": "No raczej nie sądzę."
+        },
+        {
+          "start_seconds": 1482.0,
+          "end_seconds": 1485.0,
+          "text": "Nie ma z tym w ogóle wiele wspólnego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 18,
+      "start_seconds": 1485.0,
+      "end_seconds": 1572.0,
+      "start_time": "00:24:45",
+      "end_time": "00:26:12",
+      "text": "A wielu ludzi karmi się takimi danymi i wyciąga na ich podstawie wnioski o swoim dobrobycie. To jest oczywisty błąd. Z kolei ludzie myślący analitycznie szukają kontekstu. Szukają dowodów w związkach przyczynowo-skutkowych i potwierdzają hipotezy dobrymi danymi. Analitycznie myślący ludzie szukają rozwiązań sytuacji opartych o dane i działają w oparciu o te dane. Nie każda np. korelacja może powodować słuszne wnioski. Weźmy sobie chociażby taki przykład. Istnieje korelacja między ilością zjedzonych lodów w danym okresie, a ilością ataków rekinów na turystów. Czy to oznacza, że jak zmniejszymy spożycie lodów, to spadnie też liczba ataków rekinów? No raczej chyba nie. Odpowiedzcie sobie sami na to pytanie. I tu właśnie o tym mówię, że analityczne myślenie pozwala nam podchodzić do wniosków z danych w sposób taki podejrzliwy. Zwłaszcza jeśli nie są to dane dla nas w 100% jasne i oczywiste. Jakie wtedy pytania powinniśmy sobie zadawać? Po co? Dlaczego? Czy te wnioski są sensowne? Co z nich wynika? Kto zbierał, interpretował te dane? To są bardzo dobre pytania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1485.0,
+          "end_seconds": 1491.0,
+          "text": "A wielu ludzi karmi się takimi danymi i wyciąga na ich podstawie wnioski o swoim dobrobycie."
+        },
+        {
+          "start_seconds": 1491.0,
+          "end_seconds": 1493.0,
+          "text": "To jest oczywisty błąd."
+        },
+        {
+          "start_seconds": 1493.0,
+          "end_seconds": 1496.0,
+          "text": "Z kolei ludzie myślący analitycznie szukają kontekstu."
+        },
+        {
+          "start_seconds": 1496.0,
+          "end_seconds": 1504.0,
+          "text": "Szukają dowodów w związkach przyczynowo-skutkowych i potwierdzają hipotezy dobrymi danymi."
+        },
+        {
+          "start_seconds": 1504.0,
+          "end_seconds": 1511.0,
+          "text": "Analitycznie myślący ludzie szukają rozwiązań sytuacji opartych o dane i działają w oparciu o te dane."
+        },
+        {
+          "start_seconds": 1511.0,
+          "end_seconds": 1516.0,
+          "text": "Nie każda np. korelacja może powodować słuszne wnioski."
+        },
+        {
+          "start_seconds": 1516.0,
+          "end_seconds": 1519.0,
+          "text": "Weźmy sobie chociażby taki przykład."
+        },
+        {
+          "start_seconds": 1519.0,
+          "end_seconds": 1528.0,
+          "text": "Istnieje korelacja między ilością zjedzonych lodów w danym okresie, a ilością ataków rekinów na turystów."
+        },
+        {
+          "start_seconds": 1528.0,
+          "end_seconds": 1534.0,
+          "text": "Czy to oznacza, że jak zmniejszymy spożycie lodów, to spadnie też liczba ataków rekinów?"
+        },
+        {
+          "start_seconds": 1534.0,
+          "end_seconds": 1537.0,
+          "text": "No raczej chyba nie."
+        },
+        {
+          "start_seconds": 1537.0,
+          "end_seconds": 1539.0,
+          "text": "Odpowiedzcie sobie sami na to pytanie."
+        },
+        {
+          "start_seconds": 1539.0,
+          "end_seconds": 1550.0,
+          "text": "I tu właśnie o tym mówię, że analityczne myślenie pozwala nam podchodzić do wniosków z danych w sposób taki podejrzliwy."
+        },
+        {
+          "start_seconds": 1550.0,
+          "end_seconds": 1556.0,
+          "text": "Zwłaszcza jeśli nie są to dane dla nas w 100% jasne i oczywiste."
+        },
+        {
+          "start_seconds": 1556.0,
+          "end_seconds": 1560.0,
+          "text": "Jakie wtedy pytania powinniśmy sobie zadawać?"
+        },
+        {
+          "start_seconds": 1560.0,
+          "end_seconds": 1563.0,
+          "text": "Po co? Dlaczego?"
+        },
+        {
+          "start_seconds": 1563.0,
+          "end_seconds": 1567.0,
+          "text": "Czy te wnioski są sensowne? Co z nich wynika?"
+        },
+        {
+          "start_seconds": 1567.0,
+          "end_seconds": 1570.0,
+          "text": "Kto zbierał, interpretował te dane?"
+        },
+        {
+          "start_seconds": 1570.0,
+          "end_seconds": 1572.0,
+          "text": "To są bardzo dobre pytania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 19,
+      "start_seconds": 1572.0,
+      "end_seconds": 1662.0,
+      "start_time": "00:26:12",
+      "end_time": "00:27:42",
+      "text": "Zawsze do zadawania na początku, zanim podejdziemy do analizy i będziemy podejmować jakąkolwiek akcję na podstawie wniosków z danych, które analizowaliśmy. Opowiem Wam też taką krótką historię jako przykład tego o czym właśnie powiedzieliśmy. Mamy właściciela niewielkiego sklepu z odzieżą, który zainwestował w system AI i ten system analizował dane sprzedażowe i zaproponował różnego rodzaju zmiany w asortymencie. System zasugerował zwiększenie zamówienia na zimowe kurtki w lipcu i tu AI brała pod uwagę trendy z poprzednich lat. No i prognozowała wzrost popytu na te kurtki zimowe właśnie zaraz po wakacjach. Jednak właściciel sklepu, myśląc analitycznie, zauważył, że tegoroczne lato jest wyjątkowo upalne, no i że klienci nie są jeszcze zainteresowani zakupem zimowej odzieży we wczesnym okresie jesiennym. I zdecydował się zaufać swojej intuicji i odłożył ten zakup kurtek na późniejszy termin. Jak się okazało, miał rację. Tego roku jesień była wyjątkowo ciepła, a sprzedaż zimowych kurtek ruszyła dopiero w grudniu. Tak więc, jak widzicie, myślenie analityczne jest niezbędne. I nie tylko do korzystania z AI, ale także do jej doskonalenia. Bo to ludzie, dzięki krytycznemu myśleniu, oceniają wyniki AI i korygują błędy i eliminują różnego rodzaju właśnie np. uprzedzenia, które AI może mieć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1572.0,
+          "end_seconds": 1583.0,
+          "text": "Zawsze do zadawania na początku, zanim podejdziemy do analizy i będziemy podejmować jakąkolwiek akcję na podstawie wniosków z danych, które analizowaliśmy."
+        },
+        {
+          "start_seconds": 1583.0,
+          "end_seconds": 1590.0,
+          "text": "Opowiem Wam też taką krótką historię jako przykład tego o czym właśnie powiedzieliśmy."
+        },
+        {
+          "start_seconds": 1590.0,
+          "end_seconds": 1602.0,
+          "text": "Mamy właściciela niewielkiego sklepu z odzieżą, który zainwestował w system AI i ten system analizował dane sprzedażowe i zaproponował różnego rodzaju zmiany w asortymencie."
+        },
+        {
+          "start_seconds": 1602.0,
+          "end_seconds": 1610.0,
+          "text": "System zasugerował zwiększenie zamówienia na zimowe kurtki w lipcu i tu AI brała pod uwagę trendy z poprzednich lat."
+        },
+        {
+          "start_seconds": 1610.0,
+          "end_seconds": 1616.0,
+          "text": "No i prognozowała wzrost popytu na te kurtki zimowe właśnie zaraz po wakacjach."
+        },
+        {
+          "start_seconds": 1616.0,
+          "end_seconds": 1630.0,
+          "text": "Jednak właściciel sklepu, myśląc analitycznie, zauważył, że tegoroczne lato jest wyjątkowo upalne, no i że klienci nie są jeszcze zainteresowani zakupem zimowej odzieży we wczesnym okresie jesiennym."
+        },
+        {
+          "start_seconds": 1630.0,
+          "end_seconds": 1634.0,
+          "text": "I zdecydował się zaufać swojej intuicji i odłożył ten zakup kurtek na późniejszy termin."
+        },
+        {
+          "start_seconds": 1634.0,
+          "end_seconds": 1636.0,
+          "text": "Jak się okazało, miał rację."
+        },
+        {
+          "start_seconds": 1636.0,
+          "end_seconds": 1641.0,
+          "text": "Tego roku jesień była wyjątkowo ciepła, a sprzedaż zimowych kurtek ruszyła dopiero w grudniu."
+        },
+        {
+          "start_seconds": 1641.0,
+          "end_seconds": 1644.0,
+          "text": "Tak więc, jak widzicie, myślenie analityczne jest niezbędne."
+        },
+        {
+          "start_seconds": 1644.0,
+          "end_seconds": 1650.0,
+          "text": "I nie tylko do korzystania z AI, ale także do jej doskonalenia."
+        },
+        {
+          "start_seconds": 1650.0,
+          "end_seconds": 1662.0,
+          "text": "Bo to ludzie, dzięki krytycznemu myśleniu, oceniają wyniki AI i korygują błędy i eliminują różnego rodzaju właśnie np. uprzedzenia, które AI może mieć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 20,
+      "start_seconds": 1662.0,
+      "end_seconds": 1751.0,
+      "start_time": "00:27:42",
+      "end_time": "00:29:11",
+      "text": "AI to jest potężne narzędzie, narzędzie, które nam może pomóc w analizowaniu danych i rozwiązaniu problemów. Ważne jest jednak, aby pamiętać, że AI to tylko narzędzie, a nie substytut ludzkiego myślenia. AI promuje szybkie, intuicyjne reakcje, często spychając na dalszy plan głębokie myślenie. I tu w pogoni za efektywnością tracimy bardzo często krytyczne spojrzenie na informacje. I zaczynamy często akceptować to, co mówi AI bezrefleksyjnie, jako jakąś prawdę objawioną często. I to jest właśnie pułapka, której musimy się wystrzegać. Bo AI może przetwarzać informacje i generować odpowiedzi z niewiarygodną prędkością, ale to ludzki osąd pozostanie kluczowym elementem w procesie decyzyjnym. Liderzy, menadżerowie i w zasadzie każdy z nas musi umieć głęboko i jasno myśleć o problemach, które próbuje rozwiązać. Musi umieć zadawać właściwe pytania i krytycznie oceniać odpowiedzi generowane przez AI. Dlatego, aby efektywnie korzystać z AI, musimy umieć przede wszystkim zadawać trafne pytania. Musimy wiedzieć, o co pytać. Musimy umieć krytycznie oceniać odpowiedzi generowane przez AI. Tutaj nie możemy wierzyć we wszystko, co nam mówi sztuczna inteligencja. I musimy rozwijać umiejętności analitycznego myślenia. To jest ciągły proces.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1662.0,
+          "end_seconds": 1669.0,
+          "text": "AI to jest potężne narzędzie, narzędzie, które nam może pomóc w analizowaniu danych i rozwiązaniu problemów."
+        },
+        {
+          "start_seconds": 1669.0,
+          "end_seconds": 1676.0,
+          "text": "Ważne jest jednak, aby pamiętać, że AI to tylko narzędzie, a nie substytut ludzkiego myślenia."
+        },
+        {
+          "start_seconds": 1676.0,
+          "end_seconds": 1683.0,
+          "text": "AI promuje szybkie, intuicyjne reakcje, często spychając na dalszy plan głębokie myślenie."
+        },
+        {
+          "start_seconds": 1683.0,
+          "end_seconds": 1688.0,
+          "text": "I tu w pogoni za efektywnością tracimy bardzo często krytyczne spojrzenie na informacje."
+        },
+        {
+          "start_seconds": 1688.0,
+          "end_seconds": 1696.0,
+          "text": "I zaczynamy często akceptować to, co mówi AI bezrefleksyjnie, jako jakąś prawdę objawioną często."
+        },
+        {
+          "start_seconds": 1696.0,
+          "end_seconds": 1699.0,
+          "text": "I to jest właśnie pułapka, której musimy się wystrzegać."
+        },
+        {
+          "start_seconds": 1699.0,
+          "end_seconds": 1709.0,
+          "text": "Bo AI może przetwarzać informacje i generować odpowiedzi z niewiarygodną prędkością, ale to ludzki osąd pozostanie kluczowym elementem w procesie decyzyjnym."
+        },
+        {
+          "start_seconds": 1709.0,
+          "end_seconds": 1718.0,
+          "text": "Liderzy, menadżerowie i w zasadzie każdy z nas musi umieć głęboko i jasno myśleć o problemach, które próbuje rozwiązać."
+        },
+        {
+          "start_seconds": 1718.0,
+          "end_seconds": 1724.0,
+          "text": "Musi umieć zadawać właściwe pytania i krytycznie oceniać odpowiedzi generowane przez AI."
+        },
+        {
+          "start_seconds": 1724.0,
+          "end_seconds": 1733.0,
+          "text": "Dlatego, aby efektywnie korzystać z AI, musimy umieć przede wszystkim zadawać trafne pytania."
+        },
+        {
+          "start_seconds": 1733.0,
+          "end_seconds": 1736.0,
+          "text": "Musimy wiedzieć, o co pytać."
+        },
+        {
+          "start_seconds": 1736.0,
+          "end_seconds": 1740.0,
+          "text": "Musimy umieć krytycznie oceniać odpowiedzi generowane przez AI."
+        },
+        {
+          "start_seconds": 1740.0,
+          "end_seconds": 1745.0,
+          "text": "Tutaj nie możemy wierzyć we wszystko, co nam mówi sztuczna inteligencja."
+        },
+        {
+          "start_seconds": 1745.0,
+          "end_seconds": 1748.0,
+          "text": "I musimy rozwijać umiejętności analitycznego myślenia."
+        },
+        {
+          "start_seconds": 1748.0,
+          "end_seconds": 1751.0,
+          "text": "To jest ciągły proces."
+        }
+      ]
+    },
+    {
+      "chunk_index": 21,
+      "start_seconds": 1751.0,
+      "end_seconds": 1835.0,
+      "start_time": "00:29:11",
+      "end_time": "00:30:35",
+      "text": "A jak zatem rozwijać to analityczne myślenie, skoro to jest takie ważne? No niestety tradycyjne modele edukacji. skupiające się na rozwiązaniu ustalonych problemów z jasno określonymi odpowiedziami, nie przygotowują nas dostatecznie do podejmowania decyzji w złożonym i dynamicznym świecie. Co zatem szczególnie polecam rozwijać, aby osiągnąć efektywność w tym nowym świecie? Przede wszystkim, po pierwsze umiejętność krytycznej oceny danych, zarówno danych wejściowych, jak i wyjściowych oraz wyciąganie trafnych wniosków. Po drugie, rozumienie szerszego kontekstu, dostrzeganie powiązań i zależności między różnymi elementami problemu oraz przewidywanie konsekwencji decyzji. Po trzecie, komfort w obliczu niepewności, akceptacja wieloznaczności i podejmowanie decyzji w oparciu o niepełne informacje. To trudna, ale bardzo ważna umiejętność. I tutaj pamiętajcie o tym, że AI to jest nasz partner, a nie nasza konkurencja. Ma nam pomagać, a nie nas zastępować i bez tych umiejętności będzie naprawdę ciężko wykorzystać efektywnie to narzędzie. Podsumowując, rozwijanie myślenia analitycznego to ciągły proces. Proces uczenia się, zadawania pytań i kwestionowania odpowiedzi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1751.0,
+          "end_seconds": 1755.0,
+          "text": "A jak zatem rozwijać to analityczne myślenie, skoro to jest takie ważne?"
+        },
+        {
+          "start_seconds": 1755.0,
+          "end_seconds": 1758.0,
+          "text": "No niestety tradycyjne modele edukacji."
+        },
+        {
+          "start_seconds": 1758.0,
+          "end_seconds": 1770.0,
+          "text": "skupiające się na rozwiązaniu ustalonych problemów z jasno określonymi odpowiedziami, nie przygotowują nas dostatecznie do podejmowania decyzji w złożonym i dynamicznym świecie."
+        },
+        {
+          "start_seconds": 1770.0,
+          "end_seconds": 1776.0,
+          "text": "Co zatem szczególnie polecam rozwijać, aby osiągnąć efektywność w tym nowym świecie?"
+        },
+        {
+          "start_seconds": 1776.0,
+          "end_seconds": 1786.0,
+          "text": "Przede wszystkim, po pierwsze umiejętność krytycznej oceny danych, zarówno danych wejściowych, jak i wyjściowych oraz wyciąganie trafnych wniosków."
+        },
+        {
+          "start_seconds": 1786.0,
+          "end_seconds": 1797.0,
+          "text": "Po drugie, rozumienie szerszego kontekstu, dostrzeganie powiązań i zależności między różnymi elementami problemu oraz przewidywanie konsekwencji decyzji."
+        },
+        {
+          "start_seconds": 1797.0,
+          "end_seconds": 1807.0,
+          "text": "Po trzecie, komfort w obliczu niepewności, akceptacja wieloznaczności i podejmowanie decyzji w oparciu o niepełne informacje."
+        },
+        {
+          "start_seconds": 1807.0,
+          "end_seconds": 1811.0,
+          "text": "To trudna, ale bardzo ważna umiejętność."
+        },
+        {
+          "start_seconds": 1811.0,
+          "end_seconds": 1818.0,
+          "text": "I tutaj pamiętajcie o tym, że AI to jest nasz partner, a nie nasza konkurencja."
+        },
+        {
+          "start_seconds": 1818.0,
+          "end_seconds": 1826.0,
+          "text": "Ma nam pomagać, a nie nas zastępować i bez tych umiejętności będzie naprawdę ciężko wykorzystać efektywnie to narzędzie."
+        },
+        {
+          "start_seconds": 1826.0,
+          "end_seconds": 1830.0,
+          "text": "Podsumowując, rozwijanie myślenia analitycznego to ciągły proces."
+        },
+        {
+          "start_seconds": 1830.0,
+          "end_seconds": 1835.0,
+          "text": "Proces uczenia się, zadawania pytań i kwestionowania odpowiedzi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 22,
+      "start_seconds": 1835.0,
+      "end_seconds": 1923.0,
+      "start_time": "00:30:35",
+      "end_time": "00:32:03",
+      "text": "Ale oczywiście najlepszym sposobem na naukę tego myślenia analitycznego jest praktyka, dlatego teraz przejdziemy do takiego krótkiego ćwiczenia. Mam dla Was case study, takie studium przypadku, które pozwoli Wam wcielić się w rolę analityka danych w kawiarni Poranna Kawa. Wyobraźcie sobie, że jesteście właścicielami lub menadżerami małej, ale popularnej kawiarni o nazwie Poranna Kawa. Kawiarnia serwuje kawę, herbatę, kanapki, sałatki i ciastka. I ostatnio zauważyliście pewne zmiany sprzedaży. No i chcielibyście zrozumieć, co się dzieje. Te dane ze sprzedaży widzicie właśnie na ekranie, ale zanim przejdziemy do analizy, kilka dodatkowych informacji, które mogą też być kluczowe i rzucić dodatkowe światło na sytuację. Po pierwsze, w czerwcu w mieście odbywał się duży festiwal. Jest to ważne, bo taki festiwal zawsze przyciąga mnóstwo turystów. Po drugie, w czerwcu wprowadzaliście do menu nową sałatkę, sałatkę premium, czyli sałatkę droższą od innych, pozostałych. Po trzecie, lokalizacja. Wasza kawiarnia mieści się w samym centrum miasta, w pobliżu dużych biurowców. No i wreszcie konkurencja.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1835.0,
+          "end_seconds": 1845.0,
+          "text": "Ale oczywiście najlepszym sposobem na naukę tego myślenia analitycznego jest praktyka, dlatego teraz przejdziemy do takiego krótkiego ćwiczenia."
+        },
+        {
+          "start_seconds": 1845.0,
+          "end_seconds": 1856.0,
+          "text": "Mam dla Was case study, takie studium przypadku, które pozwoli Wam wcielić się w rolę analityka danych w kawiarni Poranna Kawa."
+        },
+        {
+          "start_seconds": 1856.0,
+          "end_seconds": 1866.0,
+          "text": "Wyobraźcie sobie, że jesteście właścicielami lub menadżerami małej, ale popularnej kawiarni o nazwie Poranna Kawa."
+        },
+        {
+          "start_seconds": 1866.0,
+          "end_seconds": 1871.0,
+          "text": "Kawiarnia serwuje kawę, herbatę, kanapki, sałatki i ciastka."
+        },
+        {
+          "start_seconds": 1871.0,
+          "end_seconds": 1875.0,
+          "text": "I ostatnio zauważyliście pewne zmiany sprzedaży."
+        },
+        {
+          "start_seconds": 1875.0,
+          "end_seconds": 1877.0,
+          "text": "No i chcielibyście zrozumieć, co się dzieje."
+        },
+        {
+          "start_seconds": 1877.0,
+          "end_seconds": 1892.0,
+          "text": "Te dane ze sprzedaży widzicie właśnie na ekranie, ale zanim przejdziemy do analizy, kilka dodatkowych informacji, które mogą też być kluczowe i rzucić dodatkowe światło na sytuację."
+        },
+        {
+          "start_seconds": 1892.0,
+          "end_seconds": 1896.0,
+          "text": "Po pierwsze, w czerwcu w mieście odbywał się duży festiwal."
+        },
+        {
+          "start_seconds": 1896.0,
+          "end_seconds": 1901.0,
+          "text": "Jest to ważne, bo taki festiwal zawsze przyciąga mnóstwo turystów."
+        },
+        {
+          "start_seconds": 1901.0,
+          "end_seconds": 1911.0,
+          "text": "Po drugie, w czerwcu wprowadzaliście do menu nową sałatkę, sałatkę premium, czyli sałatkę droższą od innych, pozostałych."
+        },
+        {
+          "start_seconds": 1911.0,
+          "end_seconds": 1913.0,
+          "text": "Po trzecie, lokalizacja."
+        },
+        {
+          "start_seconds": 1913.0,
+          "end_seconds": 1921.0,
+          "text": "Wasza kawiarnia mieści się w samym centrum miasta, w pobliżu dużych biurowców."
+        },
+        {
+          "start_seconds": 1921.0,
+          "end_seconds": 1923.0,
+          "text": "No i wreszcie konkurencja."
+        }
+      ]
+    },
+    {
+      "chunk_index": 23,
+      "start_seconds": 1923.0,
+      "end_seconds": 2012.0,
+      "start_time": "00:32:03",
+      "end_time": "00:33:32",
+      "text": "W okolicy są dwie inne kawiarnie, ale serwują inny asortyment. Skupiają się głównie na kawie. Okej, a teraz wasze zadanie. Wcielacie się w rolę analityka. No i co macie zrobić? Po pierwsze zidentyfikować potencjalne problemy lub szanse. Co mówią te dane o sytuacji kawiarni? Musimy się nad tym zastanowić. Po drugie zaproponujcie konkretne działania. Co byście zrobili na podstawie tej analizy? Jakie kroki byście podjęli? Zanim zaczniecie, jeszcze jedna ważna rzecz. Pamiętajcie o myśleniu analitycznym i o kluczowych zasadach. I zadajcie sobie kilka na początku ważnych pytań, zanim w ogóle zaczniecie, bo to Wam bardzo pomoże od samego początku. Przede wszystkim, na jakich założeniach się opieracie? Na przykład, czy zakładacie, że dane są poprawne, czy są kompletne, czy zakładacie spadek sprzedaży kawy, to jest w ogóle jakiś problem? Czy w ogóle nasze założenia na początku są jakiekolwiek uzasadnione, że coś się złego dzieje? A może są jakieś inne interpretacje tych danych. Może ten spadek sprzedaży kawy to jest po prostu sezonowość. Może latem ludzie po prostu piją mniej kawy, mniej gorących napojów. A może wzrost sprzedaży sałatek to zasługa tej nowej sałatki, a nie w ogóle jakiś ogólny trend, prawda?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1923.0,
+          "end_seconds": 1929.0,
+          "text": "W okolicy są dwie inne kawiarnie, ale serwują inny asortyment."
+        },
+        {
+          "start_seconds": 1929.0,
+          "end_seconds": 1932.0,
+          "text": "Skupiają się głównie na kawie."
+        },
+        {
+          "start_seconds": 1932.0,
+          "end_seconds": 1934.0,
+          "text": "Okej, a teraz wasze zadanie."
+        },
+        {
+          "start_seconds": 1934.0,
+          "end_seconds": 1937.0,
+          "text": "Wcielacie się w rolę analityka. No i co macie zrobić?"
+        },
+        {
+          "start_seconds": 1937.0,
+          "end_seconds": 1942.0,
+          "text": "Po pierwsze zidentyfikować potencjalne problemy lub szanse."
+        },
+        {
+          "start_seconds": 1942.0,
+          "end_seconds": 1944.0,
+          "text": "Co mówią te dane o sytuacji kawiarni?"
+        },
+        {
+          "start_seconds": 1944.0,
+          "end_seconds": 1946.0,
+          "text": "Musimy się nad tym zastanowić."
+        },
+        {
+          "start_seconds": 1946.0,
+          "end_seconds": 1949.0,
+          "text": "Po drugie zaproponujcie konkretne działania."
+        },
+        {
+          "start_seconds": 1949.0,
+          "end_seconds": 1952.0,
+          "text": "Co byście zrobili na podstawie tej analizy?"
+        },
+        {
+          "start_seconds": 1952.0,
+          "end_seconds": 1955.0,
+          "text": "Jakie kroki byście podjęli?"
+        },
+        {
+          "start_seconds": 1955.0,
+          "end_seconds": 1958.0,
+          "text": "Zanim zaczniecie, jeszcze jedna ważna rzecz."
+        },
+        {
+          "start_seconds": 1958.0,
+          "end_seconds": 1962.0,
+          "text": "Pamiętajcie o myśleniu analitycznym i o kluczowych zasadach."
+        },
+        {
+          "start_seconds": 1962.0,
+          "end_seconds": 1969.0,
+          "text": "I zadajcie sobie kilka na początku ważnych pytań, zanim w ogóle zaczniecie, bo to Wam bardzo pomoże od samego początku."
+        },
+        {
+          "start_seconds": 1969.0,
+          "end_seconds": 1973.0,
+          "text": "Przede wszystkim, na jakich założeniach się opieracie?"
+        },
+        {
+          "start_seconds": 1973.0,
+          "end_seconds": 1985.0,
+          "text": "Na przykład, czy zakładacie, że dane są poprawne, czy są kompletne, czy zakładacie spadek sprzedaży kawy, to jest w ogóle jakiś problem?"
+        },
+        {
+          "start_seconds": 1985.0,
+          "end_seconds": 1991.0,
+          "text": "Czy w ogóle nasze założenia na początku są jakiekolwiek uzasadnione, że coś się złego dzieje?"
+        },
+        {
+          "start_seconds": 1991.0,
+          "end_seconds": 1994.0,
+          "text": "A może są jakieś inne interpretacje tych danych."
+        },
+        {
+          "start_seconds": 1994.0,
+          "end_seconds": 1998.0,
+          "text": "Może ten spadek sprzedaży kawy to jest po prostu sezonowość."
+        },
+        {
+          "start_seconds": 1998.0,
+          "end_seconds": 2003.0,
+          "text": "Może latem ludzie po prostu piją mniej kawy, mniej gorących napojów."
+        },
+        {
+          "start_seconds": 2003.0,
+          "end_seconds": 2012.0,
+          "text": "A może wzrost sprzedaży sałatek to zasługa tej nowej sałatki, a nie w ogóle jakiś ogólny trend, prawda?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 24,
+      "start_seconds": 2012.0,
+      "end_seconds": 2100.0,
+      "start_time": "00:33:32",
+      "end_time": "00:35:00",
+      "text": "Zastanówmy się od razu, czy są jakieś ograniczenia tych danych, które mamy. Czego nie wiemy. Na przykład na pewno nie wiemy, jakie były zyski z poszczególnych produktów. Nie wiemy, co robiła konkurencja. Nie mamy danych o satysfakcji klientów. To są rzeczy, które być może ta analiza będzie niekompletna. I tu uwaga na błędy poznawcze. Czy przypadkiem nie szukamy tylko dowodów na to, co już myślimy. To się nazywa taki efekt potwierdzenia. Albo czy nie skupiamy się tylko na sukcesach i ignorujemy porażki? To jest tak zwany błąd przeżywalności. No i na końcu musimy się zastanowić od razu przed analizą, jakie będą konsekwencje naszych decyzji? Co się stanie, jeśli coś zrobimy, albo jeśli czegoś nie zrobimy. Na przykład, wiadomo, będziemy robić promocję kawy, bo tak zdecydujemy, no to są koszty, ale zignorowanie spadku sprzedaży, to może oznaczać, że to jest utrata klientów, to jest bardzo poważna sprawa. No i oczywiście tu jeszcze będzie kilka pytań takich bardziej szczegółowych, dotyczących tego konkretnego przypadku. Np. jaki wpływ na sprzedaż miał festiwal, tak? Czy to się w ogóle da jakoś zmierzyć? Czy możemy wyizolować wpływ festiwalu w ogóle z jakichś bardziej ogólnych danych? Jak to zrobić? O, jak nowa sałatka wpłynęła na sprzedaż innych produktów? Czy klienci przestali na przykład kupować inne rzeczy albo jest jakaś korelacja między zakupami?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2012.0,
+          "end_seconds": 2015.0,
+          "text": "Zastanówmy się od razu, czy są jakieś ograniczenia tych danych, które mamy."
+        },
+        {
+          "start_seconds": 2015.0,
+          "end_seconds": 2016.0,
+          "text": "Czego nie wiemy."
+        },
+        {
+          "start_seconds": 2016.0,
+          "end_seconds": 2019.0,
+          "text": "Na przykład na pewno nie wiemy, jakie były zyski z poszczególnych produktów."
+        },
+        {
+          "start_seconds": 2019.0,
+          "end_seconds": 2022.0,
+          "text": "Nie wiemy, co robiła konkurencja."
+        },
+        {
+          "start_seconds": 2022.0,
+          "end_seconds": 2025.0,
+          "text": "Nie mamy danych o satysfakcji klientów."
+        },
+        {
+          "start_seconds": 2025.0,
+          "end_seconds": 2030.0,
+          "text": "To są rzeczy, które być może ta analiza będzie niekompletna."
+        },
+        {
+          "start_seconds": 2030.0,
+          "end_seconds": 2032.0,
+          "text": "I tu uwaga na błędy poznawcze."
+        },
+        {
+          "start_seconds": 2032.0,
+          "end_seconds": 2035.0,
+          "text": "Czy przypadkiem nie szukamy tylko dowodów na to, co już myślimy."
+        },
+        {
+          "start_seconds": 2035.0,
+          "end_seconds": 2038.0,
+          "text": "To się nazywa taki efekt potwierdzenia."
+        },
+        {
+          "start_seconds": 2038.0,
+          "end_seconds": 2042.0,
+          "text": "Albo czy nie skupiamy się tylko na sukcesach i ignorujemy porażki?"
+        },
+        {
+          "start_seconds": 2042.0,
+          "end_seconds": 2044.0,
+          "text": "To jest tak zwany błąd przeżywalności."
+        },
+        {
+          "start_seconds": 2044.0,
+          "end_seconds": 2051.0,
+          "text": "No i na końcu musimy się zastanowić od razu przed analizą, jakie będą konsekwencje naszych decyzji?"
+        },
+        {
+          "start_seconds": 2051.0,
+          "end_seconds": 2054.0,
+          "text": "Co się stanie, jeśli coś zrobimy, albo jeśli czegoś nie zrobimy."
+        },
+        {
+          "start_seconds": 2054.0,
+          "end_seconds": 2066.0,
+          "text": "Na przykład, wiadomo, będziemy robić promocję kawy, bo tak zdecydujemy, no to są koszty, ale zignorowanie spadku sprzedaży, to może oznaczać, że to jest utrata klientów, to jest bardzo poważna sprawa."
+        },
+        {
+          "start_seconds": 2066.0,
+          "end_seconds": 2073.0,
+          "text": "No i oczywiście tu jeszcze będzie kilka pytań takich bardziej szczegółowych, dotyczących tego konkretnego przypadku."
+        },
+        {
+          "start_seconds": 2073.0,
+          "end_seconds": 2076.0,
+          "text": "Np. jaki wpływ na sprzedaż miał festiwal, tak?"
+        },
+        {
+          "start_seconds": 2076.0,
+          "end_seconds": 2079.0,
+          "text": "Czy to się w ogóle da jakoś zmierzyć?"
+        },
+        {
+          "start_seconds": 2079.0,
+          "end_seconds": 2086.0,
+          "text": "Czy możemy wyizolować wpływ festiwalu w ogóle z jakichś bardziej ogólnych danych?"
+        },
+        {
+          "start_seconds": 2086.0,
+          "end_seconds": 2087.0,
+          "text": "Jak to zrobić?"
+        },
+        {
+          "start_seconds": 2087.0,
+          "end_seconds": 2092.0,
+          "text": "O, jak nowa sałatka wpłynęła na sprzedaż innych produktów?"
+        },
+        {
+          "start_seconds": 2092.0,
+          "end_seconds": 2100.0,
+          "text": "Czy klienci przestali na przykład kupować inne rzeczy albo jest jakaś korelacja między zakupami?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 25,
+      "start_seconds": 2100.0,
+      "end_seconds": 2183.0,
+      "start_time": "00:35:00",
+      "end_time": "00:36:23",
+      "text": "Czy wreszcie, czy nie nastąpi jakaś kanibalizacja? Czyli czy klienci wybrali na przykład nową sałatkę zamiast innych rzeczy? Bo to są bardzo ważne pytania. Pamiętajcie, że nie ma jednej poprawnej odpowiedzi nigdy. W tym ćwiczeniu chodzi przede wszystkim o to, żebyście przećwiczyli proces myślenia analitycznego. Proces zadawania pytań, kwestionowania założeń i samodzielnego wyciągania wniosków. Nawet jeśli wasze wnioski będą różne od wniosków innych osób albo od moich, które wam udostępnię, sam proces myślenia jest tutaj wartościowy. To jest tak naprawdę najważniejsze w tym ćwiczeniu. Jestem bardzo ciekaw Waszych przemyśleń i wniosków po wykonaniu tego ćwiczenia i zachęcam Was, żebyście dzielili się nimi na przykład na naszym Discordzie. Tam też będziecie mogli porównać może swoje podejście z podejściem innych uczestników, bo one zawsze będzie dawało jakąś dodatkową wartość, no i zobaczyć, czy doszliście do podobnych wniosków, czy może macie zupełnie inne konkluzje. Pamiętajcie, każda perspektywa jest cenna i ode mnie też otrzymacie również moje wnioski w formie dokumentu, jako dodatkowe wsparcie i jakiś punkt odniesienia. No dobra, a teraz jakie możemy wyciągnąć ogólne wnioski z tej całej lekcji, co powinniśmy zapamiętać? Przejdźmy sobie do podsumowania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2100.0,
+          "end_seconds": 2103.0,
+          "text": "Czy wreszcie, czy nie nastąpi jakaś kanibalizacja?"
+        },
+        {
+          "start_seconds": 2103.0,
+          "end_seconds": 2106.0,
+          "text": "Czyli czy klienci wybrali na przykład nową sałatkę zamiast innych rzeczy?"
+        },
+        {
+          "start_seconds": 2106.0,
+          "end_seconds": 2109.0,
+          "text": "Bo to są bardzo ważne pytania."
+        },
+        {
+          "start_seconds": 2109.0,
+          "end_seconds": 2113.0,
+          "text": "Pamiętajcie, że nie ma jednej poprawnej odpowiedzi nigdy."
+        },
+        {
+          "start_seconds": 2113.0,
+          "end_seconds": 2119.0,
+          "text": "W tym ćwiczeniu chodzi przede wszystkim o to, żebyście przećwiczyli proces myślenia analitycznego."
+        },
+        {
+          "start_seconds": 2119.0,
+          "end_seconds": 2124.0,
+          "text": "Proces zadawania pytań, kwestionowania założeń i samodzielnego wyciągania wniosków."
+        },
+        {
+          "start_seconds": 2124.0,
+          "end_seconds": 2134.0,
+          "text": "Nawet jeśli wasze wnioski będą różne od wniosków innych osób albo od moich, które wam udostępnię, sam proces myślenia jest tutaj wartościowy."
+        },
+        {
+          "start_seconds": 2134.0,
+          "end_seconds": 2137.0,
+          "text": "To jest tak naprawdę najważniejsze w tym ćwiczeniu."
+        },
+        {
+          "start_seconds": 2137.0,
+          "end_seconds": 2147.0,
+          "text": "Jestem bardzo ciekaw Waszych przemyśleń i wniosków po wykonaniu tego ćwiczenia i zachęcam Was, żebyście dzielili się nimi na przykład na naszym Discordzie."
+        },
+        {
+          "start_seconds": 2147.0,
+          "end_seconds": 2161.0,
+          "text": "Tam też będziecie mogli porównać może swoje podejście z podejściem innych uczestników, bo one zawsze będzie dawało jakąś dodatkową wartość, no i zobaczyć, czy doszliście do podobnych wniosków, czy może macie zupełnie inne konkluzje."
+        },
+        {
+          "start_seconds": 2161.0,
+          "end_seconds": 2173.0,
+          "text": "Pamiętajcie, każda perspektywa jest cenna i ode mnie też otrzymacie również moje wnioski w formie dokumentu, jako dodatkowe wsparcie i jakiś punkt odniesienia."
+        },
+        {
+          "start_seconds": 2173.0,
+          "end_seconds": 2181.0,
+          "text": "No dobra, a teraz jakie możemy wyciągnąć ogólne wnioski z tej całej lekcji, co powinniśmy zapamiętać?"
+        },
+        {
+          "start_seconds": 2181.0,
+          "end_seconds": 2183.0,
+          "text": "Przejdźmy sobie do podsumowania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 26,
+      "start_seconds": 2183.0,
+      "end_seconds": 2272.0,
+      "start_time": "00:36:23",
+      "end_time": "00:37:52",
+      "text": "Widzieliśmy przed chwilą na przykładzie kawiarni Poranna Kawa, że nawet prosta analiza danych to więcej niż tylko algorytmy i więcej niż tylko liczby. Taka analiza wymaga zrozumienia kontekstu. W naszym przypadku, co się działo w mieście na przykład, że był festiwal, co nowego w menu, czyli sałatka. Wymaganie przewidywania na przykład, czy kawa lepiej sprzedaje się zimą, a gorzej latem, czyli sezonowość. Wymagana jest empatia, czyli zrozumienia czego potrzebują nasi klienci. I to właśnie te ludzkie aspekty myślenia, których bardzo trudno, czy nie jest łatwo jeszcze włożyć je do algorytmów AI. I one są bardzo trudne do uchwycenia przez sztuczną inteligencję. Zadajmy sobie na końcu więc ważne pytania. Gdzie są granice AI i co sprawia, że my jako ludzie jesteśmy wyjątkowi i w czym możemy być lepsi od maszyn? Kluczem są te umiejętności, które pozwalają nam wyjść poza liczby, poza suche dane, zrozumieć szerszy obraz i podejmować decyzje oparte na wartościach, nie tylko na kalkulacjach. Co konkretnie nas wyróżnia? Co sprawia, że jesteśmy wyjątkowi w tej erze AI? Co jest naszą supermocą? Po pierwsze zrozumienie kontekstu i czytanie między wierszami. Potrafimy dostrzec to, czego nie widać na pierwszy rzut oka w danych. To, co jest gdzieś tam ukryte. Po drugie, kreatywność. Potrafimy wymyślać coś nowego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2183.0,
+          "end_seconds": 2194.0,
+          "text": "Widzieliśmy przed chwilą na przykładzie kawiarni Poranna Kawa, że nawet prosta analiza danych to więcej niż tylko algorytmy i więcej niż tylko liczby."
+        },
+        {
+          "start_seconds": 2194.0,
+          "end_seconds": 2197.0,
+          "text": "Taka analiza wymaga zrozumienia kontekstu."
+        },
+        {
+          "start_seconds": 2197.0,
+          "end_seconds": 2205.0,
+          "text": "W naszym przypadku, co się działo w mieście na przykład, że był festiwal, co nowego w menu, czyli sałatka."
+        },
+        {
+          "start_seconds": 2205.0,
+          "end_seconds": 2212.0,
+          "text": "Wymaganie przewidywania na przykład, czy kawa lepiej sprzedaje się zimą, a gorzej latem, czyli sezonowość."
+        },
+        {
+          "start_seconds": 2212.0,
+          "end_seconds": 2217.0,
+          "text": "Wymagana jest empatia, czyli zrozumienia czego potrzebują nasi klienci."
+        },
+        {
+          "start_seconds": 2217.0,
+          "end_seconds": 2225.0,
+          "text": "I to właśnie te ludzkie aspekty myślenia, których bardzo trudno, czy nie jest łatwo jeszcze włożyć je do algorytmów AI."
+        },
+        {
+          "start_seconds": 2225.0,
+          "end_seconds": 2230.0,
+          "text": "I one są bardzo trudne do uchwycenia przez sztuczną inteligencję."
+        },
+        {
+          "start_seconds": 2230.0,
+          "end_seconds": 2233.0,
+          "text": "Zadajmy sobie na końcu więc ważne pytania."
+        },
+        {
+          "start_seconds": 2233.0,
+          "end_seconds": 2240.0,
+          "text": "Gdzie są granice AI i co sprawia, że my jako ludzie jesteśmy wyjątkowi i w czym możemy być lepsi od maszyn?"
+        },
+        {
+          "start_seconds": 2240.0,
+          "end_seconds": 2252.0,
+          "text": "Kluczem są te umiejętności, które pozwalają nam wyjść poza liczby, poza suche dane, zrozumieć szerszy obraz i podejmować decyzje oparte na wartościach, nie tylko na kalkulacjach."
+        },
+        {
+          "start_seconds": 2252.0,
+          "end_seconds": 2253.0,
+          "text": "Co konkretnie nas wyróżnia?"
+        },
+        {
+          "start_seconds": 2253.0,
+          "end_seconds": 2257.0,
+          "text": "Co sprawia, że jesteśmy wyjątkowi w tej erze AI?"
+        },
+        {
+          "start_seconds": 2257.0,
+          "end_seconds": 2258.0,
+          "text": "Co jest naszą supermocą?"
+        },
+        {
+          "start_seconds": 2258.0,
+          "end_seconds": 2261.0,
+          "text": "Po pierwsze zrozumienie kontekstu i czytanie między wierszami."
+        },
+        {
+          "start_seconds": 2261.0,
+          "end_seconds": 2266.0,
+          "text": "Potrafimy dostrzec to, czego nie widać na pierwszy rzut oka w danych."
+        },
+        {
+          "start_seconds": 2266.0,
+          "end_seconds": 2267.0,
+          "text": "To, co jest gdzieś tam ukryte."
+        },
+        {
+          "start_seconds": 2267.0,
+          "end_seconds": 2270.0,
+          "text": "Po drugie, kreatywność."
+        },
+        {
+          "start_seconds": 2270.0,
+          "end_seconds": 2272.0,
+          "text": "Potrafimy wymyślać coś nowego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 27,
+      "start_seconds": 2272.0,
+      "end_seconds": 2449.0,
+      "start_time": "00:37:52",
+      "end_time": "00:40:49",
+      "text": "AI może przetwarzać informacje, które już istnieją, ale nie tworzy czegoś naprawdę oryginalnego, czegoś z niczego. Po trzecie, etyczne rozumowanie. Nie możemy od tego uciec. AI nie ma moralności. To my decydujemy, co jest dobre, a co złe i co jest słuszne. Po czwarte, empatia. Potrafimy wczuwać się w emocje innych ludzi. AI tego nie potrafi. AI nie czuje. I po piąte, elastyczność. AI uczy się na danych z przeszłości, a my potrafimy się dostosować do nowych sytuacji, do rzeczy, których nie dało się przewidzieć. AI może przetwarzać ogromne ilości danych, ale w tych obszarach, w obszarach ludzkich nas nie zastąpi i to jest nasza przewaga. AI jest jak lustro. Okazuje nam nasze mocne strony i musimy je pielęgnować, musimy je rozwijać. To jest nasza rola w erze sztucznej inteligencji. Stwórzmy taką przyszłość, w której AI będzie naszym sprzymierzeńcem a nie wrogiem. Przyszłość, w której będziemy współpracować. Podsumowując już całą naszą dzisiejszą lekcję. Zgłębiliśmy temat procesu analitycznego. Zrozumieliśmy rolę danych i dowiedzieliśmy się, jak AI może nam pomóc w każdym etapie tego procesu. Zobaczyliśmy na przykładzie kawiarni Poranna Kawa, że nawet prosta analiza danych wymaga krytycznego myślenia. Wymaga zadawania pytań i uwzględniania kontekstu. I co najważniejsze, zrozumieliśmy, że w erze AI to właśnie ludzkie umiejętności, takie jak kreatywność, empatia, etyka i zdolność adaptacji, stają się jeszcze bardziej cenne. AI może przetwarzać ogromne ilości danych, ale jak widzieliśmy, nie potrafi zrozumieć niuansów złożonych sytuacji, nie uwzględni czynników społecznych, nie uwzględni czynników emocjonalnych i historycznych, nie wygeneruje też prawdziwie oryginalnych pomysłów. Nie dokona też etycznych osądów. To my ludzie musimy wykorzystać AI jako narzędzie, ale zachować nasze unikalne zdolności. To jest kluczowe. Jeszcze raz powtórzę, bo to niezwykle ważne. AI stawia przed nami wyzwanie. Wyzwanie byśmy byli bardziej ludzcy. To jest lustro, które każe nam przyjrzeć się naszym mocnym stronom i rozwijać je. Rewolucja AI jest nieunikniona. Bądźmy świadomi jej potencjału i jej zagrożeń. Wykorzystajmy tę wiedzę do budowania naszej przyszłości. Przyszłości, w której technologia nas wspiera, a nie ogranicza. Przyszłości, w której ludzka inteligencja i sztuczna inteligencja współpracują, wzajemnie się wzmacniając. A co Wy możecie zrobić już teraz? Co możecie zrobić od razu po tej lekcji? Po pierwsze ćwiczcie myślenie analityczne. Spróbujcie przeanalizować dane, z którymi macie do czynienia na co dzień. W pracy, w domu, w mediach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2272.0,
+          "end_seconds": 2279.0,
+          "text": "AI może przetwarzać informacje, które już istnieją, ale nie tworzy czegoś naprawdę oryginalnego, czegoś z niczego."
+        },
+        {
+          "start_seconds": 2279.0,
+          "end_seconds": 2282.0,
+          "text": "Po trzecie, etyczne rozumowanie."
+        },
+        {
+          "start_seconds": 2282.0,
+          "end_seconds": 2283.0,
+          "text": "Nie możemy od tego uciec."
+        },
+        {
+          "start_seconds": 2283.0,
+          "end_seconds": 2285.0,
+          "text": "AI nie ma moralności."
+        },
+        {
+          "start_seconds": 2285.0,
+          "end_seconds": 2289.0,
+          "text": "To my decydujemy, co jest dobre, a co złe i co jest słuszne."
+        },
+        {
+          "start_seconds": 2289.0,
+          "end_seconds": 2291.0,
+          "text": "Po czwarte, empatia."
+        },
+        {
+          "start_seconds": 2291.0,
+          "end_seconds": 2294.0,
+          "text": "Potrafimy wczuwać się w emocje innych ludzi."
+        },
+        {
+          "start_seconds": 2294.0,
+          "end_seconds": 2296.0,
+          "text": "AI tego nie potrafi."
+        },
+        {
+          "start_seconds": 2296.0,
+          "end_seconds": 2297.0,
+          "text": "AI nie czuje."
+        },
+        {
+          "start_seconds": 2297.0,
+          "end_seconds": 2299.0,
+          "text": "I po piąte, elastyczność."
+        },
+        {
+          "start_seconds": 2299.0,
+          "end_seconds": 2309.0,
+          "text": "AI uczy się na danych z przeszłości, a my potrafimy się dostosować do nowych sytuacji, do rzeczy, których nie dało się przewidzieć."
+        },
+        {
+          "start_seconds": 2309.0,
+          "end_seconds": 2320.0,
+          "text": "AI może przetwarzać ogromne ilości danych, ale w tych obszarach, w obszarach ludzkich nas nie zastąpi i to jest nasza przewaga."
+        },
+        {
+          "start_seconds": 2320.0,
+          "end_seconds": 2321.0,
+          "text": "AI jest jak lustro."
+        },
+        {
+          "start_seconds": 2321.0,
+          "end_seconds": 2326.0,
+          "text": "Okazuje nam nasze mocne strony i musimy je pielęgnować, musimy je rozwijać."
+        },
+        {
+          "start_seconds": 2326.0,
+          "end_seconds": 2331.0,
+          "text": "To jest nasza rola w erze sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 2331.0,
+          "end_seconds": 2336.0,
+          "text": "Stwórzmy taką przyszłość, w której AI będzie naszym sprzymierzeńcem a nie wrogiem."
+        },
+        {
+          "start_seconds": 2336.0,
+          "end_seconds": 2338.0,
+          "text": "Przyszłość, w której będziemy współpracować."
+        },
+        {
+          "start_seconds": 2338.0,
+          "end_seconds": 2341.0,
+          "text": "Podsumowując już całą naszą dzisiejszą lekcję."
+        },
+        {
+          "start_seconds": 2341.0,
+          "end_seconds": 2344.0,
+          "text": "Zgłębiliśmy temat procesu analitycznego."
+        },
+        {
+          "start_seconds": 2344.0,
+          "end_seconds": 2352.0,
+          "text": "Zrozumieliśmy rolę danych i dowiedzieliśmy się, jak AI może nam pomóc w każdym etapie tego procesu."
+        },
+        {
+          "start_seconds": 2352.0,
+          "end_seconds": 2359.0,
+          "text": "Zobaczyliśmy na przykładzie kawiarni Poranna Kawa, że nawet prosta analiza danych wymaga krytycznego myślenia."
+        },
+        {
+          "start_seconds": 2359.0,
+          "end_seconds": 2363.0,
+          "text": "Wymaga zadawania pytań i uwzględniania kontekstu."
+        },
+        {
+          "start_seconds": 2363.0,
+          "end_seconds": 2376.0,
+          "text": "I co najważniejsze, zrozumieliśmy, że w erze AI to właśnie ludzkie umiejętności, takie jak kreatywność, empatia, etyka i zdolność adaptacji, stają się jeszcze bardziej cenne."
+        },
+        {
+          "start_seconds": 2376.0,
+          "end_seconds": 2392.0,
+          "text": "AI może przetwarzać ogromne ilości danych, ale jak widzieliśmy, nie potrafi zrozumieć niuansów złożonych sytuacji, nie uwzględni czynników społecznych, nie uwzględni czynników emocjonalnych i historycznych, nie wygeneruje też prawdziwie oryginalnych pomysłów."
+        },
+        {
+          "start_seconds": 2392.0,
+          "end_seconds": 2395.0,
+          "text": "Nie dokona też etycznych osądów."
+        },
+        {
+          "start_seconds": 2395.0,
+          "end_seconds": 2402.0,
+          "text": "To my ludzie musimy wykorzystać AI jako narzędzie, ale zachować nasze unikalne zdolności."
+        },
+        {
+          "start_seconds": 2402.0,
+          "end_seconds": 2403.0,
+          "text": "To jest kluczowe."
+        },
+        {
+          "start_seconds": 2403.0,
+          "end_seconds": 2405.0,
+          "text": "Jeszcze raz powtórzę, bo to niezwykle ważne."
+        },
+        {
+          "start_seconds": 2405.0,
+          "end_seconds": 2408.0,
+          "text": "AI stawia przed nami wyzwanie."
+        },
+        {
+          "start_seconds": 2408.0,
+          "end_seconds": 2410.0,
+          "text": "Wyzwanie byśmy byli bardziej ludzcy."
+        },
+        {
+          "start_seconds": 2410.0,
+          "end_seconds": 2416.0,
+          "text": "To jest lustro, które każe nam przyjrzeć się naszym mocnym stronom i rozwijać je."
+        },
+        {
+          "start_seconds": 2416.0,
+          "end_seconds": 2419.0,
+          "text": "Rewolucja AI jest nieunikniona."
+        },
+        {
+          "start_seconds": 2419.0,
+          "end_seconds": 2422.0,
+          "text": "Bądźmy świadomi jej potencjału i jej zagrożeń."
+        },
+        {
+          "start_seconds": 2422.0,
+          "end_seconds": 2425.0,
+          "text": "Wykorzystajmy tę wiedzę do budowania naszej przyszłości."
+        },
+        {
+          "start_seconds": 2425.0,
+          "end_seconds": 2428.0,
+          "text": "Przyszłości, w której technologia nas wspiera, a nie ogranicza."
+        },
+        {
+          "start_seconds": 2428.0,
+          "end_seconds": 2435.0,
+          "text": "Przyszłości, w której ludzka inteligencja i sztuczna inteligencja współpracują, wzajemnie się wzmacniając."
+        },
+        {
+          "start_seconds": 2435.0,
+          "end_seconds": 2437.0,
+          "text": "A co Wy możecie zrobić już teraz?"
+        },
+        {
+          "start_seconds": 2437.0,
+          "end_seconds": 2440.0,
+          "text": "Co możecie zrobić od razu po tej lekcji?"
+        },
+        {
+          "start_seconds": 2440.0,
+          "end_seconds": 2442.0,
+          "text": "Po pierwsze ćwiczcie myślenie analityczne."
+        },
+        {
+          "start_seconds": 2442.0,
+          "end_seconds": 2446.0,
+          "text": "Spróbujcie przeanalizować dane, z którymi macie do czynienia na co dzień."
+        },
+        {
+          "start_seconds": 2446.0,
+          "end_seconds": 2449.0,
+          "text": "W pracy, w domu, w mediach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 28,
+      "start_seconds": 2449.0,
+      "end_seconds": 2488.0,
+      "start_time": "00:40:49",
+      "end_time": "00:41:28",
+      "text": "Zadawajcie pytania, kwestionujcie założenia, szukajcie alternatywnych wyjaśnień. Nie bójcie się pytać. A po drugie rozwijajcie te umiejętności, których AI nie posiada. Kreatywność, empatia, etyczne rozumowanie. Pamiętajcie – AI to szansa. Szansa byśmy stali się bardziej ludzcy. Stwórzmy przyszłość, w której technologia nam służy, a nie zastępuje. Dziękuję Wam za dzisiejszą uwagę. No i zapraszam na kolejne lekcje naszego kursu. Nasza przygoda z AI nadal trwa. Do zobaczenia, mam nadzieję, na Discordzie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2449.0,
+          "end_seconds": 2454.0,
+          "text": "Zadawajcie pytania, kwestionujcie założenia, szukajcie alternatywnych wyjaśnień."
+        },
+        {
+          "start_seconds": 2454.0,
+          "end_seconds": 2456.0,
+          "text": "Nie bójcie się pytać."
+        },
+        {
+          "start_seconds": 2456.0,
+          "end_seconds": 2460.0,
+          "text": "A po drugie rozwijajcie te umiejętności, których AI nie posiada."
+        },
+        {
+          "start_seconds": 2460.0,
+          "end_seconds": 2463.0,
+          "text": "Kreatywność, empatia, etyczne rozumowanie."
+        },
+        {
+          "start_seconds": 2463.0,
+          "end_seconds": 2465.0,
+          "text": "Pamiętajcie – AI to szansa."
+        },
+        {
+          "start_seconds": 2465.0,
+          "end_seconds": 2468.0,
+          "text": "Szansa byśmy stali się bardziej ludzcy."
+        },
+        {
+          "start_seconds": 2468.0,
+          "end_seconds": 2473.0,
+          "text": "Stwórzmy przyszłość, w której technologia nam służy, a nie zastępuje."
+        },
+        {
+          "start_seconds": 2473.0,
+          "end_seconds": 2475.0,
+          "text": "Dziękuję Wam za dzisiejszą uwagę."
+        },
+        {
+          "start_seconds": 2475.0,
+          "end_seconds": 2479.0,
+          "text": "No i zapraszam na kolejne lekcje naszego kursu."
+        },
+        {
+          "start_seconds": 2479.0,
+          "end_seconds": 2483.0,
+          "text": "Nasza przygoda z AI nadal trwa."
+        },
+        {
+          "start_seconds": 2483.0,
+          "end_seconds": 2488.0,
+          "text": "Do zobaczenia, mam nadzieję, na Discordzie."
+        }
+      ]
+    }
+  ]
+}

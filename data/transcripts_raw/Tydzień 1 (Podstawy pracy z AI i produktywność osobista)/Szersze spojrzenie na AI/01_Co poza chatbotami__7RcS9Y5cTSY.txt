@@ -1,0 +1,167 @@
+00:06 Sztuczna inteligencja to hasło,
+które budzi jednocześnie ekscytację i wiele pytań.
+00:09 Ale dla nas w Google nie jest niczym nowym,
+bo od ponad 20 lat pracujemy nad jej rozwojem.
+00:14 Wiele naszych produktów,
+takich jak Obiektyw czy Tłumacz Google,
+00:18 powstało w oparciu o systemy uczące się
+wykorzystujące AI.
+00:21 Np. do rozpoznawania znaków czy języka.
+00:23 Co więcej, wiele codziennych narzędzi,
+z których prawdopodobnie i wy korzystacie,
+00:27 wyszukiwarka Google, Gmail albo Mapy,
+zawierają w sobie elementy sztucznej inteligencji,
+00:32 które sprawiają,
+że stają się one bardziej intuicyjne
+00:34 i użyteczne dla miliardów ludzi.
+00:37 AI w Mapach Google analizuje dane,
+00:39 aby przekazywać informacje
+na temat bieżącego natężenia ruchu i opóźnień,
+00:43 co pozwala uniknąć stania w korkach
+00:45 i pomaga w wyszukiwaniu
+tras przyjaznych dla środowiska.
+00:48 A w Gmailu stosujemy sztuczną inteligencję
+do filtrów antyspamowych,
+00:52 bo wychwytuje ona blisko 99%
+niechcianych lub niebezpiecznych maili.
+00:57 Podstawą aktualnego sukcesu w AI
+jest architektura Transformer,
+01:01 którą nasi inżynierowie w Google
+opracowali w 2017 roku.
+01:04 To dzięki niej możliwe jest
+tworzenie zaawansowanych modeli językowych,
+01:08 które rozwiązują złożone zadania.
+01:10 Od tłumaczeń między językami,
+przez odpowiedzi na trudne pytania,
+01:13 aż poszczegółowe wyjaśnianie
+swoich rozwiązań krok po kroku.
+01:17 Dodam na ucho, że to z Transformera
+wywodzi się literka T w skrócie GPT.
+01:23 W Google nasze podejście do AI jest jasne.
+01:26 Tworzymy tę technologię
+w sposób odpowiedzialny, odważny
+01:30 i chcemy, aby była pomocna dla każdego.
+01:32 Ale co to właściwie oznacza w praktyce?
+01:35 To nie tylko technologie generatywne,
+które mogą tworzyć teksty czy obrazy.
+01:39 Sztuczna inteligencja to duża dziedzina wiedzy,
+w ramach której jest wiele różnych poddziedzin.
+01:44 Tak jak biologia jest dużą dziedziną nauki,
+w ramach której mieści się genetyka,
+01:48 mykologia, zoologia albo botanika,
+01:51 tak samo w ramach sztucznej inteligencji
+mamy nauczanie maszynowe, robotykę
+01:55 albo sieci neuronowe.
+01:56 Przede wszystkim AI
+to narzędzie do rozwiązywania problemów,
+02:00 z którymi ludzkość zmaga się od lat.
+02:01 Czasem nawet od stuleci.
+02:04 Zacznijmy może od świata nauki,
+w którym sztuczna inteligencja zmienia zasady gry.
+02:09 Weźcie białko.
+02:10 Podstawowy budulec naszego ciała.
+02:12 Coś, co wykonuje wszystkie
+kluczowe funkcje w organizmach żywych.
+02:15 Żeby zrozumieć, jak działają białka,
+musimy znać ich trójwymiarową strukturę.
+02:19 Musimy wiedzieć, jak się zwijają,
+bo to determinuje ich funkcje.
+02:24 Nieprawidłowo zwinięte białko
+może powodować choroby.
+02:27 Przez 50 lat naukowcy
+próbowali przewidzieć sposób zwijania się białka,
+02:31 aby pomóc w zrozumieniu i leczeniu chorób.
+02:34 To wyzwanie zajmowało
+naukowcom naprawdę całe lata,
+02:37 często stając się
+tematem całych rozpraw doktorskich.
+02:40 Aż do teraz.
+02:42 Bo w 2020 roku laboratorium Google DeepMind
+dokonało skoku dziejowego w dziedzinie AI i nauki,
+02:48 wprowadzając model AlphaFold.
+02:51 AlphaFold po prostu rozwiązał
+problem zwijania się białek.
+02:55 W ciągu zaledwie kilku miesięcy stworzyliśmy
+bibliotekę obejmującą 200 milionów białek,
+03:00 czyli praktycznie wszystkie znane nauce,
+obejmujące prawie każdy organizm na planecie.
+03:05 Ponad milion badaczy
+wykorzystało tę bazę do pracy,
+03:08 a dodam jeszcze,
+że jesienią 2024 roku, kilka miesięcy temu,
+03:13 zespół pracujący nad AlphaFold z Google DeepMind,
+otrzymał Nagrodę Nobla w dziedzinie chemii.
+03:18 Dzięki temu m.in. przyspieszono zostały
+prace nad nową szczepionką na malarię
+03:23 i dokonany został postęp
+w odkrywaniu leków przeciwnowotworowych.
+03:27 Ale AI nie tylko wspiera naukę,
+ale ratuje życie tu i teraz.
+03:30 Opowiem Wam o jednym z moich ulubionych
+zastosowań sztucznej inteligencji.
+03:34 Tam, gdzie może ona pomóc społeczeństwu
+w najszybszy i najbardziej wymierny sposób,
+03:39 czyli w medycynie.
+03:41 Retinopatia cukrzycowa
+jest jednym ze skutków ubocznych cukrzycy
+03:45 i jest jednym z głównych przyczyn utraty wzroku,
+03:48 co gorsza,
+rozwija się niemal bezobjawowo.
+03:50 Wykrycie jej w odpowiednim momencie
+to wyzwanie szczególnie w miejscach,
+03:54 gdzie dostęp do specjalistów
+jest bardzo ograniczony.
+03:57 Natomiast badania pokazują,
+że AI może zidentyfikować zmiany
+04:01 wskazujące na retinopatię cukrzycową
+z dokładnością przekraczającą 90%,
+04:06 co dorównuje,
+a często przewyższa zdolności ludzkich ekspertów.
+04:11 Nasze algorytmy
+stosowane są już w Indiach i Tajlandii,
+04:15 gdzie dostępność do wysoko wyspecjalizowanych
+diagnostów jest bardzo ograniczona.
+04:19 W praktyce oznacza to
+tysiące przypadków wczesnej diagnozy
+04:23 i szansę na uratowanie wzroku.
+04:25 Podobnie AI wspiera diagnostykę raka piersi.
+04:28 Dzięki analizie mammografii
+nasza technologia osiąga 94% dokładności,
+04:33 pomagając lekarzom
+w wychwyceniu nawet najmniejszych zmian,
+04:36 które mogą zadecydować o życiu pacjentów.
+04:39 AI zmniejszyła o 9% ilość wyników mammografii
+tak zwanej fałszywie ujemnej,
+04:44 czyli tam, gdzie lekarz nie widział nowotworu,
+ale sztuczna inteligencja go wykryła.
+04:48 Może 9% to nie brzmi dużo,
+04:50 ale rak piersi jest rocznie diagnozowany
+u 2 milionów ludzi na świecie
+04:54 i te 9% to blisko 200 tysięcy ludzi rocznie.
+04:58 Tak jakby rocznie AI mogło ratować przed rakiem
+piersi miasto rozmiaru Torunia albo Radomia.
+05:03 AI pomaga również w walce z problemami globalnymi.
+05:06 W obliczu zmieniającego się klimatu
+pozwala przewidzieć powodzie i pożary lasów.
+05:11 Na przykład Flood Hub
+pomaga prognozować powodzie z wyprzedzeniem,
+05:15 a Wildfire.AI lokalizuje
+zagrożenia związane z pożarami,
+05:19 zanim te się rozprzestrzenią.
+05:20 Gencast, nasz najnowszy model,
+prognozuje pogodę na poziomie 97%,
+05:25 co może być kluczowe przy przewidywaniu
+huraganów czy cyklonów tropikalnych.
+05:30 To narzędzia,
+które nie tylko ratują życie,
+05:32 ale pozwalają chronić
+całe społeczności przed katastrofami.
+05:35 Na zakończenie chciałabym podkreślić,
+05:37 że AI to coś więcej niż chatboty
+czy generatywna sztuczna inteligencja.
+05:41 To narzędzie,
+które daje nam szansę na rozwiązanie problemów,
+05:44 które jeszcze niedawno
+wydawały się niemożliwe do pokonania.
+05:47 A jedynym ograniczeniem może być nasza wyobraźnia
+05:59 i pomysł, jak AI zastosować.

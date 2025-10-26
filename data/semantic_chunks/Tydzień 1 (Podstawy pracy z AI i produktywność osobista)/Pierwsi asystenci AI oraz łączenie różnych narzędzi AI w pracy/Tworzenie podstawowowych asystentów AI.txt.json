@@ -1,0 +1,567 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Pierwsi asystenci AI oraz łączenie różnych narzędzi AI w pracy",
+    "video_name": "Tworzenie podstawowowych asystentów AI.txt",
+    "chunks_number": 7,
+    "segments_source_count": 94
+  },
+  "chunking_config": {
+    "initial_segments": 94,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 88.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:28",
+      "text": "Pewnie zauważyliście, że zdefiniowanie dobrego prompta i klarownego kontekstu, może zająć trochę czasu. - Być może zastanawiacie się też, czy da się to jakoś uprościć, zautomatyzować. - I to właśnie będzie celem naszej dzisiejszej lekcji. - Regularnie prowadzimy szkolenia dla firm i instytucji. Kiedy pytamy, kto z publiczności korzysta z AI codziennie, około 2/3 sali podnosi rękę. - Ale kiedy pytamy, ile osób zbudowało przynajmniej jednego dedykowanego Gema w Gemini lub niestandardowy model GPT w Chat-GPT, na sali pozostaje maksymalnie 5% podniesionych rąk. - I dlaczego warto się tym zainteresować? Osoby, które tworzą własne Gemy, a znamy takie, które mają ich po 15-20, uzyskują od AI odpowiedzi, które są lepsze, szybsze i osadzone w ich unikalnych potrzebach. - Więc jeśli wiecie, jak bardzo dobrze tworzyć Gemy, czyli takich asystentów AI, możecie pominąć tę lekcję. Jeśli jednak chcecie się z tym zapoznać i dowiedzieć, jak my tworzymy takich asystentów AI, zostańcie z nami. - No dobrze. Dlaczego większość osób tego nie robi? - No bo albo o tym nie wiedzą, albo nie mieli czasu, żeby to dobrze ustawić. - Rzeczywiście, na początku wymaga to odrobiny czasu na konfigurację, przemyślenie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 11.0,
+          "text": "Pewnie zauważyliście, że zdefiniowanie dobrego prompta i klarownego kontekstu, może zająć trochę czasu."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 17.0,
+          "text": "- Być może zastanawiacie się też, czy da się to jakoś uprościć, zautomatyzować."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 19.0,
+          "text": "- I to właśnie będzie celem naszej dzisiejszej lekcji."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 23.0,
+          "text": "- Regularnie prowadzimy szkolenia dla firm i instytucji."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 30.0,
+          "text": "Kiedy pytamy, kto z publiczności korzysta z AI codziennie, około 2/3 sali podnosi rękę."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 42.0,
+          "text": "- Ale kiedy pytamy, ile osób zbudowało przynajmniej jednego dedykowanego Gema w Gemini lub niestandardowy model GPT w Chat-GPT, na sali pozostaje maksymalnie 5% podniesionych rąk."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 46.0,
+          "text": "- I dlaczego warto się tym zainteresować?"
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 60.0,
+          "text": "Osoby, które tworzą własne Gemy, a znamy takie, które mają ich po 15-20, uzyskują od AI odpowiedzi, które są lepsze, szybsze i osadzone w ich unikalnych potrzebach."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 67.0,
+          "text": "- Więc jeśli wiecie, jak bardzo dobrze tworzyć Gemy, czyli takich asystentów AI, możecie pominąć tę lekcję."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 73.0,
+          "text": "Jeśli jednak chcecie się z tym zapoznać i dowiedzieć, jak my tworzymy takich asystentów AI, zostańcie z nami."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 75.0,
+          "text": "- No dobrze."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 78.0,
+          "text": "Dlaczego większość osób tego nie robi?"
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 82.0,
+          "text": "- No bo albo o tym nie wiedzą, albo nie mieli czasu, żeby to dobrze ustawić."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 88.0,
+          "text": "- Rzeczywiście, na początku wymaga to odrobiny czasu na konfigurację, przemyślenie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 88.0,
+      "end_seconds": 178.0,
+      "start_time": "00:01:28",
+      "end_time": "00:02:58",
+      "text": "Istnieje pewna bariera wejścia, ale nie jest ona tak duża i zaraz wspólnie ją przekroczymy. No i tak jak w przypadku dobrych promptów, tak w przypadku Gemów podstawą jest kontekst i klarowne polecenie. - Ale jeszcze wracając, czym są te Gemy? - No to innymi słowami, takie dostosowane wersje Gemini, pomocne w wykonywaniu powtarzających się zadań, tacy nazwijmy to eksperci, asystenci AI, u których kontekst i instrukcje zostały dopasowane, dostrojone do konkretnego zadania. - Te zadania to na przykład podsumowania spotkań, pisanych maili do naszych przełożonych, odpowiadanie na konkretne zapytania klientów czy przygotowania postów na social media według określonego szablonu. - Gdzie znajdziemy Gemy i możliwości ich tworzenia? - W panelu po lewej stronie u góry. Znajdziemy tam sekcję Gemy z przyciskiem „Przeglądaj Gemy”. - Znajdziemy tam gotowych asystentów stworzonych przez Google, z których możemy korzystać od razu. Jak widzicie są to m.in. pomocnik w kodowaniu, kreatywny pomocnik, doradca zawodowy czy storybook. - No i ten ostatni polecamy Wam szczególnie, jeśli jesteście rodzicami i chcielibyście ożywić lub przerobić w ciekawą historię, rysunki autorstwa Waszych dzieci. - Mamy też oczywiście opcję stworzenia własnego asystenta AI. Jak to zrobić? Jaki jest ten idealny przepis na Gem?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 96.0,
+          "text": "Istnieje pewna bariera wejścia, ale nie jest ona tak duża i zaraz wspólnie ją przekroczymy."
+        },
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 102.0,
+          "text": "No i tak jak w przypadku dobrych promptów, tak w przypadku Gemów podstawą jest kontekst i klarowne polecenie."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 106.0,
+          "text": "- Ale jeszcze wracając, czym są te Gemy?"
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 122.0,
+          "text": "- No to innymi słowami, takie dostosowane wersje Gemini, pomocne w wykonywaniu powtarzających się zadań, tacy nazwijmy to eksperci, asystenci AI, u których kontekst i instrukcje zostały dopasowane, dostrojone do konkretnego zadania."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 137.0,
+          "text": "- Te zadania to na przykład podsumowania spotkań, pisanych maili do naszych przełożonych, odpowiadanie na konkretne zapytania klientów czy przygotowania postów na social media według określonego szablonu."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 140.0,
+          "text": "- Gdzie znajdziemy Gemy i możliwości ich tworzenia?"
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 143.0,
+          "text": "- W panelu po lewej stronie u góry."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 146.0,
+          "text": "Znajdziemy tam sekcję Gemy z przyciskiem „Przeglądaj Gemy”."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 152.0,
+          "text": "- Znajdziemy tam gotowych asystentów stworzonych przez Google, z których możemy korzystać od razu."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 159.0,
+          "text": "Jak widzicie są to m.in. pomocnik w kodowaniu, kreatywny pomocnik, doradca zawodowy czy storybook."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 169.0,
+          "text": "- No i ten ostatni polecamy Wam szczególnie, jeśli jesteście rodzicami i chcielibyście ożywić lub przerobić w ciekawą historię, rysunki autorstwa Waszych dzieci."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 173.0,
+          "text": "- Mamy też oczywiście opcję stworzenia własnego asystenta AI."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 174.0,
+          "text": "Jak to zrobić?"
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 178.0,
+          "text": "Jaki jest ten idealny przepis na Gem?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 178.0,
+      "end_seconds": 265.0,
+      "start_time": "00:02:58",
+      "end_time": "00:04:25",
+      "text": "- Przepis jest niezwykle prosty. Powtarzalne zadanie plus kontekst, plus powtarzalny prompt, plus regularne użycie. Po pierwsze więc musimy wybrać jakieś powtarzalne zadanie. Następnie zdefiniować nasz kontekst, zbudować prompt, no i regularnie używać. - Stworzenie Gema zajmuje kilka, czasem kilkanaście minut i nie wymaga absolutnie żadnego kodowania. No i teraz pytanie, czy warto? - Policzmy to. Jeżeli dzięki stworzeniu Gema zaoszczędzisz powiedzmy 5 minut na jakimś zadaniu, na przykład unikając pisania za każdym razem precyzyjnego kontekstu i załóżmy, że robisz takie zadanie 3 razy w tygodniu, no to daje ci to średnio 15 minut tygodniowo, czyli około godzinę w miesiącu. No i to daje nam około 50 godzin w skali roku. - To możemy powiedzieć, że odzyskujemy cały tydzień roboczy, dzięki wykorzystaniu Gema do zaledwie jednego, powtarzalnego zadania. - Okej, ale zobaczmy jak to działa w praktyce. Zbudujmy Gema, który rozwiązuje jeden z większych problemów, myślę, że w większości firm, czyli chaos po spotkaniach. Nazwijmy go mistrz podsumowywania spotkań. - Jak miałoby to wyglądać w naszej codzienności? Za zgodą współpracowników nagrywam jakieś spotkanie i tworzę z niego transkrypcję, na przykład w Notebooku LM.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 181.0,
+          "text": "- Przepis jest niezwykle prosty."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 187.0,
+          "text": "Powtarzalne zadanie plus kontekst, plus powtarzalny prompt, plus regularne użycie."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 191.0,
+          "text": "Po pierwsze więc musimy wybrać jakieś powtarzalne zadanie."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 197.0,
+          "text": "Następnie zdefiniować nasz kontekst, zbudować prompt, no i regularnie używać."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 204.0,
+          "text": "- Stworzenie Gema zajmuje kilka, czasem kilkanaście minut i nie wymaga absolutnie żadnego kodowania."
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 207.0,
+          "text": "No i teraz pytanie, czy warto? - Policzmy to."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 225.0,
+          "text": "Jeżeli dzięki stworzeniu Gema zaoszczędzisz powiedzmy 5 minut na jakimś zadaniu, na przykład unikając pisania za każdym razem precyzyjnego kontekstu i załóżmy, że robisz takie zadanie 3 razy w tygodniu, no to daje ci to średnio 15 minut tygodniowo, czyli około godzinę w miesiącu."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 230.0,
+          "text": "No i to daje nam około 50 godzin w skali roku."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 239.0,
+          "text": "- To możemy powiedzieć, że odzyskujemy cały tydzień roboczy, dzięki wykorzystaniu Gema do zaledwie jednego, powtarzalnego zadania."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 242.0,
+          "text": "- Okej, ale zobaczmy jak to działa w praktyce."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 251.0,
+          "text": "Zbudujmy Gema, który rozwiązuje jeden z większych problemów, myślę, że w większości firm, czyli chaos po spotkaniach."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 255.0,
+          "text": "Nazwijmy go mistrz podsumowywania spotkań."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 258.0,
+          "text": "- Jak miałoby to wyglądać w naszej codzienności?"
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 265.0,
+          "text": "Za zgodą współpracowników nagrywam jakieś spotkanie i tworzę z niego transkrypcję, na przykład w Notebooku LM."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 265.0,
+      "end_seconds": 347.0,
+      "start_time": "00:04:25",
+      "end_time": "00:05:47",
+      "text": "A następnie tę transkrypcję wrzucam do naszego wcześniej przygotowanego Gema. - Zadaniem Gema ma być organizacja transkryptów użyteczne notatki, które wskażą, co jest do zrobienia po spotkaniu, kto ma to zrobić, do kiedy oraz podsumowanie, jakie ważne kwestie zostały omówione w jego trakcie, jakie były napięcia i energia zespołu. - No to co musimy wprowadzić do instrukcji takiego Gema, żeby działał w sposób, który opisaliśmy? Podczas instrukcji dla Gemów należy wziąć pod uwagę kilka kwestii, czyli w zasadzie to samo, co przy pisaniu promptów. Zadanie, kontekst, format, rola. I wiemy, że to może zająć sporo czasu. Dlatego pierwsza wskazówka. Sprawdźcie gotowy Gem przygotowany przez Google. Zobaczymy to teraz i sprawdzimy, jak wyglądają takie idealne instrukcje dla Gema według ich twórców. - Wystarczy, że wybierzemy jeden z predefiniowanych Gemów. Skopiujemy go i możemy podejrzeć, jak wyglądają instrukcje. Ok, ale jak już wiemy, jakich instrukcji potrzebują Gemy, wracamy do naszego przykładu. - Klikamy nowy Gem i wpisujemy to, co chcemy zrobić i tutaj druga wskazówka. Możecie wykorzystać Gemini do napisania dla Was profesjonalnej instrukcji Gema.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 271.0,
+          "text": "A następnie tę transkrypcję wrzucam do naszego wcześniej przygotowanego Gema."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 289.0,
+          "text": "- Zadaniem Gema ma być organizacja transkryptów użyteczne notatki, które wskażą, co jest do zrobienia po spotkaniu, kto ma to zrobić, do kiedy oraz podsumowanie, jakie ważne kwestie zostały omówione w jego trakcie, jakie były napięcia i energia zespołu."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 295.0,
+          "text": "- No to co musimy wprowadzić do instrukcji takiego Gema, żeby działał w sposób, który opisaliśmy?"
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 302.0,
+          "text": "Podczas instrukcji dla Gemów należy wziąć pod uwagę kilka kwestii, czyli w zasadzie to samo, co przy pisaniu promptów."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 305.0,
+          "text": "Zadanie, kontekst, format, rola."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 308.0,
+          "text": "I wiemy, że to może zająć sporo czasu."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 310.0,
+          "text": "Dlatego pierwsza wskazówka."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 314.0,
+          "text": "Sprawdźcie gotowy Gem przygotowany przez Google."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 321.0,
+          "text": "Zobaczymy to teraz i sprawdzimy, jak wyglądają takie idealne instrukcje dla Gema według ich twórców."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 324.0,
+          "text": "- Wystarczy, że wybierzemy jeden z predefiniowanych Gemów."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 329.0,
+          "text": "Skopiujemy go i możemy podejrzeć, jak wyglądają instrukcje."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 335.0,
+          "text": "Ok, ale jak już wiemy, jakich instrukcji potrzebują Gemy, wracamy do naszego przykładu."
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 341.0,
+          "text": "- Klikamy nowy Gem i wpisujemy to, co chcemy zrobić i tutaj druga wskazówka."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 347.0,
+          "text": "Możecie wykorzystać Gemini do napisania dla Was profesjonalnej instrukcji Gema."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 347.0,
+      "end_seconds": 437.0,
+      "start_time": "00:05:47",
+      "end_time": "00:07:17",
+      "text": "Wystarczy, że wkleicie lub wpiszecie instrukcję dla Gema spisaną swoimi słowami i klikniecie w przycisk w lewym dolnym rogu, a Gemini przerobi Waszą instrukcję na tę modelową. - No i teraz musimy zrobić jeszcze dwie rzeczy. Po pierwsze, przeczytać tą nową instrukcję i sprawdzić, czy oddaje to, czego naprawdę potrzebujecie. Po drugie, dodać jakiś dodatkowy kontekst, który może pomóc Gemowi lepiej zrozumieć to zadanie. - Co ważne, możecie dodać do dziesięciu załączników do instrukcji każdego Gema. Mogą to być dokumenty firmowe, raporty branżowe, przewodniki onboardingowe, również w formie wideo, raporty z Deep Research czy informacje z Centrum Pomocy Waszej firmy. - OK. Kiedy dodaliśmy już wszystko, co może być użyteczne, po prawej stronie możemy przetestować, jak działa nasz Gem. I możemy jeszcze wprowadzać dalsze zmiany w jego instrukcji. Kiedy jesteśmy zadowoleni bądź zadowolone, zapisujemy Gema. - A jak to działa w przypadku naszego Gema do podsumowywania spotkań? Wrzucamy mu transkrypt spotkania i otrzymujemy perfekcyjne podsumowanie, z którym warto, aby zapoznał się cały zespół. A co najlepsze, takiego Gema można udostępnić osobom, z którymi współpracujecie. - No dobra, ale co jeśli zastanawiacie się, od czego zacząć? - Spójrzcie na swoją listę zadań i zróbcie sobie taki audyt swojej pracy. Co jest moim pareto?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 360.0,
+          "text": "Wystarczy, że wkleicie lub wpiszecie instrukcję dla Gema spisaną swoimi słowami i klikniecie w przycisk w lewym dolnym rogu, a Gemini przerobi Waszą instrukcję na tę modelową."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 363.0,
+          "text": "- No i teraz musimy zrobić jeszcze dwie rzeczy."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 369.0,
+          "text": "Po pierwsze, przeczytać tą nową instrukcję i sprawdzić, czy oddaje to, czego naprawdę potrzebujecie."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 374.0,
+          "text": "Po drugie, dodać jakiś dodatkowy kontekst, który może pomóc Gemowi lepiej zrozumieć to zadanie."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 380.0,
+          "text": "- Co ważne, możecie dodać do dziesięciu załączników do instrukcji każdego Gema."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 392.0,
+          "text": "Mogą to być dokumenty firmowe, raporty branżowe, przewodniki onboardingowe, również w formie wideo, raporty z Deep Research czy informacje z Centrum Pomocy Waszej firmy."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 400.0,
+          "text": "- OK. Kiedy dodaliśmy już wszystko, co może być użyteczne, po prawej stronie możemy przetestować, jak działa nasz Gem."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 403.0,
+          "text": "I możemy jeszcze wprowadzać dalsze zmiany w jego instrukcji."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 407.0,
+          "text": "Kiedy jesteśmy zadowoleni bądź zadowolone, zapisujemy Gema."
+        },
+        {
+          "start_seconds": 407.0,
+          "end_seconds": 412.0,
+          "text": "- A jak to działa w przypadku naszego Gema do podsumowywania spotkań?"
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 420.0,
+          "text": "Wrzucamy mu transkrypt spotkania i otrzymujemy perfekcyjne podsumowanie, z którym warto, aby zapoznał się cały zespół."
+        },
+        {
+          "start_seconds": 420.0,
+          "end_seconds": 426.0,
+          "text": "A co najlepsze, takiego Gema można udostępnić osobom, z którymi współpracujecie."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 430.0,
+          "text": "- No dobra, ale co jeśli zastanawiacie się, od czego zacząć?"
+        },
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 436.0,
+          "text": "- Spójrzcie na swoją listę zadań i zróbcie sobie taki audyt swojej pracy."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 437.0,
+          "text": "Co jest moim pareto?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 437.0,
+      "end_seconds": 527.0,
+      "start_time": "00:07:17",
+      "end_time": "00:08:47",
+      "text": "Co z mojej pracy daje 80% wartości, a co 20%? Co zajmuje mi 80% czasu, a wnosi jedynie 20% wartości i w końcu, jak tego szukać? - Możecie spojrzeć na swoje listy zadań, porozmawiać z menadżerem, menadżerką, czy kolegami i koleżankami z zespołu. Zidentyfikujcie te czynności, które są najbardziej powtarzane. To wasi pierwsi kandydaci na Gem. - A jeśli czujecie się zagubieni, poproście o pomoc AI. Jak to zrobić? Możemy spróbować załączyć naszą listę zadań spisaną w dowolnej formie, nawet luźnej notatki lub zdjęcia, przyklejonej do biurka fiszki i następnie wprowadzić następujący prompt. - Oto moja lista typowych zadań z ostatniego tygodnia. Jestem menadżerem marketingu. Zaproponuj 5 pomysłów na Gemy, które mogłyby najbardziej zwiększyć moją produktywność i zaoszczędzić mi najwięcej czasu. - Wybierzmy teraz jedno z zadań wskazanych przez Gemini i dla niego utwórzmy Gema. - A jeśli jeszcze nie wiemy, jak zacząć, przypomnijmy sobie dwie ważne rzeczy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 437.0,
+          "end_seconds": 442.0,
+          "text": "Co z mojej pracy daje 80% wartości, a co 20%?"
+        },
+        {
+          "start_seconds": 442.0,
+          "end_seconds": 450.0,
+          "text": "Co zajmuje mi 80% czasu, a wnosi jedynie 20% wartości i w końcu, jak tego szukać?"
+        },
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 457.0,
+          "text": "- Możecie spojrzeć na swoje listy zadań, porozmawiać z menadżerem, menadżerką, czy kolegami i koleżankami z zespołu."
+        },
+        {
+          "start_seconds": 457.0,
+          "end_seconds": 461.0,
+          "text": "Zidentyfikujcie te czynności, które są najbardziej powtarzane."
+        },
+        {
+          "start_seconds": 461.0,
+          "end_seconds": 464.0,
+          "text": "To wasi pierwsi kandydaci na Gem."
+        },
+        {
+          "start_seconds": 464.0,
+          "end_seconds": 469.0,
+          "text": "- A jeśli czujecie się zagubieni, poproście o pomoc AI."
+        },
+        {
+          "start_seconds": 469.0,
+          "end_seconds": 470.0,
+          "text": "Jak to zrobić?"
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 482.0,
+          "text": "Możemy spróbować załączyć naszą listę zadań spisaną w dowolnej formie, nawet luźnej notatki lub zdjęcia, przyklejonej do biurka fiszki i następnie wprowadzić następujący prompt."
+        },
+        {
+          "start_seconds": 482.0,
+          "end_seconds": 485.0,
+          "text": "- Oto moja lista typowych zadań z ostatniego tygodnia."
+        },
+        {
+          "start_seconds": 485.0,
+          "end_seconds": 487.0,
+          "text": "Jestem menadżerem marketingu."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 502.0,
+          "text": "Zaproponuj 5 pomysłów na Gemy, które mogłyby najbardziej zwiększyć moją produktywność i zaoszczędzić mi najwięcej czasu."
+        },
+        {
+          "start_seconds": 502.0,
+          "end_seconds": 522.0,
+          "text": "- Wybierzmy teraz jedno z zadań wskazanych przez Gemini i dla niego utwórzmy Gema."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 527.0,
+          "text": "- A jeśli jeszcze nie wiemy, jak zacząć, przypomnijmy sobie dwie ważne rzeczy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 527.0,
+      "end_seconds": 574.0,
+      "start_time": "00:08:47",
+      "end_time": "00:09:34",
+      "text": "Po pierwsze, dobra instrukcja. Możemy tu napisać kilka zdań i następnie kliknąć magiczną różdżkę lub dostosować prompt w osobnym oknie. Po drugie, dobry kontekst, czyli kim jesteśmy i ewentualne dodatkowe materiały o zadaniu lub filmie. - Okej, stop. To chyba dobry moment, aby zatrzymać ten materiał i wykonać to ćwiczenie. W końcu najwięcej uczymy się w praktyce. Spróbujcie zrobić choć jednego Gema. Zmapujcie te czynności, które są u Was powtarzalne. Możecie wybrać tę, która odpowiada za te 80% czasu lub jest po prostu dla Was bardzo ważna. - I ten Gem nie musi być idealny, ale ważne, abyście spróbowali.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 527.0,
+          "end_seconds": 530.0,
+          "text": "Po pierwsze, dobra instrukcja."
+        },
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 537.0,
+          "text": "Możemy tu napisać kilka zdań i następnie kliknąć magiczną różdżkę lub dostosować prompt w osobnym oknie."
+        },
+        {
+          "start_seconds": 537.0,
+          "end_seconds": 545.0,
+          "text": "Po drugie, dobry kontekst, czyli kim jesteśmy i ewentualne dodatkowe materiały o zadaniu lub filmie."
+        },
+        {
+          "start_seconds": 545.0,
+          "end_seconds": 547.0,
+          "text": "- Okej, stop."
+        },
+        {
+          "start_seconds": 547.0,
+          "end_seconds": 552.0,
+          "text": "To chyba dobry moment, aby zatrzymać ten materiał i wykonać to ćwiczenie."
+        },
+        {
+          "start_seconds": 552.0,
+          "end_seconds": 555.0,
+          "text": "W końcu najwięcej uczymy się w praktyce."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 558.0,
+          "text": "Spróbujcie zrobić choć jednego Gema."
+        },
+        {
+          "start_seconds": 558.0,
+          "end_seconds": 562.0,
+          "text": "Zmapujcie te czynności, które są u Was powtarzalne."
+        },
+        {
+          "start_seconds": 562.0,
+          "end_seconds": 569.0,
+          "text": "Możecie wybrać tę, która odpowiada za te 80% czasu lub jest po prostu dla Was bardzo ważna."
+        },
+        {
+          "start_seconds": 569.0,
+          "end_seconds": 574.0,
+          "text": "- I ten Gem nie musi być idealny, ale ważne, abyście spróbowali."
+        }
+      ]
+    }
+  ]
+}

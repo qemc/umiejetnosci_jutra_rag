@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Wstęp.txt",
+    "chunks_number": 3,
+    "segments_source_count": 20
+  },
+  "chunking_config": {
+    "initial_segments": 20,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 77.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:17",
+      "text": "Cześć, nazywam się Kacper Ptasiński i jestem Customer Inżynierem do spraw Google Workspace i Upsheet w Google Cloud. Zajmuję się tym w Google już od prawie pięciu lat, a łącznie od około piętnastu, pracując wcześniej po stronie partnerów i na co dzień wspomagam klientów w wielu, wielu krajach, w wyborze i w decyzji, czy Google Workspace jest dokładnie tą ścieżką, którą chcieliby pójść. W ramach cyklu tych lekcji postaram się Wam zwizualizować wartość, jaką Gemini i generatywna sztuczna inteligencja pod różnymi postaciami, jak na przykład Veo czy Imagine, będzie w stanie wspomóc Waszą codzienną, produktywną pracę biznesową. Przejdziemy sobie po kolei przez różne narzędzia, takie jak pełnowymiarowy Gemini App, jak Gmail, Chat, Kalendarz, Meet, Dysk, Dokumenty, Arkusze, Vids i różne inne tego typu. W każdej lekcji pokażę Wam dema, jakie możliwości macie dzisiaj dostępne i co dokładnie możecie GenAI zrobić. Natomiast zanim do tego przejdziemy, chciałbym Wam podkreślić kilka elementów. Rzecz numer jeden.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "Cześć, nazywam się Kacper Ptasiński i jestem Customer Inżynierem do spraw Google Workspace i Upsheet w Google Cloud."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 30.0,
+          "text": "Zajmuję się tym w Google już od prawie pięciu lat, a łącznie od około piętnastu, pracując wcześniej po stronie partnerów i na co dzień wspomagam klientów w wielu, wielu krajach, w wyborze i w decyzji, czy Google Workspace jest dokładnie tą ścieżką, którą chcieliby pójść."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 47.0,
+          "text": "W ramach cyklu tych lekcji postaram się Wam zwizualizować wartość, jaką Gemini i generatywna sztuczna inteligencja pod różnymi postaciami, jak na przykład Veo czy Imagine, będzie w stanie wspomóc Waszą codzienną, produktywną pracę biznesową."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 61.0,
+          "text": "Przejdziemy sobie po kolei przez różne narzędzia, takie jak pełnowymiarowy Gemini App, jak Gmail, Chat, Kalendarz, Meet, Dysk, Dokumenty, Arkusze, Vids i różne inne tego typu."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 69.0,
+          "text": "W każdej lekcji pokażę Wam dema, jakie możliwości macie dzisiaj dostępne i co dokładnie możecie GenAI zrobić."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 75.0,
+          "text": "Natomiast zanim do tego przejdziemy, chciałbym Wam podkreślić kilka elementów."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 77.0,
+          "text": "Rzecz numer jeden."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 77.0,
+      "end_seconds": 164.0,
+      "start_time": "00:01:17",
+      "end_time": "00:02:44",
+      "text": "Jeżeli dzisiaj używacie Gemini'a w ramach Waszych prywatnych skrzynek @gmail.com, to pamiętajcie, że to, co wam tutaj będę pokazywał, funkcjonalnie może być podobne, ale ja wam pokazuję funkcjonalności dostępne dla klientów biznesowych, czyli to, co możecie kupić dla swojej firmy, swojej organizacji. I z tej perspektywy pamiętajcie, że platforma biznesowa znajduje się pod polityką prywatności biznesową, co oznacza, że jakiekolwiek dane wrzucacie do ekosystemu biznesowego, pozostaje to waszymi danymi, a w kontekście GenAI oznacza to, że modele nie uczą się na waszych danych i o cokolwiek będziecie pytać, macie pewność, że pozostaje bezpieczne w ramach Waszej organizacji i nigdzie tutaj nie wycieknie na zewnątrz. Druga rzecz jest taka, że wszystkie dema i lekcje, które będę przeprowadzał, będę Wam pokazywał na angielskim interfejsie. Ponieważ angielski jest językiem numer jeden, jeżeli wprowadzamy jakieś nowe funkcjonalności, a jak możecie sobie wyobrazić, w erze GenAI tych nowych funkcjonalności jest naprawdę bardzo, bardzo dużo i dopiero w kolejnych etapach dodajemy te funkcjonalności w innych językach. Na dzień dzisiejszy język polski pokrywa już około 80% funkcjonalności, o których dzisiaj będziemy rozmawiać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 98.0,
+          "text": "Jeżeli dzisiaj używacie Gemini'a w ramach Waszych prywatnych skrzynek @gmail.com, to pamiętajcie, że to, co wam tutaj będę pokazywał, funkcjonalnie może być podobne, ale ja wam pokazuję funkcjonalności dostępne dla klientów biznesowych, czyli to, co możecie kupić dla swojej firmy, swojej organizacji."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 128.0,
+          "text": "I z tej perspektywy pamiętajcie, że platforma biznesowa znajduje się pod polityką prywatności biznesową, co oznacza, że jakiekolwiek dane wrzucacie do ekosystemu biznesowego, pozostaje to waszymi danymi, a w kontekście GenAI oznacza to, że modele nie uczą się na waszych danych i o cokolwiek będziecie pytać, macie pewność, że pozostaje bezpieczne w ramach Waszej organizacji i nigdzie tutaj nie wycieknie na zewnątrz."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 138.0,
+          "text": "Druga rzecz jest taka, że wszystkie dema i lekcje, które będę przeprowadzał, będę Wam pokazywał na angielskim interfejsie."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 156.0,
+          "text": "Ponieważ angielski jest językiem numer jeden, jeżeli wprowadzamy jakieś nowe funkcjonalności, a jak możecie sobie wyobrazić, w erze GenAI tych nowych funkcjonalności jest naprawdę bardzo, bardzo dużo i dopiero w kolejnych etapach dodajemy te funkcjonalności w innych językach."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 164.0,
+          "text": "Na dzień dzisiejszy język polski pokrywa już około 80% funkcjonalności, o których dzisiaj będziemy rozmawiać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 164.0,
+      "end_seconds": 253.0,
+      "start_time": "00:02:44",
+      "end_time": "00:04:13",
+      "text": "Natomiast chciałbym, żebyście zobaczyli cały przestrzał tego, co Gemini w Workspace może wam dzisiaj dać. I również zachęcam was do tego, żebyście zmienili interfejs swojego konta Google'owego na angielski, bo wtedy będziecie też widzieć wszystkie kontrolki Gemini, które wychodzą na bieżąco. A pamiętajcie, że jeżeli potrzebujecie, żeby jakaś treść była wygenerowana po polsku, to zawsze w promptcie możecie o to poprosić i Gemini w tym momencie wygeneruje wam treści w języku polskim. Prompty w większości aplikacji też możecie pisać po polsku i też będą one spokojnie akceptowane, a po prostu zobaczycie wszystkie nowe rzeczy, jak tylko się pojawią. I jeszcze jedna mała notka. Funkcjonalności na mojej konsoli administracyjnej, na mojej instancji, na której dzisiaj Wam będę wszystko pokazywał, są odpalone w trybie tak zwanym alfa, co oznacza, że jeszcze zanim funkcjonalność zostanie udostępniona publicznie, ja już mogę na niej pracować, już mogę jej używać i mogę działać na takiej wczesnej wersji. Jeżeli również chcielibyście używać Alfy, to poproście swojego administratora IT, żeby właśnie w konsoli administracyjnej odpalił Alfę dla Gemini'a w Workspace'ie i już te wszystkie funkcjonalności zobaczycie. Tyle ze wstępnych uwag. Zaczynamy i lecimy z Gemini App.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 184.0,
+          "text": "Natomiast chciałbym, żebyście zobaczyli cały przestrzał tego, co Gemini w Workspace może wam dzisiaj dać. I również zachęcam was do tego, żebyście zmienili interfejs swojego konta Google'owego na angielski, bo wtedy będziecie też widzieć wszystkie kontrolki Gemini, które wychodzą na bieżąco."
+        },
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 196.0,
+          "text": "A pamiętajcie, że jeżeli potrzebujecie, żeby jakaś treść była wygenerowana po polsku, to zawsze w promptcie możecie o to poprosić i Gemini w tym momencie wygeneruje wam treści w języku polskim."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 207.0,
+          "text": "Prompty w większości aplikacji też możecie pisać po polsku i też będą one spokojnie akceptowane, a po prostu zobaczycie wszystkie nowe rzeczy, jak tylko się pojawią."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 209.0,
+          "text": "I jeszcze jedna mała notka."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 232.0,
+          "text": "Funkcjonalności na mojej konsoli administracyjnej, na mojej instancji, na której dzisiaj Wam będę wszystko pokazywał, są odpalone w trybie tak zwanym alfa, co oznacza, że jeszcze zanim funkcjonalność zostanie udostępniona publicznie, ja już mogę na niej pracować, już mogę jej używać i mogę działać na takiej wczesnej wersji."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 245.0,
+          "text": "Jeżeli również chcielibyście używać Alfy, to poproście swojego administratora IT, żeby właśnie w konsoli administracyjnej odpalił Alfę dla Gemini'a w Workspace'ie i już te wszystkie funkcjonalności zobaczycie."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 248.0,
+          "text": "Tyle ze wstępnych uwag."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 253.0,
+          "text": "Zaczynamy i lecimy z Gemini App."
+        }
+      ]
+    }
+  ]
+}

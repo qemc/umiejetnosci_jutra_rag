@@ -1,0 +1,351 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Nowoczesne narzędzia dla biznesu (Nieobowiązkowa)",
+    "video_name": "Meet.txt",
+    "chunks_number": 6,
+    "segments_source_count": 53
+  },
+  "chunking_config": {
+    "initial_segments": 53,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 87.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:27",
+      "text": "W tej lekcji przejdziemy do Google Meet i zobaczymy, jak Gemini może nam pomagać podczas naszych wideorozmów. Podepnijmy się do spotkania testowego. Jesteśmy w pokoju, w którym możemy się przygotować na nasze spotkanie i już z tej pozycji możecie Gemini wykorzystać na parę sposobów, nawet bez wchodzenia głęboko w spotkanie. Pierwsza rzecz, mamy możliwość zastosowania tła i efektów. Wybierając tę opcję pojawi nam się po prawej stronie zakładka, w której mamy do dyspozycji tła, filtry i różnego typu zmienne, które poprawią jakość naszej kamery, oświetlenia lub innych elementów. W pierwszym okienku oczywiście możemy zmienić sobie tło zgodnie z pełną funkcjonalnością Meet na różne tła, które są już dla nas przygotowane, ale możemy też kliknąć wygeneruj tło, wpisać naszego prompta.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "W tej lekcji przejdziemy do Google Meet i zobaczymy, jak Gemini może nam pomagać podczas naszych wideorozmów."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 21.0,
+          "text": "Podepnijmy się do spotkania testowego."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 35.0,
+          "text": "Jesteśmy w pokoju, w którym możemy się przygotować na nasze spotkanie i już z tej pozycji możecie Gemini wykorzystać na parę sposobów, nawet bez wchodzenia głęboko w spotkanie."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 40.0,
+          "text": "Pierwsza rzecz, mamy możliwość zastosowania tła i efektów."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 55.0,
+          "text": "Wybierając tę opcję pojawi nam się po prawej stronie zakładka, w której mamy do dyspozycji tła, filtry i różnego typu zmienne, które poprawią jakość naszej kamery, oświetlenia lub innych elementów."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 87.0,
+          "text": "W pierwszym okienku oczywiście możemy zmienić sobie tło zgodnie z pełną funkcjonalnością Meet na różne tła, które są już dla nas przygotowane, ale możemy też kliknąć wygeneruj tło, wpisać naszego prompta."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 87.0,
+      "end_seconds": 175.0,
+      "start_time": "00:01:27",
+      "end_time": "00:02:55",
+      "text": "Możemy wybrać typ generowania, jaki nas interesuje, czyli przykładowo mamy jakieś gotowe sceny, ale ja w tym wypadku pozostanę bez sceny i zostawię tylko mojego prompta. Wybiorę Create Samples. Przez około 20 najbliższych sekund wygeneruje się kilka propozycji i będę za chwilę mógł wybrać jedno z wygenerowanych specjalnie dla mnie. Zobaczcie, mamy opcje dostępne. I teraz moje tło jest jeszcze bardziej futurystyczne niż było dotychczasowe. To jest pierwsza rzecz, w której użyjemy Gemini'a dzisiaj. Druga, możemy wejść w zakładkę Appearance i tutaj zobaczcie, że mamy dostępnych kilka różnych funkcjonalności, które są właśnie wspierane przez naszego AI. Mamy na przykład Portrait touch-up. To jest opcja, która pozwala nam poprawić jakość naszej skóry. Czyli możemy tutaj wybrać, czy chcemy, żeby nasza skóra była smooth. Zobaczcie, nie mam zmarszczek prawie. Mogę wybrać opcję Subtle, czyli taką delikatną i w tym momencie zostaną usunięte jakieś nierówności, niedoskonałości z mojej skóry. Lub po prostu to wyłączyć i mam wtedy skórę dokładnie taką, jaką kamera ją odbiera. Mogę też uruchomić Studio lighting, czyli oświetlenie studyjne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 100.0,
+          "text": "Możemy wybrać typ generowania, jaki nas interesuje, czyli przykładowo mamy jakieś gotowe sceny, ale ja w tym wypadku pozostanę bez sceny i zostawię tylko mojego prompta."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 104.0,
+          "text": "Wybiorę Create Samples."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 113.0,
+          "text": "Przez około 20 najbliższych sekund wygeneruje się kilka propozycji i będę za chwilę mógł wybrać jedno z wygenerowanych specjalnie dla mnie."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 121.0,
+          "text": "Zobaczcie, mamy opcje dostępne."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 126.0,
+          "text": "I teraz moje tło jest jeszcze bardziej futurystyczne niż było dotychczasowe."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 130.0,
+          "text": "To jest pierwsza rzecz, w której użyjemy Gemini'a dzisiaj."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 142.0,
+          "text": "Druga, możemy wejść w zakładkę Appearance i tutaj zobaczcie, że mamy dostępnych kilka różnych funkcjonalności, które są właśnie wspierane przez naszego AI."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 145.0,
+          "text": "Mamy na przykład Portrait touch-up."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 149.0,
+          "text": "To jest opcja, która pozwala nam poprawić jakość naszej skóry."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 153.0,
+          "text": "Czyli możemy tutaj wybrać, czy chcemy, żeby nasza skóra była smooth."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 155.0,
+          "text": "Zobaczcie, nie mam zmarszczek prawie."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 164.0,
+          "text": "Mogę wybrać opcję Subtle, czyli taką delikatną i w tym momencie zostaną usunięte jakieś nierówności, niedoskonałości z mojej skóry."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 169.0,
+          "text": "Lub po prostu to wyłączyć i mam wtedy skórę dokładnie taką, jaką kamera ją odbiera."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 175.0,
+          "text": "Mogę też uruchomić Studio lighting, czyli oświetlenie studyjne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 175.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:55",
+      "end_time": "00:04:24",
+      "text": "Mamy tutaj możliwość wybrania albo opcji automatycznej i w tym momencie zostanie dostosowana opcja w sposób taki, żeby oświetlenie pasowało do mojego tła i wyglądu. Albo mogę wejść w Custom i zobaczcie, że teraz w tej opcji Custom mam tutaj takie wirtualne kontrolki, gdzie ma się znajdować światło numer 1, gdzie ma się znajdować światło numer 2. Mam możliwość zmiany nasycenia tego światła, czy ma być jaśniejsze, czy ciemniejsze. Mogę też zmienić kolor, że przykładowo tu chciałbym mieć fioletowy, tu chciałbym mieć niebieski i w tym momencie zobaczcie, że to będzie lepiej wyglądało z perspektywy tego tła i miasta, które tam się za mną pojawiło. I mogę to też przestawić w taki sposób, żeby w odpowiednich punktach mojej twarzy odpowiednie podświetlenie się pojawiło i zobaczcie, że jest to rozprowadzone po twarzy w taki sposób, jak normalnie światło by się odbiło na trójwymiarowej czaszce w tym wypadku. Mogę też odpalić Studio look. Studio look powoduje, że jeżeli przykładowo używacie albo kamerki słabej jakości, albo siedzicie w ciemniejszym pomieszczeniu, to w tym momencie wyrówna wszystkie niedoskonałości waszej kamery w laptopie czy w telefonie i spowoduje, że ten obraz będzie o wiele lepszy. Ja teraz jestem w studio, więc niewiele tu jest do poprawy. I ostatnia rzecz, która została, to jest opcja framingu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 186.0,
+          "text": "Mamy tutaj możliwość wybrania albo opcji automatycznej i w tym momencie zostanie dostosowana opcja w sposób taki, żeby oświetlenie pasowało do mojego tła i wyglądu."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 198.0,
+          "text": "Albo mogę wejść w Custom i zobaczcie, że teraz w tej opcji Custom mam tutaj takie wirtualne kontrolki, gdzie ma się znajdować światło numer 1, gdzie ma się znajdować światło numer 2."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 203.0,
+          "text": "Mam możliwość zmiany nasycenia tego światła, czy ma być jaśniejsze, czy ciemniejsze."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 217.0,
+          "text": "Mogę też zmienić kolor, że przykładowo tu chciałbym mieć fioletowy, tu chciałbym mieć niebieski i w tym momencie zobaczcie, że to będzie lepiej wyglądało z perspektywy tego tła i miasta, które tam się za mną pojawiło."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 235.0,
+          "text": "I mogę to też przestawić w taki sposób, żeby w odpowiednich punktach mojej twarzy odpowiednie podświetlenie się pojawiło i zobaczcie, że jest to rozprowadzone po twarzy w taki sposób, jak normalnie światło by się odbiło na trójwymiarowej czaszce w tym wypadku."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 238.0,
+          "text": "Mogę też odpalić Studio look."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 258.0,
+          "text": "Studio look powoduje, że jeżeli przykładowo używacie albo kamerki słabej jakości, albo siedzicie w ciemniejszym pomieszczeniu, to w tym momencie wyrówna wszystkie niedoskonałości waszej kamery w laptopie czy w telefonie i spowoduje, że ten obraz będzie o wiele lepszy."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 261.0,
+          "text": "Ja teraz jestem w studio, więc niewiele tu jest do poprawy."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "I ostatnia rzecz, która została, to jest opcja framingu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 353.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:53",
+      "text": "Jeżeli przykładowo przestawiłbym mojego laptopa tak, że ja jestem na skraju danej klatki, mogę wykorzystać opcję framing do tego, żebym został przycięty i umieszczony ponownie w samym centrum obrazu. Dzięki temu osoby, które będą po drugiej stronie, będą dokładnie widziały mnie w takim kafelku, w takim miejscu, w jakim powinny widzieć. Wyłączę tę opcję. Wrócę do punktu, w którym byłem wcześniej. Zobaczcie, że kolejna rzecz, którą możemy zrobić przed dołączeniem do spotkania, to jest odpalenie notatek. Klikając tutaj Start możemy zezwolić Geminiowi na nasłuchiwanie wszystkiego, co wszyscy po kolei na tym spotkaniu będą opowiadać i w ten sposób przeanalizowanie treści tego spotkania, zrobienie transkrypcji, zebranie wszystkiego w jedną piękną notatkę i uzupełnienie tej notatki nawet o wypisane zadania, do których ludzie się zobowiązali podczas tego spotkania. Na dzień dzisiejszy funkcjonalność Take Notes with Gemini działa natomiast w kilku językach. Mamy tutaj do wyboru język angielski, francuski, niemiecki, włoski, japoński, koreański, portugalski i hiszpański. Kolejne języki będą się pojawiały w niedalekiej przyszłości.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 280.0,
+          "text": "Jeżeli przykładowo przestawiłbym mojego laptopa tak, że ja jestem na skraju danej klatki, mogę wykorzystać opcję framing do tego, żebym został przycięty i umieszczony ponownie w samym centrum obrazu."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 288.0,
+          "text": "Dzięki temu osoby, które będą po drugiej stronie, będą dokładnie widziały mnie w takim kafelku, w takim miejscu, w jakim powinny widzieć."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 290.0,
+          "text": "Wyłączę tę opcję."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 298.0,
+          "text": "Wrócę do punktu, w którym byłem wcześniej."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 305.0,
+          "text": "Zobaczcie, że kolejna rzecz, którą możemy zrobić przed dołączeniem do spotkania, to jest odpalenie notatek."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 335.0,
+          "text": "Klikając tutaj Start możemy zezwolić Geminiowi na nasłuchiwanie wszystkiego, co wszyscy po kolei na tym spotkaniu będą opowiadać i w ten sposób przeanalizowanie treści tego spotkania, zrobienie transkrypcji, zebranie wszystkiego w jedną piękną notatkę i uzupełnienie tej notatki nawet o wypisane zadania, do których ludzie się zobowiązali podczas tego spotkania."
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 342.0,
+          "text": "Na dzień dzisiejszy funkcjonalność Take Notes with Gemini działa natomiast w kilku językach."
+        },
+        {
+          "start_seconds": 342.0,
+          "end_seconds": 349.0,
+          "text": "Mamy tutaj do wyboru język angielski, francuski, niemiecki, włoski, japoński, koreański, portugalski i hiszpański."
+        },
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 353.0,
+          "text": "Kolejne języki będą się pojawiały w niedalekiej przyszłości."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 353.0,
+      "end_seconds": 440.0,
+      "start_time": "00:05:53",
+      "end_time": "00:07:20",
+      "text": "I klikając confirm odpaliliśmy automatyczne robienie notatek. Dołączając do spotkania podepniemy się i będziemy już w pełni przesłuchiwani przez Gemini, teraz to robienie notatek nie ma akurat żadnego znaczenia, bo tak jak wspomniałem musiałbym mówić po angielsku, żeby to zagrało, natomiast na anglojęzycznych spotkaniach, właśnie w tym miejscu pojawi Wam się podsumowanie tego, co na spotkaniu dotychczasowo zostało opowiedziane, więc jeżeli mieliście moment, kiedy nie do końca słuchaliście, to możecie w tym momencie cofnąć się z powrotem, zobaczyć w to miejsce i w tym miejscu przejrzeć podsumowanie tego, co już zostało omówione. Lub macie też drugą możliwość. Jeżeli byście chcieli, to możecie tutaj kliknąć po prawej stronie na opcję „Zapytaj Gemini”. Możecie odpalić panel boczny i w ramach tego panelu bocznego możecie zadawać dowolne pytania odnośnie tego, co na tym spotkaniu się działo. Więc możecie przykładowo powiedzieć, czy dany temat był już omawiany i przez kogo, a jeżeli tak, to jaki był wynik tego omówienia. I w tym momencie zostanie tutaj dla Was przygotowane podsumowanie. Wspomniałem, że na dzień dzisiejszy robienie notatek ze spotkań jest możliwe w tych siedmiu językach, które Wam wymieniłem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 358.0,
+          "text": "I klikając confirm odpaliliśmy automatyczne robienie notatek."
+        },
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 400.0,
+          "text": "Dołączając do spotkania podepniemy się i będziemy już w pełni przesłuchiwani przez Gemini, teraz to robienie notatek nie ma akurat żadnego znaczenia, bo tak jak wspomniałem musiałbym mówić po angielsku, żeby to zagrało, natomiast na anglojęzycznych spotkaniach, właśnie w tym miejscu pojawi Wam się podsumowanie tego, co na spotkaniu dotychczasowo zostało opowiedziane, więc jeżeli mieliście moment, kiedy nie do końca słuchaliście, to możecie w tym momencie cofnąć się z powrotem, zobaczyć w to miejsce i w tym miejscu przejrzeć podsumowanie tego, co już zostało omówione."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 402.0,
+          "text": "Lub macie też drugą możliwość."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 408.0,
+          "text": "Jeżeli byście chcieli, to możecie tutaj kliknąć po prawej stronie na opcję „Zapytaj Gemini”."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 418.0,
+          "text": "Możecie odpalić panel boczny i w ramach tego panelu bocznego możecie zadawać dowolne pytania odnośnie tego, co na tym spotkaniu się działo."
+        },
+        {
+          "start_seconds": 418.0,
+          "end_seconds": 428.0,
+          "text": "Więc możecie przykładowo powiedzieć, czy dany temat był już omawiany i przez kogo, a jeżeli tak, to jaki był wynik tego omówienia."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 431.0,
+          "text": "I w tym momencie zostanie tutaj dla Was przygotowane podsumowanie."
+        },
+        {
+          "start_seconds": 431.0,
+          "end_seconds": 440.0,
+          "text": "Wspomniałem, że na dzień dzisiejszy robienie notatek ze spotkań jest możliwe w tych siedmiu językach, które Wam wymieniłem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 440.0,
+      "end_seconds": 520.0,
+      "start_time": "00:07:20",
+      "end_time": "00:08:40",
+      "text": "Natomiast jeżeli dzisiaj chcielibyście trochę oszukać system i tak czy inaczej przygotować sobie w miarę automatyczną notatkę ze spotkania, możecie to zrobić w trochę inny sposób. Pamiętajcie, że każde spotkanie prowadzone na Meet możecie nagrywać. Możecie wejść tutaj w kropki na dole, wybrać recording, z tej pozycji odpalić nagrywanie. Spotkanie od tego momentu będzie nagrywane, a po zakończeniu spotkania zostanie Wam umieszczony na Waszym Dysku Google plik z nagraniem. I teraz, pomimo tego, że notatek np. po polsku dzisiaj bezpośrednio nie zrobicie, to możecie wejść na Dysk Google, możecie odszukać to nagranie i na dysku Google możecie wykorzystać side panel do tego, żeby przeanalizować nagranie i wyciągnąć z niego kluczowe wnioski, elementy takie jak zadania lub wykorzystać jakiś prompt, który sami sobie stworzycie, napiszecie, do tego, żeby to spotkanie automatycznie Wam się podsumowało. Więc to jest dobry workaround w oczekiwaniu na to, aż oficjalna funkcjonalność będzie dla Was dostępna po polsku. To tyle z Meeta, a teraz przejdźmy do Dysku Google i zobaczmy, jak faktycznie możemy analizować pliki na dysku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 451.0,
+          "text": "Natomiast jeżeli dzisiaj chcielibyście trochę oszukać system i tak czy inaczej przygotować sobie w miarę automatyczną notatkę ze spotkania, możecie to zrobić w trochę inny sposób."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 456.0,
+          "text": "Pamiętajcie, że każde spotkanie prowadzone na Meet możecie nagrywać."
+        },
+        {
+          "start_seconds": 456.0,
+          "end_seconds": 468.0,
+          "text": "Możecie wejść tutaj w kropki na dole, wybrać recording, z tej pozycji odpalić nagrywanie."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 479.0,
+          "text": "Spotkanie od tego momentu będzie nagrywane, a po zakończeniu spotkania zostanie Wam umieszczony na Waszym Dysku Google plik z nagraniem."
+        },
+        {
+          "start_seconds": 479.0,
+          "end_seconds": 508.0,
+          "text": "I teraz, pomimo tego, że notatek np. po polsku dzisiaj bezpośrednio nie zrobicie, to możecie wejść na Dysk Google, możecie odszukać to nagranie i na dysku Google możecie wykorzystać side panel do tego, żeby przeanalizować nagranie i wyciągnąć z niego kluczowe wnioski, elementy takie jak zadania lub wykorzystać jakiś prompt, który sami sobie stworzycie, napiszecie, do tego, żeby to spotkanie automatycznie Wam się podsumowało."
+        },
+        {
+          "start_seconds": 508.0,
+          "end_seconds": 515.0,
+          "text": "Więc to jest dobry workaround w oczekiwaniu na to, aż oficjalna funkcjonalność będzie dla Was dostępna po polsku."
+        },
+        {
+          "start_seconds": 515.0,
+          "end_seconds": 520.0,
+          "text": "To tyle z Meeta, a teraz przejdźmy do Dysku Google i zobaczmy, jak faktycznie możemy analizować pliki na dysku."
+        }
+      ]
+    }
+  ]
+}

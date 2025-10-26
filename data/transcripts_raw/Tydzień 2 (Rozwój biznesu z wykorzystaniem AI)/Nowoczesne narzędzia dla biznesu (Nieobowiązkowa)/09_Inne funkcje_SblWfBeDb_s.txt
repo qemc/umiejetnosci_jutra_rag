@@ -1,0 +1,151 @@
+00:06 I w ten sposób dotarliśmy
+do końca lekcji Gemini w Google Workspace.
+00:11 Natomiast to nie oznacza,
+że skończyliśmy już wszystkie produkty,
+00:15 które są do Waszej dyspozycji.
+00:17 Pamiętajcie, że w ramach licencji Google Workspace
+00:21 macie też dostępny Notebook LM,
+który już powinniście znać z innych lekcji,
+00:27 chociażby o Agentspace i podobnych.
+00:29 Macie też dostępną klasyfikację
+za pomocą AI i data loss prevention,
+00:35 które pokazywałem Wam trochę
+w perspektywie Dokumentów Google.
+00:40 To była ta etykieta Public,
+która się dodała na górze
+00:43 i pamiętajcie,
+że to jest super funkcjonalność,
+00:45 która może być użyta
+przez wasze IT, wasze security,
+00:49 do tego, żeby wasza organizacja
+ogólnie była bezpieczniejsza.
+00:52 A oprócz tego pamiętajcie też,
+00:54 że zawsze możecie rozbudować wasz pakiet
+workspace'owy o dodatkową licencję Gemini Ultra.
+01:02 W ramach licencji Gemini Ultra,
+01:04 która jest nastawiona w dniu dzisiejszym mocno
+01:07 na osoby generujące
+różnego typu wideo, pracujące z mediami,
+01:11 macie dostępne też produkty
+takie jak Flow czy Whisk,
+01:15 dające wam możliwość generowania całych długich
+serii różnych wideo prowadzących narrację,
+01:23 czy nawet tworzenia pełnowymiarowych filmów
+wygenerowanych przez AI.
+01:27 W ramach Whiska możecie generować obrazy,
+01:30 ale też je animować
+i utrzymywać w jednym konkretnym stylu,
+01:35 który będzie Was interesował.
+01:36 I ten pakiet Ultra
+zawiera też dodatkowo Project Mariner,
+01:40 który dzisiaj w Polsce jeszcze nie jest dostępny.
+01:43 To się może zmienić między dniem
+nagrywania tych odcinków a publikacji,
+01:49 a może przyjdzie nam
+jeszcze chwilę na to poczekać,
+01:51 ale Project Mariner chciałbym,
+żebyście też wiedzieli,
+01:55 to jest projekt,
+który Wam pozwoli na wykorzystanie Gemini
+01:58 z poziomu całej przeglądarki do wykonywania
+różnego typu automatyzacji i researchu.
+02:03 Ostatnią taką fajną rzeczą,
+02:05 która już w momencie publikacji
+powinna być dostępna w Alfie,
+02:09 ale jeszcze dzisiaj jej nie mamy do testów
+i nie możemy Wam jej dzisiaj jeszcze pokazać,
+02:14 to jest możliwość tworzenia workflow'ów AI
+w ramach całego workspace'a.
+02:21 Idea za tym jest taka, że będziecie mogli
+stworzyć sobie na przykład workflow mówiący,
+02:27 że jeżeli dostaniecie maila
+albo wiadomość na czacie,
+02:31 albo ktoś Wam coś wyedytował w pliku,
+02:33 to wtedy tworzycie sobie taki proces,
+w którym dodajecie po kolei elementy
+02:39 i niektórymi z tych elementów
+mogą być elementy AI.
+02:43 Możecie się odwołać do Gemini
+z konkretnym promptem,
+02:47 możecie się odwołać
+do konkretnego Gema, który stworzycie,
+02:50 możecie odwołać się
+po prostu do klasyfikacji AI-owej,
+02:54 żeby zorientować się, czy ktoś do Was
+pisze pozytywnym czy negatywnym tonem,
+02:58 czy ktoś pisze w formie pilnej,
+czy być może niepilnej
+03:02 i na bazie tego będziecie mogli
+podejmować automatycznie kroki,
+03:06 jak np. przypisywanie etykiet do maili,
+03:09 przygotowywanie odpowiedzi
+lub nawet automatyczne wysyłanie tych odpowiedzi.
+03:14 Będziecie mogli np. przenosić pliki
+z maili na Wasz Dysk Google'a,
+03:18 dodawać jakieś wpisy do Arkuszy Kalkulacyjnych.
+03:21 Możliwości tam będą nieograniczone tak naprawdę
+03:25 i będziecie mogli
+swoje procesy biznesowe, które macie,
+03:29 odwzorować na różne, różne sposoby.
+03:32 Ja na przykład dzisiaj widzę już taki przykład,
+że jeżeli dostaniecie maila,
+03:36 w którym będzie faktura do opłacenia,
+to będziecie mogli sprawdzić Gemini,
+03:41 czy to wygląda OK.
+03:42 Jeżeli wygląda OK, to na przykład tę fakturę
+umieścicie sobie w folderze na dysku Google
+03:46 i dodatkowo umieścicie wpis
+w Arkuszu Kalkulacyjnym odnośnie tej faktury,
+03:50 mówiący, że taka faktura się pojawiła do opłaty.
+03:53 Może potrzebujecie dodatkowej weryfikacji,
+ale już to będziecie mieć gdzieś dalej w procesie.
+03:58 Będziecie mogli np. zrobić sobie automatyzację,
+04:01 że na 10 minut
+przed każdym spotkaniem w Waszym kalendarzu,
+04:04 na wasz czat przyjdzie wiadomość,
+04:07 w której dostaniecie podsumowanie
+ostatnich interakcji z tą osobą
+04:11 lub danego projektu,
+o którym będzie spotkanie.
+04:15 Będziecie mogli stworzyć naprawdę bardzo wiele,
+bardzo fajnych automatyzacji.
+04:19 Mam nadzieję, że już w momencie,
+kiedy oglądacie te odcinki,
+04:24 będziecie mogli te automatyzacje,
+workflow'y w Workspace'ie odnaleźć
+04:28 i je spokojnie wykorzystać.
+04:31 Pamiętajcie też,
+że jeżeli chcielibyście używać AppSheetu,
+04:35 czyli naszej platformy no-codowej
+do tworzenia aplikacji,
+04:38 tam również znajdziecie moduły GenAI.
+04:42 Możecie np. tworzyć
+zadania AI w ramach automatyzacji
+04:47 i jeżeli do aplikacji wrzucicie zdjęcie,
+które będzie pokazywało na przykład awarię czegoś
+04:53 i macie formularz opisujący incydent i awarię,
+04:57 to Gemini będzie w stanie
+przeanalizować to zdjęcie pod kątem tych pól,
+05:01 które macie w formularzu
+05:03 i na przykład zauważyć,
+że jeżeli był rozlany płyn na jakąś elektronikę,
+05:07 to w formularzu zaznaczy,
+że jest ryzyko porażenia prądem.
+05:11 Czy jeżeli będziecie mieć wrzucony
+jakiś konkretny model maszyny w ramach zdjęcia
+05:18 i Gemini rozpozna co to za maszyna,
+może samochód, może coś innego,
+05:21 to Wam uzupełni pole marka i model.
+05:24 Więc to są też bardzo fajne automatyzacje,
+które warto wyeksplorować.
+05:28 Pamiętajcie, że jeżeli będziecie potrzebowali
+więcej informacji w tym zakresie,
+05:33 to zarówno na naszym YouTube,
+jak i artykułach wsparcia,
+05:36 jak i u naszych partnerów,
+05:38 możecie uzyskać o wiele, wiele więcej
+dodatkowych informacji, jak i szkoleń.
+05:43 I to tyle w moim cyklu Gemini dla Workspace’a.
+05:47 Dziękuję Wam ślicznie,
+że byliście ze mną i życzę powodzenia.
+05:51 Do zobaczenia.

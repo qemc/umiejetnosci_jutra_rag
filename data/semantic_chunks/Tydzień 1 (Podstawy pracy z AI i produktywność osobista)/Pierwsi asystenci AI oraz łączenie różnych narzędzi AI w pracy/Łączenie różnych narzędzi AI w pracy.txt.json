@@ -1,0 +1,415 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Pierwsi asystenci AI oraz łączenie różnych narzędzi AI w pracy",
+    "video_name": "Łączenie różnych narzędzi AI w pracy.txt",
+    "chunks_number": 5,
+    "segments_source_count": 68
+  },
+  "chunking_config": {
+    "initial_segments": 68,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:34",
+      "text": "Za wami solidna porcja materiału, prezentująca możliwości różnych narzędzi AI. - Każde z nich samodzielnie, w oderwaniu od siebie, z pewnością może wnieść dodatkową wartość i zwiększyć waszą produktywność w konkretnych zadaniach. Ale jak wyciągnąć z nich jeszcze więcej dla siebie? - Spróbujmy połączyć je, w przypadku konkretnego zadania. - Co to znaczy w praktyce? Zacznijmy od scenariusza, który znam aż za dobrze. Jest godzina 17 i dowiadujemy się, że jutro o 9 rano mamy spotkanie z klientem, na temat którego jeszcze nie znamy. Presja, stres, mało czasu. Jak możemy podejść do takiego spotkania niespodzianki? Zrobimy to w trzech krokach. Po pierwsze – zbieranie danych. Zaczynamy od Deep Research, by zebrać kompleksowe dane i raporty na dany temat. - Krok drugi to tworzenie bazy wiedzy. Wyniki i linki wrzucamy do Notebooka LM, tworząc naszą osobistą, interaktywną bazę wiedzy. Możemy zadawać jej pytania i błyskawicznie wyciągać kluczowe wnioski. Możemy też odsłuchać je w krótkim podcaście, aby zrozumieć to, co najistotniejsze. Taką bazę wiedzy możemy potem rozbudowywać, jeśli spotkanie okaże się sukcesem i dalej będziemy pracować z nowym klientem. Możemy też zabrać ją ze sobą na spotkanie, aby była naszym bieżącym wsparciem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 11.0,
+          "text": "Za wami solidna porcja materiału, prezentująca możliwości różnych narzędzi AI."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 19.0,
+          "text": "- Każde z nich samodzielnie, w oderwaniu od siebie, z pewnością może wnieść dodatkową wartość i zwiększyć waszą produktywność w konkretnych zadaniach."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 22.0,
+          "text": "Ale jak wyciągnąć z nich jeszcze więcej dla siebie?"
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 27.0,
+          "text": "- Spróbujmy połączyć je, w przypadku konkretnego zadania."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 28.0,
+          "text": "- Co to znaczy w praktyce?"
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 31.0,
+          "text": "Zacznijmy od scenariusza, który znam aż za dobrze."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 38.0,
+          "text": "Jest godzina 17 i dowiadujemy się, że jutro o 9 rano mamy spotkanie z klientem, na temat którego jeszcze nie znamy."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 40.0,
+          "text": "Presja, stres, mało czasu."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 44.0,
+          "text": "Jak możemy podejść do takiego spotkania niespodzianki?"
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 46.0,
+          "text": "Zrobimy to w trzech krokach."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 48.0,
+          "text": "Po pierwsze – zbieranie danych."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 60.0,
+          "text": "Zaczynamy od Deep Research, by zebrać kompleksowe dane i raporty na dany temat."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 63.0,
+          "text": "- Krok drugi to tworzenie bazy wiedzy."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 70.0,
+          "text": "Wyniki i linki wrzucamy do Notebooka LM, tworząc naszą osobistą, interaktywną bazę wiedzy."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 75.0,
+          "text": "Możemy zadawać jej pytania i błyskawicznie wyciągać kluczowe wnioski."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 80.0,
+          "text": "Możemy też odsłuchać je w krótkim podcaście, aby zrozumieć to, co najistotniejsze."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 88.0,
+          "text": "Taką bazę wiedzy możemy potem rozbudowywać, jeśli spotkanie okaże się sukcesem i dalej będziemy pracować z nowym klientem."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 94.0,
+          "text": "Możemy też zabrać ją ze sobą na spotkanie, aby była naszym bieżącym wsparciem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:01",
+      "text": "- I w końcu krok trzeci, czyli symulacja i trening. Z kluczowymi wnioskami przechodzimy do narzędzia AI Studio, aby przeprowadzić symulację rozmowy. AI Studio to platforma, która ułatwia tworzenie i eksperymentowanie z modelami sztucznej inteligencji, w szczególności z rodziny Gemini. - Jak to zrobić? Po wejściu na stronę AI Studio, po lewej stronie ekranu wybieramy stream. Wklejamy kontekst i prosimy AI, aby odegrało rolę klienta i przeprowadziło z nami symulację jutrzejszego spotkania w ramach konwersacji. Możemy przećwiczyć odpowiedzi na trudne pytania i zbić potencjalne obiekcje. Klikamy „talk” i rozmawiamy. Możemy rozmawiać po polsku lub po angielsku. - Dzień dobry. Miło mi, że znaleźliście Państwo czas na rozmowę. Tak, jak wspominałem, w naszej firmie bardzo mocno myślimy o wykorzystaniu AI w naszym e-commerce. I zależy nam, żeby być na bieżąco z najnowszymi trendami, zwłaszcza w branży sportowej, bo jak wiadomo, u nas dynamika zmian jest ogromna i musimy nadążać za oczekiwaniami klientów. Dlatego chcieliśmy porozmawiać z Państwem, żeby lepiej zrozumieć, jak AI może pomóc nam w budowaniu przewagi konkurencyjnej i jeszcze lepiej odpowiadać na potrzeby naszych sportowców i aktywnych ludzi. - Jakie są najważniejsze pytania, jakie mógłbyś mi zadać jako klient? - Chętnie zadam pytania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 97.0,
+          "text": "- I w końcu krok trzeci, czyli symulacja i trening."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 103.0,
+          "text": "Z kluczowymi wnioskami przechodzimy do narzędzia AI Studio, aby przeprowadzić symulację rozmowy."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 112.0,
+          "text": "AI Studio to platforma, która ułatwia tworzenie i eksperymentowanie z modelami sztucznej inteligencji, w szczególności z rodziny Gemini."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 113.0,
+          "text": "- Jak to zrobić?"
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 119.0,
+          "text": "Po wejściu na stronę AI Studio, po lewej stronie ekranu wybieramy stream."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 129.0,
+          "text": "Wklejamy kontekst i prosimy AI, aby odegrało rolę klienta i przeprowadziło z nami symulację jutrzejszego spotkania w ramach konwersacji."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 135.0,
+          "text": "Możemy przećwiczyć odpowiedzi na trudne pytania i zbić potencjalne obiekcje."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 138.0,
+          "text": "Klikamy „talk” i rozmawiamy."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 144.0,
+          "text": "Możemy rozmawiać po polsku lub po angielsku."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 148.0,
+          "text": "- Dzień dobry. Miło mi, że znaleźliście Państwo czas na rozmowę."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 153.0,
+          "text": "Tak, jak wspominałem, w naszej firmie bardzo mocno myślimy o wykorzystaniu AI w naszym e-commerce."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 163.0,
+          "text": "I zależy nam, żeby być na bieżąco z najnowszymi trendami, zwłaszcza w branży sportowej, bo jak wiadomo, u nas dynamika zmian jest ogromna i musimy nadążać za oczekiwaniami klientów."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 175.0,
+          "text": "Dlatego chcieliśmy porozmawiać z Państwem, żeby lepiej zrozumieć, jak AI może pomóc nam w budowaniu przewagi konkurencyjnej i jeszcze lepiej odpowiadać na potrzeby naszych sportowców i aktywnych ludzi."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 179.0,
+          "text": "- Jakie są najważniejsze pytania, jakie mógłbyś mi zadać jako klient?"
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 181.0,
+          "text": "- Chętnie zadam pytania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 265.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:25",
+      "text": "Zastanawiam się na przykład, jakie konkretnie rozwiązania AI cieszą się teraz największą popularnością w branży sportowej i przynoszą najlepsze rezultaty. - Ja dokładnie w taki sposób przygotowuję się do prowadzenia rozmów podcastowych. Dzięki takiemu procesowi przed prawdziwą rozmową mentalnie odbyłem ją już kilka razy. Tym samym lęk i niepewność znikają, a zastępuje je spokój i dobre przygotowanie. - Tę samą logikę możemy zastosować do treningu umiejętności. Pomyślcie o tym w kontekście biznesowym. Jak mogłoby to wyglądać w przypadku działu sprzedaży? Możecie stworzyć szczegółowe persony Waszych klientów, na przykład Tomasz, sceptyczny dyrektor IT, czy Anna, analityczna szefowa marketingu. A potem trenować z AI różne scenariusze rozmów dla każdej z tych osób. - I teraz na koniec, bonusowe funkcjonalności, które możecie znaleźć w aplikacji Gemini, a które mogą pomóc Wam zwiększyć Waszą produktywność. Natomiast uwaga, tutaj ważne będzie włączenie rozszerzenia połączenia z aplikacjami Google Workspace, czyli Kalendarzem Google czy Gmail. To, co być może widzieliście już w poprzedniej lekcji. - Wyobraźcie sobie taki scenariusz. Jesteście w drodze, z dala od komputera i nagle wpada Wam do głowy genialny pomysł lub seria zadań. Zanim zdążycie je zapisać, może Wam to zupełnie umknąć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 189.0,
+          "text": "Zastanawiam się na przykład, jakie konkretnie rozwiązania AI cieszą się teraz największą popularnością w branży sportowej i przynoszą najlepsze rezultaty."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 193.0,
+          "text": "- Ja dokładnie w taki sposób przygotowuję się do prowadzenia rozmów podcastowych."
+        },
+        {
+          "start_seconds": 193.0,
+          "end_seconds": 199.0,
+          "text": "Dzięki takiemu procesowi przed prawdziwą rozmową mentalnie odbyłem ją już kilka razy."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 205.0,
+          "text": "Tym samym lęk i niepewność znikają, a zastępuje je spokój i dobre przygotowanie."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 210.0,
+          "text": "- Tę samą logikę możemy zastosować do treningu umiejętności."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 213.0,
+          "text": "Pomyślcie o tym w kontekście biznesowym."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 216.0,
+          "text": "Jak mogłoby to wyglądać w przypadku działu sprzedaży?"
+        },
+        {
+          "start_seconds": 216.0,
+          "end_seconds": 225.0,
+          "text": "Możecie stworzyć szczegółowe persony Waszych klientów, na przykład Tomasz, sceptyczny dyrektor IT, czy Anna, analityczna szefowa marketingu."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 231.0,
+          "text": "A potem trenować z AI różne scenariusze rozmów dla każdej z tych osób."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 239.0,
+          "text": "- I teraz na koniec, bonusowe funkcjonalności, które możecie znaleźć w aplikacji Gemini, a które mogą pomóc Wam zwiększyć Waszą produktywność."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 248.0,
+          "text": "Natomiast uwaga, tutaj ważne będzie włączenie rozszerzenia połączenia z aplikacjami Google Workspace, czyli Kalendarzem Google czy Gmail."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 250.0,
+          "text": "To, co być może widzieliście już w poprzedniej lekcji."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 253.0,
+          "text": "- Wyobraźcie sobie taki scenariusz."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 260.0,
+          "text": "Jesteście w drodze, z dala od komputera i nagle wpada Wam do głowy genialny pomysł lub seria zadań."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 265.0,
+          "text": "Zanim zdążycie je zapisać, może Wam to zupełnie umknąć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 265.0,
+      "end_seconds": 354.0,
+      "start_time": "00:04:25",
+      "end_time": "00:05:54",
+      "text": "Jeśli macie telefon z Androidem, wywołujecie Gemini Live i prosicie o dodanie spotkania do Kalendarza lub przypomnienia, jeśli akurat w tym momencie o czymś wam się przypomniało, a nie chcecie tego wpisywać ręcznie. - OK, sprawdźcie to w praktyce. Wywołuję Gemini Live, u mnie jest on akurat dostępny pod przyciskiem i mówię… Cześć Gemini, mam straszną gonitwę myśli. Muszę jutro zrobić kilka zadań i będę chciał, żebyś mnie wysłuchał i pomógł mi to uporządkować, a następnie wskazał, co jest najważniejszym priorytetem i od czego mam zacząć mój dzień. A więc muszę jutro zadzwonić do mechanika, żeby omówić termin oddania samochodu na przyszły tydzień. Dodatkowo muszę w końcu stworzyć tę strategię na social media, przygotować się na rozmowę podcastową, którą będę prowadził w przyszłym tygodniu, no i jeszcze muszę lepiej zorganizować swoje cele na kwartał. więc podaj mi priorytety, co mam jutro zrobić, w jakiej kolejności. - Jasne, pomogę Ci to uporządkować. Z Twoich zadań wynika, że absolutnym priorytetem jest jutro rano zadzwonić do mechanika. Następnie bardzo ważna jest rozmowa na podcast. Po tych dwóch zadaniach powinieneś zająć się przygotowaniem strategii na social media, a na końcu, jeśli starczy Ci czasu, zaktualizować wiedzę o promptach do generowania wideo. - Dobra, to teraz dodaj mi na jutro do Kalendarza na 8 rano, żebym faktycznie zadzwonił do tego mechanika.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 280.0,
+          "text": "Jeśli macie telefon z Androidem, wywołujecie Gemini Live i prosicie o dodanie spotkania do Kalendarza lub przypomnienia, jeśli akurat w tym momencie o czymś wam się przypomniało, a nie chcecie tego wpisywać ręcznie."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 282.0,
+          "text": "- OK, sprawdźcie to w praktyce."
+        },
+        {
+          "start_seconds": 282.0,
+          "end_seconds": 292.0,
+          "text": "Wywołuję Gemini Live, u mnie jest on akurat dostępny pod przyciskiem i mówię… Cześć Gemini, mam straszną gonitwę myśli."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 300.0,
+          "text": "Muszę jutro zrobić kilka zadań i będę chciał, żebyś mnie wysłuchał i pomógł mi to uporządkować, a następnie wskazał, co jest najważniejszym priorytetem i od czego mam zacząć mój dzień."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 305.0,
+          "text": "A więc muszę jutro zadzwonić do mechanika, żeby omówić termin oddania samochodu na przyszły tydzień."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 317.0,
+          "text": "Dodatkowo muszę w końcu stworzyć tę strategię na social media, przygotować się na rozmowę podcastową, którą będę prowadził w przyszłym tygodniu, no i jeszcze muszę lepiej zorganizować swoje cele na kwartał."
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 324.0,
+          "text": "więc podaj mi priorytety, co mam jutro zrobić, w jakiej kolejności."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 327.0,
+          "text": "- Jasne, pomogę Ci to uporządkować."
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 332.0,
+          "text": "Z Twoich zadań wynika, że absolutnym priorytetem jest jutro rano zadzwonić do mechanika."
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 335.0,
+          "text": "Następnie bardzo ważna jest rozmowa na podcast."
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 348.0,
+          "text": "Po tych dwóch zadaniach powinieneś zająć się przygotowaniem strategii na social media, a na końcu, jeśli starczy Ci czasu, zaktualizować wiedzę o promptach do generowania wideo."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 354.0,
+          "text": "- Dobra, to teraz dodaj mi na jutro do Kalendarza na 8 rano, żebym faktycznie zadzwonił do tego mechanika."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 354.0,
+      "end_seconds": 397.0,
+      "start_time": "00:05:54",
+      "end_time": "00:06:37",
+      "text": "- Telefon do mechanika jest już dodany do Kalendarza na jutro na 8 rano. - Super, a teraz te pozostałe zadania, utwórz mi z nich notatkę „Moje priorytety na jutro”. - Zmieniłem tytuł notatki na „Priorytety na jutro”. - Super, dzięki. - Jak widzicie, często gdy jesteście w biegu, warto potraktować AI jak asystenta, z którym na głos możecie uporządkować różne myśli. Na przykład z pomocą Gemini Live. - A teraz spróbujcie wypróbować to samodzielnie i poproście AI, aby zamiast podawać Wam informacje, pomogło Wam je uporządkować. Dzięki. - I powodzenia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 354.0,
+          "end_seconds": 358.0,
+          "text": "- Telefon do mechanika jest już dodany do Kalendarza na jutro na 8 rano."
+        },
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 368.0,
+          "text": "- Super, a teraz te pozostałe zadania, utwórz mi z nich notatkę „Moje priorytety na jutro”."
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 371.0,
+          "text": "- Zmieniłem tytuł notatki na „Priorytety na jutro”."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 372.0,
+          "text": "- Super, dzięki."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 381.0,
+          "text": "- Jak widzicie, często gdy jesteście w biegu, warto potraktować AI jak asystenta, z którym na głos możecie uporządkować różne myśli."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 384.0,
+          "text": "Na przykład z pomocą Gemini Live."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 392.0,
+          "text": "- A teraz spróbujcie wypróbować to samodzielnie i poproście AI, aby zamiast podawać Wam informacje, pomogło Wam je uporządkować."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 397.0,
+          "text": "Dzięki. - I powodzenia."
+        }
+      ]
+    }
+  ]
+}

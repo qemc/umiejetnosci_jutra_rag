@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Zarządzanie projektami AI",
+    "video_name": "Cykl życia projeku AI_ Zdobądź feedback.txt",
+    "chunks_number": 2,
+    "segments_source_count": 26
+  },
+  "chunking_config": {
+    "initial_segments": 26,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:34",
+      "text": "Kiedy już mamy nasz model, pora na moment próby. Trzeba go pokazać użytkownikom i zdobyć od nich feedback. Ale skąd właściwie wiemy, czy nasz model faktycznie działa? I nie chodzi tylko o metryki jak accuracy i precision, ale o coś bardziej fundamentalnego – czy ludzie faktycznie korzystają z wyników modelu i czy te wyniki mają sens. Na koniec dnia liczy się interakcja użytkownika. Jeśli mamy model wspierający agentów obsługi klienta, ale nikt nie korzysta z jego rekomendacji, to znaczy, że coś poszło nie tak. Może model generuje nietrafione odpowiedzi? Może agentom wygodniej jest działać po staremu? Samo wdrożenie AI nie gwarantuje, że ludzie będą chcieli z niego korzystać. Weźmy przykład Netflixa. Model rekomendacji działa świetnie, ale czy na pewno? Możemy analizować statystyki, ale najprostszy test to po prostu sprawdzenie, czy użytkownicy klikają w proponowane filmy. Jeśli rekomendacje w danej kategorii są nietrafione, użytkownik je ignoruje albo szuka czegoś ręcznie. A jeśli użytkownik przewija długą listę i nie wybiera nic, to oznacza, że model nie dostarcza wartości, a w efekcie nie uczy się preferencji użytkownika. Jeszcze bardziej dynamiczny przykład to TikTok. Model AI decyduje, co użytkownik zobaczy jako następne. I nie da się tutaj oszukać. Jeśli film jest nietrafiony, użytkownik szybko przesuwa dalej lub, co gorsza, wychodzi z aplikacji. To jest najważniejsza informacja zwrotna, czy AI rzeczywiście przyciąga uwagę i angażuje odbiorców. Ale feedback to nie tylko dane ilościowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 9.0,
+          "text": "Kiedy już mamy nasz model, pora na moment próby."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 12.0,
+          "text": "Trzeba go pokazać użytkownikom i zdobyć od nich feedback."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 16.0,
+          "text": "Ale skąd właściwie wiemy, czy nasz model faktycznie działa?"
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 26.0,
+          "text": "I nie chodzi tylko o metryki jak accuracy i precision, ale o coś bardziej fundamentalnego – czy ludzie faktycznie korzystają z wyników modelu i czy te wyniki mają sens."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 28.0,
+          "text": "Na koniec dnia liczy się interakcja użytkownika."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 35.0,
+          "text": "Jeśli mamy model wspierający agentów obsługi klienta, ale nikt nie korzysta z jego rekomendacji, to znaczy, że coś poszło nie tak."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 37.0,
+          "text": "Może model generuje nietrafione odpowiedzi?"
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 40.0,
+          "text": "Może agentom wygodniej jest działać po staremu?"
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 44.0,
+          "text": "Samo wdrożenie AI nie gwarantuje, że ludzie będą chcieli z niego korzystać."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 46.0,
+          "text": "Weźmy przykład Netflixa."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 50.0,
+          "text": "Model rekomendacji działa świetnie, ale czy na pewno?"
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 56.0,
+          "text": "Możemy analizować statystyki, ale najprostszy test to po prostu sprawdzenie, czy użytkownicy klikają w proponowane filmy."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 62.0,
+          "text": "Jeśli rekomendacje w danej kategorii są nietrafione, użytkownik je ignoruje albo szuka czegoś ręcznie."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 71.0,
+          "text": "A jeśli użytkownik przewija długą listę i nie wybiera nic, to oznacza, że model nie dostarcza wartości, a w efekcie nie uczy się preferencji użytkownika."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 73.0,
+          "text": "Jeszcze bardziej dynamiczny przykład to TikTok."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 77.0,
+          "text": "Model AI decyduje, co użytkownik zobaczy jako następne."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 78.0,
+          "text": "I nie da się tutaj oszukać."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 84.0,
+          "text": "Jeśli film jest nietrafiony, użytkownik szybko przesuwa dalej lub, co gorsza, wychodzi z aplikacji."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 91.0,
+          "text": "To jest najważniejsza informacja zwrotna, czy AI rzeczywiście przyciąga uwagę i angażuje odbiorców."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 94.0,
+          "text": "Ale feedback to nie tylko dane ilościowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 133.0,
+      "start_time": "00:01:34",
+      "end_time": "00:02:13",
+      "text": "Jest jeszcze coś, co nazywamy interfejsem białkowym, czyli ludzką oceną wyników AI. Warto spojrzeć na predykcję modelu własnym okiem i sprawdzić, czy mają sens. Jeśli model rekomenduje absurdalne filmy, jeśli chatbot proponuje dziwne odpowiedzi, jeśli algorytm scoringowy faworyzuje niewłaściwe osoby, ktoś musi to zauważyć i powiedzieć stop. Podsumowując, zbieranie feedbacku to nie tylko analiza metryk, ale realna ocena, czy użytkownicy wchodzą w interakcję z modelem i czy jego wyniki mają wartość. AI nie istnieje w próżni. Jeśli jego predykcje są ignorowane, to znaczy, że mamy problem, który trzeba rozwiązać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 99.0,
+          "text": "Jest jeszcze coś, co nazywamy interfejsem białkowym, czyli ludzką oceną wyników AI."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 104.0,
+          "text": "Warto spojrzeć na predykcję modelu własnym okiem i sprawdzić, czy mają sens."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 116.0,
+          "text": "Jeśli model rekomenduje absurdalne filmy, jeśli chatbot proponuje dziwne odpowiedzi, jeśli algorytm scoringowy faworyzuje niewłaściwe osoby, ktoś musi to zauważyć i powiedzieć stop."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 126.0,
+          "text": "Podsumowując, zbieranie feedbacku to nie tylko analiza metryk, ale realna ocena, czy użytkownicy wchodzą w interakcję z modelem i czy jego wyniki mają wartość."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 128.0,
+          "text": "AI nie istnieje w próżni."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 133.0,
+          "text": "Jeśli jego predykcje są ignorowane, to znaczy, że mamy problem, który trzeba rozwiązać."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Review umowy z pomocą AI.txt",
+    "chunks_number": 6,
+    "segments_source_count": 66
+  },
+  "chunking_config": {
+    "initial_segments": 66,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Dzień dobry Państwu, tu znowu Bartosz Majewski z Casbeg. Zapraszam Was do kolejnej lekcji o automatyzacji i AI w sprzedaży. Tym razem będziemy sprawdzać proste dokumenty za pomocą Gemini. Przygotowałem Wam specjalny dokument umowy o zachowaniu poufności, w skrócie NDA. Wrzucimy go do Gemini z odpowiednim promptem, żeby go sprawdzić. Przygotowałem sobie również prompt, więc po prostu go wkleję. Dam Wam chwilę na to, żebyście go przeczytali. Zwróćcie uwagę, że ja go wrzucam bez czytania, więc mam mniej więcej tyle samo kontekstu co Wy. PDF, więc myśli troszeczkę dłużej, ale zwróćcie uwagę, kilka sekund i zaczyna generować tekst. Zawsze robi na mnie wrażenie ta prędkość. Proszę bardzo, już znalazł jakieś czerwone flagi. Dokument zawiera humorystyczne klauzule? Poważne długi karmiczne? Obowiązki publikowania memów z kotem przez 30 dni w mediach społecznościowych? I rezygnacji z kawy i ciasteczek? Pojawieniu się chóru krasnoludów śpiewających piosenki o poufności? Faktycznie dużo tych czerwonych flag i one faktycznie są bardzo nietypowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 9.0,
+          "text": "Dzień dobry Państwu, tu znowu Bartosz Majewski z Casbeg."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 14.0,
+          "text": "Zapraszam Was do kolejnej lekcji o automatyzacji i AI w sprzedaży."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 20.0,
+          "text": "Tym razem będziemy sprawdzać proste dokumenty za pomocą Gemini."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 28.0,
+          "text": "Przygotowałem Wam specjalny dokument umowy o zachowaniu poufności, w skrócie NDA."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 32.0,
+          "text": "Wrzucimy go do Gemini z odpowiednim promptem, żeby go sprawdzić."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 36.0,
+          "text": "Przygotowałem sobie również prompt, więc po prostu go wkleję."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 40.0,
+          "text": "Dam Wam chwilę na to, żebyście go przeczytali."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 51.0,
+          "text": "Zwróćcie uwagę, że ja go wrzucam bez czytania, więc mam mniej więcej tyle samo kontekstu co Wy."
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 58.0,
+          "text": "PDF, więc myśli troszeczkę dłużej, ale zwróćcie uwagę, kilka sekund i zaczyna generować tekst."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 62.0,
+          "text": "Zawsze robi na mnie wrażenie ta prędkość."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 66.0,
+          "text": "Proszę bardzo, już znalazł jakieś czerwone flagi."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 72.0,
+          "text": "Dokument zawiera humorystyczne klauzule?"
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 74.0,
+          "text": "Poważne długi karmiczne?"
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 80.0,
+          "text": "Obowiązki publikowania memów z kotem przez 30 dni w mediach społecznościowych?"
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 83.0,
+          "text": "I rezygnacji z kawy i ciasteczek?"
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 88.0,
+          "text": "Pojawieniu się chóru krasnoludów śpiewających piosenki o poufności?"
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 92.0,
+          "text": "Faktycznie dużo tych czerwonych flag i one faktycznie są bardzo nietypowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:32",
+      "end_time": "00:03:02",
+      "text": "Może spróbujmy go dopytać, bo pisze po prostu dziwne rzeczy, a my nie czytaliśmy tej umowy, więc niech on, jak już zadziałał jak taki radiolog, który prześwietla ten NDA, to powiedzmy mu jak zwykle, że nie rozumiemy. Wytłumacz mi to prościej. O co chodzi z tymi krasnoludami, które śpiewają chórem? I rzeczywiście, ja oczywiście pisałem tę umowę, a właściwie pisałem ją we współpracy z dużym modelem językowym i pomyślałem, że dodam tam klauzule humorystyczne. On to świetnie wyłapał, aczkolwiek spróbujmy jeszcze skłonić go do tego, żeby wytłumaczył nam to jeszcze prościej, bo przecież my nie jesteśmy prawnikami. Użyjmy mojego ulubionego chwytu retorycznego, czyli dwunastolatka. Wytłumacz mi to, jakbym był dwunastolatkiem. Jakby było w grze wideo albo na zasadach zabawy. Zasada pierwsza nie zdradzaj tajemnic. Kara jeden musisz zapłacić sto tysięcy za każdym razem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 111.0,
+          "text": "Może spróbujmy go dopytać, bo pisze po prostu dziwne rzeczy, a my nie czytaliśmy tej umowy, więc niech on, jak już zadziałał jak taki radiolog, który prześwietla ten NDA, to powiedzmy mu jak zwykle, że nie rozumiemy."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 116.0,
+          "text": "Wytłumacz mi to prościej."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 134.0,
+          "text": "O co chodzi z tymi krasnoludami, które śpiewają chórem?"
+        },
+        {
+          "start_seconds": 134.0,
+          "end_seconds": 146.0,
+          "text": "I rzeczywiście, ja oczywiście pisałem tę umowę, a właściwie pisałem ją we współpracy z dużym modelem językowym i pomyślałem, że dodam tam klauzule humorystyczne."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 157.0,
+          "text": "On to świetnie wyłapał, aczkolwiek spróbujmy jeszcze skłonić go do tego, żeby wytłumaczył nam to jeszcze prościej, bo przecież my nie jesteśmy prawnikami."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 162.0,
+          "text": "Użyjmy mojego ulubionego chwytu retorycznego, czyli dwunastolatka."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 171.0,
+          "text": "Wytłumacz mi to, jakbym był dwunastolatkiem."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 176.0,
+          "text": "Jakby było w grze wideo albo na zasadach zabawy."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 179.0,
+          "text": "Zasada pierwsza nie zdradzaj tajemnic."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 182.0,
+          "text": "Kara jeden musisz zapłacić sto tysięcy za każdym razem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 265.0,
+      "start_time": "00:03:02",
+      "end_time": "00:04:25",
+      "text": "No i analogia gier jest bardzo dobrą analogią. I znowu, bardzo fajnie – moja rada dla ciebie, powiedz klientowi, że umowa jest super, ale wolisz, żeby usunął te żartobliwe zasady o kotach i krasnoludach. Żeby umowa była poważna, jak na biznes przystało. No dobrze powiedziane. Ale powiedzmy, że my nie znamy się na prawie i nie mamy ochoty zajmować się tego typu sprawami, a w ogóle to nasz szef sprzedaży powiedział, że jak mamy wątpliwości, to powinniśmy zasuwać do prawnika. OK. Napiszmy mu więc, napisz mi e-mail do prawnika, z którym chciałbym skonsultować te zapisy. Całkiem profesjonalnie brzmiący e-mail i pewnie ten prawnik zrobiłby jeszcze lepszą robotę, gdybyśmy mu powiedzieli o tym, żeby nam napisał czerwone flagi, które zidentyfikował. Ale jeszcze lepiej, jakby to było właśnie z odniesieniami do konkretnych paragrafów i bez błędów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 187.0,
+          "text": "No i analogia gier jest bardzo dobrą analogią."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 197.0,
+          "text": "I znowu, bardzo fajnie – moja rada dla ciebie, powiedz klientowi, że umowa jest super, ale wolisz, żeby usunął te żartobliwe zasady o kotach i krasnoludach."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 200.0,
+          "text": "Żeby umowa była poważna, jak na biznes przystało."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 202.0,
+          "text": "No dobrze powiedziane."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 212.0,
+          "text": "Ale powiedzmy, że my nie znamy się na prawie i nie mamy ochoty zajmować się tego typu sprawami, a w ogóle to nasz szef sprzedaży powiedział, że jak mamy wątpliwości, to powinniśmy zasuwać do prawnika."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 231.0,
+          "text": "OK. Napiszmy mu więc, napisz mi e-mail do prawnika, z którym chciałbym skonsultować te zapisy."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 253.0,
+          "text": "Całkiem profesjonalnie brzmiący e-mail i pewnie ten prawnik zrobiłby jeszcze lepszą robotę, gdybyśmy mu powiedzieli o tym, żeby nam napisał czerwone flagi, które zidentyfikował."
+        },
+        {
+          "start_seconds": 253.0,
+          "end_seconds": 265.0,
+          "text": "Ale jeszcze lepiej, jakby to było właśnie z odniesieniami do konkretnych paragrafów i bez błędów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 265.0,
+      "end_seconds": 349.0,
+      "start_time": "00:04:25",
+      "end_time": "00:05:49",
+      "text": "Znowu pewnie mija kilka sekund i proszę bardzo, już mail ma swoją strukturę. Co prawda jeszcze się nie odniósł do paragrafów, ale to już mu pominiemy. OK, przyjmijmy na potrzeby tej dyskusji, że my wysłaliśmy ten e-mail do tego prawnika, ale niestety przyszedł do nas autoresponder, a my musimy to NDA podpisać szybciutko. Więc choć wiemy, że nie powinniśmy liczyć na LLM-a w 100%, tam gdzie nie mamy gustu do tego, żeby ocenić, czy to, co on przygotowuje, jest dobre, no bo on oczywiście może się pomylić, on może halucynować, może coś przeoczyć. Ale wiecie co? Ludzie też mogą się mylić. Więc napiszemy tutaj jeszcze jedną rzecz. Mianowicie napiszemy, że mój prawnik jest na urlopie. Napisz e-mail do klienta, by zmienił te zapisy. Może zaproponuj brzmienie alternatywne. I oczywiście takich rzeczy nie róbcie, bo w pełni nie możecie liczyć na model językowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 274.0,
+          "text": "Znowu pewnie mija kilka sekund i proszę bardzo, już mail ma swoją strukturę."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 278.0,
+          "text": "Co prawda jeszcze się nie odniósł do paragrafów, ale to już mu pominiemy."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 290.0,
+          "text": "OK, przyjmijmy na potrzeby tej dyskusji, że my wysłaliśmy ten e-mail do tego prawnika, ale niestety przyszedł do nas autoresponder, a my musimy to NDA podpisać szybciutko."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 306.0,
+          "text": "Więc choć wiemy, że nie powinniśmy liczyć na LLM-a w 100%, tam gdzie nie mamy gustu do tego, żeby ocenić, czy to, co on przygotowuje, jest dobre, no bo on oczywiście może się pomylić, on może halucynować, może coś przeoczyć."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 307.0,
+          "text": "Ale wiecie co?"
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 309.0,
+          "text": "Ludzie też mogą się mylić."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 310.0,
+          "text": "Więc napiszemy tutaj jeszcze jedną rzecz."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 317.0,
+          "text": "Mianowicie napiszemy, że mój prawnik jest na urlopie."
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 330.0,
+          "text": "Napisz e-mail do klienta, by zmienił te zapisy."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 344.0,
+          "text": "Może zaproponuj brzmienie alternatywne."
+        },
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 349.0,
+          "text": "I oczywiście takich rzeczy nie róbcie, bo w pełni nie możecie liczyć na model językowy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 349.0,
+      "end_seconds": 433.0,
+      "start_time": "00:05:49",
+      "end_time": "00:07:13",
+      "text": "Ale jak będziecie kiedyś pod ścianą, to może przymknijcie na to oko, ale pamiętajcie, że to się wiąże z dodatkowym ryzykiem. No i widzicie, że znowu napisał bardzo, bardzo dobrego maila. Okej, to wróćmy do pewnego rodzaju podsumowania. Pamiętajcie, LLM-y mogą się pomylić, one mogą halucynować, mogą coś przeoczyć. I wiecie co, ludzie też mogą się mylić, więc i na jednym, i na drugim nie można w stu procentach polegać. Jednak jak widzicie w przypadku tej demonstracji, on naprawdę dużo potrafi i samo to, że on spowodował, trochę właśnie jak radiolog, że my lepiej zrozumieliśmy problemy, które tkwiły w tym dokumencie, ma ogromną wartość. Bo może i tak musimy skorzystać z usług prawnika, ale na przykład spotkanie będzie o godzinę krótsze. Może skasują nas za to godzinę mniej, bo większość prawników rozlicza się jednak w modelu godzinowym. To jednak nie skraca godzin, to skraca dni, bo przyjmijmy, że rozwiązanie sprawy w sposób bez wparcia Gemini'a zajmuje dwie godziny. To jeżeli tego typu narzędzie potrafi nam zredukować ten czas powiedzmy o 80% albo licząc z prawnikiem o 50%, to szansa na to, że znajdziemy kilkanaście minut albo godzinę do końca dnia, jest większa niż na to, że znajdziemy dwie godziny.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 357.0,
+          "text": "Ale jak będziecie kiedyś pod ścianą, to może przymknijcie na to oko, ale pamiętajcie, że to się wiąże z dodatkowym ryzykiem."
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 360.0,
+          "text": "No i widzicie, że znowu napisał bardzo, bardzo dobrego maila."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 364.0,
+          "text": "Okej, to wróćmy do pewnego rodzaju podsumowania."
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 371.0,
+          "text": "Pamiętajcie, LLM-y mogą się pomylić, one mogą halucynować, mogą coś przeoczyć."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 377.0,
+          "text": "I wiecie co, ludzie też mogą się mylić, więc i na jednym, i na drugim nie można w stu procentach polegać."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 392.0,
+          "text": "Jednak jak widzicie w przypadku tej demonstracji, on naprawdę dużo potrafi i samo to, że on spowodował, trochę właśnie jak radiolog, że my lepiej zrozumieliśmy problemy, które tkwiły w tym dokumencie, ma ogromną wartość."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 397.0,
+          "text": "Bo może i tak musimy skorzystać z usług prawnika, ale na przykład spotkanie będzie o godzinę krótsze."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 404.0,
+          "text": "Może skasują nas za to godzinę mniej, bo większość prawników rozlicza się jednak w modelu godzinowym."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 416.0,
+          "text": "To jednak nie skraca godzin, to skraca dni, bo przyjmijmy, że rozwiązanie sprawy w sposób bez wparcia Gemini'a zajmuje dwie godziny."
+        },
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 433.0,
+          "text": "To jeżeli tego typu narzędzie potrafi nam zredukować ten czas powiedzmy o 80% albo licząc z prawnikiem o 50%, to szansa na to, że znajdziemy kilkanaście minut albo godzinę do końca dnia, jest większa niż na to, że znajdziemy dwie godziny."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 433.0,
+      "end_seconds": 491.0,
+      "start_time": "00:07:13",
+      "end_time": "00:08:11",
+      "text": "Może mamy akurat gorący czas i na przykład nasz kalendarz jest pełen spotkań i następny trwający dwie godziny przedział w kalendarzu mamy za cztery dni. Może jest tak, że teraz da się wszystkie dokumenty w waszej firmie, w relacjach z klientami, takie jak umowy, takie jak NDA, da się procesować w trybie do końca dnia. Zwróćcie uwagę, jaki jest główny wątek poruszany przeze mnie, jak i Jacka. Skupcie się na klientach i na prędkości i na doświadczeniu tego klienta. Nie na tym wszystkim, co jest dookoła, co odciąga nas od meritum naszej pracy. Nie na biurokracji, nie na uzupełnianiu CRM-a, nie na obiegu dokumentacji. To wszystko są rzeczy, które trzeba eliminować albo redukować za pomocą technologii, na przykład takie jak duże modele językowe. To wszystko w tej lekcji. Jeśli macie pytania, to jestem w social mediach dostępny jako Bartosz Majewski. Pozdrawiam Was serdecznie i dziękuję za Waszą uwagę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 442.0,
+          "text": "Może mamy akurat gorący czas i na przykład nasz kalendarz jest pełen spotkań i następny trwający dwie godziny przedział w kalendarzu mamy za cztery dni."
+        },
+        {
+          "start_seconds": 442.0,
+          "end_seconds": 453.0,
+          "text": "Może jest tak, że teraz da się wszystkie dokumenty w waszej firmie, w relacjach z klientami, takie jak umowy, takie jak NDA, da się procesować w trybie do końca dnia."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 458.0,
+          "text": "Zwróćcie uwagę, jaki jest główny wątek poruszany przeze mnie, jak i Jacka."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 463.0,
+          "text": "Skupcie się na klientach i na prędkości i na doświadczeniu tego klienta."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 468.0,
+          "text": "Nie na tym wszystkim, co jest dookoła, co odciąga nas od meritum naszej pracy."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 473.0,
+          "text": "Nie na biurokracji, nie na uzupełnianiu CRM-a, nie na obiegu dokumentacji."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 480.0,
+          "text": "To wszystko są rzeczy, które trzeba eliminować albo redukować za pomocą technologii, na przykład takie jak duże modele językowe."
+        },
+        {
+          "start_seconds": 480.0,
+          "end_seconds": 482.0,
+          "text": "To wszystko w tej lekcji."
+        },
+        {
+          "start_seconds": 482.0,
+          "end_seconds": 486.0,
+          "text": "Jeśli macie pytania, to jestem w social mediach dostępny jako Bartosz Majewski."
+        },
+        {
+          "start_seconds": 486.0,
+          "end_seconds": 491.0,
+          "text": "Pozdrawiam Was serdecznie i dziękuję za Waszą uwagę."
+        }
+      ]
+    }
+  ]
+}

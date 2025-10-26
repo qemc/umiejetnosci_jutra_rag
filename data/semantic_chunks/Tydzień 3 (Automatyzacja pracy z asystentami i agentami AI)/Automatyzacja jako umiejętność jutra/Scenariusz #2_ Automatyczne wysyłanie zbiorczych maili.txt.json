@@ -1,0 +1,437 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Automatyzacja jako umiejętność jutra",
+    "video_name": "Scenariusz #2_ Automatyczne wysyłanie zbiorczych maili.txt",
+    "chunks_number": 7,
+    "segments_source_count": 68
+  },
+  "chunking_config": {
+    "initial_segments": 68,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Pierwsza automatyzacja, wprawdzie prosta, ale skuteczna i być może pomocna w wielu przypadkach, jest za nami. Obsłużyliśmy jedno zdarzenie, czyli formularz zapisu i mail z potwierdzeniem. Ale co jeśli chcemy przetworzyć wiele danych naraz? Na przykład wysłać spersonalizowane maile do całej listy osób z Arkusza Google. To bardzo częsty przypadek, kiedy mamy wielu respondentów, nie dysponujemy może systemem mailingowym, ponieważ to są nasi znajomi albo pracownicy, ale chcemy te maile lekko spersonalizować. To bardzo częsty przypadek. Ręczna wysyłka zajęłaby nam trochę czasu. Musielibyśmy otworzyć każdego maila, napisać go i wysłać do każdego z naszych przyjaciół. W Make postaramy się zrobić to szybciej. Tu mam przygotowany Google Spreadsheets z zadaniami. Załóżmy, że nie mamy żadnego oprogramowania do zarządzania taskami. Przygotowałem sobie taki przykładowy Google Spreadsheets, w którym mamy imię, nazwisko, e-mail, zadanie oraz deadline. Cel chcemy wysłać do ponad 10 osób spersonalizowanego maila, w którym każdej z tych osób wskażemy jej zadanie oraz deadline. Jak to zrobić? Zaczynamy od modelu Google Sheets, który pobierze wszystkie dane z naszego arkusza.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "Pierwsza automatyzacja, wprawdzie prosta, ale skuteczna i być może pomocna w wielu przypadkach, jest za nami."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 21.0,
+          "text": "Obsłużyliśmy jedno zdarzenie, czyli formularz zapisu i mail z potwierdzeniem."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 25.0,
+          "text": "Ale co jeśli chcemy przetworzyć wiele danych naraz?"
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 30.0,
+          "text": "Na przykład wysłać spersonalizowane maile do całej listy osób z Arkusza Google."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 44.0,
+          "text": "To bardzo częsty przypadek, kiedy mamy wielu respondentów, nie dysponujemy może systemem mailingowym, ponieważ to są nasi znajomi albo pracownicy, ale chcemy te maile lekko spersonalizować."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 46.0,
+          "text": "To bardzo częsty przypadek."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 48.0,
+          "text": "Ręczna wysyłka zajęłaby nam trochę czasu."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 55.0,
+          "text": "Musielibyśmy otworzyć każdego maila, napisać go i wysłać do każdego z naszych przyjaciół."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 58.0,
+          "text": "W Make postaramy się zrobić to szybciej."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 62.0,
+          "text": "Tu mam przygotowany Google Spreadsheets z zadaniami."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 67.0,
+          "text": "Załóżmy, że nie mamy żadnego oprogramowania do zarządzania taskami."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 75.0,
+          "text": "Przygotowałem sobie taki przykładowy Google Spreadsheets, w którym mamy imię, nazwisko, e-mail, zadanie oraz deadline."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 86.0,
+          "text": "Cel chcemy wysłać do ponad 10 osób spersonalizowanego maila, w którym każdej z tych osób wskażemy jej zadanie oraz deadline."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 87.0,
+          "text": "Jak to zrobić?"
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 95.0,
+          "text": "Zaczynamy od modelu Google Sheets, który pobierze wszystkie dane z naszego arkusza."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:01",
+      "text": "W tym celu wybieramy Search Rows. Make ponownie prosi nas o wybranie konta, które musimy autentykować. Potem jak zautentykowaliśmy aplikację, tzn. daliśmy jej dostęp do Google Sheets w naszym Google Drive, musimy wybrać spreadsheet, którym chcemy operować. W tym przypadku jest to zadania, ponieważ tak nazwałem nasz plik. Ma on tutaj też zakładkę zadania, którą też musimy określić. Jest to istotne, ponieważ to będzie źródło danych, z którego Make pobierał będzie dane. I klikamy SAVE. I dla pewności po podłączeniu tego pierwszego klocka, żeby sprawdzić, czy faktycznie pobiera poprawnie dane, możemy kliknąć prawym przyciskiem RUN THIS MODULE ONLY. W tym momencie Make odpali ten pojedynczy moduł i zwróci nam wszystkie dane. Jak widzicie, bardzo ładnie zaciągnął wszystkie poszczególne rekordy. Jest tutaj 10 rekordów, mamy wylistowane wszystkie dane. I teraz dodajemy, tak jak poprzednio, moduł Gmail z akcją SEND AN EMAIL.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 102.0,
+          "text": "W tym celu wybieramy Search Rows."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 113.0,
+          "text": "Make ponownie prosi nas o wybranie konta, które musimy autentykować."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 123.0,
+          "text": "Potem jak zautentykowaliśmy aplikację, tzn. daliśmy jej dostęp do Google Sheets w naszym Google Drive, musimy wybrać spreadsheet, którym chcemy operować."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 128.0,
+          "text": "W tym przypadku jest to zadania, ponieważ tak nazwałem nasz plik."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 136.0,
+          "text": "Ma on tutaj też zakładkę zadania, którą też musimy określić."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 145.0,
+          "text": "Jest to istotne, ponieważ to będzie źródło danych, z którego Make pobierał będzie dane."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 146.0,
+          "text": "I klikamy SAVE."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 158.0,
+          "text": "I dla pewności po podłączeniu tego pierwszego klocka, żeby sprawdzić, czy faktycznie pobiera poprawnie dane, możemy kliknąć prawym przyciskiem RUN THIS MODULE ONLY."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 165.0,
+          "text": "W tym momencie Make odpali ten pojedynczy moduł i zwróci nam wszystkie dane."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 171.0,
+          "text": "Jak widzicie, bardzo ładnie zaciągnął wszystkie poszczególne rekordy."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 176.0,
+          "text": "Jest tutaj 10 rekordów, mamy wylistowane wszystkie dane."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 181.0,
+          "text": "I teraz dodajemy, tak jak poprzednio, moduł Gmail z akcją SEND AN EMAIL."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 261.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:21",
+      "text": "Lub dla bezpieczeństwa w tym przypadku poproszę go o CREATE A DRAFT, czyli zamiast wysyłać maile, stworzy nam wersje robocze. Dlaczego proponuję to rozwiązanie na początek? Ponieważ kiedy uczymy się nowego narzędzia, lepiej nie dawać pełnego dostępu do wysyłki maili, tylko stworzyć te wersje robocze, które możemy wysłać. Wiadomo, że nie jest to pełna automatyzacja, ale zaoszczędza nam trochę czasu, a mamy bezpieczeństwo i pewność, że nie wysłaliśmy przypadkiem błędnych maili, ponieważ wszystkie aplikacje, czasem zdarzają im się błędy lub czasem my możemy popełnić błąd w konfiguracji, więc bądźmy ostrożni. Klikam więc Gmail, wybieram z możliwych opcji CREATE A DRAFT. W pierwszej kolejności prosi nas o wybór foldera z naszej skrzynki pocztowej. W tym przypadku weźmy wersje robocze, ponieważ zdecydowaliśmy się stworzyć drafty maili. W dalszej kolejności wybieramy adresata i podobnie jak poprzednio nie wpisujemy tutaj maila, tylko zaznaczamy daną zmienną.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 190.0,
+          "text": "Lub dla bezpieczeństwa w tym przypadku poproszę go o CREATE A DRAFT, czyli zamiast wysyłać maile, stworzy nam wersje robocze."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 194.0,
+          "text": "Dlaczego proponuję to rozwiązanie na początek?"
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 205.0,
+          "text": "Ponieważ kiedy uczymy się nowego narzędzia, lepiej nie dawać pełnego dostępu do wysyłki maili, tylko stworzyć te wersje robocze, które możemy wysłać."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 231.0,
+          "text": "Wiadomo, że nie jest to pełna automatyzacja, ale zaoszczędza nam trochę czasu, a mamy bezpieczeństwo i pewność, że nie wysłaliśmy przypadkiem błędnych maili, ponieważ wszystkie aplikacje, czasem zdarzają im się błędy lub czasem my możemy popełnić błąd w konfiguracji, więc bądźmy ostrożni."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 237.0,
+          "text": "Klikam więc Gmail, wybieram z możliwych opcji CREATE A DRAFT."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 243.0,
+          "text": "W pierwszej kolejności prosi nas o wybór foldera z naszej skrzynki pocztowej."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 250.0,
+          "text": "W tym przypadku weźmy wersje robocze, ponieważ zdecydowaliśmy się stworzyć drafty maili."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 261.0,
+          "text": "W dalszej kolejności wybieramy adresata i podobnie jak poprzednio nie wpisujemy tutaj maila, tylko zaznaczamy daną zmienną."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 261.0,
+      "end_seconds": 350.0,
+      "start_time": "00:04:21",
+      "end_time": "00:05:50",
+      "text": "W tym przypadku jest to kolumna C, w której znajdują się maile. Make działa bardzo inteligentnie, to znaczy wiedząc, że ma wiele rekordów, sam iteruje po wszystkich rekordach w naszym Arkuszu Kalkulacyjnym, trochę jak taśma produkcyjna. Make weźmie pierwszy wiersz, wyślę dla niego maila, potem weźmie drugi wiersz, wyślę kolejnego maila itd., aż do końca listy. Zmapowaliśmy więc odbiorcę. W temacie maila możemy wpisać dowolną treść. W polu content wpisujemy treść maila. W tym przypadku chcemy go już nieco bardziej spersonalizować, czyli użyć zmiennych imię, zadanie i deadline. Pokażę Wam, jak to zrobić. Wiem, że mail jest trochę suchy i mało sympatyczny, ale pamiętajcie, że na razie chcemy tylko przetestować, czy to działa. Chcę Wam pokazać metodę, jak Make operuje i żebyśmy przetestowali go.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 276.0,
+          "text": "W tym przypadku jest to kolumna C, w której znajdują się maile."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 286.0,
+          "text": "Make działa bardzo inteligentnie, to znaczy wiedząc, że ma wiele rekordów, sam iteruje po wszystkich rekordach w naszym Arkuszu Kalkulacyjnym, trochę jak taśma produkcyjna."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 295.0,
+          "text": "Make weźmie pierwszy wiersz, wyślę dla niego maila, potem weźmie drugi wiersz, wyślę kolejnego maila itd., aż do końca listy."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 298.0,
+          "text": "Zmapowaliśmy więc odbiorcę."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 303.0,
+          "text": "W temacie maila możemy wpisać dowolną treść."
+        },
+        {
+          "start_seconds": 303.0,
+          "end_seconds": 306.0,
+          "text": "W polu content wpisujemy treść maila."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 316.0,
+          "text": "W tym przypadku chcemy go już nieco bardziej spersonalizować, czyli użyć zmiennych imię, zadanie i deadline."
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 333.0,
+          "text": "Pokażę Wam, jak to zrobić."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 343.0,
+          "text": "Wiem, że mail jest trochę suchy i mało sympatyczny, ale pamiętajcie, że na razie chcemy tylko przetestować, czy to działa."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 350.0,
+          "text": "Chcę Wam pokazać metodę, jak Make operuje i żebyśmy przetestowali go."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 350.0,
+      "end_seconds": 435.0,
+      "start_time": "00:05:50",
+      "end_time": "00:07:15",
+      "text": "Po wypełnieniu wszystkich pól klikamy SAVE i pora znów przetestować nasz scenariusz. I spójrzcie teraz na licznik operacji. Make przetwarza każdy wiersz osobno i w kilka sekund w zasadzie przygotowaliśmy w pełni spersonalizowane maile. Sprawdźmy, czy faktycznie znalazły się one w naszej skrzynce odbiorczej. Wracamy w tym celu do naszej skrzynki pocztowej, odświeżamy i udało się. Mamy wszystkie drafty maili przygotowane, kliknijmy, żeby zobaczyć. Jest tylko jeden problem. Tak jak widzicie, wpisałem wszystkie nasze zmienne i parametry do pola content, ale niestety mail wyświetlił się tak jakby był napisany w jednej linii. Musimy w tym celu użyć znaczników HTML, nie jest to takie skomplikowane, po to, żeby powiedzieć Gmailowi, jak ma sformatować tego maila, czyli wprowadzić poszczególne spacje albo entery.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 367.0,
+          "text": "Po wypełnieniu wszystkich pól klikamy SAVE i pora znów przetestować nasz scenariusz."
+        },
+        {
+          "start_seconds": 367.0,
+          "end_seconds": 369.0,
+          "text": "I spójrzcie teraz na licznik operacji."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 377.0,
+          "text": "Make przetwarza każdy wiersz osobno i w kilka sekund w zasadzie przygotowaliśmy w pełni spersonalizowane maile."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 386.0,
+          "text": "Sprawdźmy, czy faktycznie znalazły się one w naszej skrzynce odbiorczej."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 393.0,
+          "text": "Wracamy w tym celu do naszej skrzynki pocztowej, odświeżamy i udało się."
+        },
+        {
+          "start_seconds": 393.0,
+          "end_seconds": 401.0,
+          "text": "Mamy wszystkie drafty maili przygotowane, kliknijmy, żeby zobaczyć."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 403.0,
+          "text": "Jest tylko jeden problem."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 417.0,
+          "text": "Tak jak widzicie, wpisałem wszystkie nasze zmienne i parametry do pola content, ale niestety mail wyświetlił się tak jakby był napisany w jednej linii."
+        },
+        {
+          "start_seconds": 417.0,
+          "end_seconds": 435.0,
+          "text": "Musimy w tym celu użyć znaczników HTML, nie jest to takie skomplikowane, po to, żeby powiedzieć Gmailowi, jak ma sformatować tego maila, czyli wprowadzić poszczególne spacje albo entery."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 435.0,
+      "end_seconds": 520.0,
+      "start_time": "00:07:15",
+      "end_time": "00:08:40",
+      "text": "Pokażę Wam, jak to zrobić. W tym celu operujemy znacznikami z HTML, które wskazują nam, gdzie są nowe linie. Zapisaliśmy nowy format. Możemy skasować nasze dotychczasowe wersje robocze i spróbujemy jeszcze raz uruchomić nasz scenariusz. Sprawdźmy wersje robocze. Nasze drafty wyświetliły się. Jak widzicie, wygląda to lepiej. Wiem, że posługiwanie się tagami HTML nie jest tak przyjemne i być może nie jest to tak intuicyjne, ale tak działa make.com. Daje to natomiast też możliwości, żeby lekko ulepszyć naszego maila. Możemy użyć bolda, możemy użyć pochyleń, możemy umieścić tutaj linki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 443.0,
+          "text": "Pokażę Wam, jak to zrobić."
+        },
+        {
+          "start_seconds": 443.0,
+          "end_seconds": 468.0,
+          "text": "W tym celu operujemy znacznikami z HTML, które wskazują nam, gdzie są nowe linie."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 472.0,
+          "text": "Zapisaliśmy nowy format."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 488.0,
+          "text": "Możemy skasować nasze dotychczasowe wersje robocze i spróbujemy jeszcze raz uruchomić nasz scenariusz."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 491.0,
+          "text": "Sprawdźmy wersje robocze."
+        },
+        {
+          "start_seconds": 491.0,
+          "end_seconds": 494.0,
+          "text": "Nasze drafty wyświetliły się."
+        },
+        {
+          "start_seconds": 494.0,
+          "end_seconds": 497.0,
+          "text": "Jak widzicie, wygląda to lepiej."
+        },
+        {
+          "start_seconds": 497.0,
+          "end_seconds": 506.0,
+          "text": "Wiem, że posługiwanie się tagami HTML nie jest tak przyjemne i być może nie jest to tak intuicyjne, ale tak działa make.com."
+        },
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 512.0,
+          "text": "Daje to natomiast też możliwości, żeby lekko ulepszyć naszego maila."
+        },
+        {
+          "start_seconds": 512.0,
+          "end_seconds": 520.0,
+          "text": "Możemy użyć bolda, możemy użyć pochyleń, możemy umieścić tutaj linki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 520.0,
+      "end_seconds": 555.0,
+      "start_time": "00:08:40",
+      "end_time": "00:09:15",
+      "text": "Pamiętajcie, że jest to jednorazowa intuicja, natomiast raz przygotowany taki template, możemy używać już co tydzień, czy w dowolnych interwałach czasowych. Ten przykład automatyzacji akurat nie jest może czymś, co chcielibyśmy regularnie wykonywać codziennie, czy co tydzień. Być może jest to coś co chcemy zrobić ad hoc, czyli kiedy potrzebujecie przygotować np. 100 maili albo coś wykonać w powtarzalnych ilościach. No to wtedy taka iteracja pewnie się przyda i może okazać się pomocna.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 520.0,
+          "end_seconds": 531.0,
+          "text": "Pamiętajcie, że jest to jednorazowa intuicja, natomiast raz przygotowany taki template, możemy używać już co tydzień, czy w dowolnych interwałach czasowych."
+        },
+        {
+          "start_seconds": 531.0,
+          "end_seconds": 538.0,
+          "text": "Ten przykład automatyzacji akurat nie jest może czymś, co chcielibyśmy regularnie wykonywać codziennie, czy co tydzień."
+        },
+        {
+          "start_seconds": 538.0,
+          "end_seconds": 550.0,
+          "text": "Być może jest to coś co chcemy zrobić ad hoc, czyli kiedy potrzebujecie przygotować np. 100 maili albo coś wykonać w powtarzalnych ilościach."
+        },
+        {
+          "start_seconds": 550.0,
+          "end_seconds": 555.0,
+          "text": "No to wtedy taka iteracja pewnie się przyda i może okazać się pomocna."
+        }
+      ]
+    }
+  ]
+}

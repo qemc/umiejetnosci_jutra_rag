@@ -1,0 +1,209 @@
+00:05 Mamy już kompletny, działający landing page.
+00:08 Zrozumieliście,
+jak przejść przez cały framework FRAME,
+00:13 aby stworzyć solidny fundament, ale co dalej?
+00:15 Jak sprawić, by nasza strona
+była jeszcze bardziej skuteczna
+00:19 w przyciąganiu użytkowników,
+trochę bardziej interaktywna?
+00:23 Odpowiedzią są tzw. lead magnety.
+00:25 To najczęściej darmowe narzędzia lub treści,
+00:28 które oferujemy użytkownikom
+w zamian za ich dane kontaktowe.
+00:31 Zamiast standardowego zapisz się na newsletter,
+00:34 dajemy im coś wartościowego od razu.
+00:37 Może to być e-book,
+ale znacznie skuteczniejsze
+00:40 są narzędzia interaktywne,
+np. quizy, konfiguratory, a zwłaszcza kalkulatory.
+00:44 Pewnie często spotkaliście się z kalkulatorami,
+np. pod kątem fotowoltaiki.
+00:50 Ile oszczędności
+może wygenerować zainstalowanie fotowoltaiki?
+00:55 Pomyślcie o sklepie e-commerce
+sprzedającym panele fotowoltaiczne.
+00:58 Kalkulator oszczędności na prądzie
+01:00 będzie pewnie o wiele potężniejszym magnesem
+na leady niż kolejny poradnik w PDF.
+01:05 My zrobimy dokładnie to samo.
+01:07 Rozbudujemy naszą aplikację AI Career Coach
+01:10 o narzędzie, które da użytkownikowi
+natychmiastową, personalną wartość.
+01:16 Co ważne,
+nie musimy tworzyć nowego projektu.
+01:19 Będziemy rozbudowywać naszą istniejącą aplikację,
+nasz landing page,
+01:23 i stworzymy nową podstronę o nazwie kalkulator.
+01:27 To właśnie tam umieścimy nasze narzędzie,
+01:29 które odpowie na jedno
+z najtrudniejszych pytań w karierze.
+01:33 Czy zmiana branży mi się opłaca?
+01:36 Więc zbudujemy
+kalkulator inwestycji w przebranżowienie.
+01:40 Zaczynamy od stworzenia interfejsu.
+01:43 Wpisuję następujący prompt.
+01:46 Proszę Lovable
+o stworzenie interaktywnego kalkulatora
+01:51 i podaję mu poszczególne wytyczne.
+01:53 Chcę, aby kalkulator
+posiadał następujące pola,
+01:57 czyli nasza obecna pensja,
+koszt kursów, treningów,
+02:03 czas potrzebny na odbycie tych kursów
+i jaką oczekujemy pensję w nowej pracy.
+02:21 Lovable przygotował dla nas kalkulator.
+02:24 Sprawdźmy, gdzie go umieścił.
+02:29 Kalkulator jest widoczny na końcu strony.
+02:34 Zobaczymy najpierw, czy działa.
+02:36 Wpiszmy więc naszą obecną pensję.
+02:40 Załóżmy, że to jest 5 tysięcy dolarów.
+02:42 Zakładamy,
+że kurs będzie kosztował 2 tysiące dolarów.
+02:47 Potrzebujemy 8 miesięcy
+na zrealizowanie tego kursu.
+02:51 Wyliczmy też jaka będzie oczekiwana pensja.
+02:55 Załóżmy, że nasza pensja wzrośnie
+po przebranżowieniu się do 8 tysięcy dolarów.
+03:02 Kalkulator w czasie rzeczywistym
+wylicza nam poszczególne metryki.
+03:06 Zakłada, że czas tak zwanego break-even,
+czyli kiedy nam się ta inwestycja zwróci,
+03:14 wynosi około 14 miesięcy.
+03:17 Natomiast długoterminowe zwroty
+wynoszą 36 tysięcy dolarów rocznie,
+03:24 a w przeciągu 5 lat to 138 tysięcy.
+03:27 Nie musimy się skupiać teraz
+na szczegółach tego kalkulatora,
+03:30 jedynie pokazuję Wam,
+jak on może działać
+03:34 i jak proste jest zbudowanie takiego kalkulatora,
+03:38 jedynie za pomocą kilku komend.
+03:40 Lovable dodał nasz kalkulator na stronę,
+03:43 ale załóżmy, że chcielibyśmy,
+żeby kalkulator był osobną podstroną.
+03:48 Spróbujmy poprosić go o to.
+03:51 W tym celu proszę go,
+03:53 aby stworzył podstronę dla naszego kalkulatora
+03:57 i przeniósł go tam.
+04:10 Lovable usunął kalkulator z naszej głównej strony
+04:16 i przeniósł do podstrony Kalkulator.
+04:19 Sprawdźmy, czy ta podstrona działa.
+04:22 W tym celu możemy wpisać tutaj „kalkulator”.
+04:32 Kalkulator wyświetla się,
+04:34 czyli pod adresem aicariercoach.net/kalkulator,
+gdzie podpiąłem teraz naszą aplikację,
+04:41 wyświetli się nasz kalkulator.
+04:44 Jest to trochę lepsze rozwiązanie,
+04:47 ponieważ możemy traktować
+ten kalkulator jako osobny landing page,
+04:51 do którego kierujemy inną grupę
+naszych potencjalnych użytkowników.
+04:56 Mamy już działający
+silnik obliczeniowy do naszego kalkulatora,
+05:01 ale same liczby to nie wszystko.
+05:03 Uruchommy więc naszą kreatywność
+i dodajmy proste wykresy.
+05:09 Zostawmy to jednak w gestii Lovable,
+05:13 aby wybrał jak zwizualizować te dane.
+05:16 W tym celu proszę go
+o dodanie do kalkulatora wykresów
+05:20 i opcji wizualizacji danych.
+05:22 Zobaczymy co zaproponuje Lovable.
+05:39 Gotowe.
+05:40 Model przygotował dla nas nowy dashboard.
+05:44 Jak widzicie,
+zmodyfikował troszeczkę układ,
+05:48 tak, żeby zmieścić wykresy,
+więc przetestujmy, jak działają wykresy.
+05:53 Wpisujemy naszą obecną pensję,
+05:57 wpisujemy, ile wynosić będzie inwestycja,
+06:03 czyli zakup danego kursu czy studiów.
+06:07 Wpisujemy, ile trwać będzie ten kurs,
+06:10 przyjmujemy 12 miesięcy
+06:12 i jakiej oczekujemy pensji.
+06:15 Kalkulator poprawnie wylicza nam wszystkie liczby.
+06:19 Sprawdźmy jak wyglądają wykresy.
+06:21 Model przygotował nam kilka wykresów,
+06:25 czyli rozbicie inwestycji,
+06:27 jaki jest zwrot inwestycji,
+jaka jest inwestycja.
+06:32 Widzimy, że nie do końca
+te wykresy dostarczają jakąś dodatkową wartość.
+06:38 Są bardzo fajnym featurem,
+06:40 możemy zwizualizować sobie,
+jak wygląda nasza obecna pensja
+06:44 za pomocą prostego wykresu słupkowego,
+06:47 ile będzie wynosić i mniej więcej,
+w którym momencie jest ten mityczny break-even.
+06:53 Natomiast pokazałem Wam to
+głównie dlatego, żeby ostrzec Was,
+06:57 ponieważ raz, zostawianie wszystkiego
+w gestii modelu językowego to jest wciąż ruletka.
+07:04 Model językowy jest niedeterministyczny.
+07:06 Tutaj nie zdefiniowaliśmy,
+co chcemy zwizualizować.
+07:10 Druga rzecz,
+że tylko dlatego, że możemy to zrobić,
+07:14 nie zawsze znaczy, że powinniśmy to zrobić.
+07:18 W moim odczuciu prawdopodobnie te wykresy
+07:21 troszeczkę dodają chaosu wizualnego
+07:25 i być może niekoniecznie powinny się znaleźć.
+07:29 Ale na pewno można je przygotować
+07:31 i na pewno model językowy
+wygeneruje takie wykresy.
+07:35 No dobrze, ale gdy użytkownik
+widzi konkretne wyniki i nawet ich wizualizację,
+07:40 mamy jego pełną uwagę.
+07:42 Być może to jest dobry moment,
+07:44 żeby zaoferować mu jeszcze więcej wartości
+07:47 i poprosić o kontakt.
+07:48 Czyli jeśli podoba Ci się to wyliczenie,
+może chciałbyś dowiedzieć się więcej,
+07:54 pobrać głębszy raport,
+a może skorzystać z naszej aplikacji,
+07:59 którą niebawem będziemy publikować.
+08:01 Spróbujmy więc dodać dedykowaną sekcję
+do zbierania leadów w tym kalkulatorze.
+08:07 W tym celu wpisuję przygotowany wcześniej prompt,
+08:10 w którym proszę, aby pod wykresami
+dodał kolejną sekcję z nagłówkiem,
+08:17 czy chcesz bardziej dokładny raport
+i różne wskazówki dotyczące kariery,
+08:23 razem z formularzem z prostym miejscem na e-mail
+i przyciskiem Wyślij mi raport.
+08:33 Lovable nic nie zmienił w naszym frontendzie,
+czyli w warstwie prezentacyjnej,
+08:38 ale dokonał zmian na zapleczu,
+08:42 czyli stworzył nową tabelę w Supabase,
+08:46 gdzie będziemy gromadzić nasze maile
+08:49 pochodzące ze strony z kalkulatorem
+08:52 i całą logikę,
+która obsługuje ten formularz.
+08:54 Sprawdźmy, czy faktycznie stworzył tę tabelę.
+08:58 Klikamy przycisk i widzimy,
+09:02 że oprócz beta signups,
+gdzie gromadziliśmy maile z naszej strony głównej,
+09:06 mamy też tabelę do leadów z kalkulatora.
+09:09 Sprawdźmy więc, czy nasz formularz działa.
+09:14 W tym celu wchodzę na stronę z kalkulatorem,
+09:19 wpisuję przykładowy mail,
+klikam Send me report
+09:24 i dostajemy informację,
+że nasz request się zapisał.
+09:29 Sprawdzamy tabelę Calculator Leads
+09:31 i widzimy, że e-mail Anna at example.com
+zapisał się poprawnie.
+09:37 Zobaczcie, że działa to niemalże perfekcyjnie.
+09:40 Mamy teraz
+nie tylko listę osób zainteresowanych betą,
+09:44 ale też osobny zbiór
+bardzo wartościowych leadów,
+09:47 od osób,
+które aktywnie analizują swoją sytuację zawodową.
+09:50 To oczywiście tylko przykład.
+09:52 Możemy tworzyć znacznie więcej tych leadów
+i segmentować je sobie.
+09:57 I też w ten sposób możemy
+łatwo rozbudowywać naszą aplikację o kolejne,
+10:01 coraz bardziej zaawansowane funkcje,
+zachowując przy tym porządek w naszych danych.

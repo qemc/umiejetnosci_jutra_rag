@@ -1,0 +1,150 @@
+00:05 Są firmy,
+które na co dzień korzystają z Google Analyticsa
+00:09 i w ten sposób zbierają marketingowe dane o tym,
+00:12 jak wygląda ich marketing
+i jak mógłby wyglądać jeszcze lepiej.
+00:17 Są też firmy,
+które nie korzystają z Google Analyticsa
+00:21 i ich marketing
+bardziej przypomina działania po omacku.
+00:25 Według mnie narzędziem,
+czy też sposobem pracy,
+00:28 który będzie miało podobny wpływ na to,
+jak na co dzień funkcjonują firmy,
+00:33 będą narzędzia do transkrypcji spotkań.
+00:37 W trakcie spotkań, czy to wewnętrznych,
+czy to spotkań z potencjalnymi klientami,
+00:41 przewija się bardzo dużo wiedzy,
+00:43 bardzo dużo cennych informacji.
+00:46 Szkoda by było,
+żeby ta wiedza nam umykała.
+00:54 Warto na bazie takiej wiedzy pracować,
+00:56 warto, żeby wasi ludzie
+mieli do takich informacji dostęp.
+01:02 Jest to szczególnie cenne
+na przykład w procesie sprzedaży,
+01:06 gdy handlowiec rozmawia z potencjalnym klientem
+01:09 i jest tak, że z jednej strony handlowiec
+chciałby się maksymalnie skupić na kliencie,
+01:15 maksymalnie wsłuchać w to, co klient mówi,
+01:20 wyczytywać między wierszami to,
+co wynika z kontekstu na temat tego klienta.
+01:25 Chciałby też patrzeć,
+w jaki sposób ten klient to mówi,
+01:29 jak wygląda jego mimika twarzy,
+01:31 ale z drugiej strony jest też tak,
+że handlowiec chciałby,
+01:35 żeby po tym spotkaniu nic mu nie umknęło,
+01:38 żeby wszystko to było zanotowane,
+01:43 żeby po spotkaniu można było
+stworzyć maksymalnie spersonalizowaną ofertę.
+01:50 I właśnie w tym miejscu z pomocą
+przychodzą narzędzia do transkrypcji spotkań.
+01:57 Ich działanie jest bardzo proste,
+pokażę je za chwilę.
+02:00 Dodam tylko,
+że ja na co dzień korzystam z Tactiqa.
+02:04 Na ten moment Tactiq ma bezpłatną wersję,
+która z tego, co się orientuje,
+02:10 pozwala na stworzenie 10 transkryptów w miesiącu
+02:14 i to jest powiedzmy, że wystarczająco,
+żeby zobaczyć, jak to narzędzie działa,
+02:19 ale jeżeli będziesz chciał je wdrożyć na co dzień,
+02:22 to będziesz musiał
+rozważyć któryś z wariantów płatnych.
+02:27 Ja od momentu, w którym zacząłem
+pracować na transkrypcjach spotkań,
+02:32 nie wyobrażam sobie
+powrotu do życia bez tego typu narzędzi.
+02:38 Jak wygląda to narzędzie?
+02:40 Jak działa to narzędzie?
+02:42 Po tym jak je zainstalujesz, to w momencie
+gdy będziesz dołączał
+02:49 na Google Meetsa na wideo rozmowę,
+02:53 to to narzędzie będzie tam podpięte
+02:55 i będzie
+automatycznie robiło transkrypcję spotkań.
+03:01 To narzędzie od środka wygląda w taki sposób,
+to jest przykład fikcyjnej rozmowy handlowej,
+03:09 to jest rozmowa z firmą,
+która się nazywa SEO Przyszłości,
+03:13 ta firma nie istnieje,
+to agencja marketingowa,
+03:16 którą sobie wymyśliliśmy właśnie
+na potrzeby stworzenia przykładów do tego kursu.
+03:23 Po rozmowie handlowej transkrypt
+będzie wyglądał w taki sposób,
+03:27 to jest surowa wersja tego transkryptu
+03:31 i jak widzisz tekst,
+który jest tutaj jest dosyć surowy,
+03:38 ale tym się zupełnie nie przejmuj,
+bo to w zupełności wystarcza do tego,
+03:43 żeby ten tekst przekładać
+na dużo bardziej akcjonalne rzeczy.
+03:48 I można poprosić Tactiqa o to,
+żeby stworzył krótkie podsumowanie,
+03:54 dokładne podsumowanie, kolejne kroki,
+03:59 w zależności od tego,
+co będziemy chcieli z tym zrobić
+04:03 i załóżmy,
+że chcemy po prostu dokładne podsumowanie.
+04:12 Stworzenie takiego podsumowania
+zazwyczaj trwa od kilku do kilkunastu sekund,
+04:17 więc za chwilę to powinno być gotowe.
+04:20 I takie surowe podsumowanie stworzone
+za pomocą jednego z wbudowanych promptów Tactiqa
+04:26 wygląda właśnie w taki sposób.
+04:31 To co mi się bardzo dobrze sprawdza,
+04:34 to ja wolę mieć w swoim modelu AI,
+z którego korzystam na co dzień,
+04:39 stworzonego Gema do tego,
+żeby takie podsumowania
+04:44 tworzył dokładnie tak jak ja chcę.
+04:46 I załóżmy, że w mojej doradczej pracy,
+jak ja mam spotkanie z klientem,
+04:49 to ja zazwyczaj chcę,
+żeby w tym podsumowaniu były dwie rzeczy.
+04:52 Po pierwsze, kolejne kroki, zadania,
+które z tego spotkania wynikają.
+04:56 Po drugie, wskazówki,
+które temu klientowi udzieliłem
+05:00 i dokładnie w taki sposób stworzyłem Gema,
+z którego na co dzień korzystam.
+05:05 I wtedy działa to w taki sposób,
+05:08 że ja sobie transkrypcję
+takiego spotkania pobieram,
+05:12 wrzucam do Gema.
+05:13 Nie muszę wrzucać żadnego prompta,
+żadnych dodatkowych instrukcji.
+05:18 Po prostu Gem wypluwa
+dokładnie takie podsumowanie, jakie ja chcę.
+05:23 Czasami jest tak,
+że ono jest w 100% gotowe do tego,
+05:26 żebym ja je wysłał do potencjalnego klienta,
+05:28 a czasami jest tak, że muszę poświęcić
+2-3 minuty na dostosowanie niektórych rzeczy.
+05:34 Nawet jeżeli muszę poświęcić
+trochę tego czasu, np. te 3 minuty,
+05:40 to nadal jest to dla mnie
+bardzo duża oszczędność czasowa.
+05:45 I mając taki transkrypt rozmowy handlowej,
+05:50 można go wykorzystać do tego, żeby sprawdzić,
+05:53 odświeżyć sobie
+o czym rozmawialiśmy z potencjalnym klientem.
+05:56 Czasami jest może tak,
+że klient nam o czymś powiedział,
+06:00 ale nie dosłyszeliśmy, zapomnieliśmy,
+06:04 chcieliśmy dopytać,
+ale nie było na to czasu,
+06:07 bo w międzyczasie zmienił się wątek w rozmowie.
+06:10 Wszystko to można sprawdzić w transkrypcji.
+06:14 Tę transkrypcję można też wykorzystać do tego,
+żeby potem stworzyć maila ofertowego,
+06:20 który do tego klienta zostanie wysłany.
+06:23 Więc jeżeli chcesz, żeby cenna wiedza,
+06:28 która przewija się przez spotkania handlowe
+06:31 nie tylko nie uciekała,
+ale też przekładała się na lepsze oferty,
+06:36 na lepsze maile do Waszych klientów,
+06:38 to zacznij korzystać
+z narzędzi do transkrypcji spotkań.

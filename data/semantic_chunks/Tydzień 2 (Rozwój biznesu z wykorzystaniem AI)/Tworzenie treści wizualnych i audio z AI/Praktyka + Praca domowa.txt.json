@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Praktyka + Praca domowa.txt",
+    "chunks_number": 3,
+    "segments_source_count": 49
+  },
+  "chunking_config": {
+    "initial_segments": 49,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Fajnie, fajnie, Kamil. Dużo opowiadasz, reklamujesz, zachęcasz, motywujesz, inspirujesz. Ale gdzie praktyka? Dobrze, że pytasz, bo właśnie teraz. Najpierw bardzo ważna rzecz. Gdybym miał pokazać każde narzędzie krok po kroku i zatrzymać się przy każdym ustawieniu, to taki kurs tylko o Audio AI i Eleven Labs mógłby trwać tygodniami. A ja chcę Cię przede wszystkim zarazić tym tematem, żebyś wiedział, że to nie jest fizyka kwantowa czy rzucenie Patronusa, tylko coś, co możesz wdrożyć naprawdę szybko i od ręki. A do zrozumienia szczegółowych ustawień i funkcjonalności posłuży nam Gemini. Po prostu każde narzędzie od Eleven Labs ma szczegółową dokumentację i świetne filmy instruktażowe na YouTube. I nawet ja, tak, ja też, gdy na przykład potrzebuję napisać system prompt, czyli osobowość mojego agenta w Conversational AI, to nie siedzę nad tym w samotności. Wrzucam link do dokumentacji w czat Gemini i proszę, na podstawie tej dokumentacji pomóż mi napisać system prompt, który będzie spełniał warunki. Gemini sprawdza dokumentację i mi odpisuje. Ja dopytuję, doprecyzowuję szczegóły. I finalną wersję system prompt wklejam do Conversational AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 7.0,
+          "text": "Fajnie, fajnie, Kamil."
+        },
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 12.0,
+          "text": "Dużo opowiadasz, reklamujesz, zachęcasz, motywujesz, inspirujesz."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 14.0,
+          "text": "Ale gdzie praktyka?"
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 17.0,
+          "text": "Dobrze, że pytasz, bo właśnie teraz."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 19.0,
+          "text": "Najpierw bardzo ważna rzecz."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 32.0,
+          "text": "Gdybym miał pokazać każde narzędzie krok po kroku i zatrzymać się przy każdym ustawieniu, to taki kurs tylko o Audio AI i Eleven Labs mógłby trwać tygodniami."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 45.0,
+          "text": "A ja chcę Cię przede wszystkim zarazić tym tematem, żebyś wiedział, że to nie jest fizyka kwantowa czy rzucenie Patronusa, tylko coś, co możesz wdrożyć naprawdę szybko i od ręki."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 52.0,
+          "text": "A do zrozumienia szczegółowych ustawień i funkcjonalności posłuży nam Gemini."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 60.0,
+          "text": "Po prostu każde narzędzie od Eleven Labs ma szczegółową dokumentację i świetne filmy instruktażowe na YouTube."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 72.0,
+          "text": "I nawet ja, tak, ja też, gdy na przykład potrzebuję napisać system prompt, czyli osobowość mojego agenta w Conversational AI, to nie siedzę nad tym w samotności."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 84.0,
+          "text": "Wrzucam link do dokumentacji w czat Gemini i proszę, na podstawie tej dokumentacji pomóż mi napisać system prompt, który będzie spełniał warunki."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 88.0,
+          "text": "Gemini sprawdza dokumentację i mi odpisuje."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 91.0,
+          "text": "Ja dopytuję, doprecyzowuję szczegóły."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 96.0,
+          "text": "I finalną wersję system prompt wklejam do Conversational AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 186.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:06",
+      "text": "Testuję, sprawdzam, wracam z uwagami do mojego wirtualnego copywritera Gemini i poprawiam. To może inny przykład. Chcesz wygenerować muzykę w Eleven Music, ale nie wiesz, jak trafnie opisać to, co słyszysz w swojej wyobraźni. Znajdź stronę z dokumentacją modelu muzycznego. Przejrzyj, jakie parametry możesz ustawić i porozmawiaj o tym z Gemini. Opisz mu, co pulsuje w Twoich uszach wyobraźni, a on pomoże Ci to przekształcić w dobry prompt. Taki, który nie tylko wygeneruje dźwięk, ale odda Twój pomysł w pełni. To właśnie jest ta magia. Połączenie narzędzia z Twoją kreatywnością. I to działa w jeden dzień, w jeden moment. Nie musisz być programistą, inżynierem, ani muzykiem z dyplomem. Musisz tylko chcieć spróbować i mieć odwagę zrobić pierwszy krok. Pamiętasz, gdy wspominałem o moim wystąpieniu na TEDx i tę zabawę z tajnym kodem? Czas to odświeżyć. Bo mam dla Ciebie coś ekstra. Kilka dni całkowitego, pełnego dostępu do wszystkich narzędzi Eleven Labs. Ale jest jeden haczyk. Taka jedna umowa. Napisz do mnie na Discordzie tajnym kodem. Nie mogę go zdradzić tutaj.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 104.0,
+          "text": "Testuję, sprawdzam, wracam z uwagami do mojego wirtualnego copywritera Gemini i poprawiam."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 107.0,
+          "text": "To może inny przykład."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 115.0,
+          "text": "Chcesz wygenerować muzykę w Eleven Music, ale nie wiesz, jak trafnie opisać to, co słyszysz w swojej wyobraźni."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 119.0,
+          "text": "Znajdź stronę z dokumentacją modelu muzycznego."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 125.0,
+          "text": "Przejrzyj, jakie parametry możesz ustawić i porozmawiaj o tym z Gemini."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 132.0,
+          "text": "Opisz mu, co pulsuje w Twoich uszach wyobraźni, a on pomoże Ci to przekształcić w dobry prompt."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 138.0,
+          "text": "Taki, który nie tylko wygeneruje dźwięk, ale odda Twój pomysł w pełni."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 140.0,
+          "text": "To właśnie jest ta magia."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 144.0,
+          "text": "Połączenie narzędzia z Twoją kreatywnością."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 148.0,
+          "text": "I to działa w jeden dzień, w jeden moment."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 152.0,
+          "text": "Nie musisz być programistą, inżynierem, ani muzykiem z dyplomem."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 158.0,
+          "text": "Musisz tylko chcieć spróbować i mieć odwagę zrobić pierwszy krok."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 163.0,
+          "text": "Pamiętasz, gdy wspominałem o moim wystąpieniu na TEDx i tę zabawę z tajnym kodem?"
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 165.0,
+          "text": "Czas to odświeżyć."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 168.0,
+          "text": "Bo mam dla Ciebie coś ekstra."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 174.0,
+          "text": "Kilka dni całkowitego, pełnego dostępu do wszystkich narzędzi Eleven Labs."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 176.0,
+          "text": "Ale jest jeden haczyk."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 177.0,
+          "text": "Taka jedna umowa."
+        },
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 181.0,
+          "text": "Napisz do mnie na Discordzie tajnym kodem."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 186.0,
+          "text": "Nie mogę go zdradzić tutaj."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 186.0,
+      "end_seconds": 257.0,
+      "start_time": "00:03:06",
+      "end_time": "00:04:17",
+      "text": "W wiadomości napisz, co chcesz przetestować i w jaki sposób. Po testach podziel się efektami ze społecznością Umiejętności Jutra AI na Discordzie. I teraz najlepsze. Jeśli nie masz konkretnego pomysłu na testy, luz, ja Ci go teraz dam. Odezwij się do mnie po pełen dostęp do platformy Eleven Labs i przy pomocy modelu V3 wygeneruj krótką scenkę. Dwie, trzy osoby w dialogu. Twoją interpretację fragmentu ulubionej książki. Może to być nawet coś tak klasycznego jak „Romeo, Romeo, czemu ty jesteś Romeo?”. Ale zrób to po swojemu. Może w wersji futurystycznej, albo komiksowej? Może jako rozmowę robotów? Albo jako dialog w barze w Los Angeles w 2050 roku? Im bardziej odjechana interpretacja, tym większa szansa, że Twoja praca podbije serca całej społeczności. No to co, działamy? Pamiętaj – Tajny kod, wiadomość do mnie na Discordzie i jedziemy z kreatywnością.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 191.0,
+          "text": "W wiadomości napisz, co chcesz przetestować i w jaki sposób."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 198.0,
+          "text": "Po testach podziel się efektami ze społecznością Umiejętności Jutra AI na Discordzie."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 199.0,
+          "text": "I teraz najlepsze."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 205.0,
+          "text": "Jeśli nie masz konkretnego pomysłu na testy, luz, ja Ci go teraz dam."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 214.0,
+          "text": "Odezwij się do mnie po pełen dostęp do platformy Eleven Labs i przy pomocy modelu V3 wygeneruj krótką scenkę."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 217.0,
+          "text": "Dwie, trzy osoby w dialogu."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 221.0,
+          "text": "Twoją interpretację fragmentu ulubionej książki."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 227.0,
+          "text": "Może to być nawet coś tak klasycznego jak „Romeo, Romeo, czemu ty jesteś Romeo?”."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 229.0,
+          "text": "Ale zrób to po swojemu."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 233.0,
+          "text": "Może w wersji futurystycznej, albo komiksowej?"
+        },
+        {
+          "start_seconds": 233.0,
+          "end_seconds": 235.0,
+          "text": "Może jako rozmowę robotów?"
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 242.0,
+          "text": "Albo jako dialog w barze w Los Angeles w 2050 roku?"
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 250.0,
+          "text": "Im bardziej odjechana interpretacja, tym większa szansa, że Twoja praca podbije serca całej społeczności."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 252.0,
+          "text": "No to co, działamy?"
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 257.0,
+          "text": "Pamiętaj – Tajny kod, wiadomość do mnie na Discordzie i jedziemy z kreatywnością."
+        }
+      ]
+    }
+  ]
+}

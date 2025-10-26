@@ -1,0 +1,455 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Jak przygotować dane Twojej firmy na erę AI_ Hurtownia danych (Nieobowiązkowa)",
+    "video_name": "Hurtownia danych - co to właściwie jest.txt",
+    "chunks_number": 5,
+    "segments_source_count": 76
+  },
+  "chunking_config": {
+    "initial_segments": 76,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:34",
+      "text": "Mam nadzieję, że podobała Ci się historia marketing managera. Mam nadzieję, że była inspirująca i pokazała ci, że można przezwyciężyć problemy z raportowaniem i wykorzystaniem danych w działaniu, tworząc własną historię danych. Chciałbym jednak to teraz trochę usystematyzować. Wyjaśnijmy sobie więc, czym dokładnie jest ta hurtownia danych, jakie problemy rozwiązuje i jak w praktyce powinna działać. Zacznijmy od tego, że powiedziałem, że hurtownia danych rozwiązuje problem z danymi. Ale jaki właściwie problem, możesz spytać. No właśnie, jeżeli mamy małą firmę, mamy stronę internetową, może podłączone Google Analytics, może jeszcze robimy jakieś działania w Google Ads, ale nie inwestujemy jeszcze większych pieniędzy w marketing, pozyskujemy na razie niewielu użytkowników, to faktycznie jakiegoś większego problemu z danymi nie mamy. Wszystko, co potrzebujemy raczej jest łatwo i szybko dostępne. Znajdziemy to w poszczególnych panelach. Jednak, jeżeli zaczniemy się rozkręcać, będziemy wydawać coraz więcej na reklamę, pojawią się kolejne kanały marketingowe, na przykład Facebook, TikTok, zaczniemy współprace afiliacyjne, nasz CRM zacznie tak puchnąć od użytkowników, to podejmowanie decyzji na podstawie danych będzie coraz trudniejsze. A ten problem będzie jeszcze narastać, jak wyjdziemy z naszymi działaniami za granicę. Kiedy będziemy podbijać kolejne rynki, czy to w Europie, czy w ogóle na świecie, ponieważ systemy będą nam się już wtedy multiplikować. Działamy na trzech rynkach, na przykład w Polsce, w Niemczech i w Rumunii, to pewnie mamy trzy konta Google Ads, trzy konta Facebook Ads, trzy bazy CRM itd.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 9.0,
+          "text": "Mam nadzieję, że podobała Ci się historia marketing managera."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 18.0,
+          "text": "Mam nadzieję, że była inspirująca i pokazała ci, że można przezwyciężyć problemy z raportowaniem i wykorzystaniem danych w działaniu, tworząc własną historię danych."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 20.0,
+          "text": "Chciałbym jednak to teraz trochę usystematyzować."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 27.0,
+          "text": "Wyjaśnijmy sobie więc, czym dokładnie jest ta hurtownia danych, jakie problemy rozwiązuje i jak w praktyce powinna działać."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 32.0,
+          "text": "Zacznijmy od tego, że powiedziałem, że hurtownia danych rozwiązuje problem z danymi."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 35.0,
+          "text": "Ale jaki właściwie problem, możesz spytać."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 52.0,
+          "text": "No właśnie, jeżeli mamy małą firmę, mamy stronę internetową, może podłączone Google Analytics, może jeszcze robimy jakieś działania w Google Ads, ale nie inwestujemy jeszcze większych pieniędzy w marketing, pozyskujemy na razie niewielu użytkowników, to faktycznie jakiegoś większego problemu z danymi nie mamy."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 55.0,
+          "text": "Wszystko, co potrzebujemy raczej jest łatwo i szybko dostępne."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 57.0,
+          "text": "Znajdziemy to w poszczególnych panelach."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 73.0,
+          "text": "Jednak, jeżeli zaczniemy się rozkręcać, będziemy wydawać coraz więcej na reklamę, pojawią się kolejne kanały marketingowe, na przykład Facebook, TikTok, zaczniemy współprace afiliacyjne, nasz CRM zacznie tak puchnąć od użytkowników, to podejmowanie decyzji na podstawie danych będzie coraz trudniejsze."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 78.0,
+          "text": "A ten problem będzie jeszcze narastać, jak wyjdziemy z naszymi działaniami za granicę."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 85.0,
+          "text": "Kiedy będziemy podbijać kolejne rynki, czy to w Europie, czy w ogóle na świecie, ponieważ systemy będą nam się już wtedy multiplikować."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 94.0,
+          "text": "Działamy na trzech rynkach, na przykład w Polsce, w Niemczech i w Rumunii, to pewnie mamy trzy konta Google Ads, trzy konta Facebook Ads, trzy bazy CRM itd."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:02",
+      "text": "W takim przypadku będziemy mówić już o problemie przez duże P. Oczywiście w kontekście podejmowania decyzji opartych na danych. To jak możemy sobie z tym poradzić? Jednym z popularniejszych rozwiązań, które pewnie większości przychodzi na myśl, to połączenie potrzebnych danych w arkuszu kalkulacyjnym, na przykład Excelu czy Spreadsheet. Nic trudnego, wystarczy zalogować się do poszczególnych systemów, pobrać potrzebne dane do pliku CSV i później to wszystko skopiować do jednej tabeli. Żadna większa filozofia. I tak, znam firmy, które naprawdę tak pracują. Mają wręcz dedykowanych pracowników, którzy zajmują się tylko tym. Ale posłuchajcie, to nie jest rozwiązanie. Po pierwsze, zajmuje to bardzo dużo czasu. W końcu trzeba się zalogować oddzielnie do każdego narzędzia, tam wybrać odpowiedni raport, pobrać, a później jeszcze jakoś połączyć. Przecież to może zająć nawet kilka godzin pracy. Słuchajcie, no żyjemy w 25 roku, w świecie AI, a większość firm bazuje na ręcznej pracy wyciągania danych? Czy to nie jest jakiś absurd? To trochę tak, jakbyśmy mieli przepis na przykład na pierogi z jagodami, ale nie mamy w domu ani mąki, ani jagód, ani cukru, ani śmietany, generalnie niczego. I po wszystko musielibyśmy iść do sklepu, tylko na dodatek nie do jednego, tylko każdy produkt byłby gdzieś indziej. No zdecydowanie przygotowanie takiego posiłku zajęłoby nam dużo, dużo więcej czasu. No jak tu gotować, jak nic nie mamy? Ale właśnie tak to podobnie wygląda w wielu firmach działających w Internecie. Powinno to jednak wyglądać inaczej.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 98.0,
+          "text": "W takim przypadku będziemy mówić już o problemie przez duże P."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 103.0,
+          "text": "Oczywiście w kontekście podejmowania decyzji opartych na danych."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 105.0,
+          "text": "To jak możemy sobie z tym poradzić?"
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 114.0,
+          "text": "Jednym z popularniejszych rozwiązań, które pewnie większości przychodzi na myśl, to połączenie potrzebnych danych w arkuszu kalkulacyjnym, na przykład Excelu czy Spreadsheet."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 121.0,
+          "text": "Nic trudnego, wystarczy zalogować się do poszczególnych systemów, pobrać potrzebne dane do pliku CSV i później to wszystko skopiować do jednej tabeli."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 123.0,
+          "text": "Żadna większa filozofia."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 126.0,
+          "text": "I tak, znam firmy, które naprawdę tak pracują."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 130.0,
+          "text": "Mają wręcz dedykowanych pracowników, którzy zajmują się tylko tym."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 133.0,
+          "text": "Ale posłuchajcie, to nie jest rozwiązanie."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 135.0,
+          "text": "Po pierwsze, zajmuje to bardzo dużo czasu."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 142.0,
+          "text": "W końcu trzeba się zalogować oddzielnie do każdego narzędzia, tam wybrać odpowiedni raport, pobrać, a później jeszcze jakoś połączyć."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 147.0,
+          "text": "Przecież to może zająć nawet kilka godzin pracy."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 153.0,
+          "text": "Słuchajcie, no żyjemy w 25 roku, w świecie AI, a większość firm bazuje na ręcznej pracy wyciągania danych?"
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 154.0,
+          "text": "Czy to nie jest jakiś absurd?"
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 163.0,
+          "text": "To trochę tak, jakbyśmy mieli przepis na przykład na pierogi z jagodami, ale nie mamy w domu ani mąki, ani jagód, ani cukru, ani śmietany, generalnie niczego."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 169.0,
+          "text": "I po wszystko musielibyśmy iść do sklepu, tylko na dodatek nie do jednego, tylko każdy produkt byłby gdzieś indziej."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 173.0,
+          "text": "No zdecydowanie przygotowanie takiego posiłku zajęłoby nam dużo, dużo więcej czasu."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 175.0,
+          "text": "No jak tu gotować, jak nic nie mamy?"
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 180.0,
+          "text": "Ale właśnie tak to podobnie wygląda w wielu firmach działających w Internecie."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 182.0,
+          "text": "Powinno to jednak wyglądać inaczej."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 270.0,
+      "start_time": "00:03:02",
+      "end_time": "00:04:30",
+      "text": "Wszystkie potrzebne dane z naszych systemów, z których korzystamy, powinny na bieżąco spływać i być przechowywane w jednej bazie danych w chmurze. To jest właśnie idea, która stoi za hurtownią danych. Nawet jak spojrzymy na definicję tego pojęcia na Wikipedii, to możemy tam m.in. przeczytać, że dane te pochodzą z wielu źródeł, ale są zintegrowane. Hurtownie są bazami danych, integrującymi dane ze wszystkich pozostałych systemów. Ta integracja polega na cyklicznym zasilaniu hurtowni danymi. I na koniec, przechowują olbrzymią ilość danych zbieranych w czasie. To ma być nasze jedyne źródło prawdy. Ale oprócz samego zbierania i przechowywania danych, dobrze zbudowana hurtownia rozwiązuje jeszcze kilka innych problemów. Zauważ, że dane pobierane z systemów, czy to ręcznie do Excela, czy nawet za pomocą jakichś połączeń do bazy danych w chmurze, potrzebują odpowiedniego przygotowania, przerobienia, tak aby można było wykorzystać te dane do zrobienia raportu lub do przesłania dalej do systemów marketingowych. To tak jak z tymi naszymi pierogami. Mając już mąkę, jagody, cukier i tam wszystko inne, co jest potrzebne, nie daje nam to od razu gotowego obiadu. To są surowe składniki, które trzeba ugotować, trzeba to przyrządzić. A o jakim przetwarzaniu danych mówimy w przypadku biznesu? Np. powinniśmy mieć połączone dane o działaniach marketingowych, żeby od razu wiedzieć, ile i w co zainwestowaliśmy i jaki to przyniosło efekt. Z kolei ogromna tabela surowych danych Google Analytics, powinna być podzielona na mniejsze części, aby łatwiej było wyciągać z niej informacje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 189.0,
+          "text": "Wszystkie potrzebne dane z naszych systemów, z których korzystamy, powinny na bieżąco spływać i być przechowywane w jednej bazie danych w chmurze."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 192.0,
+          "text": "To jest właśnie idea, która stoi za hurtownią danych."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 200.0,
+          "text": "Nawet jak spojrzymy na definicję tego pojęcia na Wikipedii, to możemy tam m.in. przeczytać, że dane te pochodzą z wielu źródeł, ale są zintegrowane."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 205.0,
+          "text": "Hurtownie są bazami danych, integrującymi dane ze wszystkich pozostałych systemów."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 210.0,
+          "text": "Ta integracja polega na cyklicznym zasilaniu hurtowni danymi."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 215.0,
+          "text": "I na koniec, przechowują olbrzymią ilość danych zbieranych w czasie."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 218.0,
+          "text": "To ma być nasze jedyne źródło prawdy."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 225.0,
+          "text": "Ale oprócz samego zbierania i przechowywania danych, dobrze zbudowana hurtownia rozwiązuje jeszcze kilka innych problemów."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 240.0,
+          "text": "Zauważ, że dane pobierane z systemów, czy to ręcznie do Excela, czy nawet za pomocą jakichś połączeń do bazy danych w chmurze, potrzebują odpowiedniego przygotowania, przerobienia, tak aby można było wykorzystać te dane do zrobienia raportu lub do przesłania dalej do systemów marketingowych."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 242.0,
+          "text": "To tak jak z tymi naszymi pierogami."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 248.0,
+          "text": "Mając już mąkę, jagody, cukier i tam wszystko inne, co jest potrzebne, nie daje nam to od razu gotowego obiadu."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 252.0,
+          "text": "To są surowe składniki, które trzeba ugotować, trzeba to przyrządzić."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 256.0,
+          "text": "A o jakim przetwarzaniu danych mówimy w przypadku biznesu?"
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 264.0,
+          "text": "Np. powinniśmy mieć połączone dane o działaniach marketingowych, żeby od razu wiedzieć, ile i w co zainwestowaliśmy i jaki to przyniosło efekt."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 270.0,
+          "text": "Z kolei ogromna tabela surowych danych Google Analytics, powinna być podzielona na mniejsze części, aby łatwiej było wyciągać z niej informacje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 270.0,
+      "end_seconds": 360.0,
+      "start_time": "00:04:30",
+      "end_time": "00:06:00",
+      "text": "Albo dane o klientach z naszej bazy CRM powinny być połączone ze źródłem i kosztem ich pozyskania z innych systemów. Możliwości mamy bardzo, bardzo dużo. Dlatego budując hurtownię danych, najpierw zbieramy dane w jednym miejscu, a następnie je przetwarzamy. Zbieramy składniki i gotujemy obiad. Ale to jeszcze nie koniec. Z tych danych trzeba przecież jakoś skorzystać. I tutaj przechodzimy do tematu wizualizacji. Potrzebny jest raport. To tak jakbyśmy zamówili jedzenie w restauracji, zostało ono przygotowane, ale nikt go nie dostarczył nam do stolika. Dane w tabelach, które przechowujemy w chmurze, nawet jak są już przygotowane i gotowe, muszą zostać stamtąd wyciągnięte i pokazane jakoś światu. Z jednej strony, żeby wyciągnąć dane, nikt przecież nie będzie logował się za każdym razem do całego tego interfejsu narzędzi chmurowych, na przykład Google Clouda. A z drugiej, trzeba pamiętać, że wszystkie przechowywane dane są w postaci tabel. Nie znajdziemy tam wykresów liniowych, jakichś podsumowań, słupków itd. Dlatego tym ostatnim krokiem jest zrobienie raportu. I tutaj najlepiej skorzystać z narzędzia, które daje nam pełną swobodę wizualizacji danych, np. Looker Studio. Chodzi o to, że każda firma jest inna, każda ma inne potrzeby tego, co i jak chce raportować. Co więcej, każdy pracownik może mieć inne potrzeby. Dlatego żadne gotowe szablony, których nie możemy dopasować do siebie, w praktyce się nie sprawdzą. Dane muszą być uwolnione. To my sami mamy decydować, co potrzebujemy i jak chcemy to widzieć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 278.0,
+          "text": "Albo dane o klientach z naszej bazy CRM powinny być połączone ze źródłem i kosztem ich pozyskania z innych systemów."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 281.0,
+          "text": "Możliwości mamy bardzo, bardzo dużo."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 286.0,
+          "text": "Dlatego budując hurtownię danych, najpierw zbieramy dane w jednym miejscu, a następnie je przetwarzamy."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 289.0,
+          "text": "Zbieramy składniki i gotujemy obiad."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 290.0,
+          "text": "Ale to jeszcze nie koniec."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 292.0,
+          "text": "Z tych danych trzeba przecież jakoś skorzystać."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 294.0,
+          "text": "I tutaj przechodzimy do tematu wizualizacji."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 296.0,
+          "text": "Potrzebny jest raport."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 302.0,
+          "text": "To tak jakbyśmy zamówili jedzenie w restauracji, zostało ono przygotowane, ale nikt go nie dostarczył nam do stolika."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 312.0,
+          "text": "Dane w tabelach, które przechowujemy w chmurze, nawet jak są już przygotowane i gotowe, muszą zostać stamtąd wyciągnięte i pokazane jakoś światu."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 321.0,
+          "text": "Z jednej strony, żeby wyciągnąć dane, nikt przecież nie będzie logował się za każdym razem do całego tego interfejsu narzędzi chmurowych, na przykład Google Clouda."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 326.0,
+          "text": "A z drugiej, trzeba pamiętać, że wszystkie przechowywane dane są w postaci tabel."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 330.0,
+          "text": "Nie znajdziemy tam wykresów liniowych, jakichś podsumowań, słupków itd."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 333.0,
+          "text": "Dlatego tym ostatnim krokiem jest zrobienie raportu."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 340.0,
+          "text": "I tutaj najlepiej skorzystać z narzędzia, które daje nam pełną swobodę wizualizacji danych, np. Looker Studio."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 345.0,
+          "text": "Chodzi o to, że każda firma jest inna, każda ma inne potrzeby tego, co i jak chce raportować."
+        },
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 348.0,
+          "text": "Co więcej, każdy pracownik może mieć inne potrzeby."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 353.0,
+          "text": "Dlatego żadne gotowe szablony, których nie możemy dopasować do siebie, w praktyce się nie sprawdzą."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 356.0,
+          "text": "Dane muszą być uwolnione."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 360.0,
+          "text": "To my sami mamy decydować, co potrzebujemy i jak chcemy to widzieć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 360.0,
+      "end_seconds": 414.0,
+      "start_time": "00:06:00",
+      "end_time": "00:06:54",
+      "text": "Czyli podsumowując, hurtownia danych jest miejscem w chmurze, gdzie dane z naszych systemów są automatycznie przesyłane i przetwarzane, tak abyśmy później mogli z tych danych skorzystać, tworząc raporty lub przesyłając je dalej do systemów marketingowych. Na sam koniec zwrócę jeszcze uwagę na jedną rzecz, która pokazuje jaką przewagę konkurencyjną daje dobra hurtownia danych. Jeżeli wszystko działa poprawnie, to dane w naszym systemie powinny być zbierane na bieżąco i odświeżane nawet co godzinę. Pomyśl, jaką daje to możliwość podejmowania szybkich decyzji w biznesie czy optymalizacji kampanii. Brzmi dobrze, prawda? To teraz, gdy już wiesz, czym jest hurtownia danych i jaką potęgę w sobie kryje, pojawia się kluczowe pytanie, które powinniśmy sobie zadać. Czy akurat my potrzebujemy już hurtowni danych? Odpowiedzmy sobie na to w kolejnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 375.0,
+          "text": "Czyli podsumowując, hurtownia danych jest miejscem w chmurze, gdzie dane z naszych systemów są automatycznie przesyłane i przetwarzane, tak abyśmy później mogli z tych danych skorzystać, tworząc raporty lub przesyłając je dalej do systemów marketingowych."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 382.0,
+          "text": "Na sam koniec zwrócę jeszcze uwagę na jedną rzecz, która pokazuje jaką przewagę konkurencyjną daje dobra hurtownia danych."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 389.0,
+          "text": "Jeżeli wszystko działa poprawnie, to dane w naszym systemie powinny być zbierane na bieżąco i odświeżane nawet co godzinę."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 395.0,
+          "text": "Pomyśl, jaką daje to możliwość podejmowania szybkich decyzji w biznesie czy optymalizacji kampanii."
+        },
+        {
+          "start_seconds": 395.0,
+          "end_seconds": 397.0,
+          "text": "Brzmi dobrze, prawda?"
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 405.0,
+          "text": "To teraz, gdy już wiesz, czym jest hurtownia danych i jaką potęgę w sobie kryje, pojawia się kluczowe pytanie, które powinniśmy sobie zadać."
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 409.0,
+          "text": "Czy akurat my potrzebujemy już hurtowni danych?"
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 414.0,
+          "text": "Odpowiedzmy sobie na to w kolejnej lekcji."
+        }
+      ]
+    }
+  ]
+}

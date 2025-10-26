@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Zarządzanie projektami AI",
+    "video_name": "Cykl życia projeku AI_ Wytrenuj model.txt",
+    "chunks_number": 3,
+    "segments_source_count": 37
+  },
+  "chunking_config": {
+    "initial_segments": 37,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Czas na moment, na który wszyscy czekają. Trenowanie modelu AI. To tutaj maszyna zaczyna uczyć się na podstawie dostarczonych danych i dostosowywać swoje predykcje. Zbyt skomplikowane modele na samym początku. Wiele zespołów od razu chce trenować wielowarstwowe sieci neuronowe, myśląc, że im bardziej zaawansowany model, tym lepiej. A prawda jest zupełnie inna. Zamiast zaczynać od czegoś, co jest czarną skrzynką, lepiej podejść do tego metodycznie. Na początek proste modele. Regresja liniowa, drzewa decyzyjne, proste sieci neuronowe. Bo dzięki nim możemy szybko zrozumieć, czy nasze dane faktycznie pozwalają przewidzieć to, na czym nam zależy. To jest zasada Minimum Viable Model, MVM. Tak jak w startupach mówi się o Minimum Viable Product, czyli najprostszej wersji produktu, który pozwala sprawdzić, czy coś w ogóle ma sens. Tak samo w AI zaczynamy od modelu, który jest łatwy do interpretacji i tani do wdrożenia. Co daje nam MVM? Trzy kluczowe rzeczy, które pozwalają nam uniknąć błędnych inwestycji czasu i zasobów. Po pierwsze, sprawdzamy jakość danych, zanim zainwestujemy w bardziej skomplikowane modele. Jeśli dane są niekompletne, zawierają błędy, są niespójne lub nie mają wystarczającej liczby istotnych cech, nawet najlepszy model nie przyniesie wartości. Na tym etapie możemy zobaczyć, czy dane faktycznie niosą wartość predykcyjną i czy wymagają dodatkowego przetworzenia, np. uzupełnienia brakujących wartości, standaryzacji formatów czy lepszego opisu zmiennych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Czas na moment, na który wszyscy czekają."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 10.0,
+          "text": "Trenowanie modelu AI."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 18.0,
+          "text": "To tutaj maszyna zaczyna uczyć się na podstawie dostarczonych danych i dostosowywać swoje predykcje."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 21.0,
+          "text": "Zbyt skomplikowane modele na samym początku."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 28.0,
+          "text": "Wiele zespołów od razu chce trenować wielowarstwowe sieci neuronowe, myśląc, że im bardziej zaawansowany model, tym lepiej."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 30.0,
+          "text": "A prawda jest zupełnie inna."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 36.0,
+          "text": "Zamiast zaczynać od czegoś, co jest czarną skrzynką, lepiej podejść do tego metodycznie. Na początek proste modele."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 41.0,
+          "text": "Regresja liniowa, drzewa decyzyjne, proste sieci neuronowe."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 47.0,
+          "text": "Bo dzięki nim możemy szybko zrozumieć, czy nasze dane faktycznie pozwalają przewidzieć to, na czym nam zależy."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 50.0,
+          "text": "To jest zasada Minimum Viable Model, MVM."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 58.0,
+          "text": "Tak jak w startupach mówi się o Minimum Viable Product, czyli najprostszej wersji produktu, który pozwala sprawdzić, czy coś w ogóle ma sens."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 64.0,
+          "text": "Tak samo w AI zaczynamy od modelu, który jest łatwy do interpretacji i tani do wdrożenia."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 66.0,
+          "text": "Co daje nam MVM?"
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 71.0,
+          "text": "Trzy kluczowe rzeczy, które pozwalają nam uniknąć błędnych inwestycji czasu i zasobów."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 75.0,
+          "text": "Po pierwsze, sprawdzamy jakość danych, zanim zainwestujemy w bardziej skomplikowane modele."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 83.0,
+          "text": "Jeśli dane są niekompletne, zawierają błędy, są niespójne lub nie mają wystarczającej liczby istotnych cech, nawet najlepszy model nie przyniesie wartości."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 96.0,
+          "text": "Na tym etapie możemy zobaczyć, czy dane faktycznie niosą wartość predykcyjną i czy wymagają dodatkowego przetworzenia, np. uzupełnienia brakujących wartości, standaryzacji formatów czy lepszego opisu zmiennych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:02",
+      "text": "Po drugie, MVM pozwala nam zrozumieć, jakie czynniki najmocniej wpływają na predykcję. AI często postrzegane jest jako czarna skrzynka, ale na początkowym etapie kluczowe jest zrozumienie mechanizmów decyzyjnych modelu. Może się okazać, że zmienne, które uznawaliśmy za istotne, w rzeczywistości nie mają dużego wpływu, a za prognozy odpowiadają inne, mniej oczywiste cechy. Jeśli np. budujemy model oceniający ryzyko kredytowe, możemy odkryć, że historia kredytowa jest mniej istotna niż poziom miesięcznych wydatków klienta. Taka wiedza jest bezcenna zarówno dla ulepszania modelu, jak i dla biznesu. Po trzecie, MVM pozwala nam ocenić, czy dalsze prace mają sens i czy predykcja jest w ogóle możliwa. Nie wszystkie problemy da się skutecznie rozwiązać za pomocą AI, a czasami zależności w danych są zbyt chaotyczne lub niestabilne. Jeśli na etapie prostego modelu widzimy, że nie ma żadnej wyraźnej struktury w danych, to wdrażanie bardziej zaawansowanych metod nie zmieni sytuacji. Przykładowo, jeśli próbujemy przewidzieć zachowanie rynku finansowego i okazuje się, że dane nie dają żadnej powtarzalnej informacji, nie ma sensu inwestować w kosztowne modele deep learningowe. Dzięki minimum viable model możemy więc podjąć decyzję, czy idziemy dalej i udoskonalamy model, czy może lepiej zatrzymać projekt na tym etapie i poszukać innego podejścia. To szybkie, tanie i efektywne narzędzie do testowania realnej wartości AI w biznesie. I jeszcze jedno. Proces trenowania modelu to nie black box.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 101.0,
+          "text": "Po drugie, MVM pozwala nam zrozumieć, jakie czynniki najmocniej wpływają na predykcję."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 109.0,
+          "text": "AI często postrzegane jest jako czarna skrzynka, ale na początkowym etapie kluczowe jest zrozumienie mechanizmów decyzyjnych modelu."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 118.0,
+          "text": "Może się okazać, że zmienne, które uznawaliśmy za istotne, w rzeczywistości nie mają dużego wpływu, a za prognozy odpowiadają inne, mniej oczywiste cechy."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 125.0,
+          "text": "Jeśli np. budujemy model oceniający ryzyko kredytowe, możemy odkryć, że historia kredytowa jest mniej istotna niż poziom miesięcznych wydatków klienta."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 130.0,
+          "text": "Taka wiedza jest bezcenna zarówno dla ulepszania modelu, jak i dla biznesu."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 136.0,
+          "text": "Po trzecie, MVM pozwala nam ocenić, czy dalsze prace mają sens i czy predykcja jest w ogóle możliwa."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 143.0,
+          "text": "Nie wszystkie problemy da się skutecznie rozwiązać za pomocą AI, a czasami zależności w danych są zbyt chaotyczne lub niestabilne."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 151.0,
+          "text": "Jeśli na etapie prostego modelu widzimy, że nie ma żadnej wyraźnej struktury w danych, to wdrażanie bardziej zaawansowanych metod nie zmieni sytuacji."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 162.0,
+          "text": "Przykładowo, jeśli próbujemy przewidzieć zachowanie rynku finansowego i okazuje się, że dane nie dają żadnej powtarzalnej informacji, nie ma sensu inwestować w kosztowne modele deep learningowe."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 172.0,
+          "text": "Dzięki minimum viable model możemy więc podjąć decyzję, czy idziemy dalej i udoskonalamy model, czy może lepiej zatrzymać projekt na tym etapie i poszukać innego podejścia."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 178.0,
+          "text": "To szybkie, tanie i efektywne narzędzie do testowania realnej wartości AI w biznesie."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 179.0,
+          "text": "I jeszcze jedno."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 182.0,
+          "text": "Proces trenowania modelu to nie black box."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 216.0,
+      "start_time": "00:03:02",
+      "end_time": "00:03:36",
+      "text": "Często ludzie spoza zespołu data science traktują AI jak magię. Wkładasz dane, czekasz, potem masz wyniki. Trenowanie modelu to proces, który wymaga zaangażowania nie tylko technicznych ekspertów, ale też ludzi z biznesu. Bo to oni wiedzą, czy model faktycznie odpowiada na potrzeby firmy. Podsumowując, nie zaczynajmy od najtrudniejszego. Zacznijmy od prostego modelu, który można łatwo zrozumieć, a potem stopniowo go rozwijajmy. To nie tylko oszczędność czasu i pieniędzy, ale też najlepszy sposób na zbudowanie AI, które faktycznie działa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 187.0,
+          "text": "Często ludzie spoza zespołu data science traktują AI jak magię."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 191.0,
+          "text": "Wkładasz dane, czekasz, potem masz wyniki."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 198.0,
+          "text": "Trenowanie modelu to proces, który wymaga zaangażowania nie tylko technicznych ekspertów, ale też ludzi z biznesu."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 203.0,
+          "text": "Bo to oni wiedzą, czy model faktycznie odpowiada na potrzeby firmy."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 206.0,
+          "text": "Podsumowując, nie zaczynajmy od najtrudniejszego."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 211.0,
+          "text": "Zacznijmy od prostego modelu, który można łatwo zrozumieć, a potem stopniowo go rozwijajmy."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 216.0,
+          "text": "To nie tylko oszczędność czasu i pieniędzy, ale też najlepszy sposób na zbudowanie AI, które faktycznie działa."
+        }
+      ]
+    }
+  ]
+}

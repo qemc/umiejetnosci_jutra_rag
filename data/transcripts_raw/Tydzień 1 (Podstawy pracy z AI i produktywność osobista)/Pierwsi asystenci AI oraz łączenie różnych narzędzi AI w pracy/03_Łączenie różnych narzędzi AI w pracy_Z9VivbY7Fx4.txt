@@ -1,0 +1,181 @@
+00:05 Za wami solidna porcja materiału,
+00:08 prezentująca możliwości różnych narzędzi AI.
+00:11 - Każde z nich samodzielnie,
+w oderwaniu od siebie,
+00:14 z pewnością może wnieść dodatkową wartość
+00:16 i zwiększyć waszą produktywność
+w konkretnych zadaniach.
+00:19 Ale jak wyciągnąć
+z nich jeszcze więcej dla siebie?
+00:22 - Spróbujmy połączyć je,
+w przypadku konkretnego zadania.
+00:27 - Co to znaczy w praktyce?
+00:28 Zacznijmy od scenariusza,
+który znam aż za dobrze.
+00:31 Jest godzina 17 i dowiadujemy się,
+że jutro o 9 rano mamy spotkanie z klientem,
+00:37 na temat którego jeszcze nie znamy.
+00:38 Presja, stres, mało czasu.
+00:40 Jak możemy podejść
+do takiego spotkania niespodzianki?
+00:44 Zrobimy to w trzech krokach.
+00:46 Po pierwsze – zbieranie danych.
+00:48 Zaczynamy od Deep Research,
+00:50 by zebrać kompleksowe dane
+i raporty na dany temat.
+01:00 - Krok drugi to tworzenie bazy wiedzy.
+01:03 Wyniki i linki wrzucamy do Notebooka LM,
+01:06 tworząc naszą osobistą,
+interaktywną bazę wiedzy.
+01:10 Możemy zadawać jej pytania
+i błyskawicznie wyciągać kluczowe wnioski.
+01:15 Możemy też odsłuchać je w krótkim podcaście,
+aby zrozumieć to, co najistotniejsze.
+01:20 Taką bazę wiedzy możemy potem rozbudowywać,
+jeśli spotkanie okaże się sukcesem
+01:25 i dalej będziemy pracować z nowym klientem.
+01:28 Możemy też zabrać ją ze sobą na spotkanie,
+aby była naszym bieżącym wsparciem.
+01:34 - I w końcu krok trzeci,
+czyli symulacja i trening.
+01:37 Z kluczowymi wnioskami
+przechodzimy do narzędzia AI Studio,
+01:41 aby przeprowadzić symulację rozmowy.
+01:43 AI Studio to platforma,
+która ułatwia tworzenie i eksperymentowanie
+01:47 z modelami sztucznej inteligencji,
+w szczególności z rodziny Gemini.
+01:52 - Jak to zrobić?
+01:53 Po wejściu na stronę AI Studio,
+po lewej stronie ekranu wybieramy stream.
+01:59 Wklejamy kontekst
+i prosimy AI, aby odegrało rolę klienta
+02:04 i przeprowadziło z nami symulację
+jutrzejszego spotkania w ramach konwersacji.
+02:09 Możemy przećwiczyć odpowiedzi na trudne pytania
+02:13 i zbić potencjalne obiekcje.
+02:15 Klikamy „talk” i rozmawiamy.
+02:18 Możemy rozmawiać po polsku lub po angielsku.
+02:21 Sprawdźmy to.
+02:24 - Dzień dobry.
+Miło mi, że znaleźliście Państwo czas na rozmowę.
+02:28 Tak, jak wspominałem,
+w naszej firmie bardzo mocno myślimy
+02:31 o wykorzystaniu AI w naszym e-commerce.
+02:33 I zależy nam,
+żeby być na bieżąco z najnowszymi trendami,
+02:36 zwłaszcza w branży sportowej,
+02:37 bo jak wiadomo,
+u nas dynamika zmian jest ogromna
+02:41 i musimy nadążać za oczekiwaniami klientów.
+02:43 Dlatego chcieliśmy porozmawiać z Państwem,
+żeby lepiej zrozumieć,
+02:46 jak AI może pomóc nam
+w budowaniu przewagi konkurencyjnej
+02:50 i jeszcze lepiej odpowiadać
+na potrzeby naszych sportowców
+02:52 i aktywnych ludzi.
+02:55 - Jakie są najważniejsze pytania,
+jakie mógłbyś mi zadać jako klient?
+02:59 - Chętnie zadam pytania.
+03:01 Zastanawiam się na przykład,
+jakie konkretnie rozwiązania AI
+03:05 cieszą się teraz
+największą popularnością w branży sportowej
+03:07 i przynoszą najlepsze rezultaty.
+03:09 - Ja dokładnie w taki sposób przygotowuję się
+do prowadzenia rozmów podcastowych.
+03:13 Dzięki takiemu procesowi przed prawdziwą rozmową
+mentalnie odbyłem ją już kilka razy.
+03:19 Tym samym lęk i niepewność znikają,
+a zastępuje je spokój i dobre przygotowanie.
+03:25 - Tę samą logikę
+możemy zastosować do treningu umiejętności.
+03:30 Pomyślcie o tym w kontekście biznesowym.
+03:33 Jak mogłoby to wyglądać
+w przypadku działu sprzedaży?
+03:36 Możecie stworzyć
+szczegółowe persony Waszych klientów,
+03:40 na przykład Tomasz,
+sceptyczny dyrektor IT,
+03:42 czy Anna,
+analityczna szefowa marketingu.
+03:45 A potem trenować z AI
+różne scenariusze rozmów dla każdej z tych osób.
+03:51 - I teraz na koniec,
+bonusowe funkcjonalności,
+03:54 które możecie znaleźć w aplikacji Gemini,
+03:56 a które mogą pomóc Wam
+zwiększyć Waszą produktywność.
+03:59 Natomiast uwaga,
+tutaj ważne będzie włączenie rozszerzenia
+04:03 połączenia z aplikacjami Google Workspace,
+czyli Kalendarzem Google czy Gmail.
+04:08 To, co być może widzieliście już
+w poprzedniej lekcji.
+04:10 - Wyobraźcie sobie taki scenariusz.
+04:13 Jesteście w drodze,
+z dala od komputera
+04:15 i nagle wpada Wam do głowy
+genialny pomysł lub seria zadań.
+04:20 Zanim zdążycie je zapisać,
+może Wam to zupełnie umknąć.
+04:25 Jeśli macie telefon z Androidem,
+wywołujecie Gemini Live
+04:29 i prosicie o dodanie spotkania do Kalendarza
+04:32 lub przypomnienia, jeśli akurat w tym momencie
+o czymś wam się przypomniało,
+04:38 a nie chcecie tego wpisywać ręcznie.
+04:40 - OK, sprawdźcie to w praktyce.
+04:42 Wywołuję Gemini Live,
+u mnie jest on akurat dostępny pod przyciskiem
+04:46 i mówię…
+04:49 Cześć Gemini,
+mam straszną gonitwę myśli.
+04:52 Muszę jutro zrobić kilka zadań
+i będę chciał, żebyś mnie wysłuchał
+04:54 i pomógł mi to uporządkować,
+a następnie wskazał,
+04:57 co jest najważniejszym priorytetem
+i od czego mam zacząć mój dzień.
+05:00 A więc muszę jutro zadzwonić do mechanika,
+05:02 żeby omówić
+termin oddania samochodu na przyszły tydzień.
+05:05 Dodatkowo muszę
+w końcu stworzyć tę strategię na social media,
+05:09 przygotować się na rozmowę podcastową,
+którą będę prowadził w przyszłym tygodniu,
+05:13 no i jeszcze muszę
+lepiej zorganizować swoje cele na kwartał.
+05:17 więc podaj mi priorytety,
+co mam jutro zrobić, w jakiej kolejności.
+05:24 - Jasne, pomogę Ci to uporządkować.
+05:27 Z Twoich zadań wynika, że absolutnym priorytetem
+jest jutro rano zadzwonić do mechanika.
+05:32 Następnie bardzo ważna jest rozmowa na podcast.
+05:35 Po tych dwóch zadaniach powinieneś zająć się
+przygotowaniem strategii na social media,
+05:40 a na końcu, jeśli starczy Ci czasu,
+05:43 zaktualizować wiedzę
+o promptach do generowania wideo.
+05:48 - Dobra, to teraz dodaj mi
+na jutro do Kalendarza na 8 rano,
+05:52 żebym faktycznie zadzwonił do tego mechanika.
+05:54 - Telefon do mechanika jest już dodany
+do Kalendarza na jutro na 8 rano.
+05:58 - Super, a teraz te pozostałe zadania,
+06:00 utwórz mi z nich notatkę
+„Moje priorytety na jutro”.
+06:08 - Zmieniłem tytuł notatki
+na „Priorytety na jutro”.
+06:11 - Super, dzięki.
+06:12 - Jak widzicie,
+często gdy jesteście w biegu,
+06:15 warto potraktować AI jak asystenta,
+z którym na głos możecie uporządkować różne myśli.
+06:21 Na przykład z pomocą Gemini Live.
+06:24 - A teraz spróbujcie wypróbować to samodzielnie
+06:27 i poproście AI, aby zamiast podawać
+Wam informacje, pomogło Wam je uporządkować.
+06:32 Dzięki.
+- I powodzenia.

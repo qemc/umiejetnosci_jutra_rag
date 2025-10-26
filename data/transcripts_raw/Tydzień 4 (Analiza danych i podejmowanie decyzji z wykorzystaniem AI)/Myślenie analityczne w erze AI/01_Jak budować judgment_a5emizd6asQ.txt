@@ -1,0 +1,441 @@
+00:06 Witajcie!
+00:07 Nawet nie wiecie, jak się cieszę,
+że się spotykamy na tym wyjątkowym kursie.
+00:12 Szczerze gratuluję Wam
+pozytywnego przyjęcia do naszego programu
+00:16 i mam nadzieję,
+że emocje już opadły po rekrutacji,
+00:19 bo przed nami jest bardzo intensywny czas teraz.
+00:22 Wszyscy właśnie wsiedliśmy do pociągu,
+który pędzi w kierunku tak zwanego świata jutra.
+00:27 I tym razem naprawdę, mimo że jestem zawsze
+sceptyczny do takich górnolotnych stwierdzeń,
+00:33 ale określenie świat jutra
+00:35 wygląda w tym przypadku
+jak nieprzesadzone stwierdzenie.
+00:39 Ten nowy świat, świat ludzi,
+którzy będą wykorzystywać na co dzień
+00:44 sztuczną inteligencję
+w prawie każdym aspekcie życia,
+00:47 może być naprawdę fascynujący,
+00:50 ale jest jeden warunek podstawowy.
+00:54 Ludzie muszą najpierw posiadać odpowiednią wiedzę,
+00:57 żeby się do tego
+nowego świata odpowiednio przygotować.
+01:01 No i właśnie tak wygląda mi dzisiaj,
+że to my właśnie będziemy tymi ludźmi.
+01:07 Ale co mam na myśli mówiąc przygotować?
+01:10 Więc chodzi mi tutaj nie tylko
+o zrozumienie, jak działa sztuczna inteligencja,
+01:15 czy poznanie jej możliwości,
+01:18 ale chyba co najważniejsze nauczenie się
+korzystania z niej w sposób systemowy.
+01:27 A co to znaczy dla nas systemowy?
+01:30 Systemowe wykorzystanie to wykorzystanie AI
+w sposób ustrukturyzowany i zorganizowany
+01:36 z logiczną sekwencją działań,
+01:38 tak aby wszystko co robimy,
+przybliżało nas szybciej i efektywniej
+01:43 do wcześniej jasno określonych celów.
+01:46 Może trochę skomplikowana ta definicja,
+ale dla mnie to po prostu pełne zrozumienie
+01:52 i umiejętność zastosowania odpowiednich narzędzi
+AI w konkretnych miejscach w organizacji
+01:58 i naszych sytuacjach życiowych,
+02:00 aby sztuczna inteligencja
+spełniała nasze założone cele.
+02:05 No i jeszcze jedno,
+co także jest tutaj bardzo istotne.
+02:09 Musimy wiedzieć,
+jak pracować z tą technologią w taki sposób,
+02:13 aby móc jak najefektywniej wykorzystać
+nasze naturalne ludzkie umiejętności i talenty,
+02:19 których maszyny nie mają
+i długo jeszcze mieć nie będą.
+02:24 No właśnie, AI to dziś synonim
+postępu, innowacji czy przyszłości, prawda?
+02:30 Słyszymy i oglądamy często
+filmiki o samojezdnych samochodach,
+02:34 wirtualnych asystentach, algorytmach,
+które diagnozują choroby lepiej niż lekarze.
+02:40 To wszystko brzmi niesamowicie, prawda?
+02:43 Ale czy AI tak naprawdę
+to jakaś nowa magia, nowa sezonowa moda?
+02:48 No absolutnie nie.
+02:49 W rzeczywistości sztuczna inteligencja
+jest z nami już ładnych parę lat
+02:56 i wiele firm wykorzystuje tę technologię
+w bardzo zaawansowany sposób.
+03:00 Mamy takie znane przykłady firm,
+jak chociażby PathAI,
+03:06 firma, która wykorzystuje uczenie maszynowe
+do poprawy dokładności diagnozowania raka
+03:11 i opracowania nowych terapii.
+03:13 Na przykład firma Taranis,
+która wykorzystuje AI do identyfikacji chorób
+03:19 i szkodników roślin na podstawie zdjęć z dronów,
+03:22 co umożliwia
+szybką reakcję i minimalizację strat.
+03:26 Lub na przykład system AlphaFold
+opracowany przez DeepMind,
+03:31 który przewiduje
+strukturę białek z dużą dokładnością,
+03:34 co ma przełomowe znaczenie
+dla badań nad lekami i chorobami.
+03:38 Z kolei my w Google też korzystamy szeroko
+z dobrodziejstw sztucznej inteligencji
+03:44 od paru lat.
+03:45 Na przykład do poprawy efektywności
+naszych produktów i usług,
+03:49 takich jak wyszukiwarka,
+Mapy Google, czy program reklamowy Google Ads,
+03:54 no i wiele innych.
+03:55 Dzięki chociażby uczeniu maszynowemu
+03:58 oszczędzamy też masę energii
+na zasilanie serwerów na całym świecie.
+04:02 To są oszczędności niespotykane nigdy wcześniej,
+04:05 dochodzące do 40% w porównaniu
+do standardowych metod zarządzania energią.
+04:10 Jak widziałem wyniki tej optymalizacji,
+to naprawdę byłem pod ogromnym wrażeniem,
+04:15 bo wydawało się to praktycznie niemożliwe.
+04:16 No a jednak się wydarzyło.
+04:18 Więc AI to jest świetna technologia,
+04:20 która potrafi działać cuda,
+ale ma też ciemniejsze strony.
+04:25 Odkąd światu zostały zaprezentowane
+pierwsze tzw. czaty AI,
+04:30 cała ludzkość otrzymała nagle
+dostęp do bardzo potężnego narzędzia,
+04:34 które nie zawsze działa
+jakby tego oczekiwali użytkownicy.
+04:39 Zwłaszcza ci, co wiedzę o tej technologii czerpali
+przede wszystkim z filmów science fiction.
+04:45 Prawdą jest też to, że trochę jest tak,
+04:49 jak często określa się pewien okres
+przy okazji wypuszczania nowego modelu samochodu,
+04:55 czyli tzw. choroby wieku dziecięcego.
+04:59 To trochę też tak można powiedzieć
+o początkach szerokiego zastosowania
+05:04 sztucznej inteligencji
+przez miliony ludzi na całym świecie.
+05:08 Każdy, kto trochę interesował się rozwojem
+i bieżącymi nowinkami ze sfery AI,
+05:14 słyszał albo widział
+przykłady niedoskonałości tej technologii,
+05:18 takie jak chociażby
+generowanie grafiki z ludźmi o siedmiu palcach
+05:21 i łyżwami zamiast stóp.
+05:23 Albo publikowanie radykalnych postów
+i totalnych głupot w mediach społecznościowych,
+05:29 mylenie Shreka z Mona Lisą
+05:32 czy dzielenie się wynikami meczów,
+które jeszcze się nie odbyły itd.
+05:37 Takie przykłady mogły powodować tworzenie się
+05:40 pewnych subiektywnych
+opinii o sztucznej inteligencji,
+05:42 w kontrze do naszych rozbujałych oczekiwań,
+co do tej technologii,
+05:47 na bazie właśnie fikcji
+lub filmów science fiction.
+05:50 Każdy pewnie się trochę
+w pewnym momencie na tym też złapał, prawda?
+05:54 W tym miejscu musimy sobie jasno powiedzieć.
+05:57 AI to przede wszystkim narzędzie.
+05:59 Potężne, o wszechstronnym zastosowaniu,
+ale jednak tylko narzędzie.
+06:04 Tak jak młotek nie zbuduje sam domu,
+06:07 tak AI nie rozwiąże sama wszystkich
+naszych problemów osobistych i biznesowych.
+06:14 Podoba mi się tutaj analogia,
+06:16 w której brak umiejętności
+przy wykorzystaniu łopatki piaskownicy,
+06:19 nie narobi może wielu szkód,
+ale też nie umożliwi budowy wieżowca.
+06:23 Ale jeśli już weźmiemy do budowy wielką koparkę,
+06:26 to można nie tylko zbudować coś dużego,
+ale też, jeżeli jest brak umiejętności,
+06:31 przeszkolenia i doświadczenia
+w wykorzystaniu takiego narzędzia,
+06:34 to można narobić wielu wymiernych szkód.
+06:37 I to jest coś,
+z czym mamy właśnie do czynienia w obecnym czasie.
+06:41 Do efektywnego wykorzystania AI
+potrzebujemy oprócz wiedzy i kreatywności,
+06:46 czegoś, co jest tutaj szczególnie istotne.
+06:49 Nazywam to umiejętnością analitycznego myślenia,
+06:53 bo ta właśnie umiejętność
+szczególnie pozwoli nam okiełznać moc AI,
+06:58 wykorzystać jej potencjał i przekuć
+jej wykorzystanie w sukces osobisty lub zawodowy.
+07:04 Inaczej to ujmując, to nasze poukładane myślenie
+o otaczającym nas świecie
+07:09 i interpretacji zdarzeń i informacji,
+które do nas docierają,
+07:13 będzie naszą przewagą.
+07:15 AI nas w tym nie wyręczy.
+07:18 Analityczne myślenie zawsze było
+bardzo wartościową umiejętnością,
+07:22 ale teraz jest w świecie AI
+jeszcze bardziej krytyczną umiejętnością.
+07:26 Dlatego myśląc o AI,
+często można spotkać takie opinie.
+07:31 To nie AI zmieni branżę,
+07:33 ale to eksperci
+z branży wykorzystującej AI to zrobią.
+07:36 To nie AI zabierze komuś pracę,
+07:39 ale to ludzie korzystający z AI
+będą mieć więcej pracy.
+07:44 To nie AI dostanie Oscara,
+ale reżyserzy wykorzystujący AI.
+07:49 W końcu prawie każdy, kto będzie chciał,
+będzie miał dostęp do sztucznej inteligencji.
+07:53 To, co będzie przewagą konkurencyjną,
+to będą właśnie te umiejętności jutra,
+07:59 czyli umiejętności pracy z AI
+i wykorzystywanie jej do osiągania jasnych celów.
+08:05 Do tego będzie nam potrzebna
+umiejętność zadawania właściwych pytań,
+08:08 krytyczna ocena odpowiedzi
+08:10 i odpowiednie działanie
+na podstawie naszego zdrowego osądu.
+08:15 To właśnie jednym słowem to,
+co nazywam umiejętnością analitycznego myślenia.
+08:21 O myśleniu analitycznym obiecuję,
+08:23 że będziemy więcej mówić
+także w dalszych częściach tego kursu,
+08:28 aby każdy uczestnik wiedział,
+jak tę umiejętność nabyć, wyćwiczyć i doskonalić.
+08:34 Z kolei, jeśli przejdziemy
+do kwestii zawodowych i biznesowych,
+08:37 to AI będzie miała jeszcze większy wpływ
+na kondycję biznesów czy firm.
+08:42 Według wszelkich przewidywań
+w budowie przewagi konkurencyjnej
+08:46 będzie miało znaczenie nie walka ceną
+czy chociażby tylko jakością produktu,
+08:52 ale dostarczanie klientowi
+tak zwanej całościowej wartości.
+08:57 Całościowa wartość
+to nie tylko cena, jakość czy obsługa klienta.
+09:01 To całościowe doświadczenie klienta
+09:04 od samego początku ścieżki zakupowej
+09:06 przez nazywanie potrzeby,
+podejmowanie decyzji o zakupie,
+09:11 aż do doświadczeń posprzedażowych z daną firmą.
+09:15 Takie budowanie ogólnego doświadczenia wartości
+09:19 wymaga specjalnego
+podejścia firmy do prowadzenia biznesu.
+09:23 Tutaj szczególnie kluczowe znaczenie
+ma właśnie kreatywność,
+09:28 zwiększenie produktywności oraz efektywności
+09:31 przez trafniejsze
+wykorzystanie wiedzy o klientach,
+09:34 ich potrzebach i wiedzy o rynku.
+09:38 W tych wszystkich obszarach sztuczna inteligencja
+może być bardzo ważnym czynnikiem wspierającym,
+09:45 który pomoże nam budować
+przewagę nad konkurentami na rynku,
+09:49 ale nie zrobi tego sama.
+09:51 To my będziemy musieli
+nie tylko umieć pracować z tym narzędziem,
+09:55 podejmować finalne decyzje,
+ale przede wszystkim użyć kreatywności,
+10:00 aby nadać unikalności swoim produktom czy usługom,
+co pozwoli nam na wyróżnienie się na rynku.
+10:08 Sztuczna inteligencja sama za nas
+walki konkurencyjnej na rynku nie wygra.
+10:14 Weźmy na przykład kwestie
+związane z działaniami marketingowymi.
+10:17 Chyba dla każdego jasnym jest,
+że każda firma, nieważne jaka,
+10:21 musi ciągle pozyskiwać nowych klientów.
+10:24 Jeśli tego nie robi,
+to z czasem po prostu wypada z rynku.
+10:28 Obecnie pewnie wiele osób się ze mną tutaj zgodzi,
+10:32 że jednym z najbardziej efektywnych
+10:34 metod zdobywania klientów
+jest reklama w szeroko pojętym Internecie.
+10:40 No bo właściwie to,
+gdzie się właściwie można reklamować?
+10:45 Gdzie pozyskiwać klientów?
+W telewizji?
+10:47 No dobra, może omińmy ten temat.
+10:50 Ale jeśli mówię o reklamie w Internecie,
+to jednym z najpopularniejszych sposobów reklamy
+10:55 i pozyskiwania klientów jest reklama
+serwowana przez popularne platformy reklamowe,
+11:02 takie jak chociażby Google Ads,
+11:05 które działają na zasadzie
+aukcji powierzchni reklamowych.
+11:08 Na wszystkich tego typu platformach
+zasady i metody pozyskiwania nowych klientów
+11:14 są dostępne dla wszystkich użytkowników
+w takim samym stopniu.
+11:18 Prawie każda firma może założyć konto reklamowe
+11:21 i zacząć się reklamować
+na całym świecie dosłownie w parę minut.
+11:26 Zatem dostęp do technologii
+11:28 nie jest żadnym wyróżnikiem ani czynnikiem
+do budowania przewagi konkurencyjnej, prawda?
+11:33 Kiedy zaczynałem pracę w branży
+marketingu internetowego ponad 15 lat temu,
+11:38 było trochę inaczej.
+11:39 Już sama umiejętność
+zarządzania reklamami na platformach reklamowych
+11:44 tworzyła przewagę nad konkurencją.
+11:45 Odpowiednie tworzenie struktur kampanii,
+zarządzanie interfejsami,
+11:49 próby przechytrzenia
+systemów reklamowych różnymi sztuczkami i trikami
+11:54 to było to, co pozwalało wygrywać z innymi
+walkę o wartościowego użytkownika.
+12:00 Każdy, kto miał chociaż trochę styczności
+z kwestiami marketingu internetowego wie,
+12:06 że te różne dobre praktyki, sztuczki
+i triki pozyskiwane w Internecie.
+12:12 szybko stawały się powszechne
+i nie można było na nich opierać
+12:16 długotrwałych planów
+budowania przewagi konkurencyjnej.
+12:20 Tak naprawdę to do tej pory
+nie byliśmy prawdziwymi marketerami,
+12:24 a byliśmy zarządcami różnych interfejsów,
+przynajmniej ja się tak czułem
+12:29 i z marketingiem według mnie
+miało to co najmniej mało wspólnego.
+12:35 A dla mnie marketing to przede wszystkim 
+powinna być kreatywność.
+12:40 Tak jak w tych słynnych latach 70. w USA,
+12:43 gdzie wielkie agencje reklamowe
+prześcigały się w kreatywności,
+12:47 która miała być
+czynnikiem przewagi do pozyskiwania klientów
+12:51 przez unikalne
+pokazywanie wartości produktu czy usługi.
+12:56 No i właśnie dzięki AI
+wygląda na to, że zataczamy koło
+13:01 i możemy wrócić wreszcie
+do prawdziwego marketingu,
+13:05 gdzie liczy się
+przede wszystkim właśnie ludzka kreatywność,
+13:09 a nie tylko umiejętność poruszania się
+po interfejsach różnych narzędzi.
+13:14 W dobie AI techniczne kwestie
+zarządzania kampaniami reklamowymi
+13:18 już wkrótce będą w pełni zautomatyzowane.
+13:21 Właściwie to już to się dzieje
+trochę na naszych oczach, właściwie nie trochę.
+13:25 Przykładem mogą być tutaj kampanie
+dla aplikacji mobilnych w Google Ads,
+13:30 czy kampanie typu Performance Max w Google.
+13:34 Wśród Was wiem,
+że mamy całkiem spore grono marketingowców,
+13:40 więc wiecie na pewno o czym mówię.
+13:42 Dla tych,
+którzy nie mają z tym doświadczenia,
+13:45 powiem tylko tyle, że w tego rodzaju kampaniach
+13:48 ustawienia kampanii sprowadzają się
+tylko do paru podstawowych kwestii,
+13:52 takich jak ustalenie budżetu,
+ceny jaką jesteśmy w stanie zapłacić
+13:56 za jednego użytkownika czy inny cel kampanii
+13:59 i najważniejsze,
+dodanie odpowiednich kreacji reklamowych
+14:02 i to jest praktycznie wszystko.
+14:04 Resztę wykona za nas sztuczna inteligencja,
+poszukując odpowiednich użytkowników Internetu,
+14:10 najlepiej pasujący do naszych preferencji,
+14:13 no i oferty.
+14:15 No to w takim razie,
+jeżeli mamy taką sytuację,
+14:18 to czym możemy się wyróżnić?
+14:20 Jeśli każdy ma takie same możliwości
+i dostępność tych samych rozwiązań,
+14:25 jest to tak powszechne,
+jak budować przewagę konkurencyjną?
+14:30 Odpowiedź brzmi – trzema kwestiami.
+14:34 Kreatywnością,
+odpowiednim doborem i analizą danych,
+14:39 które mamy lub musimy pozyskać.
+14:41 I trzecie to właśnie
+umiejętności analitycznego myślenia.
+14:46 Zatrzymajmy się na chwilę w tym miejscu,
+bo wspomniałem o danych.
+14:50 Dane w przypadku marketingu są bardzo istotne,
+14:53 ale w przypadku AI
+są o wiele istotniejszym czynnikiem szansy,
+14:58 ale też porażki.
+15:00 Dlaczego?
+15:01 Bo nawet najlepsze algorytmy potrzebują najpierw
+zostać zasilone odpowiednimi informacjami,
+15:06 na podstawie których
+będą analizować sytuację i wyciągać wnioski.
+15:11 Zwróć uwagę tutaj, dane dla sztucznej inteligencji
+to na przykład będą właśnie Twoje zapytania,
+15:18 czyli te tak zwane prompty.
+15:20 Jakość i precyzja Twojego pytania
+15:23 będzie determinowała
+jakość otrzymywanej odpowiedzi.
+15:27 Jakość danych,
+jakie dasz sztucznej inteligencji do pracy,
+15:30 będzie bardzo korelowała
+z jakością i precyzją odpowiedzi.
+15:34 Stare, dobre powiedzenia analityków
+„garbage in, garbage out”,
+15:39 będzie w przypadku sztucznej inteligencji
+działało ze zdwojoną siłą.
+15:44 Jeśli chcemy,
+aby AI wspierało nas w życiu czy biznesie,
+15:47 musimy najpierw zadbać o to,
+15:49 żeby nakarmić ją odpowiednimi
+wysokiej jakości danymi,
+15:52 które pozwolą nam
+na formułowanie odpowiednich hipotez, wniosków
+15:56 i na końcu podejmowanie
+odpowiednich dobrych decyzji.
+16:01 Oczywiście każdy świadomy użytkownik AI
+16:04 po tym kursie będzie mam nadzieję stosował się
+także do jednej ważnej zasady analitycznej,
+16:10 czyli podejrzliwości do wyników.
+16:14 Musimy pamiętać, że mimo danych jakie podamy
+sztucznej inteligencji do analizy czy wnioskowania
+16:21 to jest parę pułapek, na które musimy być uważni.
+16:25 Niektóre modele sztucznej inteligencji
+mogą tzw. halucynować
+16:30 czyli pokazywać fałsz jako prawdę
+lub po prostu zmyślać.
+16:34 I nie jest
+to wcale takie rzadkie w tych czasach.
+16:39 AI potrafi być też stronnicza.
+16:42 Na przykład narzędzia AI do rekrutacji
+mogą faworyzować mężczyzn,
+16:47 jeśli uczyła się na danych o mężczyznach
+na stanowiskach kierowniczych.
+16:51 To, o czym nie można zapomnieć też,
+to, że AI ma luki w rozumowaniu.
+16:55 Słabo radzi sobie z zadaniami wymagającymi
+niuansów, zdrowego rozsądku i oceny etycznej.
+17:01 Niech te ważne kwestie przyświecają Wam
+cały czas w dalszej drodze na tym kursie
+17:07 i dalej w dalszej pracy ze sztuczną inteligencją.
+17:10 A co teraz?
+17:12 Przed Wami
+największy program edukacyjny o AI w tym kraju,
+17:16 jeśli nie w Europie.
+17:18 Jego ambicją jest to,
+żebyście byli pionierami i pionierkami AI
+17:23 w swoich firmach i swoim otoczeniu.
+17:26 Żebyście potrafili używać różnych narzędzi AI,
+wiedzieli, gdzie klikać
+17:31 i jak wnieść biznes na wyższy poziom.
+17:33 Ale też ten program jest o tym,
+jak się odnaleźć wobec sztucznej inteligencji
+17:39 i jak wykorzystać tą swoją ludzką część,
+by z niej wyciągnąć jeszcze więcej.
+17:45 Naszą ambicją jest nauczyć Was systemu pracy z AI
+17:50 w życiu prywatnym i zawodowym.
+17:52 A tymczasem dziękuję Wam bardzo za uwagę,
+17:55 no i mam nadzieję
+do zobaczenia na następnych lekcjach.
+17:58 Cześć!

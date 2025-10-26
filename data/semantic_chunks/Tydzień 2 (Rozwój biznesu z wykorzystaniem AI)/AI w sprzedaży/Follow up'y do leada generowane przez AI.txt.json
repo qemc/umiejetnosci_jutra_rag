@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Follow up'y do leada generowane przez AI.txt",
+    "chunks_number": 5,
+    "segments_source_count": 41
+  },
+  "chunking_config": {
+    "initial_segments": 41,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Zgłosił się do nas potencjalny klient. Zadzwoniliśmy do niego – nie odebrał. Wysłaliśmy maila – nie odpowiedział. Co możemy zrobić dalej? Powinniśmy dalej próbować się z nim skontaktować. Ale załóżmy, że chodzi o sytuację, w której nie możemy się do kogoś dodzwonić albo po prostu nie mamy czyjegoś numeru telefonu. Chcielibyśmy się komuś przypomnieć, ponowić prośbę o kontakt, ale chcemy to zrobić w ładny sposób, tak, żeby to nie były suche wiadomości z pytaniem o to, czy w najbliższych dniach uda nam się złapać na krótką rozmowę. To jest kolejne miejsce, w którym AI przychodzi nam z pomocą i w Gemini możemy stworzyć takiego Gema, który będzie dla nas tworzył szablony wiadomości, szablony follow-upów dopasowane do kontekstu. Najpierw zobaczmy, jak taki Gem działa w praktyce, a następnie pokażę Ci, jak możesz go samodzielnie stworzyć u siebie. Ten Gem, którego chcę Ci pokazać, może działać na dwa sposoby. Możesz wkleić do niego adres strony internetowej, w której pracujesz, tak, żeby on wiedział w imieniu jakiej firmy te wiadomości będą wysyłane. I co następuje potem? No to taki Gem tworzy wiadomości, które pasują do twojej firmy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 9.0,
+          "text": "Zgłosił się do nas potencjalny klient."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 11.0,
+          "text": "Zadzwoniliśmy do niego – nie odebrał."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 13.0,
+          "text": "Wysłaliśmy maila – nie odpowiedział."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 16.0,
+          "text": "Co możemy zrobić dalej?"
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 19.0,
+          "text": "Powinniśmy dalej próbować się z nim skontaktować."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 28.0,
+          "text": "Ale załóżmy, że chodzi o sytuację, w której nie możemy się do kogoś dodzwonić albo po prostu nie mamy czyjegoś numeru telefonu."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 44.0,
+          "text": "Chcielibyśmy się komuś przypomnieć, ponowić prośbę o kontakt, ale chcemy to zrobić w ładny sposób, tak, żeby to nie były suche wiadomości z pytaniem o to, czy w najbliższych dniach uda nam się złapać na krótką rozmowę."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 59.0,
+          "text": "To jest kolejne miejsce, w którym AI przychodzi nam z pomocą i w Gemini możemy stworzyć takiego Gema, który będzie dla nas tworzył szablony wiadomości, szablony follow-upów dopasowane do kontekstu."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 69.0,
+          "text": "Najpierw zobaczmy, jak taki Gem działa w praktyce, a następnie pokażę Ci, jak możesz go samodzielnie stworzyć u siebie."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 74.0,
+          "text": "Ten Gem, którego chcę Ci pokazać, może działać na dwa sposoby."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 87.0,
+          "text": "Możesz wkleić do niego adres strony internetowej, w której pracujesz, tak, żeby on wiedział w imieniu jakiej firmy te wiadomości będą wysyłane."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 91.0,
+          "text": "I co następuje potem?"
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 96.0,
+          "text": "No to taki Gem tworzy wiadomości, które pasują do twojej firmy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:36",
+      "end_time": "00:02:59",
+      "text": "Powiedzmy, że to są wiadomości dosyć uniwersalne, takie, że jeżeli pracujesz w tej firmie, to możesz za pomocą takiej wiadomości potencjalnego klienta follow-upować. Ja tego Gema ustawiłem tak, żeby on przygotował kilka follow-upów, ale to też jest coś, co możesz dostosować pod siebie. Jeżeli chcesz wysyłać trzy follow-upy, możesz trzy follow-upy, jeżeli chcesz dziesięć, to możesz dziesięć, przy czym ja polecam działać w taki sposób, że jeżeli chcesz mieć trzy dobre follow-upy, no to poproś AI o przygotowanie pięciu, tak żebyś mógł sobie wybrać te, które najbardziej Ci pasują. No i załóżmy, że jestem handlowcem w firmie Casbeg, potrzebowałem mieć takie szablony wiadomości, które mógłbym potem wysyłać do potencjalnych klientów, no ale pociągnijmy to jeszcze krok dalej. Nie każda firma, z którą rozmawiamy jest taka sama, nie każde okoliczności są takie same, więc wiele rzeczy w sprzedaży, w tym m.in. szablony wiadomości, można dostosować pod konkretne okoliczności. No i załóżmy, że zgłosiła się do mnie firma SEO Przyszłości. Firma SEO Przyszłości, ona nie istnieje, to jest agencja marketingowa, którą sobie wymyśliliśmy na potrzeby tego kursu, żeby móc w takich sytuacjach operować właśnie na konkretnym przykładzie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 108.0,
+          "text": "Powiedzmy, że to są wiadomości dosyć uniwersalne, takie, że jeżeli pracujesz w tej firmie, to możesz za pomocą takiej wiadomości potencjalnego klienta follow-upować."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 116.0,
+          "text": "Ja tego Gema ustawiłem tak, żeby on przygotował kilka follow-upów, ale to też jest coś, co możesz dostosować pod siebie."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 135.0,
+          "text": "Jeżeli chcesz wysyłać trzy follow-upy, możesz trzy follow-upy, jeżeli chcesz dziesięć, to możesz dziesięć, przy czym ja polecam działać w taki sposób, że jeżeli chcesz mieć trzy dobre follow-upy, no to poproś AI o przygotowanie pięciu, tak żebyś mógł sobie wybrać te, które najbardziej Ci pasują."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 146.0,
+          "text": "No i załóżmy, że jestem handlowcem w firmie Casbeg, potrzebowałem mieć takie szablony wiadomości, które mógłbym potem wysyłać do potencjalnych klientów, no ale pociągnijmy to jeszcze krok dalej."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 159.0,
+          "text": "Nie każda firma, z którą rozmawiamy jest taka sama, nie każde okoliczności są takie same, więc wiele rzeczy w sprzedaży, w tym m.in. szablony wiadomości, można dostosować pod konkretne okoliczności."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 165.0,
+          "text": "No i załóżmy, że zgłosiła się do mnie firma SEO Przyszłości."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 179.0,
+          "text": "Firma SEO Przyszłości, ona nie istnieje, to jest agencja marketingowa, którą sobie wymyśliliśmy na potrzeby tego kursu, żeby móc w takich sytuacjach operować właśnie na konkretnym przykładzie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:59",
+      "end_time": "00:04:24",
+      "text": "I poprosiliśmy tego Gema, żeby te szablony wiadomości pasowały do tego, że rozmawiamy właśnie z tą firmą. AI właśnie to zrobiło. Możemy to jeszcze bardziej dostosowywać, na przykład wspomnieć o tym, że z tego co wiemy, to w tej branży, w której ta firma pracuje, jesień to intensywny sezon targowy albo że zauważyliśmy na stronie internetowej tej firmy to, że często pracują z branżą budowlaną albo z branżą e-commerce. Cały taki kontekst możemy wrzucić do AI i w ten sposób te szablony wiadomości, mimo tego, że są szablony, będą bardzo mocno pasowały do konkretnej sytuacji, do rozmów z daną firmą. I teraz pokażę Ci, w jaki sposób takiego Gema możesz stworzyć u siebie. Wchodzimy w tę sekcję, w której w Gemini są Gemy. To jest ten Gem, którego ja stworzyłem. Wejdę w ustawienia tego Gema. I możemy napisać, że oczekujemy od tego Gema szablonów follow-upów, że jest dla nas ok, że w niektórych miejscach będą sekcje, które będzie ręcznie uzupełniał handlowiec.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 191.0,
+          "text": "I poprosiliśmy tego Gema, żeby te szablony wiadomości pasowały do tego, że rozmawiamy właśnie z tą firmą."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 194.0,
+          "text": "AI właśnie to zrobiło."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 213.0,
+          "text": "Możemy to jeszcze bardziej dostosowywać, na przykład wspomnieć o tym, że z tego co wiemy, to w tej branży, w której ta firma pracuje, jesień to intensywny sezon targowy albo że zauważyliśmy na stronie internetowej tej firmy to, że często pracują z branżą budowlaną albo z branżą e-commerce."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 228.0,
+          "text": "Cały taki kontekst możemy wrzucić do AI i w ten sposób te szablony wiadomości, mimo tego, że są szablony, będą bardzo mocno pasowały do konkretnej sytuacji, do rozmów z daną firmą."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 235.0,
+          "text": "I teraz pokażę Ci, w jaki sposób takiego Gema możesz stworzyć u siebie."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 241.0,
+          "text": "Wchodzimy w tę sekcję, w której w Gemini są Gemy."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 244.0,
+          "text": "To jest ten Gem, którego ja stworzyłem."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 247.0,
+          "text": "Wejdę w ustawienia tego Gema."
+        },
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 264.0,
+          "text": "I możemy napisać, że oczekujemy od tego Gema szablonów follow-upów, że jest dla nas ok, że w niektórych miejscach będą sekcje, które będzie ręcznie uzupełniał handlowiec."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 342.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:42",
+      "text": "Możemy tutaj wspomnieć o tym, co chcemy widzieć w takich wiadomościach, czego nie chcemy widzieć, czego nie chcemy unikać, czyli wszystko to, co chciałbyś widzieć w swoich wiadomościach, o wszystkim tym możesz tutaj wspomnieć. Można też takiego Gema zasilić dodatkowym kontekstem, czyli ja w tym przypadku wrzuciłem tutaj takie dokładniejsze instrukcje, co powinno być w pierwszej wiadomości. Pokazałem przykład takiej, szablon takiej wiadomości, a następnie wypełniony szablon. Opisałem w jakich sytuacjach taki szablon można stosować. To jest bardzo cenny wsad dla AI. Oprócz tego dodałem kilka przykładów z życia, żeby też AI wiedziało, co ja rozumiem jako dobry follow-up, czym on się powinien cechować, jak on przede wszystkim wygląda w praktyce. I w ten sposób możesz stworzyć takiego Gema, który będzie tworzył dla ciebie szablony follow-upów służące temu, żeby umówić się z kimś na rozmowę handlową. Będziesz go mógł dostosowywać do siebie. To, co jeszcze warto tutaj zrobić, to warto go zasilić jeszcze większym kontekstem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 283.0,
+          "text": "Możemy tutaj wspomnieć o tym, co chcemy widzieć w takich wiadomościach, czego nie chcemy widzieć, czego nie chcemy unikać, czyli wszystko to, co chciałbyś widzieć w swoich wiadomościach, o wszystkim tym możesz tutaj wspomnieć."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 299.0,
+          "text": "Można też takiego Gema zasilić dodatkowym kontekstem, czyli ja w tym przypadku wrzuciłem tutaj takie dokładniejsze instrukcje, co powinno być w pierwszej wiadomości."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 304.0,
+          "text": "Pokazałem przykład takiej, szablon takiej wiadomości, a następnie wypełniony szablon."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 308.0,
+          "text": "Opisałem w jakich sytuacjach taki szablon można stosować."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 311.0,
+          "text": "To jest bardzo cenny wsad dla AI."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 322.0,
+          "text": "Oprócz tego dodałem kilka przykładów z życia, żeby też AI wiedziało, co ja rozumiem jako dobry follow-up, czym on się powinien cechować, jak on przede wszystkim wygląda w praktyce."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 334.0,
+          "text": "I w ten sposób możesz stworzyć takiego Gema, który będzie tworzył dla ciebie szablony follow-upów służące temu, żeby umówić się z kimś na rozmowę handlową."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 337.0,
+          "text": "Będziesz go mógł dostosowywać do siebie."
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 342.0,
+          "text": "To, co jeszcze warto tutaj zrobić, to warto go zasilić jeszcze większym kontekstem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 342.0,
+      "end_seconds": 370.0,
+      "start_time": "00:05:42",
+      "end_time": "00:06:10",
+      "text": "Np. jeżeli pracowałeś nad swoją buyer personą albo wypracowaliście mocne strony waszej firmy, jakieś wyróżniki, opis branży, opis segmentów klienta, wszystko to można tutaj wrzucić. W ten sposób te wiadomości będą dużo mocniej pasowały do waszej firmy. I w ten sposób doprowadzicie do tego, że będziecie do potencjalnych klientów wysyłali follow-upy, które będą unikalne, które będą ładne, ale nie będziecie musieli każdego z nich pisać od początku ręcznie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 342.0,
+          "end_seconds": 357.0,
+          "text": "Np. jeżeli pracowałeś nad swoją buyer personą albo wypracowaliście mocne strony waszej firmy, jakieś wyróżniki, opis branży, opis segmentów klienta, wszystko to można tutaj wrzucić."
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 365.0,
+          "text": "W ten sposób te wiadomości będą dużo mocniej pasowały do waszej firmy."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 370.0,
+          "text": "I w ten sposób doprowadzicie do tego, że będziecie do potencjalnych klientów wysyłali follow-upy, które będą unikalne, które będą ładne, ale nie będziecie musieli każdego z nich pisać od początku ręcznie."
+        }
+      ]
+    }
+  ]
+}

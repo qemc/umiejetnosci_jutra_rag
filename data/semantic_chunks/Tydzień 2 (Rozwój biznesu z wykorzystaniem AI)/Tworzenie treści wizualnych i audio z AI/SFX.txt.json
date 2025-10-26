@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "SFX.txt",
+    "chunks_number": 2,
+    "segments_source_count": 30
+  },
+  "chunking_config": {
+    "initial_segments": 30,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Sound Effects to model, funkcja, która pozwala generować efekty dźwiękowe z samego tekstu. Text to sound. Wpisujesz, co chcesz usłyszeć, a nasz system tworzy różne wersje w ciągu kilku sekund. Nie musisz szukać po bibliotekach dźwięków, nie potrzebujesz mikrofonu. Nie potrzebujesz niczego poza pomysłem. I jak to działa? Wchodzisz w zakładkę Sound Effects. Może slow motion footstep in wet cave. Albo epic transition swoosh for TikTok. Lub to co ja lubię, coindrop eco in cathedral. Wybierasz wersję, która najbardziej Ci pasuje. Pobierasz plik WAVE. Tak, wysokiej jakości, gotowy do użycia. A każdy dźwięk jest royalty free, czyli możesz go używać komercyjnie. Tak jak wspomniałem, generowany w wysokiej jakości. Nie znajdziesz go w żadnej stokowej bibliotece. No bo powstał na podstawie Twojego promptu. Wiesz jak bardzo efekty dźwiękowe budują emocje w filmie, podcastach czy prezentacjach? Nawet krótkie ping, woosh, czy door creak potrafią zmienić odbiór treści. W Sound Effects masz pełną kreatywną kontrolę. Nie przeszukujesz bibliotek, tylko dokładnie tworzysz, czego potrzebujesz. Może to będzie kliknięcie, które stanie się sygnałem Twojej marki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 13.0,
+          "text": "Sound Effects to model, funkcja, która pozwala generować efekty dźwiękowe z samego tekstu."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 14.0,
+          "text": "Text to sound."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 21.0,
+          "text": "Wpisujesz, co chcesz usłyszeć, a nasz system tworzy różne wersje w ciągu kilku sekund."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 25.0,
+          "text": "Nie musisz szukać po bibliotekach dźwięków, nie potrzebujesz mikrofonu."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 29.0,
+          "text": "Nie potrzebujesz niczego poza pomysłem."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 30.0,
+          "text": "I jak to działa?"
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 35.0,
+          "text": "Wchodzisz w zakładkę Sound Effects."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 38.0,
+          "text": "Może slow motion footstep in wet cave."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 42.0,
+          "text": "Albo epic transition swoosh for TikTok."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 47.0,
+          "text": "Lub to co ja lubię, coindrop eco in cathedral."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 50.0,
+          "text": "Wybierasz wersję, która najbardziej Ci pasuje."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 52.0,
+          "text": "Pobierasz plik WAVE."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 56.0,
+          "text": "Tak, wysokiej jakości, gotowy do użycia."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 61.0,
+          "text": "A każdy dźwięk jest royalty free, czyli możesz go używać komercyjnie."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 65.0,
+          "text": "Tak jak wspomniałem, generowany w wysokiej jakości."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 68.0,
+          "text": "Nie znajdziesz go w żadnej stokowej bibliotece."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 70.0,
+          "text": "No bo powstał na podstawie Twojego promptu."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 77.0,
+          "text": "Wiesz jak bardzo efekty dźwiękowe budują emocje w filmie, podcastach czy prezentacjach?"
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 83.0,
+          "text": "Nawet krótkie ping, woosh, czy door creak potrafią zmienić odbiór treści."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 87.0,
+          "text": "W Sound Effects masz pełną kreatywną kontrolę."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 92.0,
+          "text": "Nie przeszukujesz bibliotek, tylko dokładnie tworzysz, czego potrzebujesz."
+        },
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 96.0,
+          "text": "Może to będzie kliknięcie, które stanie się sygnałem Twojej marki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 135.0,
+      "start_time": "00:01:36",
+      "end_time": "00:02:15",
+      "text": "Albo dźwięk burzy, który zmieni webinar w opowieść z atmosferą. Krótki efekt, wielka różnica. Może już teraz masz pomysł na efekt dźwiękowy dla swojej marki. Wejdź i wygeneruj go. To zajmie Ci minutę. Jako doświadczony inżynier dźwięku i sound designer, śmiało mogę stwierdzić, że efekty działają świetnie jako dźwiękowy podpis Twojej marki. Spróbuj wygenerować własne kliknięcie, ping, inteligentne otwarcie dokumentu, może sygnał przełamania ciszy. To wszystko może być Twoim znakiem rozpoznawczym.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 101.0,
+          "text": "Albo dźwięk burzy, który zmieni webinar w opowieść z atmosferą."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 103.0,
+          "text": "Krótki efekt, wielka różnica."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 108.0,
+          "text": "Może już teraz masz pomysł na efekt dźwiękowy dla swojej marki."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 110.0,
+          "text": "Wejdź i wygeneruj go."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 112.0,
+          "text": "To zajmie Ci minutę."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 121.0,
+          "text": "Jako doświadczony inżynier dźwięku i sound designer, śmiało mogę stwierdzić, że efekty działają świetnie jako dźwiękowy podpis Twojej marki."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 130.0,
+          "text": "Spróbuj wygenerować własne kliknięcie, ping, inteligentne otwarcie dokumentu, może sygnał przełamania ciszy."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 135.0,
+          "text": "To wszystko może być Twoim znakiem rozpoznawczym."
+        }
+      ]
+    }
+  ]
+}

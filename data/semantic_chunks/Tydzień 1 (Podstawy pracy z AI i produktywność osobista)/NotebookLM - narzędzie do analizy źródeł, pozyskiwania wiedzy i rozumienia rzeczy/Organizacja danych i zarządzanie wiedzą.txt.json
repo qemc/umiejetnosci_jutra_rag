@@ -1,0 +1,395 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "NotebookLM - narzędzie do analizy źródeł, pozyskiwania wiedzy i rozumienia rzeczy",
+    "video_name": "Organizacja danych i zarządzanie wiedzą.txt",
+    "chunks_number": 5,
+    "segments_source_count": 64
+  },
+  "chunking_config": {
+    "initial_segments": 64,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Wiecie już, czym jest Notebook LM. Jakie ma funkcje i jak dobrze z nich skorzystać. Teraz skupimy się już na tym, w jakich zadaniach może wam pomóc. - No właśnie. Tak często mówimy o tym, że nie wystarczy tylko poznać narzędzie AI, aby w pełni wykorzystać jego potencjał, ważne jest bowiem wiedzieć, do czego go używać i znaleźć odpowiednie dla mnie, dla ciebie, zastosowanie. - I dlatego podkręcamy nieco tempo pokazywanych przez nas demo, by podzielić się kilkoma use case'ami. - Na samym początku mamy do Was prośbę. Pomyślcie teraz o tym, jak przechowujecie informacje związane z Waszą pracą lub jakimkolwiek prywatnym projektem. W jaki sposób, w jakiej formie i gdzie je gromadzicie. - To mogą być notatki ze spotkań, zapisywane gdzieś w notatniku, na kartce, którą akurat macie pod ręką lub w Wordzie. Dalej różne dokumenty, raporty, maile i pliki na dysku. - U mnie to często nawet zdjęcia czy screenshot na telefonie. To wszystko stanowi zaplecze dla tego, co nas interesuje i co jest dla nas ważne. - Sięgamy po te dane, kiedy potrzebujemy odtworzyć coś konkretnego. Na przykład, co uzgodniliśmy z klientem pół roku temu i dlaczego. Pewnie zgodzicie się z nami, że problem pojawia się, gdy te informacje są rozproszone i trudno je znaleźć. Przekopywanie się przez maile, pliki, aplikacje, jest po prostu czasochłonne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Wiecie już, czym jest Notebook LM."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 12.0,
+          "text": "Jakie ma funkcje i jak dobrze z nich skorzystać."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 16.0,
+          "text": "Teraz skupimy się już na tym, w jakich zadaniach może wam pomóc."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 17.0,
+          "text": "- No właśnie."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 29.0,
+          "text": "Tak często mówimy o tym, że nie wystarczy tylko poznać narzędzie AI, aby w pełni wykorzystać jego potencjał, ważne jest bowiem wiedzieć, do czego go używać i znaleźć odpowiednie dla mnie, dla ciebie, zastosowanie."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 37.0,
+          "text": "- I dlatego podkręcamy nieco tempo pokazywanych przez nas demo, by podzielić się kilkoma use case'ami."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 39.0,
+          "text": "- Na samym początku mamy do Was prośbę."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 46.0,
+          "text": "Pomyślcie teraz o tym, jak przechowujecie informacje związane z Waszą pracą lub jakimkolwiek prywatnym projektem."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 50.0,
+          "text": "W jaki sposób, w jakiej formie i gdzie je gromadzicie."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 59.0,
+          "text": "- To mogą być notatki ze spotkań, zapisywane gdzieś w notatniku, na kartce, którą akurat macie pod ręką lub w Wordzie."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 64.0,
+          "text": "Dalej różne dokumenty, raporty, maile i pliki na dysku."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 68.0,
+          "text": "- U mnie to często nawet zdjęcia czy screenshot na telefonie."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 74.0,
+          "text": "To wszystko stanowi zaplecze dla tego, co nas interesuje i co jest dla nas ważne."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 78.0,
+          "text": "- Sięgamy po te dane, kiedy potrzebujemy odtworzyć coś konkretnego."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 83.0,
+          "text": "Na przykład, co uzgodniliśmy z klientem pół roku temu i dlaczego."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 91.0,
+          "text": "Pewnie zgodzicie się z nami, że problem pojawia się, gdy te informacje są rozproszone i trudno je znaleźć."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 96.0,
+          "text": "Przekopywanie się przez maile, pliki, aplikacje, jest po prostu czasochłonne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:05",
+      "text": "- No i tutaj ponownie może pomóc nam Notebook LM, który pozwala zebrać te dane w jednym miejscu i błyskawicznie znaleźć to, czego szukacie. Co więcej, może wychwytywać wzorce i podpowiadać wnioski oraz przypominać o rzeczach, które być może sami już zapomnieliśmy. Zobaczmy to na przykładzie. - Wyobraźmy sobie, że pracujemy nad stroną internetową dla sklepu z obuwiem. Pojawił się problem z treściami na stronie, który wydaje się znajomy. Podobna sytuacja wydarzyła się bowiem dwa lata temu, ale szczegółów już nie pamiętamy. - Na potrzeby tej lekcji przygotowaliśmy symulację, jak mogłaby wyglądać praca nad takim projektem. Otwieramy notatnik, do którego załączyłem dokument symulujący pracę nad projektem. Wrzuciliśmy tam wymyślone zapiski, jakie mogłyby się pojawić przy tego typu pracy. - Docelowo byłyby to nasze stare notatki, maile z tamtego okresu, czy podsumowania spotkań z zespołem, prowadzonych wówczas analiz i generowanych raportów. - I zadajmy pierwsze pytanie. Dlaczego mieliśmy problem z tekstem na stronie? Na czym on polegał? - Jak widzicie, Notebook wskazuje, że problem wynikał z niedopasowania tonu treści do grupy docelowej oraz zbyt ogólnikowych opisów produktu. - Chcemy ten temat zgłębić dalej, więc pytamy się, co zrobiliśmy z treścią na stronie i jakie były tego efekty.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 105.0,
+          "text": "- No i tutaj ponownie może pomóc nam Notebook LM, który pozwala zebrać te dane w jednym miejscu i błyskawicznie znaleźć to, czego szukacie."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 113.0,
+          "text": "Co więcej, może wychwytywać wzorce i podpowiadać wnioski oraz przypominać o rzeczach, które być może sami już zapomnieliśmy."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 115.0,
+          "text": "Zobaczmy to na przykładzie."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 120.0,
+          "text": "- Wyobraźmy sobie, że pracujemy nad stroną internetową dla sklepu z obuwiem."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 125.0,
+          "text": "Pojawił się problem z treściami na stronie, który wydaje się znajomy."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 131.0,
+          "text": "Podobna sytuacja wydarzyła się bowiem dwa lata temu, ale szczegółów już nie pamiętamy."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 137.0,
+          "text": "- Na potrzeby tej lekcji przygotowaliśmy symulację, jak mogłaby wyglądać praca nad takim projektem."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 143.0,
+          "text": "Otwieramy notatnik, do którego załączyłem dokument symulujący pracę nad projektem."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 148.0,
+          "text": "Wrzuciliśmy tam wymyślone zapiski, jakie mogłyby się pojawić przy tego typu pracy."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 160.0,
+          "text": "- Docelowo byłyby to nasze stare notatki, maile z tamtego okresu, czy podsumowania spotkań z zespołem, prowadzonych wówczas analiz i generowanych raportów."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 162.0,
+          "text": "- I zadajmy pierwsze pytanie."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 165.0,
+          "text": "Dlaczego mieliśmy problem z tekstem na stronie?"
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 167.0,
+          "text": "Na czym on polegał?"
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 177.0,
+          "text": "- Jak widzicie, Notebook wskazuje, że problem wynikał z niedopasowania tonu treści do grupy docelowej oraz zbyt ogólnikowych opisów produktu."
+        },
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 185.0,
+          "text": "- Chcemy ten temat zgłębić dalej, więc pytamy się, co zrobiliśmy z treścią na stronie i jakie były tego efekty."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 266.0,
+      "start_time": "00:03:05",
+      "end_time": "00:04:26",
+      "text": "I dostajemy odpowiedź z konkretnymi krokami, które podjęliśmy i jakie przyniosły rezultaty. - Jak wykorzystamy tę wiedzę? W tym przypadku to może być fundament pod znalezienie najlepszego rozwiązania teraz lub dodatkowy kontekst do dalszej analizy. Moglibyśmy przecież zapytać Notebooka, jakie kroki rekomenduje, aby rozwiązać istniejący problem, ucząc się na naszych doświadczeniach. Jeśli chcemy jednak bardziej kreatywnej odpowiedzi, to możemy w tym momencie przerzucić się do Gemini. - W ten sposób możemy odzyskać wiedzę, której sami mogliśmy już nie pamiętać. Lub co gorsza, dwa lata temu za projekt odpowiadała inna osoba, która akurat jest na dłuższym zwolnieniu lub zmieniła pracę. - I teraz ważna uwaga. Oczywiście, aby takie działanie było możliwe, musimy mieć notatki z danego okresu. Najlepiej z oznaczonymi datami. Widać też, że im lepiej będziemy opisywać, co poszło dobrze, a co źle i dlaczego, Notebook w przyszłości może nam lepiej pomóc wyszukiwać wzorce. - I w tym momencie możecie zastanawiać się, czy za każdym razem muszę dodawać, usuwać i ponownie dodawać źródła, aby informacje gromadzone na bieżąco, np. w dokumencie online, były aktualizowane w notatniku. - Na szczęście nie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 192.0,
+          "text": "I dostajemy odpowiedź z konkretnymi krokami, które podjęliśmy i jakie przyniosły rezultaty."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 194.0,
+          "text": "- Jak wykorzystamy tę wiedzę?"
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 201.0,
+          "text": "W tym przypadku to może być fundament pod znalezienie najlepszego rozwiązania teraz lub dodatkowy kontekst do dalszej analizy."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 209.0,
+          "text": "Moglibyśmy przecież zapytać Notebooka, jakie kroki rekomenduje, aby rozwiązać istniejący problem, ucząc się na naszych doświadczeniach."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 215.0,
+          "text": "Jeśli chcemy jednak bardziej kreatywnej odpowiedzi, to możemy w tym momencie przerzucić się do Gemini."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 220.0,
+          "text": "- W ten sposób możemy odzyskać wiedzę, której sami mogliśmy już nie pamiętać."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 229.0,
+          "text": "Lub co gorsza, dwa lata temu za projekt odpowiadała inna osoba, która akurat jest na dłuższym zwolnieniu lub zmieniła pracę."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 230.0,
+          "text": "- I teraz ważna uwaga."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 236.0,
+          "text": "Oczywiście, aby takie działanie było możliwe, musimy mieć notatki z danego okresu."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 238.0,
+          "text": "Najlepiej z oznaczonymi datami."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 249.0,
+          "text": "Widać też, że im lepiej będziemy opisywać, co poszło dobrze, a co źle i dlaczego, Notebook w przyszłości może nam lepiej pomóc wyszukiwać wzorce."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 264.0,
+          "text": "- I w tym momencie możecie zastanawiać się, czy za każdym razem muszę dodawać, usuwać i ponownie dodawać źródła, aby informacje gromadzone na bieżąco, np. w dokumencie online, były aktualizowane w notatniku."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 266.0,
+          "text": "- Na szczęście nie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 266.0,
+      "end_seconds": 348.0,
+      "start_time": "00:04:26",
+      "end_time": "00:05:48",
+      "text": "Notebook nie śledzi automatycznie zmian w podpiętym dokumencie Google, ale wystarczy, że klikniesz przycisk „kliknij, aby zsynchronizować z dyskiem Google” w sekcji „przewodnik po źródłach”, aby go odświeżyć i Notebook będzie miał już dostęp do najnowszej wersji Twojego dokumentu. Dlatego polecamy mieć jeden dokument Google, do którego będziecie wrzucać informacje związane z danym tematem, aby łatwo go odnaleźć, a następnie odświeżać. - Wiemy jednak, Cezary, z licznych szkoleń, że nie zawsze będziecie dysponować taką bazą wiedzy, na każdy temat w firmie. Mimo to zachęcamy was, aby tworzyć tę bazę wiedzy chociaż dla tych kluczowych tematów. Dane w świecie AI są krytycznie ważne, a ich umiejętne gromadzenie i wykorzystywanie, to prawdziwa szansa na zdobycie przewagi konkurencyjnej, w momencie, gdy wiele narzędzi AI jest lub niebawem będzie, łatwo dostępna również dla Waszej konkurencji. Dlatego dobrym rozwinięciem tego use case'a jest stworzenie dedykowanego notatnika na przykład dla wybranego klienta. Spróbuj teraz dodać do niego notatki ze spotkań z dodatkowym kontekstem, na czym polega Wasza współpraca, raporty, artykuły prasowe związane z tym konkretnym klientem, a nawet jego publiczne wypowiedzi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 283.0,
+          "text": "Notebook nie śledzi automatycznie zmian w podpiętym dokumencie Google, ale wystarczy, że klikniesz przycisk „kliknij, aby zsynchronizować z dyskiem Google” w sekcji „przewodnik po źródłach”, aby go odświeżyć i Notebook będzie miał już dostęp do najnowszej wersji Twojego dokumentu."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 294.0,
+          "text": "Dlatego polecamy mieć jeden dokument Google, do którego będziecie wrzucać informacje związane z danym tematem, aby łatwo go odnaleźć, a następnie odświeżać."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 302.0,
+          "text": "- Wiemy jednak, Cezary, z licznych szkoleń, że nie zawsze będziecie dysponować taką bazą wiedzy, na każdy temat w firmie."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 308.0,
+          "text": "Mimo to zachęcamy was, aby tworzyć tę bazę wiedzy chociaż dla tych kluczowych tematów."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 328.0,
+          "text": "Dane w świecie AI są krytycznie ważne, a ich umiejętne gromadzenie i wykorzystywanie, to prawdziwa szansa na zdobycie przewagi konkurencyjnej, w momencie, gdy wiele narzędzi AI jest lub niebawem będzie, łatwo dostępna również dla Waszej konkurencji."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 335.0,
+          "text": "Dlatego dobrym rozwinięciem tego use case'a jest stworzenie dedykowanego notatnika na przykład dla wybranego klienta."
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 348.0,
+          "text": "Spróbuj teraz dodać do niego notatki ze spotkań z dodatkowym kontekstem, na czym polega Wasza współpraca, raporty, artykuły prasowe związane z tym konkretnym klientem, a nawet jego publiczne wypowiedzi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 348.0,
+      "end_seconds": 409.0,
+      "start_time": "00:05:48",
+      "end_time": "00:06:49",
+      "text": "- Następnie możesz zadawać pytania, np. jakie są trzy najczęściej poruszane tematy przez danego klienta? Jak można określić stan naszej współpracy z klientem? Czy jakie zmiany w komunikacji mogłyby dać lepsze efekty? - I Notebook przeanalizuje te wszystkie źródła i wskaże Ci kluczowe wzorce oraz wnioski, które pomogą Ci lepiej zrozumieć potrzebę klienta. Organizacja wiedzy jest tutaj kluczowa, zwłaszcza gdy zarządzacie wieloma klientami lub projektami. - Przetestujcie to. Stwórzcie roboczy notatnik. Jeśli nie o kliencie, to o wybranym projekcie, który właśnie trwa. Dodajcie kilka źródeł i po prostu zacznijcie zadawać pytania. - I kolejna porada. Jeśli na początku nie wiecie o co zapytać, wykorzystajcie jedną z automatycznie generowanych podpowiedzi, które znajdziecie na dole okna czatu w Notebooku. Przetestujcie, jak wiele wartości można wyciągnąć z danych, które już posiadacie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 357.0,
+          "text": "- Następnie możesz zadawać pytania, np. jakie są trzy najczęściej poruszane tematy przez danego klienta?"
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 361.0,
+          "text": "Jak można określić stan naszej współpracy z klientem?"
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 365.0,
+          "text": "Czy jakie zmiany w komunikacji mogłyby dać lepsze efekty?"
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 374.0,
+          "text": "- I Notebook przeanalizuje te wszystkie źródła i wskaże Ci kluczowe wzorce oraz wnioski, które pomogą Ci lepiej zrozumieć potrzebę klienta."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 381.0,
+          "text": "Organizacja wiedzy jest tutaj kluczowa, zwłaszcza gdy zarządzacie wieloma klientami lub projektami."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 382.0,
+          "text": "- Przetestujcie to."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 385.0,
+          "text": "Stwórzcie roboczy notatnik."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 389.0,
+          "text": "Jeśli nie o kliencie, to o wybranym projekcie, który właśnie trwa."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 393.0,
+          "text": "Dodajcie kilka źródeł i po prostu zacznijcie zadawać pytania."
+        },
+        {
+          "start_seconds": 393.0,
+          "end_seconds": 395.0,
+          "text": "- I kolejna porada."
+        },
+        {
+          "start_seconds": 395.0,
+          "end_seconds": 404.0,
+          "text": "Jeśli na początku nie wiecie o co zapytać, wykorzystajcie jedną z automatycznie generowanych podpowiedzi, które znajdziecie na dole okna czatu w Notebooku."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 409.0,
+          "text": "Przetestujcie, jak wiele wartości można wyciągnąć z danych, które już posiadacie."
+        }
+      ]
+    }
+  ]
+}

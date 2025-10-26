@@ -1,0 +1,120 @@
+00:05 Cześć!
+00:07 Już prawie kończymy
+podstawowe omówienie analizy RFM.
+00:09 Znacie już R, czyli recency
+i F, czyli frequency.
+00:13 Teraz porozmawiajmy o pieniądzach,
+czyli M od monetary.
+00:16 Ideą analizy monetary jest znalezienie odpowiedzi,
+ile jest wart każdy Twój klient.
+00:22 Podejrzewam, że spotkałeś/spotkałaś się
+z określeniem lifetime value.
+00:26 Po polsku, życiowa wartość klienta.
+00:29 Jest to informacja, ile w sumie w Twojej
+takiej całej historii wydał u Ciebie
+00:36 dany klient podczas wszystkich swoich zakupów.
+00:38 I monetary to właśnie to samo co lifetime value,
+tylko uwaga, z dodatkową segmentacją,
+00:44 o której już opowiadałem wcześniej.
+00:48 W przypadku tej analizy
+sprawdzamy wartość każdego klienta
+00:51 i układamy ich od najmniej wartościowych
+do tych najbardziej wartościowych
+00:56 i przypisujemy im wartości od 1 do 5.
+01:00 No dobrze, to jeszcze zadam głupie pytanie,
+chociaż osobiście wychodzę do założenia,
+01:06 że nie ma czegoś takiego jak głupie pytanie,
+nie ma głupich pytań.
+01:09 Dlaczego warto to wiedzieć?
+01:11 Przecież to jasne,
+że ważniejszy jest dla nas klient,
+01:14 na którym już historycznie
+zarobiliśmy np. 2300 zł,
+01:19 niż ten, na którym zarobiliśmy
+do tej pory, nie wiem, 200 zł.
+01:23 I oczywiście mam tutaj na myśli zysk,
+a nie przychód czy wartość transakcji,
+01:28 ponieważ oczywiście różne produkty
+mają różną cenę i różną marżę, tak?
+01:33 Czasami na sprzęcie AGD za kilka tysięcy złotych
+01:36 możemy mieć mniejszy zysk
+niż na czymś za kilkaset złotych.
+01:40 To jeszcze na koniec może zwrócę uwagę na to,
+że w badaniu lifetime value bardziej zależy nam
+01:46 na sprawdzeniu, ile średnio
+zarabiamy na danej grupie użytkowników,
+01:49 żeby lepiej później
+dopasować kampanie marketingowe
+01:53 i być może robić też jakieś predykcje,
+01:56 a w monetary może bardziej istotny
+jest segment, a nie konkretne wartości.
+02:02 Ale i tak do obu rodzajów analiz potrzebujemy
+mieć dokładne informacje o naszym kliencie
+02:08 i właśnie tym zajmiemy się
+razem ze sztuczną inteligencją w tej lekcji.
+02:13 To co?
+Przejdźmy w takim razie do interfejsu.
+02:16 To jak teorię mamy za sobą,
+to właśnie w praktyce poprośmy Gemini,
+02:21 w tym przypadku, z którego korzystamy,
+o to, żeby wykonał dla nas,
+02:25 przygotował kod Pythona,
+który pozwoli nam policzyć,
+02:28 jaka jest wartość
+naszych poszczególnych tutaj klientów.
+02:31 Znowu skorzystam z tego samego pliku
+z transakcjami testowymi
+02:34 i przygotowałem już sobie wcześniej prompt,
+który zaraz uruchomię,
+02:39 żeby pokazać kod Pythona,
+który nam tę analizę wykona.
+02:43 Na samym początku
+oczywiście załączam plik z moimi transakcjami,
+02:47 aby system wiedział,
+do jakiego pliku ma się odnieść,
+02:49 tworząc cały mój skrypt.
+02:51 No i mam całą taką instrukcję.
+02:53 Przygotuj mi kod Pythona,
+bym mógł go skopiować i wkleić w Google Colab
+02:56 i wygenerować nowy plik.
+02:57 A oto dokładna instrukcja.
+02:59 Z pliku CSV połącz dane po kolumnie ID klienta,
+03:01 aby każdy wiersz
+reprezentował unikalnego klienta.
+03:03 Dla każdego klienta podaj liczbę dokonanych
+transakcji oraz sumaryczną kwotę transakcji,
+03:07 korzystając z kolumny kwota całkowita.
+03:09 Następnie wykonaj segmentację
+monetary według modelu RFM.
+03:12 Dokładna instrukcja,
+system powinien doskonale wiedzieć co zrobić.
+03:15 Właśnie i tutaj mam nadzieję,
+że Gemini przygotuje mi odpowiedni kod Pythona
+03:20 do wykorzystania w Colabie.
+03:25 Mam już gotowy kod, kopiuję,
+przechodzę do mojego notatnika.
+03:32 Wklejam nowy skrypt, uruchamiam
+03:36 i za chwilę powinienem dostać gotowy plik
+właśnie z analizą monetary moich klientów.
+03:41 I tak, właśnie mamy gotowy plik
+z naszą segmentacją tutaj monetary,
+03:46 gdzie mamy spis wszystkich naszych klientów,
+03:48 mamy sumę, ile oni u nas
+już wydali w swojej historii
+03:51 i przypisany segment tutaj monetary,
+tak na podstawie wszystkich klientów
+03:55 i tego jakie mamy tam wielkości,
+03:57 jeżeli chodzi o te wydatki
+tutaj w naszym sklepie internetowym.
+04:01 Zachęcam Cię do tego,
+żeby teraz skorzystać z tego pliku
+04:03 i też załadować go do czata,
+podobnie jak w poprzednich przykładach
+04:06 i pobawić się razem tutaj z AI,
+jeśli chodzi o analizę tych danych,
+04:10 prosząc nie tylko o wnioski,
+ale również o konkretne działania marketingowe,
+04:14 które moglibyśmy wykonać
+właśnie na podstawie tych danych.
+04:18 Trzymam za Ciebie kciuki.
+Powodzenia!

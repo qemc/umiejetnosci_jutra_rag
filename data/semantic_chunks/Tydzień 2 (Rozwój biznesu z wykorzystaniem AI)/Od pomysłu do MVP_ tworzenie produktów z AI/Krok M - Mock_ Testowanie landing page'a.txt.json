@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Krok M - Mock_ Testowanie landing page'a.txt",
+    "chunks_number": 3,
+    "segments_source_count": 22
+  },
+  "chunking_config": {
+    "initial_segments": 22,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 89.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:29",
+      "text": "Mamy już w pełni funkcjonalną stronę połączoną z profesjonalną bazą danych. Zanim jednak pokażemy ją światu, musimy się upewnić, że wszystko działa bez zarzutu. Przechodzimy do kroku M jak Mock, z naszego frameworku, czyli do testowania – jednej z najważniejszych części programowania. Tradycyjnie ktoś musiałby napisać scenariusze testowe i ręcznie je przeklikać, ale my możemy poprosić o to model językowy. Wiemy już, że działa zapisywanie maili, ale każde oprogramowanie, każda strona może mieć jeszcze szereg innych aspektów do przetestowania. W tym celu proszę model, żeby na bazie wiedzy o naszej aplikacji wygenerował kilka scenariuszy testowania. Świetnie, Loveable właśnie wcielił się w rolę testera i przygotował dla nas listę przypadków testowych. Zauważcie, że nie musieliśmy mu nic sugerować. Sam przeanalizował stworzoną aplikację i zaproponował, co warto sprawdzić, od podstawowej poprawnej ścieżki po potencjalne błędy. Na przykład w jednym ze scenariuszy zasugerował, żeby sprawdzić, co się stanie, kiedy użytkownik zapisze się dwa razy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Mamy już w pełni funkcjonalną stronę połączoną z profesjonalną bazą danych."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 15.0,
+          "text": "Zanim jednak pokażemy ją światu, musimy się upewnić, że wszystko działa bez zarzutu."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 25.0,
+          "text": "Przechodzimy do kroku M jak Mock, z naszego frameworku, czyli do testowania – jednej z najważniejszych części programowania."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 33.0,
+          "text": "Tradycyjnie ktoś musiałby napisać scenariusze testowe i ręcznie je przeklikać, ale my możemy poprosić o to model językowy."
+        },
+        {
+          "start_seconds": 33.0,
+          "end_seconds": 45.0,
+          "text": "Wiemy już, że działa zapisywanie maili, ale każde oprogramowanie, każda strona może mieć jeszcze szereg innych aspektów do przetestowania."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 61.0,
+          "text": "W tym celu proszę model, żeby na bazie wiedzy o naszej aplikacji wygenerował kilka scenariuszy testowania."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 67.0,
+          "text": "Świetnie, Loveable właśnie wcielił się w rolę testera i przygotował dla nas listę przypadków testowych."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 70.0,
+          "text": "Zauważcie, że nie musieliśmy mu nic sugerować."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 80.0,
+          "text": "Sam przeanalizował stworzoną aplikację i zaproponował, co warto sprawdzić, od podstawowej poprawnej ścieżki po potencjalne błędy."
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 89.0,
+          "text": "Na przykład w jednym ze scenariuszy zasugerował, żeby sprawdzić, co się stanie, kiedy użytkownik zapisze się dwa razy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 89.0,
+      "end_seconds": 176.0,
+      "start_time": "00:01:29",
+      "end_time": "00:02:56",
+      "text": "Możemy to teraz przetestować. Świetnie. Akurat ten przypadek mamy zaadresowany. Supabase automatycznie rozpoznaje, czy użytkownicy mogą zapisać się dwa razy lub nie. To niezwykle cenne, bo wygenerowanie takiego scenariusza pozwala nam nie tylko sprawdzić główną funkcjonalność, jak zapis maila, ale też wyłapać tzw. warunki brzegowe, czyli sprawdzić co się stanie, gdy użytkownik zrobi coś nietypowego, o czym nie pomyśleliśmy. Można by go poprosić także o scenariusz dla urządzeń mobilnych czy różnych przeglądarek, czy aplikacja wyświetla się poprawnie, czy nie. My oczywiście nie będziemy teraz przechodzić przez wszystkie te przypadki, ale warto pamiętać, że testowanie i poprawki to często połowa całej pracy programistycznej i nie należy jej ignorować. Na potrzeby naszej lekcji testowaliśmy najważniejszy pierwszy scenariusz, czyli tak zwany happy path. Ścieżkę, którą przejdzie typowy zainteresowany użytkownik, ale musimy mieć na względzie, że bywają też inne ścieżki, kiedy ktoś np. ma złe intencje względem naszej strony i spróbuje w formularzu wkleić na przykład milion znaków.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 106.0,
+          "text": "Możemy to teraz przetestować."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 111.0,
+          "text": "Świetnie. Akurat ten przypadek mamy zaadresowany."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 117.0,
+          "text": "Supabase automatycznie rozpoznaje, czy użytkownicy mogą zapisać się dwa razy lub nie."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 135.0,
+          "text": "To niezwykle cenne, bo wygenerowanie takiego scenariusza pozwala nam nie tylko sprawdzić główną funkcjonalność, jak zapis maila, ale też wyłapać tzw. warunki brzegowe, czyli sprawdzić co się stanie, gdy użytkownik zrobi coś nietypowego, o czym nie pomyśleliśmy."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 142.0,
+          "text": "Można by go poprosić także o scenariusz dla urządzeń mobilnych czy różnych przeglądarek, czy aplikacja wyświetla się poprawnie, czy nie."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 154.0,
+          "text": "My oczywiście nie będziemy teraz przechodzić przez wszystkie te przypadki, ale warto pamiętać, że testowanie i poprawki to często połowa całej pracy programistycznej i nie należy jej ignorować."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 161.0,
+          "text": "Na potrzeby naszej lekcji testowaliśmy najważniejszy pierwszy scenariusz, czyli tak zwany happy path."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 176.0,
+          "text": "Ścieżkę, którą przejdzie typowy zainteresowany użytkownik, ale musimy mieć na względzie, że bywają też inne ścieżki, kiedy ktoś np. ma złe intencje względem naszej strony i spróbuje w formularzu wkleić na przykład milion znaków."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 176.0,
+      "end_seconds": 202.0,
+      "start_time": "00:02:56",
+      "end_time": "00:03:22",
+      "text": "Podsumowując, nasz testowy adres e-mail poprawnie zapisał się w bazie danych, możemy wyeksportować te maile, możemy kontaktować się z użytkownikami. To oznacza, że nasza integracja działa, a kluczowa funkcjonalność strony jest gotowa. Krok M jak Mock możemy uznać za zakończony sukcesem. I teraz przejdźmy z czystym sumieniem do ostatniego etapu, czyli E jak Enable.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 186.0,
+          "text": "Podsumowując, nasz testowy adres e-mail poprawnie zapisał się w bazie danych, możemy wyeksportować te maile, możemy kontaktować się z użytkownikami."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 192.0,
+          "text": "To oznacza, że nasza integracja działa, a kluczowa funkcjonalność strony jest gotowa."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 197.0,
+          "text": "Krok M jak Mock możemy uznać za zakończony sukcesem."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 202.0,
+          "text": "I teraz przejdźmy z czystym sumieniem do ostatniego etapu, czyli E jak Enable."
+        }
+      ]
+    }
+  ]
+}

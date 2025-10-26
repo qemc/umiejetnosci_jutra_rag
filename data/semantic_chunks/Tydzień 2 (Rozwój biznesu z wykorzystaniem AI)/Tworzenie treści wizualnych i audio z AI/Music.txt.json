@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Music.txt",
+    "chunks_number": 3,
+    "segments_source_count": 31
+  },
+  "chunking_config": {
+    "initial_segments": 31,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:35",
+      "text": "Nie wiem, czy mi się udało, ale tak – to jest dżingiel znany z restauracji pod złotymi łukami. Słyszysz te kilka nutek i od razu zaczynasz myśleć o cheeseburgerze. Czy zatem muzyka może być mostem między tym, co czujemy, a tym, czego nie potrafimy wyjaśnić? Dzięki Eleven Music możesz w kilka minut stworzyć całe piosenki, dżingle, swoje kilka nutek w dowolnym stylu. Spróbuj nazwać, co chcesz poczuć. Spróbuj ubrać muzykę w słowa. A potem naciśnij play i gotowe. A mówiąc prościej, chcesz stworzyć utwór do kampanii marketingowej, podcastu, filmu na YouTube, może kursu online. Ale nie masz zespołu muzyków. Sam nie znasz się na podstawach harmonii, aranżacjach czy produkcji. A do tego nie masz studia nagraniowego, ani nawet budżetu na taką produkcję. Nie martw się. Dzięki Eleven Music wystarczy, że opiszesz, co chcesz usłyszeć, a algorytm stworzy to w kilka minut. Dlaczego Eleven Music jest wyjątkowe? Tworzysz muzykę w dowolnym gatunku i nastroju. Od czegoś jazzowego po epicki soundtrack filmowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 15.0,
+          "text": "Nie wiem, czy mi się udało, ale tak – to jest dżingiel znany z restauracji pod złotymi łukami."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 21.0,
+          "text": "Słyszysz te kilka nutek i od razu zaczynasz myśleć o cheeseburgerze."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 28.0,
+          "text": "Czy zatem muzyka może być mostem między tym, co czujemy, a tym, czego nie potrafimy wyjaśnić?"
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 38.0,
+          "text": "Dzięki Eleven Music możesz w kilka minut stworzyć całe piosenki, dżingle, swoje kilka nutek w dowolnym stylu."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 41.0,
+          "text": "Spróbuj nazwać, co chcesz poczuć."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 46.0,
+          "text": "Spróbuj ubrać muzykę w słowa."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 50.0,
+          "text": "A potem naciśnij play i gotowe."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 61.0,
+          "text": "A mówiąc prościej, chcesz stworzyć utwór do kampanii marketingowej, podcastu, filmu na YouTube, może kursu online."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 63.0,
+          "text": "Ale nie masz zespołu muzyków."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 69.0,
+          "text": "Sam nie znasz się na podstawach harmonii, aranżacjach czy produkcji."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 74.0,
+          "text": "A do tego nie masz studia nagraniowego, ani nawet budżetu na taką produkcję."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 76.0,
+          "text": "Nie martw się."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 84.0,
+          "text": "Dzięki Eleven Music wystarczy, że opiszesz, co chcesz usłyszeć, a algorytm stworzy to w kilka minut."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 86.0,
+          "text": "Dlaczego Eleven Music jest wyjątkowe?"
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 90.0,
+          "text": "Tworzysz muzykę w dowolnym gatunku i nastroju."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 95.0,
+          "text": "Od czegoś jazzowego po epicki soundtrack filmowy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 183.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:03",
+      "text": "Możesz podać w promptach szczegóły – tempo, instrumenty, intensywność, a nawet momenty kulminacyjne. Utwór, który brzmi jakby wyszedł spod ucha profesjonalnego kompozytora. A do tego pełna legalność i bezpieczeństwo. Muzyka w Eleven Music jest wolna od praw autorskich. Możesz jej używać komercyjnie. Modele uczone są na legalnych, licencjonowanych danych muzycznych, więc nie ma ryzyka, że naruszasz czyjeś prawa. Masz możliwość wygenerowania wielu wariantów tego samego pomysłu. Wybierasz najlepszy i gotowe. Możliwość personalizacji muzyki pod Twój brand audio, daje przewagę konkurencyjną, której nie osiągniesz z biblioteką stokową. Mam dla Ciebie teraz zadanie praktyczne. Zastanów się w jakim projekcie, firmowym czy prywatnym, muzyka mogłaby wzmocnić przekaz. Wejdź do Eleven Music i spróbuj wygenerować utwór, który ma konkretny nastrój, na przykład motywujący, nostalgiczny, zabawny. No i pasuje do Twojego stylu komunikacji. Posłuchaj efektu i zadaj sobie pytanie, czy to właśnie mój dźwiękowy podpis?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 104.0,
+          "text": "Możesz podać w promptach szczegóły – tempo, instrumenty, intensywność, a nawet momenty kulminacyjne."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 110.0,
+          "text": "Utwór, który brzmi jakby wyszedł spod ucha profesjonalnego kompozytora."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 114.0,
+          "text": "A do tego pełna legalność i bezpieczeństwo."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 118.0,
+          "text": "Muzyka w Eleven Music jest wolna od praw autorskich."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 121.0,
+          "text": "Możesz jej używać komercyjnie."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 129.0,
+          "text": "Modele uczone są na legalnych, licencjonowanych danych muzycznych, więc nie ma ryzyka, że naruszasz czyjeś prawa."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 135.0,
+          "text": "Masz możliwość wygenerowania wielu wariantów tego samego pomysłu."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 137.0,
+          "text": "Wybierasz najlepszy i gotowe."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 146.0,
+          "text": "Możliwość personalizacji muzyki pod Twój brand audio, daje przewagę konkurencyjną, której nie osiągniesz z biblioteką stokową."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 149.0,
+          "text": "Mam dla Ciebie teraz zadanie praktyczne."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 157.0,
+          "text": "Zastanów się w jakim projekcie, firmowym czy prywatnym, muzyka mogłaby wzmocnić przekaz."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 170.0,
+          "text": "Wejdź do Eleven Music i spróbuj wygenerować utwór, który ma konkretny nastrój, na przykład motywujący, nostalgiczny, zabawny."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 174.0,
+          "text": "No i pasuje do Twojego stylu komunikacji."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 183.0,
+          "text": "Posłuchaj efektu i zadaj sobie pytanie, czy to właśnie mój dźwiękowy podpis?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 183.0,
+      "end_seconds": 188.0,
+      "start_time": "00:03:03",
+      "end_time": "00:03:08",
+      "text": "Zapamiętaj – w świecie, w którym treści wizualne są wszędzie, dźwięk, a przede wszystkim nastrojowa muzyka, może być Twoim wyróżnikiem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 188.0,
+          "text": "Zapamiętaj – w świecie, w którym treści wizualne są wszędzie, dźwięk, a przede wszystkim nastrojowa muzyka, może być Twoim wyróżnikiem."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+00:06 Jeżeli teraz widzicie,
+00:08 co jesteśmy w stanie
+robić z tą sztuczną inteligencją,
+00:11 to może przejdźmy sobie do tego,
+w jaki sposób ja z niej skorzystałem.
+00:16 Bo jak widzieliście, mimo tego,
+że sam jestem subskrybentem Google Gemni
+00:20 i tego ultraplanu,
+bo bardzo lubię model DeepThink,
+00:24 którego używam do najgłębszych,
+najgłębszych rozkmin,
+00:27 ten specjalny tryb, który pozwala nam
+przetworzyć największe ilości informacji,
+00:32 to jest coś, co długo trwa.
+00:36 Ja na przykład używam tego modelu do tego,
+by wrzucić tam swoje przemyślenia z całego roku,
+00:43 bo prowadzę również dziennik z AI
+00:45 i przeanalizować np. wzorce w moim zachowaniu,
+00:47 to ten model jest do tego
+w chwili obecnej najlepszym modelem na rynku.
+00:52 A jak wiecie, właśnie w ramach zwykłej
+subskrypcji Gemini czy w ramach Google Workspace
+00:58 macie dostęp do tych narzędzi
+w wersji takiej bazującej właśnie na subskrypcji,
+01:03 bazującej na pakiecie,
+w którym zostało wam to dodane.
+01:07 A to, co ja wam pokazuję,
+jest bliższe Google AI Studio,
+01:12 tylko opakowane
+w swoją własną aplikację do użytku wewnętrznego
+01:16 czy też użytku naszych klientów.
+01:18 Google AI Studio to już jest
+troszeczkę bardziej zaawansowana zabawka,
+01:22 w której ja dzisiaj nie będę siedzieć,
+01:25 ale zwróćcie uwagę,
+że tutaj macie do dyspozycji nowe parametry.
+01:30 Możecie zmieniać temperaturę modeli,
+czyli możecie bawić się kreatywnością tych modeli.
+01:36 Tego mi osobiście
+troszeczkę brakowało w tej wersji subskrypcyjnej,
+01:41 takiej bardziej powiedzmy podstawowej.
+01:44 W związku z tym ja upewniam się,
+że jeżeli mam np. asystenta do mapowania procesów,
+01:49 to na przykład
+mogę sobie ustalić jego właśnie kreatywność,
+01:57 która tutaj została specjalnie obniżona,
+02:00 nie po to, żeby był taki zero-jedynkowy,
+02:02 ale żeby troszeczkę
+nie odlatywał z tymi procesami.
+02:04 Dla mnie na przykład ustawienie tej temperatury
+02:06 było właśnie istotnym elementem,
+którym lubię się personalnie bawić,
+02:10 jeszcze bardziej wpływając na to,
+jak sztuczna inteligencja mi odpowiada.
+02:14 Chociaż jest to końcowe 5% różnicy,
+które nie jest aż tak kluczowe.
+02:19 A to z czego ja korzystam tutaj,
+czyli z naszej aplikacji AION,
+02:23 to jest po prostu interfejs,
+02:25 który rozlicza się z big techami
+przez pryzmat płacenia za tokeny, za zużycie.
+02:32 I teraz bardzo ważne jest dla mnie,
+02:34 że nawet jeżeli w zeszłych materiałach
+padło to sformułowanie,
+02:39 to chciałbym się upewnić, że rozumiecie,
+02:42 że tokeny są pewnego rodzaju
+jednostką rozliczeniową z AI.
+02:46 Czyli jeżeli wejdziemy sobie
+w te różne modele rozliczeń
+02:52 i teraz główna różnica jest taka,
+02:54 że ja właśnie podpinając się do modeli Gemini
+03:00 czy tych od innych firm,
+mogę płacić za zużycie.
+03:04 Czyli jeśli uznamy dla uproszczenia,
+że token to jest sylaba
+03:08 wysyłanego lub generowanego tekstu
+w ramach modelu językowego,
+03:14 no to ja płacę za to, ile zużywam.
+03:18 I nie robię tego bynajmniej dla oszczędności,
+bo koszty wychodzą podobnie,
+03:22 ale jest to po prostu inny model rozliczenia,
+jeżeli podpinamy się do jakiejś aplikacji.
+03:26 Więc wszystkie te aplikacje,
+z których korzystacie w Internecie,
+03:30 które u spodu swojego mają takie modele,
+jak na przykład modele z rodziny Gemini,
+03:35 one płacą właśnie za tokeny.
+03:37 I teraz po co wam o tym mówię?
+03:39 Przede wszystkim dlatego,
+że kiedy zrozumiecie,
+03:42 że jest to
+jednostka rozliczeniowa w sztucznej inteligencji,
+03:46 to zaczniecie też zwracać większą uwagę
+na tak zwane okna kontekstowe.
+03:50 Czyli jeżeli będziecie mieli tendencję
+do zapychania AI ogromną ilością danych,
+03:58 to zobaczycie,
+że jakość odpowiedzi paradoksalnie spada.
+04:03 Tak samo jeżeli piszecie
+w nieskończoność w jakimś jednym czacie,
+04:07 bo uważacie,
+że AI się robi wtedy inteligentniejszy,
+04:10 to tak przez pewien czas jest,
+ale po osiągnięciu 200-300 tysięcy,
+04:14 powiedzmy w uproszczeniu sylab,
+ten czat zaczyna gubić informacje.
+04:18 Nie macie nad tym kontroli.
+04:20 Ja wolę mieć większą kontrolę,
+04:22 dlatego w kolejnej lekcji
+skupimy się bardzo mocno na tym,
+04:25 jak właśnie wgrać
+dobre informacje do sztucznej inteligencji,
+04:31 żeby nie musieć prowadzić długich czatów,
+04:35 które zbierają te informacje
+w nieprzewidywalny sposób,
+04:37 tylko przy każdej najświeższej rozmowie
+z jednym z wielu Gemów,
+04:42 których mam nadzieję
+po Umiejętnościach Jutra sobie stworzycie
+04:45 i będziecie wykorzystywać
+w swojej codziennej pracy,
+04:47 będziecie dostawać wysokiej jakości odpowiedzi.
+04:50 Zatem albo płacimy za subskrypcję,
+04:53 albo podpinamy się w takiej aplikacji
+jak właśnie nasz Aion do różnego rodzaju modeli.
+04:59 Tu jak widzimy
+mamy bardzo różne modele od różnych dostawców,
+05:03 których tak naprawdę
+możemy wykorzystywać wedle uznania.
+05:07 To na co patrzę to jest tak naprawdę interfejs,
+nakładka na właśnie modele AI,
+05:13 po to bym mógł z nimi rozmawiać w takim designie,
+05:17 jaki mi się podoba,
+z takimi funkcjami, jakie mi się podobają.
+05:21 I tak jak Gemini oferuje szereg wspaniałych,
+05:23 naprawdę przeróżnych informacji
+w ramach całego ekosystemu Google,
+05:27 tak ja tutaj dla odmiany tworzę sobie
+05:30 takie bardziej customowe
+integracje z moimi narzędziami.
+05:34 Więc ja będę starał się odnosić do tego,
+05:36 w jaki sposób możecie odtwarzać
+dokładnie te same rzeczy na Gemini,
+05:40 ale chciałem wam wytłumaczyć,
+że są jednak te dwa różne modele korzystania z AI.
+05:45 Jeżeli kiedykolwiek założycie
+swój własny startup AI-owy
+05:48 albo swoją własną aplikację AI-ową,
+to nie będziecie płacić za subskrypcję.
+05:51 Będziecie się właśnie podpinać do modeli przez API
+05:55 i tam będziecie płacić za każde zapytanie
+wysłane do sztucznej inteligencji
+06:00 i wtedy nauczycie się większej dyscypliny w tym,
+żeby nie wysyłać tam za dużo śmieci,
+06:05 żeby nie odbierać śmieci z powrotem,
+06:07 bo jest takie powiedzenie,
+06:08 że jeśli słabe dane
+wchodzą do sztucznej inteligencji,
+06:13 to też odpowiednio słabe są te odpowiedzi.
+06:17 Mam nadzieję, że już zrozumieliście
+potencjał sztucznej inteligencji w pracy menedżera
+06:23 i powiem wam, że też jako osoba,
+06:24 która tworzy treści
+na swoje własne kanały social media,
+06:27 bardzo dużo czasu spędziłem na tym,
+by dokręcać to pod marketing.
+06:32 Dlatego w następnej lekcji
+zaproszę was do bardzo konkretnych
+06:36 zastosowań sztucznej inteligencji w marketingu,
+dzięki którym np. niedawno,
+06:41 żeby zadbać trochę o swoje zdrowie,
+06:43 chodziłem sobie na spacerze
+i dyktowałem, co mniej więcej chciałbym przekazać
+06:48 i scenariusze moich nagrań, wpisów,
+long form video na YouTube,
+06:53 to wszystko powstawało w zasadzie
+na podstawie rozmowy ze sztuczną inteligencją,
+06:59 w sposób, który pozwalał mi
+jednocześnie dbać o swoje zdrowie,
+07:04 spacerując sobie
+i zwiedzając tutaj Nowe Miasto.
+07:07 Zatem zaczęliśmy od Black Mirror,
+pierwszą lekcję,
+07:11 a kończymy już na tym,
+że zobaczcie, zero zagrożeń.
+07:13 Jakieś, nie czuję to,
+żebyśmy musnęli chociaż jakieś straszne rzeczy.
+07:20 Za to pokazałem wam parę fajnych rzeczy,
+dwa modele korzystania z AI.
+07:24 I przechodźmy dalej,
+bo przed nami dużo wartościowych informacji.

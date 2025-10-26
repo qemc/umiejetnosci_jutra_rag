@@ -1,0 +1,349 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Analityka w GA4 z wykorzystaniem AI (Nieobowiązkowa)",
+    "video_name": "Wstęp.txt",
+    "chunks_number": 4,
+    "segments_source_count": 57
+  },
+  "chunking_config": {
+    "initial_segments": 57,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Cześć, z tej strony Krzysiek Modrzewski. Zanim przejdziemy do konkretów i nauki tego, jak AI może pomóc nam w analizie danych, chciałbym podzielić się z tobą pewną historią i to na dodatek prawdziwą historią. Analityka internetowa leży w samym centrum moich zainteresowań i to jest to, czym najwięcej zajmuję się na co dzień w pracy. Więc bardzo ucieszyłem się, jak zostałem zaproszony do udziału w projekcie edukacyjnym, w którym mógłbym pokazać, jak z tej analityki efektywnie korzystać i to przy wsparciu AI. Brzmi to super. Zwłaszcza, że sam codziennie korzystam z wielu różnych narzędzi i modeli sztucznej inteligencji. Tylko po chwili okazało się, że mam pewną zagwozdkę. A mianowicie, o czym właściwie mam opowiedzieć. Zacząłem się zastanawiać, jak AI może faktycznie wesprzeć Ciebie w korzystaniu z danych. Z czym tak naprawdę możesz mieć problem? Tak się składa, że szkolenia i warsztaty z analityki internetowej z wykorzystaniem Google Analytics prowadzę już chyba przynajmniej 8 lat, może nawet 10, nie wiem. Wiecie, czas szybko leci, mniejsza o to. Chodzi o to, że zazwyczaj wygląda to tak, że na takie zajęcia przychodzą osoby piastujące bardzo różne stanowiska w firmach, mające różne obowiązki, których praca wygląda zupełnie inaczej. Są to na przykład specjaliści od marketingu, specjaliści od sprzedaży, copywriterzy, ale też menadżerowie produktu, deweloperzy, nawet ludzie od social mediów, czy dział prawny, czy ludzie z działu księgowości.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Cześć, z tej strony Krzysiek Modrzewski."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 18.0,
+          "text": "Zanim przejdziemy do konkretów i nauki tego, jak AI może pomóc nam w analizie danych, chciałbym podzielić się z tobą pewną historią i to na dodatek prawdziwą historią."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 25.0,
+          "text": "Analityka internetowa leży w samym centrum moich zainteresowań i to jest to, czym najwięcej zajmuję się na co dzień w pracy."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 34.0,
+          "text": "Więc bardzo ucieszyłem się, jak zostałem zaproszony do udziału w projekcie edukacyjnym, w którym mógłbym pokazać, jak z tej analityki efektywnie korzystać i to przy wsparciu AI."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 35.0,
+          "text": "Brzmi to super."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 40.0,
+          "text": "Zwłaszcza, że sam codziennie korzystam z wielu różnych narzędzi i modeli sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 45.0,
+          "text": "Tylko po chwili okazało się, że mam pewną zagwozdkę."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 48.0,
+          "text": "A mianowicie, o czym właściwie mam opowiedzieć."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 55.0,
+          "text": "Zacząłem się zastanawiać, jak AI może faktycznie wesprzeć Ciebie w korzystaniu z danych."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 59.0,
+          "text": "Z czym tak naprawdę możesz mieć problem?"
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 68.0,
+          "text": "Tak się składa, że szkolenia i warsztaty z analityki internetowej z wykorzystaniem Google Analytics prowadzę już chyba przynajmniej 8 lat, może nawet 10, nie wiem."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 70.0,
+          "text": "Wiecie, czas szybko leci, mniejsza o to."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 81.0,
+          "text": "Chodzi o to, że zazwyczaj wygląda to tak, że na takie zajęcia przychodzą osoby piastujące bardzo różne stanowiska w firmach, mające różne obowiązki, których praca wygląda zupełnie inaczej."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 95.0,
+          "text": "Są to na przykład specjaliści od marketingu, specjaliści od sprzedaży, copywriterzy, ale też menadżerowie produktu, deweloperzy, nawet ludzie od social mediów, czy dział prawny, czy ludzie z działu księgowości."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 183.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:03",
+      "text": "A najmniej jest faktycznych analityków. No dobra, do brzegu. Przeważnie na takie szkolenia te osoby są wysyłane z firmy. Bardzo rzadko jest tak, że to jest jakaś ich wewnętrzna decyzja. Po prostu szef każe i trzeba nauczyć się korzystać z Google Analytics. Ale nawet jeżeli mają gdzieś tą własną wewnętrzną motywację do nauki, to dalej pozostaje nam jeden, ale bardzo duży problem. Te wszystkie osoby nie nudzą się na co dzień w pracy. Albo inaczej, mają mnóstwo zadań do wykonania i tak naprawdę cały ich dzień pracy już jest wypełniony wieloma obowiązkami. A tutaj nagle przychodzą na szkolenie, gdzie ktoś opowiada im o zupełnie nowym narzędziu, do którego trzeba się logować, trzeba nauczyć się z niego korzystać, przejrzeć ten cały skomplikowany interfejs, zrozumieć te dane, tworzyć raporty. To nie jest coś, czego można nauczyć się w jeden czy dwa dni. To jest coś, co trzeba ćwiczyć poprzez jak najczęstsze korzystanie. A rzeczywistość wygląda tak, że po takich dwóch dniach zajęć tacy uczestnicy wracają do firmy, odgrzebują się zaległych maili i zadań, później jeszcze nadchodzi weekend i okazuje się, że pierwszy raz już samodzielnie logują się do Google Analytics po tygodniu albo nawet po miesiącu. I wyobraź sobie ten moment. Poniedziałek, dziewiąta rano. Kawa paruje na biurku. Otwierasz zaległe maile, a potem z lekkim westchnieniem włączasz Google Analytics. Patrzysz na ten ekran i czujesz pustkę. Te wszystkie wykresy, niezrozumiałe nazwy, dziesiątki filtrów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 98.0,
+          "text": "A najmniej jest faktycznych analityków."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 99.0,
+          "text": "No dobra, do brzegu."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 103.0,
+          "text": "Przeważnie na takie szkolenia te osoby są wysyłane z firmy."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 105.0,
+          "text": "Bardzo rzadko jest tak, że to jest jakaś ich wewnętrzna decyzja."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 109.0,
+          "text": "Po prostu szef każe i trzeba nauczyć się korzystać z Google Analytics."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 117.0,
+          "text": "Ale nawet jeżeli mają gdzieś tą własną wewnętrzną motywację do nauki, to dalej pozostaje nam jeden, ale bardzo duży problem."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 120.0,
+          "text": "Te wszystkie osoby nie nudzą się na co dzień w pracy."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 128.0,
+          "text": "Albo inaczej, mają mnóstwo zadań do wykonania i tak naprawdę cały ich dzień pracy już jest wypełniony wieloma obowiązkami."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 141.0,
+          "text": "A tutaj nagle przychodzą na szkolenie, gdzie ktoś opowiada im o zupełnie nowym narzędziu, do którego trzeba się logować, trzeba nauczyć się z niego korzystać, przejrzeć ten cały skomplikowany interfejs, zrozumieć te dane, tworzyć raporty."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 145.0,
+          "text": "To nie jest coś, czego można nauczyć się w jeden czy dwa dni."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 149.0,
+          "text": "To jest coś, co trzeba ćwiczyć poprzez jak najczęstsze korzystanie."
+        },
+        {
+          "start_seconds": 149.0,
+          "end_seconds": 165.0,
+          "text": "A rzeczywistość wygląda tak, że po takich dwóch dniach zajęć tacy uczestnicy wracają do firmy, odgrzebują się zaległych maili i zadań, później jeszcze nadchodzi weekend i okazuje się, że pierwszy raz już samodzielnie logują się do Google Analytics po tygodniu albo nawet po miesiącu."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 166.0,
+          "text": "I wyobraź sobie ten moment."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 168.0,
+          "text": "Poniedziałek, dziewiąta rano."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 170.0,
+          "text": "Kawa paruje na biurku."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 175.0,
+          "text": "Otwierasz zaległe maile, a potem z lekkim westchnieniem włączasz Google Analytics."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 179.0,
+          "text": "Patrzysz na ten ekran i czujesz pustkę."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 183.0,
+          "text": "Te wszystkie wykresy, niezrozumiałe nazwy, dziesiątki filtrów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 183.0,
+      "end_seconds": 272.0,
+      "start_time": "00:03:03",
+      "end_time": "00:04:32",
+      "text": "To jak patrzenie na taką deskę rozdzielczą statku kosmicznego. Gdzieś tam jest ten jeden guzik, którego potrzebujesz, ale ty już nawet nie wiesz od czego zacząć. Ogarnia cię frustracja i zniechęcenie. Zamykasz kartę w przeglądarce i obiecujesz sobie, że tak, wrócę do tego później. Ale to później nigdy nie nadchodzi. I niestety bardzo nad tym ubolewam, ponieważ taką moją małą wewnętrzną misją jest to, aby każdy podejmował w swojej pracy decyzje oparte na danych. Żeby każdy mógł zweryfikować, czy podjęte decyzje są poprawne i czy przynoszą oczekiwane rezultaty. Właśnie poprzez analizę odpowiednich raportów. Tak jak wspomniałem, rzeczywistość jest jednak inna. Ale przecież ta rzeczywistość cały czas się zmienia i teraz żyjemy już w świecie ogarniętym przez AI. I to nam bardzo może pomóc. Sztuczna inteligencja w tym przypadku może stać się takim naszym przewodnikiem, nauczycielem w analityce internetowej. Może nam pomóc znaleźć odpowiednie dane i pomóc wyciągać wnioski, a nawet zaplanować konkretne działania na ich podstawie. Jeżeli nie zajmujemy się analityką, nie mamy w stanowisku słowa data, to przestańmy wreszcie zadręczać się nauką skomplikowanych narzędzi analitycznych. Mamy inną robotę do wykonania, a niech AI pomoże nam znaleźć dane, których potrzebujemy. Na koniec chciałbym zawrzeć z Tobą taką małą umowę na czas trwania tego kursu. Nie musisz znać Google Analytics.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 186.0,
+          "text": "To jak patrzenie na taką deskę rozdzielczą statku kosmicznego."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 191.0,
+          "text": "Gdzieś tam jest ten jeden guzik, którego potrzebujesz, ale ty już nawet nie wiesz od czego zacząć."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 195.0,
+          "text": "Ogarnia cię frustracja i zniechęcenie."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 200.0,
+          "text": "Zamykasz kartę w przeglądarce i obiecujesz sobie, że tak, wrócę do tego później."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 203.0,
+          "text": "Ale to później nigdy nie nadchodzi."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 211.0,
+          "text": "I niestety bardzo nad tym ubolewam, ponieważ taką moją małą wewnętrzną misją jest to, aby każdy podejmował w swojej pracy decyzje oparte na danych."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 217.0,
+          "text": "Żeby każdy mógł zweryfikować, czy podjęte decyzje są poprawne i czy przynoszą oczekiwane rezultaty."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 221.0,
+          "text": "Właśnie poprzez analizę odpowiednich raportów."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 224.0,
+          "text": "Tak jak wspomniałem, rzeczywistość jest jednak inna."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 231.0,
+          "text": "Ale przecież ta rzeczywistość cały czas się zmienia i teraz żyjemy już w świecie ogarniętym przez AI."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 234.0,
+          "text": "I to nam bardzo może pomóc."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 240.0,
+          "text": "Sztuczna inteligencja w tym przypadku może stać się takim naszym przewodnikiem, nauczycielem w analityce internetowej."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 248.0,
+          "text": "Może nam pomóc znaleźć odpowiednie dane i pomóc wyciągać wnioski, a nawet zaplanować konkretne działania na ich podstawie."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 257.0,
+          "text": "Jeżeli nie zajmujemy się analityką, nie mamy w stanowisku słowa data, to przestańmy wreszcie zadręczać się nauką skomplikowanych narzędzi analitycznych."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 263.0,
+          "text": "Mamy inną robotę do wykonania, a niech AI pomoże nam znaleźć dane, których potrzebujemy."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 270.0,
+          "text": "Na koniec chciałbym zawrzeć z Tobą taką małą umowę na czas trwania tego kursu."
+        },
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 272.0,
+          "text": "Nie musisz znać Google Analytics."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 272.0,
+      "end_seconds": 303.0,
+      "start_time": "00:04:32",
+      "end_time": "00:05:03",
+      "text": "Nie musisz być analitykiem. Nie musisz nawet lubić liczb. Ale oczekuję od Ciebie jednego. Twojej otwartości i chęci podejmowania mądrzejszych decyzji opartych na danych. W obszarze, w którym to ty jesteś ekspertem. Jeżeli zgadasz się na takie warunki, to zapraszam cię w podróż. Pokażę ci krok po kroku, jak zaprząc AI do pracy i sprawić, by dane stały się twoim sojusznikiem, a nie wrogiem. To co? Zaczynajmy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 274.0,
+          "text": "Nie musisz być analitykiem."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 276.0,
+          "text": "Nie musisz nawet lubić liczb."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 278.0,
+          "text": "Ale oczekuję od Ciebie jednego."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 284.0,
+          "text": "Twojej otwartości i chęci podejmowania mądrzejszych decyzji opartych na danych."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 288.0,
+          "text": "W obszarze, w którym to ty jesteś ekspertem."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 291.0,
+          "text": "Jeżeli zgadasz się na takie warunki, to zapraszam cię w podróż."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 298.0,
+          "text": "Pokażę ci krok po kroku, jak zaprząc AI do pracy i sprawić, by dane stały się twoim sojusznikiem, a nie wrogiem."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 303.0,
+          "text": "To co? Zaczynajmy."
+        }
+      ]
+    }
+  ]
+}

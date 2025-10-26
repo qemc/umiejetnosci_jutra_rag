@@ -1,0 +1,334 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Szersze spojrzenie na AI",
+    "video_name": "Co poza chatbotami.txt",
+    "chunks_number": 4,
+    "segments_source_count": 54
+  },
+  "chunking_config": {
+    "initial_segments": 54,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Sztuczna inteligencja to hasło, które budzi jednocześnie ekscytację i wiele pytań. Ale dla nas w Google nie jest niczym nowym, bo od ponad 20 lat pracujemy nad jej rozwojem. Wiele naszych produktów, takich jak Obiektyw czy Tłumacz Google, powstało w oparciu o systemy uczące się wykorzystujące AI. Np. do rozpoznawania znaków czy języka. Co więcej, wiele codziennych narzędzi, z których prawdopodobnie i wy korzystacie, wyszukiwarka Google, Gmail albo Mapy, zawierają w sobie elementy sztucznej inteligencji, które sprawiają, że stają się one bardziej intuicyjne i użyteczne dla miliardów ludzi. AI w Mapach Google analizuje dane, aby przekazywać informacje na temat bieżącego natężenia ruchu i opóźnień, co pozwala uniknąć stania w korkach i pomaga w wyszukiwaniu tras przyjaznych dla środowiska. A w Gmailu stosujemy sztuczną inteligencję do filtrów antyspamowych, bo wychwytuje ona blisko 99% niechcianych lub niebezpiecznych maili. Podstawą aktualnego sukcesu w AI jest architektura Transformer, którą nasi inżynierowie w Google opracowali w 2017 roku. To dzięki niej możliwe jest tworzenie zaawansowanych modeli językowych, które rozwiązują złożone zadania. Od tłumaczeń między językami, przez odpowiedzi na trudne pytania, aż poszczegółowe wyjaśnianie swoich rozwiązań krok po kroku. Dodam na ucho, że to z Transformera wywodzi się literka T w skrócie GPT. W Google nasze podejście do AI jest jasne. Tworzymy tę technologię w sposób odpowiedzialny, odważny i chcemy, aby była pomocna dla każdego. Ale co to właściwie oznacza w praktyce?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 9.0,
+          "text": "Sztuczna inteligencja to hasło, które budzi jednocześnie ekscytację i wiele pytań."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 14.0,
+          "text": "Ale dla nas w Google nie jest niczym nowym, bo od ponad 20 lat pracujemy nad jej rozwojem."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 21.0,
+          "text": "Wiele naszych produktów, takich jak Obiektyw czy Tłumacz Google, powstało w oparciu o systemy uczące się wykorzystujące AI."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 23.0,
+          "text": "Np. do rozpoznawania znaków czy języka."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 37.0,
+          "text": "Co więcej, wiele codziennych narzędzi, z których prawdopodobnie i wy korzystacie, wyszukiwarka Google, Gmail albo Mapy, zawierają w sobie elementy sztucznej inteligencji, które sprawiają, że stają się one bardziej intuicyjne i użyteczne dla miliardów ludzi."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 48.0,
+          "text": "AI w Mapach Google analizuje dane, aby przekazywać informacje na temat bieżącego natężenia ruchu i opóźnień, co pozwala uniknąć stania w korkach i pomaga w wyszukiwaniu tras przyjaznych dla środowiska."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 57.0,
+          "text": "A w Gmailu stosujemy sztuczną inteligencję do filtrów antyspamowych, bo wychwytuje ona blisko 99% niechcianych lub niebezpiecznych maili."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 64.0,
+          "text": "Podstawą aktualnego sukcesu w AI jest architektura Transformer, którą nasi inżynierowie w Google opracowali w 2017 roku."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 70.0,
+          "text": "To dzięki niej możliwe jest tworzenie zaawansowanych modeli językowych, które rozwiązują złożone zadania."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 77.0,
+          "text": "Od tłumaczeń między językami, przez odpowiedzi na trudne pytania, aż poszczegółowe wyjaśnianie swoich rozwiązań krok po kroku."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 83.0,
+          "text": "Dodam na ucho, że to z Transformera wywodzi się literka T w skrócie GPT."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 86.0,
+          "text": "W Google nasze podejście do AI jest jasne."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 92.0,
+          "text": "Tworzymy tę technologię w sposób odpowiedzialny, odważny i chcemy, aby była pomocna dla każdego."
+        },
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 95.0,
+          "text": "Ale co to właściwie oznacza w praktyce?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:05",
+      "text": "To nie tylko technologie generatywne, które mogą tworzyć teksty czy obrazy. Sztuczna inteligencja to duża dziedzina wiedzy, w ramach której jest wiele różnych poddziedzin. Tak jak biologia jest dużą dziedziną nauki, w ramach której mieści się genetyka, mykologia, zoologia albo botanika, tak samo w ramach sztucznej inteligencji mamy nauczanie maszynowe, robotykę albo sieci neuronowe. Przede wszystkim AI to narzędzie do rozwiązywania problemów, z którymi ludzkość zmaga się od lat. Czasem nawet od stuleci. Zacznijmy może od świata nauki, w którym sztuczna inteligencja zmienia zasady gry. Podstawowy budulec naszego ciała. Coś, co wykonuje wszystkie kluczowe funkcje w organizmach żywych. Żeby zrozumieć, jak działają białka, musimy znać ich trójwymiarową strukturę. Musimy wiedzieć, jak się zwijają, bo to determinuje ich funkcje. Nieprawidłowo zwinięte białko może powodować choroby. Przez 50 lat naukowcy próbowali przewidzieć sposób zwijania się białka, aby pomóc w zrozumieniu i leczeniu chorób. To wyzwanie zajmowało naukowcom naprawdę całe lata, często stając się tematem całych rozpraw doktorskich. Aż do teraz. Bo w 2020 roku laboratorium Google DeepMind dokonało skoku dziejowego w dziedzinie AI i nauki, wprowadzając model AlphaFold. AlphaFold po prostu rozwiązał problem zwijania się białek. W ciągu zaledwie kilku miesięcy stworzyliśmy bibliotekę obejmującą 200 milionów białek, czyli praktycznie wszystkie znane nauce, obejmujące prawie każdy organizm na planecie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 99.0,
+          "text": "To nie tylko technologie generatywne, które mogą tworzyć teksty czy obrazy."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 104.0,
+          "text": "Sztuczna inteligencja to duża dziedzina wiedzy, w ramach której jest wiele różnych poddziedzin."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 116.0,
+          "text": "Tak jak biologia jest dużą dziedziną nauki, w ramach której mieści się genetyka, mykologia, zoologia albo botanika, tak samo w ramach sztucznej inteligencji mamy nauczanie maszynowe, robotykę albo sieci neuronowe."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 121.0,
+          "text": "Przede wszystkim AI to narzędzie do rozwiązywania problemów, z którymi ludzkość zmaga się od lat."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 124.0,
+          "text": "Czasem nawet od stuleci."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 130.0,
+          "text": "Zacznijmy może od świata nauki, w którym sztuczna inteligencja zmienia zasady gry."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 132.0,
+          "text": "Podstawowy budulec naszego ciała."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 135.0,
+          "text": "Coś, co wykonuje wszystkie kluczowe funkcje w organizmach żywych."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 139.0,
+          "text": "Żeby zrozumieć, jak działają białka, musimy znać ich trójwymiarową strukturę."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 144.0,
+          "text": "Musimy wiedzieć, jak się zwijają, bo to determinuje ich funkcje."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 147.0,
+          "text": "Nieprawidłowo zwinięte białko może powodować choroby."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 154.0,
+          "text": "Przez 50 lat naukowcy próbowali przewidzieć sposób zwijania się białka, aby pomóc w zrozumieniu i leczeniu chorób."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 160.0,
+          "text": "To wyzwanie zajmowało naukowcom naprawdę całe lata, często stając się tematem całych rozpraw doktorskich."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 162.0,
+          "text": "Aż do teraz."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 171.0,
+          "text": "Bo w 2020 roku laboratorium Google DeepMind dokonało skoku dziejowego w dziedzinie AI i nauki, wprowadzając model AlphaFold."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 175.0,
+          "text": "AlphaFold po prostu rozwiązał problem zwijania się białek."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 185.0,
+          "text": "W ciągu zaledwie kilku miesięcy stworzyliśmy bibliotekę obejmującą 200 milionów białek, czyli praktycznie wszystkie znane nauce, obejmujące prawie każdy organizm na planecie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 268.0,
+      "start_time": "00:03:05",
+      "end_time": "00:04:28",
+      "text": "Ponad milion badaczy wykorzystało tę bazę do pracy, a dodam jeszcze, że jesienią 2024 roku, kilka miesięcy temu, zespół pracujący nad AlphaFold z Google DeepMind, otrzymał Nagrodę Nobla w dziedzinie chemii. Dzięki temu m.in. przyspieszono zostały prace nad nową szczepionką na malarię i dokonany został postęp w odkrywaniu leków przeciwnowotworowych. Ale AI nie tylko wspiera naukę, ale ratuje życie tu i teraz. Opowiem Wam o jednym z moich ulubionych zastosowań sztucznej inteligencji. Tam, gdzie może ona pomóc społeczeństwu w najszybszy i najbardziej wymierny sposób, czyli w medycynie. Retinopatia cukrzycowa jest jednym ze skutków ubocznych cukrzycy i jest jednym z głównych przyczyn utraty wzroku, co gorsza, rozwija się niemal bezobjawowo. Wykrycie jej w odpowiednim momencie to wyzwanie szczególnie w miejscach, gdzie dostęp do specjalistów jest bardzo ograniczony. Natomiast badania pokazują, że AI może zidentyfikować zmiany wskazujące na retinopatię cukrzycową z dokładnością przekraczającą 90%, co dorównuje, a często przewyższa zdolności ludzkich ekspertów. Nasze algorytmy stosowane są już w Indiach i Tajlandii, gdzie dostępność do wysoko wyspecjalizowanych diagnostów jest bardzo ograniczona. W praktyce oznacza to tysiące przypadków wczesnej diagnozy i szansę na uratowanie wzroku. Podobnie AI wspiera diagnostykę raka piersi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 198.0,
+          "text": "Ponad milion badaczy wykorzystało tę bazę do pracy, a dodam jeszcze, że jesienią 2024 roku, kilka miesięcy temu, zespół pracujący nad AlphaFold z Google DeepMind, otrzymał Nagrodę Nobla w dziedzinie chemii."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 207.0,
+          "text": "Dzięki temu m.in. przyspieszono zostały prace nad nową szczepionką na malarię i dokonany został postęp w odkrywaniu leków przeciwnowotworowych."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 210.0,
+          "text": "Ale AI nie tylko wspiera naukę, ale ratuje życie tu i teraz."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 214.0,
+          "text": "Opowiem Wam o jednym z moich ulubionych zastosowań sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 221.0,
+          "text": "Tam, gdzie może ona pomóc społeczeństwu w najszybszy i najbardziej wymierny sposób, czyli w medycynie."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 230.0,
+          "text": "Retinopatia cukrzycowa jest jednym ze skutków ubocznych cukrzycy i jest jednym z głównych przyczyn utraty wzroku, co gorsza, rozwija się niemal bezobjawowo."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 237.0,
+          "text": "Wykrycie jej w odpowiednim momencie to wyzwanie szczególnie w miejscach, gdzie dostęp do specjalistów jest bardzo ograniczony."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 251.0,
+          "text": "Natomiast badania pokazują, że AI może zidentyfikować zmiany wskazujące na retinopatię cukrzycową z dokładnością przekraczającą 90%, co dorównuje, a często przewyższa zdolności ludzkich ekspertów."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 259.0,
+          "text": "Nasze algorytmy stosowane są już w Indiach i Tajlandii, gdzie dostępność do wysoko wyspecjalizowanych diagnostów jest bardzo ograniczona."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 265.0,
+          "text": "W praktyce oznacza to tysiące przypadków wczesnej diagnozy i szansę na uratowanie wzroku."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 268.0,
+          "text": "Podobnie AI wspiera diagnostykę raka piersi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 268.0,
+      "end_seconds": 352.0,
+      "start_time": "00:04:28",
+      "end_time": "00:05:52",
+      "text": "Dzięki analizie mammografii nasza technologia osiąga 94% dokładności, pomagając lekarzom w wychwyceniu nawet najmniejszych zmian, które mogą zadecydować o życiu pacjentów. AI zmniejszyła o 9% ilość wyników mammografii tak zwanej fałszywie ujemnej, czyli tam, gdzie lekarz nie widział nowotworu, ale sztuczna inteligencja go wykryła. Może 9% to nie brzmi dużo, ale rak piersi jest rocznie diagnozowany u 2 milionów ludzi na świecie i te 9% to blisko 200 tysięcy ludzi rocznie. Tak jakby rocznie AI mogło ratować przed rakiem piersi miasto rozmiaru Torunia albo Radomia. AI pomaga również w walce z problemami globalnymi. W obliczu zmieniającego się klimatu pozwala przewidzieć powodzie i pożary lasów. Na przykład Flood Hub pomaga prognozować powodzie z wyprzedzeniem, a Wildfire.AI lokalizuje zagrożenia związane z pożarami, zanim te się rozprzestrzenią. Gencast, nasz najnowszy model, prognozuje pogodę na poziomie 97%, co może być kluczowe przy przewidywaniu huraganów czy cyklonów tropikalnych. To narzędzia, które nie tylko ratują życie, ale pozwalają chronić całe społeczności przed katastrofami. Na zakończenie chciałabym podkreślić, że AI to coś więcej niż chatboty czy generatywna sztuczna inteligencja. To narzędzie, które daje nam szansę na rozwiązanie problemów, które jeszcze niedawno wydawały się niemożliwe do pokonania. A jedynym ograniczeniem może być nasza wyobraźnia i pomysł, jak AI zastosować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 279.0,
+          "text": "Dzięki analizie mammografii nasza technologia osiąga 94% dokładności, pomagając lekarzom w wychwyceniu nawet najmniejszych zmian, które mogą zadecydować o życiu pacjentów."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 288.0,
+          "text": "AI zmniejszyła o 9% ilość wyników mammografii tak zwanej fałszywie ujemnej, czyli tam, gdzie lekarz nie widział nowotworu, ale sztuczna inteligencja go wykryła."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 298.0,
+          "text": "Może 9% to nie brzmi dużo, ale rak piersi jest rocznie diagnozowany u 2 milionów ludzi na świecie i te 9% to blisko 200 tysięcy ludzi rocznie."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 303.0,
+          "text": "Tak jakby rocznie AI mogło ratować przed rakiem piersi miasto rozmiaru Torunia albo Radomia."
+        },
+        {
+          "start_seconds": 303.0,
+          "end_seconds": 306.0,
+          "text": "AI pomaga również w walce z problemami globalnymi."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 311.0,
+          "text": "W obliczu zmieniającego się klimatu pozwala przewidzieć powodzie i pożary lasów."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 320.0,
+          "text": "Na przykład Flood Hub pomaga prognozować powodzie z wyprzedzeniem, a Wildfire.AI lokalizuje zagrożenia związane z pożarami, zanim te się rozprzestrzenią."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 330.0,
+          "text": "Gencast, nasz najnowszy model, prognozuje pogodę na poziomie 97%, co może być kluczowe przy przewidywaniu huraganów czy cyklonów tropikalnych."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 335.0,
+          "text": "To narzędzia, które nie tylko ratują życie, ale pozwalają chronić całe społeczności przed katastrofami."
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 341.0,
+          "text": "Na zakończenie chciałabym podkreślić, że AI to coś więcej niż chatboty czy generatywna sztuczna inteligencja."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 347.0,
+          "text": "To narzędzie, które daje nam szansę na rozwiązanie problemów, które jeszcze niedawno wydawały się niemożliwe do pokonania."
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 352.0,
+          "text": "A jedynym ograniczeniem może być nasza wyobraźnia i pomysł, jak AI zastosować."
+        }
+      ]
+    }
+  ]
+}

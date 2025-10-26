@@ -1,0 +1,139 @@
+00:06 Cold mailing jest trudny
+i z roku na rok pewnie będzie coraz trudniejszy.
+00:11 Dlaczego?
+00:12 Dlatego, że gdy kilka lat temu nastąpiło coś,
+00:15 co ja nazywam odrodzeniem cold mailingu,
+00:18 to coraz więcej firm
+zaczęło z tego kanału korzystać.
+00:22 Bardzo często wiadomości
+wysyłane przez te firmy wyglądały dosyć podobnie,
+00:27 więc z punktu widzenia odbiorców tych wiadomości
+00:30 zaczęło to wyglądać tak,
+że na ich skrzynki trafia coraz więcej wiadomości,
+00:34 które wyglądają dosyć podobnie
+i wszystkie te wiadomości są napisane tekstem.
+00:40 Na szczęście obecnie jest tak,
+że technologia pozwala na to,
+00:45 żeby taka wiadomość,
+taka próba dotarcia do potencjalnego klienta,
+00:49 który jeszcze nie wie o tym,
+że my chcemy się do niego odezwać,
+00:52 taka wiadomość nie musi być wcale tekstem.
+00:55 Można ją wesprzeć krótkim wideo,
+00:58 które da się nagrać w bardzo prosty sposób.
+01:01 Jak można nagrać takie wideo?
+01:03 Na przykład za pomocą narzędzia Loom.
+01:05 Czym jest Loom?
+01:06 Loom jest właśnie tym,
+co teraz, drogi widzu oglądasz.
+01:11 Tę lekcję, jak i każdą kolejną,
+01:13 którą przygotowałem dla ciebie
+w ramach tego kursu,
+01:16 nagrałem za pomocą narzędzia Loom.
+01:20 I to narzędzie działa w taki sposób,
+01:23 że gdy już mamy na ekranie to,
+co chcielibyśmy pokazać potencjalnemu klientowi,
+01:28 na przykład nawiązać do czegoś
+na jego stronie internetowej,
+01:32 pokazać któryś z naszych produktów,
+pokazać case studies z naszym klientem,
+01:37 który jest podobny do firmy,
+do której właśnie chciałbyś się odezwać.
+01:43 Możesz to pokazać na ekranie.
+01:45 Następnie Looma możesz zacząć
+nagrywać na dwa sposoby.
+01:51 Klikasz wchodząc do tego narzędzia z przeglądarki
+01:54 i klikając właśnie tutaj New Video
+01:57 albo korzystając z pluginu
+wpiętego do przeglądarki internetowej.
+02:02 Klikniesz tutaj, pojawi się informacja,
+że za trzy sekundy nagranie zacznie się nagrywać
+02:08 i następnie to, co będzie,
+to co się zadzieje,
+02:12 to jest właśnie to,
+co teraz widzisz na ekranie.
+02:14 Będzie udostępniony ekran.
+02:15 W większości loomów też jest tak,
+że jest tuż obok twój awatar.
+02:22 Możesz go dowolnie przesuwać
+z góry na dół, w lewo, w prawo,
+02:26 tak, żeby nawet, jeżeli chcesz
+potencjalnemu klientowi coś pokazać,
+02:30 żeby też widział jak wyglądasz
+i też żeby twój potencjalny klient widział
+02:36 i ciebie, i to,
+co potencjalnie temu klientowi chciałbyś pokazać.
+02:39 Następnie te nagrania są,
+możesz znaleźć w zakładce My Library w narzędziu.
+02:49 Tutaj widzisz krótki awatar tego nagrania,
+ile to nagranie trwało
+02:54 i możesz w ten sposób
+sobie te nagrania potem przeglądać,
+02:57 usuwać, wycinać niektóre fragmenty,
+03:02 a także na przykład korzystać,
+sprawdzać z transkrypcji tego nagrania,
+03:07 która w kontekście pracy z AI
+03:09 według mnie jest bardzo ważna,
+ale do tego nawiążę za chwilę.
+03:14 Samo narzędzie, samo w sobie pozwala
+na bezpłatnym planie dosyć mocno je przetestować.
+03:20 W momencie nagrywania tego wideo było tak,
+03:24 że na bezpłatnym planie można było
+miesięcznie nagrać 25 pięciominutowych nagrań.
+03:31 Sam dokładnie
+w taki sposób to narzędzie testowałem
+03:34 i to jest wystarczająco dużo,
+żeby po pierwsze się z tym oswoić,
+03:36 a po drugie,
+żeby sprawdzić, jak to działa.
+03:42 Obecnie jestem na planie nieco wyższym,
+który pozwala na tworzenie nagrań bez limitu
+03:48 i mi to w zupełności wystarcza.
+03:51 W jaki sposób
+ty możesz korzystać z tego narzędzia?
+03:54 Wtedy, gdy po pierwsze
+będziesz chciał dotrzeć do potencjalnych klientów
+03:59 i w jakiś sposób się wyróżnić.
+04:01 Nie wysyłać tylko samego tekstu,
+04:03 ale wysłać wideo,
+04:05 podczas którego na przykład pokażesz
+coś na stronie internetowej twojego klienta,
+04:11 pokażesz przykład twojej podobnej realizacji.
+04:15 Wszystko to, co w mailu wymagałoby
+połączenia tekstu i screenshotów,
+04:22 dużo łatwiej jest pokazać
+za pomocą krótkiego wideo.
+04:25 I właśnie w takich sytuacjach
+Loom powinien Ci się przydać.
+04:31 I teraz bardzo ważna rzecz,
+04:33 zakładając, że rzeczywiście chcesz w swojej
+pracy sprzedażowej na co dzień korzystać z AI,
+04:39 no to ważne jest to,
+żeby to, co wyprodukuje dla Ciebie AI,
+04:43 brzmiało tak jak Ty.
+04:44 Żeby to zrobić, możesz to narzędzie zasilać
+transkrypcjami tego, co mówisz,
+04:50 Twoich prawdziwych nagrań,
+Twoich prawdziwych rozmów
+04:53 i te transkrypcje
+znajdziesz w rozwinięciu każdego wideo.
+04:58 Gdy klikniesz w avatar któregoś z tych nagrań,
+05:01 to po prawej stronie będzie sekcja Transcript
+05:05 i ten transkrypt możesz skopiować,
+05:07 zasilać potem projekty AI, które tworzysz
+05:13 i w ten sposób ten gem, którego stworzysz,
+05:16 jest większa szansa,
+że będzie tworzył takie treści,
+05:18 które brzmią właśnie tak jak ty.
+05:21 Samo narzędzie jest bardzo proste.
+05:24 W instalacji zajmuje to dwie minuty.
+05:28 Wystarczy jeszcze
+wpiąć wtyczkę do przeglądarki i gotowe.
+05:32 Klikasz nowe wideo,
+zaczyna się nagrywać,
+05:36 a gdy już dojdziesz do końca tego,
+co chcesz przekazać,
+05:39 no to wystarczy,
+że klikniesz pauza,
+05:42 czyli dokładnie to,
+co ja teraz zrobię.

@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "Rytualizacja marki.txt",
+    "chunks_number": 5,
+    "segments_source_count": 71
+  },
+  "chunking_config": {
+    "initial_segments": 71,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:33",
+      "text": "W 2007 roku agencja reklamowa BBDO pokazała światu badanie o nazwie Ritual Masters. Wyróżniła w nim pięć rytuałów, którym konsumenci oddają się każdego dnia. Dlaczego to ważne? Bo w tym samym badaniu okazało się, że do poszczególnych rytuałów przywiązujemy konkretne marki i produkty. Zatem jeśli chcesz, żeby konsumenci o tobie myśleli, postaraj się przywiązać do rytuału, który już uprawiają. To ma sens. Myjnie samochodowe zlokalizowane przy stacji benzynowej czy centrum handlowym, są odwiedzane częściej niż takie, które stoją samotnie na pustkowiu. Bo nasz mózg przywiązuje jeden rytuał do drugiego. Ale ta rozmowa o rytuałach ma jeszcze drugie dno. Przywiązanie marki do pojedynczego rytuału sprawia, że powiązania w głowie stają się silniejsze. Bo jeśli coś jest do wszystkiego, to jest do niczego. Dlatego kawa jest do budzenia, a Dacia nie jest kojarzona z rajdowym samochodem. W tej lekcji zatem po pierwsze nauczymy się, jakie są rytuały, a po drugie zaprzęgniemy AI do wymyślania nam tematów związanych z konkretnym rytuałem. Jakie zatem mamy rytuały? Przygotowanie do bitwy. To są wszystkie czynności, które my wykonujemy, najczęściej rano, by przygotować się na wyzwania dnia. Kawa, prysznic, makijaż, ubranie. To transformacja od ja śpiącego do ja gotowego do wyzwania, gotowego do działania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "W 2007 roku agencja reklamowa BBDO pokazała światu badanie o nazwie Ritual Masters."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 17.0,
+          "text": "Wyróżniła w nim pięć rytuałów, którym konsumenci oddają się każdego dnia."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 18.0,
+          "text": "Dlaczego to ważne?"
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 25.0,
+          "text": "Bo w tym samym badaniu okazało się, że do poszczególnych rytuałów przywiązujemy konkretne marki i produkty."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 32.0,
+          "text": "Zatem jeśli chcesz, żeby konsumenci o tobie myśleli, postaraj się przywiązać do rytuału, który już uprawiają."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 34.0,
+          "text": "To ma sens."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 42.0,
+          "text": "Myjnie samochodowe zlokalizowane przy stacji benzynowej czy centrum handlowym, są odwiedzane częściej niż takie, które stoją samotnie na pustkowiu."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 46.0,
+          "text": "Bo nasz mózg przywiązuje jeden rytuał do drugiego."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 50.0,
+          "text": "Ale ta rozmowa o rytuałach ma jeszcze drugie dno."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 56.0,
+          "text": "Przywiązanie marki do pojedynczego rytuału sprawia, że powiązania w głowie stają się silniejsze."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 59.0,
+          "text": "Bo jeśli coś jest do wszystkiego, to jest do niczego."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 64.0,
+          "text": "Dlatego kawa jest do budzenia, a Dacia nie jest kojarzona z rajdowym samochodem."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 74.0,
+          "text": "W tej lekcji zatem po pierwsze nauczymy się, jakie są rytuały, a po drugie zaprzęgniemy AI do wymyślania nam tematów związanych z konkretnym rytuałem."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 77.0,
+          "text": "Jakie zatem mamy rytuały?"
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 78.0,
+          "text": "Przygotowanie do bitwy."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 84.0,
+          "text": "To są wszystkie czynności, które my wykonujemy, najczęściej rano, by przygotować się na wyzwania dnia."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 86.0,
+          "text": "Kawa, prysznic, makijaż, ubranie."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 93.0,
+          "text": "To transformacja od ja śpiącego do ja gotowego do wyzwania, gotowego do działania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:33",
+      "end_time": "00:02:59",
+      "text": "To także przygotowanie do niestandardowych czynności, które nie pojawiają się codziennie. Na przykład pierwszy dzień szkoły, czy rozmowa z ważnym klientem w pracy. Ucztowanie to czynności, których celem jest budowanie więzi. Wyjście na piwo, umówienie się na ploty, piknik w parku. Wiele z nich jest związanych z jedzeniem, ale nie jest to w żaden sposób obowiązkowy element. Sexing up, wystrojenie się albo podkreślanie atrakcyjności. To jest rytuał przygotowania do wyjścia towarzyskiego. Randki, imprezy, wszystkie rzeczy, których celem jest zdobycie uwagi na rynku matrymonialnym. Powrót do obozowiska to wieczorne odprężenie, zrzucenie zbroi po całym dniu, ale także mniejsze transformacje, np. chwila przerwy we własnym fotelu po męczących spotkaniach z klientami w pracy na przykład. Protecting yourself, czyli zabezpieczenie na przyszłość. Czynności wykonywane tuż przed snem, by zapewnić sobie spokój i bezpieczeństwo, sprawdzenie zamków, nastawienie budzika, ale także ochrona na większą skalę, wykupienie ubezpieczenia czy regularne badania profilaktyczne. Jeśli miałbym podawać Ci przykłady marek, które przywiązują się do poszczególnych rytuałów, to byłby to na przykład Red Bull, który ma dodać Ci skrzydeł przed ważnym wydarzeniem, egzamin czy też całonocna impreza. Większość piw przywiązuje się do rytuału ucztowania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 98.0,
+          "text": "To także przygotowanie do niestandardowych czynności, które nie pojawiają się codziennie."
+        },
+        {
+          "start_seconds": 98.0,
+          "end_seconds": 102.0,
+          "text": "Na przykład pierwszy dzień szkoły, czy rozmowa z ważnym klientem w pracy."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 107.0,
+          "text": "Ucztowanie to czynności, których celem jest budowanie więzi."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 110.0,
+          "text": "Wyjście na piwo, umówienie się na ploty, piknik w parku."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 118.0,
+          "text": "Wiele z nich jest związanych z jedzeniem, ale nie jest to w żaden sposób obowiązkowy element."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 121.0,
+          "text": "Sexing up, wystrojenie się albo podkreślanie atrakcyjności."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 124.0,
+          "text": "To jest rytuał przygotowania do wyjścia towarzyskiego."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 131.0,
+          "text": "Randki, imprezy, wszystkie rzeczy, których celem jest zdobycie uwagi na rynku matrymonialnym."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 144.0,
+          "text": "Powrót do obozowiska to wieczorne odprężenie, zrzucenie zbroi po całym dniu, ale także mniejsze transformacje, np. chwila przerwy we własnym fotelu po męczących spotkaniach z klientami w pracy na przykład."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 148.0,
+          "text": "Protecting yourself, czyli zabezpieczenie na przyszłość."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 161.0,
+          "text": "Czynności wykonywane tuż przed snem, by zapewnić sobie spokój i bezpieczeństwo, sprawdzenie zamków, nastawienie budzika, ale także ochrona na większą skalę, wykupienie ubezpieczenia czy regularne badania profilaktyczne."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 176.0,
+          "text": "Jeśli miałbym podawać Ci przykłady marek, które przywiązują się do poszczególnych rytuałów, to byłby to na przykład Red Bull, który ma dodać Ci skrzydeł przed ważnym wydarzeniem, egzamin czy też całonocna impreza."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 179.0,
+          "text": "Większość piw przywiązuje się do rytuału ucztowania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 266.0,
+      "start_time": "00:02:59",
+      "end_time": "00:04:26",
+      "text": "Victoria's Secret jest synonimem upiększania się, Ferrari też w sumie dodaje atrakcyjności. Kisiel, chwila dla Ciebie, nawet nie kryje się z tym, że bezpośrednio nawiązuje do rytuału. Pasta do zębów, która Cię chroni przed dentystą, ma Cię zabezpieczać na przyszłość. To dorzucę jeszcze jeden stopień skomplikowania. Jeśli chcesz precyzyjnie pozycjonować swoją markę, możesz do rytuału dorzucić jeszcze miejsce. Masz trzy do wyboru. Tu korzystamy z badań pana, który nazywa się Ray Oldenburg. Oldenburg twierdzi, że spędzamy większość naszego życia w jednej z trzech przestrzeni. Dom to jest miejsce, w którym towarzyszą nam najbliżsi, rodzina. Praca to miejsce, w którym towarzyszą nam współpracownicy, ludzie, których nie za bardzo sobie wybieramy. No i trzecie miejsce, albo inaczej dom z dala od domu, to miejsce, gdzie towarzyszą nam przyjaciele. Sala gimnastyczna, klub książki, wspólne hobby na boisku. Na czym polega idea pozycjonowania przez rytuały? Wyobraź sobie, że jesteś psychologiem. Możesz być psychologiem domowym, wtedy twoimi klientami są rodziny. Ale możesz też tę samą wiedzę zastosować do rozwiązywania konfliktów na linii przełożony-podwładny. Jesteś wtedy psychologiem pracy. A jeśli dokładnie tę samą wiedzę zastosujesz do uczenia ludzi, jak być lepszymi w interakcjach społecznych, stajesz się psychologiem trzeciego miejsca.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 185.0,
+          "text": "Victoria's Secret jest synonimem upiększania się, Ferrari też w sumie dodaje atrakcyjności."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 191.0,
+          "text": "Kisiel, chwila dla Ciebie, nawet nie kryje się z tym, że bezpośrednio nawiązuje do rytuału."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 198.0,
+          "text": "Pasta do zębów, która Cię chroni przed dentystą, ma Cię zabezpieczać na przyszłość."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 201.0,
+          "text": "To dorzucę jeszcze jeden stopień skomplikowania."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 208.0,
+          "text": "Jeśli chcesz precyzyjnie pozycjonować swoją markę, możesz do rytuału dorzucić jeszcze miejsce."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 209.0,
+          "text": "Masz trzy do wyboru."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 213.0,
+          "text": "Tu korzystamy z badań pana, który nazywa się Ray Oldenburg."
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 218.0,
+          "text": "Oldenburg twierdzi, że spędzamy większość naszego życia w jednej z trzech przestrzeni."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 222.0,
+          "text": "Dom to jest miejsce, w którym towarzyszą nam najbliżsi, rodzina."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 228.0,
+          "text": "Praca to miejsce, w którym towarzyszą nam współpracownicy, ludzie, których nie za bardzo sobie wybieramy."
+        },
+        {
+          "start_seconds": 228.0,
+          "end_seconds": 234.0,
+          "text": "No i trzecie miejsce, albo inaczej dom z dala od domu, to miejsce, gdzie towarzyszą nam przyjaciele."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 237.0,
+          "text": "Sala gimnastyczna, klub książki, wspólne hobby na boisku."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 241.0,
+          "text": "Na czym polega idea pozycjonowania przez rytuały?"
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 244.0,
+          "text": "Wyobraź sobie, że jesteś psychologiem."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 248.0,
+          "text": "Możesz być psychologiem domowym, wtedy twoimi klientami są rodziny."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 256.0,
+          "text": "Ale możesz też tę samą wiedzę zastosować do rozwiązywania konfliktów na linii przełożony-podwładny."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 258.0,
+          "text": "Jesteś wtedy psychologiem pracy."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 266.0,
+          "text": "A jeśli dokładnie tę samą wiedzę zastosujesz do uczenia ludzi, jak być lepszymi w interakcjach społecznych, stajesz się psychologiem trzeciego miejsca."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 266.0,
+      "end_seconds": 356.0,
+      "start_time": "00:04:26",
+      "end_time": "00:05:56",
+      "text": "Produkt jest ten sam, ale specjalizacja sprawia, że ludzie szybciej się do ciebie zwrócą, bo jak coś jest do wszystkiego, to jest do niczego. Redaktor AI może z jednej strony przerabiać twoje materiały, dostosowując je do rytuału, ale z drugiej strony może ci służyć jako generator pomysłów na nowe treści, biorąc pod uwagę precyzyjne pozycjonowanie przez rytuał. Prompt wtedy wygląda tak. Wcielasz się w rolę stratega treści i pozycjonowania marki. Twoją specjalnością jest rytualizacja marki. Twoim zadaniem jest pomóc mi znaleźć precyzyjną niszę dla mojej marki w oparciu o macierz miejsc i rytuałów, a następnie wygenerować konkretne pomysły na treści w social mediach. Będziesz działać jako interaktywny konsultant. Najpierw zadasz mi trzy kluczowe pytania, aby zrozumieć moją markę i jej pozycjonowanie. Po otrzymaniu moich odpowiedzi przystąpisz do generowania pomysłów. No i tutaj baza wiedzy, czyli miejsce na skopiowanie na prompt materiałów z dzisiejszej lekcji, no i instrukcje – Twoje zadanie. Gdy otrzymasz odpowiedź na powyższe pytania, Twoim zadaniem jest wygenerowanie pięciu, siedmiu kreatywnych i konkretnych pomysłów na posty w social media. Instrukcja dla Ciebie. Każdy pomysł musi być precyzyjnie osadzony na skrzyżowaniu wybranego przez użytkownika miejsca i rytuału. Pomysły muszą być idealne do podanej branży. Sugeruj konkretne formaty, np. reels, karuzela, ankieta, poradnik, wideo na żywo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 274.0,
+          "text": "Produkt jest ten sam, ale specjalizacja sprawia, że ludzie szybciej się do ciebie zwrócą, bo jak coś jest do wszystkiego, to jest do niczego."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 289.0,
+          "text": "Redaktor AI może z jednej strony przerabiać twoje materiały, dostosowując je do rytuału, ale z drugiej strony może ci służyć jako generator pomysłów na nowe treści, biorąc pod uwagę precyzyjne pozycjonowanie przez rytuał."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 292.0,
+          "text": "Prompt wtedy wygląda tak."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 296.0,
+          "text": "Wcielasz się w rolę stratega treści i pozycjonowania marki."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 299.0,
+          "text": "Twoją specjalnością jest rytualizacja marki."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 310.0,
+          "text": "Twoim zadaniem jest pomóc mi znaleźć precyzyjną niszę dla mojej marki w oparciu o macierz miejsc i rytuałów, a następnie wygenerować konkretne pomysły na treści w social mediach."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 312.0,
+          "text": "Będziesz działać jako interaktywny konsultant."
+        },
+        {
+          "start_seconds": 312.0,
+          "end_seconds": 317.0,
+          "text": "Najpierw zadasz mi trzy kluczowe pytania, aby zrozumieć moją markę i jej pozycjonowanie."
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 321.0,
+          "text": "Po otrzymaniu moich odpowiedzi przystąpisz do generowania pomysłów."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 330.0,
+          "text": "No i tutaj baza wiedzy, czyli miejsce na skopiowanie na prompt materiałów z dzisiejszej lekcji, no i instrukcje – Twoje zadanie."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 339.0,
+          "text": "Gdy otrzymasz odpowiedź na powyższe pytania, Twoim zadaniem jest wygenerowanie pięciu, siedmiu kreatywnych i konkretnych pomysłów na posty w social media."
+        },
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 340.0,
+          "text": "Instrukcja dla Ciebie."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 347.0,
+          "text": "Każdy pomysł musi być precyzyjnie osadzony na skrzyżowaniu wybranego przez użytkownika miejsca i rytuału."
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 351.0,
+          "text": "Pomysły muszą być idealne do podanej branży."
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 356.0,
+          "text": "Sugeruj konkretne formaty, np. reels, karuzela, ankieta, poradnik, wideo na żywo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 356.0,
+      "end_seconds": 401.0,
+      "start_time": "00:05:56",
+      "end_time": "00:06:41",
+      "text": "Ton i treść pomysłów powinny być w 100% odzwierciedlające dla charakterystyki wybranego rytuału w kontekście wybranego miejsca. Zacznij od zadania pytań z sekcji wywiad strategiczny i zaczekaj na moje odpowiedzi. To jest kolejny interaktywny prompt, który sprawi, że będziecie mieli więcej pomysłów na media społecznościowe, a te pomysły będą charakteryzowały się spójnością bardzo potrzebną właśnie w pozycjonowaniu przez rytuały. Z mojej strony to jest wszystko. Mam nadzieję, że się dobrze bawiliście. Możecie zawsze się ze mną skontaktować, napisać do mnie z pytaniami albo pokazać mi, co wygenerowaliście. Dziękuję wam bardzo za uwagę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 363.0,
+          "text": "Ton i treść pomysłów powinny być w 100% odzwierciedlające dla charakterystyki wybranego rytuału w kontekście wybranego miejsca."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 369.0,
+          "text": "Zacznij od zadania pytań z sekcji wywiad strategiczny i zaczekaj na moje odpowiedzi."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 385.0,
+          "text": "To jest kolejny interaktywny prompt, który sprawi, że będziecie mieli więcej pomysłów na media społecznościowe, a te pomysły będą charakteryzowały się spójnością bardzo potrzebną właśnie w pozycjonowaniu przez rytuały."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 386.0,
+          "text": "Z mojej strony to jest wszystko."
+        },
+        {
+          "start_seconds": 386.0,
+          "end_seconds": 389.0,
+          "text": "Mam nadzieję, że się dobrze bawiliście."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 396.0,
+          "text": "Możecie zawsze się ze mną skontaktować, napisać do mnie z pytaniami albo pokazać mi, co wygenerowaliście."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 401.0,
+          "text": "Dziękuję wam bardzo za uwagę."
+        }
+      ]
+    }
+  ]
+}

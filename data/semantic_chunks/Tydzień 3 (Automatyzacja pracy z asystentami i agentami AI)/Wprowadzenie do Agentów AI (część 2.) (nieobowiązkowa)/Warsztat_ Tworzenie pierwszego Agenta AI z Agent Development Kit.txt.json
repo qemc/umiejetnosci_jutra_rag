@@ -1,0 +1,2393 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Wprowadzenie do Agentów AI (część 2.) (nieobowiązkowa)",
+    "video_name": "Warsztat_ Tworzenie pierwszego Agenta AI z Agent Development Kit.txt",
+    "chunks_number": 38,
+    "segments_source_count": 391
+  },
+  "chunking_config": {
+    "initial_segments": 391,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 85.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:25",
+      "text": "No dobrze, koniec teorii, czas na praktykę. Krok po kroku przejdziemy przez cały proces, od konfiguracji środowiska, po uruchomienie i testowanie prostego, ale w pełni funkcjonalnego agenta AI. Możecie się zastanawiać, gdzie będziemy pracować. Naszym narzędziem będzie Firebase Studio. Wyobraźcie sobie w pełni skonfigurowany komputer programisty, dostępny z poziomu przeglądarki internetowej. Firebase Studio to właśnie takie narzędzie, chmurowe środowisko deweloperskie, idealne do szybkiego tworzenia i testowania aplikacji AI. Jego największą zaletą dla nas jest to, że nie musimy niczego instalować na własnym komputerze. No dobrze, zacznijmy pracę w takim razie w Firebase Studio. Tak jak powiedziałem, Firebase Studio oferuje bardzo wiele możliwości. Możecie tu tworzyć aplikacje mobilne, aplikacje webowe, aplikacje z AI. Ja, tak jak widzicie po prawej stronie, stworzyłem już parę środowisk, w których pisałem różne rzeczy. Ale na nasze potrzeby stworzymy od samego początku takie środowisko. W tym celu kliknijcie ikonkę NEW WORKSPACE, następnie wybierzcie BACKEND, ponieważ dzisiaj będziemy taką aplikację pisali, i wybierzcie PYTHON FLASK, ponieważ naszych agentów będziemy pisali w Pythonie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 9.0,
+          "text": "No dobrze, koniec teorii, czas na praktykę."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 19.0,
+          "text": "Krok po kroku przejdziemy przez cały proces, od konfiguracji środowiska, po uruchomienie i testowanie prostego, ale w pełni funkcjonalnego agenta AI."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 22.0,
+          "text": "Możecie się zastanawiać, gdzie będziemy pracować."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 25.0,
+          "text": "Naszym narzędziem będzie Firebase Studio."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 31.0,
+          "text": "Wyobraźcie sobie w pełni skonfigurowany komputer programisty, dostępny z poziomu przeglądarki internetowej."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 39.0,
+          "text": "Firebase Studio to właśnie takie narzędzie, chmurowe środowisko deweloperskie, idealne do szybkiego tworzenia i testowania aplikacji AI."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 45.0,
+          "text": "Jego największą zaletą dla nas jest to, że nie musimy niczego instalować na własnym komputerze."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 48.0,
+          "text": "No dobrze, zacznijmy pracę w takim razie w Firebase Studio."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 52.0,
+          "text": "Tak jak powiedziałem, Firebase Studio oferuje bardzo wiele możliwości."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 57.0,
+          "text": "Możecie tu tworzyć aplikacje mobilne, aplikacje webowe, aplikacje z AI."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 64.0,
+          "text": "Ja, tak jak widzicie po prawej stronie, stworzyłem już parę środowisk, w których pisałem różne rzeczy."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 67.0,
+          "text": "Ale na nasze potrzeby stworzymy od samego początku takie środowisko."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 85.0,
+          "text": "W tym celu kliknijcie ikonkę NEW WORKSPACE, następnie wybierzcie BACKEND, ponieważ dzisiaj będziemy taką aplikację pisali, i wybierzcie PYTHON FLASK, ponieważ naszych agentów będziemy pisali w Pythonie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 85.0,
+      "end_seconds": 166.0,
+      "start_time": "00:01:25",
+      "end_time": "00:02:46",
+      "text": "Nadajcie nazwę waszemu środowisku, mogą być to Umiejętności Jutra 2025 Wybierzcie PIP jako PACKAGE MANAGER, a następnie SERVER TYPE, wybierzcie API SERVER. Po kliknięciu CREATE stworzy się środowisko pracy. No dobrze, ja przygotowałem to środowisko trochę wcześniej, żeby nie trwało to aż tak długo. Ale przejdziemy przez setup krok po kroku. Tak jak widzicie, jesteśmy w naszej konsoli. Ona składa się z listy elementów po lewej stronie, którą my stworzyliśmy lub została zaimportowana przy tworzeniu terminala oraz edytora tekstu. Żeby zacząć budować pierwszych agentów, musimy wykonać parę kroków. Przede wszystkim stwórzmy wirtualne środowisko, żeby nasz kod agentowy nie mieszał się być może z jakimś innym kodem. W tym celu uruchommy tę komendę w terminalu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 106.0,
+          "text": "Nadajcie nazwę waszemu środowisku, mogą być to Umiejętności Jutra 2025 Wybierzcie PIP jako PACKAGE MANAGER, a następnie SERVER TYPE, wybierzcie API SERVER."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 110.0,
+          "text": "Po kliknięciu CREATE stworzy się środowisko pracy."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 116.0,
+          "text": "No dobrze, ja przygotowałem to środowisko trochę wcześniej, żeby nie trwało to aż tak długo."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 120.0,
+          "text": "Ale przejdziemy przez setup krok po kroku."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 122.0,
+          "text": "Tak jak widzicie, jesteśmy w naszej konsoli."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 140.0,
+          "text": "Ona składa się z listy elementów po lewej stronie, którą my stworzyliśmy lub została zaimportowana przy tworzeniu terminala oraz edytora tekstu."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 144.0,
+          "text": "Żeby zacząć budować pierwszych agentów, musimy wykonać parę kroków."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 154.0,
+          "text": "Przede wszystkim stwórzmy wirtualne środowisko, żeby nasz kod agentowy nie mieszał się być może z jakimś innym kodem."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 166.0,
+          "text": "W tym celu uruchommy tę komendę w terminalu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 166.0,
+      "end_seconds": 254.0,
+      "start_time": "00:02:46",
+      "end_time": "00:04:14",
+      "text": "Jeżeli terminal np. z jakiegoś powodu się nie pojawił, zawsze możecie kliknąć w menu na górze, a następnie przejść do zakładki terminal i kliknąć nowy terminal. No dobrze, stworzyliśmy nasze wirtualne środowisko, ale teraz musimy je aktywować. Korzystając z tej komendy sprawimy, że środowisko będzie zaktywowane. No dobrze, jesteśmy już w naszym środowisku, w którym będziemy teraz pracowali. Tak jak widzicie, będziemy pracowali w Pythonie. I żeby pracować w Pythonie, w tym projekcie lub w każdym innym, potrzebne nam są biblioteki. Jedną z takich bibliotek właśnie jest ADK, o którym rozmawialiśmy. W tym celu powinniśmy stworzyć plik, który nazwiemy requirements.txt. Jeżeli chcecie ten plik stworzyć od zera, kliknijcie w tę ikonkę, NEW FILE. Następnie nadajcie nazwę i kliknijcie enter. Klikając w dowolny element po lewej stronie, wyświetlą wam się jego elementy. Do budowy agentów będą nam potrzebne trzy biblioteki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 178.0,
+          "text": "Jeżeli terminal np. z jakiegoś powodu się nie pojawił, zawsze możecie kliknąć w menu na górze, a następnie przejść do zakładki terminal i kliknąć nowy terminal."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 182.0,
+          "text": "No dobrze, stworzyliśmy nasze wirtualne środowisko, ale teraz musimy je aktywować."
+        },
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 190.0,
+          "text": "Korzystając z tej komendy sprawimy, że środowisko będzie zaktywowane."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 197.0,
+          "text": "No dobrze, jesteśmy już w naszym środowisku, w którym będziemy teraz pracowali."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 199.0,
+          "text": "Tak jak widzicie, będziemy pracowali w Pythonie."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 205.0,
+          "text": "I żeby pracować w Pythonie, w tym projekcie lub w każdym innym, potrzebne nam są biblioteki."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 211.0,
+          "text": "Jedną z takich bibliotek właśnie jest ADK, o którym rozmawialiśmy."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 219.0,
+          "text": "W tym celu powinniśmy stworzyć plik, który nazwiemy requirements.txt."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 225.0,
+          "text": "Jeżeli chcecie ten plik stworzyć od zera, kliknijcie w tę ikonkę, NEW FILE."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 239.0,
+          "text": "Następnie nadajcie nazwę i kliknijcie enter."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 251.0,
+          "text": "Klikając w dowolny element po lewej stronie, wyświetlą wam się jego elementy."
+        },
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 254.0,
+          "text": "Do budowy agentów będą nam potrzebne trzy biblioteki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 254.0,
+      "end_seconds": 343.0,
+      "start_time": "00:04:14",
+      "end_time": "00:05:43",
+      "text": "Google ADK, czyli to, o czym rozmawialiśmy przez ostatnie kilkanaście minut. Python Dotenv, jest to biblioteka, która pomaga nam w zarządzaniu lokalnymi zmiennymi. Oraz Google Gen AI, jest to biblioteka, która pomaga nam w zarządzaniu oraz konfigurowaniu Gemini. Czyli tu zdefiniowaliśmy, jakiej biblioteki będziemy korzystać. Nie oznacza to, że te biblioteki już są w naszym środowisku. Tak jak widzicie, nasze pliki mają strukturę drzewa. Żeby dostać się do odpowiedniego elementu, musimy wskazać do niego ścieżkę. Obecnie znajdujemy się na ścieżce home/user/uj-ai-2025. Potrzebujemy dostać się do folderu uj_ai_agents. Żeby to zrobić, wpisujemy komendę cd, następnie wpisujemy Umiejętności Jutra, czyli pierwszy folder, a następnie uj_ai_agents, czyli folder docelowy. Możemy wyświetlić, jakie mamy pliki. Z tego miejsca będziemy instalowali nasze biblioteki. W tym celu korzystamy z następującej komendy. Klikając Enter, biblioteki powoli, albo nawet szybko, zaczynają nam się instalować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 261.0,
+          "text": "Google ADK, czyli to, o czym rozmawialiśmy przez ostatnie kilkanaście minut."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 267.0,
+          "text": "Python Dotenv, jest to biblioteka, która pomaga nam w zarządzaniu lokalnymi zmiennymi."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 276.0,
+          "text": "Oraz Google Gen AI, jest to biblioteka, która pomaga nam w zarządzaniu oraz konfigurowaniu Gemini."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 280.0,
+          "text": "Czyli tu zdefiniowaliśmy, jakiej biblioteki będziemy korzystać."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 284.0,
+          "text": "Nie oznacza to, że te biblioteki już są w naszym środowisku."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 289.0,
+          "text": "Tak jak widzicie, nasze pliki mają strukturę drzewa."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 295.0,
+          "text": "Żeby dostać się do odpowiedniego elementu, musimy wskazać do niego ścieżkę."
+        },
+        {
+          "start_seconds": 295.0,
+          "end_seconds": 302.0,
+          "text": "Obecnie znajdujemy się na ścieżce home/user/uj-ai-2025."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 307.0,
+          "text": "Potrzebujemy dostać się do folderu uj_ai_agents."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 320.0,
+          "text": "Żeby to zrobić, wpisujemy komendę cd, następnie wpisujemy Umiejętności Jutra, czyli pierwszy folder, a następnie uj_ai_agents, czyli folder docelowy."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 323.0,
+          "text": "Możemy wyświetlić, jakie mamy pliki."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 328.0,
+          "text": "Z tego miejsca będziemy instalowali nasze biblioteki."
+        },
+        {
+          "start_seconds": 328.0,
+          "end_seconds": 333.0,
+          "text": "W tym celu korzystamy z następującej komendy."
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 343.0,
+          "text": "Klikając Enter, biblioteki powoli, albo nawet szybko, zaczynają nam się instalować."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 343.0,
+      "end_seconds": 432.0,
+      "start_time": "00:05:43",
+      "end_time": "00:07:12",
+      "text": "Jeżeli instalacja trwa długo, nie przejmujcie się, poczekajcie do końca. Tak jak widzicie, ekran, który teraz możecie zobaczyć, oznacza, że wszystkie biblioteki zostały zainstalowane. Więc możemy przejść już do budowy naszego agenta, pierwszego agenta. W tym celu w folderze uj_ai_agents albo tak jak go sobie nazwiecie, stwórzmy nowy podfolder i nazwijmy go basic_agent. Każdy agent ma zawsze trzy pliki. Pierwszy plik jest to plik agent.py. Jest to plik, w którym definiujemy naszego agenta, jego logikę, narzędzia oraz wszystko z czego korzysta. Kolejnym plikiem jest plik .env, plik, za pomocą którego skonfigurujemy, z jakich zasobów nasz LLM, w tym wypadku Gemini, ma korzystać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 347.0,
+          "text": "Jeżeli instalacja trwa długo, nie przejmujcie się, poczekajcie do końca."
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 355.0,
+          "text": "Tak jak widzicie, ekran, który teraz możecie zobaczyć, oznacza, że wszystkie biblioteki zostały zainstalowane."
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 361.0,
+          "text": "Więc możemy przejść już do budowy naszego agenta, pierwszego agenta."
+        },
+        {
+          "start_seconds": 361.0,
+          "end_seconds": 383.0,
+          "text": "W tym celu w folderze uj_ai_agents albo tak jak go sobie nazwiecie, stwórzmy nowy podfolder i nazwijmy go basic_agent."
+        },
+        {
+          "start_seconds": 383.0,
+          "end_seconds": 388.0,
+          "text": "Każdy agent ma zawsze trzy pliki."
+        },
+        {
+          "start_seconds": 388.0,
+          "end_seconds": 394.0,
+          "text": "Pierwszy plik jest to plik agent.py."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 409.0,
+          "text": "Jest to plik, w którym definiujemy naszego agenta, jego logikę, narzędzia oraz wszystko z czego korzysta."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 432.0,
+          "text": "Kolejnym plikiem jest plik .env, plik, za pomocą którego skonfigurujemy, z jakich zasobów nasz LLM, w tym wypadku Gemini, ma korzystać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 432.0,
+      "end_seconds": 521.0,
+      "start_time": "00:07:12",
+      "end_time": "00:08:41",
+      "text": "Oraz ostatni plik, czyli __init__.py Jest to plik, który wskazuje, że to, co wszystko się znajduje w tym folderze, jest pakietem. Zacznijmy od konfigurowania, skąd nasz agent ma brać resource’y. Czyli przejdźmy do naszego pliku .env. Reource’y w ADK mogą być brane z dwóch źródeł. Pierwsze ze źródeł, jest to Google AI Studio. Super narzędzie do developowania i prototypowania rozwiązań związanych z agentowością, związanych ze sztuczną inteligencją. Drugim rozwiązaniem jest Google Cloud Platform, czyli miejsce, w którym możecie rozwijać produkty, developować bazy danych, tworzyć własne rozwiązania w chmurze Google. Jeżeli jesteś przedsiębiorstwem, Google Cloud Platform najprawdopodobniej będzie rozwiązaniem dla Ciebie. Jeżeli jesteś deweloperem, prototypujesz swoją aplikację, Google AI Studio będzie również dobrym rozwiązaniem. Dlaczego o tym wspominam? Ponieważ musimy wskazać naszemu agentowi, skąd ma brać resource’y takie jak dostęp do bazy danych, ale przede wszystkim, skąd ma brać naszą sztuczną inteligencję. Żeby korzystać z Google AI Studio i ADK, potrzebny będzie klucz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 432.0,
+          "end_seconds": 447.0,
+          "text": "Oraz ostatni plik, czyli __init__.py Jest to plik, który wskazuje, że to, co wszystko się znajduje w tym folderze, jest pakietem."
+        },
+        {
+          "start_seconds": 447.0,
+          "end_seconds": 452.0,
+          "text": "Zacznijmy od konfigurowania, skąd nasz agent ma brać resource’y."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 457.0,
+          "text": "Czyli przejdźmy do naszego pliku .env."
+        },
+        {
+          "start_seconds": 457.0,
+          "end_seconds": 460.0,
+          "text": "Reource’y w ADK mogą być brane z dwóch źródeł."
+        },
+        {
+          "start_seconds": 460.0,
+          "end_seconds": 463.0,
+          "text": "Pierwsze ze źródeł, jest to Google AI Studio."
+        },
+        {
+          "start_seconds": 463.0,
+          "end_seconds": 474.0,
+          "text": "Super narzędzie do developowania i prototypowania rozwiązań związanych z agentowością, związanych ze sztuczną inteligencją."
+        },
+        {
+          "start_seconds": 474.0,
+          "end_seconds": 488.0,
+          "text": "Drugim rozwiązaniem jest Google Cloud Platform, czyli miejsce, w którym możecie rozwijać produkty, developować bazy danych, tworzyć własne rozwiązania w chmurze Google."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 495.0,
+          "text": "Jeżeli jesteś przedsiębiorstwem, Google Cloud Platform najprawdopodobniej będzie rozwiązaniem dla Ciebie."
+        },
+        {
+          "start_seconds": 495.0,
+          "end_seconds": 502.0,
+          "text": "Jeżeli jesteś deweloperem, prototypujesz swoją aplikację, Google AI Studio będzie również dobrym rozwiązaniem."
+        },
+        {
+          "start_seconds": 502.0,
+          "end_seconds": 504.0,
+          "text": "Dlaczego o tym wspominam?"
+        },
+        {
+          "start_seconds": 504.0,
+          "end_seconds": 514.0,
+          "text": "Ponieważ musimy wskazać naszemu agentowi, skąd ma brać resource’y takie jak dostęp do bazy danych, ale przede wszystkim, skąd ma brać naszą sztuczną inteligencję."
+        },
+        {
+          "start_seconds": 514.0,
+          "end_seconds": 521.0,
+          "text": "Żeby korzystać z Google AI Studio i ADK, potrzebny będzie klucz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 521.0,
+      "end_seconds": 605.0,
+      "start_time": "00:08:41",
+      "end_time": "00:10:05",
+      "text": "Jeżeli jesteście w Google AI Studio, powinniście zobaczyć tutaj w lewym dolnym rogu, Get API Key. Przechodząc do tego panelu i klikając CREATE API KEY, wybierając projekt lub tworząc nowy projekt cloudowy, wygenerujecie klucz, który będzie potrzebny w ADK. To jest jedna z możliwości. Następnie posiadając taki klucz, tworzycie zmienną Google API Key i przeklejacie ten klucz. Jeżeli korzystacie z Google AI Studio, to będą interesowały Was dwa parametry. Wtedy parametr albo zmienna Google Gen AI Use Vertex AI powinniście ustawić jako 0, ponieważ nie korzystacie z Google Cloud Platform lub też Vertex AI, czyli platformy AI na GCP, tylko z Google AI Studio. Wtedy te dwa parametry Wam są potrzebne. Jeżeli korzystacie z GCP, konfiguracja powinna wyglądać w następujący sposób.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 521.0,
+          "end_seconds": 531.0,
+          "text": "Jeżeli jesteście w Google AI Studio, powinniście zobaczyć tutaj w lewym dolnym rogu, Get API Key."
+        },
+        {
+          "start_seconds": 531.0,
+          "end_seconds": 550.0,
+          "text": "Przechodząc do tego panelu i klikając CREATE API KEY, wybierając projekt lub tworząc nowy projekt cloudowy, wygenerujecie klucz, który będzie potrzebny w ADK."
+        },
+        {
+          "start_seconds": 550.0,
+          "end_seconds": 554.0,
+          "text": "To jest jedna z możliwości."
+        },
+        {
+          "start_seconds": 554.0,
+          "end_seconds": 566.0,
+          "text": "Następnie posiadając taki klucz, tworzycie zmienną Google API Key i przeklejacie ten klucz."
+        },
+        {
+          "start_seconds": 566.0,
+          "end_seconds": 579.0,
+          "text": "Jeżeli korzystacie z Google AI Studio, to będą interesowały Was dwa parametry."
+        },
+        {
+          "start_seconds": 579.0,
+          "end_seconds": 596.0,
+          "text": "Wtedy parametr albo zmienna Google Gen AI Use Vertex AI powinniście ustawić jako 0, ponieważ nie korzystacie z Google Cloud Platform lub też Vertex AI, czyli platformy AI na GCP, tylko z Google AI Studio."
+        },
+        {
+          "start_seconds": 596.0,
+          "end_seconds": 599.0,
+          "text": "Wtedy te dwa parametry Wam są potrzebne."
+        },
+        {
+          "start_seconds": 599.0,
+          "end_seconds": 605.0,
+          "text": "Jeżeli korzystacie z GCP, konfiguracja powinna wyglądać w następujący sposób."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 605.0,
+      "end_seconds": 690.0,
+      "start_time": "00:10:05",
+      "end_time": "00:11:30",
+      "text": "Pierwsza zmienna oznacza, że tak korzystacie z GCP/Vertex AI. Następnie wskazujecie projekt w Google Cloud Platform, z których resource'ów będziecie korzystać. Następnie wskazujecie, w jakiej lokalizacji. To wszystko będzie się działo. W moim przypadku wybrałem lokalizację US Central 1. No dobrze, mamy zdefiniowany nasz pierwszy plik. Przejdźmy do pliku __init__.py, w którym tak naprawdę importujemy naszego agenta. Mówimy Pythonowi, to jest cały pakiet, w którym teraz importujemy naszego agenta. No dobrze, ale jeszcze agenta nie mamy. Dlatego przejdźmy do pliku agent.py. I teraz krok po kroku zbudujemy sobie naszego pierwszego agenta. Żeby zbudować agenta, potrzebne nam są biblioteki, czyli funkcje, moduły, metody, z których będziemy korzystać. Tak jak widzicie, ja tutaj z biblioteki Google ADK ściągam funkcję AGENT oraz korzystam z biblioteki, którą wcześniej ściągnęliśmy, dot-env.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 605.0,
+          "end_seconds": 612.0,
+          "text": "Pierwsza zmienna oznacza, że tak korzystacie z GCP/Vertex AI."
+        },
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 619.0,
+          "text": "Następnie wskazujecie projekt w Google Cloud Platform, z których resource'ów będziecie korzystać."
+        },
+        {
+          "start_seconds": 619.0,
+          "end_seconds": 622.0,
+          "text": "Następnie wskazujecie, w jakiej lokalizacji."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 624.0,
+          "text": "To wszystko będzie się działo."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 631.0,
+          "text": "W moim przypadku wybrałem lokalizację US Central 1."
+        },
+        {
+          "start_seconds": 631.0,
+          "end_seconds": 637.0,
+          "text": "No dobrze, mamy zdefiniowany nasz pierwszy plik."
+        },
+        {
+          "start_seconds": 637.0,
+          "end_seconds": 646.0,
+          "text": "Przejdźmy do pliku __init__.py, w którym tak naprawdę importujemy naszego agenta."
+        },
+        {
+          "start_seconds": 646.0,
+          "end_seconds": 653.0,
+          "text": "Mówimy Pythonowi, to jest cały pakiet, w którym teraz importujemy naszego agenta."
+        },
+        {
+          "start_seconds": 653.0,
+          "end_seconds": 655.0,
+          "text": "No dobrze, ale jeszcze agenta nie mamy."
+        },
+        {
+          "start_seconds": 655.0,
+          "end_seconds": 659.0,
+          "text": "Dlatego przejdźmy do pliku agent.py."
+        },
+        {
+          "start_seconds": 659.0,
+          "end_seconds": 664.0,
+          "text": "I teraz krok po kroku zbudujemy sobie naszego pierwszego agenta."
+        },
+        {
+          "start_seconds": 664.0,
+          "end_seconds": 672.0,
+          "text": "Żeby zbudować agenta, potrzebne nam są biblioteki, czyli funkcje, moduły, metody, z których będziemy korzystać."
+        },
+        {
+          "start_seconds": 672.0,
+          "end_seconds": 690.0,
+          "text": "Tak jak widzicie, ja tutaj z biblioteki Google ADK ściągam funkcję AGENT oraz korzystam z biblioteki, którą wcześniej ściągnęliśmy, dot-env."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 690.0,
+      "end_seconds": 776.0,
+      "start_time": "00:11:30",
+      "end_time": "00:12:56",
+      "text": "Podświetlona linijka oznacza, że zdefiniowane w pliku .env zmienne, zaciągam do mojego modelu, do mojego agenta i ten agent będzie korzystał z tych resource'ów. Widzieliśmy na prezentacji, jak wygląda kod, który potrzebny jest do stworzenia naszego agenta. Nazwijmy sobie naszego agenta root agent. Tak jak pamiętamy z prezentacji, to jest nasz główny agent. Następnie wybierzmy funkcję AGENT. I tak jak w prezentacji, musimy podać parę parametrów. Parametry nazwa, description, model oraz instruction. Jako nazwę dajmy sobie na przykład pomocnik ADK. W opisie, czyli w description, napiszemy, że to będzie pierwszy agent ADK zbudowany podczas Umiejętności Jutra AI. No dobrze, teraz kwestia modelu. Jaki model wybrać?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 690.0,
+          "end_seconds": 707.0,
+          "text": "Podświetlona linijka oznacza, że zdefiniowane w pliku .env zmienne, zaciągam do mojego modelu, do mojego agenta i ten agent będzie korzystał z tych resource'ów."
+        },
+        {
+          "start_seconds": 707.0,
+          "end_seconds": 717.0,
+          "text": "Widzieliśmy na prezentacji, jak wygląda kod, który potrzebny jest do stworzenia naszego agenta."
+        },
+        {
+          "start_seconds": 717.0,
+          "end_seconds": 722.0,
+          "text": "Nazwijmy sobie naszego agenta root agent."
+        },
+        {
+          "start_seconds": 722.0,
+          "end_seconds": 727.0,
+          "text": "Tak jak pamiętamy z prezentacji, to jest nasz główny agent."
+        },
+        {
+          "start_seconds": 727.0,
+          "end_seconds": 730.0,
+          "text": "Następnie wybierzmy funkcję AGENT."
+        },
+        {
+          "start_seconds": 730.0,
+          "end_seconds": 733.0,
+          "text": "I tak jak w prezentacji, musimy podać parę parametrów."
+        },
+        {
+          "start_seconds": 733.0,
+          "end_seconds": 751.0,
+          "text": "Parametry nazwa, description, model oraz instruction."
+        },
+        {
+          "start_seconds": 751.0,
+          "end_seconds": 758.0,
+          "text": "Jako nazwę dajmy sobie na przykład pomocnik ADK."
+        },
+        {
+          "start_seconds": 758.0,
+          "end_seconds": 771.0,
+          "text": "W opisie, czyli w description, napiszemy, że to będzie pierwszy agent ADK zbudowany podczas Umiejętności Jutra AI."
+        },
+        {
+          "start_seconds": 771.0,
+          "end_seconds": 774.0,
+          "text": "No dobrze, teraz kwestia modelu."
+        },
+        {
+          "start_seconds": 774.0,
+          "end_seconds": 776.0,
+          "text": "Jaki model wybrać?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 776.0,
+      "end_seconds": 863.0,
+      "start_time": "00:12:56",
+      "end_time": "00:14:23",
+      "text": "Stwórzmy sobie zmienną, w której powiemy, że będziemy korzystać z modelu Gemini 2.5 Flash. W agentach możecie korzystać z wielu modeli. Ja w tym wypadku korzystam z Flash, ponieważ wydaje mi się, że on do naszego zadania będzie odpowiedni. Zdefiniowaną tutaj zmienną przypisuję do parametru. Została nam instrukcja. Tak jak pamiętacie ze slajdów, instrukcja definiuje nam, kim jest agent, jaki jest cel, jaka jest rola, jakie są kolejne kroki, które powinien wykonywać. To co ja stwierdziłem, że nasz agent będzie robił, to będzie w prosty, jasny sposób odpowiadał na pytanie na temat agentów AI oraz Agent Development Kit. No dobrze, słuchajcie. Tak naprawdę zbudowaliśmy już naszego pierwszego agenta. Możemy go przetestować. Podczas prezentacji widzieliście, że możemy wchodzić w interakcję z agentami na wiele sposobów. Że było to CLI, był to UI, był to API lub API Server.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 776.0,
+          "end_seconds": 788.0,
+          "text": "Stwórzmy sobie zmienną, w której powiemy, że będziemy korzystać z modelu Gemini 2.5 Flash."
+        },
+        {
+          "start_seconds": 788.0,
+          "end_seconds": 793.0,
+          "text": "W agentach możecie korzystać z wielu modeli."
+        },
+        {
+          "start_seconds": 793.0,
+          "end_seconds": 800.0,
+          "text": "Ja w tym wypadku korzystam z Flash, ponieważ wydaje mi się, że on do naszego zadania będzie odpowiedni."
+        },
+        {
+          "start_seconds": 800.0,
+          "end_seconds": 808.0,
+          "text": "Zdefiniowaną tutaj zmienną przypisuję do parametru."
+        },
+        {
+          "start_seconds": 808.0,
+          "end_seconds": 809.0,
+          "text": "Została nam instrukcja."
+        },
+        {
+          "start_seconds": 809.0,
+          "end_seconds": 826.0,
+          "text": "Tak jak pamiętacie ze slajdów, instrukcja definiuje nam, kim jest agent, jaki jest cel, jaka jest rola, jakie są kolejne kroki, które powinien wykonywać."
+        },
+        {
+          "start_seconds": 826.0,
+          "end_seconds": 845.0,
+          "text": "To co ja stwierdziłem, że nasz agent będzie robił, to będzie w prosty, jasny sposób odpowiadał na pytanie na temat agentów AI oraz Agent Development Kit."
+        },
+        {
+          "start_seconds": 845.0,
+          "end_seconds": 846.0,
+          "text": "No dobrze, słuchajcie."
+        },
+        {
+          "start_seconds": 846.0,
+          "end_seconds": 850.0,
+          "text": "Tak naprawdę zbudowaliśmy już naszego pierwszego agenta."
+        },
+        {
+          "start_seconds": 850.0,
+          "end_seconds": 852.0,
+          "text": "Możemy go przetestować."
+        },
+        {
+          "start_seconds": 852.0,
+          "end_seconds": 857.0,
+          "text": "Podczas prezentacji widzieliście, że możemy wchodzić w interakcję z agentami na wiele sposobów."
+        },
+        {
+          "start_seconds": 857.0,
+          "end_seconds": 863.0,
+          "text": "Że było to CLI, był to UI, był to API lub API Server."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 863.0,
+      "end_seconds": 950.0,
+      "start_time": "00:14:23",
+      "end_time": "00:15:50",
+      "text": "W tym wypadku, przed pierwszym uruchomieniem naszego agenta, skorzystajmy z metody CLI. Czyli wpisujemy ADK RUN, a następnie podajemy nazwę naszego agenta, czyli nazwę folderu, w którym się znajduje. W tym wypadku jest to Basic Agent, czyli ADK RUN BASIC AGENT. Uruchamiamy go w ten sposób, żeby zobaczyć, czy przypadkiem nie wyskoczą jakieś autoryzacje, wyrażanie zgód lub inne takie rzeczy. Wszystko wygląda, jakby zadziałało. Przejdźmy może w takim razie do bardziej atrakcyjnego interfejsu. Żeby przejść do interfejsu graficznego, wpisujemy ADK WEB. I czekamy chwilę, aż uruchomi się nasz interfejs. No dobrze, nasz interfejs wystartował lokalnie. W tym boksie, który tutaj widzicie, mamy nasz lokalny adres. I klikając w niego, otwieramy nasz interfejs ADK. W lewym górnym rogu znajdziecie wszystkich dostępnych agentów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 863.0,
+          "end_seconds": 871.0,
+          "text": "W tym wypadku, przed pierwszym uruchomieniem naszego agenta, skorzystajmy z metody CLI."
+        },
+        {
+          "start_seconds": 871.0,
+          "end_seconds": 886.0,
+          "text": "Czyli wpisujemy ADK RUN, a następnie podajemy nazwę naszego agenta, czyli nazwę folderu, w którym się znajduje."
+        },
+        {
+          "start_seconds": 886.0,
+          "end_seconds": 891.0,
+          "text": "W tym wypadku jest to Basic Agent, czyli ADK RUN BASIC AGENT."
+        },
+        {
+          "start_seconds": 891.0,
+          "end_seconds": 904.0,
+          "text": "Uruchamiamy go w ten sposób, żeby zobaczyć, czy przypadkiem nie wyskoczą jakieś autoryzacje, wyrażanie zgód lub inne takie rzeczy."
+        },
+        {
+          "start_seconds": 904.0,
+          "end_seconds": 907.0,
+          "text": "Wszystko wygląda, jakby zadziałało."
+        },
+        {
+          "start_seconds": 907.0,
+          "end_seconds": 914.0,
+          "text": "Przejdźmy może w takim razie do bardziej atrakcyjnego interfejsu."
+        },
+        {
+          "start_seconds": 914.0,
+          "end_seconds": 920.0,
+          "text": "Żeby przejść do interfejsu graficznego, wpisujemy ADK WEB."
+        },
+        {
+          "start_seconds": 920.0,
+          "end_seconds": 927.0,
+          "text": "I czekamy chwilę, aż uruchomi się nasz interfejs."
+        },
+        {
+          "start_seconds": 927.0,
+          "end_seconds": 933.0,
+          "text": "No dobrze, nasz interfejs wystartował lokalnie."
+        },
+        {
+          "start_seconds": 933.0,
+          "end_seconds": 937.0,
+          "text": "W tym boksie, który tutaj widzicie, mamy nasz lokalny adres."
+        },
+        {
+          "start_seconds": 937.0,
+          "end_seconds": 945.0,
+          "text": "I klikając w niego, otwieramy nasz interfejs ADK."
+        },
+        {
+          "start_seconds": 945.0,
+          "end_seconds": 950.0,
+          "text": "W lewym górnym rogu znajdziecie wszystkich dostępnych agentów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 950.0,
+      "end_seconds": 1040.0,
+      "start_time": "00:15:50",
+      "end_time": "00:17:20",
+      "text": "Przejdźmy do naszego agenta, którego przed chwileczką razem zbudowaliśmy, czyli Basic Agent. Tak jak widzicie, po prawej stronie otworzył nam się chat, w którym będziemy rozmawiali z naszym agentem. Spytajmy go się, w czym może nam pomóc. Ekran, który mógł Wam wyskoczyć w Firebase Studio, oznacza, że dajecie agentowi dostęp do Waszych resoruce’ów. Resoruce’ów, które wcześniej definiowaliśmy w naszym pliku ‘.env’. Dobrze, spróbujmy jeszcze raz. Jak możesz mi pomóc? Tak jak widzicie, dostaliśmy naszą odpowiedź. Czyli nasz agent może odpowiadać na pytania odnośnie agentów AI lub Agent Development Kit. No dobrze, ale w takim razie tutaj jest wspomniane, że jest pierwszym agentem zbudowanym w ramach Umiejętności Jutra.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 950.0,
+          "end_seconds": 955.0,
+          "text": "Przejdźmy do naszego agenta, którego przed chwileczką razem zbudowaliśmy, czyli Basic Agent."
+        },
+        {
+          "start_seconds": 955.0,
+          "end_seconds": 964.0,
+          "text": "Tak jak widzicie, po prawej stronie otworzył nam się chat, w którym będziemy rozmawiali z naszym agentem."
+        },
+        {
+          "start_seconds": 964.0,
+          "end_seconds": 974.0,
+          "text": "Spytajmy go się, w czym może nam pomóc."
+        },
+        {
+          "start_seconds": 974.0,
+          "end_seconds": 991.0,
+          "text": "Ekran, który mógł Wam wyskoczyć w Firebase Studio, oznacza, że dajecie agentowi dostęp do Waszych resoruce’ów."
+        },
+        {
+          "start_seconds": 991.0,
+          "end_seconds": 1001.0,
+          "text": "Resoruce’ów, które wcześniej definiowaliśmy w naszym pliku ‘.env’."
+        },
+        {
+          "start_seconds": 1001.0,
+          "end_seconds": 1009.0,
+          "text": "Dobrze, spróbujmy jeszcze raz."
+        },
+        {
+          "start_seconds": 1009.0,
+          "end_seconds": 1021.0,
+          "text": "Jak możesz mi pomóc?"
+        },
+        {
+          "start_seconds": 1021.0,
+          "end_seconds": 1025.0,
+          "text": "Tak jak widzicie, dostaliśmy naszą odpowiedź."
+        },
+        {
+          "start_seconds": 1025.0,
+          "end_seconds": 1031.0,
+          "text": "Czyli nasz agent może odpowiadać na pytania odnośnie agentów AI lub Agent Development Kit."
+        },
+        {
+          "start_seconds": 1031.0,
+          "end_seconds": 1040.0,
+          "text": "No dobrze, ale w takim razie tutaj jest wspomniane, że jest pierwszym agentem zbudowanym w ramach Umiejętności Jutra."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1040.0,
+      "end_seconds": 1124.0,
+      "start_time": "00:17:20",
+      "end_time": "00:18:44",
+      "text": "Więc spytajmy się, czym są Umiejętności Jutra. Dobrze, dostaliśmy odpowiedź, ale zadajmy, czy może nam podać link na przykład, w którym będziemy mogli więcej poczytać. Zobaczcie – agent dał nam odpowiedź, jednak przeprosił, ponieważ nie ma dostępu do Internetu. I to wszystko jest OK. To jest zamierzony efekt. Dlaczego tak się stało? Ponieważ póki co korzystamy z modelu Gemini 2.5 Flash, który został przetrenowany, stworzony przez Google w jakimś momencie czasu, prawda? Ale model sam siebie nie ma dostępu do Internetu. Żeby dać mu ten dostęp do Internetu, musimy skorzystać z narzędzia. I teraz przejdziemy do dorzucania narzędzia, w tym wypadku Google Searcha, do naszego agenta, żeby dostał wgląd w Internet. Zamknijmy nasz interfejs graficzny, ponieważ będziemy zmieniać naszego agenta.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1040.0,
+          "end_seconds": 1055.0,
+          "text": "Więc spytajmy się, czym są Umiejętności Jutra."
+        },
+        {
+          "start_seconds": 1055.0,
+          "end_seconds": 1072.0,
+          "text": "Dobrze, dostaliśmy odpowiedź, ale zadajmy, czy może nam podać link na przykład, w którym będziemy mogli więcej poczytać."
+        },
+        {
+          "start_seconds": 1072.0,
+          "end_seconds": 1081.0,
+          "text": "Zobaczcie – agent dał nam odpowiedź, jednak przeprosił, ponieważ nie ma dostępu do Internetu."
+        },
+        {
+          "start_seconds": 1081.0,
+          "end_seconds": 1084.0,
+          "text": "I to wszystko jest OK."
+        },
+        {
+          "start_seconds": 1084.0,
+          "end_seconds": 1086.0,
+          "text": "To jest zamierzony efekt."
+        },
+        {
+          "start_seconds": 1086.0,
+          "end_seconds": 1088.0,
+          "text": "Dlaczego tak się stało?"
+        },
+        {
+          "start_seconds": 1088.0,
+          "end_seconds": 1099.0,
+          "text": "Ponieważ póki co korzystamy z modelu Gemini 2.5 Flash, który został przetrenowany, stworzony przez Google w jakimś momencie czasu, prawda?"
+        },
+        {
+          "start_seconds": 1099.0,
+          "end_seconds": 1104.0,
+          "text": "Ale model sam siebie nie ma dostępu do Internetu."
+        },
+        {
+          "start_seconds": 1104.0,
+          "end_seconds": 1110.0,
+          "text": "Żeby dać mu ten dostęp do Internetu, musimy skorzystać z narzędzia."
+        },
+        {
+          "start_seconds": 1110.0,
+          "end_seconds": 1119.0,
+          "text": "I teraz przejdziemy do dorzucania narzędzia, w tym wypadku Google Searcha, do naszego agenta, żeby dostał wgląd w Internet."
+        },
+        {
+          "start_seconds": 1119.0,
+          "end_seconds": 1124.0,
+          "text": "Zamknijmy nasz interfejs graficzny, ponieważ będziemy zmieniać naszego agenta."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1124.0,
+      "end_seconds": 1207.0,
+      "start_time": "00:18:44",
+      "end_time": "00:20:07",
+      "text": "Zakończmy tutaj jego pracę, naciskając CTRL+C dwa razy. Teraz są jeszcze dwie komendy, które, jeżeli korzystamy z zasobów Google Cloud Platform, powinniśmy na samym początku wykonać. Są to komendy gcloud auth application default login, oraz ta druga, która jest dłuższa. Jest to komenda, która zaloguje nas do naszego projektu Google Cloud Platform. Ułatwi to nam interakcję z naszym agentem, ponieważ za każdym razem nie będziemy musieli potwierdzać, z jakich zasobów korzystamy. Druga komenda pozwoli nam na przypisanie billingu, czyli naszych rozliczeń, do konkretnego projektu. No dobra, to jesteśmy w tym naszym agencie, którego stworzyliśmy, który działa, ale nie ma dostępu do Internetu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1124.0,
+          "end_seconds": 1131.0,
+          "text": "Zakończmy tutaj jego pracę, naciskając CTRL+C dwa razy."
+        },
+        {
+          "start_seconds": 1131.0,
+          "end_seconds": 1147.0,
+          "text": "Teraz są jeszcze dwie komendy, które, jeżeli korzystamy z zasobów Google Cloud Platform, powinniśmy na samym początku wykonać."
+        },
+        {
+          "start_seconds": 1147.0,
+          "end_seconds": 1159.0,
+          "text": "Są to komendy gcloud auth application default login, oraz ta druga, która jest dłuższa."
+        },
+        {
+          "start_seconds": 1159.0,
+          "end_seconds": 1168.0,
+          "text": "Jest to komenda, która zaloguje nas do naszego projektu Google Cloud Platform."
+        },
+        {
+          "start_seconds": 1168.0,
+          "end_seconds": 1187.0,
+          "text": "Ułatwi to nam interakcję z naszym agentem, ponieważ za każdym razem nie będziemy musieli potwierdzać, z jakich zasobów korzystamy."
+        },
+        {
+          "start_seconds": 1187.0,
+          "end_seconds": 1199.0,
+          "text": "Druga komenda pozwoli nam na przypisanie billingu, czyli naszych rozliczeń, do konkretnego projektu."
+        },
+        {
+          "start_seconds": 1199.0,
+          "end_seconds": 1207.0,
+          "text": "No dobra, to jesteśmy w tym naszym agencie, którego stworzyliśmy, który działa, ale nie ma dostępu do Internetu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1207.0,
+      "end_seconds": 1292.0,
+      "start_time": "00:20:07",
+      "end_time": "00:21:32",
+      "text": "W tym celu, skorzystajmy z biblioteki Google ADK. Tylko w tym wypadku nie będziemy ściągali agentów, ale narzędzia. W ramach narzędzi skorzystamy z Google Searcha. I znowu wracam do naszej prezentacji, w której przechodząc przez różnych agentów, widzieliśmy, że mają name, description, model, instruction oraz tool. Czyli dodajemy kolejny parametr. W ramach tego parametru dodamy Google Search. Mamy naszego agenta, który dostał dodatkowe narzędzie. Sprawdźmy czy działa. W tym celu otwórzmy nasz interfejs. Czyli znowu wpisujemy ADK web. I czekamy aż interfejs się otworzy. Tak jak widzimy, lokalny host wystartował. Przechodzimy do naszego agenta. Wybieramy Basic Agent.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1207.0,
+          "end_seconds": 1220.0,
+          "text": "W tym celu, skorzystajmy z biblioteki Google ADK."
+        },
+        {
+          "start_seconds": 1220.0,
+          "end_seconds": 1224.0,
+          "text": "Tylko w tym wypadku nie będziemy ściągali agentów, ale narzędzia."
+        },
+        {
+          "start_seconds": 1224.0,
+          "end_seconds": 1228.0,
+          "text": "W ramach narzędzi skorzystamy z Google Searcha."
+        },
+        {
+          "start_seconds": 1228.0,
+          "end_seconds": 1243.0,
+          "text": "I znowu wracam do naszej prezentacji, w której przechodząc przez różnych agentów, widzieliśmy, że mają name, description, model, instruction oraz tool."
+        },
+        {
+          "start_seconds": 1243.0,
+          "end_seconds": 1246.0,
+          "text": "Czyli dodajemy kolejny parametr."
+        },
+        {
+          "start_seconds": 1246.0,
+          "end_seconds": 1258.0,
+          "text": "W ramach tego parametru dodamy Google Search."
+        },
+        {
+          "start_seconds": 1258.0,
+          "end_seconds": 1262.0,
+          "text": "Mamy naszego agenta, który dostał dodatkowe narzędzie."
+        },
+        {
+          "start_seconds": 1262.0,
+          "end_seconds": 1264.0,
+          "text": "Sprawdźmy czy działa."
+        },
+        {
+          "start_seconds": 1264.0,
+          "end_seconds": 1266.0,
+          "text": "W tym celu otwórzmy nasz interfejs."
+        },
+        {
+          "start_seconds": 1266.0,
+          "end_seconds": 1275.0,
+          "text": "Czyli znowu wpisujemy ADK web."
+        },
+        {
+          "start_seconds": 1275.0,
+          "end_seconds": 1282.0,
+          "text": "I czekamy aż interfejs się otworzy."
+        },
+        {
+          "start_seconds": 1282.0,
+          "end_seconds": 1286.0,
+          "text": "Tak jak widzimy, lokalny host wystartował."
+        },
+        {
+          "start_seconds": 1286.0,
+          "end_seconds": 1289.0,
+          "text": "Przechodzimy do naszego agenta."
+        },
+        {
+          "start_seconds": 1289.0,
+          "end_seconds": 1292.0,
+          "text": "Wybieramy Basic Agent."
+        }
+      ]
+    },
+    {
+      "chunk_index": 16,
+      "start_seconds": 1292.0,
+      "end_seconds": 1375.0,
+      "start_time": "00:21:32",
+      "end_time": "00:22:55",
+      "text": "Pytamy się „Cześć, co możesz mi powiedzieć o Umiejętnościach Jutra AI? Zobaczcie, dostaliśmy odpowiedź. Jest ona dużo bardziej rozbudowana niż ta, którą otrzymaliśmy za pierwszym razem. Dodatkowo w tej odpowiedzi widzimy, z których zasobów, w tym wypadku stron internetowych lub odpowiedzi z Google Searcha, nasz agent skorzystał. I zatrzymajmy się w tym miejscu. Ponieważ póki co skupiliśmy się na prawej stronie, ale po lewej stronie możecie obserwować to, co się dzieje pod maską naszego agenta. Przede wszystkim jak każda z interakcji jest interpretowana i jak długo się wykonuje. Jeżeli agent jest prosty, to wiadomo, aż tak nie przywiązujemy do tego wagi. Ale jeżeli zaczynamy budować multi agentowe systemy, okazuje się, że długi czas wykonywania któregoś z agentów być może jest bottleneckiem, który sprawi, że nasz agent nie będzie działał tak jak chcemy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1292.0,
+          "end_seconds": 1311.0,
+          "text": "Pytamy się „Cześć, co możesz mi powiedzieć o Umiejętnościach Jutra AI?"
+        },
+        {
+          "start_seconds": 1311.0,
+          "end_seconds": 1313.0,
+          "text": "Zobaczcie, dostaliśmy odpowiedź."
+        },
+        {
+          "start_seconds": 1313.0,
+          "end_seconds": 1318.0,
+          "text": "Jest ona dużo bardziej rozbudowana niż ta, którą otrzymaliśmy za pierwszym razem."
+        },
+        {
+          "start_seconds": 1318.0,
+          "end_seconds": 1331.0,
+          "text": "Dodatkowo w tej odpowiedzi widzimy, z których zasobów, w tym wypadku stron internetowych lub odpowiedzi z Google Searcha, nasz agent skorzystał."
+        },
+        {
+          "start_seconds": 1331.0,
+          "end_seconds": 1334.0,
+          "text": "I zatrzymajmy się w tym miejscu."
+        },
+        {
+          "start_seconds": 1334.0,
+          "end_seconds": 1345.0,
+          "text": "Ponieważ póki co skupiliśmy się na prawej stronie, ale po lewej stronie możecie obserwować to, co się dzieje pod maską naszego agenta."
+        },
+        {
+          "start_seconds": 1345.0,
+          "end_seconds": 1352.0,
+          "text": "Przede wszystkim jak każda z interakcji jest interpretowana i jak długo się wykonuje."
+        },
+        {
+          "start_seconds": 1352.0,
+          "end_seconds": 1358.0,
+          "text": "Jeżeli agent jest prosty, to wiadomo, aż tak nie przywiązujemy do tego wagi."
+        },
+        {
+          "start_seconds": 1358.0,
+          "end_seconds": 1375.0,
+          "text": "Ale jeżeli zaczynamy budować multi agentowe systemy, okazuje się, że długi czas wykonywania któregoś z agentów być może jest bottleneckiem, który sprawi, że nasz agent nie będzie działał tak jak chcemy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 17,
+      "start_seconds": 1375.0,
+      "end_seconds": 1450.0,
+      "start_time": "00:22:55",
+      "end_time": "00:24:10",
+      "text": "Dodatkowo możemy obserwować jakie eventy są odkładane, czy są jakieś stany, o stanach sobie jeszcze porozmawiamy. Sesje w ramach naszego agenta, bo każda taka interakcja z naszym agentem wywołuje sesje. Oraz jeżeli chcemy ewaluować naszego agenta, czyli sprawdzać jego odpowiedzi z odpowiedziami faktycznymi, w tym wypadku ta zakładka. No dobrze, słuchajcie, mamy naszego pierwszego agenta. Klikając za każdym razem w tę ikonkę, która tu się wyświetla, możemy zobaczyć, co się również działo pod spodem, z jakich domen nam korzystał nasz agent do zbierania informacji, jakie było pytanie i jaka była odpowiedź, którą dostaliśmy. No dobrze, czyli nasz agent dostał wgląd w świat, w świat Internetu. Chciałbym Wam pokazać teraz agenta, którego po przejściu przez wszystkie etapy, razem ze mną zbudujecie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1375.0,
+          "end_seconds": 1383.0,
+          "text": "Dodatkowo możemy obserwować jakie eventy są odkładane, czy są jakieś stany, o stanach sobie jeszcze porozmawiamy."
+        },
+        {
+          "start_seconds": 1383.0,
+          "end_seconds": 1389.0,
+          "text": "Sesje w ramach naszego agenta, bo każda taka interakcja z naszym agentem wywołuje sesje."
+        },
+        {
+          "start_seconds": 1389.0,
+          "end_seconds": 1403.0,
+          "text": "Oraz jeżeli chcemy ewaluować naszego agenta, czyli sprawdzać jego odpowiedzi z odpowiedziami faktycznymi, w tym wypadku ta zakładka."
+        },
+        {
+          "start_seconds": 1403.0,
+          "end_seconds": 1407.0,
+          "text": "No dobrze, słuchajcie, mamy naszego pierwszego agenta."
+        },
+        {
+          "start_seconds": 1407.0,
+          "end_seconds": 1434.0,
+          "text": "Klikając za każdym razem w tę ikonkę, która tu się wyświetla, możemy zobaczyć, co się również działo pod spodem, z jakich domen nam korzystał nasz agent do zbierania informacji, jakie było pytanie i jaka była odpowiedź, którą dostaliśmy."
+        },
+        {
+          "start_seconds": 1434.0,
+          "end_seconds": 1440.0,
+          "text": "No dobrze, czyli nasz agent dostał wgląd w świat, w świat Internetu."
+        },
+        {
+          "start_seconds": 1440.0,
+          "end_seconds": 1450.0,
+          "text": "Chciałbym Wam pokazać teraz agenta, którego po przejściu przez wszystkie etapy, razem ze mną zbudujecie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 18,
+      "start_seconds": 1450.0,
+      "end_seconds": 1539.0,
+      "start_time": "00:24:10",
+      "end_time": "00:25:39",
+      "text": "To co teraz widzicie, jest to agent, który zbiera dane z systemów wewnętrznych, w tym wypadku bazy danych, oraz przeszukuje Internet w celu zestawienia i stworzenia raportu dla marki Carhartt. Tak ten raport będzie wyglądał, kiedy skończymy budować naszego agenta. I teraz krok po kroku będziemy starali się rozbudowywać to co już mamy. Mamy agenta, który przeszukuje Google Searcha, więc to już jest jedna z części naszego agenta docelowego. Wspomniałem o agencie, który odpytuje bazę danych. Na potrzeby tego kursu stworzyłem sobie bazę danych, fikcyjną, z fikcyjnego sklepu dostępnego w publicznym projekcie BigQuery. BigQuery jest to hurtownia danych na platformie GCP, która ma takie e-commerce'owe dane odnośnie sprzedaży produktów, zamówień. Stworzyłem sobie taki dataset. Właściwie korzystam z tego datasetu. Być może część z Was również pracuje na podobnych danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1450.0,
+          "end_seconds": 1467.0,
+          "text": "To co teraz widzicie, jest to agent, który zbiera dane z systemów wewnętrznych, w tym wypadku bazy danych, oraz przeszukuje Internet w celu zestawienia i stworzenia raportu dla marki Carhartt."
+        },
+        {
+          "start_seconds": 1467.0,
+          "end_seconds": 1476.0,
+          "text": "Tak ten raport będzie wyglądał, kiedy skończymy budować naszego agenta."
+        },
+        {
+          "start_seconds": 1476.0,
+          "end_seconds": 1482.0,
+          "text": "I teraz krok po kroku będziemy starali się rozbudowywać to co już mamy."
+        },
+        {
+          "start_seconds": 1482.0,
+          "end_seconds": 1494.0,
+          "text": "Mamy agenta, który przeszukuje Google Searcha, więc to już jest jedna z części naszego agenta docelowego."
+        },
+        {
+          "start_seconds": 1494.0,
+          "end_seconds": 1499.0,
+          "text": "Wspomniałem o agencie, który odpytuje bazę danych."
+        },
+        {
+          "start_seconds": 1499.0,
+          "end_seconds": 1513.0,
+          "text": "Na potrzeby tego kursu stworzyłem sobie bazę danych, fikcyjną, z fikcyjnego sklepu dostępnego w publicznym projekcie BigQuery."
+        },
+        {
+          "start_seconds": 1513.0,
+          "end_seconds": 1528.0,
+          "text": "BigQuery jest to hurtownia danych na platformie GCP, która ma takie e-commerce'owe dane odnośnie sprzedaży produktów, zamówień."
+        },
+        {
+          "start_seconds": 1528.0,
+          "end_seconds": 1530.0,
+          "text": "Stworzyłem sobie taki dataset."
+        },
+        {
+          "start_seconds": 1530.0,
+          "end_seconds": 1534.0,
+          "text": "Właściwie korzystam z tego datasetu."
+        },
+        {
+          "start_seconds": 1534.0,
+          "end_seconds": 1539.0,
+          "text": "Być może część z Was również pracuje na podobnych danych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 19,
+      "start_seconds": 1539.0,
+      "end_seconds": 1619.0,
+      "start_time": "00:25:39",
+      "end_time": "00:26:59",
+      "text": "I teraz chcę stworzyć agenta, który będzie odpytywał te dane. Który będzie na moje pytanie, jakie jest top 3 najlepiej sprzedających się produktów, łączył się z moją bazą danych, tworzył zapytania w języku SQL, wykonywał je, a następnie dawał mi odpowiedź. Przejdźmy sobie w takim razie do budowania takiego agenta. Ja wcześniej stworzyłem sobie tutaj folder bq_agent, BQ od Big Query, w którym będę budował tego agenta. Tak jak widzicie, część rzeczy już mam pouzupełnianych, ale samego agenta będziemy budowali razem. Zaczynamy od importowania bibliotek. Dobrze nam znany agent, czyli nasz agent LLM-owy, narzędzie w postaci Google Search, ale w tym wypadku również ściągniemy drugie narzędzie, którym będzie BigQuery, czyli połączenie z naszą bazą danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1539.0,
+          "end_seconds": 1543.0,
+          "text": "I teraz chcę stworzyć agenta, który będzie odpytywał te dane."
+        },
+        {
+          "start_seconds": 1543.0,
+          "end_seconds": 1564.0,
+          "text": "Który będzie na moje pytanie, jakie jest top 3 najlepiej sprzedających się produktów, łączył się z moją bazą danych, tworzył zapytania w języku SQL, wykonywał je, a następnie dawał mi odpowiedź."
+        },
+        {
+          "start_seconds": 1564.0,
+          "end_seconds": 1567.0,
+          "text": "Przejdźmy sobie w takim razie do budowania takiego agenta."
+        },
+        {
+          "start_seconds": 1567.0,
+          "end_seconds": 1579.0,
+          "text": "Ja wcześniej stworzyłem sobie tutaj folder bq_agent, BQ od Big Query, w którym będę budował tego agenta."
+        },
+        {
+          "start_seconds": 1579.0,
+          "end_seconds": 1586.0,
+          "text": "Tak jak widzicie, część rzeczy już mam pouzupełnianych, ale samego agenta będziemy budowali razem."
+        },
+        {
+          "start_seconds": 1586.0,
+          "end_seconds": 1591.0,
+          "text": "Zaczynamy od importowania bibliotek."
+        },
+        {
+          "start_seconds": 1591.0,
+          "end_seconds": 1619.0,
+          "text": "Dobrze nam znany agent, czyli nasz agent LLM-owy, narzędzie w postaci Google Search, ale w tym wypadku również ściągniemy drugie narzędzie, którym będzie BigQuery, czyli połączenie z naszą bazą danych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 20,
+      "start_seconds": 1619.0,
+      "end_seconds": 1706.0,
+      "start_time": "00:26:59",
+      "end_time": "00:28:26",
+      "text": "Z naszego poprzedniego agenta ściągnijmy również bibliotekę, która nam ładuje dane z pliku. Teraz je załadujmy. Teraz ściągnijmy ten sam model. Tworzymy naszego agenta, który będzie odpytywał w taki sam sposób, jak tworzyliśmy poprzedniego, czyli będzie nam potrzebne name, description, model, instruction oraz tools. Jako nazwę wybierzmy sobie BigQuery Agent. Jako opis damy agent do interakcji z bazą danych BigQuery. Swoją drogą, o BigQuery możecie usłyszeć w kolejnym module, gdzie Krzysiek Modrzewski opowie Wam więcej na temat możliwości BigQuery. Wskazujemy model, z którego będzie nasz agent korzystał, a następnie dajemy mu instrukcję.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1619.0,
+          "end_seconds": 1630.0,
+          "text": "Z naszego poprzedniego agenta ściągnijmy również bibliotekę, która nam ładuje dane z pliku."
+        },
+        {
+          "start_seconds": 1630.0,
+          "end_seconds": 1635.0,
+          "text": "Teraz je załadujmy."
+        },
+        {
+          "start_seconds": 1635.0,
+          "end_seconds": 1639.0,
+          "text": "Teraz ściągnijmy ten sam model."
+        },
+        {
+          "start_seconds": 1639.0,
+          "end_seconds": 1669.0,
+          "text": "Tworzymy naszego agenta, który będzie odpytywał w taki sam sposób, jak tworzyliśmy poprzedniego, czyli będzie nam potrzebne name, description, model, instruction oraz tools."
+        },
+        {
+          "start_seconds": 1669.0,
+          "end_seconds": 1676.0,
+          "text": "Jako nazwę wybierzmy sobie BigQuery Agent."
+        },
+        {
+          "start_seconds": 1676.0,
+          "end_seconds": 1686.0,
+          "text": "Jako opis damy agent do interakcji z bazą danych BigQuery."
+        },
+        {
+          "start_seconds": 1686.0,
+          "end_seconds": 1700.0,
+          "text": "Swoją drogą, o BigQuery możecie usłyszeć w kolejnym module, gdzie Krzysiek Modrzewski opowie Wam więcej na temat możliwości BigQuery."
+        },
+        {
+          "start_seconds": 1700.0,
+          "end_seconds": 1706.0,
+          "text": "Wskazujemy model, z którego będzie nasz agent korzystał, a następnie dajemy mu instrukcję."
+        }
+      ]
+    },
+    {
+      "chunk_index": 21,
+      "start_seconds": 1706.0,
+      "end_seconds": 1794.0,
+      "start_time": "00:28:26",
+      "end_time": "00:29:54",
+      "text": "Tak jak podkreślałem to podczas prezentacji, tak podkreślę i tutaj, instrukcja jest jednym z bardziej kluczowych elementów, ponieważ ona definiuje kim, czym nasz agent jest i co może wykonywać. W tym wypadku dajemy mu dłuższą instrukcję. Mówimy, że jest agentem, który potrafi wyciągać i analizować dane z BigQuery. Na podstawie pytań użytkownika ma sformułować odpowiednie zapytanie do bazy danych. Po trzymaniu wyników dokonać analizy oraz przedstawić wyniki w zwięzły i czytelny sposób. Co ważne, wskazujemy jasno z jakich zasobów ma nasz agent korzystać, czyli z projektu na Google Cloud Platform o takiej nazwie i datasetu o takiej nazwie. To czego nam brakuje, to tu samego narzędzia, czyli połączenia z BigQuery. W tym celu tworzymy obiekt, w którym skorzystamy z funkcji BigQuery Tool Set i ten obiekt załączymy do narzędzi. No dobra, nasz agent wygląda na gotowego.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1706.0,
+          "end_seconds": 1721.0,
+          "text": "Tak jak podkreślałem to podczas prezentacji, tak podkreślę i tutaj, instrukcja jest jednym z bardziej kluczowych elementów, ponieważ ona definiuje kim, czym nasz agent jest i co może wykonywać."
+        },
+        {
+          "start_seconds": 1721.0,
+          "end_seconds": 1724.0,
+          "text": "W tym wypadku dajemy mu dłuższą instrukcję."
+        },
+        {
+          "start_seconds": 1724.0,
+          "end_seconds": 1728.0,
+          "text": "Mówimy, że jest agentem, który potrafi wyciągać i analizować dane z BigQuery."
+        },
+        {
+          "start_seconds": 1728.0,
+          "end_seconds": 1733.0,
+          "text": "Na podstawie pytań użytkownika ma sformułować odpowiednie zapytanie do bazy danych."
+        },
+        {
+          "start_seconds": 1733.0,
+          "end_seconds": 1738.0,
+          "text": "Po trzymaniu wyników dokonać analizy oraz przedstawić wyniki w zwięzły i czytelny sposób."
+        },
+        {
+          "start_seconds": 1738.0,
+          "end_seconds": 1753.0,
+          "text": "Co ważne, wskazujemy jasno z jakich zasobów ma nasz agent korzystać, czyli z projektu na Google Cloud Platform o takiej nazwie i datasetu o takiej nazwie."
+        },
+        {
+          "start_seconds": 1753.0,
+          "end_seconds": 1767.0,
+          "text": "To czego nam brakuje, to tu samego narzędzia, czyli połączenia z BigQuery."
+        },
+        {
+          "start_seconds": 1767.0,
+          "end_seconds": 1783.0,
+          "text": "W tym celu tworzymy obiekt, w którym skorzystamy z funkcji BigQuery Tool Set i ten obiekt załączymy do narzędzi."
+        },
+        {
+          "start_seconds": 1783.0,
+          "end_seconds": 1794.0,
+          "text": "No dobra, nasz agent wygląda na gotowego."
+        }
+      ]
+    },
+    {
+      "chunk_index": 22,
+      "start_seconds": 1794.0,
+      "end_seconds": 1880.0,
+      "start_time": "00:29:54",
+      "end_time": "00:31:20",
+      "text": "Posprzątajmy trochę i odpalmy nasz interfejs jeszcze raz. Ok, nasz interfejs się odpalił. Przejdźmy do naszego agenta, którego przed chwileczką stworzyliśmy, czyli BigQuery Agent. Spytajmy się na sam początek, jak może nam pomóc. No i opisał nam z jakich zasobów może korzystać oraz co może wykonać. No dobrze, w takim razie, skoro jest to e-commerce, sprzedaje produkty, spytajmy się jakie są top 5 najlepiej sprzedających się produktów w 2025 roku. Ok, po krótkiej chwili otrzymaliśmy nasze wyniki. Możemy prześledzić krok po kroku, co nasz agent robił. Zobaczcie, na samym początku możemy podejrzeć, z czego może korzystać.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1794.0,
+          "end_seconds": 1805.0,
+          "text": "Posprzątajmy trochę i odpalmy nasz interfejs jeszcze raz."
+        },
+        {
+          "start_seconds": 1805.0,
+          "end_seconds": 1809.0,
+          "text": "Ok, nasz interfejs się odpalił."
+        },
+        {
+          "start_seconds": 1809.0,
+          "end_seconds": 1816.0,
+          "text": "Przejdźmy do naszego agenta, którego przed chwileczką stworzyliśmy, czyli BigQuery Agent."
+        },
+        {
+          "start_seconds": 1816.0,
+          "end_seconds": 1829.0,
+          "text": "Spytajmy się na sam początek, jak może nam pomóc."
+        },
+        {
+          "start_seconds": 1829.0,
+          "end_seconds": 1835.0,
+          "text": "No i opisał nam z jakich zasobów może korzystać oraz co może wykonać."
+        },
+        {
+          "start_seconds": 1835.0,
+          "end_seconds": 1867.0,
+          "text": "No dobrze, w takim razie, skoro jest to e-commerce, sprzedaje produkty, spytajmy się jakie są top 5 najlepiej sprzedających się produktów w 2025 roku."
+        },
+        {
+          "start_seconds": 1867.0,
+          "end_seconds": 1870.0,
+          "text": "Ok, po krótkiej chwili otrzymaliśmy nasze wyniki."
+        },
+        {
+          "start_seconds": 1870.0,
+          "end_seconds": 1875.0,
+          "text": "Możemy prześledzić krok po kroku, co nasz agent robił."
+        },
+        {
+          "start_seconds": 1875.0,
+          "end_seconds": 1880.0,
+          "text": "Zobaczcie, na samym początku możemy podejrzeć, z czego może korzystać."
+        }
+      ]
+    },
+    {
+      "chunk_index": 23,
+      "start_seconds": 1880.0,
+      "end_seconds": 1968.0,
+      "start_time": "00:31:20",
+      "end_time": "00:32:48",
+      "text": "Nasz agent może sprawdzić, jakie są tabele w naszym datasecie, jakie są informacje na temat datasetu i samych tabel oraz wykonać SQL-a, czyli wykonać zapytanie w języku SQL, czyli zapytanie do bazy danych. I tak jak widzimy, agent postępuje metodycznie krok po kroku. Na samym początku wylistowuje sobie tabelę. Następnie decyduje się, które tabele odpowiedzą nam w najlepszy sposób na nasze pytanie. Następnie sprawdza informacje na temat tych tabel. W tym wypadku na temat tabeli products. Sprawdził też tabelę order items, w której odnalazł kolumny product id i sales price, czyli kluczowe z naszego punktu widzenia, ponieważ chcemy znaleźć produkty, które najlepiej się sprzedają. Kiedy znalazł już, zlokalizował odpowiednie tabele, przeszedł do konstrukcji zapytania SQL-owego. Klikając w ikonkę po lewej stronie możemy zobaczyć, jak to zapytanie SQL-owe wyglądało. I tutaj widzimy, że agent bez naszej pomocy skonstruował takie zapytanie, po czym wykonał je w BigQuery, dostał wyniki i je nam zwrócił.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1880.0,
+          "end_seconds": 1900.0,
+          "text": "Nasz agent może sprawdzić, jakie są tabele w naszym datasecie, jakie są informacje na temat datasetu i samych tabel oraz wykonać SQL-a, czyli wykonać zapytanie w języku SQL, czyli zapytanie do bazy danych."
+        },
+        {
+          "start_seconds": 1900.0,
+          "end_seconds": 1904.0,
+          "text": "I tak jak widzimy, agent postępuje metodycznie krok po kroku."
+        },
+        {
+          "start_seconds": 1904.0,
+          "end_seconds": 1910.0,
+          "text": "Na samym początku wylistowuje sobie tabelę."
+        },
+        {
+          "start_seconds": 1910.0,
+          "end_seconds": 1919.0,
+          "text": "Następnie decyduje się, które tabele odpowiedzą nam w najlepszy sposób na nasze pytanie."
+        },
+        {
+          "start_seconds": 1919.0,
+          "end_seconds": 1923.0,
+          "text": "Następnie sprawdza informacje na temat tych tabel."
+        },
+        {
+          "start_seconds": 1923.0,
+          "end_seconds": 1928.0,
+          "text": "W tym wypadku na temat tabeli products."
+        },
+        {
+          "start_seconds": 1928.0,
+          "end_seconds": 1943.0,
+          "text": "Sprawdził też tabelę order items, w której odnalazł kolumny product id i sales price, czyli kluczowe z naszego punktu widzenia, ponieważ chcemy znaleźć produkty, które najlepiej się sprzedają."
+        },
+        {
+          "start_seconds": 1943.0,
+          "end_seconds": 1950.0,
+          "text": "Kiedy znalazł już, zlokalizował odpowiednie tabele, przeszedł do konstrukcji zapytania SQL-owego."
+        },
+        {
+          "start_seconds": 1950.0,
+          "end_seconds": 1957.0,
+          "text": "Klikając w ikonkę po lewej stronie możemy zobaczyć, jak to zapytanie SQL-owe wyglądało."
+        },
+        {
+          "start_seconds": 1957.0,
+          "end_seconds": 1968.0,
+          "text": "I tutaj widzimy, że agent bez naszej pomocy skonstruował takie zapytanie, po czym wykonał je w BigQuery, dostał wyniki i je nam zwrócił."
+        }
+      ]
+    },
+    {
+      "chunk_index": 24,
+      "start_seconds": 1968.0,
+      "end_seconds": 2055.0,
+      "start_time": "00:32:48",
+      "end_time": "00:34:15",
+      "text": "Ale nie zwrócił je nam w sposób tabelaryczny jako tabelkę, ale jako czytelny dla nas opis, który znajdziecie tutaj. Czyli najlepiej sprzedające się produkty w 2025 roku, wraz z ich całkowitą wartością sprzedaży. Jak to wyglądało. Oczywiście, tutaj warto zaznaczyć, że im lepsze dane, tym lepiej każdy agent będzie pracował. Jeżeli będziemy mieli dane, które są uporządkowane i dobrze opisane, a następnie agent posiada skrupulatnie napisaną instrukcję, w której jasno opiszemy, co ma robić, wtedy cały system będzie działał lepiej. Ale zadbajmy przede wszystkim o to, żeby dane, z których korzystacie, były posprzątane. No dobrze, stworzyliśmy już tak naprawdę trzech agentów. Agenta pierwszego, który korzystał z samych możliwości LLM-a. Agenta drugiego, który korzystał z Google Searcha do znajdowania odpowiedzi. Agenta trzeciego, który odpytuje naszą bazę danych. Już powoli zaczynamy widzieć, że budowanie agentów nie jest takie straszne. Nawet jeżeli nie zna się Pythona, to sam kod do budowania agentów przy pomocy ADK zawsze jest powtarzalny. Zawsze występują te same albo prawie zawsze występują te same elementy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1968.0,
+          "end_seconds": 1977.0,
+          "text": "Ale nie zwrócił je nam w sposób tabelaryczny jako tabelkę, ale jako czytelny dla nas opis, który znajdziecie tutaj."
+        },
+        {
+          "start_seconds": 1977.0,
+          "end_seconds": 1984.0,
+          "text": "Czyli najlepiej sprzedające się produkty w 2025 roku, wraz z ich całkowitą wartością sprzedaży."
+        },
+        {
+          "start_seconds": 1984.0,
+          "end_seconds": 1987.0,
+          "text": "Jak to wyglądało."
+        },
+        {
+          "start_seconds": 1987.0,
+          "end_seconds": 1994.0,
+          "text": "Oczywiście, tutaj warto zaznaczyć, że im lepsze dane, tym lepiej każdy agent będzie pracował."
+        },
+        {
+          "start_seconds": 1994.0,
+          "end_seconds": 2008.0,
+          "text": "Jeżeli będziemy mieli dane, które są uporządkowane i dobrze opisane, a następnie agent posiada skrupulatnie napisaną instrukcję, w której jasno opiszemy, co ma robić, wtedy cały system będzie działał lepiej."
+        },
+        {
+          "start_seconds": 2008.0,
+          "end_seconds": 2015.0,
+          "text": "Ale zadbajmy przede wszystkim o to, żeby dane, z których korzystacie, były posprzątane."
+        },
+        {
+          "start_seconds": 2015.0,
+          "end_seconds": 2019.0,
+          "text": "No dobrze, stworzyliśmy już tak naprawdę trzech agentów."
+        },
+        {
+          "start_seconds": 2019.0,
+          "end_seconds": 2023.0,
+          "text": "Agenta pierwszego, który korzystał z samych możliwości LLM-a."
+        },
+        {
+          "start_seconds": 2023.0,
+          "end_seconds": 2028.0,
+          "text": "Agenta drugiego, który korzystał z Google Searcha do znajdowania odpowiedzi."
+        },
+        {
+          "start_seconds": 2028.0,
+          "end_seconds": 2032.0,
+          "text": "Agenta trzeciego, który odpytuje naszą bazę danych."
+        },
+        {
+          "start_seconds": 2032.0,
+          "end_seconds": 2038.0,
+          "text": "Już powoli zaczynamy widzieć, że budowanie agentów nie jest takie straszne."
+        },
+        {
+          "start_seconds": 2038.0,
+          "end_seconds": 2050.0,
+          "text": "Nawet jeżeli nie zna się Pythona, to sam kod do budowania agentów przy pomocy ADK zawsze jest powtarzalny."
+        },
+        {
+          "start_seconds": 2050.0,
+          "end_seconds": 2055.0,
+          "text": "Zawsze występują te same albo prawie zawsze występują te same elementy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 25,
+      "start_seconds": 2055.0,
+      "end_seconds": 2143.0,
+      "start_time": "00:34:15",
+      "end_time": "00:35:43",
+      "text": "Więc bardzo Was zachęcam do przetestowania w ramach Firebase Studio, gdzie każdy może mieć dostęp, do przetestowania i sprawdzenia, jak takich agentów możecie budować. No dobrze, ale zapowiedziałem Wam, że dojdziemy do momentu, w którym nasz agent będzie budował nam raporty. W tym celu zacznijmy rozwijać sobie agenta, który będzie nie pojedynczym agentem, ale multiagentowym systemem. Tak jak widzicie, znajduje się w moim Firebase Studio folder final_agent. To będzie folder, w którym budujemy naszego docelowego agenta. Tak też będzie. Ale przed nami dość długa droga, ponieważ tych agentów, jak zobaczycie za chwileczkę, trochę narobimy. Ściągnijmy biblioteki, które będą nam potrzebne w całym procesie. Tak jak widzicie, troszeczkę tutaj tego doszło. Naszą zmienną, w której przetrzymujemy nazwę modelu. Możemy skorzystać ze stworzonych już agentów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2055.0,
+          "end_seconds": 2068.0,
+          "text": "Więc bardzo Was zachęcam do przetestowania w ramach Firebase Studio, gdzie każdy może mieć dostęp, do przetestowania i sprawdzenia, jak takich agentów możecie budować."
+        },
+        {
+          "start_seconds": 2068.0,
+          "end_seconds": 2076.0,
+          "text": "No dobrze, ale zapowiedziałem Wam, że dojdziemy do momentu, w którym nasz agent będzie budował nam raporty."
+        },
+        {
+          "start_seconds": 2076.0,
+          "end_seconds": 2093.0,
+          "text": "W tym celu zacznijmy rozwijać sobie agenta, który będzie nie pojedynczym agentem, ale multiagentowym systemem."
+        },
+        {
+          "start_seconds": 2093.0,
+          "end_seconds": 2099.0,
+          "text": "Tak jak widzicie, znajduje się w moim Firebase Studio folder final_agent."
+        },
+        {
+          "start_seconds": 2099.0,
+          "end_seconds": 2105.0,
+          "text": "To będzie folder, w którym budujemy naszego docelowego agenta."
+        },
+        {
+          "start_seconds": 2105.0,
+          "end_seconds": 2107.0,
+          "text": "Tak też będzie."
+        },
+        {
+          "start_seconds": 2107.0,
+          "end_seconds": 2117.0,
+          "text": "Ale przed nami dość długa droga, ponieważ tych agentów, jak zobaczycie za chwileczkę, trochę narobimy."
+        },
+        {
+          "start_seconds": 2117.0,
+          "end_seconds": 2122.0,
+          "text": "Ściągnijmy biblioteki, które będą nam potrzebne w całym procesie."
+        },
+        {
+          "start_seconds": 2122.0,
+          "end_seconds": 2131.0,
+          "text": "Tak jak widzicie, troszeczkę tutaj tego doszło."
+        },
+        {
+          "start_seconds": 2131.0,
+          "end_seconds": 2138.0,
+          "text": "Naszą zmienną, w której przetrzymujemy nazwę modelu."
+        },
+        {
+          "start_seconds": 2138.0,
+          "end_seconds": 2143.0,
+          "text": "Możemy skorzystać ze stworzonych już agentów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 26,
+      "start_seconds": 2143.0,
+      "end_seconds": 2226.0,
+      "start_time": "00:35:43",
+      "end_time": "00:37:06",
+      "text": "Więc przekopiujmy agenta BigQuery. Nasz agent BigQuery. Tak jak pamiętacie z prezentacji, root agent, czyli to, co skorzystaliśmy, jak nazywaliśmy naszego agenta, jest to agent docelowy. Jest to agent, który orkiestruje, który zarządza wszystkimi agentami. Więc to jest agent końcowy. Jeżeli budujemy pośrednich agentów, subagentów, możemy nadawać im inne nazwy. Root agent rezerwujemy dla agenta, który jest agentem końcowym, który zbiera, zrzesza innych agentów. I ta nazwa jest niezmienna. Ona zawsze musi wystąpić. Mamy naszego agenta BigQuery. Skorzystajmy z agenta, który przeszukuje Google Search w celu znajdowania informacji na temat w tym wypadku być może produktów. Więc budujemy drugiego agenta, którego w tym wypadku nazwiemy Insights Finder. To jest agent znajdujący Insighty w internecie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2143.0,
+          "end_seconds": 2151.0,
+          "text": "Więc przekopiujmy agenta BigQuery."
+        },
+        {
+          "start_seconds": 2151.0,
+          "end_seconds": 2155.0,
+          "text": "Nasz agent BigQuery."
+        },
+        {
+          "start_seconds": 2155.0,
+          "end_seconds": 2165.0,
+          "text": "Tak jak pamiętacie z prezentacji, root agent, czyli to, co skorzystaliśmy, jak nazywaliśmy naszego agenta, jest to agent docelowy."
+        },
+        {
+          "start_seconds": 2165.0,
+          "end_seconds": 2168.0,
+          "text": "Jest to agent, który orkiestruje, który zarządza wszystkimi agentami."
+        },
+        {
+          "start_seconds": 2168.0,
+          "end_seconds": 2170.0,
+          "text": "Więc to jest agent końcowy."
+        },
+        {
+          "start_seconds": 2170.0,
+          "end_seconds": 2176.0,
+          "text": "Jeżeli budujemy pośrednich agentów, subagentów, możemy nadawać im inne nazwy."
+        },
+        {
+          "start_seconds": 2176.0,
+          "end_seconds": 2184.0,
+          "text": "Root agent rezerwujemy dla agenta, który jest agentem końcowym, który zbiera, zrzesza innych agentów."
+        },
+        {
+          "start_seconds": 2184.0,
+          "end_seconds": 2186.0,
+          "text": "I ta nazwa jest niezmienna."
+        },
+        {
+          "start_seconds": 2186.0,
+          "end_seconds": 2192.0,
+          "text": "Ona zawsze musi wystąpić."
+        },
+        {
+          "start_seconds": 2192.0,
+          "end_seconds": 2196.0,
+          "text": "Mamy naszego agenta BigQuery."
+        },
+        {
+          "start_seconds": 2196.0,
+          "end_seconds": 2211.0,
+          "text": "Skorzystajmy z agenta, który przeszukuje Google Search w celu znajdowania informacji na temat w tym wypadku być może produktów."
+        },
+        {
+          "start_seconds": 2211.0,
+          "end_seconds": 2221.0,
+          "text": "Więc budujemy drugiego agenta, którego w tym wypadku nazwiemy Insights Finder."
+        },
+        {
+          "start_seconds": 2221.0,
+          "end_seconds": 2226.0,
+          "text": "To jest agent znajdujący Insighty w internecie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 27,
+      "start_seconds": 2226.0,
+      "end_seconds": 2313.0,
+      "start_time": "00:37:06",
+      "end_time": "00:38:33",
+      "text": "Jego instrukcja to jest – ma za zadanie znajdowanie insightów w Google Search na temat danych marek, produktów, trendów, o które pyta użytkownik. Przykładowo, jeżeli dane są odnośnikiem marek, poszukaj newsów, raportów, danych na ich temat. Czyli tutaj opisujemy, w jaki sposób nasz agent ma się zachowywać. No dobrze, więc mamy dwóch agentów. Jeżeli chcemy zbudować nasz raport, który zarówno bierze informacje z wewnątrz, czyli z naszych baz danych, jak i z zewnątrz, czyli na przykład z Google Search'a, musimy tych dwóch agentów jakoś ze sobą spiąć. Nie wiem, czy pamiętacie, mamy agentów LLM-owych, tych myślących, ale też agentów workflow'owych. Czyli agentów, którzy nam porządkują pewne procesy, które mówią nam, co po kolei ma się wykonywać. I tutaj skorzystamy z pierwszego agenta i nazwiemy go data_harvester, czyli zbieracz danych. Będzie on paralelnym agentem, czyli agentem, który uruchamia dwóch agentów jednocześnie. W tym wypadku naszego agenta BigQuery, którego zdefiniowaliśmy powyżej, oraz agenta Insights Finder.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2226.0,
+          "end_seconds": 2236.0,
+          "text": "Jego instrukcja to jest – ma za zadanie znajdowanie insightów w Google Search na temat danych marek, produktów, trendów, o które pyta użytkownik."
+        },
+        {
+          "start_seconds": 2236.0,
+          "end_seconds": 2243.0,
+          "text": "Przykładowo, jeżeli dane są odnośnikiem marek, poszukaj newsów, raportów, danych na ich temat."
+        },
+        {
+          "start_seconds": 2243.0,
+          "end_seconds": 2250.0,
+          "text": "Czyli tutaj opisujemy, w jaki sposób nasz agent ma się zachowywać."
+        },
+        {
+          "start_seconds": 2250.0,
+          "end_seconds": 2252.0,
+          "text": "No dobrze, więc mamy dwóch agentów."
+        },
+        {
+          "start_seconds": 2252.0,
+          "end_seconds": 2265.0,
+          "text": "Jeżeli chcemy zbudować nasz raport, który zarówno bierze informacje z wewnątrz, czyli z naszych baz danych, jak i z zewnątrz, czyli na przykład z Google Search'a, musimy tych dwóch agentów jakoś ze sobą spiąć."
+        },
+        {
+          "start_seconds": 2265.0,
+          "end_seconds": 2275.0,
+          "text": "Nie wiem, czy pamiętacie, mamy agentów LLM-owych, tych myślących, ale też agentów workflow'owych."
+        },
+        {
+          "start_seconds": 2275.0,
+          "end_seconds": 2281.0,
+          "text": "Czyli agentów, którzy nam porządkują pewne procesy, które mówią nam, co po kolei ma się wykonywać."
+        },
+        {
+          "start_seconds": 2281.0,
+          "end_seconds": 2298.0,
+          "text": "I tutaj skorzystamy z pierwszego agenta i nazwiemy go data_harvester, czyli zbieracz danych."
+        },
+        {
+          "start_seconds": 2298.0,
+          "end_seconds": 2305.0,
+          "text": "Będzie on paralelnym agentem, czyli agentem, który uruchamia dwóch agentów jednocześnie."
+        },
+        {
+          "start_seconds": 2305.0,
+          "end_seconds": 2313.0,
+          "text": "W tym wypadku naszego agenta BigQuery, którego zdefiniowaliśmy powyżej, oraz agenta Insights Finder."
+        }
+      ]
+    },
+    {
+      "chunk_index": 28,
+      "start_seconds": 2313.0,
+      "end_seconds": 2384.0,
+      "start_time": "00:38:33",
+      "end_time": "00:39:44",
+      "text": "Chcemy, żeby ta część była uruchamiana równolegle. Nie chcemy czekać, aż najpierw pierwszy agent przeszuka zbiory danych, dopiero drugi agent się odpali. Dlaczego mamy marnować czas? Niech jeden agent przeszukuje wewnętrzne zbiory danych, bazy danych w BigQuery, drugi agent niech szuka informacji w sieci. No i tutaj za pomocą tej funkcji Parallel Agent, którą ściągnęliśmy, w tym miejscu ustawiamy naszych agentów gotowych do pracy. Ale teraz, jak wiecie szukanie danych, szukanie informacji jest żmudne i bardzo często te nasze informacje są rozproszone w formie tabelek, być może nie do końca bardzo czytelnych formatów lub samej składni. Dlatego stwórzmy agenta, który będzie nam te dane zbierał w jedno, porządkował, a następnie strukturyzował, żeby ten raport był jak najbardziej dla nas czytelny i jak najbardziej odpowiadał na nasze biznesowe potrzeby.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2313.0,
+          "end_seconds": 2318.0,
+          "text": "Chcemy, żeby ta część była uruchamiana równolegle."
+        },
+        {
+          "start_seconds": 2318.0,
+          "end_seconds": 2326.0,
+          "text": "Nie chcemy czekać, aż najpierw pierwszy agent przeszuka zbiory danych, dopiero drugi agent się odpali."
+        },
+        {
+          "start_seconds": 2326.0,
+          "end_seconds": 2328.0,
+          "text": "Dlaczego mamy marnować czas?"
+        },
+        {
+          "start_seconds": 2328.0,
+          "end_seconds": 2336.0,
+          "text": "Niech jeden agent przeszukuje wewnętrzne zbiory danych, bazy danych w BigQuery, drugi agent niech szuka informacji w sieci."
+        },
+        {
+          "start_seconds": 2336.0,
+          "end_seconds": 2352.0,
+          "text": "No i tutaj za pomocą tej funkcji Parallel Agent, którą ściągnęliśmy, w tym miejscu ustawiamy naszych agentów gotowych do pracy."
+        },
+        {
+          "start_seconds": 2352.0,
+          "end_seconds": 2369.0,
+          "text": "Ale teraz, jak wiecie szukanie danych, szukanie informacji jest żmudne i bardzo często te nasze informacje są rozproszone w formie tabelek, być może nie do końca bardzo czytelnych formatów lub samej składni."
+        },
+        {
+          "start_seconds": 2369.0,
+          "end_seconds": 2384.0,
+          "text": "Dlatego stwórzmy agenta, który będzie nam te dane zbierał w jedno, porządkował, a następnie strukturyzował, żeby ten raport był jak najbardziej dla nas czytelny i jak najbardziej odpowiadał na nasze biznesowe potrzeby."
+        }
+      ]
+    },
+    {
+      "chunk_index": 29,
+      "start_seconds": 2384.0,
+      "end_seconds": 2472.0,
+      "start_time": "00:39:44",
+      "end_time": "00:41:12",
+      "text": "Tworzymy trzeciego agenta, którego nazwiemy Report Builderem, czyli agent, który ma za zadanie stworzenie raportu, który będzie posiadał dane wewnętrzne i zewnętrzne, a następnie ustrukturyzowanie go w jasny i czytelny sposób. Podkreślam tutaj to jasny i czytelny sposób, ponieważ takie instrukcje damy naszemu agentowi. Udało mi się znaleźć dobre praktyki tworzenia skutecznych raportów biznesowych albo przy pomocy Gemini takie stworzyć. Które sobie teraz tu przekleję. Tak jak widzicie nasza instrukcja się rozrosła. W tym miejscu mówimy naszemu agentowi, jakie są dobre praktyki tworzenia raportów biznesowych, na czym ma się skupić, jakie mają być kolejne kroki. No dobrze, ale skąd nasz agent, który zajmuje się budowaniem raportów, ma wiedzieć z jakich danych ma ten raport zbudować? Musimy mu wskazać. Dorzućmy parę zdań. Przede wszystkim powiedzmy jakim agentem jest. Agentem, który buduje raporty biznesowe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2384.0,
+          "end_seconds": 2404.0,
+          "text": "Tworzymy trzeciego agenta, którego nazwiemy Report Builderem, czyli agent, który ma za zadanie stworzenie raportu, który będzie posiadał dane wewnętrzne i zewnętrzne, a następnie ustrukturyzowanie go w jasny i czytelny sposób."
+        },
+        {
+          "start_seconds": 2404.0,
+          "end_seconds": 2414.0,
+          "text": "Podkreślam tutaj to jasny i czytelny sposób, ponieważ takie instrukcje damy naszemu agentowi."
+        },
+        {
+          "start_seconds": 2414.0,
+          "end_seconds": 2427.0,
+          "text": "Udało mi się znaleźć dobre praktyki tworzenia skutecznych raportów biznesowych albo przy pomocy Gemini takie stworzyć."
+        },
+        {
+          "start_seconds": 2427.0,
+          "end_seconds": 2429.0,
+          "text": "Które sobie teraz tu przekleję."
+        },
+        {
+          "start_seconds": 2429.0,
+          "end_seconds": 2433.0,
+          "text": "Tak jak widzicie nasza instrukcja się rozrosła."
+        },
+        {
+          "start_seconds": 2433.0,
+          "end_seconds": 2447.0,
+          "text": "W tym miejscu mówimy naszemu agentowi, jakie są dobre praktyki tworzenia raportów biznesowych, na czym ma się skupić, jakie mają być kolejne kroki."
+        },
+        {
+          "start_seconds": 2447.0,
+          "end_seconds": 2458.0,
+          "text": "No dobrze, ale skąd nasz agent, który zajmuje się budowaniem raportów, ma wiedzieć z jakich danych ma ten raport zbudować?"
+        },
+        {
+          "start_seconds": 2458.0,
+          "end_seconds": 2464.0,
+          "text": "Musimy mu wskazać."
+        },
+        {
+          "start_seconds": 2464.0,
+          "end_seconds": 2466.0,
+          "text": "Dorzućmy parę zdań."
+        },
+        {
+          "start_seconds": 2466.0,
+          "end_seconds": 2469.0,
+          "text": "Przede wszystkim powiedzmy jakim agentem jest."
+        },
+        {
+          "start_seconds": 2469.0,
+          "end_seconds": 2472.0,
+          "text": "Agentem, który buduje raporty biznesowe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 30,
+      "start_seconds": 2472.0,
+      "end_seconds": 2555.0,
+      "start_time": "00:41:12",
+      "end_time": "00:42:35",
+      "text": "Mówimy, wskazujemy, że dostarczone przez BigQuery agenta, które są danymi wewnętrznymi, sprzedażowymi. Oraz dane dostarczone przez Insight Findera, które są danymi zewnętrznymi. I ok, dobrze to wygląda. Tylko znowu, tu w instrukcji podajemy, co ten model ma robić. Brać dane wewnętrzne, zewnętrzne. Ale jak mamy mu te dane zewnętrzne i wewnętrzne przekazać? Otóż istnieje coś takiego jak output key. Jest to kolejny z parametrów naszego modelu, który możemy podać. Output key przypisuje nam, a tak naprawdę zbiera nam dane z tego modelu i przypisuje do tej zmiennej. I będzie przechowywał w ramach jednej sesji. Sesji, czyli jednej pełnej rozmowy, jednej długiej interakcji z naszym agentem. W tym wypadku wszystko to, co ten agent wyprodukuje, będzie przypisane do zmiennej BigQuery output. W przypadku naszego agenta Insights Findera stworzymy inną zmienną, czyli Insight Output.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2472.0,
+          "end_seconds": 2481.0,
+          "text": "Mówimy, wskazujemy, że dostarczone przez BigQuery agenta, które są danymi wewnętrznymi, sprzedażowymi."
+        },
+        {
+          "start_seconds": 2481.0,
+          "end_seconds": 2490.0,
+          "text": "Oraz dane dostarczone przez Insight Findera, które są danymi zewnętrznymi."
+        },
+        {
+          "start_seconds": 2490.0,
+          "end_seconds": 2492.0,
+          "text": "I ok, dobrze to wygląda."
+        },
+        {
+          "start_seconds": 2492.0,
+          "end_seconds": 2497.0,
+          "text": "Tylko znowu, tu w instrukcji podajemy, co ten model ma robić."
+        },
+        {
+          "start_seconds": 2497.0,
+          "end_seconds": 2499.0,
+          "text": "Brać dane wewnętrzne, zewnętrzne."
+        },
+        {
+          "start_seconds": 2499.0,
+          "end_seconds": 2503.0,
+          "text": "Ale jak mamy mu te dane zewnętrzne i wewnętrzne przekazać?"
+        },
+        {
+          "start_seconds": 2503.0,
+          "end_seconds": 2506.0,
+          "text": "Otóż istnieje coś takiego jak output key."
+        },
+        {
+          "start_seconds": 2506.0,
+          "end_seconds": 2513.0,
+          "text": "Jest to kolejny z parametrów naszego modelu, który możemy podać."
+        },
+        {
+          "start_seconds": 2513.0,
+          "end_seconds": 2522.0,
+          "text": "Output key przypisuje nam, a tak naprawdę zbiera nam dane z tego modelu i przypisuje do tej zmiennej."
+        },
+        {
+          "start_seconds": 2522.0,
+          "end_seconds": 2526.0,
+          "text": "I będzie przechowywał w ramach jednej sesji."
+        },
+        {
+          "start_seconds": 2526.0,
+          "end_seconds": 2536.0,
+          "text": "Sesji, czyli jednej pełnej rozmowy, jednej długiej interakcji z naszym agentem."
+        },
+        {
+          "start_seconds": 2536.0,
+          "end_seconds": 2545.0,
+          "text": "W tym wypadku wszystko to, co ten agent wyprodukuje, będzie przypisane do zmiennej BigQuery output."
+        },
+        {
+          "start_seconds": 2545.0,
+          "end_seconds": 2555.0,
+          "text": "W przypadku naszego agenta Insights Findera stworzymy inną zmienną, czyli Insight Output."
+        }
+      ]
+    },
+    {
+      "chunk_index": 31,
+      "start_seconds": 2555.0,
+      "end_seconds": 2636.0,
+      "start_time": "00:42:35",
+      "end_time": "00:43:56",
+      "text": "I teraz, skoro już wiemy, że output z naszych agentów jest gdzieś przechowywany, jest gdzieś przypisywany, to możemy z niego skorzystać w naszym Report Builderze. W tym celu otwieramy nawias bracketowy. W tym miejscu wpisujemy BigQuery Output, natomiast w tym miejscu wpisujemy Insight Output. Dzięki temu nasz agent Report Builder będzie wiedział, że dane w tym miejscu będą pochodziły od naszego agenta Big Query Agent, a dane w tym miejscu będą pochodziły od naszego agenta Insights Finder. Dobrze, czyli mamy już czterech agentów. Dwóch agentów, który przeszukuje nam dane zewnętrzne i wewnętrzne. Agenta, który uruchamia tych dwóch naszych agentów jednocześnie. I agenta, który ma skompilować, zbudować ten raport na podstawie tych danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2555.0,
+          "end_seconds": 2569.0,
+          "text": "I teraz, skoro już wiemy, że output z naszych agentów jest gdzieś przechowywany, jest gdzieś przypisywany, to możemy z niego skorzystać w naszym Report Builderze."
+        },
+        {
+          "start_seconds": 2569.0,
+          "end_seconds": 2577.0,
+          "text": "W tym celu otwieramy nawias bracketowy."
+        },
+        {
+          "start_seconds": 2577.0,
+          "end_seconds": 2594.0,
+          "text": "W tym miejscu wpisujemy BigQuery Output, natomiast w tym miejscu wpisujemy Insight Output."
+        },
+        {
+          "start_seconds": 2594.0,
+          "end_seconds": 2616.0,
+          "text": "Dzięki temu nasz agent Report Builder będzie wiedział, że dane w tym miejscu będą pochodziły od naszego agenta Big Query Agent, a dane w tym miejscu będą pochodziły od naszego agenta Insights Finder."
+        },
+        {
+          "start_seconds": 2616.0,
+          "end_seconds": 2619.0,
+          "text": "Dobrze, czyli mamy już czterech agentów."
+        },
+        {
+          "start_seconds": 2619.0,
+          "end_seconds": 2626.0,
+          "text": "Dwóch agentów, który przeszukuje nam dane zewnętrzne i wewnętrzne."
+        },
+        {
+          "start_seconds": 2626.0,
+          "end_seconds": 2632.0,
+          "text": "Agenta, który uruchamia tych dwóch naszych agentów jednocześnie."
+        },
+        {
+          "start_seconds": 2632.0,
+          "end_seconds": 2636.0,
+          "text": "I agenta, który ma skompilować, zbudować ten raport na podstawie tych danych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 32,
+      "start_seconds": 2636.0,
+      "end_seconds": 2725.0,
+      "start_time": "00:43:56",
+      "end_time": "00:45:25",
+      "text": "Ale skąd ten agent Report Builder ma wiedzieć, w którym miejscu wkroczyć, w którym miejscu on ma zacząć ten raport budować? W tym celu skorzystamy z drugiego typu agenta typu workflow, czyli z agenta sekwencyjnego. Jego, tak jak mogliście zauważyć, ściągnęliśmy również na samym początku. Agent sekwencyjny będzie nam mówił, jak po kolei mają się poszczególni agenci odpalać, uruchamiać. Dajmy mu nazwę. Nazwiemy go Report Generatorem. A następnie w parametrze Subagents podamy mu agentów, których ma on uruchomić. I kolejność, w jakiej podamy tych agentów, będzie wyznaczała kolejność, w jakiej oni będą się uruchamiali. I zobaczcie, jako pierwszy uruchomi nam się nasz agent Data Harvester, który jest naszym agentem równoczesnym, zbierającym dane wewnętrzne i zewnętrzne. A następnie, kiedy te dane są zebrane, odpali się nasz agent Report Builder, którego zdefiniowaliśmy tutaj.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2636.0,
+          "end_seconds": 2647.0,
+          "text": "Ale skąd ten agent Report Builder ma wiedzieć, w którym miejscu wkroczyć, w którym miejscu on ma zacząć ten raport budować?"
+        },
+        {
+          "start_seconds": 2647.0,
+          "end_seconds": 2658.0,
+          "text": "W tym celu skorzystamy z drugiego typu agenta typu workflow, czyli z agenta sekwencyjnego."
+        },
+        {
+          "start_seconds": 2658.0,
+          "end_seconds": 2664.0,
+          "text": "Jego, tak jak mogliście zauważyć, ściągnęliśmy również na samym początku."
+        },
+        {
+          "start_seconds": 2664.0,
+          "end_seconds": 2673.0,
+          "text": "Agent sekwencyjny będzie nam mówił, jak po kolei mają się poszczególni agenci odpalać, uruchamiać."
+        },
+        {
+          "start_seconds": 2673.0,
+          "end_seconds": 2677.0,
+          "text": "Dajmy mu nazwę."
+        },
+        {
+          "start_seconds": 2677.0,
+          "end_seconds": 2682.0,
+          "text": "Nazwiemy go Report Generatorem."
+        },
+        {
+          "start_seconds": 2682.0,
+          "end_seconds": 2692.0,
+          "text": "A następnie w parametrze Subagents podamy mu agentów, których ma on uruchomić."
+        },
+        {
+          "start_seconds": 2692.0,
+          "end_seconds": 2701.0,
+          "text": "I kolejność, w jakiej podamy tych agentów, będzie wyznaczała kolejność, w jakiej oni będą się uruchamiali."
+        },
+        {
+          "start_seconds": 2701.0,
+          "end_seconds": 2713.0,
+          "text": "I zobaczcie, jako pierwszy uruchomi nam się nasz agent Data Harvester, który jest naszym agentem równoczesnym, zbierającym dane wewnętrzne i zewnętrzne."
+        },
+        {
+          "start_seconds": 2713.0,
+          "end_seconds": 2725.0,
+          "text": "A następnie, kiedy te dane są zebrane, odpali się nasz agent Report Builder, którego zdefiniowaliśmy tutaj."
+        }
+      ]
+    },
+    {
+      "chunk_index": 33,
+      "start_seconds": 2725.0,
+      "end_seconds": 2814.0,
+      "start_time": "00:45:25",
+      "end_time": "00:46:54",
+      "text": "I ten agent będzie wiedział, że agenci wykonali swoją pracę, dane zostały zapisane i że może z nich korzystać. Czyli on się dopiero uruchomi, kiedy ten nasz Data Harvester Agent zakończy swoją pracę. Więc zobaczcie, skorzystaliśmy już z agenta LLM-owego. Którego raz podłączyliśmy do Google Searcha, raz do naszej bazy danych. Skorzystaliśmy z agenta workflowowego, paralelnego, równoczesnego, a teraz z agenta sekwencyjnego. To co nam zostało do zrobienia, to stworzenie finalnego agenta, który będzie tym wszystkim zarządzał. Tak jak pamiętacie, finalny agent zawsze musi mieć nazwę root agent. Czyli taką mu nadajmy. I przeklejając kod, tak jak widzicie, za każdym razem tych agentów definiujemy w bardzo, bardzo podobny sposób. Więc raz, jak to załapiecie, to zobaczycie, jak prosto tych agentów można budować. Definiujemy model, definiujemy nazwę naszego agenta, czyli asystent danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2725.0,
+          "end_seconds": 2734.0,
+          "text": "I ten agent będzie wiedział, że agenci wykonali swoją pracę, dane zostały zapisane i że może z nich korzystać."
+        },
+        {
+          "start_seconds": 2734.0,
+          "end_seconds": 2742.0,
+          "text": "Czyli on się dopiero uruchomi, kiedy ten nasz Data Harvester Agent zakończy swoją pracę."
+        },
+        {
+          "start_seconds": 2742.0,
+          "end_seconds": 2749.0,
+          "text": "Więc zobaczcie, skorzystaliśmy już z agenta LLM-owego."
+        },
+        {
+          "start_seconds": 2749.0,
+          "end_seconds": 2754.0,
+          "text": "Którego raz podłączyliśmy do Google Searcha, raz do naszej bazy danych."
+        },
+        {
+          "start_seconds": 2754.0,
+          "end_seconds": 2763.0,
+          "text": "Skorzystaliśmy z agenta workflowowego, paralelnego, równoczesnego, a teraz z agenta sekwencyjnego."
+        },
+        {
+          "start_seconds": 2763.0,
+          "end_seconds": 2776.0,
+          "text": "To co nam zostało do zrobienia, to stworzenie finalnego agenta, który będzie tym wszystkim zarządzał."
+        },
+        {
+          "start_seconds": 2776.0,
+          "end_seconds": 2783.0,
+          "text": "Tak jak pamiętacie, finalny agent zawsze musi mieć nazwę root agent."
+        },
+        {
+          "start_seconds": 2783.0,
+          "end_seconds": 2794.0,
+          "text": "Czyli taką mu nadajmy."
+        },
+        {
+          "start_seconds": 2794.0,
+          "end_seconds": 2801.0,
+          "text": "I przeklejając kod, tak jak widzicie, za każdym razem tych agentów definiujemy w bardzo, bardzo podobny sposób."
+        },
+        {
+          "start_seconds": 2801.0,
+          "end_seconds": 2808.0,
+          "text": "Więc raz, jak to załapiecie, to zobaczycie, jak prosto tych agentów można budować."
+        },
+        {
+          "start_seconds": 2808.0,
+          "end_seconds": 2814.0,
+          "text": "Definiujemy model, definiujemy nazwę naszego agenta, czyli asystent danych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 34,
+      "start_seconds": 2814.0,
+      "end_seconds": 2903.0,
+      "start_time": "00:46:54",
+      "end_time": "00:48:23",
+      "text": "Opis – agent odpowiadający na pytania odnośnie danych. Jako subagenta, z którego będzie korzystał nasz agent docelowy, podajemy do tego naszego report generatora. Agenta, który najpierw odpala nam naszego agenta równoczesnego, który równocześnie odpala nam insight findera oraz agenta BigQuery. A następnie, jeżeli oba agenty wykonają swoją pracę, odpala nam agenta report buildera. No i dobrze, wygląda jakbyśmy mieli naszego agenta zbudowanego. Sprawdźmy, czy wszystko jest na swoim miejscu. Czy wszystkie moduły, wszystkie funkcje zostały ściągnięte. Zauważamy, że mamy zmienną BigQuery toolset, ale ona nigdzie nie została zdefiniowana. Dlatego ją zdefiniujmy, tak jak to robiliśmy w naszym poprzednim agencie. Uruchommy nasz interfejs ADK WEB.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2814.0,
+          "end_seconds": 2828.0,
+          "text": "Opis – agent odpowiadający na pytania odnośnie danych."
+        },
+        {
+          "start_seconds": 2828.0,
+          "end_seconds": 2837.0,
+          "text": "Jako subagenta, z którego będzie korzystał nasz agent docelowy, podajemy do tego naszego report generatora."
+        },
+        {
+          "start_seconds": 2837.0,
+          "end_seconds": 2850.0,
+          "text": "Agenta, który najpierw odpala nam naszego agenta równoczesnego, który równocześnie odpala nam insight findera oraz agenta BigQuery."
+        },
+        {
+          "start_seconds": 2850.0,
+          "end_seconds": 2862.0,
+          "text": "A następnie, jeżeli oba agenty wykonają swoją pracę, odpala nam agenta report buildera."
+        },
+        {
+          "start_seconds": 2862.0,
+          "end_seconds": 2866.0,
+          "text": "No i dobrze, wygląda jakbyśmy mieli naszego agenta zbudowanego."
+        },
+        {
+          "start_seconds": 2866.0,
+          "end_seconds": 2869.0,
+          "text": "Sprawdźmy, czy wszystko jest na swoim miejscu."
+        },
+        {
+          "start_seconds": 2869.0,
+          "end_seconds": 2872.0,
+          "text": "Czy wszystkie moduły, wszystkie funkcje zostały ściągnięte."
+        },
+        {
+          "start_seconds": 2872.0,
+          "end_seconds": 2879.0,
+          "text": "Zauważamy, że mamy zmienną BigQuery toolset, ale ona nigdzie nie została zdefiniowana."
+        },
+        {
+          "start_seconds": 2879.0,
+          "end_seconds": 2896.0,
+          "text": "Dlatego ją zdefiniujmy, tak jak to robiliśmy w naszym poprzednim agencie."
+        },
+        {
+          "start_seconds": 2896.0,
+          "end_seconds": 2903.0,
+          "text": "Uruchommy nasz interfejs ADK WEB."
+        }
+      ]
+    },
+    {
+      "chunk_index": 35,
+      "start_seconds": 2903.0,
+      "end_seconds": 2992.0,
+      "start_time": "00:48:23",
+      "end_time": "00:49:52",
+      "text": "I przejdźmy do naszego agenta. Dobra, trzymamy kciuki. Wpisujemy – stwórz raport o marce Carhartt za rok 2025 i czekamy, aż agent wykona swoją pracę. Jak zobaczycie, będzie się tutaj sporo działo. W międzyczasie, jak nasz agent wykonuje pracę, możecie podejrzeć, jak cały nasz multiagentowy system wygląda. Czyli nasz root agent asystent danych. Następnie nasz data harvester, z czego się składa report generator, z czego się składa oraz z jakich tooli nasi agenci korzystają. Tak jak widzicie, nasz agent dotarł do końca. Stworzył nam kompleksowy raport, w którym skorzystał z danych wewnętrznych. Gdzie widzimy, jaka była całkowita sprzedaż tej marki w ramach naszego datasetu, który jest fikcyjną firmą. Liczba sprzedanych produktów, całkowity zysk, średni zysk na produkcie, itd. itd. Być może agent mógł wskazać jakieś okresy, w których ta sprzedaż była lepsza.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2903.0,
+          "end_seconds": 2910.0,
+          "text": "I przejdźmy do naszego agenta."
+        },
+        {
+          "start_seconds": 2910.0,
+          "end_seconds": 2921.0,
+          "text": "Dobra, trzymamy kciuki."
+        },
+        {
+          "start_seconds": 2921.0,
+          "end_seconds": 2929.0,
+          "text": "Wpisujemy – stwórz raport o marce Carhartt za rok 2025 i czekamy, aż agent wykona swoją pracę."
+        },
+        {
+          "start_seconds": 2929.0,
+          "end_seconds": 2933.0,
+          "text": "Jak zobaczycie, będzie się tutaj sporo działo."
+        },
+        {
+          "start_seconds": 2933.0,
+          "end_seconds": 2941.0,
+          "text": "W międzyczasie, jak nasz agent wykonuje pracę, możecie podejrzeć, jak cały nasz multiagentowy system wygląda."
+        },
+        {
+          "start_seconds": 2941.0,
+          "end_seconds": 2945.0,
+          "text": "Czyli nasz root agent asystent danych."
+        },
+        {
+          "start_seconds": 2945.0,
+          "end_seconds": 2957.0,
+          "text": "Następnie nasz data harvester, z czego się składa report generator, z czego się składa oraz z jakich tooli nasi agenci korzystają."
+        },
+        {
+          "start_seconds": 2957.0,
+          "end_seconds": 2960.0,
+          "text": "Tak jak widzicie, nasz agent dotarł do końca."
+        },
+        {
+          "start_seconds": 2960.0,
+          "end_seconds": 2966.0,
+          "text": "Stworzył nam kompleksowy raport, w którym skorzystał z danych wewnętrznych."
+        },
+        {
+          "start_seconds": 2966.0,
+          "end_seconds": 2978.0,
+          "text": "Gdzie widzimy, jaka była całkowita sprzedaż tej marki w ramach naszego datasetu, który jest fikcyjną firmą."
+        },
+        {
+          "start_seconds": 2978.0,
+          "end_seconds": 2985.0,
+          "text": "Liczba sprzedanych produktów, całkowity zysk, średni zysk na produkcie, itd. itd."
+        },
+        {
+          "start_seconds": 2985.0,
+          "end_seconds": 2992.0,
+          "text": "Być może agent mógł wskazać jakieś okresy, w których ta sprzedaż była lepsza."
+        }
+      ]
+    },
+    {
+      "chunk_index": 36,
+      "start_seconds": 2992.0,
+      "end_seconds": 3079.0,
+      "start_time": "00:49:52",
+      "end_time": "00:51:19",
+      "text": "Następnie zaciągnął dane zewnętrzne na temat marki i skompilował nam ten obszerny raport. W którym są nasze dane, tak jak powiedziałem, wewnętrzne, zewnętrzne, wnioski, rekomendacje. No więc jest to coś, co biznesowo na pewno nam się przyda. Jeżeli chcecie prześledzić, co po kolei ten nasz agent robi, możecie przewinąć czat do góry i zobaczyć, w którym momencie nasz agent zaczął poszczególne procesy wykonywać. Tak jak widzicie, parę razy on się zastanawiał, sprawdzał na przykład schemat tabeli. Sprawdzał, jakie dane w kolumnach są w naszych tabelach. Więc tak jak widzimy, podchodzi do tego w iteracyjny sposób. Wcześniej zaciągnął nam informacje z Google Search na temat marki i skompilował nam ostateczny raport. No dobrze, słuchajcie, dotarliśmy do końca. Zbudowaliśmy naszego asystenta danych, czyli multi agentowy system, który sprawdza dane wewnętrzne, zewnętrzne i buduje nam biznesowy raport oparty o best practices. Ja wiem, że wszystkim teraz może parować głowa. Na pewno mi paruje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 2992.0,
+          "end_seconds": 3003.0,
+          "text": "Następnie zaciągnął dane zewnętrzne na temat marki i skompilował nam ten obszerny raport."
+        },
+        {
+          "start_seconds": 3003.0,
+          "end_seconds": 3009.0,
+          "text": "W którym są nasze dane, tak jak powiedziałem, wewnętrzne, zewnętrzne, wnioski, rekomendacje."
+        },
+        {
+          "start_seconds": 3009.0,
+          "end_seconds": 3015.0,
+          "text": "No więc jest to coś, co biznesowo na pewno nam się przyda."
+        },
+        {
+          "start_seconds": 3015.0,
+          "end_seconds": 3030.0,
+          "text": "Jeżeli chcecie prześledzić, co po kolei ten nasz agent robi, możecie przewinąć czat do góry i zobaczyć, w którym momencie nasz agent zaczął poszczególne procesy wykonywać."
+        },
+        {
+          "start_seconds": 3030.0,
+          "end_seconds": 3034.0,
+          "text": "Tak jak widzicie, parę razy on się zastanawiał, sprawdzał na przykład schemat tabeli."
+        },
+        {
+          "start_seconds": 3034.0,
+          "end_seconds": 3041.0,
+          "text": "Sprawdzał, jakie dane w kolumnach są w naszych tabelach."
+        },
+        {
+          "start_seconds": 3041.0,
+          "end_seconds": 3047.0,
+          "text": "Więc tak jak widzimy, podchodzi do tego w iteracyjny sposób."
+        },
+        {
+          "start_seconds": 3047.0,
+          "end_seconds": 3059.0,
+          "text": "Wcześniej zaciągnął nam informacje z Google Search na temat marki i skompilował nam ostateczny raport."
+        },
+        {
+          "start_seconds": 3059.0,
+          "end_seconds": 3061.0,
+          "text": "No dobrze, słuchajcie, dotarliśmy do końca."
+        },
+        {
+          "start_seconds": 3061.0,
+          "end_seconds": 3075.0,
+          "text": "Zbudowaliśmy naszego asystenta danych, czyli multi agentowy system, który sprawdza dane wewnętrzne, zewnętrzne i buduje nam biznesowy raport oparty o best practices."
+        },
+        {
+          "start_seconds": 3075.0,
+          "end_seconds": 3078.0,
+          "text": "Ja wiem, że wszystkim teraz może parować głowa."
+        },
+        {
+          "start_seconds": 3078.0,
+          "end_seconds": 3079.0,
+          "text": "Na pewno mi paruje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 37,
+      "start_seconds": 3079.0,
+      "end_seconds": 3165.0,
+      "start_time": "00:51:19",
+      "end_time": "00:52:45",
+      "text": "Ale jestem przekonany, że jeżeli zaczniecie budować agentów z ADK, zobaczycie jakie to proste, będziecie mogli je zaimplementować w waszych firmach. Ale to jeszcze nie koniec. To, co zobaczyliście podczas tego kursu, to jest część możliwości ADK. Jeżeli przejdziecie do dokumentacji Agent Development Kit, zobaczycie mnogość opcji albo możliwość rozwoju tych opcji. Możecie zobaczyć, jak agenci mogą rozmawiać zbudowani w różnych frameworkach ze sobą. Możecie zobaczyć, jakie inne możliwości łączenia się z waszymi bazami danych są możliwe. Na przykład tutaj wskazuję na protokół MCP. Dodatkowo, co jest istotne, jeżeli myślicie o agentach w kontekście produkcyjnym, czyli nie tylko żyjących gdzieś w waszym lokalnym ekosystemie, czy to na komputerze, czy właśnie tak jak my tu sobie dewelopowaliśmy, tylko chcecie, żeby ten agent był dostępny w całej waszej organizacji, to możecie się zastanowić, jaką technologię wybrać. I tutaj co do wyboru? Agent Engine, czyli dedykowane narzędzie do hostowania agentów. Czy np. Cloud Run, który jest uniwersalnym produktem do rozwoju aplikacji. To nie koniec. Moim zdaniem to dopiero początek waszej przygody z budowaniem agentów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3079.0,
+          "end_seconds": 3091.0,
+          "text": "Ale jestem przekonany, że jeżeli zaczniecie budować agentów z ADK, zobaczycie jakie to proste, będziecie mogli je zaimplementować w waszych firmach."
+        },
+        {
+          "start_seconds": 3091.0,
+          "end_seconds": 3093.0,
+          "text": "Ale to jeszcze nie koniec."
+        },
+        {
+          "start_seconds": 3093.0,
+          "end_seconds": 3098.0,
+          "text": "To, co zobaczyliście podczas tego kursu, to jest część możliwości ADK."
+        },
+        {
+          "start_seconds": 3098.0,
+          "end_seconds": 3107.0,
+          "text": "Jeżeli przejdziecie do dokumentacji Agent Development Kit, zobaczycie mnogość opcji albo możliwość rozwoju tych opcji."
+        },
+        {
+          "start_seconds": 3107.0,
+          "end_seconds": 3113.0,
+          "text": "Możecie zobaczyć, jak agenci mogą rozmawiać zbudowani w różnych frameworkach ze sobą."
+        },
+        {
+          "start_seconds": 3113.0,
+          "end_seconds": 3118.0,
+          "text": "Możecie zobaczyć, jakie inne możliwości łączenia się z waszymi bazami danych są możliwe."
+        },
+        {
+          "start_seconds": 3118.0,
+          "end_seconds": 3123.0,
+          "text": "Na przykład tutaj wskazuję na protokół MCP."
+        },
+        {
+          "start_seconds": 3123.0,
+          "end_seconds": 3145.0,
+          "text": "Dodatkowo, co jest istotne, jeżeli myślicie o agentach w kontekście produkcyjnym, czyli nie tylko żyjących gdzieś w waszym lokalnym ekosystemie, czy to na komputerze, czy właśnie tak jak my tu sobie dewelopowaliśmy, tylko chcecie, żeby ten agent był dostępny w całej waszej organizacji, to możecie się zastanowić, jaką technologię wybrać."
+        },
+        {
+          "start_seconds": 3145.0,
+          "end_seconds": 3147.0,
+          "text": "I tutaj co do wyboru?"
+        },
+        {
+          "start_seconds": 3147.0,
+          "end_seconds": 3153.0,
+          "text": "Agent Engine, czyli dedykowane narzędzie do hostowania agentów."
+        },
+        {
+          "start_seconds": 3153.0,
+          "end_seconds": 3160.0,
+          "text": "Czy np. Cloud Run, który jest uniwersalnym produktem do rozwoju aplikacji."
+        },
+        {
+          "start_seconds": 3160.0,
+          "end_seconds": 3162.0,
+          "text": "To nie koniec."
+        },
+        {
+          "start_seconds": 3162.0,
+          "end_seconds": 3165.0,
+          "text": "Moim zdaniem to dopiero początek waszej przygody z budowaniem agentów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 38,
+      "start_seconds": 3165.0,
+      "end_seconds": 3181.0,
+      "start_time": "00:52:45",
+      "end_time": "00:53:01",
+      "text": "Jeżeli zbudujecie ciekawego agenta, ciekawe rozwiązanie, ciekawego toola, podzielcie się na grupie na Discordzie z innymi uczestnikami. Trzymam kciuki i powodzenia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 3165.0,
+          "end_seconds": 3176.0,
+          "text": "Jeżeli zbudujecie ciekawego agenta, ciekawe rozwiązanie, ciekawego toola, podzielcie się na grupie na Discordzie z innymi uczestnikami."
+        },
+        {
+          "start_seconds": 3176.0,
+          "end_seconds": 3181.0,
+          "text": "Trzymam kciuki i powodzenia."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Wzbogacanie danych w CRM.txt",
+    "chunks_number": 5,
+    "segments_source_count": 58
+  },
+  "chunking_config": {
+    "initial_segments": 58,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Cześć, z tej strony Bartek Majewski z Casbeg. Chciałbym dziś przedstawić Wam automatyzację płynącą z systemu zarządzania relacjami z klientami, czyli w skrócie oczywiście CRM. Tym razem będę używał Hubspot'a, ale w innych rozwiązaniach da się zrobić podobne rzeczy. Może nie w takiej skali. Dosyć częstym przypadkiem w sprzedaży jest taka sytuacja, w której klient zostawia nam zapytanie, poprzez nasz formularz kontaktowy, na stronie internetowej albo na naszym landing page'u. I jeśli my mamy większą firmę, to taka sytuacja może się zdarzać na przykład setki razy miesięcznie. Te zapytania muszą potem obsłużyć handlowcy, czyli na przykład umówić się z nimi na spotkania. Na ogół w tym zapytaniu są jakieś dane osobowe klienta, na przykład jego imię i nazwisko, albo służbowy e-mail, albo numer telefonu i często te zapytania spływają na e-mail kogoś w dziale sprzedaży, na przykład osoby odpowiedzialnej za rozdzielanie zapytań do handlowców albo handlowca, który danego dnia jest odpowiedzialny za obsługę spływających zapytań. Duże nieszczęście jest wtedy, gdy taką osobą jest menedżer, który jak będzie miał czas, to wtedy przydzieli zapytania handlowcowi, który jak znajdzie wolną chwilę, podejmie pierwszą z prób kontaktu z klientem. No i jeśli będzie o tym pamiętał, wprowadzi do systemu CRM to zapytanie oczywiście. To jest trudne z dwóch względów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Cześć, z tej strony Bartek Majewski z Casbeg."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 17.0,
+          "text": "Chciałbym dziś przedstawić Wam automatyzację płynącą z systemu zarządzania relacjami z klientami, czyli w skrócie oczywiście CRM."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 22.0,
+          "text": "Tym razem będę używał Hubspot'a, ale w innych rozwiązaniach da się zrobić podobne rzeczy."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 24.0,
+          "text": "Może nie w takiej skali."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 35.0,
+          "text": "Dosyć częstym przypadkiem w sprzedaży jest taka sytuacja, w której klient zostawia nam zapytanie, poprzez nasz formularz kontaktowy, na stronie internetowej albo na naszym landing page'u."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 41.0,
+          "text": "I jeśli my mamy większą firmę, to taka sytuacja może się zdarzać na przykład setki razy miesięcznie."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 47.0,
+          "text": "Te zapytania muszą potem obsłużyć handlowcy, czyli na przykład umówić się z nimi na spotkania."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 68.0,
+          "text": "Na ogół w tym zapytaniu są jakieś dane osobowe klienta, na przykład jego imię i nazwisko, albo służbowy e-mail, albo numer telefonu i często te zapytania spływają na e-mail kogoś w dziale sprzedaży, na przykład osoby odpowiedzialnej za rozdzielanie zapytań do handlowców albo handlowca, który danego dnia jest odpowiedzialny za obsługę spływających zapytań."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 83.0,
+          "text": "Duże nieszczęście jest wtedy, gdy taką osobą jest menedżer, który jak będzie miał czas, to wtedy przydzieli zapytania handlowcowi, który jak znajdzie wolną chwilę, podejmie pierwszą z prób kontaktu z klientem."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 90.0,
+          "text": "No i jeśli będzie o tym pamiętał, wprowadzi do systemu CRM to zapytanie oczywiście."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 92.0,
+          "text": "To jest trudne z dwóch względów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 182.0,
+      "start_time": "00:01:32",
+      "end_time": "00:03:02",
+      "text": "Jeśli spływa do nas np. 50 albo 500 zapytań kontaktowych, no to nasi handlowcy zamiast zajmować się klientami, muszą zajmować się odebraniem 50 albo 500 razy maila, który zawiera zapytanie, a następnie muszą 50 albo 500 razy wpisać poprawnie do CRM-a to zapytanie. Drugi problem to oczywiście tempo reakcji firmy na zapytania klientów. O ile wiem, nie ma na to polskich badań, ale z mojej praktyki, jak i z amerykańskich badań, wynika, że jeśli reagujemy na zapytania bardzo szybko, to konwersja nam wzrasta. No i oczywiście skraca się cykl sprzedaży. No i co więcej, klient jest bardziej zadowolony, bo nikt nie lubi czekać. Anglosasi mają na to wszystko, nawet powiedzenie „time kills deals”. Ale dość teorii. Przejdźmy do dwóch dość prostych sztuczek, które chcę wam pokazać teraz w Hubspot. Po pierwsze wprowadzimy sobie kontakt do CRM ręcznie. I przyjmijmy, że na potrzeby tej rozmowy zrobiłem jakiś interes z polskim oddziałem Google'a. Przyjmijmy, że to jest nasz pierwszy interes, który razem zrobiliśmy, chociaż oczywiście tak naprawdę nie jest, no bo to już któryś raz będzie, jak Casbeg pracuje z Google, ale powiedzmy, że potrzebowałbym wprowadzić do CRM-a organizację Google Polska i powiedzmy, że korzystam sobie z Hubspot'a.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 114.0,
+          "text": "Jeśli spływa do nas np. 50 albo 500 zapytań kontaktowych, no to nasi handlowcy zamiast zajmować się klientami, muszą zajmować się odebraniem 50 albo 500 razy maila, który zawiera zapytanie, a następnie muszą 50 albo 500 razy wpisać poprawnie do CRM-a to zapytanie."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 119.0,
+          "text": "Drugi problem to oczywiście tempo reakcji firmy na zapytania klientów."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 130.0,
+          "text": "O ile wiem, nie ma na to polskich badań, ale z mojej praktyki, jak i z amerykańskich badań, wynika, że jeśli reagujemy na zapytania bardzo szybko, to konwersja nam wzrasta."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 133.0,
+          "text": "No i oczywiście skraca się cykl sprzedaży."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 140.0,
+          "text": "No i co więcej, klient jest bardziej zadowolony, bo nikt nie lubi czekać."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 145.0,
+          "text": "Anglosasi mają na to wszystko, nawet powiedzenie „time kills deals”."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 146.0,
+          "text": "Ale dość teorii."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 152.0,
+          "text": "Przejdźmy do dwóch dość prostych sztuczek, które chcę wam pokazać teraz w Hubspot."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 157.0,
+          "text": "Po pierwsze wprowadzimy sobie kontakt do CRM ręcznie."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 165.0,
+          "text": "I przyjmijmy, że na potrzeby tej rozmowy zrobiłem jakiś interes z polskim oddziałem Google'a."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 182.0,
+          "text": "Przyjmijmy, że to jest nasz pierwszy interes, który razem zrobiliśmy, chociaż oczywiście tak naprawdę nie jest, no bo to już któryś raz będzie, jak Casbeg pracuje z Google, ale powiedzmy, że potrzebowałbym wprowadzić do CRM-a organizację Google Polska i powiedzmy, że korzystam sobie z Hubspot'a."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 182.0,
+      "end_seconds": 267.0,
+      "start_time": "00:03:02",
+      "end_time": "00:04:27",
+      "text": "Klikam sobie plusik i potrzebuję kliknąć firma. Mamy nazwę domeny. Domena jest dość znana, to jest google.pl. No i potrzebujemy NIP-u. Jak widzę, no to wygooglamy sobie Google Polska NIP. Wygooglaliśmy NIP do Google Polska. Klikamy utwórz, a następnie przejdź do rekordu. I wprowadził nam się, zwróćcie uwagę, Google Poland spółka z ograniczoną odpowiedzialnością, a nie Google Polska, tak jak ja wpisałem. Co więcej, mamy Regon, KRS i mnóstwo innych danych typu PKD. Są takie spółki, które na integracji z GUS-em wygrywają bardzo mocno czas handlowców. Bardzo, bardzo proste i tego oczywiście mogłoby być więcej, bo Hubspot od dwóch lat dużo inwestuje w uzupełnianie różnorodnymi danymi szans sprzedaży dla klientów, którzy z tego korzystają. Oczywiście to jest wersja testowa, więc ja nie jestem w stanie Wam pokazać wszystkiego. Raczej pokazuję uproszczoną funkcjonalność. Czy Wasz CRM jest w stanie w ten sposób uzupełniać dane? Jak tak, to świetnie. Jak nie, to być może tracicie na tym czas, który moglibyście zaoszczędzić. A teraz zobaczcie, jak prosta może być droga formularza kontaktowego do Waszego CRM-a.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 187.0,
+          "text": "Klikam sobie plusik i potrzebuję kliknąć firma."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 189.0,
+          "text": "Mamy nazwę domeny."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 192.0,
+          "text": "Domena jest dość znana, to jest google.pl."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 194.0,
+          "text": "No i potrzebujemy NIP-u."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 202.0,
+          "text": "Jak widzę, no to wygooglamy sobie Google Polska NIP."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 207.0,
+          "text": "Wygooglaliśmy NIP do Google Polska."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 211.0,
+          "text": "Klikamy utwórz, a następnie przejdź do rekordu."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 219.0,
+          "text": "I wprowadził nam się, zwróćcie uwagę, Google Poland spółka z ograniczoną odpowiedzialnością, a nie Google Polska, tak jak ja wpisałem."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 223.0,
+          "text": "Co więcej, mamy Regon, KRS i mnóstwo innych danych typu PKD."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 232.0,
+          "text": "Są takie spółki, które na integracji z GUS-em wygrywają bardzo mocno czas handlowców."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 244.0,
+          "text": "Bardzo, bardzo proste i tego oczywiście mogłoby być więcej, bo Hubspot od dwóch lat dużo inwestuje w uzupełnianie różnorodnymi danymi szans sprzedaży dla klientów, którzy z tego korzystają."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 249.0,
+          "text": "Oczywiście to jest wersja testowa, więc ja nie jestem w stanie Wam pokazać wszystkiego."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 252.0,
+          "text": "Raczej pokazuję uproszczoną funkcjonalność."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 255.0,
+          "text": "Czy Wasz CRM jest w stanie w ten sposób uzupełniać dane?"
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 257.0,
+          "text": "Jak tak, to świetnie."
+        },
+        {
+          "start_seconds": 257.0,
+          "end_seconds": 261.0,
+          "text": "Jak nie, to być może tracicie na tym czas, który moglibyście zaoszczędzić."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 267.0,
+          "text": "A teraz zobaczcie, jak prosta może być droga formularza kontaktowego do Waszego CRM-a."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 267.0,
+      "end_seconds": 343.0,
+      "start_time": "00:04:27",
+      "end_time": "00:05:43",
+      "text": "Na potrzeby tej demonstracji przygotowałem specjalnie dla Was bardzo brzydkiego landing page'a. Podpiszę akurat w tym przypadku siebie. Bartosz Majewski, bartosz@casbek.com. Tutaj też casbek.com. No i jak zwykle nie pamiętam nawet NIP-u Casbega, w związku z czym OK. Mamy Casbeg NIP. Kopiujemy go z Google. I zasuwamy sobie do landing page. No i teraz zasuwamy do naszego CRM-a, żeby sprawdzić, czy ten lead w ogóle nam tu wpadł. Klikamy formularze, następnie test form Google, czyli ten formularz, który właśnie śledzimy, przesłania. Jest już z nami Bartosz Majewski, wyświetlimy go sobie. I proszę bardzo, zaciągnął się. Zaciągnęła się również spółka, ale zaciągnęła się z pełną nazwą i również z pełnymi danymi, takimi jak PKD czy jak data rejestracji w GUS-ie. I oczywiście, to jest tylko podstawa, ale potrafi naprawdę mocno zaoszczędzić Wam czas.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 273.0,
+          "text": "Na potrzeby tej demonstracji przygotowałem specjalnie dla Was bardzo brzydkiego landing page'a."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 275.0,
+          "text": "Podpiszę akurat w tym przypadku siebie."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 280.0,
+          "text": "Bartosz Majewski, bartosz@casbek.com."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 281.0,
+          "text": "Tutaj też casbek.com."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 287.0,
+          "text": "No i jak zwykle nie pamiętam nawet NIP-u Casbega, w związku z czym OK."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 291.0,
+          "text": "Mamy Casbeg NIP."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 294.0,
+          "text": "Kopiujemy go z Google."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 302.0,
+          "text": "I zasuwamy sobie do landing page."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 310.0,
+          "text": "No i teraz zasuwamy do naszego CRM-a, żeby sprawdzić, czy ten lead w ogóle nam tu wpadł."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 316.0,
+          "text": "Klikamy formularze, następnie test form Google, czyli ten formularz, który właśnie śledzimy, przesłania."
+        },
+        {
+          "start_seconds": 316.0,
+          "end_seconds": 320.0,
+          "text": "Jest już z nami Bartosz Majewski, wyświetlimy go sobie."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 324.0,
+          "text": "I proszę bardzo, zaciągnął się."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 336.0,
+          "text": "Zaciągnęła się również spółka, ale zaciągnęła się z pełną nazwą i również z pełnymi danymi, takimi jak PKD czy jak data rejestracji w GUS-ie."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 343.0,
+          "text": "I oczywiście, to jest tylko podstawa, ale potrafi naprawdę mocno zaoszczędzić Wam czas."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 343.0,
+      "end_seconds": 384.0,
+      "start_time": "00:05:43",
+      "end_time": "00:06:24",
+      "text": "Jeśli to wdrożycie, przyspieszycie czas reakcji Waszych handlowców na zapytania, zaoszczędzicie wszystkim forwardowania e-maili i ograniczycie konieczność korzystania z CRM przez handlowców, bo wszystko będzie się zaciągało samo, a nie będzie musiało być wpisywane. I to wszystko oznacza bardzo dużo oszczędzonego czasu. A im więcej w firmie macie zapytań, tym więcej tych oszczędności czasowych będzie. Jeśli macie oczywiście dodatkowe pytania, możecie mi je zadać poprzez LinkedIn albo inne social media i jak zwykle nazywam się Bartosz Majewski i reprezentuję firmę Casbeg. Dzięki za Waszą uwagę i pewnie widzimy się w jakiejś następnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 360.0,
+          "text": "Jeśli to wdrożycie, przyspieszycie czas reakcji Waszych handlowców na zapytania, zaoszczędzicie wszystkim forwardowania e-maili i ograniczycie konieczność korzystania z CRM przez handlowców, bo wszystko będzie się zaciągało samo, a nie będzie musiało być wpisywane."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 364.0,
+          "text": "I to wszystko oznacza bardzo dużo oszczędzonego czasu."
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 370.0,
+          "text": "A im więcej w firmie macie zapytań, tym więcej tych oszczędności czasowych będzie."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 379.0,
+          "text": "Jeśli macie oczywiście dodatkowe pytania, możecie mi je zadać poprzez LinkedIn albo inne social media i jak zwykle nazywam się Bartosz Majewski i reprezentuję firmę Casbeg."
+        },
+        {
+          "start_seconds": 379.0,
+          "end_seconds": 384.0,
+          "text": "Dzięki za Waszą uwagę i pewnie widzimy się w jakiejś następnej lekcji."
+        }
+      ]
+    }
+  ]
+}

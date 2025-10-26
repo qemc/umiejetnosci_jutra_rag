@@ -1,0 +1,415 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Conversational.txt",
+    "chunks_number": 5,
+    "segments_source_count": 68
+  },
+  "chunking_config": {
+    "initial_segments": 68,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Czy rozmawiałeś kiedyś z chatbotem, który nie brzmiał jak robot? Nie, nie pytam Cię o interakcję w grze Cyberpunk. Po prostu już teraz, za chwilę, wchodzisz na swoją stronę i zamiast szukać zakładki kontakt, po prostu ktoś mówi do ciebie. Naturalnym głosem pyta, w czym może pomóc. Rozumie pytania, potrafi sięgnąć do bazy wiedzy, pobrać dane o zamówieniu, zapisać Cię na spotkanie. A jeśli temat jest trudniejszy, przekazuje rozmowę człowiekowi. To właśnie jest Conversational AI od Eleven Labs. Od nagrania tego wideo do startu programu minęło kilka dni, a my zmieniliśmy nazwę z Conversational AI na Eleven Labs Agents. Wszystko, co zobaczysz, działa tak samo, tylko pod nową nazwą. Czyli połączenie głosu z inteligencją, która potrafi reagować, rozmawiać i działać. Pewnie w kilku głowach zrodziło się teraz pytanie. Po pierwsze, skala i szybkość. Jeden agent może prowadzić setki rozmów jednocześnie, 24 godziny na dobę, w takim tonie, jaki chcecie. Po drugie, jakość doświadczenia. To nie są sztywne boty z telefonii sprzed 15 lat. Tu macie głos, który potrafi brzmieć jak człowiek, pauzować, zmieniać intonację, a nawet mówić w różnych językach w jednej rozmowie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Czy rozmawiałeś kiedyś z chatbotem, który nie brzmiał jak robot?"
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 15.0,
+          "text": "Nie, nie pytam Cię o interakcję w grze Cyberpunk."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 23.0,
+          "text": "Po prostu już teraz, za chwilę, wchodzisz na swoją stronę i zamiast szukać zakładki kontakt, po prostu ktoś mówi do ciebie."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 27.0,
+          "text": "Naturalnym głosem pyta, w czym może pomóc."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 34.0,
+          "text": "Rozumie pytania, potrafi sięgnąć do bazy wiedzy, pobrać dane o zamówieniu, zapisać Cię na spotkanie."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 39.0,
+          "text": "A jeśli temat jest trudniejszy, przekazuje rozmowę człowiekowi."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 42.0,
+          "text": "To właśnie jest Conversational AI od Eleven Labs."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 52.0,
+          "text": "Od nagrania tego wideo do startu programu minęło kilka dni, a my zmieniliśmy nazwę z Conversational AI na Eleven Labs Agents."
+        },
+        {
+          "start_seconds": 52.0,
+          "end_seconds": 58.0,
+          "text": "Wszystko, co zobaczysz, działa tak samo, tylko pod nową nazwą."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 65.0,
+          "text": "Czyli połączenie głosu z inteligencją, która potrafi reagować, rozmawiać i działać."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 69.0,
+          "text": "Pewnie w kilku głowach zrodziło się teraz pytanie."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 72.0,
+          "text": "Po pierwsze, skala i szybkość."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 79.0,
+          "text": "Jeden agent może prowadzić setki rozmów jednocześnie, 24 godziny na dobę, w takim tonie, jaki chcecie."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 82.0,
+          "text": "Po drugie, jakość doświadczenia."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 86.0,
+          "text": "To nie są sztywne boty z telefonii sprzed 15 lat."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 96.0,
+          "text": "Tu macie głos, który potrafi brzmieć jak człowiek, pauzować, zmieniać intonację, a nawet mówić w różnych językach w jednej rozmowie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:05",
+      "text": "Właśnie, po trzecie, wielojęzyczność. Jeden agent może obsłużyć klientów z Polski, USA i Hiszpanii, bez przełączania czegokolwiek. Przypomnę, że obsługujemy ponad 30 języków, a już za chwilę ponad 70. No i po czwarte – kontrola. Zawsze możecie ustawić progi bezpieczeństwa. Dodać human in the loop, żeby człowiek przejmował rozmowę wtedy, kiedy AI nie jest pewne odpowiedzi. Opowiem pokrótce, jak to działa. Schemat jest naprawdę prosty. Mowa albo tekst trafia do systemu, a AI rozumie, co mówimy. Następnie wykonuje akcję, np. pobiera dane z CRM, generuje odpowiedź, a Eleven Labs zamienia to na głos i odsyła. Wszystko dzieje się w czasie rzeczywistym, z bardzo małym opóźnieniem. AI wie kiedy mówić, a kiedy słuchać. I możecie wybrać dowolny głos z biblioteki, stworzony w Voice Design albo sklonowany, jeśli macie prawa. I choć obsługa klienta, call center itd. brzmią jak gigantyczna infrastruktura, to nie jest to technologia tylko dla gigantów. Można to podłączyć do telefonii, do Whatsapp, do przeglądarki, do aplikacji mobilnej, do CRM jak salesforce czy HubSpot, do sklepów internetowych, kalendarzy i systemów płatności.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 99.0,
+          "text": "Właśnie, po trzecie, wielojęzyczność."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 106.0,
+          "text": "Jeden agent może obsłużyć klientów z Polski, USA i Hiszpanii, bez przełączania czegokolwiek."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 112.0,
+          "text": "Przypomnę, że obsługujemy ponad 30 języków, a już za chwilę ponad 70."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 115.0,
+          "text": "No i po czwarte – kontrola."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 118.0,
+          "text": "Zawsze możecie ustawić progi bezpieczeństwa."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 125.0,
+          "text": "Dodać human in the loop, żeby człowiek przejmował rozmowę wtedy, kiedy AI nie jest pewne odpowiedzi."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 128.0,
+          "text": "Opowiem pokrótce, jak to działa."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 130.0,
+          "text": "Schemat jest naprawdę prosty."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 136.0,
+          "text": "Mowa albo tekst trafia do systemu, a AI rozumie, co mówimy."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 146.0,
+          "text": "Następnie wykonuje akcję, np. pobiera dane z CRM, generuje odpowiedź, a Eleven Labs zamienia to na głos i odsyła."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 151.0,
+          "text": "Wszystko dzieje się w czasie rzeczywistym, z bardzo małym opóźnieniem."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 154.0,
+          "text": "AI wie kiedy mówić, a kiedy słuchać."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 162.0,
+          "text": "I możecie wybrać dowolny głos z biblioteki, stworzony w Voice Design albo sklonowany, jeśli macie prawa."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 171.0,
+          "text": "I choć obsługa klienta, call center itd. brzmią jak gigantyczna infrastruktura, to nie jest to technologia tylko dla gigantów."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 185.0,
+          "text": "Można to podłączyć do telefonii, do Whatsapp, do przeglądarki, do aplikacji mobilnej, do CRM jak salesforce czy HubSpot, do sklepów internetowych, kalendarzy i systemów płatności."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 274.0,
+      "start_time": "00:03:05",
+      "end_time": "00:04:34",
+      "text": "Jeśli macie klucz API, możecie zintegrować Conversational AI prosto, szybko i skutecznie. Jak zawsze podam kilka przykładów z życia wziętych. W sprzedaży AI odzwania do leadów w minutę po wypełnieniu formularza. Więcej spotkań, mniej straconych szans. Albo w e-commerce. Doradca głosowy pomoże dobrać rozmiar, doradzi dodatki i domknie koszyk. W obsłudze klienta, z którą po jednej czy po drugiej stronie słuchawki każdy z nas miał styczność, agent AI odpowiada na status zamówienia, zwroty, rezerwacje. I robi to nawet w nocy. A w edukacji? Możesz stworzyć mentora, który tłumaczy pojęcia w taki sposób, jak tego chcesz. I odpowiada na pytania studentów. W rozrywce, ale nie tylko, można pozwolić widzom, słuchaczom porozmawiać z bohaterem serialu, filmu, czy po prostu z dowolną treścią. Z książką, z wystąpieniem, z historią. Pytacie i dostajecie odpowiedź w głosie, który brzmi jakby naprawdę do Was ktoś mówił. Nie wierzysz mi? Wskakuj na YouTube i na kanale TEDx Talks odnajdź moje wystąpienie. Era rozmowy z treścią właśnie się zaczęła. A gdy już obejrzysz, zostaw w komentarzu tajny kod.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 192.0,
+          "text": "Jeśli macie klucz API, możecie zintegrować Conversational AI prosto, szybko i skutecznie."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 196.0,
+          "text": "Jak zawsze podam kilka przykładów z życia wziętych."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 203.0,
+          "text": "W sprzedaży AI odzwania do leadów w minutę po wypełnieniu formularza."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 206.0,
+          "text": "Więcej spotkań, mniej straconych szans."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 208.0,
+          "text": "Albo w e-commerce."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 214.0,
+          "text": "Doradca głosowy pomoże dobrać rozmiar, doradzi dodatki i domknie koszyk."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 225.0,
+          "text": "W obsłudze klienta, z którą po jednej czy po drugiej stronie słuchawki każdy z nas miał styczność, agent AI odpowiada na status zamówienia, zwroty, rezerwacje."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 227.0,
+          "text": "I robi to nawet w nocy."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 229.0,
+          "text": "A w edukacji?"
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 234.0,
+          "text": "Możesz stworzyć mentora, który tłumaczy pojęcia w taki sposób, jak tego chcesz."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 237.0,
+          "text": "I odpowiada na pytania studentów."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 246.0,
+          "text": "W rozrywce, ale nie tylko, można pozwolić widzom, słuchaczom porozmawiać z bohaterem serialu, filmu, czy po prostu z dowolną treścią."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 250.0,
+          "text": "Z książką, z wystąpieniem, z historią."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 256.0,
+          "text": "Pytacie i dostajecie odpowiedź w głosie, który brzmi jakby naprawdę do Was ktoś mówił."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 258.0,
+          "text": "Nie wierzysz mi?"
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 263.0,
+          "text": "Wskakuj na YouTube i na kanale TEDx Talks odnajdź moje wystąpienie."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 267.0,
+          "text": "Era rozmowy z treścią właśnie się zaczęła."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 274.0,
+          "text": "A gdy już obejrzysz, zostaw w komentarzu tajny kod."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 274.0,
+      "end_seconds": 358.0,
+      "start_time": "00:04:34",
+      "end_time": "00:05:58",
+      "text": "No właśnie, jest tajny. Zróbmy razem tak, żeby TED zobaczył nagły pik dzięki społeczności Umiejętności Jutra AI. Conversational AI jest naprawdę proste. Pilotaż możesz zrobić w jeden dzień. Ustawiasz głos, swój lub utworzony od zera. Definiujesz osobowość i zachowanie. Czy ma być uprzejma jak recepcjonistka, konkretna jak technik, czy entuzjastyczna jak trener personalny? Dodajesz bazę wiedzy, link lub integrujesz RAG, żeby AI odpowiadało na pytania prosto z Twoich materiałów, dokumentacji czy CRM-u. Testujesz z zespołem, poprawiasz i w tym samym dniu możesz odebrać pierwsze połączenie prowadzone przez Twoje AI. I to, co powtarzam i ręczę przy każdym narzędziu Eleven Labs – bezpieczeństwo i etyka to dla nas podstawa. Klonujemy tylko głosy, do których mamy zgodę właściciela. Zero szarej strefy. Dbamy, żeby rozmowy były czyste. Filtrujemy treści i unikamy ryzykownych tematów. Zawsze użytkownik może wcisnąć pauzę i przekazać rozmowę prawdziwej osobie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 277.0,
+          "text": "No właśnie, jest tajny."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 284.0,
+          "text": "Zróbmy razem tak, żeby TED zobaczył nagły pik dzięki społeczności Umiejętności Jutra AI."
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 289.0,
+          "text": "Conversational AI jest naprawdę proste."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 292.0,
+          "text": "Pilotaż możesz zrobić w jeden dzień."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 296.0,
+          "text": "Ustawiasz głos, swój lub utworzony od zera."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 300.0,
+          "text": "Definiujesz osobowość i zachowanie."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 309.0,
+          "text": "Czy ma być uprzejma jak recepcjonistka, konkretna jak technik, czy entuzjastyczna jak trener personalny?"
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 322.0,
+          "text": "Dodajesz bazę wiedzy, link lub integrujesz RAG, żeby AI odpowiadało na pytania prosto z Twoich materiałów, dokumentacji czy CRM-u."
+        },
+        {
+          "start_seconds": 322.0,
+          "end_seconds": 332.0,
+          "text": "Testujesz z zespołem, poprawiasz i w tym samym dniu możesz odebrać pierwsze połączenie prowadzone przez Twoje AI."
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 340.0,
+          "text": "I to, co powtarzam i ręczę przy każdym narzędziu Eleven Labs – bezpieczeństwo i etyka to dla nas podstawa."
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 344.0,
+          "text": "Klonujemy tylko głosy, do których mamy zgodę właściciela."
+        },
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 346.0,
+          "text": "Zero szarej strefy."
+        },
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 349.0,
+          "text": "Dbamy, żeby rozmowy były czyste."
+        },
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 353.0,
+          "text": "Filtrujemy treści i unikamy ryzykownych tematów."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 358.0,
+          "text": "Zawsze użytkownik może wcisnąć pauzę i przekazać rozmowę prawdziwej osobie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 358.0,
+      "end_seconds": 389.0,
+      "start_time": "00:05:58",
+      "end_time": "00:06:29",
+      "text": "A jeśli chcesz, jako administrator masz pełny wgląd we vlogi i nagrania, żeby upewnić się, że AI mówi dokładnie to, co powinna. Conversational AI nie jest tylko botem do obsługi klienta. To narzędzie, które pozwala rozmawiać z treściami, produktami, historiami i robi to w naturalny, ludzki sposób. Warto zacząć od małego projektu i zobaczyć, jak to może zmienić sposób, w jaki Twoi odbiorcy rozmawiają z Twoją marką.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 369.0,
+          "text": "A jeśli chcesz, jako administrator masz pełny wgląd we vlogi i nagrania, żeby upewnić się, że AI mówi dokładnie to, co powinna."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 375.0,
+          "text": "Conversational AI nie jest tylko botem do obsługi klienta."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 384.0,
+          "text": "To narzędzie, które pozwala rozmawiać z treściami, produktami, historiami i robi to w naturalny, ludzki sposób."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 389.0,
+          "text": "Warto zacząć od małego projektu i zobaczyć, jak to może zmienić sposób, w jaki Twoi odbiorcy rozmawiają z Twoją marką."
+        }
+      ]
+    }
+  ]
+}

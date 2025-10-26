@@ -1,0 +1,162 @@
+00:06 Cześć, z tej strony Bartek Majewski z Casbeg.
+00:08 Chciałbym dziś przedstawić Wam
+00:10 automatyzację płynącą
+z systemu zarządzania relacjami z klientami,
+00:15 czyli w skrócie oczywiście CRM.
+00:17 Tym razem będę używał Hubspot'a,
+00:19 ale w innych rozwiązaniach
+da się zrobić podobne rzeczy.
+00:22 Może nie w takiej skali.
+00:24 Dosyć częstym przypadkiem w sprzedaży
+jest taka sytuacja,
+00:28 w której klient zostawia nam zapytanie,
+poprzez nasz formularz kontaktowy,
+00:32 na stronie internetowej
+albo na naszym landing page'u.
+00:35 I jeśli my mamy większą firmę,
+00:37 to taka sytuacja może się zdarzać
+na przykład setki razy miesięcznie.
+00:41 Te zapytania muszą potem obsłużyć handlowcy,
+czyli na przykład umówić się z nimi na spotkania.
+00:47 Na ogół w tym zapytaniu
+są jakieś dane osobowe klienta,
+00:50 na przykład jego imię i nazwisko,
+albo służbowy e-mail, albo numer telefonu
+00:54 i często te zapytania
+spływają na e-mail kogoś w dziale sprzedaży,
+00:59 na przykład osoby odpowiedzialnej
+za rozdzielanie zapytań do handlowców
+01:03 albo handlowca, który danego dnia jest
+odpowiedzialny za obsługę spływających zapytań.
+01:08 Duże nieszczęście jest wtedy,
+gdy taką osobą jest menedżer,
+01:13 który jak będzie miał czas,
+to wtedy przydzieli zapytania handlowcowi,
+01:18 który jak znajdzie wolną chwilę,
+01:20 podejmie pierwszą z prób kontaktu z klientem.
+01:23 No i jeśli będzie o tym pamiętał,
+wprowadzi do systemu CRM to zapytanie oczywiście.
+01:30 To jest trudne z dwóch względów.
+01:32 Jeśli spływa do nas
+np. 50 albo 500 zapytań kontaktowych,
+01:37 no to nasi handlowcy
+zamiast zajmować się klientami,
+01:41 muszą zajmować się
+odebraniem 50 albo 500 razy maila,
+01:46 który zawiera zapytanie,
+01:48 a następnie muszą 50 albo 500 razy
+wpisać poprawnie do CRM-a to zapytanie.
+01:54 Drugi problem to oczywiście
+tempo reakcji firmy na zapytania klientów.
+01:59 O ile wiem, nie ma na to polskich badań,
+02:02 ale z mojej praktyki,
+jak i z amerykańskich badań, wynika,
+02:05 że jeśli reagujemy na zapytania bardzo szybko,
+to konwersja nam wzrasta.
+02:10 No i oczywiście skraca się cykl sprzedaży.
+02:13 No i co więcej,
+klient jest bardziej zadowolony,
+02:17 bo nikt nie lubi czekać.
+02:20 Anglosasi mają na to wszystko,
+nawet powiedzenie „time kills deals”.
+02:25 Ale dość teorii.
+02:26 Przejdźmy do dwóch dość prostych sztuczek,
+które chcę wam pokazać teraz w Hubspot.
+02:32 Po pierwsze wprowadzimy sobie
+kontakt do CRM ręcznie.
+02:37 I przyjmijmy, że na potrzeby tej rozmowy
+02:40 zrobiłem jakiś interes
+z polskim oddziałem Google'a.
+02:45 Przyjmijmy, że to jest nasz pierwszy interes,
+który razem zrobiliśmy,
+02:49 chociaż oczywiście tak naprawdę nie jest,
+no bo to już któryś raz będzie,
+02:52 jak Casbeg pracuje z Google,
+02:54 ale powiedzmy, że potrzebowałbym
+wprowadzić do CRM-a organizację Google Polska
+03:00 i powiedzmy, że korzystam sobie z Hubspot'a.
+03:02 Klikam sobie plusik
+i potrzebuję kliknąć firma.
+03:07 Mamy nazwę domeny.
+03:09 Domena jest dość znana, to jest google.pl.
+03:12 No i potrzebujemy NIP-u.
+03:14 Jak widzę,
+no to wygooglamy sobie Google Polska NIP.
+03:19 Proszę bardzo.
+03:22 Wygooglaliśmy NIP do Google Polska.
+03:27 Klikamy utwórz,
+a następnie przejdź do rekordu.
+03:31 I wprowadził nam się, zwróćcie uwagę,
+03:34 Google Poland
+spółka z ograniczoną odpowiedzialnością,
+03:36 a nie Google Polska, tak jak ja wpisałem.
+03:39 Co więcej, mamy Regon, KRS
+i mnóstwo innych danych typu PKD.
+03:43 Są takie spółki, które na integracji z GUS-em
+03:47 wygrywają bardzo mocno czas handlowców.
+03:52 Bardzo, bardzo proste
+i tego oczywiście mogłoby być więcej,
+03:55 bo Hubspot od dwóch lat
+dużo inwestuje w uzupełnianie różnorodnymi danymi
+04:02 szans sprzedaży dla klientów,
+którzy z tego korzystają.
+04:04 Oczywiście to jest wersja testowa,
+04:06 więc ja nie jestem
+w stanie Wam pokazać wszystkiego.
+04:09 Raczej pokazuję uproszczoną funkcjonalność.
+04:12 Czy Wasz CRM jest w stanie
+w ten sposób uzupełniać dane?
+04:15 Jak tak, to świetnie.
+04:17 Jak nie, to być może tracicie na tym czas,
+który moglibyście zaoszczędzić.
+04:21 A teraz zobaczcie, jak prosta może być droga
+formularza kontaktowego do Waszego CRM-a.
+04:27 Na potrzeby tej demonstracji
+04:28 przygotowałem specjalnie dla Was
+bardzo brzydkiego landing page'a.
+04:33 Podpiszę akurat w tym przypadku siebie.
+04:35 Bartosz Majewski,
+bartosz@casbek.com.
+04:40 Tutaj też casbek.com.
+04:41 No i jak zwykle nie pamiętam nawet NIP-u Casbega,
+w związku z czym OK.
+04:47 Mamy Casbeg NIP.
+04:50 Super.
+04:51 Kopiujemy go z Google.
+04:54 I zasuwamy sobie do landing page.
+04:57 Jesteśmy.
+04:59 Submitted.
+05:02 No i teraz zasuwamy do naszego CRM-a,
+05:07 żeby sprawdzić,
+czy ten lead w ogóle nam tu wpadł.
+05:10 Klikamy formularze,
+następnie test form Google,
+05:14 czyli ten formularz,
+który właśnie śledzimy, przesłania.
+05:16 Jest już z nami Bartosz Majewski,
+wyświetlimy go sobie.
+05:20 I proszę bardzo, zaciągnął się.
+05:24 Zaciągnęła się również spółka,
+ale zaciągnęła się z pełną nazwą
+05:28 i również z pełnymi danymi,
+takimi jak PKD czy jak data rejestracji w GUS-ie.
+05:36 I oczywiście, to jest tylko podstawa,
+05:40 ale potrafi naprawdę mocno zaoszczędzić Wam czas.
+05:43 Jeśli to wdrożycie, przyspieszycie czas reakcji
+Waszych handlowców na zapytania,
+05:48 zaoszczędzicie wszystkim forwardowania e-maili
+05:51 i ograniczycie
+konieczność korzystania z CRM przez handlowców,
+05:55 bo wszystko będzie się zaciągało samo,
+a nie będzie musiało być wpisywane.
+06:00 I to wszystko oznacza
+bardzo dużo oszczędzonego czasu.
+06:04 A im więcej w firmie macie zapytań,
+tym więcej tych oszczędności czasowych będzie.
+06:10 Jeśli macie oczywiście dodatkowe pytania,
+06:12 możecie mi je zadać
+poprzez LinkedIn albo inne social media
+06:16 i jak zwykle nazywam się Bartosz Majewski
+i reprezentuję firmę Casbeg.
+06:19 Dzięki za Waszą uwagę
+i pewnie widzimy się w jakiejś następnej lekcji.

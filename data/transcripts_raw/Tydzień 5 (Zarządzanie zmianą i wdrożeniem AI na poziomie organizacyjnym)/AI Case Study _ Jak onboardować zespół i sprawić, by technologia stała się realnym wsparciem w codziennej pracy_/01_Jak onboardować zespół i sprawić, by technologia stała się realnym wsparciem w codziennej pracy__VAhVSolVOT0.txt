@@ -1,0 +1,681 @@
+00:05 Co jest jednym z najtrudniejszych
+elementów wdrożenia AI w firmie?
+00:10 Wbrew pozorom to nie technologia,
+nie wybór narzędzi,
+00:14 ale przekonanie ludzi,
+aby zaczęli z nich korzystać
+00:18 i zmienili swoje nawyki.
+00:20 Nazywam się Cezary Kuik,
+a doświadczenie, którym się podzielę,
+00:23 zebrałem jako Product Manager w Allegro,
+wdrażając różne narzędzia sztucznej inteligencji,
+00:29 między innymi Gemini i Notebook LM,
+00:32 których uczycie się
+podczas tych Umiejętności Jutra.
+00:35 W tej lekcji dam Ci zestaw praktyk i zasady,
+jak wdrażać AI w firmie,
+00:41 które sprawdzą się
+niezależnie od wielkości Twojej organizacji.
+00:46 Zacznijmy jednak od krótkiej podróży w czasie.
+00:50 Spójrzcie na ten obrazek.
+00:51 To reklama pierwszego Microsoft Worda z lat 80.
+00:56 Czytamy w niej o funkcjach,
+które dla nas brzmią dzisiaj wręcz banalnie.
+01:01 Uwaga, pogrubienie, kursywa, podkreślenie.
+01:06 O możliwości cofnięcia
+ostatniej zmiany nie wspomnę.
+01:09 Ach, praca w kilku oknach jednocześnie.
+01:12 Dzisiaj to jest oczywistość.
+01:14 Nawet nie zastanawiamy się nad tym,
+bo traktujemy to jako standard.
+01:19 Ale wtedy?
+Wtedy to było coś naprawdę rewolucyjnego.
+01:23 Jedna z pierwszych recenzji zawierała opinię,
+że Microsoft Word jest narzędziem,
+01:28 którego możliwości z jednej strony robią wrażenie,
+01:32 ale na koniec autor stwierdził,
+że wykonałby właściwie swoją pracę dużo szybciej,
+01:37 pracując po staremu.
+01:39 Czy nie brzmi to trochę znajomo?
+01:41 W tamtych czasach ludzie dopiero uczyli się,
+że komputer może pomóc w pisaniu tekstów,
+01:46 a nie tylko w liczeniu.
+01:47 I co ciekawe, największym wyzwaniem
+nie było samo wprowadzenie narzędzia,
+01:52 ale przekonanie ludzi,
+że warto się go nauczyć
+01:55 i zmienić swoje przyzwyczajenia.
+01:58 I właśnie tak jest dzisiaj z AI.
+02:01 Nie chodzi o to,
+czy w firmie włączymy sztuczną inteligencję,
+02:04 bo to jest stosunkowo proste.
+02:06 Prawdziwe wyzwanie polega na tym,
+żeby ludzie zaczęli z AI pracować.
+02:12 Żeby się nauczyli,
+jak wykorzystywać je w codziennych zadaniach,
+02:16 żeby zmienili swoje nawyki.
+02:18 Chcę, żeby po tej lekcji została w tobie myśl,
+02:22 że w swojej firmie
+nie wdrażasz tylko nowej technologii.
+02:26 Ty wdrażasz nową kulturę pracy.
+02:28 Dobra, skoro już wiemy, że prawdziwym wyzwaniem
+nie jest samo wdrożenie sztucznej inteligencji,
+02:35 tylko zmiana stylu pracy,
+to pojawia się kolejne pytanie, całkiem zasadne –
+02:41 od czego właściwie zacząć?
+02:43 Jak określić, w których miejscach sztuczna
+inteligencja faktycznie może nas wesprzeć,
+02:48 a w których niekoniecznie ma to sens?
+02:51 Na początku zawsze może pojawić się dylemat.
+02:54 Analizować całe procesy biznesowe,
+czy przyjrzeć się pojedynczym zadaniom.
+03:00 I tutaj praktyka dobra brzmi,
+zacznij od zadań.
+03:03 Dlaczego?
+03:04 Procesy są różne w każdej firmie.
+03:07 I chociaż AI już znacznie
+ułatwia ich automatyzację,
+03:11 to w moim odczuciu
+niektóre mogą wymagać dużych kompetencji.
+03:14 Mapowanie przepływów pracy, konieczność
+03:17 współpracy z ekspertami
+od automatyzacji czy architektury IT.
+03:22 Dla wielu organizacji to jest po prostu
+zbyt wysoki próg wejścia na sam początek.
+03:27 Zadania są prostsze,
+dużo bardziej uniwersalne.
+03:30 Tworzenie dokumentów,
+analiza danych, wyciąganie wiedzy,
+03:34 komunikacja czy nawet proste programowanie
+03:37 to są czynności,
+które wykonuje niemal każdy pracownik,
+03:40 niezależnie od działu czy stanowiska.
+03:43 Co ważne, to są właśnie obszary,
+w których modele językowe są dziś najdojrzalsze,
+03:49 a co za tym idzie,
+najbardziej skuteczne.
+03:52 Chcę pokazać Tobie coś,
+co bardzo pomogło nam w Allegro
+03:56 uprościć rzeczywistość i znaleźć te miejsca,
+03:59 gdzie sztuczna inteligencja może nam
+najbardziej pomóc na samym początku
+04:03 naszej przygody z adopcją sztucznej inteligencji.
+04:07 Na tej planszy
+widać pięć podstawowych kategorii zadań.
+04:11 Tworzenie dokumentów, analiza danych,
+ekstrakcja wiedzy, komunikacja i programowanie.
+04:17 W każdym obszarze biznesowym w firmie
+04:20 znajdzie się coś,
+co się wpisuje w ramach tych kategorii zadań.
+04:24 W marketingu teksty do reklam,
+w HR opisy stanowisk,
+04:29 w sprzedaży oferty i umowy handlowe.
+04:32 Mając taką matrycę można łatwo określić,
+04:35 które z tych zadań
+faktycznie nadają się do delegowania do AI,
+04:39 a przede wszystkim przejść do kluczowego pytania,
+które brzmi:
+04:43 co przyniesie nam największą wartość?
+04:46 Żeby to sprawdzić,
+warto przeprowadzić badanie wśród pracowników.
+04:50 W moim przypadku było to całkiem proste.
+04:53 Prosiliśmy pracowników, żeby ocenili,
+ile czasu zajmują im poszczególne zadania
+04:59 i jaki odsetek z nich
+ich zdaniem da się zautomatyzować.
+05:03 Ale uwaga, istnieje jeden haczyk,
+który warto wziąć od początku pod uwagę.
+05:09 Większość osób nie ma kompetencji,
+żeby ocenić, do czego AI się nada.
+05:15 Ale każdy potrafi powiedzieć,
+czy jego zadanie jest, uwaga, powtarzalne,
+05:20 czy wymaga kreatywności,
+czy można je jasno zdefiniować.
+05:24 I to są właśnie najlepsze sygnały,
+że mamy obszar z potencjałem do automatyzacji.
+05:29 Takie badanie warto zrobić w sposób anonimowy.
+05:33 Ważne jest też,
+żeby od początku bardzo jasno komunikować cel.
+05:38 Nie chodzi o szukanie ról do automatyzacji,
+05:41 tylko o zrozumienie,
+w jakich zadaniach AI może wspierać ludzi.
+05:46 Taka transparentność eliminuje obawy
+i buduje zaufanie.
+05:50 Dobrze jest też porównać się
+z jakimś punktem odniesienia na zewnątrz.
+05:54 Na przykład globalne raporty McKinsey podają,
+05:58 że nawet 60% zadań w typowych rolach biurowych
+może być zautomatyzowane.
+06:04 Ale kiedy poprosisz o ocenę
+swoich pracowników, kolegów i koleżanki,
+06:09 najpewniej wynik będzie dużo niższy.
+06:11 Różnica może sięgać
+kilku czy kilkunastu punktów procentowych.
+06:16 I to jest absolutnie normalne.
+06:18 Dlaczego?
+06:19 Bo raporty zewnętrzne patrzą na zadania
+w oderwaniu od kontekstu konkretnej firmy.
+06:24 A to pracownicy najlepiej wiedzą,
+że coś co z zewnątrz wygląda prosto,
+06:29 w praktyce wymaga doświadczenia,
+rozmowy z klientem czy po prostu intuicji.
+06:34 Raporty zewnętrzne dają ogólny obraz,
+06:38 ale często tak,
+przeceniają potencjał automatyzacji.
+06:41 Badanie wewnętrzne pozwala urealnić oczekiwania
+06:45 i zobaczyć, jak to wygląda
+naprawdę w waszym kontekście.
+06:49 I to ważne, bo zawyżone oczekiwania
+zniekształcają często odbiór wyników.
+06:55 Jeśli ktoś na starcie
+spodziewa się 60% automatyzacji,
+07:00 a zobaczy realny potencjał na poziomie 10%,
+to uzna, że projekt się nie udał,
+07:06 mimo że przecież te 10%
+może być bardzo wartościowe biznesowo.
+07:10 Dlatego tak ważne jest, żeby bazować
+na własnych, realistycznych benchmarkach,
+07:15 które odzwierciedlają
+faktyczny kontekst i potencjał organizacji.
+07:20 Skoro wiemy już,
+które zadania mają sens w kontekście AI,
+07:24 czego się spodziewać
+i jak to właściwie zmierzymy,
+07:28 to czas przejść do najważniejszego etapu,
+czyli pilotażu.
+07:32 To właśnie on pokaże,
+jak teoria sprawdza się w praktyce.
+07:36 Tutaj pojawiają się trzy kluczowe rzeczy.
+07:38 Dobór grupy, przygotowanie uczestników
+i wsparcie ich w trakcie testu.
+07:44 Przejdźmy każdą z nich.
+07:46 Na początku pojawia się pytanie –
+kogo zaprosić do pilotażu?
+07:50 I zaskoczę Cię.
+07:52 Najgorszy błąd to wziąć tylko entuzjastów
+albo tylko ekspertów technicznych.
+07:57 Wtedy wyniki będą przekłamane.
+07:59 Dlatego najlepiej myśleć o pilotażu
+jak o przekroju organizacji.
+08:04 Zerknij proszę na tę planszę.
+08:07 Ona pokazuje pewną mapę typów uczestników,
+08:11 którą zauważyłem
+w trakcie swoich pilotaży wewnątrz Allegro.
+08:17 Potrzebujesz entuzjastów,
+którzy pokażą potencjał i wygenerują inspirację.
+08:22 Ale potrzebujesz też sceptyków,
+bo oni bezlitośnie wskażą ograniczenia
+08:29 i pokażą, gdzie AI w Twojej firmie
+naprawdę się nie sprawdza.
+08:34 Przydadzą się osoby mniej doświadczone,
+żeby sprawdzić, czy materiały,
+08:39 które przygotowałeś lub przygotowałaś
+są naprawdę intuicyjne.
+08:42 I wreszcie eksperci domenowi,
+08:45 którzy przetestują AI w zadaniach
+wymagających dużej wiedzy merytorycznej.
+08:50 Tak zbudowana,
+aż się prosi powiedzieć zbilansowana grupa,
+08:55 jest bardziej reprezentatywna
+i daje pełny obraz.
+08:58 Drugi krok to przygotowanie uczestników.
+09:01 I tu zasada też jest bardzo prosta.
+09:03 Nie zostawiaj ludzi samych z pustym ekranem.
+09:06 Istnieje pokusa,
+zwłaszcza w dużych organizacjach,
+09:09 aby szkolenie sprowadzić do prezentacji i slajdów.
+09:12 Moja rekomendacja, zwłaszcza dla małych
+i średnich przedsiębiorstw jest taka,
+09:17 aby stawiać na szkolenia narzędziowe
+prowadzone na żywo.
+09:21 Szkolenia prowadzone na żywo
+są po prostu dużo bardziej angażujące.
+09:26 Ludzie widzą, co się dzieje na ekranie.
+09:28 Mogą reagować, zadawać pytania.
+09:31 To są oczywiste walory,
+ale są też te nieoczywiste.
+09:35 Bo widzisz, w trakcie takiej sesji AI na żywo
+09:39 sztuczna inteligencja
+popełnia błędy na oczach uczestników.
+09:43 I to jest świetne.
+09:45 Każdy widzi, że to normalne,
+że narzędzie potrafi się pomylić.
+09:49 A jeszcze ważniejsze,
+że można z tym pracować.
+09:52 Możesz właśnie wtedy pokazać,
+09:54 jak zmienić prompt,
+jak dopytać, jak poprawić odpowiedź.
+09:59 Dzięki temu buduje też się,
+uwaga, poczucie społeczności.
+10:03 Uczestnicy czują, że uczą się razem,
+że inni też mają podobne problemy i wątpliwości.
+10:09 To normalizuje proces
+i wzmacnia kulturę dzielenia się doświadczeniem.
+10:14 Warto także przygotować materiały
+w postaci podręcznych prezentacji
+10:19 oraz ściągawek z przetestowanymi promptami.
+10:22 Ale chcę skupić Twoją uwagę na czymś,
+co moim zdaniem jest tutaj dużo ważniejsze.
+10:29 To domenowe przypadki użycia,
+10:32 czyli przykłady
+osadzone w realiach pracy uczestników.
+10:37 To nie jest łatwe,
+bo wymaga zrozumienia różnych działów i ról.
+10:42 Ale wierzcie mi,
+jeśli ktoś zobaczy prompt,
+10:45 który odpowiada na jego codzienne wyzwanie,
+to oddziaływanie jest zupełnie inne.
+10:50 Od razu widzi, że to nie jest gadżet,
+tylko realne narzędzie do jego pracy.
+10:55 Dobrą praktyką jest przygotowywać
+takie przykłady w formie uniwersalnej.
+11:01 Co ja przez to rozumiem?
+11:02 Chodzi o to,
+aby każdy uczestnik mógł łatwo zrozumieć,
+11:06 ale też z tą samą łatwością
+zabrać ten przykład i dostosować do swojej domeny.
+11:13 Pokażę wam przykład.
+11:15 To prompt, którego naprawdę
+używam bardzo często w swojej codziennej pracy,
+11:19 ale co ważniejsze, to jest prompt,
+którego bardzo często używałem też na szkoleniach
+11:24 dla pracowników, którzy dopiero zaczynali
+swoją przygodę ze sztuczną inteligencją.
+11:29 I dlaczego to jest właśnie
+bardzo dobry przykład uniwersalnego zastosowania,
+11:34 to zaraz się o tym wspólnie przekonamy.
+11:37 Pełnisz rolę CEO firmy X.
+11:39 Twoim celem jest cięcie kosztów
+i eliminowanie inicjatyw,
+11:43 które nie dają mierzalnej wartości biznesowej.
+11:46 Oczekuję wyłącznie
+twardych finansowych argumentów.
+11:49 Zapoznaj się dokładnie
+z pomysłem opisanym w dokumencie.
+11:52 Następnie zadaj mi pięć realistycznych,
+trudnych, niewygodnych pytań po polsku,
+11:57 które mógłby zadać ktoś na stanowisku C-level.
+12:00 Pytania mają być konkretne, rzeczowe i surowe,
+12:04 jak na rozmowie zarządu,
+gdzie nie ma miejsca na wishful thinking.
+12:07 I do tego oczywiście w załączniku dokument,
+w którym jest opisany mój pomysł
+12:12 i na podstawie wygenerowanego feedbacku
+staram się to wszystko ulepszyć
+12:17 albo przygotować
+na faktyczną rozmowę w prawdziwym świecie.
+12:21 Ale dlaczego to jest taki fajny przykład?
+12:24 Bo każdy z nas zna sytuację,
+w której trzeba obronić swój pomysł przed kimś,
+12:31 kto go ocenia.
+12:32 Czasem to CEO, czasem klient,
+a czasem własny menedżer.
+12:35 Mechanizm jest zawsze ten sam.
+12:37 Trzeba pokazać realną wartość
+i odpowiedzieć na trudne pytanie.
+12:41 Dlatego ten prompt właśnie jest fajnym,
+uniwersalnym przykładem,
+12:44 bardzo realistycznym
+i przede wszystkim takim,
+12:47 który jest bardzo łatwy
+do przeniesienia na dowolny kontekst pracy.
+12:52 I to jest właśnie klucz.
+12:54 Nie chodzi o to, żeby dawać ludziom
+abstrakcyjne przykłady z kosmosu.
+12:57 Chodzi o to, żeby od początku pokazać im coś,
+co widzą w swoim świecie pracy.
+13:03 Na koniec jedno z najtrudniejszych wyzwań.
+13:07 Prawdziwa nauka zaczyna się wtedy,
+13:09 gdy ludzie zaczynają
+korzystać z AI w codziennej pracy
+13:13 i tutaj największą różnicę robi społeczność,
+którą trzeba zbudować.
+13:16 Zresztą wszyscy to czujecie
+podczas Umiejętności Jutra,
+13:21 gdzie ten element nauki w społeczności jest
+naprawdę jedną z najbardziej istotnych rzeczy.
+13:27 Ludzie uczą się szybciej,
+kiedy mogą obserwować innych,
+13:32 wymieniać się doświadczeniami i zobaczyć,
+że ich wyzwania nie są wcale takie wyjątkowe.
+13:38 W naszym pilotażu
+przekonałem się o tym w bardzo szybki,
+13:42 ale też zaskakujący sposób.
+13:44 Poza dedykowanym kanałem na Slacku
+13:47 organizowaliśmy raz w tygodniu
+konsultację na żywo,
+13:50 na które mógł przyjść absolutnie każdy uczestnik.
+13:53 Na pierwsze takie spotkanie
+przyszło ponad 70 osób,
+13:58 ale tylko dwie osoby zadały pytania.
+14:00 Co się stało?
+14:02 Cała reszta przyszła, uwaga, tylko posłuchać.
+14:05 I to właśnie pokazuje siłę społeczności.
+14:07 Nawet jeśli sami nie zadajemy pytań,
+14:10 to uczymy się
+słuchając cudzych problemów i rozwiązań.
+14:13 Często okazuje się,
+że ktoś zadaje pytanie,
+14:16 o którym inni nawet by nie pomyśleli,
+14:19 a odpowiedź okazuje się
+być bardzo przydatna dla wszystkich.
+14:23 Można przygotować świetny pilotaż,
+dobrać uczestników, zrobić onboarding,
+14:29 dać materiały i zapewnić wsparcie,
+14:32 ale business is a business
+14:35 i na końcu ktoś i tak zapyta,
+to ile my właściwie na tym zyskaliśmy?
+14:39 I to jest jeden z najtrudniejszych momentów.
+14:42 Dlaczego?
+14:44 Z jednej strony mierzenie
+wpływu sztucznej inteligencji na pracę ludzi
+14:49 nie jest takie oczywiste.
+14:51 Nie chcę mówić,
+że nie jest wykonalne.
+14:54 Ale to nie jest sprzedaż czy przychód,
+które można policzyć co do złotówki.
+14:59 Sztuczna inteligencja wpływa na rzeczy,
+które bardzo trudno uchwycić.
+15:04 Niestety firmy bardzo często
+upraszczają to pytanie do jednego wskaźnika.
+15:08 Ile czasu udało się zaoszczędzić?
+15:10 Tylko, że produktywność
+to coś bardziej złożonego.
+15:14 Oznacza więcej
+wytworzonych rezultatów w tym samym czasie.
+15:19 Czasami jednak oznacza też lepszą jakość.
+15:22 A jeszcze innym razem,
+że do uzyskania podobnego efektu
+15:26 potrzeba mniejszej ilości osób
+zaangażowanych w dany proces.
+15:31 Tylko, że z drugiej strony
+trzeba ten wpływ mierzyć,
+15:35 bo jeśli tego nie zrobimy,
+15:36 cała inicjatywa
+łatwo może wpaść w jedną z dwóch skrajności.
+15:40 Albo wszyscy są zachwyceni, ale uwaga,
+15:43 nikt nie ma dowodów na to, że to działa,
+15:47 albo ktoś oczekiwał rewolucji, a realne efekty
+okazały się dużo mniejsze niż się spodziewał
+15:53 i projekt traci wiarygodność.
+15:56 I to jest właśnie moment,
+kiedy przydaje się wiedza o tym,
+15:59 jaki mamy potencjał automatyzacji w firmie,
+który warto zbadać przed samym pilotem,
+16:04 tak jak o tym wspominałem na początku lekcji.
+16:07 Mając taki punkt odniesienia,
+możemy lepiej zrozumieć,
+16:10 jak blisko jesteśmy celu i czy nasze wyniki
+mieszczą się w realistycznych oczekiwaniach.
+16:16 To sprawia, że pomiar nie jest oderwany,
+16:19 tylko osadzony w kontekście,
+który sami wcześniej zdefiniowaliśmy.
+16:23 Dlatego moja rekomendacja jest taka.
+16:25 Zawsze warto rozróżnić dwa poziomy produktywności.
+16:30 Na poziomie lokalnym,
+czyli na poziomie na przykład zespołów,
+16:35 produktywność może znaczyć
+różne rzeczy w różnych rolach.
+16:40 I każdy zespół lokalnie powinien móc
+taką produktywność zdefiniować samodzielnie.
+16:45 W obsłudze klienta
+będzie to krótszy czas odpowiedzi,
+16:48 w sprzedaży więcej przygotowanych ofert,
+16:51 w zespole IT większa ilość
+rozwiązanych zgłoszeń w ciągu tygodnia.
+16:56 Dopiero mając tę perspektywę lokalną,
+16:58 jesteśmy w stanie
+spojrzeć na produktywność globalną,
+17:01 zadając pytanie, czy taki sam efekt
+można by osiągnąć bez sztucznej inteligencji,
+17:10 ale tylko zatrudniając więcej ludzi.
+17:13 A jeśli chodzi o samo narzędzie pomiaru,
+17:15 tutaj bardzo dobrą praktyką
+jest połączenie ze sobą różnych metod i źródeł,
+17:21 które pozwolą zebrać
+dane subiektywne i obiektywne,
+17:26 np. deklaracje pracowników z ankiet
+połączone z twardymi danymi z systemów,
+17:32 np. logami z Gemini.
+17:33 Warto też zwrócić uwagę na same interakcje,
+nie tylko ich liczbę.
+17:38 Chodzi o ich kontekst, w jakich aplikacjach
+korzystać ze sztucznej inteligencji i dlaczego.
+17:44 Jedną z najprostszych metod
+są ankiety przed i po pilotażu.
+17:48 To są dane subiektywne.
+17:50 Dzięki temu możemy porównać
+początkowe oczekiwania z realnymi doświadczeniami.
+17:55 Uwaga! Nie mogą być one jednak tylko jakościowe
+17:59 w stylu czy AI oszczędza Twój czas?
+18:02 Bo takie odpowiedzi bywają bardzo względne.
+18:06 Kiedy ktoś napisze,
+oszczędza mi dużo czasu,
+18:10 to dla jednej osoby to dużo
+może oznaczać 8 godzin w miesiącu, a dla innej 20.
+18:16 Dlatego rekomenduję,
+aby zawsze łączyć pytania opisowe z liczbowymi.
+18:23 Jak to zrobiliśmy w Allegro?
+18:25 Najpierw pytaliśmy,
+czy AI oszczędza Twój czas?
+18:28 A potem, ile godzin tygodniowo konkretnie?
+18:32 Dzięki temu mogliśmy
+urealnić odpowiedzi i zobaczyć,
+18:35 co naprawdę kryje się pod subiektywnymi ocenami
+i co właściwie ludzie mają na myśli,
+18:41 kiedy mówią,
+że coś automatyzuje dużo ich czasu.
+18:44 Drugie źródło to logi systemowe,
+czyli ile interakcji faktycznie było,
+18:50 w jakich aplikacjach i do czego.
+18:52 To jest obiektywny punkt odniesienia,
+18:55 który pozwala sprawdzić,
+czy deklaracje mają pokrycie w rzeczywistości.
+18:59 Dla przykładu Gemini pozwala sprawdzić,
+19:02 w jakich miejscach pracownicy
+korzystają ze wsparcia sztucznej inteligencji.
+19:07 U nas okazało się, że najwięcej użycia o dziwo
+nie było w samym czacie, ale w dokumentach.
+19:13 To pokazało nam, że ludzie korzystają
+ze sztucznej inteligencji dużo chętniej,
+19:18 kiedy jest ona pod ręką, a nie kiedy muszą
+19:21 np. otwierać dodatkowe okno,
+między którym trzeba się ciągle przełączać.
+19:25 Warto też porównać różne grupy
+użytkowników w ramach eksperymentu.
+19:30 U nas np. podzieliliśmy uczestników na dwie grupy.
+19:34 Jedna otrzymywała pełne wsparcie,
+19:37 natomiast druga
+otrzymała tylko dostęp do narzędzia,
+19:41 bez żadnego przygotowania czy szkolenia.
+19:43 Jak się domyślasz, okazało się,
+19:45 że grupa pierwsza
+miała dwa razy lepsze wyniki produktywności.
+19:49 To jasno pokazało, że same narzędzie
+bez wsparcia systemowego w firmie
+19:55 niewiele wniesie.
+19:56 Innym obszarem porównań była rola pracownika.
+20:01 I tutaj wyszło coś bardzo ciekawego.
+20:03 Sama rola nie miała większego znaczenia.
+20:07 Osoby na tych samych stanowiskach
+osiągały zupełnie różne wyniki.
+20:12 Jedni prawie żadnych oszczędności,
+inni natomiast nawet kilkadziesiąt godzin.
+20:17 Kluczowe okazało się nie to,
+kim jesteś w organizacji,
+20:21 tylko jak intensywnie korzystasz z narzędzia.
+20:25 Dlatego pamiętaj, mierząc wpływ AI,
+nie szukasz jednej uniwersalnej liczby.
+20:31 Szukasz uczciwego obrazu tego,
+20:35 jak technologia
+realnie zmienia sposób pracy w Twojej firmie.
+20:39 I to właśnie ten obraz budujesz pieczołowicie,
+20:42 kawałek po kawałku,
+składając wyniki z różnych źródeł,
+20:47 z ankiet, danych systemowych
+czy doświadczeń ludzi,
+20:51 a to wszystko zbierasz w jedną całość.
+20:53 A teraz absolutnie kluczowy element całej lekcji,
+20:58 bo nawet najlepszy pilotaż i dane nic nie dadzą,
+21:01 jeśli ludzie nie będą rozumieli,
+21:03 po co ta zmiana
+i jaka jest ich rola w tej zmianie.
+21:07 Kiedy w firmie pojawia się sztuczna inteligencja,
+21:11 pierwsza reakcja pracowników
+często nie brzmi „super, nowe narzędzie!”,
+21:15 ale raczej „co to dla mnie oznacza?”.
+21:17 Widzimy tu dwa główne wyzwania.
+21:20 Brak kompetencji, czyli obawę,
+że ludzie sobie nie poradzą
+21:25 oraz obawy o sens pracy, czyli lęk,
+że skoro AI coś zrobi ode mnie szybciej,
+21:31 to moja rola
+nie będzie już tak bardzo potrzebna.
+21:34 I właśnie dlatego
+komunikacja musi być bardzo przemyślana,
+21:37 bo tu nie chodzi tylko o wdrożenie technologii.
+21:40 Tu chodzi o zbudowanie
+poczucia bezpieczeństwa i sensu osób,
+21:44 które pracują z nami w tej organizacji.
+21:47 Jednym z najlepszych sposobów
+na oswojenie takiej zmiany
+21:50 jest pokazanie pracownikom,
+że AI nie zabiera pracy,
+21:54 ale rozszerza ich możliwości.
+21:56 I tu warto podkreślić pewien paradoks.
+21:59 Wcale nie istnieje tak wiele zastosowań,
+22:02 w których sztuczna inteligencja
+może całkowicie zastąpić człowieka.
+22:06 Owszem, są takie obszary,
+ale w zdecydowanej większości przypadków
+22:11 mówimy nie o automatyzacji całych ról,
+22:15 tylko o tzw. augmentacji,
+czyli rozszerzaniu zdolności ludzi.
+22:20 I wiesz co?
+Chcę Ci to pokazać na swoim przykładzie.
+22:24 Kiedy zaczynałem jako product manager,
+moja rola była dość jasno zdefiniowana.
+22:29 Zarządzałem całym procesem tworzenia produktu.
+22:32 Ale zespół produktowy
+wyglądał wtedy zupełnie inaczej niż dzisiaj.
+22:37 Był złożony z bardzo konkretnych specjalistów,
+22:40 którzy mieli
+swoją ekskluzywną dziedzinę i swoje narzędzia.
+22:44 Designer odpowiadał
+wyłącznie za projektowanie interfejsów.
+22:48 Nikt inny nie miał do tego kompetencji
+ani dostępu do odpowiednich programów graficznych.
+22:54 Programista zajmował się kodem.
+22:56 Ja nawet nie miałem prawa się do niego zbliżyć.
+22:59 Testerzy mieli własne środowiska i metody pracy,
+do których również tylko oni mieli dostęp.
+23:04 Każdy z nas był trochę jak w osobnym świecie.
+23:08 Moja odpowiedzialność
+to było spinać te światy razem
+23:11 i koordynować ich pracę.
+23:13 Ale jeśli chciałem sprawdzić nawet drobną rzecz,
+23:16 np. jak wyglądałby inny układ przycisków
+23:18 albo co by się stało,
+gdyby dodać nową funkcję,
+23:22 musiałem najpierw poprosić designera
+czy programistę o ich czas.
+23:26 To powodowało, że wszystko było wolniejsze
+i bardziej zależne od ścisłego podziału ról.
+23:32 Dziś dzięki AI te granice zaczęły się zacierać.
+23:35 Co mam na myśli?
+23:38 Sam mogę w kilka minut
+przygotować prosty prototyp,
+23:41 żeby zobaczyć, czy coś ma sens.
+23:43 Mogę napisać zapytanie do bazy danych,
+które kiedyś wymagałoby pomocy analityka.
+23:49 I to nie znaczy,
+że designer czy programista są mniej potrzebni.
+23:52 To znaczy,
+że ja mogę szybciej dojść do momentu,
+23:56 w którym nasza współpraca ma większą wartość.
+23:58 I to dotyczy nas wszystkich.
+24:00 Dziś designer dzięki narzędziom AI
+może zmienić swoje makiety w działające prototypy,
+24:06 a programista
+może sam wygenerować scenariusze testowe.
+24:09 To nie odbiera im specjalizacji,
+ale poszerza zakres ich możliwości.
+24:15 Nasze role zaczynają się spłaszczać.
+24:18 Każdy z nas zyskuje podobny
+zestaw podstawowych kompetencji,
+24:22 ale z naciskiem na jedną głęboką specjalizację.
+24:25 To trochę przesuwa równowagę
+między specjalistami a generalistami.
+24:30 Wszyscy stajemy się
+odrobinę bardziej wszechstronni,
+24:33 ale równocześnie jeszcze ważniejsze staje się to,
+w czym naprawdę jesteśmy najlepsi.
+24:39 Moim zdaniem to jest największa zmiana kulturowa,
+jaką wnosi sztuczna inteligencja.
+24:45 Ta technologia nie tylko daje nowe narzędzia,
+24:49 ale też zmienia sposób,
+w jaki definiujemy nasze role w zespole.
+24:53 I to jest najważniejsze w komunikowaniu zmiany.
+24:57 Nie chodzi o to,
+żeby ludzie zastanawiali się, czy AI mnie zastąpi,
+25:01 bo w większości przypadków
+to pytanie jest źle postawione.
+25:05 Prawdziwe pytanie brzmi,
+25:07 jak zmieni się moja rola w świecie,
+w którym AI będzie naturalnym narzędziem pracy?
+25:13 Rolą liderów i całej organizacji,
+25:15 twoją rolą, jest pomóc pracownikom
+znaleźć odpowiedź na to pytanie.
+25:21 Pokazać, że sztuczna inteligencja
+nie odbiera im znaczenia,
+25:25 tylko daje nową przestrzeń,
+25:28 żeby mogli wykorzystać
+swoje mocne strony jeszcze lepiej.
+25:32 Na koniec chciałbym zebrać
+najważniejsze wnioski z tej lekcji.
+25:35 Po pierwsze, zacznij od zadań, nie od procesów.
+25:39 Procesy są skomplikowane
+i wymagają dużych kompetencji.
+25:42 Zdania są prostsze, bardziej uniwersalne
+25:45 i to właśnie na nich najłatwiej
+sprawdzić potencjał AI w Twojej firmie.
+25:50 Po drugie, dobierz różnorodną grupę.
+25:53 W pilotażu potrzebujesz zarówno entuzjastów,
+sceptyków, ekspertów i początkujących.
+25:59 Tylko wtedy zobaczysz
+pełny obraz i unikniesz złudzeń.
+26:03 Po trzecie,
+przygotuj ludzi do pracy z AI.
+26:07 Nie wystarczy dać im samo narzędzie.
+26:09 Potrzebują przykładów, szkoleń
+i przestrzeni do zadawania pytań.
+26:14 I pamiętaj, najlepsze efekty
+26:17 daje pokazanie case'ów
+osadzonych w realiach ich pracy.
+26:21 Po czwarte, mierz efekty rzetelnie.
+26:25 Łącz dane subiektywne z obiektywnymi.
+26:27 Patrz zarówno lokalnie na rolę i zespół,
+jak i globalnie, czyli na całą firmę.
+26:34 I pamiętaj, że nie chodzi tylko o czas.
+26:36 Produktywność to także jakość
+i większa wartość dostarczana klientowi.
+26:42 I po piąte, komunikuj zmianę mądrze.
+26:46 Nie buduj narracji wokół zastępowania ludzi,
+26:48 ale wokół augmentacji,
+czyli rozszerzania ich możliwości.
+26:52 To zmiana kultury pracy,
+a nie tylko technologii.
+26:55 Nie czekaj na idealny moment.
+26:58 Nie czekaj na idealny plan.
+27:00 Pierwszy pilotaż
+możesz zacząć od kilku prostych kroków.
+27:04 Wybrać 2-3 zadania, zebrać małą grupę,
+27:07 przygotować przykłady
+i dać ludziom przestrzeń do testowania.
+27:11 Bo wdrażanie AI w firmie
+nie zaczyna się od wielkiej strategii.
+27:15 Zaczyna się od pierwszego eksperymentu.
+27:18 Dlatego moja zachęta dla Ciebie brzmi –
+27:21 wybierz jedno zadanie w swojej firmie i spróbuj.
+27:24 To będzie twój pierwszy krok
+do budowania nowej kultury pracy.

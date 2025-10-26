@@ -1,0 +1,380 @@
+00:06 Umiemy już automatyzować proste zadania
+i przetwarzać listy danych.
+00:11 Czas dodać do tego odrobinę magii.
+00:14 Więc w ostatnim scenariuszu,
+który chciałbym tutaj pokazać,
+00:18 połączymy Make
+ze sztuczną inteligencję, z modelem językowym,
+00:22 aby stworzyć prostego, osobistego asystenta,
+00:25 który każdego ranka lub wieczorem
+przygotuje nam podsumowanie nadchodzącego dnia,
+00:31 na podstawie tego,
+co mamy w naszym kalendarzu.
+00:34 W tym scenariuszu mamy już kilka kroków.
+00:37 Nie przejmujcie się,
+wygląda to z pozoru skomplikowanie,
+00:41 ale tak naprawdę
+to jest bardzo prosty, intuicyjny flow.
+00:44 W dużym skrócie
+ten scenariusz pobiera wszystkie wydarzenia,
+00:48 które mam zapisane w kalendarzu następnego dnia,
+00:52 a następnie wysyłam sam sobie
+maila z podsumowaniem wydarzeń dzisiejszych,
+00:59 ponieważ zakładam,
+że tego maila dostaję o poranku.
+01:03 Więc jak widzicie,
+mamy tutaj zestawienie wszystkich wydarzeń,
+01:08 które są tego dnia.
+01:09 I teraz spróbujemy go ponownie zbudować.
+01:12 Pokażę Wam,
+jak to zrobić krok po kroku.
+01:17 Nasz trigger będzie teraz inny.
+01:19 Nie będzie reagował na zewnętrzne zdarzenie,
+tylko uruchamiał się według harmonogramu.
+01:25 Ale najpierw musimy pobrać dane,
+01:27 czyli wybieramy Google Calendar
+i akcję SEARCH EVENTS.
+01:37 Mamy już wcześniej połączony nasz kalendarz.
+01:40 Wybieramy kalendarz.
+01:44 I teraz ważna rzecz.
+01:47 Make pyta nas,
+01:49 od kiedy ma pobierać
+wydarzenia z kalendarza i do kiedy.
+01:55 W tym celu mam przygotowaną
+dosyć złożoną formułę,
+02:01 którą jednak poprosiłem,
+żeby wygenerował mi model językowy.
+02:06 Poprosiłem po prostu o przygotowanie takiego
+na podstawie dokumentacji Make'a.
+02:10 W przypadku tej formuły
+wygląda ona skomplikowanie,
+02:14 natomiast to, co ona mówi,
+02:15 to żeby wybrał
+wszystkie wydarzenia następnego dnia.
+02:22 Nie pisałem tego sam.
+02:23 Jest bardzo dużo materiału w Internecie
+z dokładną dokumentacją.
+02:28 Możecie też posiłkować się modelem językowym,
+02:31 który wpisze Wam
+i wygeneruje poprawną komendę.
+02:44 Podobnie mam przygotowaną
+taką komendę na zakończenie.
+02:49 Proszę też tutaj w tej formule,
+02:51 aby sprowadził mi tę datę
+do formatu rok, miesiąc, dzień.
+02:58 Będzie to pomocne,
+ponieważ później prosimy model językowy,
+03:02 żeby przygotował nam maila
+i treść naszego podsumowania w czasie, formacie,
+03:09 który jest dla nas zjadliwy
+i który nam odpowiada.
+03:17 Zaznaczamy wszystkie eventy i klikamy SAVE.
+03:24 I znów możemy przetestować,
+czy nasz moduł poprawnie zbiera dane.
+03:29 Jak widzicie, mam tutaj przygotowane
+przykładowe wydarzenia w moim kalendarzu,
+03:36 czyli jakiś call,
+comiesięczny lunch oraz siłownię.
+03:42 Sprawdzamy więc,
+czy poprawnie nasz pierwszy klocek
+03:46 pobiera te dane z Google Kalendarza.
+03:49 Widzimy, że mamy trzy wydarzenia,
+wszystkie dane się zapisały.
+03:55 Nie wygląda to bardzo przyjaźnie,
+ale bez obaw zaraz sobie omówimy,
+04:00 jak poprawnie zmapować te dane.
+04:03 I teraz dodajemy mózg naszej operacji,
+czyli chcemy podpiąć moduł Gemini od Google,
+04:08 może to być też OpenAI lub inne popularne LLM-y,
+04:11 po to, żeby LLM otrzymał dane
+z Google Calendar z właściwym promptem
+04:17 i zwrócił nam odpowiedź,
+czyli ładnie sformatowany e-mail do nas samych.
+04:23 Zanim to jednak nastąpi,
+dobrze jest zastosować tutaj pomocny model,
+04:30 który obrobi nam ten,
+jak widzieliście, surowy format danych.
+04:36 W tym celu wybieramy
+coś takiego jak TEXT AGGREGATOR w Make.
+04:43 Klikamy więc w moduł TEXT AGGREGATOR.
+04:47 Ja zdecydowałem się,
+żeby pobierać następujące dane,
+04:51 czyli organizator, nazwa wydarzenia,
+miejsce, opis wydarzenia, szczegóły,
+04:55 start wydarzenia, koniec wydarzenia.
+04:58 W tym celu chcę zmapować znów nasze dane,
+05:03 czyli wybrać zmienne,
+które zwraca mi pierwszy moduł
+05:08 i przenieść je tutaj.
+05:09 Jak widzicie, Make podpowiada mi,
+jakie mam dostępne zmienne,
+05:13 więc teraz po prostu je wyklikam.
+05:43 Po zmapowaniu klikam SAVE.
+05:51 To co teraz zrobiliśmy, jak widzicie,
+jest to tak naprawdę jeden moduł,
+05:57 jeden klocek, który posiada
+tę funkcję dodatkową TEXT AGGREGATOR.
+06:02 Widzicie pewnie,
+że podświetlone jest to z takim szarym tłem,
+06:06 gdzie Make traktował to będzie jako jedną całość.
+06:10 Jest to po prostu transformacja danych
+na coś bardziej strawnego dla nas.
+06:17 I teraz jesteśmy już gotowi,
+żeby dodać nasz kolejny moduł, czyli Gemini,
+06:23 który przetworzy ten input wedle naszego promptu.
+06:28 Klikamy w tym celu kolejny moduł,
+wybieramy Gemini
+06:35 i Create a Completion.
+06:43 Make prosi nas o stworzenie połączenia.
+06:47 Tak naprawdę połączenie
+to po prostu podanie klucza API.
+06:52 Ja wklejam tutaj swój klucz API.
+06:55 Pamiętajcie,
+żeby nigdy nie podawać swojego klucza API.
+06:59 Jest to tak jak numer karty kredytowej,
+więc trzymamy to w sekrecie.
+07:03 Zalecam, żeby testować
+takie rozwiązania z modelem Gemini,
+07:09 ponieważ jeśli nie podpinacie karty kredytowej,
+07:12 macie tam darmowy set,
+więc nawet jeśli ten klucz wycieknie,
+07:18 prawdopodobnie nie jest to aż takie ryzyko.
+07:21 Więc testujcie z darmowymi kluczami.
+07:25 Klikam Save.
+07:27 Dobrze, nasze połączenie jest gotowe.
+07:29 Teraz musimy wybrać
+poszczególne parametry naszego modelu.
+07:36 W tym celu wybieramy model.
+07:38 Ja proponuję, ponieważ nie jest to task,
+który wymaga bardzo dużo mocy obliczeniowej,
+07:45 proponuję wybrać model Flash-Lite.
+07:48 Jest on świetny do szybkiego przetwarzania tekstu,
+działa też bardzo szybko.
+07:54 I teraz pora na nasz prompt.
+07:56 W tym celu wybieramy ROLE USER.
+08:02 To jest trochę tak jak w czacie,
+miejsce na wpisanie swojego prompta.
+08:09 PART.
+08:10 Będziemy przekazywać tekst do modelu
+08:15 i tu jest treść naszego prompta.
+08:18 Wpisujemy zatem –
+podsumuj nadchodzące dziś wydarzenia w punktach.
+08:23 I chcemy dodać naszą zmienną.
+08:26 W tym przypadku jest to Text.
+08:28 Make nam podpowiada, że w poprzednim kroku
+08:32 zaciągnęliśmy wszystkie wydarzenia
+z naszego Google Calendara,
+08:36 następnie przetworzyliśmy je
+na bardziej zjadliwą formę
+08:40 i tę treść,
+ten element przekazujemy też w promptcie.
+08:44 Tak, żeby on był dynamiczny,
+bo jeśli zmienią się te eventy,
+08:47 to prompt zostanie
+automatycznie dostosowany do tego.
+08:56 Mamy tu dużo innych możliwości,
+możemy parametryzować naszego Gemini'a,
+09:03 natomiast na tyle to co mamy, wystarczy.
+09:07 I klikamy SAVE.
+09:11 Co nam się udało do tej pory zrobić?
+09:14 Pobieramy dane z Google Calendar,
+09:17 parsujemy je i przekazujemy do Google Gemini
+razem z promptem z prośbą o zwrot.
+09:24 Możemy przetestować tę część.
+09:26 Jeszcze nie wysyłamy tutaj maila do siebie,
+ale w tym teście prawdopodobnie zobaczymy,
+09:32 czy wszystkie połączenia
+na tym początkowym etapie działają.
+09:42 Wygląda na to, że scenariusz udał się.
+09:46 Mamy tutaj takie możliwości
+podglądnięcia rezultatów – testowaliśmy to już,
+09:53 czyli pierwszy element działa.
+09:56 Poprawnie zaciągnął
+nasze eventy z następnego dnia.
+10:02 Następnie przeparsował je,
+10:05 to znaczy stworzył
+na podstawie tych danych bardziej zjadliwą formę.
+10:13 I następnie sprawdzamy,
+czy Gemini przetworzył te dane i co zwrócił.
+10:19 I tu widzicie,
+w mniej oczywiście przyjaznej formie,
+10:23 ale widzimy rezultat.
+10:26 Oto podsumowanie dzisiejszych wydarzeń
+zorganizowanych przez Kamil Stanuch.
+10:29 Podałem tutaj maile jako organizatora.
+10:32 Wylistował mi wszystkie moje eventy.
+10:38 Możemy więc uznać, że ta część działa.
+10:41 No ale teraz chcielibyśmy to
+jeszcze połączyć z naszym mailem.
+10:43 To znaczy, żeby taka wiadomość
+trafiała na naszą skrzynkę albo wieczorem,
+10:49 albo następnego dnia rano.
+10:51 Jak to zrobić?
+10:53 I tu znów mała wskazówka.
+10:56 Zanim jeszcze użyjemy modułu Gmail,
+10:59 możemy zamienić ten format,
+w którym zwraca nam model językowy,
+11:04 jest to tak zwany markdown.
+11:06 Jest to format tekstowy,
+który możemy zamienić na HTML,
+11:10 który lepiej jest interpretowany przez Gmaila.
+11:14 Jak widzicie tutaj
+mamy np. zaznaczenie w formie dwóch gwiazdek przed
+11:22 i dwóch gwiazdek po, to jest pogrubienie.
+11:25 On w takim razie już na tym etapie
+spróbuje nam zamienić to na bardzo strawny HTML,
+11:33 który zrobi nam ten e-mail bardziej zjadliwy.
+11:37 Nie będziemy musieli się już bawić w to,
+żeby dzielić poszczególne linie,
+11:42 tylko dostaniemy gotowy format.
+11:44 Jak to zrobić?
+11:45 Make pomyślał o tym
+i mamy tutaj taki moduł jak Markdown to HTML.
+11:53 Make pyta nas,
+co w takim razie ma być inputem,
+11:57 wsadem do tego modułu.
+11:59 Tym razem wybieramy rezultat,
+czyli to, co zwrócił nam poprzedni moduł.
+12:05 W tym przypadku
+jest to po prostu odpowiedź modelu językowego.
+12:09 Zawsze Make pokazuje nam tutaj podpowiedź,
+czyli rezultat naszego testu.
+12:18 Jest to bardzo intuicyjne,
+ponieważ nie operujemy już tylko zmiennymi,
+12:23 tylko czymś,
+co jest bardziej dla nas ludzi zjadliwe.
+12:26 Klikamy Result i klikamy Save.
+12:31 I teraz, gdy mamy
+już przetworzony ten format na HTML,
+12:37 możemy użyć po raz kolejny
+naszego modułu Gmail.
+12:42 Tym razem,
+jeśli jako odbiorcę wybieramy samych siebie.
+12:51 Ponieważ nie operujemy już żadnymi zmiennymi
+w postaci różnych adresów e-mail.
+12:57 Jeśli chodzi o temat maila, ja wybrałem sobie
+13:01 podsumowanie nadchodzących spotkań
+i wydarzeń dzisiaj.
+13:10 W treści maila z kolei prosimy,
+13:13 żeby wkleił nam
+po prostu rezultat poprzedniego modułu,
+13:18 który zamieniał markdown na HTML.
+13:21 Czyli treścią będzie po prostu
+ten przygotowany już przez poprzedni moduł HTML.
+13:31 I klikamy SAVE.
+13:36 Mamy przygotowany cały nasz moduł i testujemy.
+13:41 W tym celu klikam RUN ONCE.
+13:50 Scenariusz się wykonał.
+13:52 Każdy z kroków możemy też prześledzić.
+14:00 I sprawdzimy teraz,
+czy otrzymaliśmy maila.
+14:03 To znaczy,
+czy ja otrzymałem maila od samego siebie.
+14:07 Widzimy w skrzynce, że jest nasz e-mail,
+14:10 czyli podsumowanie dzisiejszych wydarzeń
+zorganizowanych przez Kamil Stanuch, czyli mnie.
+14:15 Mamy pierwsze wydarzenie,
+mamy drugie, trzecie,
+14:19 w przypadku trzeciego miejsca
+było podobne miejsce, czyli siłownia.
+14:23 W przypadku pozostałych dwóch nie było miejsca,
+więc on po prostu tych miejsc nie wskazał.
+14:30 I teraz co dalej?
+14:32 W przypadku takiego modułu chcielibyśmy ustawić
+pewnie jakiś konkretny dzień czy godzinę,
+14:40 w którym ma się on odpalić.
+14:44 Chcemy, żeby ten scenariusz
+uruchamiał się automatycznie,
+14:47 na przykład codziennie o 7 rano albo wieczorem.
+14:54 W tym celu klikamy to pole SCHEDULING
+14:57 i tu możemy wybrać,
+czy chcemy, żeby to było w interwałach.
+15:01 Nie chcemy raczej interwałów.
+15:03 Chcemy, żeby wykonane to było
+po prostu raz dziennie albo np. codziennie.
+15:08 Klikamy Everyday i możemy wybrać godzinę.
+15:13 Ja może chcę w tym przypadku,
+żeby dostawać tego maila np. o godzinie 23.59,
+15:20 tak żebym rano mógł sobie go przeczytać o 7 rano.
+15:24 Ustawiam więc godzinę 23,
+15:29 klikam zapisz
+15:36 i aktywuję mój scenariusz.
+15:47 Klikam SCENARIOS
+15:51 i widzimy, że mój scenariusz już działa.
+15:54 Pozostałe scenariusze mam na razie wyłączone,
+15:57 w każdej chwili go mogę uruchomić klikając on/off
+i podejrzeć kiedy ten scenariusz się wykona.
+16:06 Jak widzicie, to działa.
+16:08 Każdego ranka,
+zanim jeszcze zacznę pracę,
+16:11 będę otrzymywał
+takie podsumowanie prosto na maila.
+16:15 Moi drodzy, na ile użyteczne
+jest wysyłanie sobie maila z podsumowaniem,
+16:20 kiedy mogę przejrzeć swój kalendarz –
+16:22 jest to oczywiście dyskusyjne.
+16:25 Tutaj chcemy pokazać Wam pewne możliwości,
+16:28 chciałem zaprezentować też,
+jakie są opcje w Make i jak to zrobić.
+16:33 Natomiast Wasza wyobraźnia
+i case'y biznesowe, mogą być zupełnie inne.
+16:39 Być może
+personalny mini-asystent wysyłający podsumowanie
+16:44 nie jest najlepszą alokacją zasobów.
+16:48 Ale na pewno możemy zrobić podobnego agenta,
+16:51 przepraszam,
+może nie nazywajmy tego jeszcze agentem,
+16:55 a prostym asystentem, dla całej organizacji.
+16:58 Możemy dopasować kalendarze,
+możemy dopasować użytkowników.
+17:02 Tak naprawdę ogranicza Was tylko kreatywność.
+17:05 Na pewno nie zawsze trzeba budować
+bardzo skomplikowanego agenta.
+17:11 Wystarczy czasem prosty workflow,
+który wykorzystuje modele językowe.
+17:17 Podsumuję.
+17:18 W ciągu tej lekcji przeszliśmy krótką,
+ale dosyć ciekawą drogę.
+17:21 Zobaczyliście, jak za pomocą cyfrowych klocków
+zbudować trzy użyteczne automatyzacje,
+17:27 które rozwiązują realne, codzienne problemy.
+17:30 Nauczyliście się,
+czym jest trigger i akcja,
+17:33 jak wpleść również sztuczną inteligencję
+i model językowy w nasz flow.
+17:38 Bariera wejścia do automatyzacji
+na pewno się obniżyła.
+17:43 Nie potrzebujecie zespołu aż tylu deweloperów,
+aby zbudować swoje automatyzacje.
+17:50 Potrzebujecie pomysłu i narzędzia,
+które pozwala łączyć kropki,
+17:54 a to wierzę, że już macie.
+17:56 I oczywiście pamiętajcie,
+to jest dopiero wierzchołek góry lodowej.
+18:00 Make.com pozwala na budowanie
+znacznie bardziej skomplikowanych systemów.
+18:04 Możecie dodawać warunki logiczne,
+18:06 które tak zwane routery,
+które działają jak jeśli wydarzy się X, zrób Y,
+18:12 a jeśli nie, zrób Z.
+18:14 Możecie łączyć się z dowolnymi aplikacjami
+za pomocą bardziej zaawansowanych tzw. webhooków
+18:19 albo zapisywać dane do innych baz danych.
+18:22 Możliwości są praktycznie nieograniczone.
+18:25 Ale chcę, żebyście wyszli z tej lekcji
+z jednym potężnym przekonaniem
+18:31 i żeby wasz dzisiejszy manifest dnia brzmiał,
+że już nigdy więcej nie mówcie, zrobię to ręcznie.
+18:39 Zanim poświęcicie czas
+na powtarzalną, nudną pracę,
+18:42 zadajcie sobie pytanie,
+czy mogę to zautomatyzować?
+18:46 Teraz wiecie,
+że w większości przypadków odpowiedź brzmi tak.
+18:50 Nie zawsze cały proces
+jest możliwy do automatyzacji,
+18:54 ale nawet fragment tego procesu,
+jeśli uda się zautomatyzować,
+18:58 to jest to duża oszczędność czasu.
+19:01 Ja dziękuję Wam dzisiaj bardzo za uwagę.
+19:04 Czas zacząć automatyzować.

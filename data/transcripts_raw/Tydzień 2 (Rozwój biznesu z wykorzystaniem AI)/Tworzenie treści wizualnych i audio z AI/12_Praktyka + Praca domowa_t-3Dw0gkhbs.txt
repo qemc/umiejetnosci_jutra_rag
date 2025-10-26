@@ -1,0 +1,99 @@
+00:06 Fajnie, fajnie, Kamil.
+00:07 Dużo opowiadasz, reklamujesz,
+zachęcasz, motywujesz, inspirujesz.
+00:12 Ale gdzie praktyka?
+00:14 Dobrze, że pytasz, bo właśnie teraz.
+00:17 Najpierw bardzo ważna rzecz.
+00:19 Gdybym miał pokazać każde narzędzie krok po kroku
+00:22 i zatrzymać się przy każdym ustawieniu,
+00:25 to taki kurs tylko o Audio AI i Eleven Labs
+00:29 mógłby trwać tygodniami.
+00:32 A ja chcę Cię
+przede wszystkim zarazić tym tematem,
+00:35 żebyś wiedział, że to nie jest
+fizyka kwantowa czy rzucenie Patronusa,
+00:40 tylko coś,
+co możesz wdrożyć naprawdę szybko i od ręki.
+00:45 A do zrozumienia szczegółowych ustawień
+i funkcjonalności posłuży nam Gemini.
+00:52 Po prostu każde narzędzie od Eleven Labs
+00:54 ma szczegółową dokumentację
+i świetne filmy instruktażowe na YouTube.
+01:00 I nawet ja, tak, ja też,
+01:03 gdy na przykład potrzebuję napisać system prompt,
+01:06 czyli osobowość mojego agenta w Conversational AI,
+01:09 to nie siedzę nad tym w samotności.
+01:12 Wrzucam link do dokumentacji w czat Gemini
+01:16 i proszę, na podstawie tej dokumentacji
+pomóż mi napisać system prompt,
+01:22 który będzie spełniał warunki.
+01:24 Gemini sprawdza dokumentację i mi odpisuje.
+01:28 Ja dopytuję,
+doprecyzowuję szczegóły.
+01:31 I finalną wersję system prompt
+wklejam do Conversational AI.
+01:36 Testuję, sprawdzam, wracam z uwagami
+do mojego wirtualnego copywritera Gemini
+01:43 i poprawiam.
+01:44 To może inny przykład.
+01:47 Chcesz wygenerować muzykę w Eleven Music,
+01:50 ale nie wiesz, jak trafnie opisać to,
+co słyszysz w swojej wyobraźni.
+01:55 Znajdź stronę
+z dokumentacją modelu muzycznego.
+01:59 Przejrzyj, jakie parametry możesz ustawić
+i porozmawiaj o tym z Gemini.
+02:05 Opisz mu,
+co pulsuje w Twoich uszach wyobraźni,
+02:09 a on pomoże Ci to przekształcić w dobry prompt.
+02:12 Taki, który nie tylko wygeneruje dźwięk,
+02:15 ale odda Twój pomysł w pełni.
+02:18 To właśnie jest ta magia.
+02:20 Połączenie narzędzia z Twoją kreatywnością.
+02:24 I to działa w jeden dzień, w jeden moment.
+02:28 Nie musisz być programistą,
+inżynierem, ani muzykiem z dyplomem.
+02:32 Musisz tylko chcieć spróbować
+i mieć odwagę zrobić pierwszy krok.
+02:38 Pamiętasz, gdy wspominałem
+o moim wystąpieniu na TEDx
+02:41 i tę zabawę z tajnym kodem?
+02:43 Czas to odświeżyć.
+02:45 Bo mam dla Ciebie coś ekstra.
+02:48 Kilka dni całkowitego, pełnego dostępu
+do wszystkich narzędzi Eleven Labs.
+02:54 Ale jest jeden haczyk.
+02:56 Taka jedna umowa.
+02:57 Napisz do mnie na Discordzie tajnym kodem.
+03:01 Nie mogę go zdradzić tutaj.
+03:03 Wiesz czemu...
+03:04 Jest tajny.
+03:06 W wiadomości napisz,
+co chcesz przetestować i w jaki sposób.
+03:11 Po testach podziel się efektami ze społecznością
+03:14 Umiejętności Jutra AI na Discordzie.
+03:18 I teraz najlepsze.
+03:19 Jeśli nie masz konkretnego pomysłu na testy,
+03:22 luz, ja Ci go teraz dam.
+03:25 Odezwij się do mnie
+po pełen dostęp do platformy Eleven Labs
+03:29 i przy pomocy modelu V3
+wygeneruj krótką scenkę.
+03:34 Dwie, trzy osoby w dialogu.
+03:37 Twoją interpretację fragmentu ulubionej książki.
+03:41 Może to być nawet coś tak klasycznego
+03:43 jak „Romeo, Romeo, czemu ty jesteś Romeo?”.
+03:47 Ale zrób to po swojemu.
+03:49 Może w wersji futurystycznej,
+albo komiksowej?
+03:53 Może jako rozmowę robotów?
+03:55 Albo jako dialog
+w barze w Los Angeles w 2050 roku?
+04:01 Pełna dowolność.
+04:02 Im bardziej odjechana interpretacja,
+04:05 tym większa szansa,
+że Twoja praca podbije serca całej społeczności.
+04:10 No to co, działamy?
+04:12 Pamiętaj – Tajny kod,
+04:14 wiadomość do mnie na Discordzie
+04:16 i jedziemy z kreatywnością.

@@ -1,0 +1,169 @@
+00:05 Cześć.
+00:06 W tej lekcji chciałem Ci pokazać
+kolejne rozwiązanie AI,
+00:09 które jest dostępne
+na Twoim koncie Google BigQuery,
+00:12 a konkretnie BigQuery data canvas.
+00:14 Jest to takie narzędzie,
+które ułatwi i pozwoli Ci włączyć dane,
+00:20 które masz w poszczególnych tabelach
+00:22 i na podstawie właśnie połączonych danych
+00:24 wyciągnąć informacje, których szukasz,
+a wszystko z pomocą AI.
+00:28 Brzmi świetnie?
+00:29 To przejdźmy w takim razie do praktyki.
+00:31 Jestem na moim koncie Google BigQuery
+00:34 i tutaj chciałbym teraz
+stworzyć właśnie nowy data canvas.
+00:38 W tym celu wybieram tutaj taką strzałeczkę
+na górze w tej mojej liście elementów
+00:43 i mogę wybrać opcję Data Canvas.
+00:47 Data Canvas to jest właśnie
+taki specjalny nowy panel graficzny,
+00:51 który w łatwy sposób z pomocą AI
+pomoże mi połączyć dane,
+00:55 które mam na przykład w różnych tabelach.
+00:57 Jeżeli po kliknięciu tego data canvas
+nie masz możliwości, nie widzisz takiego widoku,
+01:03 to prawdopodobnie
+trzeba kliknąć uruchom data canvas,
+01:06 czyli enable data canvas
+01:07 i po kliknięciu tego przycisku
+pojawi się taki panel,
+01:11 gdzie trzeba kilka razy
+kliknąć po prostu włącz, czyli enable
+01:14 i wtedy już będziemy
+do tego data canvas również mieli dostęp.
+01:18 Ok.
+01:20 Jestem w tym panelu – jak z niego korzystać?
+01:23 Na samym początku powinniśmy dodać
+tabele danych, z których chcemy skorzystać
+01:29 i wymyśliłem sobie taki przykład
+na podstawie tutaj właśnie
+01:33 moich tabel przykładowych e-commerce,
+że chciałbym wyciągnąć informację o tym,
+01:38 adresy e-mail użytkowników,
+01:41 którzy w historii mojego sklepu
+zrobili tylko jedno zamówienie.
+01:46 I chciałem np. później zrobić do nich
+jakąś kampanię e-mail marketingową.
+01:50 Jak mogę zobaczyć, mam tabelę orders.
+01:53 Tutaj ją sobie zobaczymy.
+02:02 Jak widzicie, mam tabelę orders,
+w której mam informacje o ID zamówienia,
+02:07 ID użytkownika,
+który wykonał to zamówienie,
+02:10 więc dzięki temu mogę wyciągnąć listę klientów,
+którzy wykonali tylko jedno zamówienie.
+02:16 Ale nie mam tu informacji o adresie e-mail.
+02:19 Adres e-mail mam w tabeli users,
+tylko tutaj z kolei nie mam pola user ID,
+02:23 ale mam pole ID,
+które jest tym samym, ale nazywa się inaczej.
+02:27 Właśnie dzięki data canvas
+będziemy mogli te dwie tabele ze sobą połączyć
+02:31 i wyciągnąć informacje, których potrzebujemy.
+02:33 Wracam więc do mojego Data Canvas.
+02:35 No i tutaj na samym początku
+muszę dodać te dwie tabele,
+02:38 czyli orders i users,
+z których będę chciał skorzystać.
+02:45 Na początek klikam DODAJ TABELĘ.
+02:48 Wyszukuję tutaj tabele, których potrzebuję
+02:51 albo mam również tutaj spis tabel,
+z których ostatnio korzystałem.
+02:54 Wybieram więc tabelę ORDERS
+i dostaję podgląd tej tabeli,
+02:58 tak jakbym ją sobie
+wyświetlał tutaj w Google BigQuery.
+03:02 I tutaj na samym dole,
+poniżej tej tabeli, mam kilka opcji,
+03:05 co mogę z tą tabelą zrobić.
+03:07 Mogę napisać query SQL,
+żeby jakieś dane tutaj wyciągnąć.
+03:10 Mogę tutaj poprosić AI o wykonywanie
+zaawansowanej analizy na podstawie tych danych,
+03:15 albo mogę połączyć tę tabelę
+właśnie z inną tabelą,
+03:18 co właśnie sobie teraz zrobimy.
+03:20 Klikam więc Join
+i wybieram tabelę, z którą chcę to połączyć.
+03:24 Nie ma tutaj tabeli USERS,
+bo nie jest ona jedną z tabel,
+03:28 które ostatnio wykorzystywałem,
+więc klikam Search for Tables
+03:32 i tutaj właśnie mogę wpisać moją tabelę USERS.
+03:38 Ważne jest to, że musiałem przełączyć się
+na publiczny zbiór danych
+03:42 i widzę, że tutaj mam właśnie
+tę opcję theLook eCommerce users,
+03:45 to jest ta tabela, zaznaczam ją, klikam OK.
+03:49 Jak widzicie, teraz mam te dwie tabele
+i mogę je tutaj połączyć.
+03:56 I teraz jak chciałbym je połączyć?
+03:58 Muszę to opisać właśnie tutaj językiem naturalnym
+04:01 i na podstawie tego
+AI napisze mi SQL łączącego te dwie tabele.
+04:06 Przejdźmy w takim razie
+do napisania odpowiedniego promptu.
+04:10 Napisałem prompt, który tutaj
+ma mi pomóc w otrzymaniu tego co potrzebuję,
+04:15 a mianowicie poprosiłem tutaj AI po to,
+04:19 żeby połączył tabelę orders dodając do niej
+informację o adresie e-mail użytkowników,
+04:24 łącząc użytkowników poprzez pole user ID oraz ID.
+04:28 I tutaj proszę go
+o wygenerowania odpowiedniego SQL.
+04:37 Dostałem informację tutaj, którą potrzebuję.
+04:41 No i teraz właśnie
+mogę uruchomić takie zapytanie SQL.
+04:51 W rezultacie dostaję tabelę właśnie zamówień
+wraz z adresem e-mail użytkowników
+04:58 i teraz na podstawie już takiej połączonej tabeli
+05:00 mogę zrobić kolejne zapytanie SQL po to,
+żeby wyciągnął mi informację o klientach,
+05:07 którzy zrobili
+tylko jedno zamówienie, wraz z adresem e-mail.
+05:12 Napisałem taki prompt.
+05:16 Potrzebuję adresów e-mail użytkowników, user ID,
+którzy zrobili tylko jedno zamówienie. Order ID.
+05:23 Usuwam to, co jest tutaj,
+05:25 po to,
+żeby wygenerował mi odpowiedni skrypt SQL-a
+05:28 i nie wstawiał go w to, co jest,
+tylko po prostu uzupełnił całą treść.
+05:35 Klikam Run.
+05:39 I w rezultacie
+dostałem adresy e-mail użytkowników,
+05:42 właśnie, którzy zrobili tylko jedno zamówienie
+i teraz mogę te adresy e-mail wykorzystać
+05:47 np. w moich działaniach e-mail marketingowych,
+czy marketing automation,
+05:50 żeby zachęcić ich do powrotu do mojego sklepu.
+05:54 Oprócz tego,
+w data canvas, oprócz łączenia danych,
+05:58 mogę również go poprosić
+o odpowiednią wizualizację danych,
+06:01 o zaawansowane analizy,
+06:03 o również wygenerowanie
+takich wniosków na podstawie danych.
+06:07 Oczywiście na podstawie tych danych,
+samych adresów e-mail, dużo wniosków nie otrzymam,
+06:11 ale na podstawie innych połączonych danych
+06:14 mógłbym poprosić
+o dodatkowe raporty, o wizualizacje,
+06:18 żeby dowiedzieć się,
+po prostu wyciągnąć z tych danych jak najwięcej.
+06:21 To czego ja głównie korzystam z data canvas,
+06:23 co jest tutaj najfajniejsze,
+to jest właśnie to łączenie poszczególnych tabel,
+06:27 po prostu wykonując zwykłe zapytanie SQL.
+06:29 Ale oczywiście pamiętajcie,
+że tabele najpierw musimy mieć tutaj
+06:33 już bezpośrednio dostępne w Google BigQuery.
+06:36 No dobra,
+tak właśnie wyglądało data canvas.
+06:38 Mam nadzieję,
+że to narzędzie Cię zainspirowało,
+06:41 podobało Ci się i że zachęciłem Cię
+do przetestowania go u siebie, na Twoich danych.

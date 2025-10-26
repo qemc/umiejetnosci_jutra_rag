@@ -1,0 +1,403 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Zastosowanie AI w Google BigQuery i SQL",
+    "video_name": "Conversational Analytics w Looker Studio.txt",
+    "chunks_number": 8,
+    "segments_source_count": 59
+  },
+  "chunking_config": {
+    "initial_segments": 59,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 85.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:25",
+      "text": "Witam Cię już w końcówce kursu o wykorzystaniu AI w SQL i BigQuery. Teraz chciałbym jednak trochę wyjść poza tą naszą bazę danych, którą mamy bezpośrednio w BigQuery, a pokazać Ci, jakie mamy możliwości wykorzystania AI do rozmowy z naszymi danymi. Wcześniej, już w kilku kursach, wspomniałem o takim narzędziu do wizualizacji danych, jak Looker Studio. Looker Studio jest darmowym narzędziem od Google, z którego możemy skorzystać po to właśnie, żeby zwizualizować sobie dane z różnych systemów, czy to Google Analytics, Google Adsów, czy innych podpiętych narzędzi, bo różnych konektorów do Google Studio jest całkiem sporo, ale jednym z głównych takich powodów w ogóle powstania i istnienia Looker Studio jest oczywiście wizualizacja danych bezpośrednio z naszych tabel Google BigQuery, po to, żeby te dane nie były w formie tabelarycznej, ale w różnych takich fajnych wykresach, które będą zdecydowanie czytelniejsze. Darmowa wersja Looker Studio zawiera wszystko to, czego potrzebujemy, ale nie daje nam jeszcze możliwości AI. Te otrzymujemy w płatnej wersji Looker Studio Pro, która po wykupieniu daje nam możliwość skorzystania z czegoś takiego jak analityki konwersacyjnej, czyli Conversational Analytics, czyli właśnie odpytywania naszych danych i tutaj rozmowy na podstawie naszych danych.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Witam Cię już w końcówce kursu o wykorzystaniu AI w SQL i BigQuery."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 22.0,
+          "text": "Teraz chciałbym jednak trochę wyjść poza tą naszą bazę danych, którą mamy bezpośrednio w BigQuery, a pokazać Ci, jakie mamy możliwości wykorzystania AI do rozmowy z naszymi danymi."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 28.0,
+          "text": "Wcześniej, już w kilku kursach, wspomniałem o takim narzędziu do wizualizacji danych, jak Looker Studio."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 60.0,
+          "text": "Looker Studio jest darmowym narzędziem od Google, z którego możemy skorzystać po to właśnie, żeby zwizualizować sobie dane z różnych systemów, czy to Google Analytics, Google Adsów, czy innych podpiętych narzędzi, bo różnych konektorów do Google Studio jest całkiem sporo, ale jednym z głównych takich powodów w ogóle powstania i istnienia Looker Studio jest oczywiście wizualizacja danych bezpośrednio z naszych tabel Google BigQuery, po to, żeby te dane nie były w formie tabelarycznej, ale w różnych takich fajnych wykresach, które będą zdecydowanie czytelniejsze."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 68.0,
+          "text": "Darmowa wersja Looker Studio zawiera wszystko to, czego potrzebujemy, ale nie daje nam jeszcze możliwości AI."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 85.0,
+          "text": "Te otrzymujemy w płatnej wersji Looker Studio Pro, która po wykupieniu daje nam możliwość skorzystania z czegoś takiego jak analityki konwersacyjnej, czyli Conversational Analytics, czyli właśnie odpytywania naszych danych i tutaj rozmowy na podstawie naszych danych."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 85.0,
+      "end_seconds": 173.0,
+      "start_time": "00:01:25",
+      "end_time": "00:02:53",
+      "text": "Jeżeli mamy właśnie wykupioną tę opcję PRO, to logując się na Looker Studio, po lewej stronie w menu dostanę takie dodatkowe zakładki, właśnie związane z tymi zaawansowanymi opcjami dostępnymi w płatnej wersji. I między innymi właśnie jedną z tych opcji jest analityka konwersacyjna. Przejdźmy więc w takim razie do zakładki właśnie analityka konwersacyjna. No i tutaj na samym początku dostaję prośbę o stworzenie nowego agenta, z którym będę prowadził konwersację, z którym będę rozmawiał na podstawie danych, które mu dostarczę. W tym celu klikam UTWÓRZ AGENTA. Najpierw oczywiście muszę go nazwać. Umiejętności jutra AI. Mogę dać krótkie omówienie, które pomoże użytkownikom zrozumienie do przeznaczenia tego agenta. To nie jest instrukcja, to nie jest prompt do AI, tylko to jest dla mnie instrukcja, opis tego, co to jest za agent. I teraz w kolejnym kroku wybieram dane, z których on ma skorzystać. Mogę oczywiście tutaj od razu dostaje dane, które są podpięte już bezpośrednio pod tego agenta. Mogę również go połączyć z innymi danymi. Mogę go połączyć z danymi, które są w Google BigQuery albo przesłać konkretny arkusz kalkulacyjny. Czyli na razie nie mogę korzystać z analityki konwersacyjnej, nawet mając to Looker Studio Pro, z naszymi danymi połączonymi z Google Analytics czy Google Ads.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 99.0,
+          "text": "Jeżeli mamy właśnie wykupioną tę opcję PRO, to logując się na Looker Studio, po lewej stronie w menu dostanę takie dodatkowe zakładki, właśnie związane z tymi zaawansowanymi opcjami dostępnymi w płatnej wersji."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 102.0,
+          "text": "I między innymi właśnie jedną z tych opcji jest analityka konwersacyjna."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 106.0,
+          "text": "Przejdźmy więc w takim razie do zakładki właśnie analityka konwersacyjna."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 116.0,
+          "text": "No i tutaj na samym początku dostaję prośbę o stworzenie nowego agenta, z którym będę prowadził konwersację, z którym będę rozmawiał na podstawie danych, które mu dostarczę."
+        },
+        {
+          "start_seconds": 116.0,
+          "end_seconds": 118.0,
+          "text": "W tym celu klikam UTWÓRZ AGENTA."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 121.0,
+          "text": "Najpierw oczywiście muszę go nazwać."
+        },
+        {
+          "start_seconds": 121.0,
+          "end_seconds": 122.0,
+          "text": "Umiejętności jutra AI."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 127.0,
+          "text": "Mogę dać krótkie omówienie, które pomoże użytkownikom zrozumienie do przeznaczenia tego agenta."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 142.0,
+          "text": "To nie jest instrukcja, to nie jest prompt do AI, tylko to jest dla mnie instrukcja, opis tego, co to jest za agent."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 146.0,
+          "text": "I teraz w kolejnym kroku wybieram dane, z których on ma skorzystać."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 152.0,
+          "text": "Mogę oczywiście tutaj od razu dostaje dane, które są podpięte już bezpośrednio pod tego agenta."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 156.0,
+          "text": "Mogę również go połączyć z innymi danymi."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 162.0,
+          "text": "Mogę go połączyć z danymi, które są w Google BigQuery albo przesłać konkretny arkusz kalkulacyjny."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 173.0,
+          "text": "Czyli na razie nie mogę korzystać z analityki konwersacyjnej, nawet mając to Looker Studio Pro, z naszymi danymi połączonymi z Google Analytics czy Google Ads."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 173.0,
+      "end_seconds": 256.0,
+      "start_time": "00:02:53",
+      "end_time": "00:04:16",
+      "text": "Mogę to robić na podstawie danych dostępnych w BigQuery, gdzie tam mogę mieć dane przesyłane właśnie z Google Analytics i BigQuery. Takie małe obejście, ale właśnie tutaj wybierając moje dane, loguję się do mojego konta BigQuery i tutaj mam dostęp do moich projektów i mogę dodać mój projekt, na podstawie którego będę chciał z systemem porozmawiać. Na przykład właśnie dane o Google Adsach albo dane o moich klientach CRM. Jak widzicie mogę dodać tylko jedno źródło danych do jednego agenta, z którym będę chciał porozmawiać. I coś takiego agenta mogę sobie zapisać. I teraz przechodząc, mogę rozpocząć oczywiście z takim agentem rozmowę, odpytując go o dane, jakie znajdują się tutaj bezpośrednio w mojej tabeli. Na przykład na samym początku mogę go poprosić, żeby opowiedział mi o danych, które mu udostępniłem. W tej chwili mam informację, że dane, które ma dostępne, obejmują okres z całego roku 2024, jaki był całkowity koszt tutaj działań w Google Adsach, jaka była całkowita liczba wyświetleń, całkowita liczba kliknięć i ile było konwersji i wartość konwersji. Czyli on mi podsumował tutaj wszystkie dane, które są dostępne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 180.0,
+          "text": "Mogę to robić na podstawie danych dostępnych w BigQuery, gdzie tam mogę mieć dane przesyłane właśnie z Google Analytics i BigQuery."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 197.0,
+          "text": "Takie małe obejście, ale właśnie tutaj wybierając moje dane, loguję się do mojego konta BigQuery i tutaj mam dostęp do moich projektów i mogę dodać mój projekt, na podstawie którego będę chciał z systemem porozmawiać."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 201.0,
+          "text": "Na przykład właśnie dane o Google Adsach albo dane o moich klientach CRM."
+        },
+        {
+          "start_seconds": 201.0,
+          "end_seconds": 208.0,
+          "text": "Jak widzicie mogę dodać tylko jedno źródło danych do jednego agenta, z którym będę chciał porozmawiać."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 212.0,
+          "text": "I coś takiego agenta mogę sobie zapisać."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 224.0,
+          "text": "I teraz przechodząc, mogę rozpocząć oczywiście z takim agentem rozmowę, odpytując go o dane, jakie znajdują się tutaj bezpośrednio w mojej tabeli."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 231.0,
+          "text": "Na przykład na samym początku mogę go poprosić, żeby opowiedział mi o danych, które mu udostępniłem."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 252.0,
+          "text": "W tej chwili mam informację, że dane, które ma dostępne, obejmują okres z całego roku 2024, jaki był całkowity koszt tutaj działań w Google Adsach, jaka była całkowita liczba wyświetleń, całkowita liczba kliknięć i ile było konwersji i wartość konwersji."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 256.0,
+          "text": "Czyli on mi podsumował tutaj wszystkie dane, które są dostępne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 256.0,
+      "end_seconds": 344.0,
+      "start_time": "00:04:16",
+      "end_time": "00:05:44",
+      "text": "Mogę go w takim razie zapytać, np. czy masz informacje o kampaniach tutaj w Google Ads? Tak, tutaj pokazał mi wszystkie nazwy kampanii, które są w tym zbiorze danych. To jest testowy zbiór danych, czyli nazwy kampanii są po prostu z numerkami, ale jak najbardziej ma takie informacje. Analizując, skoro system ma informacje o moich kampaniach, to mogę go na przykład zapytać, które kampanie przyniosły najwięcej konwersji. Pisząc takie zapytanie, po chwili otrzymam odpowiedź. Odpowiedź otrzymuję tutaj akurat w języku, częściowo w języku polskim, częściowo w języku angielskim. Tutaj to narzędzie jest bardziej nastawione na język angielski, nie wszystko jeszcze jest tutaj przetłumaczone, ale jeżeli nie mamy problemu z angielskim, to też nie będziemy mieć problemu z odczytem tych danych. Mam tutaj informację właśnie o nazwie moich kampanii i sumie konwersji jaką wygenerowały. Jest to również przedstawione tutaj w formie takiego wykresu słupkowego i widzę, tutaj mam spis takich właśnie pięciu najważniejszych moich kampanii, które przyniosły najwięcej konwersji ze wszystkich danych, które mam. Mogę teraz odpytywać ten zbiór danych o to, o różne statystyki i różne wartości, i prosić też tutaj tego agenta o to, żeby przygotował mi odpowiednie wizualizacje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 264.0,
+          "text": "Mogę go w takim razie zapytać, np. czy masz informacje o kampaniach tutaj w Google Ads?"
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 270.0,
+          "text": "Tak, tutaj pokazał mi wszystkie nazwy kampanii, które są w tym zbiorze danych."
+        },
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 276.0,
+          "text": "To jest testowy zbiór danych, czyli nazwy kampanii są po prostu z numerkami, ale jak najbardziej ma takie informacje."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 286.0,
+          "text": "Analizując, skoro system ma informacje o moich kampaniach, to mogę go na przykład zapytać, które kampanie przyniosły najwięcej konwersji."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 290.0,
+          "text": "Pisząc takie zapytanie, po chwili otrzymam odpowiedź."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 296.0,
+          "text": "Odpowiedź otrzymuję tutaj akurat w języku, częściowo w języku polskim, częściowo w języku angielskim."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 306.0,
+          "text": "Tutaj to narzędzie jest bardziej nastawione na język angielski, nie wszystko jeszcze jest tutaj przetłumaczone, ale jeżeli nie mamy problemu z angielskim, to też nie będziemy mieć problemu z odczytem tych danych."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 313.0,
+          "text": "Mam tutaj informację właśnie o nazwie moich kampanii i sumie konwersji jaką wygenerowały."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 331.0,
+          "text": "Jest to również przedstawione tutaj w formie takiego wykresu słupkowego i widzę, tutaj mam spis takich właśnie pięciu najważniejszych moich kampanii, które przyniosły najwięcej konwersji ze wszystkich danych, które mam."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 344.0,
+          "text": "Mogę teraz odpytywać ten zbiór danych o to, o różne statystyki i różne wartości, i prosić też tutaj tego agenta o to, żeby przygotował mi odpowiednie wizualizacje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 344.0,
+      "end_seconds": 416.0,
+      "start_time": "00:05:44",
+      "end_time": "00:06:56",
+      "text": "Ale chcę zwrócić tutaj uwagę na kilka rzeczy. Po pierwsze, może się zdarzyć, że zadamy mu pytanie, a on nie będzie znał na nie odpowiedzi, bo na przykład nie będzie miał dostępu do odpowiedniego pola albo nie będzie wiedział, że dane pole za coś odpowiada, ponieważ dane do tego, żeby dobrze skorzystać z tej analityki konwersacyjnej, powinny być odpowiednio opisane, czyli powinien mieć to description, najlepiej jeszcze z przykładami, żeby właśnie system AI wiedział, jak dane pole zinterpretować i które pole powinien wykorzystać tutaj w naszej odpowiedzi. Druga rzecz, na którą chciałem zwrócić uwagę, to jest to, że za każdym razem, kiedy my tutaj zapytamy właśnie AI o jakieś nasze dane, to pod spodem, jak możecie zauważyć, jak tutaj jest generowana odpowiedź, system wykonuje zapytanie SQL, po to, żeby wyciągnąć odpowiednie informacje. I to zapytanie SQL jest generowane na naszym koncie BigQuery, z naszego projektu rozliczeniowego. To znaczy, że jeżeli podepniemy bardzo duże źródło danych i będziemy bardzo mocno je odpytywać, na przykład kilka godzin rozmawiać z tym agentem, to może się okazać, że w tym momencie przekroczymy już ten darmowy limit przeprocesowania danych i każde kolejne odpytywanie będzie generowało dodatkowe koszty.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 348.0,
+          "text": "Ale chcę zwrócić tutaj uwagę na kilka rzeczy."
+        },
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 374.0,
+          "text": "Po pierwsze, może się zdarzyć, że zadamy mu pytanie, a on nie będzie znał na nie odpowiedzi, bo na przykład nie będzie miał dostępu do odpowiedniego pola albo nie będzie wiedział, że dane pole za coś odpowiada, ponieważ dane do tego, żeby dobrze skorzystać z tej analityki konwersacyjnej, powinny być odpowiednio opisane, czyli powinien mieć to description, najlepiej jeszcze z przykładami, żeby właśnie system AI wiedział, jak dane pole zinterpretować i które pole powinien wykorzystać tutaj w naszej odpowiedzi."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 391.0,
+          "text": "Druga rzecz, na którą chciałem zwrócić uwagę, to jest to, że za każdym razem, kiedy my tutaj zapytamy właśnie AI o jakieś nasze dane, to pod spodem, jak możecie zauważyć, jak tutaj jest generowana odpowiedź, system wykonuje zapytanie SQL, po to, żeby wyciągnąć odpowiednie informacje."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 398.0,
+          "text": "I to zapytanie SQL jest generowane na naszym koncie BigQuery, z naszego projektu rozliczeniowego."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 416.0,
+          "text": "To znaczy, że jeżeli podepniemy bardzo duże źródło danych i będziemy bardzo mocno je odpytywać, na przykład kilka godzin rozmawiać z tym agentem, to może się okazać, że w tym momencie przekroczymy już ten darmowy limit przeprocesowania danych i każde kolejne odpytywanie będzie generowało dodatkowe koszty."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 416.0,
+      "end_seconds": 491.0,
+      "start_time": "00:06:56",
+      "end_time": "00:08:11",
+      "text": "Nie widzimy tutaj, korzystając z tego agenta bezpośrednio w Looker Studio Pro, nie widzimy, ile danych on przeprocesował w danym zapytaniu, więc po prostu po jakimś czasie należy najpierw wejść na konto Google BigQuery i sprawdzić, ile tych danych zostało przeprocesowanych, żeby nie zacząć ponosić tutaj żadnych dodatkowych kosztów. Albo po prostu nie na siłę, nie wykorzystywać za bardzo tego rozwiązania, zwłaszcza jeżeli mamy bardzo, bardzo duże zbiory danych, albo co innego, może inaczej, powinniśmy mieć specjalnie przygotowane tabele, takie lekkie, których odpytywanie nie zajmuje jakby nam dużo tego transferu, tego przeprocesowania danych i wtedy nie będzie problemu z korzystaniem z analityki konwersacyjnej. Zachęcam do przetestowania tego rozwiązania, jednak znowu przypominam, jest to dostępne tylko w wersji płatnej, jeżeli z niej będziemy chcieli skorzystać, więc nie jest to rozwiązanie dostępne jeszcze dla wszystkich, aczkolwiek prawdopodobnie, być może, kto wie, w przyszłości się to zmieni, ponieważ tutaj wiem, że ta agentowość i w ogóle rozmawianie z danymi, będzie coraz istotniejsze w kontekście analityki internetowej i kto wie, być może w Looker Studio Pro również zostanie to udostępnione szerszej publiczności.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 436.0,
+          "text": "Nie widzimy tutaj, korzystając z tego agenta bezpośrednio w Looker Studio Pro, nie widzimy, ile danych on przeprocesował w danym zapytaniu, więc po prostu po jakimś czasie należy najpierw wejść na konto Google BigQuery i sprawdzić, ile tych danych zostało przeprocesowanych, żeby nie zacząć ponosić tutaj żadnych dodatkowych kosztów."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 460.0,
+          "text": "Albo po prostu nie na siłę, nie wykorzystywać za bardzo tego rozwiązania, zwłaszcza jeżeli mamy bardzo, bardzo duże zbiory danych, albo co innego, może inaczej, powinniśmy mieć specjalnie przygotowane tabele, takie lekkie, których odpytywanie nie zajmuje jakby nam dużo tego transferu, tego przeprocesowania danych i wtedy nie będzie problemu z korzystaniem z analityki konwersacyjnej."
+        },
+        {
+          "start_seconds": 460.0,
+          "end_seconds": 491.0,
+          "text": "Zachęcam do przetestowania tego rozwiązania, jednak znowu przypominam, jest to dostępne tylko w wersji płatnej, jeżeli z niej będziemy chcieli skorzystać, więc nie jest to rozwiązanie dostępne jeszcze dla wszystkich, aczkolwiek prawdopodobnie, być może, kto wie, w przyszłości się to zmieni, ponieważ tutaj wiem, że ta agentowość i w ogóle rozmawianie z danymi, będzie coraz istotniejsze w kontekście analityki internetowej i kto wie, być może w Looker Studio Pro również zostanie to udostępnione szerszej publiczności."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 491.0,
+      "end_seconds": 575.0,
+      "start_time": "00:08:11",
+      "end_time": "00:09:35",
+      "text": "Na razie do testowania, jeżeli ktoś ma tego dostęp i chce za takie rozwiązanie płacić i tutaj pobawić się z tym rozmawianiem, to śmiało, można, tylko znowu przypominam, podłączamy tylko dane z Google BigQuery i znowu, te dane nie powinny być za duże, żebyśmy przypadkiem nie zaczęli ponosić jakichś dodatkowych kosztów, związanych z generowaniem zapytań SQL. I tak właśnie doszliśmy do podsumowania. Gratuluję przejścia całego kursu wykorzystania AI w SQL i Google BigQuery. Podsumowując trochę, na samym początku powiedzieliśmy sobie, czy w ogóle SQL i BigQuery jest dla Ciebie i czy powinieneś, powinnaś się go uczyć. Następnie pokazałem Ci, jak możesz skorzystać z pomocy właśnie czata, czy to Gemini czy jakiegokolwiek innego, w pisaniu zapytania SQL czy w nauce SQL-a, jeżeli Cię to interesuje i w tym kierunku chcesz się rozwijać. Później zajrzeliśmy bezpośrednio do Google BigQuery i tam pokazałem ci, jak działa ten wbudowany Gemini i tam też możemy pisać po prostu naszym zwykłym językiem, co chcemy osiągnąć i on to zmienia, ten nasz język właśnie w zapytania SQL, które później generują nam odpowiedź. Później przeszliśmy sobie do pokazania, czym jest BigQuery data canvas i jak możemy to wykorzystać do łączenia np. informacji właśnie z kilku tabel, znowu z wykorzystaniem AI, czyli pisząc prompty za pomocą naszego języka, które później są zmieniane na język SQL.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 491.0,
+          "end_seconds": 513.0,
+          "text": "Na razie do testowania, jeżeli ktoś ma tego dostęp i chce za takie rozwiązanie płacić i tutaj pobawić się z tym rozmawianiem, to śmiało, można, tylko znowu przypominam, podłączamy tylko dane z Google BigQuery i znowu, te dane nie powinny być za duże, żebyśmy przypadkiem nie zaczęli ponosić jakichś dodatkowych kosztów, związanych z generowaniem zapytań SQL."
+        },
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 516.0,
+          "text": "I tak właśnie doszliśmy do podsumowania."
+        },
+        {
+          "start_seconds": 516.0,
+          "end_seconds": 522.0,
+          "text": "Gratuluję przejścia całego kursu wykorzystania AI w SQL i Google BigQuery."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 530.0,
+          "text": "Podsumowując trochę, na samym początku powiedzieliśmy sobie, czy w ogóle SQL i BigQuery jest dla Ciebie i czy powinieneś, powinnaś się go uczyć."
+        },
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 543.0,
+          "text": "Następnie pokazałem Ci, jak możesz skorzystać z pomocy właśnie czata, czy to Gemini czy jakiegokolwiek innego, w pisaniu zapytania SQL czy w nauce SQL-a, jeżeli Cię to interesuje i w tym kierunku chcesz się rozwijać."
+        },
+        {
+          "start_seconds": 543.0,
+          "end_seconds": 559.0,
+          "text": "Później zajrzeliśmy bezpośrednio do Google BigQuery i tam pokazałem ci, jak działa ten wbudowany Gemini i tam też możemy pisać po prostu naszym zwykłym językiem, co chcemy osiągnąć i on to zmienia, ten nasz język właśnie w zapytania SQL, które później generują nam odpowiedź."
+        },
+        {
+          "start_seconds": 559.0,
+          "end_seconds": 575.0,
+          "text": "Później przeszliśmy sobie do pokazania, czym jest BigQuery data canvas i jak możemy to wykorzystać do łączenia np. informacji właśnie z kilku tabel, znowu z wykorzystaniem AI, czyli pisząc prompty za pomocą naszego języka, które później są zmieniane na język SQL."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 575.0,
+      "end_seconds": 618.0,
+      "start_time": "00:09:35",
+      "end_time": "00:10:18",
+      "text": "No i na końcu jeszcze taką wisienką na torcie, pokazałem Ci tę analitykę konwersacyjną, która dopiero się rozwija, ale bardzo szybko się rozwija i też warto śledzić, w którym kierunku będzie to szło i jak szybko będziemy mogli z tego skorzystać na naszych danych. Mam nadzieję, że teraz czy SQL czy to BigQuery, nie jest dla Ciebie takie straszne i trochę to udało mi się odczarować, zwłaszcza z pomocą AI. To co, jeżeli masz jakieś pytania, to śmiało zapraszam Cię na Discorda albo na mojego LinkedIn. Pisz, chętnie pomogę, a póki co trzymam kciuki za Twoją naukę i właśnie zagłębianie się w ten świat danych w BigQuery. Dzięki i do zobaczenia. Cześć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 575.0,
+          "end_seconds": 590.0,
+          "text": "No i na końcu jeszcze taką wisienką na torcie, pokazałem Ci tę analitykę konwersacyjną, która dopiero się rozwija, ale bardzo szybko się rozwija i też warto śledzić, w którym kierunku będzie to szło i jak szybko będziemy mogli z tego skorzystać na naszych danych."
+        },
+        {
+          "start_seconds": 590.0,
+          "end_seconds": 601.0,
+          "text": "Mam nadzieję, że teraz czy SQL czy to BigQuery, nie jest dla Ciebie takie straszne i trochę to udało mi się odczarować, zwłaszcza z pomocą AI."
+        },
+        {
+          "start_seconds": 601.0,
+          "end_seconds": 606.0,
+          "text": "To co, jeżeli masz jakieś pytania, to śmiało zapraszam Cię na Discorda albo na mojego LinkedIn."
+        },
+        {
+          "start_seconds": 606.0,
+          "end_seconds": 613.0,
+          "text": "Pisz, chętnie pomogę, a póki co trzymam kciuki za Twoją naukę i właśnie zagłębianie się w ten świat danych w BigQuery."
+        },
+        {
+          "start_seconds": 613.0,
+          "end_seconds": 618.0,
+          "text": "Dzięki i do zobaczenia. Cześć."
+        }
+      ]
+    }
+  ]
+}

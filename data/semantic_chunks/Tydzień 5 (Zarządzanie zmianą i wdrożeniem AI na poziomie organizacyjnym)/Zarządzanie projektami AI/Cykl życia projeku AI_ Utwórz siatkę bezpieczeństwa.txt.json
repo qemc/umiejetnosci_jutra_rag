@@ -1,0 +1,202 @@
+{
+  "metadata": {
+    "week": "Tydzień 5 (Zarządzanie zmianą i wdrożeniem AI na poziomie organizacyjnym)",
+    "lesson": "Zarządzanie projektami AI",
+    "video_name": "Cykl życia projeku AI_ Utwórz siatkę bezpieczeństwa.txt",
+    "chunks_number": 2,
+    "segments_source_count": 32
+  },
+  "chunking_config": {
+    "initial_segments": 32,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:35",
+      "text": "Budowanie modelu AI to nie tylko kwestia danych i algorytmów. To również zarządzanie ryzykiem. AI może działać dobrze w warunkach testowych, ale co się stanie, gdy zacznie podejmować decyzje w rzeczywistości? Błędy w AI mogą kosztować. Czasem pieniądze, czasem reputację, a w niektórych przypadkach nawet ludzkie życie. Dlatego zanim wdrożymy model, musimy stworzyć tzw. siatkę bezpieczeństwa, która pozwoli nam kontrolować jego działanie i zminimalizować ryzyko błędnych decyzji. Wyobraźcie sobie lekarza, który przekazuje pacjentowi diagnozę, ale zamiast samemu analizować wyniki badań, korzysta z systemu AI, który sugeruje możliwe schorzenia. Model został wytrenowany na milionach przypadków, a jego skuteczność jest wysoka. Czy oznacza to, że lekarz może bezrefleksyjnie przekazać pacjentowi wynik od AI? Oczywiście, że nie. To właśnie przykład siatki bezpieczeństwa, w której człowiek pozostaje ostatecznym decydentem. AI może sugerować diagnozę, ale to lekarz bierze odpowiedzialność za jej potwierdzenie, konsultuje się z pacjentem i podejmuje decyzję o leczeniu. W sytuacjach, gdzie stawką jest ludzkie zdrowie i życie, AI nie może działać autonomicznie. Potrzebna jest kontrola eksperta. Nie każdy system AI wymaga tak ścisłej kontroli. Wyobraźmy sobie inny przypadek. Automatyczne podpowiedzi w czacie. AI analizuje kontekst rozmowy i sugeruje użytkownikowi gotowe odpowiedzi. Nawet jeśli czasem system się pomyli i nie zrozumie intencji, konsekwencje są niewielkie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 9.0,
+          "text": "Budowanie modelu AI to nie tylko kwestia danych i algorytmów."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 11.0,
+          "text": "To również zarządzanie ryzykiem."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 18.0,
+          "text": "AI może działać dobrze w warunkach testowych, ale co się stanie, gdy zacznie podejmować decyzje w rzeczywistości?"
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 20.0,
+          "text": "Błędy w AI mogą kosztować."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 25.0,
+          "text": "Czasem pieniądze, czasem reputację, a w niektórych przypadkach nawet ludzkie życie."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 35.0,
+          "text": "Dlatego zanim wdrożymy model, musimy stworzyć tzw. siatkę bezpieczeństwa, która pozwoli nam kontrolować jego działanie i zminimalizować ryzyko błędnych decyzji."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 44.0,
+          "text": "Wyobraźcie sobie lekarza, który przekazuje pacjentowi diagnozę, ale zamiast samemu analizować wyniki badań, korzysta z systemu AI, który sugeruje możliwe schorzenia."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 49.0,
+          "text": "Model został wytrenowany na milionach przypadków, a jego skuteczność jest wysoka."
+        },
+        {
+          "start_seconds": 49.0,
+          "end_seconds": 55.0,
+          "text": "Czy oznacza to, że lekarz może bezrefleksyjnie przekazać pacjentowi wynik od AI?"
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 56.0,
+          "text": "Oczywiście, że nie."
+        },
+        {
+          "start_seconds": 56.0,
+          "end_seconds": 61.0,
+          "text": "To właśnie przykład siatki bezpieczeństwa, w której człowiek pozostaje ostatecznym decydentem."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 69.0,
+          "text": "AI może sugerować diagnozę, ale to lekarz bierze odpowiedzialność za jej potwierdzenie, konsultuje się z pacjentem i podejmuje decyzję o leczeniu."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 74.0,
+          "text": "W sytuacjach, gdzie stawką jest ludzkie zdrowie i życie, AI nie może działać autonomicznie."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 78.0,
+          "text": "Potrzebna jest kontrola eksperta."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 81.0,
+          "text": "Nie każdy system AI wymaga tak ścisłej kontroli."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 83.0,
+          "text": "Wyobraźmy sobie inny przypadek."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 85.0,
+          "text": "Automatyczne podpowiedzi w czacie."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 90.0,
+          "text": "AI analizuje kontekst rozmowy i sugeruje użytkownikowi gotowe odpowiedzi."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 95.0,
+          "text": "Nawet jeśli czasem system się pomyli i nie zrozumie intencji, konsekwencje są niewielkie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 176.0,
+      "start_time": "00:01:35",
+      "end_time": "00:02:56",
+      "text": "Użytkownik po prostu zignoruje sugestie i wpisze własną wiadomość. Dlatego tak ważne jest dopasowanie poziomu nadzoru do wagi decyzji, jakie podejmuje AI. Wykorzystujemy do tego matrycę ryzyka AI, która pomaga określić, kiedy model może działać samodzielnie, a kiedy konieczna jest interwencja człowieka. Jeśli mamy wysoką stawkę i niską dokładność, model powinien jedynie sugerować decyzje, a człowiek powinien je zatwierdzać. AI przewiduje, którzy pacjenci mogą źle zareagować na lek, ale lekarz musi potwierdzić każdą zmianę w terapii. Gdy stawka jest wysoka, ale model jest bardzo dokładny, możemy pozwolić mu działać nieco bardziej autonomicznie, ale nadal pod okiem człowieka. Systemy wykrywające oszustwa finansowe w bankach. AI może wskazywać i blokować podejrzane transakcje, ale to analityk nadal weryfikuje je przed zamrożeniem konta. Z kolei, gdy stawka jest niska i dokładność modelu niewielka, najlepiej całkowicie zignorować wyniki AI i polegać na ludziach. Tak dzieje się np. w przypadku systemów, które próbują odpowiadać na komentarze w social media, ale często błędnie interpretują ton wypowiedzi. Jeśli jednak stawka jest niska, a dokładność wysoka, możemy w pełni zautomatyzować proces. Przykład? AI, który rekomenduje utwory w serwisach streamingowych. Nawet jeśli model się pomyli, użytkownik po prostu pominie dany utwór.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 100.0,
+          "text": "Użytkownik po prostu zignoruje sugestie i wpisze własną wiadomość."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 106.0,
+          "text": "Dlatego tak ważne jest dopasowanie poziomu nadzoru do wagi decyzji, jakie podejmuje AI."
+        },
+        {
+          "start_seconds": 106.0,
+          "end_seconds": 115.0,
+          "text": "Wykorzystujemy do tego matrycę ryzyka AI, która pomaga określić, kiedy model może działać samodzielnie, a kiedy konieczna jest interwencja człowieka."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 123.0,
+          "text": "Jeśli mamy wysoką stawkę i niską dokładność, model powinien jedynie sugerować decyzje, a człowiek powinien je zatwierdzać."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 129.0,
+          "text": "AI przewiduje, którzy pacjenci mogą źle zareagować na lek, ale lekarz musi potwierdzić każdą zmianę w terapii."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 138.0,
+          "text": "Gdy stawka jest wysoka, ale model jest bardzo dokładny, możemy pozwolić mu działać nieco bardziej autonomicznie, ale nadal pod okiem człowieka."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 140.0,
+          "text": "Systemy wykrywające oszustwa finansowe w bankach."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 147.0,
+          "text": "AI może wskazywać i blokować podejrzane transakcje, ale to analityk nadal weryfikuje je przed zamrożeniem konta."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 154.0,
+          "text": "Z kolei, gdy stawka jest niska i dokładność modelu niewielka, najlepiej całkowicie zignorować wyniki AI i polegać na ludziach."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 162.0,
+          "text": "Tak dzieje się np. w przypadku systemów, które próbują odpowiadać na komentarze w social media, ale często błędnie interpretują ton wypowiedzi."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 167.0,
+          "text": "Jeśli jednak stawka jest niska, a dokładność wysoka, możemy w pełni zautomatyzować proces."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 171.0,
+          "text": "Przykład? AI, który rekomenduje utwory w serwisach streamingowych."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 176.0,
+          "text": "Nawet jeśli model się pomyli, użytkownik po prostu pominie dany utwór."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+00:06 Zgłosił się do nas potencjalny klient.
+00:09 Zadzwoniliśmy do niego – nie odebrał.
+00:11 Wysłaliśmy maila – nie odpowiedział.
+00:13 Co możemy zrobić dalej?
+00:16 Powinniśmy dalej próbować się z nim skontaktować.
+00:19 Ale załóżmy, że chodzi o sytuację,
+w której nie możemy się do kogoś dodzwonić
+00:24 albo po prostu nie mamy czyjegoś numeru telefonu.
+00:28 Chcielibyśmy się komuś przypomnieć,
+ponowić prośbę o kontakt,
+00:32 ale chcemy to zrobić w ładny sposób,
+00:36 tak, żeby to nie były
+suche wiadomości z pytaniem o to,
+00:40 czy w najbliższych dniach
+uda nam się złapać na krótką rozmowę.
+00:44 To jest kolejne miejsce,
+w którym AI przychodzi nam z pomocą
+00:48 i w Gemini możemy stworzyć takiego Gema,
+00:51 który będzie dla nas tworzył szablony wiadomości,
+00:56 szablony follow-upów dopasowane do kontekstu.
+00:59 Najpierw zobaczmy,
+jak taki Gem działa w praktyce,
+01:05 a następnie pokażę Ci,
+jak możesz go samodzielnie stworzyć u siebie.
+01:09 Ten Gem,
+którego chcę Ci pokazać,
+01:12 może działać na dwa sposoby.
+01:14 Możesz wkleić do niego adres
+strony internetowej, w której pracujesz,
+01:20 tak, żeby on wiedział w imieniu jakiej firmy
+te wiadomości będą wysyłane.
+01:27 I co następuje potem?
+01:31 No to taki Gem tworzy wiadomości,
+które pasują do twojej firmy.
+01:36 Powiedzmy,
+że to są wiadomości dosyć uniwersalne,
+01:39 takie, że jeżeli pracujesz w tej firmie,
+01:41 to możesz za pomocą takiej wiadomości
+01:44 potencjalnego klienta follow-upować.
+01:48 Ja tego Gema ustawiłem tak,
+żeby on przygotował kilka follow-upów,
+01:53 ale to też jest coś,
+co możesz dostosować pod siebie.
+01:56 Jeżeli chcesz wysyłać trzy follow-upy,
+możesz trzy follow-upy,
+01:59 jeżeli chcesz dziesięć,
+to możesz dziesięć,
+02:01 przy czym ja polecam działać w taki sposób,
+02:04 że jeżeli chcesz mieć trzy dobre follow-upy,
+02:07 no to poproś AI o przygotowanie pięciu,
+02:10 tak żebyś mógł sobie wybrać te,
+które najbardziej Ci pasują.
+02:15 No i załóżmy,
+że jestem handlowcem w firmie Casbeg,
+02:18 potrzebowałem mieć takie szablony wiadomości,
+02:20 które mógłbym potem
+wysyłać do potencjalnych klientów,
+02:23 no ale pociągnijmy to jeszcze krok dalej.
+02:26 Nie każda firma,
+z którą rozmawiamy jest taka sama,
+02:29 nie każde okoliczności są takie same,
+więc wiele rzeczy w sprzedaży,
+02:34 w tym m.in. szablony wiadomości,
+można dostosować pod konkretne okoliczności.
+02:39 No i załóżmy,
+że zgłosiła się do mnie firma SEO Przyszłości.
+02:45 Firma SEO Przyszłości,
+02:47 ona nie istnieje,
+to jest agencja marketingowa,
+02:50 którą sobie wymyśliliśmy na potrzeby tego kursu,
+02:53 żeby móc w takich sytuacjach
+operować właśnie na konkretnym przykładzie.
+02:59 I poprosiliśmy tego Gema,
+żeby te szablony wiadomości pasowały do tego,
+03:07 że rozmawiamy właśnie z tą firmą.
+03:11 AI właśnie to zrobiło.
+03:14 Możemy to jeszcze bardziej dostosowywać,
+03:16 na przykład wspomnieć o tym,
+03:18 że z tego co wiemy,
+03:20 to w tej branży,
+w której ta firma pracuje,
+03:24 jesień to intensywny sezon targowy
+03:27 albo że zauważyliśmy
+na stronie internetowej tej firmy to,
+03:30 że często pracują
+z branżą budowlaną albo z branżą e-commerce.
+03:33 Cały taki kontekst możemy wrzucić do AI
+i w ten sposób te szablony wiadomości,
+03:38 mimo tego, że są szablony,
+03:40 będą bardzo mocno pasowały
+do konkretnej sytuacji,
+03:44 do rozmów z daną firmą.
+03:48 I teraz pokażę Ci, w jaki sposób
+takiego Gema możesz stworzyć u siebie.
+03:55 Wchodzimy w tę sekcję,
+w której w Gemini są Gemy.
+04:01 To jest ten Gem,
+którego ja stworzyłem.
+04:04 Wejdę w ustawienia tego Gema.
+04:07 I możemy napisać,
+że oczekujemy od tego Gema szablonów follow-upów,
+04:15 że jest dla nas ok,
+że w niektórych miejscach będą sekcje,
+04:20 które będzie ręcznie uzupełniał handlowiec.
+04:24 Możemy tutaj wspomnieć o tym,
+co chcemy widzieć w takich wiadomościach,
+04:29 czego nie chcemy widzieć,
+04:31 czego nie chcemy unikać,
+04:35 czyli wszystko to,
+co chciałbyś widzieć w swoich wiadomościach,
+04:39 o wszystkim tym możesz tutaj wspomnieć.
+04:43 Można też takiego Gema
+zasilić dodatkowym kontekstem,
+04:47 czyli ja w tym przypadku
+04:53 wrzuciłem tutaj takie dokładniejsze instrukcje,
+04:57 co powinno być w pierwszej wiadomości.
+04:59 Pokazałem przykład takiej,
+szablon takiej wiadomości,
+05:03 a następnie wypełniony szablon.
+05:04 Opisałem w jakich sytuacjach
+taki szablon można stosować.
+05:08 To jest bardzo cenny wsad dla AI.
+05:11 Oprócz tego dodałem kilka przykładów z życia,
+05:14 żeby też AI wiedziało,
+co ja rozumiem jako dobry follow-up,
+05:19 czym on się powinien cechować,
+jak on przede wszystkim wygląda w praktyce.
+05:22 I w ten sposób możesz stworzyć takiego Gema,
+05:26 który będzie
+tworzył dla ciebie szablony follow-upów
+05:30 służące temu,
+żeby umówić się z kimś na rozmowę handlową.
+05:34 Będziesz go mógł dostosowywać do siebie.
+05:37 To, co jeszcze warto tutaj zrobić,
+to warto go zasilić jeszcze większym kontekstem.
+05:42 Np. jeżeli pracowałeś nad swoją buyer personą
+05:46 albo wypracowaliście mocne strony waszej firmy,
+05:50 jakieś wyróżniki, opis branży,
+opis segmentów klienta,
+05:54 wszystko to można tutaj wrzucić.
+05:57 W ten sposób te wiadomości
+będą dużo mocniej pasowały do waszej firmy.
+06:05 I w ten sposób doprowadzicie do tego,
+06:07 że będziecie do potencjalnych klientów
+06:09 wysyłali follow-upy,
+które będą unikalne, które będą ładne,
+06:14 ale nie będziecie musieli
+każdego z nich pisać od początku ręcznie.

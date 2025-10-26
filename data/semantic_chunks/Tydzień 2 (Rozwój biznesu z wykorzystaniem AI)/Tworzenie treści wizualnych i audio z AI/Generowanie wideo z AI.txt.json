@@ -1,0 +1,1000 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Generowanie wideo z AI.txt",
+    "chunks_number": 15,
+    "segments_source_count": 163
+  },
+  "chunking_config": {
+    "initial_segments": 163,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "Pomyślcie o własnych doświadczeniach z mediami społecznościowymi. Kiedy ostatni raz zatrzymaliście się dłużej przy jakimś poście? Myślę, że duża szansa, że to był właśnie materiał video. I nie jest to przypadek. Nasze mózgi są tak zaprogramowane, by zwracać szczególną uwagę na ruch, dźwięk i dynamiczną narrację. To wszystko łączy się w materiale wideo. Ale wiem, co teraz myślicie. Ale ja nie mam budżetu na profesjonalną produkcję wideo. Nie jestem dobry w występowaniu przed kamerą. I właśnie dlatego jesteśmy tutaj. Bo dzięki AI tworzenie materiałów wideo stało się dostępne dla każdego. Dziś pokażę Wam, jak wykorzystać tę technologię, by Wasze historie ożyły w formie wideo, bez potrzeby wielkich budżetów czy specjalistycznej wiedzy technicznej. Dzięki temu jesteśmy też w stanie obniżyć koszty produkcji filmowych, bo możemy przetestować jak cały film czy reklama będzie wcześniej wyglądała i na planie filmowym skupimy się na produkcji właściwych ujęć. Pamiętacie schemat tworzenia obrazu, o którym mówiliśmy wcześniej? Te same zasady będą nam służyć w tworzeniu wideo. Ale teraz dodamy do nich ruch. To jak przejście od czytania książki do oglądania filmu. Te same historie nabierają nowego wymiaru.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Pomyślcie o własnych doświadczeniach z mediami społecznościowymi."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 14.0,
+          "text": "Kiedy ostatni raz zatrzymaliście się dłużej przy jakimś poście?"
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 19.0,
+          "text": "Myślę, że duża szansa, że to był właśnie materiał video."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 20.0,
+          "text": "I nie jest to przypadek."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 29.0,
+          "text": "Nasze mózgi są tak zaprogramowane, by zwracać szczególną uwagę na ruch, dźwięk i dynamiczną narrację."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 32.0,
+          "text": "To wszystko łączy się w materiale wideo."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 34.0,
+          "text": "Ale wiem, co teraz myślicie."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 38.0,
+          "text": "Ale ja nie mam budżetu na profesjonalną produkcję wideo."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 41.0,
+          "text": "Nie jestem dobry w występowaniu przed kamerą."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 45.0,
+          "text": "I właśnie dlatego jesteśmy tutaj."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 50.0,
+          "text": "Bo dzięki AI tworzenie materiałów wideo stało się dostępne dla każdego."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 61.0,
+          "text": "Dziś pokażę Wam, jak wykorzystać tę technologię, by Wasze historie ożyły w formie wideo, bez potrzeby wielkich budżetów czy specjalistycznej wiedzy technicznej."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 75.0,
+          "text": "Dzięki temu jesteśmy też w stanie obniżyć koszty produkcji filmowych, bo możemy przetestować jak cały film czy reklama będzie wcześniej wyglądała i na planie filmowym skupimy się na produkcji właściwych ujęć."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 80.0,
+          "text": "Pamiętacie schemat tworzenia obrazu, o którym mówiliśmy wcześniej?"
+        },
+        {
+          "start_seconds": 80.0,
+          "end_seconds": 84.0,
+          "text": "Te same zasady będą nam służyć w tworzeniu wideo."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 87.0,
+          "text": "Ale teraz dodamy do nich ruch."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 91.0,
+          "text": "To jak przejście od czytania książki do oglądania filmu."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 94.0,
+          "text": "Te same historie nabierają nowego wymiaru."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:01",
+      "text": "A w przypadku VEO 3, oprócz samego ruchu, mamy też możliwość, aby wygenerować dźwięk. Tu widzicie jedno z ujęć, które stworzyłem w VEO 2 na potrzeby filmu o akcjach specjalnych, który będzie można obejrzeć w Muzeum II Wojny Światowej w Gdańsku. Później do tego filmu w postprodukcji dźwiękowiec pracował nad efektami dźwiękowymi. A w zapowiedzi do nowego cyklu programu, korzystając już z VEO 3, mogłem całość wygenerować z dźwiękiem. To co? Idziemy za głosem Stevena Spielberga? Jesteście gotowi przestać marzyć i zacząć tworzyć? Pokażę Wam, jak w kilku prostych krokach zamienić pomysły w materiały wideo. Najnowszy model od Google do generowania wideo to VEO 3. Model ten daje jedne z najbardziej realistycznych i zgodnych z promptem animacji. Chcąc z niego skorzystać, mamy kilka możliwości. Od najprostszej, czyli skorzystanie z Gemini, które znacie już z poprzednich lekcji. Włączenie przycisku film przełącza czat w tryb generowania wideo. Drugim miejscem jest platforma Flow, która niewiele różni się od typowej platformy do generowania wideo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 109.0,
+          "text": "A w przypadku VEO 3, oprócz samego ruchu, mamy też możliwość, aby wygenerować dźwięk."
+        },
+        {
+          "start_seconds": 109.0,
+          "end_seconds": 120.0,
+          "text": "Tu widzicie jedno z ujęć, które stworzyłem w VEO 2 na potrzeby filmu o akcjach specjalnych, który będzie można obejrzeć w Muzeum II Wojny Światowej w Gdańsku."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 126.0,
+          "text": "Później do tego filmu w postprodukcji dźwiękowiec pracował nad efektami dźwiękowymi."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 135.0,
+          "text": "A w zapowiedzi do nowego cyklu programu, korzystając już z VEO 3, mogłem całość wygenerować z dźwiękiem."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 138.0,
+          "text": "To co? Idziemy za głosem Stevena Spielberga?"
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 141.0,
+          "text": "Jesteście gotowi przestać marzyć i zacząć tworzyć?"
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 148.0,
+          "text": "Pokażę Wam, jak w kilku prostych krokach zamienić pomysły w materiały wideo."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 152.0,
+          "text": "Najnowszy model od Google do generowania wideo to VEO 3."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 158.0,
+          "text": "Model ten daje jedne z najbardziej realistycznych i zgodnych z promptem animacji."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 161.0,
+          "text": "Chcąc z niego skorzystać, mamy kilka możliwości."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 168.0,
+          "text": "Od najprostszej, czyli skorzystanie z Gemini, które znacie już z poprzednich lekcji."
+        },
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 173.0,
+          "text": "Włączenie przycisku film przełącza czat w tryb generowania wideo."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 181.0,
+          "text": "Drugim miejscem jest platforma Flow, która niewiele różni się od typowej platformy do generowania wideo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 268.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:28",
+      "text": "Pozwala wybrać w jakiej formie chcesz generować wideo. O tym opowiem szerzej później. Oraz okno do wpisywania promptów. Mamy też Flow TV, w którym możemy obejrzeć materiały wygenerowane przez innych i inspirować się ich promptami. Kolejną platformą jest AI Studio, która udostępnia szereg funkcji, jak tryb porównywania modeli, streaming w czasie rzeczywistym, czy generowanie obrazów, dźwięków oraz wideo przez VEO. W AI Studio mamy możliwość ustawienia czasu generowania wideo, ustawienia formatu, czy też wpisanie promptu negatywnego, czyli tego, czego nie chcemy, aby było generowane w wideo. Kolejną platformą i najbardziej zaawansowaną jest Vertex, o którym dowiecie się w kolejnych lekcjach. Mamy dostęp do różnych narzędzi, z których część jest darmowa, a część jest płatna. Jak możecie zauważyć, podobnie jak przy generowaniu obrazu, najlepszą formą komunikacji z modelem jest używanie struktury promptu. Pozwala to uporządkować informacje, które mają być przekazane do modelu. Podstawowym elementem jest podmiot, czyli kto lub co jest centralnym punktem sceny. Precyzja jest tutaj kluczowa. Zamiast pies, lepiej napisać szczeniak rasy golden retriever.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 185.0,
+          "text": "Pozwala wybrać w jakiej formie chcesz generować wideo."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 187.0,
+          "text": "O tym opowiem szerzej później."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 190.0,
+          "text": "Oraz okno do wpisywania promptów."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 198.0,
+          "text": "Mamy też Flow TV, w którym możemy obejrzeć materiały wygenerowane przez innych i inspirować się ich promptami."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 214.0,
+          "text": "Kolejną platformą jest AI Studio, która udostępnia szereg funkcji, jak tryb porównywania modeli, streaming w czasie rzeczywistym, czy generowanie obrazów, dźwięków oraz wideo przez VEO."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 227.0,
+          "text": "W AI Studio mamy możliwość ustawienia czasu generowania wideo, ustawienia formatu, czy też wpisanie promptu negatywnego, czyli tego, czego nie chcemy, aby było generowane w wideo."
+        },
+        {
+          "start_seconds": 227.0,
+          "end_seconds": 234.0,
+          "text": "Kolejną platformą i najbardziej zaawansowaną jest Vertex, o którym dowiecie się w kolejnych lekcjach."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 240.0,
+          "text": "Mamy dostęp do różnych narzędzi, z których część jest darmowa, a część jest płatna."
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 248.0,
+          "text": "Jak możecie zauważyć, podobnie jak przy generowaniu obrazu, najlepszą formą komunikacji z modelem jest używanie struktury promptu."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 254.0,
+          "text": "Pozwala to uporządkować informacje, które mają być przekazane do modelu."
+        },
+        {
+          "start_seconds": 254.0,
+          "end_seconds": 261.0,
+          "text": "Podstawowym elementem jest podmiot, czyli kto lub co jest centralnym punktem sceny."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 264.0,
+          "text": "Precyzja jest tutaj kluczowa."
+        },
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 268.0,
+          "text": "Zamiast pies, lepiej napisać szczeniak rasy golden retriever."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 268.0,
+      "end_seconds": 357.0,
+      "start_time": "00:04:28",
+      "end_time": "00:05:57",
+      "text": "W reklamie może to być elegancki srebrny samochód sportowy lub kobieta po trzydziestce z rudymi włosami. Kolejnym elementem jest sama akcja, która ma się dziać na naszej animacji. Co robi nasz podmiot? Używaj jasnych, dynamicznych czasowników. Szczeniak macha ogonem. Samochód pędzi krętą nadmorską drogą. Akcja nadaje scenie narracyjny impet i odróżnia prompt wideo od promptu graficznego. Scena, czyli gdzie rozgrywa się cała akcja. Czy jest to na ośnieżonym terenie, czy w oświetlonym neonami cyberpunkowym mieście o północy. Kontekst pomaga modelowi zrozumieć atmosferę i otoczenie. Z jakiej perspektywy filmowana jest scena? Ujęcie z niskiego kąta sprawia, że postać wydaje się potężniejsza. Ujęcie z lotu ptaka pokazuje skalę. Zbliżenie podkreśla detale. Dynamiczne ruchy kamery, jak najazd czy panoramowanie, ujęcie śledzące, dodają energii i profesjonalizmu. Kolejnym punktem jest sam styl i estetyka. Jaki jest ogólny wygląd? Używaj odniesień stylistycznych, podobnie jak przy grafice. Styl kinowy, film 35 mm, anime, może fotorealistyczny. No i też określ oświetlenie. Czy ma być to właśnie złota godzina, czy jakieś ciepłe tony.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 276.0,
+          "text": "W reklamie może to być elegancki srebrny samochód sportowy lub kobieta po trzydziestce z rudymi włosami."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 281.0,
+          "text": "Kolejnym elementem jest sama akcja, która ma się dziać na naszej animacji."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 284.0,
+          "text": "Co robi nasz podmiot?"
+        },
+        {
+          "start_seconds": 284.0,
+          "end_seconds": 286.0,
+          "text": "Używaj jasnych, dynamicznych czasowników."
+        },
+        {
+          "start_seconds": 286.0,
+          "end_seconds": 288.0,
+          "text": "Szczeniak macha ogonem."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 290.0,
+          "text": "Samochód pędzi krętą nadmorską drogą."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 297.0,
+          "text": "Akcja nadaje scenie narracyjny impet i odróżnia prompt wideo od promptu graficznego."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 301.0,
+          "text": "Scena, czyli gdzie rozgrywa się cała akcja."
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 309.0,
+          "text": "Czy jest to na ośnieżonym terenie, czy w oświetlonym neonami cyberpunkowym mieście o północy."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 314.0,
+          "text": "Kontekst pomaga modelowi zrozumieć atmosferę i otoczenie."
+        },
+        {
+          "start_seconds": 314.0,
+          "end_seconds": 317.0,
+          "text": "Z jakiej perspektywy filmowana jest scena?"
+        },
+        {
+          "start_seconds": 317.0,
+          "end_seconds": 321.0,
+          "text": "Ujęcie z niskiego kąta sprawia, że postać wydaje się potężniejsza."
+        },
+        {
+          "start_seconds": 321.0,
+          "end_seconds": 324.0,
+          "text": "Ujęcie z lotu ptaka pokazuje skalę."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 326.0,
+          "text": "Zbliżenie podkreśla detale."
+        },
+        {
+          "start_seconds": 326.0,
+          "end_seconds": 335.0,
+          "text": "Dynamiczne ruchy kamery, jak najazd czy panoramowanie, ujęcie śledzące, dodają energii i profesjonalizmu."
+        },
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 338.0,
+          "text": "Kolejnym punktem jest sam styl i estetyka."
+        },
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 340.0,
+          "text": "Jaki jest ogólny wygląd?"
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 344.0,
+          "text": "Używaj odniesień stylistycznych, podobnie jak przy grafice."
+        },
+        {
+          "start_seconds": 344.0,
+          "end_seconds": 350.0,
+          "text": "Styl kinowy, film 35 mm, anime, może fotorealistyczny."
+        },
+        {
+          "start_seconds": 350.0,
+          "end_seconds": 352.0,
+          "text": "No i też określ oświetlenie."
+        },
+        {
+          "start_seconds": 352.0,
+          "end_seconds": 357.0,
+          "text": "Czy ma być to właśnie złota godzina, czy jakieś ciepłe tony."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 357.0,
+      "end_seconds": 446.0,
+      "start_time": "00:05:57",
+      "end_time": "00:07:26",
+      "text": "No i opcjonalnie dźwięk. Można określić dialogi. Mężczyzna mówi: „gdzie jest królik?”, efekty dźwiękowe, że np. w tle słychać plusk wody lub muzykę. Zaawansowane modele właśnie takie jak VEO 3 potrafią generować dźwięk natywnie, włączając w to precyzyjną synchronizację ust. Pamiętacie zasady dotyczące tworzenia obrazów? To tutaj one są rozbudowane o dodatkowe elementy. Mianowicie właśnie ruch kamery, czyli cała akcja oraz w przypadku VEO 3 jest to dźwięk. Bardzo popularne jest tworzenie wszelakich materiałów wideo w formie wywiadów czy vlogów. Spróbujmy zrobić coś takiego na początek. Wpisujemy nasz rozbudowany prompt. Generowanie materiałów video z reguły trwa dłużej niż samych zdjęć, ponieważ modele muszą wygenerować około 25 klatek na każdą sekundę. I mamy wygenerowany już materiał wideo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 360.0,
+          "text": "No i opcjonalnie dźwięk."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 362.0,
+          "text": "Można określić dialogi."
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 369.0,
+          "text": "Mężczyzna mówi: „gdzie jest królik?”, efekty dźwiękowe, że np. w tle słychać plusk wody lub muzykę."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 379.0,
+          "text": "Zaawansowane modele właśnie takie jak VEO 3 potrafią generować dźwięk natywnie, włączając w to precyzyjną synchronizację ust."
+        },
+        {
+          "start_seconds": 379.0,
+          "end_seconds": 382.0,
+          "text": "Pamiętacie zasady dotyczące tworzenia obrazów?"
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 385.0,
+          "text": "To tutaj one są rozbudowane o dodatkowe elementy."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 392.0,
+          "text": "Mianowicie właśnie ruch kamery, czyli cała akcja oraz w przypadku VEO 3 jest to dźwięk."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 397.0,
+          "text": "Bardzo popularne jest tworzenie wszelakich materiałów wideo w formie wywiadów czy vlogów."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 404.0,
+          "text": "Spróbujmy zrobić coś takiego na początek."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 425.0,
+          "text": "Wpisujemy nasz rozbudowany prompt."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 440.0,
+          "text": "Generowanie materiałów video z reguły trwa dłużej niż samych zdjęć, ponieważ modele muszą wygenerować około 25 klatek na każdą sekundę."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 446.0,
+          "text": "I mamy wygenerowany już materiał wideo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 446.0,
+      "end_seconds": 530.0,
+      "start_time": "00:07:26",
+      "end_time": "00:08:50",
+      "text": "Welcome back to Yeti Adventures. Today we're learning how to prompt. W ten sposób poznaliście pierwszą technikę generowania materiałów wideo. Przy generowaniu animacji wyróżniamy trzy możliwości. To jest właśnie text to video, czyli wystarczy wprowadzić odpowiedni prompt tekstowy, aby wygenerować materiał wideo. Ten tryb potrafi dostarczyć bardzo ciekawe efekty. Jednak nie mamy nad nim zbytniej kontroli, jak to finalnie będzie wyglądało. Dlatego najlepiej jest to wykorzystywać do materiałów ogólnych, bez wyraźnego kontekstu. Takich, co pojawiają się jako przerywniki albo jakieś dodatkowe tło. No i mamy tutaj możliwość wykorzystania różnych ruchów kamery. Możemy poruszać w prawo-lewo, możemy zrobić właśnie panoramę, możemy poruszyć kamerę po orbicie, możemy przybliżyć, czyli push in, albo crane, czyli podnieść nasz obraz do góry albo do dołu. Pierwszy materiał tekstu video mamy już za sobą, to chodźmy dalej. Image to video, czyli gdy chcemy poruszyć nasze zdjęcie lub przez nas wygenerowany obraz. Daje nam to większą kontrolę nad tym, jak będzie faktycznie wyglądał film. Użyjemy wygenerowanego naszego obrazu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 446.0,
+          "end_seconds": 451.0,
+          "text": "Welcome back to Yeti Adventures."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 453.0,
+          "text": "Today we're learning how to prompt."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 458.0,
+          "text": "W ten sposób poznaliście pierwszą technikę generowania materiałów wideo."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 462.0,
+          "text": "Przy generowaniu animacji wyróżniamy trzy możliwości."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 470.0,
+          "text": "To jest właśnie text to video, czyli wystarczy wprowadzić odpowiedni prompt tekstowy, aby wygenerować materiał wideo."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 473.0,
+          "text": "Ten tryb potrafi dostarczyć bardzo ciekawe efekty."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 478.0,
+          "text": "Jednak nie mamy nad nim zbytniej kontroli, jak to finalnie będzie wyglądało."
+        },
+        {
+          "start_seconds": 478.0,
+          "end_seconds": 484.0,
+          "text": "Dlatego najlepiej jest to wykorzystywać do materiałów ogólnych, bez wyraźnego kontekstu."
+        },
+        {
+          "start_seconds": 484.0,
+          "end_seconds": 488.0,
+          "text": "Takich, co pojawiają się jako przerywniki albo jakieś dodatkowe tło."
+        },
+        {
+          "start_seconds": 488.0,
+          "end_seconds": 492.0,
+          "text": "No i mamy tutaj możliwość wykorzystania różnych ruchów kamery."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 510.0,
+          "text": "Możemy poruszać w prawo-lewo, możemy zrobić właśnie panoramę, możemy poruszyć kamerę po orbicie, możemy przybliżyć, czyli push in, albo crane, czyli podnieść nasz obraz do góry albo do dołu."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 515.0,
+          "text": "Pierwszy materiał tekstu video mamy już za sobą, to chodźmy dalej."
+        },
+        {
+          "start_seconds": 515.0,
+          "end_seconds": 522.0,
+          "text": "Image to video, czyli gdy chcemy poruszyć nasze zdjęcie lub przez nas wygenerowany obraz."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 527.0,
+          "text": "Daje nam to większą kontrolę nad tym, jak będzie faktycznie wyglądał film."
+        },
+        {
+          "start_seconds": 527.0,
+          "end_seconds": 530.0,
+          "text": "Użyjemy wygenerowanego naszego obrazu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 530.0,
+      "end_seconds": 615.0,
+      "start_time": "00:08:50",
+      "end_time": "00:10:15",
+      "text": "Prześlemy sobie nasze zdjęcie lodów. Wgraliśmy zdjęcie i teraz wpisujemy prompt. I dostaliśmy dwie propozycje materiałów wideo. No w tym drugim zjedzenie całej kulki lodów to odważnie. Wykorzystanie obrazu referencyjnego pomaga precyzyjnie określić pożądany styl wizualny, kolorystykę i atmosferę generowanego wideo. To upraszcza nam promptowanie materiałów wideo i generuje animacje na bazie czy to naszego zdjęcia, czy grafiki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 561.0,
+          "text": "Prześlemy sobie nasze zdjęcie lodów."
+        },
+        {
+          "start_seconds": 561.0,
+          "end_seconds": 586.0,
+          "text": "Wgraliśmy zdjęcie i teraz wpisujemy prompt."
+        },
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 594.0,
+          "text": "I dostaliśmy dwie propozycje materiałów wideo."
+        },
+        {
+          "start_seconds": 594.0,
+          "end_seconds": 598.0,
+          "text": "No w tym drugim zjedzenie całej kulki lodów to odważnie."
+        },
+        {
+          "start_seconds": 598.0,
+          "end_seconds": 608.0,
+          "text": "Wykorzystanie obrazu referencyjnego pomaga precyzyjnie określić pożądany styl wizualny, kolorystykę i atmosferę generowanego wideo."
+        },
+        {
+          "start_seconds": 608.0,
+          "end_seconds": 615.0,
+          "text": "To upraszcza nam promptowanie materiałów wideo i generuje animacje na bazie czy to naszego zdjęcia, czy grafiki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 615.0,
+      "end_seconds": 703.0,
+      "start_time": "00:10:15",
+      "end_time": "00:11:43",
+      "text": "I mamy tutaj dwie możliwości, czyli ustawienie tylko pierwszej klatki i dalej już model sam dopasowuje ruch, a drugi to jest dodanie pierwszej i ostatniej klatki. Dzięki temu model będzie się starał dopasować przejście pomiędzy poszczególnymi klatkami. Do tego najczęściej wykorzystuję narzędzie Luma Dream Machine. W narzędziu Luma tworzymy swój nowy board, do tego żeby wgrać zdjęcia. I tu wybierzmy jedno ujęcie z góry, drugie ujęcie już na wprost psa. I potrzebujemy, żeby stworzył nam wideo, tak więc zobaczymy, co się wydarzy. Narzędzie Luma też ma bardzo dużo podpowiedzi do ruchów kamery, tak więc możecie się inspirować po prostu wybierając obraz z reprezentacją ruchu. Ale w naszym wypadku zależało nam, aby było czyste przejście pomiędzy dwoma zdjęciami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 615.0,
+          "end_seconds": 628.0,
+          "text": "I mamy tutaj dwie możliwości, czyli ustawienie tylko pierwszej klatki i dalej już model sam dopasowuje ruch, a drugi to jest dodanie pierwszej i ostatniej klatki."
+        },
+        {
+          "start_seconds": 628.0,
+          "end_seconds": 634.0,
+          "text": "Dzięki temu model będzie się starał dopasować przejście pomiędzy poszczególnymi klatkami."
+        },
+        {
+          "start_seconds": 634.0,
+          "end_seconds": 639.0,
+          "text": "Do tego najczęściej wykorzystuję narzędzie Luma Dream Machine."
+        },
+        {
+          "start_seconds": 639.0,
+          "end_seconds": 649.0,
+          "text": "W narzędziu Luma tworzymy swój nowy board, do tego żeby wgrać zdjęcia."
+        },
+        {
+          "start_seconds": 649.0,
+          "end_seconds": 662.0,
+          "text": "I tu wybierzmy jedno ujęcie z góry, drugie ujęcie już na wprost psa."
+        },
+        {
+          "start_seconds": 662.0,
+          "end_seconds": 676.0,
+          "text": "I potrzebujemy, żeby stworzył nam wideo, tak więc zobaczymy, co się wydarzy."
+        },
+        {
+          "start_seconds": 676.0,
+          "end_seconds": 691.0,
+          "text": "Narzędzie Luma też ma bardzo dużo podpowiedzi do ruchów kamery, tak więc możecie się inspirować po prostu wybierając obraz z reprezentacją ruchu."
+        },
+        {
+          "start_seconds": 691.0,
+          "end_seconds": 703.0,
+          "text": "Ale w naszym wypadku zależało nam, aby było czyste przejście pomiędzy dwoma zdjęciami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 703.0,
+      "end_seconds": 771.0,
+      "start_time": "00:11:43",
+      "end_time": "00:12:51",
+      "text": "Tutaj też możecie zauważyć, jak model pracuje nad wydobyciem szczegółów – to co pokazywałem wam przy grafice. I dostaliśmy już materiały wideo. Dodatkową możliwością w przypadku np. Veo, jest opisanie na obrazku, jak ma dokładnie poruszać się cała animacja. Wystarczy użyć chociażby Paint'a czy Canvy do tego, a następnie wprowadzić prosty prompt, aby stworzyć konkretną animację. Zwróćcie uwagę, że na obrazie nie ma kibica po prawej stronie. Dopiero pojawia się w opisie i już model to odczytał i go wygenerował w odpowiednim czasie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 703.0,
+          "end_seconds": 721.0,
+          "text": "Tutaj też możecie zauważyć, jak model pracuje nad wydobyciem szczegółów – to co pokazywałem wam przy grafice."
+        },
+        {
+          "start_seconds": 721.0,
+          "end_seconds": 739.0,
+          "text": "I dostaliśmy już materiały wideo."
+        },
+        {
+          "start_seconds": 739.0,
+          "end_seconds": 748.0,
+          "text": "Dodatkową możliwością w przypadku np. Veo, jest opisanie na obrazku, jak ma dokładnie poruszać się cała animacja."
+        },
+        {
+          "start_seconds": 748.0,
+          "end_seconds": 758.0,
+          "text": "Wystarczy użyć chociażby Paint'a czy Canvy do tego, a następnie wprowadzić prosty prompt, aby stworzyć konkretną animację."
+        },
+        {
+          "start_seconds": 758.0,
+          "end_seconds": 763.0,
+          "text": "Zwróćcie uwagę, że na obrazie nie ma kibica po prawej stronie."
+        },
+        {
+          "start_seconds": 763.0,
+          "end_seconds": 771.0,
+          "text": "Dopiero pojawia się w opisie i już model to odczytał i go wygenerował w odpowiednim czasie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 771.0,
+      "end_seconds": 856.0,
+      "start_time": "00:12:51",
+      "end_time": "00:14:16",
+      "text": "Kolejnym protipem jest wpisywanie promptu na grafikę, oznaczając obszary, które chcemy, aby się zmieniły. I teraz wpisujemy prosty prompt. No i widzicie, w animacji pojawił się nasz kibic, którego nie było na grafice, a był opisany w prompcie. Zobaczmy jeszcze drugą naszą propozycję. W tym miejscu chciałbym pokazać Wam narzędzie, które ma w sobie wbudowany cały szereg najróżniejszych ruchów kamery oraz efektów specjalnych. Jest to Higgsfield. Dzięki temu możemy z naszego filmu wyciąć klatkę i dalej kontynuować film z wybranym efektem lub mixem kilku efektów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 771.0,
+          "end_seconds": 794.0,
+          "text": "Kolejnym protipem jest wpisywanie promptu na grafikę, oznaczając obszary, które chcemy, aby się zmieniły."
+        },
+        {
+          "start_seconds": 794.0,
+          "end_seconds": 814.0,
+          "text": "I teraz wpisujemy prosty prompt."
+        },
+        {
+          "start_seconds": 814.0,
+          "end_seconds": 824.0,
+          "text": "No i widzicie, w animacji pojawił się nasz kibic, którego nie było na grafice, a był opisany w prompcie."
+        },
+        {
+          "start_seconds": 824.0,
+          "end_seconds": 833.0,
+          "text": "Zobaczmy jeszcze drugą naszą propozycję."
+        },
+        {
+          "start_seconds": 833.0,
+          "end_seconds": 843.0,
+          "text": "W tym miejscu chciałbym pokazać Wam narzędzie, które ma w sobie wbudowany cały szereg najróżniejszych ruchów kamery oraz efektów specjalnych."
+        },
+        {
+          "start_seconds": 843.0,
+          "end_seconds": 845.0,
+          "text": "Jest to Higgsfield."
+        },
+        {
+          "start_seconds": 845.0,
+          "end_seconds": 856.0,
+          "text": "Dzięki temu możemy z naszego filmu wyciąć klatkę i dalej kontynuować film z wybranym efektem lub mixem kilku efektów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 856.0,
+      "end_seconds": 938.0,
+      "start_time": "00:14:16",
+      "end_time": "00:15:38",
+      "text": "Bardzo ciekawym narzędziem jest Higgsfield, który daje nam mnóstwo różnych typów ruchów kamer, takich bardziej złożonych, czy też efektów do generowania w wideo. Wystarczy, że damy swoje zdjęcie i wybierzemy sobie któryś z dostępnych, przygotowanych efektów. Jak widzicie mamy wybuchy, mamy rozpływający się metal, niczym bohater z terminatora. No i w ten sposób wybrałem, gdy tworzyłem materiał dla Umiejętności Jutra, to wgrałem ostatnią klatkę i dorobiłem dodatkowy ruch dookoła kadru. I trzecim sposobem jest video to video. W tym wypadku mamy cały szereg narzędzi i funkcji, które oferują modyfikację gotowych nagrań. Pozwala to na zmianę stylu, atmosfery czy charakteru materiału wideo, przy zachowaniu jego oryginalnej dynamiki ruchu. To wszystko możemy np. przetestować we wcześniej pokazanym narzędziu, czyli Luma Dream Machine.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 856.0,
+          "end_seconds": 871.0,
+          "text": "Bardzo ciekawym narzędziem jest Higgsfield, który daje nam mnóstwo różnych typów ruchów kamer, takich bardziej złożonych, czy też efektów do generowania w wideo."
+        },
+        {
+          "start_seconds": 871.0,
+          "end_seconds": 881.0,
+          "text": "Wystarczy, że damy swoje zdjęcie i wybierzemy sobie któryś z dostępnych, przygotowanych efektów."
+        },
+        {
+          "start_seconds": 881.0,
+          "end_seconds": 891.0,
+          "text": "Jak widzicie mamy wybuchy, mamy rozpływający się metal, niczym bohater z terminatora."
+        },
+        {
+          "start_seconds": 891.0,
+          "end_seconds": 911.0,
+          "text": "No i w ten sposób wybrałem, gdy tworzyłem materiał dla Umiejętności Jutra, to wgrałem ostatnią klatkę i dorobiłem dodatkowy ruch dookoła kadru."
+        },
+        {
+          "start_seconds": 911.0,
+          "end_seconds": 915.0,
+          "text": "I trzecim sposobem jest video to video."
+        },
+        {
+          "start_seconds": 915.0,
+          "end_seconds": 922.0,
+          "text": "W tym wypadku mamy cały szereg narzędzi i funkcji, które oferują modyfikację gotowych nagrań."
+        },
+        {
+          "start_seconds": 922.0,
+          "end_seconds": 932.0,
+          "text": "Pozwala to na zmianę stylu, atmosfery czy charakteru materiału wideo, przy zachowaniu jego oryginalnej dynamiki ruchu."
+        },
+        {
+          "start_seconds": 932.0,
+          "end_seconds": 938.0,
+          "text": "To wszystko możemy np. przetestować we wcześniej pokazanym narzędziu, czyli Luma Dream Machine."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 938.0,
+      "end_seconds": 1022.0,
+      "start_time": "00:15:38",
+      "end_time": "00:17:02",
+      "text": "Inny model, Runway, ma też świetną funkcję Expand Video, która daje nam możliwość przekształcenia materiału poziomego w pionowy lub na odwrót. W przypadku tworzenia materiałów na social media to jest niezastąpione narzędzie. W tym samym narzędziu mamy funkcję, która nazywa się Aleph i pozwala w dowolny sposób zmienić ujęcie w filmie tylko poprzez opisanie efektu, jaki chcemy uzyskać. Runway ma bardzo fajną funkcję w starszym modelu, czyli w Gen3. Wybieramy sobie Expand Video i teraz możemy wybrać materiał wideo, który wcześniej wygenerowaliśmy, ten z psem i zamienić jego pionowy format na poziomy. Co jest bardzo przydatną funkcją, jeżeli chodzi o tworzenie materiałów na social media. Jak widzicie, w tym ujęciu bardzo dobrze dopasował w szczególności linię horyzontu, która jest bardziej pozioma, a już linia morza jest pod pewnym kątem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 938.0,
+          "end_seconds": 948.0,
+          "text": "Inny model, Runway, ma też świetną funkcję Expand Video, która daje nam możliwość przekształcenia materiału poziomego w pionowy lub na odwrót."
+        },
+        {
+          "start_seconds": 948.0,
+          "end_seconds": 953.0,
+          "text": "W przypadku tworzenia materiałów na social media to jest niezastąpione narzędzie."
+        },
+        {
+          "start_seconds": 953.0,
+          "end_seconds": 968.0,
+          "text": "W tym samym narzędziu mamy funkcję, która nazywa się Aleph i pozwala w dowolny sposób zmienić ujęcie w filmie tylko poprzez opisanie efektu, jaki chcemy uzyskać."
+        },
+        {
+          "start_seconds": 968.0,
+          "end_seconds": 977.0,
+          "text": "Runway ma bardzo fajną funkcję w starszym modelu, czyli w Gen3."
+        },
+        {
+          "start_seconds": 977.0,
+          "end_seconds": 998.0,
+          "text": "Wybieramy sobie Expand Video i teraz możemy wybrać materiał wideo, który wcześniej wygenerowaliśmy, ten z psem i zamienić jego pionowy format na poziomy."
+        },
+        {
+          "start_seconds": 998.0,
+          "end_seconds": 1013.0,
+          "text": "Co jest bardzo przydatną funkcją, jeżeli chodzi o tworzenie materiałów na social media."
+        },
+        {
+          "start_seconds": 1013.0,
+          "end_seconds": 1022.0,
+          "text": "Jak widzicie, w tym ujęciu bardzo dobrze dopasował w szczególności linię horyzontu, która jest bardziej pozioma, a już linia morza jest pod pewnym kątem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1022.0,
+      "end_seconds": 1085.0,
+      "start_time": "00:17:02",
+      "end_time": "00:18:05",
+      "text": "Odróżnienie tego materiału jest dość trudne i jeżeli chodzi o social media, podejrzewam, że prawie niemożliwe, czy to było nagrane w pionie, czy w poziomie. Trzecim narzędziem jest HeyGen i zmiana wersji językowej naszego filmu. W tym momencie nie musimy już się uczyć języków 10-15, aby stworzyć materiał np. po japońsku czy fińsku. Teraz możemy się uczyć dla samej przyjemności i własnej satysfakcji. Kolejnym narzędziem jest HeyGen, w którym w bardzo prosty sposób możemy stworzyć swojego awatara, którego później możemy wykorzystywać do nagrywania krótkich materiałów filmowych. Mam już przygotowanego takiego swojego awatara wideo i teraz potrzebuję tylko wygenerować jakiś krótki tekst.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1022.0,
+          "end_seconds": 1033.0,
+          "text": "Odróżnienie tego materiału jest dość trudne i jeżeli chodzi o social media, podejrzewam, że prawie niemożliwe, czy to było nagrane w pionie, czy w poziomie."
+        },
+        {
+          "start_seconds": 1033.0,
+          "end_seconds": 1040.0,
+          "text": "Trzecim narzędziem jest HeyGen i zmiana wersji językowej naszego filmu."
+        },
+        {
+          "start_seconds": 1040.0,
+          "end_seconds": 1050.0,
+          "text": "W tym momencie nie musimy już się uczyć języków 10-15, aby stworzyć materiał np. po japońsku czy fińsku."
+        },
+        {
+          "start_seconds": 1050.0,
+          "end_seconds": 1054.0,
+          "text": "Teraz możemy się uczyć dla samej przyjemności i własnej satysfakcji."
+        },
+        {
+          "start_seconds": 1054.0,
+          "end_seconds": 1069.0,
+          "text": "Kolejnym narzędziem jest HeyGen, w którym w bardzo prosty sposób możemy stworzyć swojego awatara, którego później możemy wykorzystywać do nagrywania krótkich materiałów filmowych."
+        },
+        {
+          "start_seconds": 1069.0,
+          "end_seconds": 1085.0,
+          "text": "Mam już przygotowanego takiego swojego awatara wideo i teraz potrzebuję tylko wygenerować jakiś krótki tekst."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1085.0,
+      "end_seconds": 1173.0,
+      "start_time": "00:18:05",
+      "end_time": "00:19:33",
+      "text": "Napiszmy „witajcie w Umiejętnościach Jutra”. Po stworzeniu takich materiałów, możemy przerobić na różne wersje językowe. I mamy je już przygotowane, możecie je odsłuchać. Przejdźmy do finalnego zadania. Teraz to ty stworzysz już samodzielnie materiały wideo. Stwórz dwa filmy, zaczynając od prostych opisów, a następnie je rozbuduj dodając kolejne elementy do promptu i obserwuj co się zmienia. Wybierz najlepsze grafiki z poprzedniego zadania lub wykorzystaj swoje zdjęcia. Może masz coś w planie do publikacji. Przetestuj różne ruchy kamery. No i zadanie trzecie. Może masz jakiś film lub wywiad, który jest za długi na social media? Stwórz z niego teasery, zapowiedzi. Przygotuj też z niego różne formaty – pion, kwadrat, poziom oraz dodaj napisy. Podsumowując, co zyskujesz w wykorzystaniu AI w tworzeniu materiałów wideo?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1085.0,
+          "end_seconds": 1116.0,
+          "text": "Napiszmy „witajcie w Umiejętnościach Jutra”."
+        },
+        {
+          "start_seconds": 1116.0,
+          "end_seconds": 1123.0,
+          "text": "Po stworzeniu takich materiałów, możemy przerobić na różne wersje językowe."
+        },
+        {
+          "start_seconds": 1123.0,
+          "end_seconds": 1126.0,
+          "text": "I mamy je już przygotowane, możecie je odsłuchać."
+        },
+        {
+          "start_seconds": 1126.0,
+          "end_seconds": 1128.0,
+          "text": "Przejdźmy do finalnego zadania."
+        },
+        {
+          "start_seconds": 1128.0,
+          "end_seconds": 1132.0,
+          "text": "Teraz to ty stworzysz już samodzielnie materiały wideo."
+        },
+        {
+          "start_seconds": 1132.0,
+          "end_seconds": 1142.0,
+          "text": "Stwórz dwa filmy, zaczynając od prostych opisów, a następnie je rozbuduj dodając kolejne elementy do promptu i obserwuj co się zmienia."
+        },
+        {
+          "start_seconds": 1142.0,
+          "end_seconds": 1147.0,
+          "text": "Wybierz najlepsze grafiki z poprzedniego zadania lub wykorzystaj swoje zdjęcia."
+        },
+        {
+          "start_seconds": 1147.0,
+          "end_seconds": 1149.0,
+          "text": "Może masz coś w planie do publikacji."
+        },
+        {
+          "start_seconds": 1149.0,
+          "end_seconds": 1152.0,
+          "text": "Przetestuj różne ruchy kamery."
+        },
+        {
+          "start_seconds": 1152.0,
+          "end_seconds": 1153.0,
+          "text": "No i zadanie trzecie."
+        },
+        {
+          "start_seconds": 1153.0,
+          "end_seconds": 1158.0,
+          "text": "Może masz jakiś film lub wywiad, który jest za długi na social media?"
+        },
+        {
+          "start_seconds": 1158.0,
+          "end_seconds": 1162.0,
+          "text": "Stwórz z niego teasery, zapowiedzi."
+        },
+        {
+          "start_seconds": 1162.0,
+          "end_seconds": 1168.0,
+          "text": "Przygotuj też z niego różne formaty – pion, kwadrat, poziom oraz dodaj napisy."
+        },
+        {
+          "start_seconds": 1168.0,
+          "end_seconds": 1173.0,
+          "text": "Podsumowując, co zyskujesz w wykorzystaniu AI w tworzeniu materiałów wideo?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1173.0,
+      "end_seconds": 1228.0,
+      "start_time": "00:19:33",
+      "end_time": "00:20:28",
+      "text": "Większe zaangażowanie odbiorców to pierwsza i kluczowa korzyść. W świecie, gdzie konkurencja o uwagę jest ogromna, AI pomaga tworzyć treści, które rzeczywiście przyciągają i utrzymują zainteresowanie widzów. Optymalizacja przekazu umożliwia dostosowanie treści tak, aby były jak najbardziej skuteczne. AI pomaga analizować, co działa najlepiej i odpowiednio modyfikować materiały. Łatwa adaptacja do różnych formatów, odpowiada na potrzeby obecności w wielu kanałach społecznościowych. Ten sam materiał można szybko dostosować do różnych platform od Instagrama po YouTube. Oszczędność czasu i budżetu na wideo, to praktyczny wymiar korzyści. AI sprawia, że tworzenie materiałów wideo staje się dostępne również dla małych firm z ograniczonym budżetem. Dziękuję za uwagę, życzę Wam powodzenia i do zobaczenia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1173.0,
+          "end_seconds": 1177.0,
+          "text": "Większe zaangażowanie odbiorców to pierwsza i kluczowa korzyść."
+        },
+        {
+          "start_seconds": 1177.0,
+          "end_seconds": 1186.0,
+          "text": "W świecie, gdzie konkurencja o uwagę jest ogromna, AI pomaga tworzyć treści, które rzeczywiście przyciągają i utrzymują zainteresowanie widzów."
+        },
+        {
+          "start_seconds": 1186.0,
+          "end_seconds": 1193.0,
+          "text": "Optymalizacja przekazu umożliwia dostosowanie treści tak, aby były jak najbardziej skuteczne."
+        },
+        {
+          "start_seconds": 1193.0,
+          "end_seconds": 1199.0,
+          "text": "AI pomaga analizować, co działa najlepiej i odpowiednio modyfikować materiały."
+        },
+        {
+          "start_seconds": 1199.0,
+          "end_seconds": 1205.0,
+          "text": "Łatwa adaptacja do różnych formatów, odpowiada na potrzeby obecności w wielu kanałach społecznościowych."
+        },
+        {
+          "start_seconds": 1205.0,
+          "end_seconds": 1211.0,
+          "text": "Ten sam materiał można szybko dostosować do różnych platform od Instagrama po YouTube."
+        },
+        {
+          "start_seconds": 1211.0,
+          "end_seconds": 1215.0,
+          "text": "Oszczędność czasu i budżetu na wideo, to praktyczny wymiar korzyści."
+        },
+        {
+          "start_seconds": 1215.0,
+          "end_seconds": 1223.0,
+          "text": "AI sprawia, że tworzenie materiałów wideo staje się dostępne również dla małych firm z ograniczonym budżetem."
+        },
+        {
+          "start_seconds": 1223.0,
+          "end_seconds": 1228.0,
+          "text": "Dziękuję za uwagę, życzę Wam powodzenia i do zobaczenia."
+        }
+      ]
+    }
+  ]
+}

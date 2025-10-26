@@ -1,0 +1,171 @@
+00:06 W Eleven Labs każdy głos, który słyszysz,
+00:09 jest generowany przez silnik, czyli model.
+00:12 To on odpowiada za to,
+jak naturalnie brzmi mowa,
+00:16 jak odwzorowuje emocje,
+00:19 jak szybko reaguje na tekst,
+00:21 jak wiernie zachowuje Twój styl mówienia.
+00:24 Można to porównać do wyboru pojazdu.
+00:28 Czasem chcesz luksusowej limuzyny,
+wolniejszej,
+00:33 ale idealnej na długie,
+eleganckie trasy.
+00:36 Czasem sportowego kabrioletu,
+pełnego ekspresji i wrażeń.
+00:41 A czasem motocykla,
+00:44 Szybkiego, lekkiego
+i natychmiast gotowego do jazdy.
+00:48 W garażu Eleven Labs mamy kilka modeli.
+00:51 Każdy z nich jest stworzony
+do innego typu podróży.
+00:55 Model Multilingual V2.
+00:58 Najbardziej dojrzały model w naszej stajni.
+01:01 Łączy wysoką jakość,
+emocjonalność i uniwersalność.
+01:05 Obsługuje ponad 30 języków.
+01:08 Najlepszy do audiobooków, narracji, wideo,
+01:11 voice-overów w różnych językach.
+01:14 Cechuje się bardzo naturalną intonacją.
+01:16 Świetnie zachowuje niuanse.
+01:19 Słychać oddech i prawdziwe tempo mowy.
+01:23 Stabilny i przewidywalny.
+01:25 Możesz wygenerować nawet 10 godzin treści
+i brzmienie będzie spójne.
+01:31 Niczym z jednej sesji nagraniowej
+w najlepszym studio nagraniowym na świecie.
+01:36 Jeżeli piszesz książkę, artykuł, bloga,
+01:39 wrzuć tekst
+i posłuchaj go w modelu Multilingual V2.
+01:45 To jakbyś miał
+profesjonalnego lektora obok siebie.
+01:48 Model V3,
+aktualnie oznaczony jako eksperymentalna alfa,
+01:53 to najnowsza generacja
+modelu syntezy mowy od Eleven Labs.
+01:57 Zaprojektowany z myślą o maksymalnym realizmie,
+02:00 elastyczności emocjonalnej
+i rozszerzonej kontroli głosu.
+02:05 To flagowy model klasy premium,
+który otwiera drzwi do tego,
+02:10 co kiedyś zarezerwowane było tylko dla reżyserów,
+02:13 aktorów głosowych i studiów nagraniowych.
+02:17 Co takiego wyróżnia model V3?
+02:19 Realizm.
+02:22 Głos już naprawdę brzmi jak człowiek,
+02:24 nawet w najdłuższych tekstach.
+02:27 Naturalny oddech i płynność.
+02:30 Masz całkowitą kontrolę emocji.
+02:32 Głos reaguje mocno
+na interpunkcję i styl promptu.
+02:36 Możesz brzmieć jak lektor, narrator,
+02:39 przyjaciel lub nawet ekspert.
+02:42 Wszystko cały czas
+w ramach jednego i tego samego głosu.
+02:47 Nasza flagowa wielojęzyczność
+w modelu V3 daje jeszcze lepsze rezultaty
+02:53 i to w ponad 70 językach.
+02:56 Lub po prostu możesz dodać
+uroczy akcent do swojego głosu.
+03:01 Mów nadal po polsku,
+ale z akcentem chińskim.
+03:05 Wystarczy jeden prosty tak.
+03:08 Dzięki całkowitej customizacji,
+idealny do projektowania własnych głosów
+03:13 i precyzyjnego upgrade'u sklonowanych już głosów.
+03:17 Model ten potrzebuje
+mniej danych treningowych Twojego głosu,
+03:22 ale wyższej jakości.
+03:23 Czystość, emocje, różnorodność intonacji.
+03:27 Sam określasz
+emocjonalny ładunek, modulację, miękkość.
+03:32 Jak w studiu nagraniowym.
+03:35 Po prostu poproś
+wirtualnego lektora o kolejny dubel.
+03:39 Jaki?
+03:40 Taki sam, ale inny.
+03:43 Zachęcam do testów tego niesamowitego modelu.
+03:46 Wybierz jakiś głos
+z kolekcji Best Voices for Eleven V3.
+03:52 Wpisz w text to speech ulubiony cytat,
+frazę z filmu lub fragment książki.
+03:59 Zadbaj o tekst.
+04:01 Interpunkcja to też emocja.
+04:03 Przecinki dają oddech.
+04:06 Wielokropki zawahanie.
+04:08 Pytajniki.
+04:09 Dodaj tagi, pauzy, podśmiechujki,
+zmiany emocji czy brytyjski akcent.
+04:15 Może powtórzymy angielski?
+04:17 Odmień być.
+04:19 Wiem, że kusi,
+aby po każdym słowie dać inny tag,
+04:23 ale nie przesadzaj.
+04:25 Czasem prostota daje najlepszy efekt.
+04:28 Testuj różne style.
+04:30 Ten sam głos w V3 może brzmieć jak narrator,
+04:34 aktor dramatyczny albo konsultant medyczny.
+04:38 Zrób mały eksperyment.
+04:40 Wygeneruj ten sam tekst w V2 i V3.
+04:45 Porównaj różnice.
+04:47 Wygeneruj trzy wersje tekstu –
+04:50 styl neutralny, reklamowy i styl narracyjny.
+04:54 Usłysz, jak dzięki modelowi V3
+zmienia się charakter głosu.
+04:59 Model V3 to głos.
+05:02 To lektor,
+który ma nieskończoną cierpliwość,
+05:05 idealny mikrofon
+i perfekcyjną dykcję.
+05:09 Model Turbo to szybkość w dobrej jakości.
+05:13 Generuje mowę w około 250 milisekund,
+co czyni go świetnym do aplikacji interaktywnych.
+05:20 Hybryda szybkości
+i naturalnego brzmienia.
+05:24 Dobra równowaga między jakością a prędkością.
+05:27 Sprawdza się w języku polskim i w wielu innych.
+05:31 Idealny tam, gdzie użytkownik nie może czekać,
+05:34 ale nadal oczekuje naturalnego głosu.
+05:37 Tworzysz quiz językowy lub aplikację,
+która ma odpowiadać użytkownikowi?
+05:41 Turbo to Twój wybór.
+05:43 Model Flash.
+05:46 Już sama nazwa kojarzy się
+z bohaterem z serii komiksów.
+05:49 Tak, bo to nasz model błyskawiczny.
+05:53 Najszybszy model text to speech na świecie.
+05:56 Generuje mowę w 75 milisekund.
+06:00 Czyli praktycznie w czasie rzeczywistym.
+06:02 Najlepszy do rozmów telefonicznych
+w czasie rzeczywistym,
+06:06 dynamicznych systemów IVR,
+06:08 gier multiplayer
+i aplikacji mobilnych na żywo.
+06:12 Model Flash jest ekstremalnie szybki,
+zawsze gotowy do odpowiedzi,
+06:17 ale mniej ekspresyjny
+niż Multilingual V2 czy model V3.
+06:22 Idealny, gdy liczy się ułamek sekundy.
+06:25 Wiem, to taki Usain Bolt,
+który bije wszystkie rekordy szybkości.
+06:29 Twój klient mówi „halo?”
+i od razu słyszy odpowiedź.
+06:33 Flash robi to bez opóźnienia.
+06:36 Jak dobrać model do zadania?
+06:38 Chcesz emocji, głębi i narracji?
+06:42 Wybierz Multilingual V2 lub V3.
+06:45 Potrzebujesz szybkiej interakcji z człowiekiem?
+06:48 Wiadomo, turbo.
+06:50 Ale jeśli musisz
+odpowiedzieć natychmiast, wybierz flash.
+06:54 Pamiętaj,
+nie ma jednego najlepszego modelu.
+06:58 Wybierz model do konkretnego zadania.
+07:01 Ty jesteś reżyserem.
+07:02 Model to twój aktor.
+07:05 Wybierz tego,
+który najlepiej zagra w Twojej scenie.
+07:08 Albo wróćmy do motoryzacji.
+07:11 Ty jesteś kierowcą,
+a model to Twój pojazd.
+07:15 Wybierz taki,
+który najlepiej dowiezie Cię do celu.

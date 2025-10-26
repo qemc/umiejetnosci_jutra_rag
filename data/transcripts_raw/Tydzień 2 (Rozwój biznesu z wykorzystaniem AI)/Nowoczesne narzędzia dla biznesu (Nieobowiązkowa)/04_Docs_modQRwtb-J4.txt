@@ -1,0 +1,203 @@
+00:06 Używanie Gemini podczas tworzenia dokumentów
+jest jedną z najprzydatniejszych możliwości,
+00:12 jakie Gemini nam dzisiaj oferuje.
+00:14 Możemy to wykorzystywać na kilka różnych sposobów
+00:18 i pokażę Wam, jak możemy to zrobić,
+00:20 plus dorzucę moje rekomendacje oraz parę hintów,
+00:25 jak ja generuję dokumenty w taki sposób.
+00:27 Zobaczcie że odpalając nowy dokument
+00:30 możemy skorzystać z przycisków
+do wygenerowania całego dokumentu.
+00:36 Możemy użyć Help me write
+00:38 lub podobnie jak w Gmailu,
+Dysku i innych narzędziach.
+00:42 Tutaj u góry mamy dostępny side panel,
+00:45 w którym możemy w podobny sposób jak dotychczasowo
+00:48 dokonywać interakcji z różnymi elementami.
+00:51 Zacznijmy od tego pierwszego
+przycisku „Generate Document”.
+00:55 Klikając na niego pojawiają mi się
+różnego typu podpowiedzi,
+00:59 z których mogę skorzystać,
+lub pojawia mi się okienko,
+01:03 w którym mogę wpisać prompta
+01:05 i pamiętajcie, że w tym miejscu
+również możemy za pomocą małpki
+01:10 odwoływać się do innych dokumentów.
+01:12 Czyli przykładowo mogę powiedzieć…
+01:43 Wygeneruj podsumowanie dla działu marketingu
+01:47 odnośnie tego,
+jak mogą używać promptów w Gemini,
+01:50 żeby osiągnąć najlepsze efekty.
+01:52 I zobaczcie, że wstawiłem małpkę
+i podlinkowałem do tego dokumentu prompting guide,
+01:58 który Wam pokazywałem w poprzedniej lekcji.
+02:00 Klikając Create,
+Gemini przejdzie do zbierania informacji,
+02:05 do przygotowywania ich odpowiednio
+02:08 i wygeneruje nam za chwilę pełen dokument
+02:11 traktujący o tym zakresie, o który poprosiliśmy.
+02:15 W tak wygenerowanym dokumencie
+zobaczycie u góry obrazek,
+02:19 który się pojawił dla wizualizacji.
+02:21 Mamy tytuł, mamy wprowadzenie,
+02:24 mamy rozpisane,
+jak pisać efektywne prompty
+02:29 i jaka składnia powinna być zawarta.
+02:31 Mamy podane tipy,
+mamy przykładowe use case dla marketingu,
+02:36 czyli w formie tabelki
+przykładowo powiedział nam,
+02:39 jak używać generowania
+poprzez planowanie strategii marki,
+02:45 jak używać brainstormowania przykładowo itd.
+02:50 I mamy wypisane wszystkie use case’y.
+02:53 To jest jedna z fajnych opcji i przykładów,
+02:57 jak możemy nie zaczynać od pustej kartki,
+co jest zazwyczaj najcięższe,
+03:01 żeby zastanowić się,
+jak dany dokument powinien wyglądać,
+03:04 tylko możemy za pomocą Gemini'a
+03:07 wygenerować sobie
+już jakiś pierwszy wzór dokumentu.
+03:10 I teraz, zobaczcie, mając tą treść,
+będzie nam o wiele łatwiej przejść przez nią
+03:16 i wprowadzić poprawki
+lub dopisać kolejne rozdziały,
+03:20 niż tworzyć taki dokument od podstaw
+i zastanawiać się nad jego strukturą
+03:25 i nad tym,
+co mamy do niego dodatkowo dopisać.
+03:28 Teraz, będąc w tym dokumencie,
+możemy wykorzystywać dodatkowe funkcjonalności,
+03:34 jak przykładowo to Help Me Write,
+które Wam przed chwilą pokazywałem.
+03:37 Teraz, jak już nie mamy pustego dokumentu,
+to pojawi nam się to albo w formie podpowiedzi
+03:43 wciśnij „Alt+W” na klawiaturze, żeby się odwołać,
+03:46 albo w formie tutaj tej ikony po prawej stronie.
+03:49 Klikając na to mogę zadać prompta
+i mogę powiedzieć przykładowo…
+04:06 Przygotuj maila odnośnie powyższej treści,
+którą wyślę działowi marketingu.
+04:13 Kliknę Create.
+04:17 Na bazie tego Gemini zrozumie,
+co wcześniej opisywaliśmy
+04:21 i zobaczcie, że zaproponuje mi strukturę maila.
+04:24 W tej strukturze maila mamy zaadresowane osoby,
+które ewentualnie będą wstawione do maila,
+04:31 mamy zaadresowaną tę treść.
+04:33 Mogę wcisnąć Insert
+lub mogę wcisnąć tutaj na dole okno Refine
+04:39 i powiedzieć, że w ramach tego promptu
+chciałbym, żeby coś było np. dłuższe,
+04:43 więcej treści, bardziej opisane itd.
+lub za pomocą refine wybrać,
+04:47 czy to ma być skrócone, rozpisane,
+bardziej formalne, bardziej casualowe,
+04:52 czy ma być wypunktowane,
+podsumowane czy ponownie.
+04:55 Kliknę przykładowo „Elaborate”,
+żeby nam ewentualnie rozpisało się dłużej.
+05:04 Chwilę poczekamy.
+05:06 Widzimy, że mamy tutaj drugą formę maila,
+która już jest zdecydowanie dłuższa,
+05:10 ale widzimy, że zgubił
+format mailowy, który mieliśmy wcześniej.
+05:14 Jeżeli to nas interesuje, to ok.
+05:17 Jeżeli nie,
+możemy zawsze wrócić się do poprzedniej wersji
+05:20 i za pomocą poprzedniej wersji
+przykładowo wcisnąć insert
+05:23 i teraz doedytować sobie ewentualnie tę treść.
+05:27 W ramach tej treści,
+jeżeli chciałbym dodać przykładowo nowy akapit,
+05:31 mogę wstawić też tutaj entery,
+05:34 mogę odwołać się do paska po prawej stronie
+05:38 i mogę przykładowo tutaj powiedzieć –
+05:41 odwołaj się do pliku,
+z którym wcześniej pracowaliśmy
+05:44 i znajdź mi top 10 wskazówek jakie
+powinienem zastosować żeby pisać lepsze prompty.
+05:50 I mogę to też bezpośrednio wstawić do tego maila.
+05:53 Lub mogę w tym punkcie znowu odwołać się do Gemów
+i być może mogę sobie stworzyć Gema,
+06:00 który będzie prompting master.
+06:02 Dodać mu do konstrukcji tworzenia Gema
+06:05 ten dokument
+i być może jakieś inne dokumenty o promptowaniu,
+06:09 które gdzieś mam.
+06:10 I na bazie tego za każdym razem,
+kiedy odpytam takiego Gema,
+06:13 to będzie w stanie mi wygenerować
+dowolnego rodzaju prompty,
+06:16 wspomóc mnie,
+podpowiedzieć jak mogę prompty tworzyć, pisać itd.
+06:20 Możliwości mamy dużo.
+06:22 Tu po prawej stronie w side panelu
+06:25 możemy też ewentualnie generować sobie obrazy,
+06:27 więc jeżeli przykładowo chciałbym,
+żeby ten mail nie był taki suchy,
+06:31 smutny i o promptowaniu,
+06:33 tylko chciałbym tutaj dorzucić
+jakiegoś słodkiego pudelka,
+06:43 to mogę po prostu wpisać wygeneruj obrazek pudla.
+06:48 Poczekamy kilka sekund
+i po chwili będę miał obraz,
+06:52 który będę mógł wstawić
+bezpośrednio do treści dokumentu.
+06:55 Nawet 4 dostałem.
+06:57 Ten wygląda najpodobniej do pudelka Nutki,
+która jest moim pudelkiem
+07:03 i mamy już wrzucony taki obrazek.
+07:06 Mam maila gotowego.
+07:08 Jeżeli chcę go wysłać,
+mogę kliknąć Preview in Gmail
+07:11 i już z tej pozycji wysłać
+do kogokolwiek bym chciał.
+07:15 Dodatkowo możecie zauważyć,
+07:17 że pracując na tym dokumencie
+ujawniła nam się inna funkcjonalność.
+07:20 Funkcjonalność, która nie jest
+funkcjonalnością bezpośrednio dokumentów,
+07:24 ale będzie dostępna dla Waszych administratorów
+07:28 i będzie działała na przestrzeni
+wszystkich dokumentów na Dysku Google,
+07:32 arkuszy, prezentacji i tak dalej.
+07:34 Zobaczcie, że dokument, w którym pracujemy
+07:37 ma tutaj na dole
+teraz taką etykietę zieloną oznaczającą public
+07:42 i pojawiła się dodatkowo informacja,
+że została automatycznie zaaplikowana etykieta,
+07:49 że ten dokument jest publiczny.
+07:52 To zadziało się,
+ponieważ w konsoli administracyjnej mam model AI,
+07:58 który nauczyłem na bazie moich plików,
+08:02 które pliki są dla mnie publiczne,
+08:04 które pliki są dla mnie poufne.
+08:07 Więc administratorzy w ramach waszej organizacji
+mogą jak najbardziej nauczyć swój własny model
+08:14 i takiemu modelowi mogą powiedzieć,
+jak powinien traktować pliki na przyszłość,
+08:19 dzięki czemu model
+automatycznie będzie rozpoznawał,
+08:22 bazując na treści danego dokumentu,
+czy to są treści poufne
+08:25 i na przykład będzie blokował możliwość
+udostępniania takich treści poza organizację,
+08:31 dzięki czemu Wasze dane
+będą o wiele bezpieczniejsze.
+08:35 Funkcjonalności w dokumentach
+wydają się dość proste,
+08:38 ale jak będziecie tworzyć złożone,
+długie dokumenty
+08:42 i będziecie wykorzystywać side panel
+do dodatkowych analiz,
+08:46 do wstawiania snippetów z innych dokumentów,
+08:49 czy budowania kolejnych paragrafów,
+ich poprawiania i tak dalej,
+08:53 to zobaczycie, że ta prosta funkcjonalność
+użyta wielokrotnie, zaoszczędzi Wam ogrom czasu.
+09:00 A tymczasem przełączamy się do arkuszy
+i zobaczymy, co możemy przeanalizować,
+09:06 wygenerować i zbadać za pomocą Gemini.

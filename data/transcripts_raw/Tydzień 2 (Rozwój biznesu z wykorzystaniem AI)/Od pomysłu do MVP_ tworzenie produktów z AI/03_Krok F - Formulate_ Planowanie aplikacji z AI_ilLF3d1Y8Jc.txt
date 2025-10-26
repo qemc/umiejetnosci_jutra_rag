@@ -1,0 +1,62 @@
+00:06 Rozgrzewka za nami.
+00:07 Zobaczyliśmy,
+jak łatwo można tworzyć
+00:09 i modyfikować proste elementy na stronie,
+00:11 ale czas na nasz główny projekt.
+00:13 Wielu z was myśli
+o stworzeniu własnej aplikacji, startupu,
+00:18 rozpoczęciu przedsiębiorczej przygody.
+00:20 Przez to mamy swój pomysł, który najpierw
+chcielibyśmy zwalidować lub sprawdzić,
+00:26 czy jest na niego popyt,
+być może pozyskać tzw. beta-userów.
+00:31 Przyjmijmy na potrzeby
+naszego dzisiejszego spotkania,
+00:35 że chcielibyśmy stworzyć
+aplikację AI Career Coach,
+00:39 czyli aplikację,
+która jest AI doradcą zawodowym.
+00:45 Zaczynamy tutaj metodycznie,
+czyli od naszego pierwszego kroku w frameworku,
+00:50 czyli F jak formulate.
+00:53 Formułowanie pomysłu to kluczowy etap.
+00:55 Zamiast spędzać godziny na burzy mózgów,
+możemy wykorzystać do tego inne narzędzia AI,
+01:01 które pomoże nam stworzyć solidny plan.
+01:03 Poproszę teraz model językowy Gemini
+01:05 o przygotowanie
+szczegółowej specyfikacji dla naszej strony.
+01:09 Pomyślcie o tym jako rozmowie
+z doświadczonym konsultantem produktowym,
+01:13 który może nam wylistować
+wszystkie potrzebne elementy.
+01:16 W tym celu wpisuję prosty prompt,
+01:19 w którym proszę o przygotowanie
+specyfikacji landing page'a
+01:22 dla narzędzia nazwanego AI Career Coach,
+01:26 w którym ma uwzględnić grupę docelową,
+najważniejszą funkcjonalność,
+01:31 propozycje wartości i sugerowane sekcje.
+01:52 Świetnie.
+01:53 Zobaczcie, w kilka sekund
+otrzymaliśmy bardzo dokładny opis tego,
+01:57 co nasza strona powinna zawierać.
+01:59 To jest nasz plan działania, nasza strategia,
+02:01 ale możemy pójść o krok dalej.
+02:04 Żeby maksymalnie ułatwić sobie pracę,
+poproszę teraz Gemini,
+02:08 żeby na podstawie tej specyfikacji,
+którą właśnie stworzył,
+02:10 napisał dla mnie jeden kompleksowy prompt,
+02:13 który będzie idealnie zrozumiały dla Lovable
+02:15 pod kątem wygenerowania landing page'a.
+02:22 Proszę teraz model,
+żeby na podstawie powyższej specyfikacji
+02:26 napisał jeden paragraf po angielsku.
+02:35 Idealnie.
+02:37 Mamy gotowy, profesjonalny prompt,
+który dokładnie opisuje naszą wizję.
+02:41 Więc krok F jak formulate mamy zakończony
+02:45 i teraz z tym planem w ręku
+możemy przejść do kolejnego etapu
+02:48 i zacząć budować.

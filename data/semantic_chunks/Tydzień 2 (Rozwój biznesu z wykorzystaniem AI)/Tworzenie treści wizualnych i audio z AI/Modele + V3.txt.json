@@ -1,0 +1,535 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Tworzenie treści wizualnych i audio z AI",
+    "video_name": "Modele + V3.txt",
+    "chunks_number": 5,
+    "segments_source_count": 92
+  },
+  "chunking_config": {
+    "initial_segments": 92,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "W Eleven Labs każdy głos, który słyszysz, jest generowany przez silnik, czyli model. To on odpowiada za to, jak naturalnie brzmi mowa, jak odwzorowuje emocje, jak szybko reaguje na tekst, jak wiernie zachowuje Twój styl mówienia. Można to porównać do wyboru pojazdu. Czasem chcesz luksusowej limuzyny, wolniejszej, ale idealnej na długie, eleganckie trasy. Czasem sportowego kabrioletu, pełnego ekspresji i wrażeń. A czasem motocykla, Szybkiego, lekkiego i natychmiast gotowego do jazdy. W garażu Eleven Labs mamy kilka modeli. Każdy z nich jest stworzony do innego typu podróży. Model Multilingual V2. Najbardziej dojrzały model w naszej stajni. Łączy wysoką jakość, emocjonalność i uniwersalność. Obsługuje ponad 30 języków. Najlepszy do audiobooków, narracji, wideo, voice-overów w różnych językach. Cechuje się bardzo naturalną intonacją. Świetnie zachowuje niuanse. Słychać oddech i prawdziwe tempo mowy. Stabilny i przewidywalny. Możesz wygenerować nawet 10 godzin treści i brzmienie będzie spójne. Niczym z jednej sesji nagraniowej w najlepszym studio nagraniowym na świecie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "W Eleven Labs każdy głos, który słyszysz, jest generowany przez silnik, czyli model."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 24.0,
+          "text": "To on odpowiada za to, jak naturalnie brzmi mowa, jak odwzorowuje emocje, jak szybko reaguje na tekst, jak wiernie zachowuje Twój styl mówienia."
+        },
+        {
+          "start_seconds": 24.0,
+          "end_seconds": 28.0,
+          "text": "Można to porównać do wyboru pojazdu."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 36.0,
+          "text": "Czasem chcesz luksusowej limuzyny, wolniejszej, ale idealnej na długie, eleganckie trasy."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 41.0,
+          "text": "Czasem sportowego kabrioletu, pełnego ekspresji i wrażeń."
+        },
+        {
+          "start_seconds": 41.0,
+          "end_seconds": 48.0,
+          "text": "A czasem motocykla, Szybkiego, lekkiego i natychmiast gotowego do jazdy."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 51.0,
+          "text": "W garażu Eleven Labs mamy kilka modeli."
+        },
+        {
+          "start_seconds": 51.0,
+          "end_seconds": 55.0,
+          "text": "Każdy z nich jest stworzony do innego typu podróży."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 58.0,
+          "text": "Model Multilingual V2."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 61.0,
+          "text": "Najbardziej dojrzały model w naszej stajni."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 65.0,
+          "text": "Łączy wysoką jakość, emocjonalność i uniwersalność."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 68.0,
+          "text": "Obsługuje ponad 30 języków."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 74.0,
+          "text": "Najlepszy do audiobooków, narracji, wideo, voice-overów w różnych językach."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 76.0,
+          "text": "Cechuje się bardzo naturalną intonacją."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 79.0,
+          "text": "Świetnie zachowuje niuanse."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 83.0,
+          "text": "Słychać oddech i prawdziwe tempo mowy."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 85.0,
+          "text": "Stabilny i przewidywalny."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 91.0,
+          "text": "Możesz wygenerować nawet 10 godzin treści i brzmienie będzie spójne."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 96.0,
+          "text": "Niczym z jednej sesji nagraniowej w najlepszym studio nagraniowym na świecie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:05",
+      "text": "Jeżeli piszesz książkę, artykuł, bloga, wrzuć tekst i posłuchaj go w modelu Multilingual V2. To jakbyś miał profesjonalnego lektora obok siebie. Model V3, aktualnie oznaczony jako eksperymentalna alfa, to najnowsza generacja modelu syntezy mowy od Eleven Labs. Zaprojektowany z myślą o maksymalnym realizmie, elastyczności emocjonalnej i rozszerzonej kontroli głosu. To flagowy model klasy premium, który otwiera drzwi do tego, co kiedyś zarezerwowane było tylko dla reżyserów, aktorów głosowych i studiów nagraniowych. Co takiego wyróżnia model V3? Głos już naprawdę brzmi jak człowiek, nawet w najdłuższych tekstach. Naturalny oddech i płynność. Masz całkowitą kontrolę emocji. Głos reaguje mocno na interpunkcję i styl promptu. Możesz brzmieć jak lektor, narrator, przyjaciel lub nawet ekspert. Wszystko cały czas w ramach jednego i tego samego głosu. Nasza flagowa wielojęzyczność w modelu V3 daje jeszcze lepsze rezultaty i to w ponad 70 językach. Lub po prostu możesz dodać uroczy akcent do swojego głosu. Mów nadal po polsku, ale z akcentem chińskim.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 105.0,
+          "text": "Jeżeli piszesz książkę, artykuł, bloga, wrzuć tekst i posłuchaj go w modelu Multilingual V2."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 108.0,
+          "text": "To jakbyś miał profesjonalnego lektora obok siebie."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 117.0,
+          "text": "Model V3, aktualnie oznaczony jako eksperymentalna alfa, to najnowsza generacja modelu syntezy mowy od Eleven Labs."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 125.0,
+          "text": "Zaprojektowany z myślą o maksymalnym realizmie, elastyczności emocjonalnej i rozszerzonej kontroli głosu."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 137.0,
+          "text": "To flagowy model klasy premium, który otwiera drzwi do tego, co kiedyś zarezerwowane było tylko dla reżyserów, aktorów głosowych i studiów nagraniowych."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 142.0,
+          "text": "Co takiego wyróżnia model V3?"
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 147.0,
+          "text": "Głos już naprawdę brzmi jak człowiek, nawet w najdłuższych tekstach."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 150.0,
+          "text": "Naturalny oddech i płynność."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 152.0,
+          "text": "Masz całkowitą kontrolę emocji."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 156.0,
+          "text": "Głos reaguje mocno na interpunkcję i styl promptu."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 162.0,
+          "text": "Możesz brzmieć jak lektor, narrator, przyjaciel lub nawet ekspert."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 167.0,
+          "text": "Wszystko cały czas w ramach jednego i tego samego głosu."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 176.0,
+          "text": "Nasza flagowa wielojęzyczność w modelu V3 daje jeszcze lepsze rezultaty i to w ponad 70 językach."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 181.0,
+          "text": "Lub po prostu możesz dodać uroczy akcent do swojego głosu."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 185.0,
+          "text": "Mów nadal po polsku, ale z akcentem chińskim."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 270.0,
+      "start_time": "00:03:05",
+      "end_time": "00:04:30",
+      "text": "Wystarczy jeden prosty tak. Dzięki całkowitej customizacji, idealny do projektowania własnych głosów i precyzyjnego upgrade'u sklonowanych już głosów. Model ten potrzebuje mniej danych treningowych Twojego głosu, ale wyższej jakości. Czystość, emocje, różnorodność intonacji. Sam określasz emocjonalny ładunek, modulację, miękkość. Jak w studiu nagraniowym. Po prostu poproś wirtualnego lektora o kolejny dubel. Taki sam, ale inny. Zachęcam do testów tego niesamowitego modelu. Wybierz jakiś głos z kolekcji Best Voices for Eleven V3. Wpisz w text to speech ulubiony cytat, frazę z filmu lub fragment książki. Zadbaj o tekst. Interpunkcja to też emocja. Przecinki dają oddech. Dodaj tagi, pauzy, podśmiechujki, zmiany emocji czy brytyjski akcent. Może powtórzymy angielski? Wiem, że kusi, aby po każdym słowie dać inny tag, ale nie przesadzaj. Czasem prostota daje najlepszy efekt. Testuj różne style.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 188.0,
+          "text": "Wystarczy jeden prosty tak."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 197.0,
+          "text": "Dzięki całkowitej customizacji, idealny do projektowania własnych głosów i precyzyjnego upgrade'u sklonowanych już głosów."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 203.0,
+          "text": "Model ten potrzebuje mniej danych treningowych Twojego głosu, ale wyższej jakości."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 207.0,
+          "text": "Czystość, emocje, różnorodność intonacji."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 212.0,
+          "text": "Sam określasz emocjonalny ładunek, modulację, miękkość."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 215.0,
+          "text": "Jak w studiu nagraniowym."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 220.0,
+          "text": "Po prostu poproś wirtualnego lektora o kolejny dubel."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 223.0,
+          "text": "Taki sam, ale inny."
+        },
+        {
+          "start_seconds": 223.0,
+          "end_seconds": 226.0,
+          "text": "Zachęcam do testów tego niesamowitego modelu."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 232.0,
+          "text": "Wybierz jakiś głos z kolekcji Best Voices for Eleven V3."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 239.0,
+          "text": "Wpisz w text to speech ulubiony cytat, frazę z filmu lub fragment książki."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 241.0,
+          "text": "Zadbaj o tekst."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 243.0,
+          "text": "Interpunkcja to też emocja."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 249.0,
+          "text": "Przecinki dają oddech."
+        },
+        {
+          "start_seconds": 249.0,
+          "end_seconds": 255.0,
+          "text": "Dodaj tagi, pauzy, podśmiechujki, zmiany emocji czy brytyjski akcent."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 259.0,
+          "text": "Może powtórzymy angielski?"
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 265.0,
+          "text": "Wiem, że kusi, aby po każdym słowie dać inny tag, ale nie przesadzaj."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 268.0,
+          "text": "Czasem prostota daje najlepszy efekt."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 270.0,
+          "text": "Testuj różne style."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 270.0,
+      "end_seconds": 360.0,
+      "start_time": "00:04:30",
+      "end_time": "00:06:00",
+      "text": "Ten sam głos w V3 może brzmieć jak narrator, aktor dramatyczny albo konsultant medyczny. Zrób mały eksperyment. Wygeneruj ten sam tekst w V2 i V3. Wygeneruj trzy wersje tekstu – styl neutralny, reklamowy i styl narracyjny. Usłysz, jak dzięki modelowi V3 zmienia się charakter głosu. Model V3 to głos. To lektor, który ma nieskończoną cierpliwość, idealny mikrofon i perfekcyjną dykcję. Model Turbo to szybkość w dobrej jakości. Generuje mowę w około 250 milisekund, co czyni go świetnym do aplikacji interaktywnych. Hybryda szybkości i naturalnego brzmienia. Dobra równowaga między jakością a prędkością. Sprawdza się w języku polskim i w wielu innych. Idealny tam, gdzie użytkownik nie może czekać, ale nadal oczekuje naturalnego głosu. Tworzysz quiz językowy lub aplikację, która ma odpowiadać użytkownikowi? Turbo to Twój wybór. Już sama nazwa kojarzy się z bohaterem z serii komiksów. Tak, bo to nasz model błyskawiczny. Najszybszy model text to speech na świecie. Generuje mowę w 75 milisekund.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 278.0,
+          "text": "Ten sam głos w V3 może brzmieć jak narrator, aktor dramatyczny albo konsultant medyczny."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 280.0,
+          "text": "Zrób mały eksperyment."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 287.0,
+          "text": "Wygeneruj ten sam tekst w V2 i V3."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 294.0,
+          "text": "Wygeneruj trzy wersje tekstu – styl neutralny, reklamowy i styl narracyjny."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 299.0,
+          "text": "Usłysz, jak dzięki modelowi V3 zmienia się charakter głosu."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 302.0,
+          "text": "Model V3 to głos."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 309.0,
+          "text": "To lektor, który ma nieskończoną cierpliwość, idealny mikrofon i perfekcyjną dykcję."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 313.0,
+          "text": "Model Turbo to szybkość w dobrej jakości."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 320.0,
+          "text": "Generuje mowę w około 250 milisekund, co czyni go świetnym do aplikacji interaktywnych."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 324.0,
+          "text": "Hybryda szybkości i naturalnego brzmienia."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 327.0,
+          "text": "Dobra równowaga między jakością a prędkością."
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 331.0,
+          "text": "Sprawdza się w języku polskim i w wielu innych."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 337.0,
+          "text": "Idealny tam, gdzie użytkownik nie może czekać, ale nadal oczekuje naturalnego głosu."
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 341.0,
+          "text": "Tworzysz quiz językowy lub aplikację, która ma odpowiadać użytkownikowi?"
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 346.0,
+          "text": "Turbo to Twój wybór."
+        },
+        {
+          "start_seconds": 346.0,
+          "end_seconds": 349.0,
+          "text": "Już sama nazwa kojarzy się z bohaterem z serii komiksów."
+        },
+        {
+          "start_seconds": 349.0,
+          "end_seconds": 353.0,
+          "text": "Tak, bo to nasz model błyskawiczny."
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 356.0,
+          "text": "Najszybszy model text to speech na świecie."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 360.0,
+          "text": "Generuje mowę w 75 milisekund."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 360.0,
+      "end_seconds": 440.0,
+      "start_time": "00:06:00",
+      "end_time": "00:07:20",
+      "text": "Czyli praktycznie w czasie rzeczywistym. Najlepszy do rozmów telefonicznych w czasie rzeczywistym, dynamicznych systemów IVR, gier multiplayer i aplikacji mobilnych na żywo. Model Flash jest ekstremalnie szybki, zawsze gotowy do odpowiedzi, ale mniej ekspresyjny niż Multilingual V2 czy model V3. Idealny, gdy liczy się ułamek sekundy. Wiem, to taki Usain Bolt, który bije wszystkie rekordy szybkości. Twój klient mówi „halo?” i od razu słyszy odpowiedź. Flash robi to bez opóźnienia. Jak dobrać model do zadania? Chcesz emocji, głębi i narracji? Wybierz Multilingual V2 lub V3. Potrzebujesz szybkiej interakcji z człowiekiem? Ale jeśli musisz odpowiedzieć natychmiast, wybierz flash. Pamiętaj, nie ma jednego najlepszego modelu. Wybierz model do konkretnego zadania. Ty jesteś reżyserem. Model to twój aktor. Wybierz tego, który najlepiej zagra w Twojej scenie. Albo wróćmy do motoryzacji. Ty jesteś kierowcą, a model to Twój pojazd. Wybierz taki, który najlepiej dowiezie Cię do celu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 362.0,
+          "text": "Czyli praktycznie w czasie rzeczywistym."
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 372.0,
+          "text": "Najlepszy do rozmów telefonicznych w czasie rzeczywistym, dynamicznych systemów IVR, gier multiplayer i aplikacji mobilnych na żywo."
+        },
+        {
+          "start_seconds": 372.0,
+          "end_seconds": 382.0,
+          "text": "Model Flash jest ekstremalnie szybki, zawsze gotowy do odpowiedzi, ale mniej ekspresyjny niż Multilingual V2 czy model V3."
+        },
+        {
+          "start_seconds": 382.0,
+          "end_seconds": 385.0,
+          "text": "Idealny, gdy liczy się ułamek sekundy."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 389.0,
+          "text": "Wiem, to taki Usain Bolt, który bije wszystkie rekordy szybkości."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 393.0,
+          "text": "Twój klient mówi „halo?” i od razu słyszy odpowiedź."
+        },
+        {
+          "start_seconds": 393.0,
+          "end_seconds": 396.0,
+          "text": "Flash robi to bez opóźnienia."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 398.0,
+          "text": "Jak dobrać model do zadania?"
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 402.0,
+          "text": "Chcesz emocji, głębi i narracji?"
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 405.0,
+          "text": "Wybierz Multilingual V2 lub V3."
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 410.0,
+          "text": "Potrzebujesz szybkiej interakcji z człowiekiem?"
+        },
+        {
+          "start_seconds": 410.0,
+          "end_seconds": 414.0,
+          "text": "Ale jeśli musisz odpowiedzieć natychmiast, wybierz flash."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 418.0,
+          "text": "Pamiętaj, nie ma jednego najlepszego modelu."
+        },
+        {
+          "start_seconds": 418.0,
+          "end_seconds": 421.0,
+          "text": "Wybierz model do konkretnego zadania."
+        },
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 422.0,
+          "text": "Ty jesteś reżyserem."
+        },
+        {
+          "start_seconds": 422.0,
+          "end_seconds": 425.0,
+          "text": "Model to twój aktor."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 428.0,
+          "text": "Wybierz tego, który najlepiej zagra w Twojej scenie."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 431.0,
+          "text": "Albo wróćmy do motoryzacji."
+        },
+        {
+          "start_seconds": 431.0,
+          "end_seconds": 435.0,
+          "text": "Ty jesteś kierowcą, a model to Twój pojazd."
+        },
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 440.0,
+          "text": "Wybierz taki, który najlepiej dowiezie Cię do celu."
+        }
+      ]
+    }
+  ]
+}

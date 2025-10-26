@@ -1,0 +1,498 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Tworzenie follow up'ów.txt",
+    "chunks_number": 8,
+    "segments_source_count": 78
+  },
+  "chunking_config": {
+    "initial_segments": 78,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 5.0,
+      "end_seconds": 81.0,
+      "start_time": "00:00:05",
+      "end_time": "00:01:21",
+      "text": "Wysłałeś do potencjalnego klienta ofertę. Poczekałeś chwilę, aż klient ją przejrzy, przeanalizuje. Następnie pytasz, co klient myśli o tej ofercie. Potem znowu pytasz. Co w takiej sytuacji zrobić? To, czego dotyczyło będzie to nagranie, to jest według mnie najczęstszy problem sprzedaży. Z tego, co widzę, a pracowałem już myślę, że z ponad setką firm, więc widziałem, jak sprzedaż wygląda w bardzo dużej liczbie firm, to wcale nie przysłowiowe „za drogo” jest najczęstszym problemem sprzedaży. To, co widzę najczęściej jako problem, to to, że po wysłaniu ofert potencjalni klienci, no różnie bywa z ich odpowiadalnością. I w tym nagraniu skupimy się, w tej lekcji skupimy się na tym, co w takiej sytuacji możesz zrobić, a właściwie jak AI może ułatwić Ci życie. Pokażę Ci, jak możesz stworzyć Gema, który będzie tworzył follow-upy, które pasują do Twojej firmy. Przy czym dodam tylko, że przede wszystkim polecam bardziej zapobiegać niż leczyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 5.0,
+          "end_seconds": 8.0,
+          "text": "Wysłałeś do potencjalnego klienta ofertę."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 13.0,
+          "text": "Poczekałeś chwilę, aż klient ją przejrzy, przeanalizuje."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 19.0,
+          "text": "Następnie pytasz, co klient myśli o tej ofercie."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 22.0,
+          "text": "Potem znowu pytasz."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 25.0,
+          "text": "Co w takiej sytuacji zrobić?"
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 32.0,
+          "text": "To, czego dotyczyło będzie to nagranie, to jest według mnie najczęstszy problem sprzedaży."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 48.0,
+          "text": "Z tego, co widzę, a pracowałem już myślę, że z ponad setką firm, więc widziałem, jak sprzedaż wygląda w bardzo dużej liczbie firm, to wcale nie przysłowiowe „za drogo” jest najczęstszym problemem sprzedaży."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 60.0,
+          "text": "To, co widzę najczęściej jako problem, to to, że po wysłaniu ofert potencjalni klienci, no różnie bywa z ich odpowiadalnością."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 68.0,
+          "text": "I w tym nagraniu skupimy się, w tej lekcji skupimy się na tym, co w takiej sytuacji możesz zrobić, a właściwie jak AI może ułatwić Ci życie."
+        },
+        {
+          "start_seconds": 68.0,
+          "end_seconds": 75.0,
+          "text": "Pokażę Ci, jak możesz stworzyć Gema, który będzie tworzył follow-upy, które pasują do Twojej firmy."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 81.0,
+          "text": "Przy czym dodam tylko, że przede wszystkim polecam bardziej zapobiegać niż leczyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 81.0,
+      "end_seconds": 171.0,
+      "start_time": "00:01:21",
+      "end_time": "00:02:51",
+      "text": "Czyli im dokładniej, będziesz badał proces decyzyjny swoich potencjalnych klientów, im dokładniej będziesz pytał, w jaki sposób będą analizowali ofertę, na co będą zwracali uwagę, czy na tę ofertę będzie musiał zerknąć również ktoś inny i im lepiej będziesz ustalał z nimi kolejne kroki, tym rzadziej będziesz w takiej sytuacji, w której wyślesz do kogoś ofertę, a kontakt z tym potencjalnym klientem będzie się urywał. No ale wróćmy do follow-upów. To jak działa ten Gem możesz zobaczyć na tym przykładzie. I znowu, ja go stworzyłem tak, żeby w wersji podstawowej on tworzył szablony wiadomości, które pasują do firmy, w imieniu której te szablony będę wysyłał. I to są te treści, te szablony follow-upów, które pasują do mojej firmy. One są względnie uniwersalne, czyli teoretycznie mogę je wysyłać zarówno wtedy, gdy będę rozmawiał z agencją marketingową, jak i wtedy, gdy będę rozmawiał na przykład z firmą e-commerce. Ale jest też tak, że okoliczności różnych rozmów i różnych firm bywają różne, więc można te szablony poprosić Gema, żeby dostosował te wiadomości do konkretnej sytuacji. I załóżmy, że rozmawiamy z firmą SEO Przyszłości.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 108.0,
+          "text": "Czyli im dokładniej, będziesz badał proces decyzyjny swoich potencjalnych klientów, im dokładniej będziesz pytał, w jaki sposób będą analizowali ofertę, na co będą zwracali uwagę, czy na tę ofertę będzie musiał zerknąć również ktoś inny i im lepiej będziesz ustalał z nimi kolejne kroki, tym rzadziej będziesz w takiej sytuacji, w której wyślesz do kogoś ofertę, a kontakt z tym potencjalnym klientem będzie się urywał."
+        },
+        {
+          "start_seconds": 108.0,
+          "end_seconds": 112.0,
+          "text": "No ale wróćmy do follow-upów."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 117.0,
+          "text": "To jak działa ten Gem możesz zobaczyć na tym przykładzie."
+        },
+        {
+          "start_seconds": 117.0,
+          "end_seconds": 132.0,
+          "text": "I znowu, ja go stworzyłem tak, żeby w wersji podstawowej on tworzył szablony wiadomości, które pasują do firmy, w imieniu której te szablony będę wysyłał."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 140.0,
+          "text": "I to są te treści, te szablony follow-upów, które pasują do mojej firmy."
+        },
+        {
+          "start_seconds": 140.0,
+          "end_seconds": 153.0,
+          "text": "One są względnie uniwersalne, czyli teoretycznie mogę je wysyłać zarówno wtedy, gdy będę rozmawiał z agencją marketingową, jak i wtedy, gdy będę rozmawiał na przykład z firmą e-commerce."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 165.0,
+          "text": "Ale jest też tak, że okoliczności różnych rozmów i różnych firm bywają różne, więc można te szablony poprosić Gema, żeby dostosował te wiadomości do konkretnej sytuacji."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 171.0,
+          "text": "I załóżmy, że rozmawiamy z firmą SEO Przyszłości."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 171.0,
+      "end_seconds": 260.0,
+      "start_time": "00:02:51",
+      "end_time": "00:04:20",
+      "text": "To jest agencja marketingowa, która nie istnieje. Wymyśliłem ją tylko i wyłącznie o potrzeby tego przykładu. I założyłem też, że ta firma wspominała o tym, że chce jesienią wziąć udział w targach i konferencjach. Że to jest ważny sezon wyjazdowy dla tej firmy. I szablony wiadomości dostosowane poprzez Gemini wyglądają właśnie w taki sposób. Cały zamysł tego Gema jest taki, żeby te follow-upy nie wyglądały jak suche pytania, czy udało się wysłać ofertę, czy udało się zerknąć na ofertę, czy mamy już decyzję. Ja po prostu chciałem, żeby te wiadomości były bardziej dostosowane po pierwsze do przebiegu tych rozmów, a po drugie, żeby było w nich coś więcej niż suche pytania. Tego Gema ustawiłem tak, żeby on tworzył zawsze 10 propozycji follow-upów. Tak, żeby z tej dziesiątki… O, tu widzę, że nawet 11 stworzył. Tak, żebym z tej dziesiątki mógł wybierać sobie te, które najbardziej mi odpowiadają, które według mnie najlepiej pasują do sytuacji w danych rozmowach. Są tu follow-upy pytające o to, czy klient już się zastanowił, jak podejść do danego problemu, jak i też takie follow-upy, w których serdecznie, ale jednak stanowczo chcemy takie rozmowy zakończyć. W jaki sposób stworzyć takiego Gema?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 174.0,
+          "text": "To jest agencja marketingowa, która nie istnieje."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 179.0,
+          "text": "Wymyśliłem ją tylko i wyłącznie o potrzeby tego przykładu."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 187.0,
+          "text": "I założyłem też, że ta firma wspominała o tym, że chce jesienią wziąć udział w targach i konferencjach."
+        },
+        {
+          "start_seconds": 187.0,
+          "end_seconds": 191.0,
+          "text": "Że to jest ważny sezon wyjazdowy dla tej firmy."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 198.0,
+          "text": "I szablony wiadomości dostosowane poprzez Gemini wyglądają właśnie w taki sposób."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 210.0,
+          "text": "Cały zamysł tego Gema jest taki, żeby te follow-upy nie wyglądały jak suche pytania, czy udało się wysłać ofertę, czy udało się zerknąć na ofertę, czy mamy już decyzję."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 225.0,
+          "text": "Ja po prostu chciałem, żeby te wiadomości były bardziej dostosowane po pierwsze do przebiegu tych rozmów, a po drugie, żeby było w nich coś więcej niż suche pytania."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 230.0,
+          "text": "Tego Gema ustawiłem tak, żeby on tworzył zawsze 10 propozycji follow-upów."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 234.0,
+          "text": "Tak, żeby z tej dziesiątki… O, tu widzę, że nawet 11 stworzył."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 243.0,
+          "text": "Tak, żebym z tej dziesiątki mógł wybierać sobie te, które najbardziej mi odpowiadają, które według mnie najlepiej pasują do sytuacji w danych rozmowach."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 258.0,
+          "text": "Są tu follow-upy pytające o to, czy klient już się zastanowił, jak podejść do danego problemu, jak i też takie follow-upy, w których serdecznie, ale jednak stanowczo chcemy takie rozmowy zakończyć."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 260.0,
+          "text": "W jaki sposób stworzyć takiego Gema?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 260.0,
+      "end_seconds": 341.0,
+      "start_time": "00:04:20",
+      "end_time": "00:05:41",
+      "text": "Już Ci pokazuję. Ja sobie go nazwałem szablony follow-upów. Wchodzę w ustawienia tego Gema. I tutaj opisałem, do czego służy taki Gem, w jaki sposób on powinien działać, co bym chciał widzieć w takich follow-upach, czego nie chciałbym widzieć, czego chciałbym unikać. Oraz załączyłem tutaj kilka przykładów. Jest to z jednej strony instrukcja, w jaki sposób takie wiadomości powinny być tworzone. Na zasadzie sytuacja nr 1, czyli na przykład chcemy nie tyle zapytać klienta, czy widział już naszą ofertę, ale chcemy bardziej zapytać klienta o to, czy zastanowił się, w jaki sposób podejdzie do rozwiązania problemu, z którym do nas przyszedł. W takiej instrukcji jest też to, jak wygląda szablon takiej wiadomości oraz to, jak wygląda wypełniony szablon takiej wiadomości, dostosowany pod konkretną firmę. Załączyłem też tutaj kilka przykładów follow-upów z życia, takich wiadomości, które funkcjonują w rzeczywistości, które bardzo mi się podobały.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 263.0,
+          "text": "Już Ci pokazuję."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 268.0,
+          "text": "Ja sobie go nazwałem szablony follow-upów."
+        },
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 271.0,
+          "text": "Wchodzę w ustawienia tego Gema."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 287.0,
+          "text": "I tutaj opisałem, do czego służy taki Gem, w jaki sposób on powinien działać, co bym chciał widzieć w takich follow-upach, czego nie chciałbym widzieć, czego chciałbym unikać."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 292.0,
+          "text": "Oraz załączyłem tutaj kilka przykładów."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 300.0,
+          "text": "Jest to z jednej strony instrukcja, w jaki sposób takie wiadomości powinny być tworzone."
+        },
+        {
+          "start_seconds": 300.0,
+          "end_seconds": 318.0,
+          "text": "Na zasadzie sytuacja nr 1, czyli na przykład chcemy nie tyle zapytać klienta, czy widział już naszą ofertę, ale chcemy bardziej zapytać klienta o to, czy zastanowił się, w jaki sposób podejdzie do rozwiązania problemu, z którym do nas przyszedł."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 330.0,
+          "text": "W takiej instrukcji jest też to, jak wygląda szablon takiej wiadomości oraz to, jak wygląda wypełniony szablon takiej wiadomości, dostosowany pod konkretną firmę."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 341.0,
+          "text": "Załączyłem też tutaj kilka przykładów follow-upów z życia, takich wiadomości, które funkcjonują w rzeczywistości, które bardzo mi się podobały."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 341.0,
+      "end_seconds": 429.0,
+      "start_time": "00:05:41",
+      "end_time": "00:07:09",
+      "text": "Można też takiego Gema zasilić buyer personą twojej firmy, opisem segmentów klientów, wnioskami z warsztatu Business Model Canvas czy też mocnymi stronami waszej firmy. Im więcej kontekstu będzie w tym Gemie, tym bardziej te wiadomości będą dopasowane do was. Więc takiego Gema możesz stworzyć samodzielnie i wtedy będzie tak, że już więcej w przyszłości raczej nie będziesz musiał, nie będziesz musiała wysyłać follow-upów typu, czy widział już pan ofertę, czy mamy już decyzję. Da się do tego podejść na wiele różnych sposobów. Na przykład tworząc odpowiednio zasilony Gem, który takie wiadomości będzie tworzył. A jeżeli szukasz przykładów tego, jak mogą wyglądać takie follow-upy, to odsyłam cię do artykułu, co robić, gdy kontakt z klientem się urywa, który jest na stronie internetowej firmy Casbeg. Tam znajdziesz prawie że gotowe przykłady takich wiadomości. W sytuacji, gdy musisz potencjalnego klienta sfollow-upować, jest na to oczywiście trochę więcej sposobów. Znowu, możesz wesprzeć się na przykład Loomem, nagrać krótkie wideo, w którym na przykład załóżmy, że miałeś rozmowę handlową z klientem, wysłałeś ofertę, próbowałeś przypomnieć się klientowi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 356.0,
+          "text": "Można też takiego Gema zasilić buyer personą twojej firmy, opisem segmentów klientów, wnioskami z warsztatu Business Model Canvas czy też mocnymi stronami waszej firmy."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 363.0,
+          "text": "Im więcej kontekstu będzie w tym Gemie, tym bardziej te wiadomości będą dopasowane do was."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 377.0,
+          "text": "Więc takiego Gema możesz stworzyć samodzielnie i wtedy będzie tak, że już więcej w przyszłości raczej nie będziesz musiał, nie będziesz musiała wysyłać follow-upów typu, czy widział już pan ofertę, czy mamy już decyzję."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 380.0,
+          "text": "Da się do tego podejść na wiele różnych sposobów."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 387.0,
+          "text": "Na przykład tworząc odpowiednio zasilony Gem, który takie wiadomości będzie tworzył."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 401.0,
+          "text": "A jeżeli szukasz przykładów tego, jak mogą wyglądać takie follow-upy, to odsyłam cię do artykułu, co robić, gdy kontakt z klientem się urywa, który jest na stronie internetowej firmy Casbeg."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 405.0,
+          "text": "Tam znajdziesz prawie że gotowe przykłady takich wiadomości."
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 413.0,
+          "text": "W sytuacji, gdy musisz potencjalnego klienta sfollow-upować, jest na to oczywiście trochę więcej sposobów."
+        },
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 429.0,
+          "text": "Znowu, możesz wesprzeć się na przykład Loomem, nagrać krótkie wideo, w którym na przykład załóżmy, że miałeś rozmowę handlową z klientem, wysłałeś ofertę, próbowałeś przypomnieć się klientowi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 429.0,
+      "end_seconds": 519.0,
+      "start_time": "00:07:09",
+      "end_time": "00:08:39",
+      "text": "Klient się nie odzywa albo na przykład odzywa się, ale ta rozmowa nie jest konstruktywna. Widać, że nie zmierza to w kierunku finalizacji. Ale w międzyczasie myślałeś o tym kliencie i masz nowe przemyślenia. Albo zauważyłeś coś w branży klienta i chcesz to fizycznie pokazać. W takiej sytuacji możesz na przykład nagrać Looma, pokazać w nim to, co chcesz pokazać klientowi. I w ten sposób to będzie inny follow-up niż suche zapytanie się, czy klient już widział ofertę. Możesz też skorzystać z trybu głosowego w Gemini, tak żeby stworzyć maila, którego nie będziesz musiał pisać ręcznie, którego powiesz na głos. Czasami jest tak, że łatwiej jest coś powiedzieć na głos, a napisanie tego byłoby trudniejsze i też zajęłoby dużo więcej czasu. Napisanie maila czasami zajmuje 30-40 minut, a powiedzenie tego maila na głos zajmie 3-4 minuty. I to w jaki sposób możemy to zrobić, pokażę właśnie teraz. I trzymamy się cały czas tego kontekstu, że ja jestem z firmy Casbeg i rozmawiam z nieistniejącą fikcyjną firmą SEO przyszłości i mogę na przykład poprosić Gemini, żeby pomogło mi napisać taką wiadomość.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 434.0,
+          "text": "Klient się nie odzywa albo na przykład odzywa się, ale ta rozmowa nie jest konstruktywna."
+        },
+        {
+          "start_seconds": 434.0,
+          "end_seconds": 438.0,
+          "text": "Widać, że nie zmierza to w kierunku finalizacji."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 442.0,
+          "text": "Ale w międzyczasie myślałeś o tym kliencie i masz nowe przemyślenia."
+        },
+        {
+          "start_seconds": 442.0,
+          "end_seconds": 447.0,
+          "text": "Albo zauważyłeś coś w branży klienta i chcesz to fizycznie pokazać."
+        },
+        {
+          "start_seconds": 447.0,
+          "end_seconds": 453.0,
+          "text": "W takiej sytuacji możesz na przykład nagrać Looma, pokazać w nim to, co chcesz pokazać klientowi."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 459.0,
+          "text": "I w ten sposób to będzie inny follow-up niż suche zapytanie się, czy klient już widział ofertę."
+        },
+        {
+          "start_seconds": 459.0,
+          "end_seconds": 471.0,
+          "text": "Możesz też skorzystać z trybu głosowego w Gemini, tak żeby stworzyć maila, którego nie będziesz musiał pisać ręcznie, którego powiesz na głos."
+        },
+        {
+          "start_seconds": 471.0,
+          "end_seconds": 481.0,
+          "text": "Czasami jest tak, że łatwiej jest coś powiedzieć na głos, a napisanie tego byłoby trudniejsze i też zajęłoby dużo więcej czasu."
+        },
+        {
+          "start_seconds": 481.0,
+          "end_seconds": 490.0,
+          "text": "Napisanie maila czasami zajmuje 30-40 minut, a powiedzenie tego maila na głos zajmie 3-4 minuty."
+        },
+        {
+          "start_seconds": 490.0,
+          "end_seconds": 498.0,
+          "text": "I to w jaki sposób możemy to zrobić, pokażę właśnie teraz."
+        },
+        {
+          "start_seconds": 498.0,
+          "end_seconds": 519.0,
+          "text": "I trzymamy się cały czas tego kontekstu, że ja jestem z firmy Casbeg i rozmawiam z nieistniejącą fikcyjną firmą SEO przyszłości i mogę na przykład poprosić Gemini, żeby pomogło mi napisać taką wiadomość."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 519.0,
+      "end_seconds": 607.0,
+      "start_time": "00:08:39",
+      "end_time": "00:10:07",
+      "text": "Pomóż mi napisać maila o następującej treści. Postaraj się poprawiać literówki, powtórzenia i przejęzyczenia. A oprócz tego dosyć dokładnie oddawaj to, o czym mówię. Zaczynam dyktować treść. Cześć. Nasze rozmowy zaczęły się kilka tygodni temu. Widzę też, że nieubłaganie zbliża się jesień i sezon targowy, a wspominaliście, że to dla Was bardzo ważny moment w kalendarzu, bo bardzo często poznajecie tam nowych klientów. Więc wydaje mi się, że jeżeli na październikowe targi chcielibyście pojechać już ze zmienionym, ze zmienioną komunikacją sprzedażową, z nowym procesem sprzedaży, to teraz jest de facto ostatni dzwonek na to, żeby takie przygotowania zacząć. Więc dajcie proszę znać, czy chcecie iść w tym kierunku. Jeśli tak, to oczywiście chętnie pomożemy. A jeżeli jest tak, że w międzyczasie coś się zmieniło albo nie macie poczucia, że nasz sposób pracy to jest to, czego szukacie, to też otwarcie o tym powiedzcie. Będzie to dla mnie cenny feedback. I zobaczmy, jak Gemini sobie poradzi z tworzeniem takiej wiadomości. I w ten sposób można takie wiadomości tworzyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 522.0,
+          "text": "Pomóż mi napisać maila o następującej treści."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 527.0,
+          "text": "Postaraj się poprawiać literówki, powtórzenia i przejęzyczenia."
+        },
+        {
+          "start_seconds": 527.0,
+          "end_seconds": 532.0,
+          "text": "A oprócz tego dosyć dokładnie oddawaj to, o czym mówię."
+        },
+        {
+          "start_seconds": 532.0,
+          "end_seconds": 535.0,
+          "text": "Zaczynam dyktować treść."
+        },
+        {
+          "start_seconds": 535.0,
+          "end_seconds": 540.0,
+          "text": "Cześć. Nasze rozmowy zaczęły się kilka tygodni temu."
+        },
+        {
+          "start_seconds": 540.0,
+          "end_seconds": 555.0,
+          "text": "Widzę też, że nieubłaganie zbliża się jesień i sezon targowy, a wspominaliście, że to dla Was bardzo ważny moment w kalendarzu, bo bardzo często poznajecie tam nowych klientów."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 573.0,
+          "text": "Więc wydaje mi się, że jeżeli na październikowe targi chcielibyście pojechać już ze zmienionym, ze zmienioną komunikacją sprzedażową, z nowym procesem sprzedaży, to teraz jest de facto ostatni dzwonek na to, żeby takie przygotowania zacząć."
+        },
+        {
+          "start_seconds": 573.0,
+          "end_seconds": 577.0,
+          "text": "Więc dajcie proszę znać, czy chcecie iść w tym kierunku."
+        },
+        {
+          "start_seconds": 577.0,
+          "end_seconds": 580.0,
+          "text": "Jeśli tak, to oczywiście chętnie pomożemy."
+        },
+        {
+          "start_seconds": 580.0,
+          "end_seconds": 592.0,
+          "text": "A jeżeli jest tak, że w międzyczasie coś się zmieniło albo nie macie poczucia, że nasz sposób pracy to jest to, czego szukacie, to też otwarcie o tym powiedzcie."
+        },
+        {
+          "start_seconds": 592.0,
+          "end_seconds": 595.0,
+          "text": "Będzie to dla mnie cenny feedback."
+        },
+        {
+          "start_seconds": 595.0,
+          "end_seconds": 604.0,
+          "text": "I zobaczmy, jak Gemini sobie poradzi z tworzeniem takiej wiadomości."
+        },
+        {
+          "start_seconds": 604.0,
+          "end_seconds": 607.0,
+          "text": "I w ten sposób można takie wiadomości tworzyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 607.0,
+      "end_seconds": 637.0,
+      "start_time": "00:10:07",
+      "end_time": "00:10:37",
+      "text": "I analogicznie możemy prosić Gemini, żeby ta treść wiadomości dokładniej oddawała to, o czym mówiłem. Widzę, że ta wersja jest dosyć skondensowana, ale może być dłuższa, może być dokładniejsza. Może być bardziej serdeczna, może być mniej serdeczna, może być bardziej profesjonalna, mniej profesjonalna. Ton może być mniej lub bardziej oficjalny. Wszystko to można dostosowywać w zależności od tego, jak dane rozmowy się układają i jakiego follow-upa w danej sytuacji potrzebujesz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 607.0,
+          "end_seconds": 615.0,
+          "text": "I analogicznie możemy prosić Gemini, żeby ta treść wiadomości dokładniej oddawała to, o czym mówiłem."
+        },
+        {
+          "start_seconds": 615.0,
+          "end_seconds": 624.0,
+          "text": "Widzę, że ta wersja jest dosyć skondensowana, ale może być dłuższa, może być dokładniejsza."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 630.0,
+          "text": "Może być bardziej serdeczna, może być mniej serdeczna, może być bardziej profesjonalna, mniej profesjonalna."
+        },
+        {
+          "start_seconds": 630.0,
+          "end_seconds": 632.0,
+          "text": "Ton może być mniej lub bardziej oficjalny."
+        },
+        {
+          "start_seconds": 632.0,
+          "end_seconds": 637.0,
+          "text": "Wszystko to można dostosowywać w zależności od tego, jak dane rozmowy się układają i jakiego follow-upa w danej sytuacji potrzebujesz."
+        }
+      ]
+    }
+  ]
+}

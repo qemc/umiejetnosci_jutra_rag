@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Analizy RFM z wykorzystaniem AI (Nieobowiązkowa)",
+    "video_name": "Monetary.txt",
+    "chunks_number": 3,
+    "segments_source_count": 33
+  },
+  "chunking_config": {
+    "initial_segments": 33,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:33",
+      "text": "Już prawie kończymy podstawowe omówienie analizy RFM. Znacie już R, czyli recency i F, czyli frequency. Teraz porozmawiajmy o pieniądzach, czyli M od monetary. Ideą analizy monetary jest znalezienie odpowiedzi, ile jest wart każdy Twój klient. Podejrzewam, że spotkałeś/spotkałaś się z określeniem lifetime value. Po polsku, życiowa wartość klienta. Jest to informacja, ile w sumie w Twojej takiej całej historii wydał u Ciebie dany klient podczas wszystkich swoich zakupów. I monetary to właśnie to samo co lifetime value, tylko uwaga, z dodatkową segmentacją, o której już opowiadałem wcześniej. W przypadku tej analizy sprawdzamy wartość każdego klienta i układamy ich od najmniej wartościowych do tych najbardziej wartościowych i przypisujemy im wartości od 1 do 5. No dobrze, to jeszcze zadam głupie pytanie, chociaż osobiście wychodzę do założenia, że nie ma czegoś takiego jak głupie pytanie, nie ma głupich pytań. Dlaczego warto to wiedzieć? Przecież to jasne, że ważniejszy jest dla nas klient, na którym już historycznie zarobiliśmy np. 2300 zł, niż ten, na którym zarobiliśmy do tej pory, nie wiem, 200 zł. I oczywiście mam tutaj na myśli zysk, a nie przychód czy wartość transakcji, ponieważ oczywiście różne produkty mają różną cenę i różną marżę, tak?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 9.0,
+          "text": "Już prawie kończymy podstawowe omówienie analizy RFM."
+        },
+        {
+          "start_seconds": 9.0,
+          "end_seconds": 13.0,
+          "text": "Znacie już R, czyli recency i F, czyli frequency."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 16.0,
+          "text": "Teraz porozmawiajmy o pieniądzach, czyli M od monetary."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 22.0,
+          "text": "Ideą analizy monetary jest znalezienie odpowiedzi, ile jest wart każdy Twój klient."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 26.0,
+          "text": "Podejrzewam, że spotkałeś/spotkałaś się z określeniem lifetime value."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 29.0,
+          "text": "Po polsku, życiowa wartość klienta."
+        },
+        {
+          "start_seconds": 29.0,
+          "end_seconds": 38.0,
+          "text": "Jest to informacja, ile w sumie w Twojej takiej całej historii wydał u Ciebie dany klient podczas wszystkich swoich zakupów."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 48.0,
+          "text": "I monetary to właśnie to samo co lifetime value, tylko uwaga, z dodatkową segmentacją, o której już opowiadałem wcześniej."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 60.0,
+          "text": "W przypadku tej analizy sprawdzamy wartość każdego klienta i układamy ich od najmniej wartościowych do tych najbardziej wartościowych i przypisujemy im wartości od 1 do 5."
+        },
+        {
+          "start_seconds": 60.0,
+          "end_seconds": 69.0,
+          "text": "No dobrze, to jeszcze zadam głupie pytanie, chociaż osobiście wychodzę do założenia, że nie ma czegoś takiego jak głupie pytanie, nie ma głupich pytań."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 71.0,
+          "text": "Dlaczego warto to wiedzieć?"
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 83.0,
+          "text": "Przecież to jasne, że ważniejszy jest dla nas klient, na którym już historycznie zarobiliśmy np. 2300 zł, niż ten, na którym zarobiliśmy do tej pory, nie wiem, 200 zł."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 93.0,
+          "text": "I oczywiście mam tutaj na myśli zysk, a nie przychód czy wartość transakcji, ponieważ oczywiście różne produkty mają różną cenę i różną marżę, tak?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 183.0,
+      "start_time": "00:01:33",
+      "end_time": "00:03:03",
+      "text": "Czasami na sprzęcie AGD za kilka tysięcy złotych możemy mieć mniejszy zysk niż na czymś za kilkaset złotych. To jeszcze na koniec może zwrócę uwagę na to, że w badaniu lifetime value bardziej zależy nam na sprawdzeniu, ile średnio zarabiamy na danej grupie użytkowników, żeby lepiej później dopasować kampanie marketingowe i być może robić też jakieś predykcje, a w monetary może bardziej istotny jest segment, a nie konkretne wartości. Ale i tak do obu rodzajów analiz potrzebujemy mieć dokładne informacje o naszym kliencie i właśnie tym zajmiemy się razem ze sztuczną inteligencją w tej lekcji. To co? Przejdźmy w takim razie do interfejsu. To jak teorię mamy za sobą, to właśnie w praktyce poprośmy Gemini, w tym przypadku, z którego korzystamy, o to, żeby wykonał dla nas, przygotował kod Pythona, który pozwoli nam policzyć, jaka jest wartość naszych poszczególnych tutaj klientów. Znowu skorzystam z tego samego pliku z transakcjami testowymi i przygotowałem już sobie wcześniej prompt, który zaraz uruchomię, żeby pokazać kod Pythona, który nam tę analizę wykona. Na samym początku oczywiście załączam plik z moimi transakcjami, aby system wiedział, do jakiego pliku ma się odnieść, tworząc cały mój skrypt. No i mam całą taką instrukcję. Przygotuj mi kod Pythona, bym mógł go skopiować i wkleić w Google Colab i wygenerować nowy plik. A oto dokładna instrukcja. Z pliku CSV połącz dane po kolumnie ID klienta, aby każdy wiersz reprezentował unikalnego klienta.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 100.0,
+          "text": "Czasami na sprzęcie AGD za kilka tysięcy złotych możemy mieć mniejszy zysk niż na czymś za kilkaset złotych."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 122.0,
+          "text": "To jeszcze na koniec może zwrócę uwagę na to, że w badaniu lifetime value bardziej zależy nam na sprawdzeniu, ile średnio zarabiamy na danej grupie użytkowników, żeby lepiej później dopasować kampanie marketingowe i być może robić też jakieś predykcje, a w monetary może bardziej istotny jest segment, a nie konkretne wartości."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 133.0,
+          "text": "Ale i tak do obu rodzajów analiz potrzebujemy mieć dokładne informacje o naszym kliencie i właśnie tym zajmiemy się razem ze sztuczną inteligencją w tej lekcji."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 136.0,
+          "text": "To co? Przejdźmy w takim razie do interfejsu."
+        },
+        {
+          "start_seconds": 136.0,
+          "end_seconds": 151.0,
+          "text": "To jak teorię mamy za sobą, to właśnie w praktyce poprośmy Gemini, w tym przypadku, z którego korzystamy, o to, żeby wykonał dla nas, przygotował kod Pythona, który pozwoli nam policzyć, jaka jest wartość naszych poszczególnych tutaj klientów."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 163.0,
+          "text": "Znowu skorzystam z tego samego pliku z transakcjami testowymi i przygotowałem już sobie wcześniej prompt, który zaraz uruchomię, żeby pokazać kod Pythona, który nam tę analizę wykona."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 171.0,
+          "text": "Na samym początku oczywiście załączam plik z moimi transakcjami, aby system wiedział, do jakiego pliku ma się odnieść, tworząc cały mój skrypt."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 173.0,
+          "text": "No i mam całą taką instrukcję."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 177.0,
+          "text": "Przygotuj mi kod Pythona, bym mógł go skopiować i wkleić w Google Colab i wygenerować nowy plik."
+        },
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 179.0,
+          "text": "A oto dokładna instrukcja."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 183.0,
+          "text": "Z pliku CSV połącz dane po kolumnie ID klienta, aby każdy wiersz reprezentował unikalnego klienta."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 183.0,
+      "end_seconds": 263.0,
+      "start_time": "00:03:03",
+      "end_time": "00:04:23",
+      "text": "Dla każdego klienta podaj liczbę dokonanych transakcji oraz sumaryczną kwotę transakcji, korzystając z kolumny kwota całkowita. Następnie wykonaj segmentację monetary według modelu RFM. Dokładna instrukcja, system powinien doskonale wiedzieć co zrobić. Właśnie i tutaj mam nadzieję, że Gemini przygotuje mi odpowiedni kod Pythona do wykorzystania w Colabie. Mam już gotowy kod, kopiuję, przechodzę do mojego notatnika. Wklejam nowy skrypt, uruchamiam i za chwilę powinienem dostać gotowy plik właśnie z analizą monetary moich klientów. I tak, właśnie mamy gotowy plik z naszą segmentacją tutaj monetary, gdzie mamy spis wszystkich naszych klientów, mamy sumę, ile oni u nas już wydali w swojej historii i przypisany segment tutaj monetary, tak na podstawie wszystkich klientów i tego jakie mamy tam wielkości, jeżeli chodzi o te wydatki tutaj w naszym sklepie internetowym. Zachęcam Cię do tego, żeby teraz skorzystać z tego pliku i też załadować go do czata, podobnie jak w poprzednich przykładach i pobawić się razem tutaj z AI, jeśli chodzi o analizę tych danych, prosząc nie tylko o wnioski, ale również o konkretne działania marketingowe, które moglibyśmy wykonać właśnie na podstawie tych danych. Trzymam za Ciebie kciuki. Powodzenia!",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 189.0,
+          "text": "Dla każdego klienta podaj liczbę dokonanych transakcji oraz sumaryczną kwotę transakcji, korzystając z kolumny kwota całkowita."
+        },
+        {
+          "start_seconds": 189.0,
+          "end_seconds": 192.0,
+          "text": "Następnie wykonaj segmentację monetary według modelu RFM."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 195.0,
+          "text": "Dokładna instrukcja, system powinien doskonale wiedzieć co zrobić."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 205.0,
+          "text": "Właśnie i tutaj mam nadzieję, że Gemini przygotuje mi odpowiedni kod Pythona do wykorzystania w Colabie."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 212.0,
+          "text": "Mam już gotowy kod, kopiuję, przechodzę do mojego notatnika."
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 221.0,
+          "text": "Wklejam nowy skrypt, uruchamiam i za chwilę powinienem dostać gotowy plik właśnie z analizą monetary moich klientów."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 241.0,
+          "text": "I tak, właśnie mamy gotowy plik z naszą segmentacją tutaj monetary, gdzie mamy spis wszystkich naszych klientów, mamy sumę, ile oni u nas już wydali w swojej historii i przypisany segment tutaj monetary, tak na podstawie wszystkich klientów i tego jakie mamy tam wielkości, jeżeli chodzi o te wydatki tutaj w naszym sklepie internetowym."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 258.0,
+          "text": "Zachęcam Cię do tego, żeby teraz skorzystać z tego pliku i też załadować go do czata, podobnie jak w poprzednich przykładach i pobawić się razem tutaj z AI, jeśli chodzi o analizę tych danych, prosząc nie tylko o wnioski, ale również o konkretne działania marketingowe, które moglibyśmy wykonać właśnie na podstawie tych danych."
+        },
+        {
+          "start_seconds": 258.0,
+          "end_seconds": 263.0,
+          "text": "Trzymam za Ciebie kciuki. Powodzenia!"
+        }
+      ]
+    }
+  ]
+}

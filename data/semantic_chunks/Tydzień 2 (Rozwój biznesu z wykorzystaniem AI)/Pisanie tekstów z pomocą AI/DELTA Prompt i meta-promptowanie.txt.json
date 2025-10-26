@@ -1,0 +1,586 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Pisanie tekstów z pomocą AI",
+    "video_name": "DELTA Prompt i meta-promptowanie.txt",
+    "chunks_number": 6,
+    "segments_source_count": 100
+  },
+  "chunking_config": {
+    "initial_segments": 100,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "Kilka razy mówiłem już, że nie jestem fanem metody promptowania znanej jako zero-shot, bo jej działanie można porównać do pójścia do kawiarni i zamówienia czegoś do picia. Możesz dostać kawę, herbatę lub wodę. Mało prawdopodobne, że dostaniesz sok z grapefruita albo koktajl o nazwie Sex on the Beach. Bo obsługa musiała zgadywać i przyjęła, że najbardziej popularna opcja jest najbezpieczniejsza. Kawa albo herbata. Efekt pracy zero-shota będzie bardzo podobny. W tej lekcji pokażę Ci zatem jeden z moich ulubionych promptów. Nazywa się DELTA i jest oczywiście skrótowcem. Pierwsze D oznacza describe, czyli opisz co tworzymy. Tworzymy post na Facebooka, newsletter, opis produktu, ale do describe można też podejść inaczej. Możesz opisać, co chcesz osiągnąć, czyli post na Facebooka, który sprawi, że więcej ludzi będzie się zapisywać na moje darmowe konsultacje. Jeśli Twój newsletter ma strukturę, działy, też możesz je wrzucić tutaj. Example, czyli pokaż na czym się wzorować. Możesz spróbować krótko, wskazując styl wybranej przez ciebie rozpoznawalnej influencerki. Ale tutaj licz się z tym, że LLM nie wie, jaki jest jej styl, nie jest karmiony jej postami w social media. Zatem, jeśli coś Ci się podoba, skopiuj i wklej w całości na prompt. Limitations, czyli negative prompt. Opis czego nie robić i czego unikać. Z jednej strony to mogą być zalecenia dotyczące długości tekstu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 15.0,
+          "text": "Kilka razy mówiłem już, że nie jestem fanem metody promptowania znanej jako zero-shot, bo jej działanie można porównać do pójścia do kawiarni i zamówienia czegoś do picia."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 18.0,
+          "text": "Możesz dostać kawę, herbatę lub wodę."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 25.0,
+          "text": "Mało prawdopodobne, że dostaniesz sok z grapefruita albo koktajl o nazwie Sex on the Beach."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 31.0,
+          "text": "Bo obsługa musiała zgadywać i przyjęła, że najbardziej popularna opcja jest najbezpieczniejsza."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 32.0,
+          "text": "Kawa albo herbata."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 35.0,
+          "text": "Efekt pracy zero-shota będzie bardzo podobny."
+        },
+        {
+          "start_seconds": 35.0,
+          "end_seconds": 39.0,
+          "text": "W tej lekcji pokażę Ci zatem jeden z moich ulubionych promptów."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 43.0,
+          "text": "Nazywa się DELTA i jest oczywiście skrótowcem."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 47.0,
+          "text": "Pierwsze D oznacza describe, czyli opisz co tworzymy."
+        },
+        {
+          "start_seconds": 47.0,
+          "end_seconds": 53.0,
+          "text": "Tworzymy post na Facebooka, newsletter, opis produktu, ale do describe można też podejść inaczej."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 62.0,
+          "text": "Możesz opisać, co chcesz osiągnąć, czyli post na Facebooka, który sprawi, że więcej ludzi będzie się zapisywać na moje darmowe konsultacje."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 66.0,
+          "text": "Jeśli Twój newsletter ma strukturę, działy, też możesz je wrzucić tutaj."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 69.0,
+          "text": "Example, czyli pokaż na czym się wzorować."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 74.0,
+          "text": "Możesz spróbować krótko, wskazując styl wybranej przez ciebie rozpoznawalnej influencerki."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 81.0,
+          "text": "Ale tutaj licz się z tym, że LLM nie wie, jaki jest jej styl, nie jest karmiony jej postami w social media."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 86.0,
+          "text": "Zatem, jeśli coś Ci się podoba, skopiuj i wklej w całości na prompt."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 88.0,
+          "text": "Limitations, czyli negative prompt."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 91.0,
+          "text": "Opis czego nie robić i czego unikać."
+        },
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 95.0,
+          "text": "Z jednej strony to mogą być zalecenia dotyczące długości tekstu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:35",
+      "end_time": "00:03:01",
+      "text": "Nie przekraczaj 500 znaków. Z drugiej strony może to dotyczyć stylu. Unikaj medycznego żargonu. Albo argumentacji - nie wspominaj o plastikowych zabawkach. Tone, czyli styl komunikacji. Tu możesz poszaleć, bo nawet jeśli pierwsze, co ci przyszło do głowy, to pojedyncze słowa, ton przyjazny, motywujący, to ta sekcja przyjmuje o wiele więcej argumentów. Możesz narzucić odniesienia do rzeczy znanych Twojej widowni – wydarzenia, miejsca, ludzie, seriale. Możesz tu wrzucić obowiązujące słowa i argumenty dla Twojej marki. Zapewniają komunikatom spójność. Możesz w końcu odwołać się do schematów kreatywnych, których jeszcze nie znasz, bo będą w kolejnych lekcjach. Zatem idź szeroko. Audience, czyli widownia. Tę mamy już doskonale opracowaną, więc cała Twoja persona może wjechać tutaj na prompt. Im więcej, tym lepiej. Kiedy się temu przyjrzysz, może się okazać, że tworzenie DELTA promptu to skórka niewarta wyprawki. Potrzebujesz napisać post na Facebooka na 400 znaków, a porządnie skonstruowany DELTA prompt może być dłuższy od Twojego postu. Rozwiązanie to meta-promptowanie. Tworzysz prompt, którego celem jest stworzenie promptu. Popatrz na to. Napisz mi DELTA prompt dla postu na Facebooka, dla trenerki personalnej. Cel to przyciągnięcie więcej mam, które chcą być sprawniejsze i silniejsze.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 97.0,
+          "text": "Nie przekraczaj 500 znaków."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 100.0,
+          "text": "Z drugiej strony może to dotyczyć stylu."
+        },
+        {
+          "start_seconds": 100.0,
+          "end_seconds": 101.0,
+          "text": "Unikaj medycznego żargonu."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 105.0,
+          "text": "Albo argumentacji - nie wspominaj o plastikowych zabawkach."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 107.0,
+          "text": "Tone, czyli styl komunikacji."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 118.0,
+          "text": "Tu możesz poszaleć, bo nawet jeśli pierwsze, co ci przyszło do głowy, to pojedyncze słowa, ton przyjazny, motywujący, to ta sekcja przyjmuje o wiele więcej argumentów."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 124.0,
+          "text": "Możesz narzucić odniesienia do rzeczy znanych Twojej widowni – wydarzenia, miejsca, ludzie, seriale."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 128.0,
+          "text": "Możesz tu wrzucić obowiązujące słowa i argumenty dla Twojej marki."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 131.0,
+          "text": "Zapewniają komunikatom spójność."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 137.0,
+          "text": "Możesz w końcu odwołać się do schematów kreatywnych, których jeszcze nie znasz, bo będą w kolejnych lekcjach."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 139.0,
+          "text": "Zatem idź szeroko."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 141.0,
+          "text": "Audience, czyli widownia."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 148.0,
+          "text": "Tę mamy już doskonale opracowaną, więc cała Twoja persona może wjechać tutaj na prompt."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 150.0,
+          "text": "Im więcej, tym lepiej."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 156.0,
+          "text": "Kiedy się temu przyjrzysz, może się okazać, że tworzenie DELTA promptu to skórka niewarta wyprawki."
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 164.0,
+          "text": "Potrzebujesz napisać post na Facebooka na 400 znaków, a porządnie skonstruowany DELTA prompt może być dłuższy od Twojego postu."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 166.0,
+          "text": "Rozwiązanie to meta-promptowanie."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 170.0,
+          "text": "Tworzysz prompt, którego celem jest stworzenie promptu."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 171.0,
+          "text": "Popatrz na to."
+        },
+        {
+          "start_seconds": 171.0,
+          "end_seconds": 176.0,
+          "text": "Napisz mi DELTA prompt dla postu na Facebooka, dla trenerki personalnej."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 181.0,
+          "text": "Cel to przyciągnięcie więcej mam, które chcą być sprawniejsze i silniejsze."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 181.0,
+      "end_seconds": 267.0,
+      "start_time": "00:03:01",
+      "end_time": "00:04:27",
+      "text": "Opisz dokładnie widownię w tym prompcie, opisz strukturę dobrego postu na Facebooka i przede wszystkim opisz ton komunikacji. Jako przykłady weź posty anglojęzycznych influencerek fitness. Długaśny prompt, którego napisanie ręcznie zajęłoby mi mnóstwo czasu. Przeczytajmy go wspólnie, bo na końcu pokażę Ci jeszcze jedną sztuczkę. To co dostajemy - DELTA prompt dla posta na Facebooka. Po pierwsze, Describe, opis. Stwórz post na Facebooku, którego celem jest zachęcenie młodych mam do wzięcia udziału w darmowej konsultacji. Post ma informować, że treningi są dostosowane do potrzeb po ciąży, odbywają się w komfortowym, prywatnym otoczeniu, a ich celem jest poprawa sprawności, zwiększenie siły i energii. Post powinien mieć strukturę, wstęp - Hook, przyciągające uwagę pytanie lub stwierdzenie nawiązujące do codziennych wyzwań i pragnienia siły. Problem – użycie języka klientek do opisania ich lęków i frustracji. Rozwiązanie – krótkie przedstawienie Twojej usługi jako idealnego rozwiązania. No i CTA, call to action – wezwanie do umówienia się na bezpłatną konsultację. Example w Delta Prompt’cie, czyli pisz w stylu podobnym do postów anglojęzycznych influencerek fitness, które łączą motywację z autentycznością i osobistymi historiami. Pokaż, że rozumiesz ich problemy, ale nie jesteś perfekcyjna, co buduje wiarygodność. Limitations – nie przekraczaj 500 znaków.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 190.0,
+          "text": "Opisz dokładnie widownię w tym prompcie, opisz strukturę dobrego postu na Facebooka i przede wszystkim opisz ton komunikacji."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 195.0,
+          "text": "Jako przykłady weź posty anglojęzycznych influencerek fitness."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 199.0,
+          "text": "Długaśny prompt, którego napisanie ręcznie zajęłoby mi mnóstwo czasu."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 203.0,
+          "text": "Przeczytajmy go wspólnie, bo na końcu pokażę Ci jeszcze jedną sztuczkę."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 207.0,
+          "text": "To co dostajemy - DELTA prompt dla posta na Facebooka."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 209.0,
+          "text": "Po pierwsze, Describe, opis."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 215.0,
+          "text": "Stwórz post na Facebooku, którego celem jest zachęcenie młodych mam do wzięcia udziału w darmowej konsultacji."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 226.0,
+          "text": "Post ma informować, że treningi są dostosowane do potrzeb po ciąży, odbywają się w komfortowym, prywatnym otoczeniu, a ich celem jest poprawa sprawności, zwiększenie siły i energii."
+        },
+        {
+          "start_seconds": 226.0,
+          "end_seconds": 235.0,
+          "text": "Post powinien mieć strukturę, wstęp - Hook, przyciągające uwagę pytanie lub stwierdzenie nawiązujące do codziennych wyzwań i pragnienia siły."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 239.0,
+          "text": "Problem – użycie języka klientek do opisania ich lęków i frustracji."
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 243.0,
+          "text": "Rozwiązanie – krótkie przedstawienie Twojej usługi jako idealnego rozwiązania."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 248.0,
+          "text": "No i CTA, call to action – wezwanie do umówienia się na bezpłatną konsultację."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 260.0,
+          "text": "Example w Delta Prompt’cie, czyli pisz w stylu podobnym do postów anglojęzycznych influencerek fitness, które łączą motywację z autentycznością i osobistymi historiami."
+        },
+        {
+          "start_seconds": 260.0,
+          "end_seconds": 265.0,
+          "text": "Pokaż, że rozumiesz ich problemy, ale nie jesteś perfekcyjna, co buduje wiarygodność."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 267.0,
+          "text": "Limitations – nie przekraczaj 500 znaków."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 267.0,
+      "end_seconds": 356.0,
+      "start_time": "00:04:27",
+      "end_time": "00:05:56",
+      "text": "Nie używaj medycznego żargonu, skomplikowanych terminologii z anatomii czy fizjologii. Unikaj ogólników typu po prostu schudnij lub bądź najlepszą wersją siebie. Skup się na konkretnych korzyściach, jak lepsza sprawność w codziennym życiu. Ton komunikacji powinien być empatyczny, motywujący i autentyczny. Używaj języka, który nawiązuje do codziennego życia młodych mam. Odwołuj się do ich pragnień, chęć bycia sprawną dla dziecka, brak zadyszki, siła do noszenia zakupów. Wpleć słowa kluczowe, takie jak siła, sprawność, więcej energii, bez presji, wsparcie dla siebie. Pisz jak przyjaciółka, która rozumie ich wyzwania, a nie jak bezduszny ekspert. Audience, czyli widownia, to jest Ania, 32 lata, grafik komputerowy, matka półtorarocznego synka. Mieszka w dużym mieście, po ciąży czuje, że jej ciało się zmieniło i chce odzyskać pewność siebie. Jest energiczną osobą, ale macierzyństwo pochłania większość jej czasu, przez co trudno jej znaleźć motywację i czas na regularne treningi. Tożsamość, czyli kto? Matka szukająca czasu dla siebie, energiczna, ale przytłoczona. Główne potrzeby, co? Zwiększenie siły do codziennych obowiązków, poczucie większej sprawności, odzyskanie energii. Momenty decyzyjne, czyli kiedy? Poczucie zmęczenia i braku siły, na przykład po wejściu po schodach, z zakupami czy po dniu spędzonym na zabawie z dzieckiem. Kontekst - gdzie, social media, fora dla mam. Jak? Osobiste wsparcie i treningi, które można wykonać w domu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 272.0,
+          "text": "Nie używaj medycznego żargonu, skomplikowanych terminologii z anatomii czy fizjologii."
+        },
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 277.0,
+          "text": "Unikaj ogólników typu po prostu schudnij lub bądź najlepszą wersją siebie."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 283.0,
+          "text": "Skup się na konkretnych korzyściach, jak lepsza sprawność w codziennym życiu."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 287.0,
+          "text": "Ton komunikacji powinien być empatyczny, motywujący i autentyczny."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 291.0,
+          "text": "Używaj języka, który nawiązuje do codziennego życia młodych mam."
+        },
+        {
+          "start_seconds": 291.0,
+          "end_seconds": 296.0,
+          "text": "Odwołuj się do ich pragnień, chęć bycia sprawną dla dziecka, brak zadyszki, siła do noszenia zakupów."
+        },
+        {
+          "start_seconds": 296.0,
+          "end_seconds": 302.0,
+          "text": "Wpleć słowa kluczowe, takie jak siła, sprawność, więcej energii, bez presji, wsparcie dla siebie."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 307.0,
+          "text": "Pisz jak przyjaciółka, która rozumie ich wyzwania, a nie jak bezduszny ekspert."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 313.0,
+          "text": "Audience, czyli widownia, to jest Ania, 32 lata, grafik komputerowy, matka półtorarocznego synka."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 318.0,
+          "text": "Mieszka w dużym mieście, po ciąży czuje, że jej ciało się zmieniło i chce odzyskać pewność siebie."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 325.0,
+          "text": "Jest energiczną osobą, ale macierzyństwo pochłania większość jej czasu, przez co trudno jej znaleźć motywację i czas na regularne treningi."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 327.0,
+          "text": "Tożsamość, czyli kto?"
+        },
+        {
+          "start_seconds": 327.0,
+          "end_seconds": 331.0,
+          "text": "Matka szukająca czasu dla siebie, energiczna, ale przytłoczona."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 333.0,
+          "text": "Główne potrzeby, co?"
+        },
+        {
+          "start_seconds": 333.0,
+          "end_seconds": 338.0,
+          "text": "Zwiększenie siły do codziennych obowiązków, poczucie większej sprawności, odzyskanie energii."
+        },
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 340.0,
+          "text": "Momenty decyzyjne, czyli kiedy?"
+        },
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 347.0,
+          "text": "Poczucie zmęczenia i braku siły, na przykład po wejściu po schodach, z zakupami czy po dniu spędzonym na zabawie z dzieckiem."
+        },
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 352.0,
+          "text": "Kontekst - gdzie, social media, fora dla mam."
+        },
+        {
+          "start_seconds": 352.0,
+          "end_seconds": 356.0,
+          "text": "Jak? Osobiste wsparcie i treningi, które można wykonać w domu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 356.0,
+      "end_seconds": 444.0,
+      "start_time": "00:05:56",
+      "end_time": "00:07:24",
+      "text": "I gotowe, post na Facebooku na podstawie tego promptu będzie rewelacyjny. Ten prompt jest pełen dobrych pomysłów. Np. jest tu porządna struktura postu na Facebooku oraz odwołanie do influencerek, których nie znałem wcześniej. Ale pamiętaj o tym, że modele językowe mogą halucynować i zmyślać. W tym promptcie jest jedno takie miejsce. Znam badania, które mówią, że kobiety dużo bardziej reagują na słowo musisz niż słowo warto spróbować. Zamiast jednak edytować cały prompt, mogę poprosić LLM, żeby zignorował tę linijkę, kiedy będzie tworzyć nasz post. To jest coś, co możesz robić. Możesz edytować prompty w czasie ich wykonywania. Więc polecenie teraz brzmi – wykonaj ten prompt, ale w jednej rzeczy się mylisz. Kobiety są podatne na słowo musisz w reklamie, więc jeśli możesz, użyj go. Co wygenerował AI? Oto post na Facebooku dla trenerki personalnej. Codzienność mamy bywa wyczerpująca. Zakupy, noszenie dziecka, bieganie z nim po placu zabaw. Zdarza Ci się czuć, że brakuje Ci siły i energii na te wyzwania? Wiem, że powrót do formy to coś więcej niż tylko estetyka. To siła do zabawy z dzieckiem, to brak zadyszki po wejściu na czwarte piętro, to poczucie, że Twoje ciało jest silne i sprawniejsze. Wiem też, że myśl o siłowni może być przytłaczająca, gdy masz na głowie milion spraw. Dlatego stworzyłam program, który jest idealny dla Ciebie. To treningi personalne online, które wykonasz w domu i bez presji, i w dogodnym dla siebie czasie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 360.0,
+          "text": "I gotowe, post na Facebooku na podstawie tego promptu będzie rewelacyjny."
+        },
+        {
+          "start_seconds": 360.0,
+          "end_seconds": 363.0,
+          "text": "Ten prompt jest pełen dobrych pomysłów."
+        },
+        {
+          "start_seconds": 363.0,
+          "end_seconds": 370.0,
+          "text": "Np. jest tu porządna struktura postu na Facebooku oraz odwołanie do influencerek, których nie znałem wcześniej."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 374.0,
+          "text": "Ale pamiętaj o tym, że modele językowe mogą halucynować i zmyślać."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 377.0,
+          "text": "W tym promptcie jest jedno takie miejsce."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 384.0,
+          "text": "Znam badania, które mówią, że kobiety dużo bardziej reagują na słowo musisz niż słowo warto spróbować."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 391.0,
+          "text": "Zamiast jednak edytować cały prompt, mogę poprosić LLM, żeby zignorował tę linijkę, kiedy będzie tworzyć nasz post."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 393.0,
+          "text": "To jest coś, co możesz robić."
+        },
+        {
+          "start_seconds": 393.0,
+          "end_seconds": 396.0,
+          "text": "Możesz edytować prompty w czasie ich wykonywania."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 401.0,
+          "text": "Więc polecenie teraz brzmi – wykonaj ten prompt, ale w jednej rzeczy się mylisz."
+        },
+        {
+          "start_seconds": 401.0,
+          "end_seconds": 405.0,
+          "text": "Kobiety są podatne na słowo musisz w reklamie, więc jeśli możesz, użyj go."
+        },
+        {
+          "start_seconds": 405.0,
+          "end_seconds": 407.0,
+          "text": "Co wygenerował AI?"
+        },
+        {
+          "start_seconds": 407.0,
+          "end_seconds": 409.0,
+          "text": "Oto post na Facebooku dla trenerki personalnej."
+        },
+        {
+          "start_seconds": 409.0,
+          "end_seconds": 413.0,
+          "text": "Codzienność mamy bywa wyczerpująca."
+        },
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 416.0,
+          "text": "Zakupy, noszenie dziecka, bieganie z nim po placu zabaw."
+        },
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 419.0,
+          "text": "Zdarza Ci się czuć, że brakuje Ci siły i energii na te wyzwania?"
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 422.0,
+          "text": "Wiem, że powrót do formy to coś więcej niż tylko estetyka."
+        },
+        {
+          "start_seconds": 422.0,
+          "end_seconds": 430.0,
+          "text": "To siła do zabawy z dzieckiem, to brak zadyszki po wejściu na czwarte piętro, to poczucie, że Twoje ciało jest silne i sprawniejsze."
+        },
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 435.0,
+          "text": "Wiem też, że myśl o siłowni może być przytłaczająca, gdy masz na głowie milion spraw."
+        },
+        {
+          "start_seconds": 435.0,
+          "end_seconds": 438.0,
+          "text": "Dlatego stworzyłam program, który jest idealny dla Ciebie."
+        },
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 444.0,
+          "text": "To treningi personalne online, które wykonasz w domu i bez presji, i w dogodnym dla siebie czasie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 444.0,
+      "end_seconds": 465.0,
+      "start_time": "00:07:24",
+      "end_time": "00:07:45",
+      "text": "Skupmy się na budowaniu Twojej siły i sprawności. To czas dla Ciebie, mamo, żebyś mogła poczuć się lepiej i mieć więcej energii na wszystko, co kochasz. Umów się na bezpłatną konsultację i zobacz, jak możemy wspólnie osiągnąć Twoje cele. Całkiem nieźle, prawda? Możecie to ewentualnie dostosować do swojego stylu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 444.0,
+          "end_seconds": 447.0,
+          "text": "Skupmy się na budowaniu Twojej siły i sprawności."
+        },
+        {
+          "start_seconds": 447.0,
+          "end_seconds": 453.0,
+          "text": "To czas dla Ciebie, mamo, żebyś mogła poczuć się lepiej i mieć więcej energii na wszystko, co kochasz."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 459.0,
+          "text": "Umów się na bezpłatną konsultację i zobacz, jak możemy wspólnie osiągnąć Twoje cele."
+        },
+        {
+          "start_seconds": 459.0,
+          "end_seconds": 460.0,
+          "text": "Całkiem nieźle, prawda?"
+        },
+        {
+          "start_seconds": 460.0,
+          "end_seconds": 465.0,
+          "text": "Możecie to ewentualnie dostosować do swojego stylu."
+        }
+      ]
+    }
+  ]
+}

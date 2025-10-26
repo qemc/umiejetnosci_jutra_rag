@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "AI w sprzedaży",
+    "video_name": "Błędy do uniknięcia i wskazówki na dalszą drogę.txt",
+    "chunks_number": 2,
+    "segments_source_count": 14
+  },
+  "chunking_config": {
+    "initial_segments": 14,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 95.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:35",
+      "text": "OK, dotarłeś do końca naszych lekcji o AI i automatyzacjach w sprzedaży. Sytuacja jest jednak dynamiczna, nowe rozwiązania i nowe problemy pojawiają się codziennie, więc traktuj to jako dopiero początek tej drogi, w żadnym wypadku jej koniec. Gdy nagrywamy tę lekcję, nadal jesteśmy w sytuacji, w której na rynku blisko 50% czasu handlowców jest poświęcane na coś innego niż praca z klientami. Spotkania wewnętrzne, praca nad produkcją materiałów sprzedażowych, uzupełnienia CRM-a, administracja, no jest tego sporo, nie wymienię wszystkiego. Razem z Jackiem proponujemy żebyś, poza oczywiście implementacją powyższych lekcji, uniknął paru błędów, które na naszej drodze jak dotąd w kontekście automatyzacji oraz AI widzieliśmy najczęściej. Po pierwsze, nie automatyzuj jeszcze pracy z klientami. Jest na to za wcześnie, chyba że jesteś na szpicy, jeśli chodzi o kompetencje w AI. Po drugie, zacznij od automatyzowania wszystkiego, co nie jest pracą z klientami, a czas, który zaoszczędzisz w ten sposób, alokuj w kierunku pracy z klientami właśnie. W ten sposób będziesz w stanie kilkoma handlowcami zrobić to, co dotąd potrzebowało do zrobienia dziesięciu handlowców. Dzięki temu, gdy nadejdzie nieuchronna rotacja części zespołu, a ona prędzej czy później zawsze nadchodzi, okaże się, że najlepsi handlowcy będą mieli więcej czasu na pracę z większą ilością zapytań jednocześnie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "OK, dotarłeś do końca naszych lekcji o AI i automatyzacjach w sprzedaży."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 21.0,
+          "text": "Sytuacja jest jednak dynamiczna, nowe rozwiązania i nowe problemy pojawiają się codziennie, więc traktuj to jako dopiero początek tej drogi, w żadnym wypadku jej koniec."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 31.0,
+          "text": "Gdy nagrywamy tę lekcję, nadal jesteśmy w sytuacji, w której na rynku blisko 50% czasu handlowców jest poświęcane na coś innego niż praca z klientami."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 39.0,
+          "text": "Spotkania wewnętrzne, praca nad produkcją materiałów sprzedażowych, uzupełnienia CRM-a, administracja, no jest tego sporo, nie wymienię wszystkiego."
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 53.0,
+          "text": "Razem z Jackiem proponujemy żebyś, poza oczywiście implementacją powyższych lekcji, uniknął paru błędów, które na naszej drodze jak dotąd w kontekście automatyzacji oraz AI widzieliśmy najczęściej."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 57.0,
+          "text": "Po pierwsze, nie automatyzuj jeszcze pracy z klientami."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 62.0,
+          "text": "Jest na to za wcześnie, chyba że jesteś na szpicy, jeśli chodzi o kompetencje w AI."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 74.0,
+          "text": "Po drugie, zacznij od automatyzowania wszystkiego, co nie jest pracą z klientami, a czas, który zaoszczędzisz w ten sposób, alokuj w kierunku pracy z klientami właśnie."
+        },
+        {
+          "start_seconds": 74.0,
+          "end_seconds": 81.0,
+          "text": "W ten sposób będziesz w stanie kilkoma handlowcami zrobić to, co dotąd potrzebowało do zrobienia dziesięciu handlowców."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 95.0,
+          "text": "Dzięki temu, gdy nadejdzie nieuchronna rotacja części zespołu, a ona prędzej czy później zawsze nadchodzi, okaże się, że najlepsi handlowcy będą mieli więcej czasu na pracę z większą ilością zapytań jednocześnie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 95.0,
+      "end_seconds": 120.0,
+      "start_time": "00:01:35",
+      "end_time": "00:02:00",
+      "text": "I po trzecie, nie wypuszczaj w kierunku klienta niczego, co zostało wytworzone przez AI, bez gruntownego sprawdzenia tego przez człowieka. Dziękuję za Waszą uwagę, kłaniam się Państwu nisko. W swoim imieniu, jak i współtwórcy kursu o AI w sprzedaży oraz automatyzacjach w sprzedaży, Jacka Bartczaka. Dużo powodzenia, a teraz szybciutko zmykajcie wdrażać to, czego się nauczyliście.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 95.0,
+          "end_seconds": 105.0,
+          "text": "I po trzecie, nie wypuszczaj w kierunku klienta niczego, co zostało wytworzone przez AI, bez gruntownego sprawdzenia tego przez człowieka."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 107.0,
+          "text": "Dziękuję za Waszą uwagę, kłaniam się Państwu nisko."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 115.0,
+          "text": "W swoim imieniu, jak i współtwórcy kursu o AI w sprzedaży oraz automatyzacjach w sprzedaży, Jacka Bartczaka."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 120.0,
+          "text": "Dużo powodzenia, a teraz szybciutko zmykajcie wdrażać to, czego się nauczyliście."
+        }
+      ]
+    }
+  ]
+}

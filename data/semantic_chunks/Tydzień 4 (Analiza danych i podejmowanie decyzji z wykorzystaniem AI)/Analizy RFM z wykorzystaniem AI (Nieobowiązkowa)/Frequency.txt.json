@@ -1,0 +1,274 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Analizy RFM z wykorzystaniem AI (Nieobowiązkowa)",
+    "video_name": "Frequency.txt",
+    "chunks_number": 4,
+    "segments_source_count": 42
+  },
+  "chunking_config": {
+    "initial_segments": 42,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Mam nadzieję, że dzięki tej analizie dowiedziałeś, dowiedziałaś się czegoś nowego o swoich klientach i już teraz planujesz nowe działania marketingowe. Trzymam kciuki za Twój sukces w przywracaniu i utrzymaniu klientów, a teraz przejdźmy do drugiego elementu, czyli frequency, po polsku częstotliwością, czyli w przykładzie naszego sklepu internetowego to jak często nasi klienci dokonali u nas zakupów. W sumie może lepszym określeniem zamiast jak często będzie tutaj, ile razy dokonali zakupów. Tak, ile razy dany użytkownik dokonał u nas zakupów, to dobrze brzmi. Ale dlaczego to takie ważne? Jeżeli zgodziliśmy się, że świeższy klient jest klientem, który z większym prawdopodobieństwem zrobił u nas zakupy, to możemy też zgodzić się, że ktoś, kto częściej czy więcej razy dokona u nas zakupów, z większym prawdopodobieństwem dokona u nas kolejnych zakupów, niż ktoś, kto złożył tylko jedno zamówienie. Jeżeli ktoś już cztery razy kupił u nas, to znaczy, że nasz sklep mu się podoba, mamy dobrą ofertę, mamy dobrą obsługę klienta. Być może taki klient już ma u nas konto, ma swoją listę życzeń, nie musi wpisywać danych podczas procesu zakupowego. Ogólnie jest mu łatwiej niż komuś, kto dokonuje swojej pierwszej transakcji. Mam nadzieję, że tutaj możemy się zgodzić. Ale, uwaga, działa to nie tylko w sklepach internetowych. Fryzjer, do którego klient przyszedł już pięć razy w ciągu kilku miesięcy, może spodziewać się, że ta osoba niedługo pojawi się ponownie, w przeciwieństwie do klienta, który przyszedł po raz pierwszy. Tak właśnie działa Frequency.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 14.0,
+          "text": "Mam nadzieję, że dzięki tej analizie dowiedziałeś, dowiedziałaś się czegoś nowego o swoich klientach i już teraz planujesz nowe działania marketingowe."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 27.0,
+          "text": "Trzymam kciuki za Twój sukces w przywracaniu i utrzymaniu klientów, a teraz przejdźmy do drugiego elementu, czyli frequency, po polsku częstotliwością, czyli w przykładzie naszego sklepu internetowego to jak często nasi klienci dokonali u nas zakupów."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 34.0,
+          "text": "W sumie może lepszym określeniem zamiast jak często będzie tutaj, ile razy dokonali zakupów."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 37.0,
+          "text": "Tak, ile razy dany użytkownik dokonał u nas zakupów, to dobrze brzmi."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 39.0,
+          "text": "Ale dlaczego to takie ważne?"
+        },
+        {
+          "start_seconds": 39.0,
+          "end_seconds": 57.0,
+          "text": "Jeżeli zgodziliśmy się, że świeższy klient jest klientem, który z większym prawdopodobieństwem zrobił u nas zakupy, to możemy też zgodzić się, że ktoś, kto częściej czy więcej razy dokona u nas zakupów, z większym prawdopodobieństwem dokona u nas kolejnych zakupów, niż ktoś, kto złożył tylko jedno zamówienie."
+        },
+        {
+          "start_seconds": 57.0,
+          "end_seconds": 65.0,
+          "text": "Jeżeli ktoś już cztery razy kupił u nas, to znaczy, że nasz sklep mu się podoba, mamy dobrą ofertę, mamy dobrą obsługę klienta."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 71.0,
+          "text": "Być może taki klient już ma u nas konto, ma swoją listę życzeń, nie musi wpisywać danych podczas procesu zakupowego."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 76.0,
+          "text": "Ogólnie jest mu łatwiej niż komuś, kto dokonuje swojej pierwszej transakcji."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 78.0,
+          "text": "Mam nadzieję, że tutaj możemy się zgodzić."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 82.0,
+          "text": "Ale, uwaga, działa to nie tylko w sklepach internetowych."
+        },
+        {
+          "start_seconds": 82.0,
+          "end_seconds": 93.0,
+          "text": "Fryzjer, do którego klient przyszedł już pięć razy w ciągu kilku miesięcy, może spodziewać się, że ta osoba niedługo pojawi się ponownie, w przeciwieństwie do klienta, który przyszedł po raz pierwszy."
+        },
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 96.0,
+          "text": "Tak właśnie działa Frequency."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:36",
+      "end_time": "00:02:57",
+      "text": "Im ktoś więcej razy skorzystał z naszej oferty, tym jest bardziej lojalnym klientem i ma dla nas większą wartość w przyszłości. Dobra, tyle z teorii. Przejdźmy w takim razie do praktyki i kolejnych analiz ze sztuczną inteligencją w analizie RFM. Tym razem Frequency. Powiedzieliśmy sobie czym jest Frequency. To teraz zróbmy analizę. Znowu wykorzystamy ten sam plik, który wykorzystaliśmy w analizie recency, ponieważ mamy tam informacje o ID transakcji i ID naszego klienta, więc teraz możemy poprosić AI o to, żeby połączył nam dane o transakcjach naszych klientów i zobaczył, ile transakcji wykonał konkretny klient, wypisał nam listę tych klientów, przypisał ilość transakcji, a na końcu posegmentował ich właśnie, przypisując im wartość od 1 do 5, w zależności od tego, ile mamy klientów i ile transakcji oni wykonali. W tym celu znowu przechodzę do Gemini'a i tak jak poprzednio tutaj dodaję mu plik z moimi transakcjami z mojego sklepu internetowego. I wklejam dokładny prompt, co ma zrobić. Przeanalizuj dostarczone dane transakcyjne ze sklepu internetowego, przeprowadź analizę frequency z modelu RFM.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 105.0,
+          "text": "Im ktoś więcej razy skorzystał z naszej oferty, tym jest bardziej lojalnym klientem i ma dla nas większą wartość w przyszłości."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 107.0,
+          "text": "Dobra, tyle z teorii."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 114.0,
+          "text": "Przejdźmy w takim razie do praktyki i kolejnych analiz ze sztuczną inteligencją w analizie RFM."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 115.0,
+          "text": "Tym razem Frequency."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 118.0,
+          "text": "Powiedzieliśmy sobie czym jest Frequency."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 120.0,
+          "text": "To teraz zróbmy analizę."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 155.0,
+          "text": "Znowu wykorzystamy ten sam plik, który wykorzystaliśmy w analizie recency, ponieważ mamy tam informacje o ID transakcji i ID naszego klienta, więc teraz możemy poprosić AI o to, żeby połączył nam dane o transakcjach naszych klientów i zobaczył, ile transakcji wykonał konkretny klient, wypisał nam listę tych klientów, przypisał ilość transakcji, a na końcu posegmentował ich właśnie, przypisując im wartość od 1 do 5, w zależności od tego, ile mamy klientów i ile transakcji oni wykonali."
+        },
+        {
+          "start_seconds": 155.0,
+          "end_seconds": 169.0,
+          "text": "W tym celu znowu przechodzę do Gemini'a i tak jak poprzednio tutaj dodaję mu plik z moimi transakcjami z mojego sklepu internetowego."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 172.0,
+          "text": "I wklejam dokładny prompt, co ma zrobić."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 177.0,
+          "text": "Przeanalizuj dostarczone dane transakcyjne ze sklepu internetowego, przeprowadź analizę frequency z modelu RFM."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 266.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:26",
+      "text": "Daję mu ten kontekst, to jest bardzo istotne, bo być może AI, z którego korzystam, wie co to jest RFM, zna się na niej i jest w stanie też podpowiedzieć mi i pewną pracę wykonać za mnie, albo czegoś zapomnę też tutaj np. dorobić, bo wie, o jaką analizę mi tutaj chodzi. Przygotuj mi kod Pythona, bym mógł go skopiować i wkleić w Google Colab. Mówię mu, czego oczekuję i gdzie chcę go skorzystać, żeby dopasował ten wynik do tego narzędzia. I wygenerować nowy plik CSV zawierając ID klienta, ilość transakcji oraz segment tego frequency. No i tu mam po kolei kroki wykonania, co ma tutaj zrobić. No i przesyłam taki prompt i zaraz powinienem otrzymać dokładny kod Pythona, który mogę wkleić do Colaba, tego samego, którego wykorzystywaliśmy zresztą poprzednio, żeby dostać nowy plik, tym razem z segmentacją frequency. Mamy cały kod naszego Pythona, możemy go skopiować, przejść do naszego notatnika, tutaj wkleić go, uruchomić. O, tutaj widzę, że wyskoczył mi błąd. O, teraz powinno być w porządku. OK, mam gotowy mój kod Pythona. Wystarczy, że go teraz skopiuję, przejdę do mojego notatnika, wkleję go i uruchomię. Analiza frequency została zakończona pomyślnie. Dostałem nowy plik analiza frequency, plik, w którym mam poukładanych klientów z ilością w sumie ich transakcji i segmencie frequency.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 192.0,
+          "text": "Daję mu ten kontekst, to jest bardzo istotne, bo być może AI, z którego korzystam, wie co to jest RFM, zna się na niej i jest w stanie też podpowiedzieć mi i pewną pracę wykonać za mnie, albo czegoś zapomnę też tutaj np. dorobić, bo wie, o jaką analizę mi tutaj chodzi."
+        },
+        {
+          "start_seconds": 192.0,
+          "end_seconds": 195.0,
+          "text": "Przygotuj mi kod Pythona, bym mógł go skopiować i wkleić w Google Colab."
+        },
+        {
+          "start_seconds": 195.0,
+          "end_seconds": 200.0,
+          "text": "Mówię mu, czego oczekuję i gdzie chcę go skorzystać, żeby dopasował ten wynik do tego narzędzia."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 207.0,
+          "text": "I wygenerować nowy plik CSV zawierając ID klienta, ilość transakcji oraz segment tego frequency."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 211.0,
+          "text": "No i tu mam po kolei kroki wykonania, co ma tutaj zrobić."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 225.0,
+          "text": "No i przesyłam taki prompt i zaraz powinienem otrzymać dokładny kod Pythona, który mogę wkleić do Colaba, tego samego, którego wykorzystywaliśmy zresztą poprzednio, żeby dostać nowy plik, tym razem z segmentacją frequency."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 234.0,
+          "text": "Mamy cały kod naszego Pythona, możemy go skopiować, przejść do naszego notatnika, tutaj wkleić go, uruchomić."
+        },
+        {
+          "start_seconds": 234.0,
+          "end_seconds": 238.0,
+          "text": "O, tutaj widzę, że wyskoczył mi błąd."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 242.0,
+          "text": "O, teraz powinno być w porządku."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 245.0,
+          "text": "OK, mam gotowy mój kod Pythona."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 252.0,
+          "text": "Wystarczy, że go teraz skopiuję, przejdę do mojego notatnika, wkleję go i uruchomię."
+        },
+        {
+          "start_seconds": 252.0,
+          "end_seconds": 255.0,
+          "text": "Analiza frequency została zakończona pomyślnie."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 266.0,
+          "text": "Dostałem nowy plik analiza frequency, plik, w którym mam poukładanych klientów z ilością w sumie ich transakcji i segmencie frequency."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 266.0,
+      "end_seconds": 336.0,
+      "start_time": "00:04:26",
+      "end_time": "00:05:36",
+      "text": "No i oczywiście w dalszej części mogę teraz wykonać analizę tego pliku, wgrać go do systemu AI i poprosić o przeanalizowanie tych danych, o stworzenie dla mnie jakiejś wizualizacji, o pokazanie mi, ile miałem użytkowników, którzy zrobili tylko jedno zamówienie, ilu mam użytkowników, którzy zrobili więcej niż jedno zamówienie. I oczywiście o sugestie konkretnych działań marketingowych, bo po to jest cała ta analityka, żeby te nasze dane przełożyć na jakieś konkretne działanie. I tak dzięki temu mamy gotową analizę frequency, czyli mamy gotowy plik, w którym widzimy wszystkich naszych klientów z informacją, ile w sumie oni wykonali u nas zamówień i w jakim segmencie tego frequency tutaj oni się znaleźli, czyli po prostu jak system ich tutaj podzielił. Będziemy mogli to oczywiście wykorzystać później do pełnej analizy segmentacji. Warto teraz ten plik wrzucić sobie do naszego czata i na przykład poprosić go o analizę tych danych, o stworzenie na przykład wizualizacji, żebyśmy mogli zobaczyć, ilu klientów wykonało tylko jedno zamówienie, jak duży jest procent tych klientów, ilu klientów wykonało więcej niż jedno zamówienie, jak to ma wpływ na nasz biznes. Dodatkowo możemy też poprosić go o przygotowanie dla nas analizy, wniosków i co najważniejsze, konkretnych działań marketingowych, które sugeruje nam zrobić na podstawie naszych danych, bo o to w całej tej analityce chodzi, żeby na podstawie danych, tego co mamy, raportów, przejść do konkretnego działania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 283.0,
+          "text": "No i oczywiście w dalszej części mogę teraz wykonać analizę tego pliku, wgrać go do systemu AI i poprosić o przeanalizowanie tych danych, o stworzenie dla mnie jakiejś wizualizacji, o pokazanie mi, ile miałem użytkowników, którzy zrobili tylko jedno zamówienie, ilu mam użytkowników, którzy zrobili więcej niż jedno zamówienie."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 292.0,
+          "text": "I oczywiście o sugestie konkretnych działań marketingowych, bo po to jest cała ta analityka, żeby te nasze dane przełożyć na jakieś konkretne działanie."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 310.0,
+          "text": "I tak dzięki temu mamy gotową analizę frequency, czyli mamy gotowy plik, w którym widzimy wszystkich naszych klientów z informacją, ile w sumie oni wykonali u nas zamówień i w jakim segmencie tego frequency tutaj oni się znaleźli, czyli po prostu jak system ich tutaj podzielił."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 315.0,
+          "text": "Będziemy mogli to oczywiście wykorzystać później do pełnej analizy segmentacji."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 331.0,
+          "text": "Warto teraz ten plik wrzucić sobie do naszego czata i na przykład poprosić go o analizę tych danych, o stworzenie na przykład wizualizacji, żebyśmy mogli zobaczyć, ilu klientów wykonało tylko jedno zamówienie, jak duży jest procent tych klientów, ilu klientów wykonało więcej niż jedno zamówienie, jak to ma wpływ na nasz biznes."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 336.0,
+          "text": "Dodatkowo możemy też poprosić go o przygotowanie dla nas analizy, wniosków i co najważniejsze, konkretnych działań marketingowych, które sugeruje nam zrobić na podstawie naszych danych, bo o to w całej tej analityce chodzi, żeby na podstawie danych, tego co mamy, raportów, przejść do konkretnego działania."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Automatyzacja jako umiejętność jutra",
+    "video_name": "Scenariusz #3_ Dodaj AI do swoich automatyzacji.txt",
+    "chunks_number": 14,
+    "segments_source_count": 152
+  },
+  "chunking_config": {
+    "initial_segments": 152,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 85.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:25",
+      "text": "Umiemy już automatyzować proste zadania i przetwarzać listy danych. Czas dodać do tego odrobinę magii. Więc w ostatnim scenariuszu, który chciałbym tutaj pokazać, połączymy Make ze sztuczną inteligencję, z modelem językowym, aby stworzyć prostego, osobistego asystenta, który każdego ranka lub wieczorem przygotuje nam podsumowanie nadchodzącego dnia, na podstawie tego, co mamy w naszym kalendarzu. W tym scenariuszu mamy już kilka kroków. Nie przejmujcie się, wygląda to z pozoru skomplikowanie, ale tak naprawdę to jest bardzo prosty, intuicyjny flow. W dużym skrócie ten scenariusz pobiera wszystkie wydarzenia, które mam zapisane w kalendarzu następnego dnia, a następnie wysyłam sam sobie maila z podsumowaniem wydarzeń dzisiejszych, ponieważ zakładam, że tego maila dostaję o poranku. Więc jak widzicie, mamy tutaj zestawienie wszystkich wydarzeń, które są tego dnia. I teraz spróbujemy go ponownie zbudować. Pokażę Wam, jak to zrobić krok po kroku. Nasz trigger będzie teraz inny. Nie będzie reagował na zewnętrzne zdarzenie, tylko uruchamiał się według harmonogramu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "Umiemy już automatyzować proste zadania i przetwarzać listy danych."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 14.0,
+          "text": "Czas dodać do tego odrobinę magii."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 34.0,
+          "text": "Więc w ostatnim scenariuszu, który chciałbym tutaj pokazać, połączymy Make ze sztuczną inteligencję, z modelem językowym, aby stworzyć prostego, osobistego asystenta, który każdego ranka lub wieczorem przygotuje nam podsumowanie nadchodzącego dnia, na podstawie tego, co mamy w naszym kalendarzu."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 37.0,
+          "text": "W tym scenariuszu mamy już kilka kroków."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 44.0,
+          "text": "Nie przejmujcie się, wygląda to z pozoru skomplikowanie, ale tak naprawdę to jest bardzo prosty, intuicyjny flow."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 63.0,
+          "text": "W dużym skrócie ten scenariusz pobiera wszystkie wydarzenia, które mam zapisane w kalendarzu następnego dnia, a następnie wysyłam sam sobie maila z podsumowaniem wydarzeń dzisiejszych, ponieważ zakładam, że tego maila dostaję o poranku."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 69.0,
+          "text": "Więc jak widzicie, mamy tutaj zestawienie wszystkich wydarzeń, które są tego dnia."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 72.0,
+          "text": "I teraz spróbujemy go ponownie zbudować."
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 77.0,
+          "text": "Pokażę Wam, jak to zrobić krok po kroku."
+        },
+        {
+          "start_seconds": 77.0,
+          "end_seconds": 79.0,
+          "text": "Nasz trigger będzie teraz inny."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 85.0,
+          "text": "Nie będzie reagował na zewnętrzne zdarzenie, tylko uruchamiał się według harmonogramu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 85.0,
+      "end_seconds": 169.0,
+      "start_time": "00:01:25",
+      "end_time": "00:02:49",
+      "text": "Ale najpierw musimy pobrać dane, czyli wybieramy Google Calendar i akcję SEARCH EVENTS. Mamy już wcześniej połączony nasz kalendarz. I teraz ważna rzecz. Make pyta nas, od kiedy ma pobierać wydarzenia z kalendarza i do kiedy. W tym celu mam przygotowaną dosyć złożoną formułę, którą jednak poprosiłem, żeby wygenerował mi model językowy. Poprosiłem po prostu o przygotowanie takiego na podstawie dokumentacji Make'a. W przypadku tej formuły wygląda ona skomplikowanie, natomiast to, co ona mówi, to żeby wybrał wszystkie wydarzenia następnego dnia. Nie pisałem tego sam. Jest bardzo dużo materiału w Internecie z dokładną dokumentacją. Możecie też posiłkować się modelem językowym, który wpisze Wam i wygeneruje poprawną komendę. Podobnie mam przygotowaną taką komendę na zakończenie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 97.0,
+          "text": "Ale najpierw musimy pobrać dane, czyli wybieramy Google Calendar i akcję SEARCH EVENTS."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 104.0,
+          "text": "Mamy już wcześniej połączony nasz kalendarz."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 107.0,
+          "text": "I teraz ważna rzecz."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 115.0,
+          "text": "Make pyta nas, od kiedy ma pobierać wydarzenia z kalendarza i do kiedy."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 126.0,
+          "text": "W tym celu mam przygotowaną dosyć złożoną formułę, którą jednak poprosiłem, żeby wygenerował mi model językowy."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 130.0,
+          "text": "Poprosiłem po prostu o przygotowanie takiego na podstawie dokumentacji Make'a."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 142.0,
+          "text": "W przypadku tej formuły wygląda ona skomplikowanie, natomiast to, co ona mówi, to żeby wybrał wszystkie wydarzenia następnego dnia."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 143.0,
+          "text": "Nie pisałem tego sam."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 148.0,
+          "text": "Jest bardzo dużo materiału w Internecie z dokładną dokumentacją."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 164.0,
+          "text": "Możecie też posiłkować się modelem językowym, który wpisze Wam i wygeneruje poprawną komendę."
+        },
+        {
+          "start_seconds": 164.0,
+          "end_seconds": 169.0,
+          "text": "Podobnie mam przygotowaną taką komendę na zakończenie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 169.0,
+      "end_seconds": 243.0,
+      "start_time": "00:02:49",
+      "end_time": "00:04:03",
+      "text": "Proszę też tutaj w tej formule, aby sprowadził mi tę datę do formatu rok, miesiąc, dzień. Będzie to pomocne, ponieważ później prosimy model językowy, żeby przygotował nam maila i treść naszego podsumowania w czasie, formacie, który jest dla nas zjadliwy i który nam odpowiada. Zaznaczamy wszystkie eventy i klikamy SAVE. I znów możemy przetestować, czy nasz moduł poprawnie zbiera dane. Jak widzicie, mam tutaj przygotowane przykładowe wydarzenia w moim kalendarzu, czyli jakiś call, comiesięczny lunch oraz siłownię. Sprawdzamy więc, czy poprawnie nasz pierwszy klocek pobiera te dane z Google Kalendarza. Widzimy, że mamy trzy wydarzenia, wszystkie dane się zapisały. Nie wygląda to bardzo przyjaźnie, ale bez obaw zaraz sobie omówimy, jak poprawnie zmapować te dane.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 178.0,
+          "text": "Proszę też tutaj w tej formule, aby sprowadził mi tę datę do formatu rok, miesiąc, dzień."
+        },
+        {
+          "start_seconds": 178.0,
+          "end_seconds": 197.0,
+          "text": "Będzie to pomocne, ponieważ później prosimy model językowy, żeby przygotował nam maila i treść naszego podsumowania w czasie, formacie, który jest dla nas zjadliwy i który nam odpowiada."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 204.0,
+          "text": "Zaznaczamy wszystkie eventy i klikamy SAVE."
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 209.0,
+          "text": "I znów możemy przetestować, czy nasz moduł poprawnie zbiera dane."
+        },
+        {
+          "start_seconds": 209.0,
+          "end_seconds": 222.0,
+          "text": "Jak widzicie, mam tutaj przygotowane przykładowe wydarzenia w moim kalendarzu, czyli jakiś call, comiesięczny lunch oraz siłownię."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 229.0,
+          "text": "Sprawdzamy więc, czy poprawnie nasz pierwszy klocek pobiera te dane z Google Kalendarza."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 235.0,
+          "text": "Widzimy, że mamy trzy wydarzenia, wszystkie dane się zapisały."
+        },
+        {
+          "start_seconds": 235.0,
+          "end_seconds": 243.0,
+          "text": "Nie wygląda to bardzo przyjaźnie, ale bez obaw zaraz sobie omówimy, jak poprawnie zmapować te dane."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 243.0,
+      "end_seconds": 309.0,
+      "start_time": "00:04:03",
+      "end_time": "00:05:09",
+      "text": "I teraz dodajemy mózg naszej operacji, czyli chcemy podpiąć moduł Gemini od Google, może to być też OpenAI lub inne popularne LLM-y, po to, żeby LLM otrzymał dane z Google Calendar z właściwym promptem i zwrócił nam odpowiedź, czyli ładnie sformatowany e-mail do nas samych. Zanim to jednak nastąpi, dobrze jest zastosować tutaj pomocny model, który obrobi nam ten, jak widzieliście, surowy format danych. W tym celu wybieramy coś takiego jak TEXT AGGREGATOR w Make. Klikamy więc w moduł TEXT AGGREGATOR. Ja zdecydowałem się, żeby pobierać następujące dane, czyli organizator, nazwa wydarzenia, miejsce, opis wydarzenia, szczegóły, start wydarzenia, koniec wydarzenia. W tym celu chcę zmapować znów nasze dane, czyli wybrać zmienne, które zwraca mi pierwszy moduł i przenieść je tutaj.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 263.0,
+          "text": "I teraz dodajemy mózg naszej operacji, czyli chcemy podpiąć moduł Gemini od Google, może to być też OpenAI lub inne popularne LLM-y, po to, żeby LLM otrzymał dane z Google Calendar z właściwym promptem i zwrócił nam odpowiedź, czyli ładnie sformatowany e-mail do nas samych."
+        },
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 276.0,
+          "text": "Zanim to jednak nastąpi, dobrze jest zastosować tutaj pomocny model, który obrobi nam ten, jak widzieliście, surowy format danych."
+        },
+        {
+          "start_seconds": 276.0,
+          "end_seconds": 283.0,
+          "text": "W tym celu wybieramy coś takiego jak TEXT AGGREGATOR w Make."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 287.0,
+          "text": "Klikamy więc w moduł TEXT AGGREGATOR."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 298.0,
+          "text": "Ja zdecydowałem się, żeby pobierać następujące dane, czyli organizator, nazwa wydarzenia, miejsce, opis wydarzenia, szczegóły, start wydarzenia, koniec wydarzenia."
+        },
+        {
+          "start_seconds": 298.0,
+          "end_seconds": 309.0,
+          "text": "W tym celu chcę zmapować znów nasze dane, czyli wybrać zmienne, które zwraca mi pierwszy moduł i przenieść je tutaj."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 309.0,
+      "end_seconds": 388.0,
+      "start_time": "00:05:09",
+      "end_time": "00:06:28",
+      "text": "Jak widzicie, Make podpowiada mi, jakie mam dostępne zmienne, więc teraz po prostu je wyklikam. Po zmapowaniu klikam SAVE. To co teraz zrobiliśmy, jak widzicie, jest to tak naprawdę jeden moduł, jeden klocek, który posiada tę funkcję dodatkową TEXT AGGREGATOR. Widzicie pewnie, że podświetlone jest to z takim szarym tłem, gdzie Make traktował to będzie jako jedną całość. Jest to po prostu transformacja danych na coś bardziej strawnego dla nas. I teraz jesteśmy już gotowi, żeby dodać nasz kolejny moduł, czyli Gemini, który przetworzy ten input wedle naszego promptu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 343.0,
+          "text": "Jak widzicie, Make podpowiada mi, jakie mam dostępne zmienne, więc teraz po prostu je wyklikam."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 351.0,
+          "text": "Po zmapowaniu klikam SAVE."
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 362.0,
+          "text": "To co teraz zrobiliśmy, jak widzicie, jest to tak naprawdę jeden moduł, jeden klocek, który posiada tę funkcję dodatkową TEXT AGGREGATOR."
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 370.0,
+          "text": "Widzicie pewnie, że podświetlone jest to z takim szarym tłem, gdzie Make traktował to będzie jako jedną całość."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 377.0,
+          "text": "Jest to po prostu transformacja danych na coś bardziej strawnego dla nas."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 388.0,
+          "text": "I teraz jesteśmy już gotowi, żeby dodać nasz kolejny moduł, czyli Gemini, który przetworzy ten input wedle naszego promptu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 388.0,
+      "end_seconds": 476.0,
+      "start_time": "00:06:28",
+      "end_time": "00:07:56",
+      "text": "Klikamy w tym celu kolejny moduł, wybieramy Gemini i Create a Completion. Make prosi nas o stworzenie połączenia. Tak naprawdę połączenie to po prostu podanie klucza API. Ja wklejam tutaj swój klucz API. Pamiętajcie, żeby nigdy nie podawać swojego klucza API. Jest to tak jak numer karty kredytowej, więc trzymamy to w sekrecie. Zalecam, żeby testować takie rozwiązania z modelem Gemini, ponieważ jeśli nie podpinacie karty kredytowej, macie tam darmowy set, więc nawet jeśli ten klucz wycieknie, prawdopodobnie nie jest to aż takie ryzyko. Więc testujcie z darmowymi kluczami. Dobrze, nasze połączenie jest gotowe. Teraz musimy wybrać poszczególne parametry naszego modelu. W tym celu wybieramy model. Ja proponuję, ponieważ nie jest to task, który wymaga bardzo dużo mocy obliczeniowej, proponuję wybrać model Flash-Lite. Jest on świetny do szybkiego przetwarzania tekstu, działa też bardzo szybko. I teraz pora na nasz prompt.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 388.0,
+          "end_seconds": 403.0,
+          "text": "Klikamy w tym celu kolejny moduł, wybieramy Gemini i Create a Completion."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 407.0,
+          "text": "Make prosi nas o stworzenie połączenia."
+        },
+        {
+          "start_seconds": 407.0,
+          "end_seconds": 412.0,
+          "text": "Tak naprawdę połączenie to po prostu podanie klucza API."
+        },
+        {
+          "start_seconds": 412.0,
+          "end_seconds": 415.0,
+          "text": "Ja wklejam tutaj swój klucz API."
+        },
+        {
+          "start_seconds": 415.0,
+          "end_seconds": 419.0,
+          "text": "Pamiętajcie, żeby nigdy nie podawać swojego klucza API."
+        },
+        {
+          "start_seconds": 419.0,
+          "end_seconds": 423.0,
+          "text": "Jest to tak jak numer karty kredytowej, więc trzymamy to w sekrecie."
+        },
+        {
+          "start_seconds": 423.0,
+          "end_seconds": 441.0,
+          "text": "Zalecam, żeby testować takie rozwiązania z modelem Gemini, ponieważ jeśli nie podpinacie karty kredytowej, macie tam darmowy set, więc nawet jeśli ten klucz wycieknie, prawdopodobnie nie jest to aż takie ryzyko."
+        },
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 447.0,
+          "text": "Więc testujcie z darmowymi kluczami."
+        },
+        {
+          "start_seconds": 447.0,
+          "end_seconds": 449.0,
+          "text": "Dobrze, nasze połączenie jest gotowe."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 456.0,
+          "text": "Teraz musimy wybrać poszczególne parametry naszego modelu."
+        },
+        {
+          "start_seconds": 456.0,
+          "end_seconds": 458.0,
+          "text": "W tym celu wybieramy model."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 468.0,
+          "text": "Ja proponuję, ponieważ nie jest to task, który wymaga bardzo dużo mocy obliczeniowej, proponuję wybrać model Flash-Lite."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 474.0,
+          "text": "Jest on świetny do szybkiego przetwarzania tekstu, działa też bardzo szybko."
+        },
+        {
+          "start_seconds": 474.0,
+          "end_seconds": 476.0,
+          "text": "I teraz pora na nasz prompt."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 476.0,
+      "end_seconds": 566.0,
+      "start_time": "00:07:56",
+      "end_time": "00:09:26",
+      "text": "W tym celu wybieramy ROLE USER. To jest trochę tak jak w czacie, miejsce na wpisanie swojego prompta. Będziemy przekazywać tekst do modelu i tu jest treść naszego prompta. Wpisujemy zatem – podsumuj nadchodzące dziś wydarzenia w punktach. I chcemy dodać naszą zmienną. W tym przypadku jest to Text. Make nam podpowiada, że w poprzednim kroku zaciągnęliśmy wszystkie wydarzenia z naszego Google Calendara, następnie przetworzyliśmy je na bardziej zjadliwą formę i tę treść, ten element przekazujemy też w promptcie. Tak, żeby on był dynamiczny, bo jeśli zmienią się te eventy, to prompt zostanie automatycznie dostosowany do tego. Mamy tu dużo innych możliwości, możemy parametryzować naszego Gemini'a, natomiast na tyle to co mamy, wystarczy. I klikamy SAVE. Co nam się udało do tej pory zrobić? Pobieramy dane z Google Calendar, parsujemy je i przekazujemy do Google Gemini razem z promptem z prośbą o zwrot. Możemy przetestować tę część.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 476.0,
+          "end_seconds": 482.0,
+          "text": "W tym celu wybieramy ROLE USER."
+        },
+        {
+          "start_seconds": 482.0,
+          "end_seconds": 490.0,
+          "text": "To jest trochę tak jak w czacie, miejsce na wpisanie swojego prompta."
+        },
+        {
+          "start_seconds": 490.0,
+          "end_seconds": 498.0,
+          "text": "Będziemy przekazywać tekst do modelu i tu jest treść naszego prompta."
+        },
+        {
+          "start_seconds": 498.0,
+          "end_seconds": 503.0,
+          "text": "Wpisujemy zatem – podsumuj nadchodzące dziś wydarzenia w punktach."
+        },
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 506.0,
+          "text": "I chcemy dodać naszą zmienną."
+        },
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 508.0,
+          "text": "W tym przypadku jest to Text."
+        },
+        {
+          "start_seconds": 508.0,
+          "end_seconds": 524.0,
+          "text": "Make nam podpowiada, że w poprzednim kroku zaciągnęliśmy wszystkie wydarzenia z naszego Google Calendara, następnie przetworzyliśmy je na bardziej zjadliwą formę i tę treść, ten element przekazujemy też w promptcie."
+        },
+        {
+          "start_seconds": 524.0,
+          "end_seconds": 536.0,
+          "text": "Tak, żeby on był dynamiczny, bo jeśli zmienią się te eventy, to prompt zostanie automatycznie dostosowany do tego."
+        },
+        {
+          "start_seconds": 536.0,
+          "end_seconds": 547.0,
+          "text": "Mamy tu dużo innych możliwości, możemy parametryzować naszego Gemini'a, natomiast na tyle to co mamy, wystarczy."
+        },
+        {
+          "start_seconds": 547.0,
+          "end_seconds": 551.0,
+          "text": "I klikamy SAVE."
+        },
+        {
+          "start_seconds": 551.0,
+          "end_seconds": 554.0,
+          "text": "Co nam się udało do tej pory zrobić?"
+        },
+        {
+          "start_seconds": 554.0,
+          "end_seconds": 564.0,
+          "text": "Pobieramy dane z Google Calendar, parsujemy je i przekazujemy do Google Gemini razem z promptem z prośbą o zwrot."
+        },
+        {
+          "start_seconds": 564.0,
+          "end_seconds": 566.0,
+          "text": "Możemy przetestować tę część."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 566.0,
+      "end_seconds": 656.0,
+      "start_time": "00:09:26",
+      "end_time": "00:10:56",
+      "text": "Jeszcze nie wysyłamy tutaj maila do siebie, ale w tym teście prawdopodobnie zobaczymy, czy wszystkie połączenia na tym początkowym etapie działają. Wygląda na to, że scenariusz udał się. Mamy tutaj takie możliwości podglądnięcia rezultatów – testowaliśmy to już, czyli pierwszy element działa. Poprawnie zaciągnął nasze eventy z następnego dnia. Następnie przeparsował je, to znaczy stworzył na podstawie tych danych bardziej zjadliwą formę. I następnie sprawdzamy, czy Gemini przetworzył te dane i co zwrócił. I tu widzicie, w mniej oczywiście przyjaznej formie, ale widzimy rezultat. Oto podsumowanie dzisiejszych wydarzeń zorganizowanych przez Kamil Stanuch. Podałem tutaj maile jako organizatora. Wylistował mi wszystkie moje eventy. Możemy więc uznać, że ta część działa. No ale teraz chcielibyśmy to jeszcze połączyć z naszym mailem. To znaczy, żeby taka wiadomość trafiała na naszą skrzynkę albo wieczorem, albo następnego dnia rano. Jak to zrobić? I tu znów mała wskazówka.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 566.0,
+          "end_seconds": 582.0,
+          "text": "Jeszcze nie wysyłamy tutaj maila do siebie, ale w tym teście prawdopodobnie zobaczymy, czy wszystkie połączenia na tym początkowym etapie działają."
+        },
+        {
+          "start_seconds": 582.0,
+          "end_seconds": 586.0,
+          "text": "Wygląda na to, że scenariusz udał się."
+        },
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 596.0,
+          "text": "Mamy tutaj takie możliwości podglądnięcia rezultatów – testowaliśmy to już, czyli pierwszy element działa."
+        },
+        {
+          "start_seconds": 596.0,
+          "end_seconds": 602.0,
+          "text": "Poprawnie zaciągnął nasze eventy z następnego dnia."
+        },
+        {
+          "start_seconds": 602.0,
+          "end_seconds": 613.0,
+          "text": "Następnie przeparsował je, to znaczy stworzył na podstawie tych danych bardziej zjadliwą formę."
+        },
+        {
+          "start_seconds": 613.0,
+          "end_seconds": 619.0,
+          "text": "I następnie sprawdzamy, czy Gemini przetworzył te dane i co zwrócił."
+        },
+        {
+          "start_seconds": 619.0,
+          "end_seconds": 626.0,
+          "text": "I tu widzicie, w mniej oczywiście przyjaznej formie, ale widzimy rezultat."
+        },
+        {
+          "start_seconds": 626.0,
+          "end_seconds": 629.0,
+          "text": "Oto podsumowanie dzisiejszych wydarzeń zorganizowanych przez Kamil Stanuch."
+        },
+        {
+          "start_seconds": 629.0,
+          "end_seconds": 632.0,
+          "text": "Podałem tutaj maile jako organizatora."
+        },
+        {
+          "start_seconds": 632.0,
+          "end_seconds": 638.0,
+          "text": "Wylistował mi wszystkie moje eventy."
+        },
+        {
+          "start_seconds": 638.0,
+          "end_seconds": 641.0,
+          "text": "Możemy więc uznać, że ta część działa."
+        },
+        {
+          "start_seconds": 641.0,
+          "end_seconds": 643.0,
+          "text": "No ale teraz chcielibyśmy to jeszcze połączyć z naszym mailem."
+        },
+        {
+          "start_seconds": 643.0,
+          "end_seconds": 651.0,
+          "text": "To znaczy, żeby taka wiadomość trafiała na naszą skrzynkę albo wieczorem, albo następnego dnia rano."
+        },
+        {
+          "start_seconds": 651.0,
+          "end_seconds": 653.0,
+          "text": "Jak to zrobić?"
+        },
+        {
+          "start_seconds": 653.0,
+          "end_seconds": 656.0,
+          "text": "I tu znów mała wskazówka."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 656.0,
+      "end_seconds": 746.0,
+      "start_time": "00:10:56",
+      "end_time": "00:12:26",
+      "text": "Zanim jeszcze użyjemy modułu Gmail, możemy zamienić ten format, w którym zwraca nam model językowy, jest to tak zwany markdown. Jest to format tekstowy, który możemy zamienić na HTML, który lepiej jest interpretowany przez Gmaila. Jak widzicie tutaj mamy np. zaznaczenie w formie dwóch gwiazdek przed i dwóch gwiazdek po, to jest pogrubienie. On w takim razie już na tym etapie spróbuje nam zamienić to na bardzo strawny HTML, który zrobi nam ten e-mail bardziej zjadliwy. Nie będziemy musieli się już bawić w to, żeby dzielić poszczególne linie, tylko dostaniemy gotowy format. Jak to zrobić? Make pomyślał o tym i mamy tutaj taki moduł jak Markdown to HTML. Make pyta nas, co w takim razie ma być inputem, wsadem do tego modułu. Tym razem wybieramy rezultat, czyli to, co zwrócił nam poprzedni moduł. W tym przypadku jest to po prostu odpowiedź modelu językowego. Zawsze Make pokazuje nam tutaj podpowiedź, czyli rezultat naszego testu. Jest to bardzo intuicyjne, ponieważ nie operujemy już tylko zmiennymi, tylko czymś, co jest bardziej dla nas ludzi zjadliwe.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 656.0,
+          "end_seconds": 666.0,
+          "text": "Zanim jeszcze użyjemy modułu Gmail, możemy zamienić ten format, w którym zwraca nam model językowy, jest to tak zwany markdown."
+        },
+        {
+          "start_seconds": 666.0,
+          "end_seconds": 674.0,
+          "text": "Jest to format tekstowy, który możemy zamienić na HTML, który lepiej jest interpretowany przez Gmaila."
+        },
+        {
+          "start_seconds": 674.0,
+          "end_seconds": 685.0,
+          "text": "Jak widzicie tutaj mamy np. zaznaczenie w formie dwóch gwiazdek przed i dwóch gwiazdek po, to jest pogrubienie."
+        },
+        {
+          "start_seconds": 685.0,
+          "end_seconds": 697.0,
+          "text": "On w takim razie już na tym etapie spróbuje nam zamienić to na bardzo strawny HTML, który zrobi nam ten e-mail bardziej zjadliwy."
+        },
+        {
+          "start_seconds": 697.0,
+          "end_seconds": 704.0,
+          "text": "Nie będziemy musieli się już bawić w to, żeby dzielić poszczególne linie, tylko dostaniemy gotowy format."
+        },
+        {
+          "start_seconds": 704.0,
+          "end_seconds": 705.0,
+          "text": "Jak to zrobić?"
+        },
+        {
+          "start_seconds": 705.0,
+          "end_seconds": 713.0,
+          "text": "Make pomyślał o tym i mamy tutaj taki moduł jak Markdown to HTML."
+        },
+        {
+          "start_seconds": 713.0,
+          "end_seconds": 719.0,
+          "text": "Make pyta nas, co w takim razie ma być inputem, wsadem do tego modułu."
+        },
+        {
+          "start_seconds": 719.0,
+          "end_seconds": 725.0,
+          "text": "Tym razem wybieramy rezultat, czyli to, co zwrócił nam poprzedni moduł."
+        },
+        {
+          "start_seconds": 725.0,
+          "end_seconds": 729.0,
+          "text": "W tym przypadku jest to po prostu odpowiedź modelu językowego."
+        },
+        {
+          "start_seconds": 729.0,
+          "end_seconds": 738.0,
+          "text": "Zawsze Make pokazuje nam tutaj podpowiedź, czyli rezultat naszego testu."
+        },
+        {
+          "start_seconds": 738.0,
+          "end_seconds": 746.0,
+          "text": "Jest to bardzo intuicyjne, ponieważ nie operujemy już tylko zmiennymi, tylko czymś, co jest bardziej dla nas ludzi zjadliwe."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 746.0,
+      "end_seconds": 832.0,
+      "start_time": "00:12:26",
+      "end_time": "00:13:52",
+      "text": "Klikamy Result i klikamy Save. I teraz, gdy mamy już przetworzony ten format na HTML, możemy użyć po raz kolejny naszego modułu Gmail. Tym razem, jeśli jako odbiorcę wybieramy samych siebie. Ponieważ nie operujemy już żadnymi zmiennymi w postaci różnych adresów e-mail. Jeśli chodzi o temat maila, ja wybrałem sobie podsumowanie nadchodzących spotkań i wydarzeń dzisiaj. W treści maila z kolei prosimy, żeby wkleił nam po prostu rezultat poprzedniego modułu, który zamieniał markdown na HTML. Czyli treścią będzie po prostu ten przygotowany już przez poprzedni moduł HTML. I klikamy SAVE. Mamy przygotowany cały nasz moduł i testujemy. W tym celu klikam RUN ONCE. Scenariusz się wykonał.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 746.0,
+          "end_seconds": 751.0,
+          "text": "Klikamy Result i klikamy Save."
+        },
+        {
+          "start_seconds": 751.0,
+          "end_seconds": 762.0,
+          "text": "I teraz, gdy mamy już przetworzony ten format na HTML, możemy użyć po raz kolejny naszego modułu Gmail."
+        },
+        {
+          "start_seconds": 762.0,
+          "end_seconds": 771.0,
+          "text": "Tym razem, jeśli jako odbiorcę wybieramy samych siebie."
+        },
+        {
+          "start_seconds": 771.0,
+          "end_seconds": 777.0,
+          "text": "Ponieważ nie operujemy już żadnymi zmiennymi w postaci różnych adresów e-mail."
+        },
+        {
+          "start_seconds": 777.0,
+          "end_seconds": 790.0,
+          "text": "Jeśli chodzi o temat maila, ja wybrałem sobie podsumowanie nadchodzących spotkań i wydarzeń dzisiaj."
+        },
+        {
+          "start_seconds": 790.0,
+          "end_seconds": 801.0,
+          "text": "W treści maila z kolei prosimy, żeby wkleił nam po prostu rezultat poprzedniego modułu, który zamieniał markdown na HTML."
+        },
+        {
+          "start_seconds": 801.0,
+          "end_seconds": 811.0,
+          "text": "Czyli treścią będzie po prostu ten przygotowany już przez poprzedni moduł HTML."
+        },
+        {
+          "start_seconds": 811.0,
+          "end_seconds": 816.0,
+          "text": "I klikamy SAVE."
+        },
+        {
+          "start_seconds": 816.0,
+          "end_seconds": 821.0,
+          "text": "Mamy przygotowany cały nasz moduł i testujemy."
+        },
+        {
+          "start_seconds": 821.0,
+          "end_seconds": 830.0,
+          "text": "W tym celu klikam RUN ONCE."
+        },
+        {
+          "start_seconds": 830.0,
+          "end_seconds": 832.0,
+          "text": "Scenariusz się wykonał."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 832.0,
+      "end_seconds": 913.0,
+      "start_time": "00:13:52",
+      "end_time": "00:15:13",
+      "text": "Każdy z kroków możemy też prześledzić. I sprawdzimy teraz, czy otrzymaliśmy maila. To znaczy, czy ja otrzymałem maila od samego siebie. Widzimy w skrzynce, że jest nasz e-mail, czyli podsumowanie dzisiejszych wydarzeń zorganizowanych przez Kamil Stanuch, czyli mnie. Mamy pierwsze wydarzenie, mamy drugie, trzecie, w przypadku trzeciego miejsca było podobne miejsce, czyli siłownia. W przypadku pozostałych dwóch nie było miejsca, więc on po prostu tych miejsc nie wskazał. I teraz co dalej? W przypadku takiego modułu chcielibyśmy ustawić pewnie jakiś konkretny dzień czy godzinę, w którym ma się on odpalić. Chcemy, żeby ten scenariusz uruchamiał się automatycznie, na przykład codziennie o 7 rano albo wieczorem. W tym celu klikamy to pole SCHEDULING i tu możemy wybrać, czy chcemy, żeby to było w interwałach. Nie chcemy raczej interwałów. Chcemy, żeby wykonane to było po prostu raz dziennie albo np. codziennie. Klikamy Everyday i możemy wybrać godzinę.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 832.0,
+          "end_seconds": 840.0,
+          "text": "Każdy z kroków możemy też prześledzić."
+        },
+        {
+          "start_seconds": 840.0,
+          "end_seconds": 843.0,
+          "text": "I sprawdzimy teraz, czy otrzymaliśmy maila."
+        },
+        {
+          "start_seconds": 843.0,
+          "end_seconds": 847.0,
+          "text": "To znaczy, czy ja otrzymałem maila od samego siebie."
+        },
+        {
+          "start_seconds": 847.0,
+          "end_seconds": 855.0,
+          "text": "Widzimy w skrzynce, że jest nasz e-mail, czyli podsumowanie dzisiejszych wydarzeń zorganizowanych przez Kamil Stanuch, czyli mnie."
+        },
+        {
+          "start_seconds": 855.0,
+          "end_seconds": 863.0,
+          "text": "Mamy pierwsze wydarzenie, mamy drugie, trzecie, w przypadku trzeciego miejsca było podobne miejsce, czyli siłownia."
+        },
+        {
+          "start_seconds": 863.0,
+          "end_seconds": 870.0,
+          "text": "W przypadku pozostałych dwóch nie było miejsca, więc on po prostu tych miejsc nie wskazał."
+        },
+        {
+          "start_seconds": 870.0,
+          "end_seconds": 872.0,
+          "text": "I teraz co dalej?"
+        },
+        {
+          "start_seconds": 872.0,
+          "end_seconds": 884.0,
+          "text": "W przypadku takiego modułu chcielibyśmy ustawić pewnie jakiś konkretny dzień czy godzinę, w którym ma się on odpalić."
+        },
+        {
+          "start_seconds": 884.0,
+          "end_seconds": 894.0,
+          "text": "Chcemy, żeby ten scenariusz uruchamiał się automatycznie, na przykład codziennie o 7 rano albo wieczorem."
+        },
+        {
+          "start_seconds": 894.0,
+          "end_seconds": 901.0,
+          "text": "W tym celu klikamy to pole SCHEDULING i tu możemy wybrać, czy chcemy, żeby to było w interwałach."
+        },
+        {
+          "start_seconds": 901.0,
+          "end_seconds": 903.0,
+          "text": "Nie chcemy raczej interwałów."
+        },
+        {
+          "start_seconds": 903.0,
+          "end_seconds": 908.0,
+          "text": "Chcemy, żeby wykonane to było po prostu raz dziennie albo np. codziennie."
+        },
+        {
+          "start_seconds": 908.0,
+          "end_seconds": 913.0,
+          "text": "Klikamy Everyday i możemy wybrać godzinę."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 913.0,
+      "end_seconds": 999.0,
+      "start_time": "00:15:13",
+      "end_time": "00:16:39",
+      "text": "Ja może chcę w tym przypadku, żeby dostawać tego maila np. o godzinie 23.59, tak żebym rano mógł sobie go przeczytać o 7 rano. Ustawiam więc godzinę 23, klikam zapisz i aktywuję mój scenariusz. Klikam SCENARIOS i widzimy, że mój scenariusz już działa. Pozostałe scenariusze mam na razie wyłączone, w każdej chwili go mogę uruchomić klikając on/off i podejrzeć kiedy ten scenariusz się wykona. Jak widzicie, to działa. Każdego ranka, zanim jeszcze zacznę pracę, będę otrzymywał takie podsumowanie prosto na maila. Moi drodzy, na ile użyteczne jest wysyłanie sobie maila z podsumowaniem, kiedy mogę przejrzeć swój kalendarz – jest to oczywiście dyskusyjne. Tutaj chcemy pokazać Wam pewne możliwości, chciałem zaprezentować też, jakie są opcje w Make i jak to zrobić. Natomiast Wasza wyobraźnia i case'y biznesowe, mogą być zupełnie inne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 913.0,
+          "end_seconds": 924.0,
+          "text": "Ja może chcę w tym przypadku, żeby dostawać tego maila np. o godzinie 23.59, tak żebym rano mógł sobie go przeczytać o 7 rano."
+        },
+        {
+          "start_seconds": 924.0,
+          "end_seconds": 947.0,
+          "text": "Ustawiam więc godzinę 23, klikam zapisz i aktywuję mój scenariusz."
+        },
+        {
+          "start_seconds": 947.0,
+          "end_seconds": 954.0,
+          "text": "Klikam SCENARIOS i widzimy, że mój scenariusz już działa."
+        },
+        {
+          "start_seconds": 954.0,
+          "end_seconds": 966.0,
+          "text": "Pozostałe scenariusze mam na razie wyłączone, w każdej chwili go mogę uruchomić klikając on/off i podejrzeć kiedy ten scenariusz się wykona."
+        },
+        {
+          "start_seconds": 966.0,
+          "end_seconds": 968.0,
+          "text": "Jak widzicie, to działa."
+        },
+        {
+          "start_seconds": 968.0,
+          "end_seconds": 975.0,
+          "text": "Każdego ranka, zanim jeszcze zacznę pracę, będę otrzymywał takie podsumowanie prosto na maila."
+        },
+        {
+          "start_seconds": 975.0,
+          "end_seconds": 985.0,
+          "text": "Moi drodzy, na ile użyteczne jest wysyłanie sobie maila z podsumowaniem, kiedy mogę przejrzeć swój kalendarz – jest to oczywiście dyskusyjne."
+        },
+        {
+          "start_seconds": 985.0,
+          "end_seconds": 993.0,
+          "text": "Tutaj chcemy pokazać Wam pewne możliwości, chciałem zaprezentować też, jakie są opcje w Make i jak to zrobić."
+        },
+        {
+          "start_seconds": 993.0,
+          "end_seconds": 999.0,
+          "text": "Natomiast Wasza wyobraźnia i case'y biznesowe, mogą być zupełnie inne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 999.0,
+      "end_seconds": 1084.0,
+      "start_time": "00:16:39",
+      "end_time": "00:18:04",
+      "text": "Być może personalny mini-asystent wysyłający podsumowanie nie jest najlepszą alokacją zasobów. Ale na pewno możemy zrobić podobnego agenta, przepraszam, może nie nazywajmy tego jeszcze agentem, a prostym asystentem, dla całej organizacji. Możemy dopasować kalendarze, możemy dopasować użytkowników. Tak naprawdę ogranicza Was tylko kreatywność. Na pewno nie zawsze trzeba budować bardzo skomplikowanego agenta. Wystarczy czasem prosty workflow, który wykorzystuje modele językowe. W ciągu tej lekcji przeszliśmy krótką, ale dosyć ciekawą drogę. Zobaczyliście, jak za pomocą cyfrowych klocków zbudować trzy użyteczne automatyzacje, które rozwiązują realne, codzienne problemy. Nauczyliście się, czym jest trigger i akcja, jak wpleść również sztuczną inteligencję i model językowy w nasz flow. Bariera wejścia do automatyzacji na pewno się obniżyła. Nie potrzebujecie zespołu aż tylu deweloperów, aby zbudować swoje automatyzacje. Potrzebujecie pomysłu i narzędzia, które pozwala łączyć kropki, a to wierzę, że już macie. I oczywiście pamiętajcie, to jest dopiero wierzchołek góry lodowej. Make.com pozwala na budowanie znacznie bardziej skomplikowanych systemów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 999.0,
+          "end_seconds": 1008.0,
+          "text": "Być może personalny mini-asystent wysyłający podsumowanie nie jest najlepszą alokacją zasobów."
+        },
+        {
+          "start_seconds": 1008.0,
+          "end_seconds": 1018.0,
+          "text": "Ale na pewno możemy zrobić podobnego agenta, przepraszam, może nie nazywajmy tego jeszcze agentem, a prostym asystentem, dla całej organizacji."
+        },
+        {
+          "start_seconds": 1018.0,
+          "end_seconds": 1022.0,
+          "text": "Możemy dopasować kalendarze, możemy dopasować użytkowników."
+        },
+        {
+          "start_seconds": 1022.0,
+          "end_seconds": 1025.0,
+          "text": "Tak naprawdę ogranicza Was tylko kreatywność."
+        },
+        {
+          "start_seconds": 1025.0,
+          "end_seconds": 1031.0,
+          "text": "Na pewno nie zawsze trzeba budować bardzo skomplikowanego agenta."
+        },
+        {
+          "start_seconds": 1031.0,
+          "end_seconds": 1038.0,
+          "text": "Wystarczy czasem prosty workflow, który wykorzystuje modele językowe."
+        },
+        {
+          "start_seconds": 1038.0,
+          "end_seconds": 1041.0,
+          "text": "W ciągu tej lekcji przeszliśmy krótką, ale dosyć ciekawą drogę."
+        },
+        {
+          "start_seconds": 1041.0,
+          "end_seconds": 1050.0,
+          "text": "Zobaczyliście, jak za pomocą cyfrowych klocków zbudować trzy użyteczne automatyzacje, które rozwiązują realne, codzienne problemy."
+        },
+        {
+          "start_seconds": 1050.0,
+          "end_seconds": 1058.0,
+          "text": "Nauczyliście się, czym jest trigger i akcja, jak wpleść również sztuczną inteligencję i model językowy w nasz flow."
+        },
+        {
+          "start_seconds": 1058.0,
+          "end_seconds": 1063.0,
+          "text": "Bariera wejścia do automatyzacji na pewno się obniżyła."
+        },
+        {
+          "start_seconds": 1063.0,
+          "end_seconds": 1070.0,
+          "text": "Nie potrzebujecie zespołu aż tylu deweloperów, aby zbudować swoje automatyzacje."
+        },
+        {
+          "start_seconds": 1070.0,
+          "end_seconds": 1076.0,
+          "text": "Potrzebujecie pomysłu i narzędzia, które pozwala łączyć kropki, a to wierzę, że już macie."
+        },
+        {
+          "start_seconds": 1076.0,
+          "end_seconds": 1080.0,
+          "text": "I oczywiście pamiętajcie, to jest dopiero wierzchołek góry lodowej."
+        },
+        {
+          "start_seconds": 1080.0,
+          "end_seconds": 1084.0,
+          "text": "Make.com pozwala na budowanie znacznie bardziej skomplikowanych systemów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1084.0,
+      "end_seconds": 1149.0,
+      "start_time": "00:18:04",
+      "end_time": "00:19:09",
+      "text": "Możecie dodawać warunki logiczne, które tak zwane routery, które działają jak jeśli wydarzy się X, zrób Y, a jeśli nie, zrób Z. Możecie łączyć się z dowolnymi aplikacjami za pomocą bardziej zaawansowanych tzw. webhooków albo zapisywać dane do innych baz danych. Możliwości są praktycznie nieograniczone. Ale chcę, żebyście wyszli z tej lekcji z jednym potężnym przekonaniem i żeby wasz dzisiejszy manifest dnia brzmiał, że już nigdy więcej nie mówcie, zrobię to ręcznie. Zanim poświęcicie czas na powtarzalną, nudną pracę, zadajcie sobie pytanie, czy mogę to zautomatyzować? Teraz wiecie, że w większości przypadków odpowiedź brzmi tak. Nie zawsze cały proces jest możliwy do automatyzacji, ale nawet fragment tego procesu, jeśli uda się zautomatyzować, to jest to duża oszczędność czasu. Ja dziękuję Wam dzisiaj bardzo za uwagę. Czas zacząć automatyzować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1084.0,
+          "end_seconds": 1094.0,
+          "text": "Możecie dodawać warunki logiczne, które tak zwane routery, które działają jak jeśli wydarzy się X, zrób Y, a jeśli nie, zrób Z."
+        },
+        {
+          "start_seconds": 1094.0,
+          "end_seconds": 1102.0,
+          "text": "Możecie łączyć się z dowolnymi aplikacjami za pomocą bardziej zaawansowanych tzw. webhooków albo zapisywać dane do innych baz danych."
+        },
+        {
+          "start_seconds": 1102.0,
+          "end_seconds": 1105.0,
+          "text": "Możliwości są praktycznie nieograniczone."
+        },
+        {
+          "start_seconds": 1105.0,
+          "end_seconds": 1119.0,
+          "text": "Ale chcę, żebyście wyszli z tej lekcji z jednym potężnym przekonaniem i żeby wasz dzisiejszy manifest dnia brzmiał, że już nigdy więcej nie mówcie, zrobię to ręcznie."
+        },
+        {
+          "start_seconds": 1119.0,
+          "end_seconds": 1126.0,
+          "text": "Zanim poświęcicie czas na powtarzalną, nudną pracę, zadajcie sobie pytanie, czy mogę to zautomatyzować?"
+        },
+        {
+          "start_seconds": 1126.0,
+          "end_seconds": 1130.0,
+          "text": "Teraz wiecie, że w większości przypadków odpowiedź brzmi tak."
+        },
+        {
+          "start_seconds": 1130.0,
+          "end_seconds": 1141.0,
+          "text": "Nie zawsze cały proces jest możliwy do automatyzacji, ale nawet fragment tego procesu, jeśli uda się zautomatyzować, to jest to duża oszczędność czasu."
+        },
+        {
+          "start_seconds": 1141.0,
+          "end_seconds": 1144.0,
+          "text": "Ja dziękuję Wam dzisiaj bardzo za uwagę."
+        },
+        {
+          "start_seconds": 1144.0,
+          "end_seconds": 1149.0,
+          "text": "Czas zacząć automatyzować."
+        }
+      ]
+    }
+  ]
+}

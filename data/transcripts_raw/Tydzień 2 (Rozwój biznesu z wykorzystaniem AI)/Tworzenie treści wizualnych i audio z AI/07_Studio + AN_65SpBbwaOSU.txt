@@ -1,0 +1,297 @@
+00:06 Eleven Labs Studio to zaawansowane centrum
+dowodzenia kreatywnością i narracją audio.
+00:12 Miejsce, gdzie tekst
+zamienia się w emocjonalną historię,
+00:16 głos staje się narzędziem ekspresji,
+00:18 a dźwięk buduje więź z odbiorcą.
+00:21 Studio zaprojektowano z myślą o twórcach,
+edukatorach, marketerach,
+00:25 reżyserach i innowatorach, takich jak Ty.
+00:28 Umożliwia ono pracę z długimi treściami
+oraz wykorzystanie wielu głosów,
+00:32 efektów, muzyki, języków i stylów,
+w jednym intuicyjnym środowisku.
+00:38 Studio to narzędzie pozbawione
+sztucznych ograniczeń długości nagrania.
+00:42 Możesz tworzyć projekty audio
+trwające nawet kilka godzin,
+00:46 od modułów e-learningowych,
+przez audiobooki po całe podcasty.
+00:51 Wirtualne studio umożliwia łatwe podzielenie
+obszernego tekstu na mniejsze segmenty,
+00:57 np. rozdziały, sceny, paragrafy.
+01:01 Dla każdego segmentu
+możesz przypisać inny głos lub nawet język,
+01:05 a także dostosować tempo czy emocje lektora,
+01:08 co ułatwia tworzenie
+zróżnicowanych dialogów i scen.
+01:12 Pracujesz iteracyjnie.
+01:14 Piszesz, odsłuchujesz,
+edytujesz, znowu odsłuchujesz,
+01:18 aż do uzyskania idealnego efektu.
+01:21 W kilka chwil zamienisz zwykły tekst
+w audiobook, głosowy newsletter,
+01:27 czy nawet w pełni reżyserowaną
+superprodukcję audio.
+01:31 Studio oferuje również funkcję Audio Native,
+01:34 czyli możliwość przekształcania treści pisanych
+01:38 od razu w formę audio,
+przeznaczoną do słuchania.
+01:42 Audio Native to sztuka tworzenia treści,
+01:45 które od początku powstają
+z myślą o słuchaniu, a nie o czytaniu.
+01:49 To nie tylko przerobienie tekstu na głos.
+01:52 To forma, która brzmi dobrze,
+01:55 angażuje słuchacza emocjonalnie,
+01:58 buduje intymność i zaufanie.
+02:01 Co najważniejsze,
+jest przystosowana do sytuacji życia codziennego.
+02:06 Na spacerze, w kuchni, w korku w samochodzie.
+02:10 W świecie przebodźcowania wizualnego,
+02:13 dźwięk wraca do łask
+jako najbardziej ludzka forma komunikacji.
+02:17 To, co wchodzi przez uszy,
+zostaje z nami na dłużej
+02:21 niż to, co przemyka przez ekran.
+02:23 Audio Native to narzędzie, które zamienia
+dowolny tekst na stronie internetowej
+02:28 w naturalnie brzmiące nagranie audio.
+02:31 W wybranym przez Ciebie głosie, języku i stylu.
+02:34 Działa całkowicie automatycznie.
+02:37 Odwiedzający Twoją stronę
+klika przycisk odsłuchaj
+02:41 i od razu słyszy treść.
+02:43 Bez żadnych dodatkowych kroków.
+02:46 To jak dodanie narratora do Twojej strony.
+02:48 Jak to działa od środka?
+02:50 Integracja jest banalnie prosta.
+02:53 Na stronie umieszczasz krótki fragment kodu,
+tak zwany script tag,
+02:58 który łączy Twoją treść z Eleven Labs.
+03:01 Generacja głosu odbywa się w locie,
+gdy wrzucasz nowy artykuł na stronę.
+03:06 A kiedy użytkownik kliknie odsłuchaj,
+zaczyna grać od razu, bez czekania, na żądanie.
+03:13 Masz całkowitą personalizację głosu.
+03:16 To może być Twój głos, głos lektora,
+a nawet specjalnie zaprojektowany głos.
+03:23 Twój content przestaje być tylko do czytania.
+03:26 Dostajesz nowy kanał komunikacji,
+03:28 audio, który zwiększa dostępność.
+03:31 Osoby niewidome lub niedowidzące,
+ludzie z dysleksją,
+03:35 a także ci,
+którzy wolą słuchać niż czytać.
+03:38 Wydłuża czas spędzony na stronie.
+03:40 Użytkownicy zostają
+z Twoimi treściami audio dłużej.
+03:44 Głos jest bardziej osobisty niż tekst.
+03:47 Buduje zaufanie i więź z odbiorcą.
+03:50 Zwiększa zasięg.
+03:52 Twoje treści mogą wyjść poza ekran,
+do podcastów, newsletterów audio,
+03:57 czy aplikacji mobilnych.
+03:59 Audio Native to rozwiązanie,
+jak szwajcarski scyzoryk w marketingu i edukacji.
+04:05 Sprawdzi się w wielu branżach.
+04:07 A oto kilka pomysłów ode mnie.
+04:09 Automatyczne dodanie lektora
+do każdego artykułu na stronie.
+04:14 Użytkownik może słuchać
+wiadomości podczas biegania.
+04:18 W e-commerce opisy produktów mogą być
+czytane głosem sprzedawcy lub ambasadora marki.
+04:25 Klient słucha opisu nowego telefonu,
+a nie tylko czyta specyfikacje.
+04:29 A w edukacji?
+04:31 Studenci mogą słuchać
+dodatkowych materiałów w drodze na uczelnię.
+04:35 Dla blogerów
+i twórców treści to świetny sposób,
+04:38 by zamienić blog może w serię podcastów.
+04:42 Tak jak inne narzędzia Eleven Labs,
+04:44 Audio Native obsługuje
+dziesiątki języków w jednym wdrożeniu.
+04:49 Możesz też całkowicie
+personalizować styl playera treści.
+04:53 Podam Ci kilka przykładów od naszych klientów.
+04:56 Prawdziwe, z życia wzięte.
+04:58 Portal informacyjny
+zwiększył średni czas spędzony na stronie o 38%,
+05:03 po dodaniu Audio Native.
+05:07 Sklep online odnotował
+17% wyższy współczynnik konwersji
+05:11 przy produktach z opcją odsłuchu opisu.
+05:15 Bloger podróżniczy uruchomił wersję audio,
+05:19 zdobywając nowych odbiorców
+w formie podcastu na Spotify i Apple Podcasts.
+05:24 Wypróbuj Audio Native,
+bo wdrożenie jest naprawdę proste.
+05:29 A kiedy zobaczysz,
+jak rośnie zaangażowanie użytkowników,
+05:32 zaczniesz zastanawiać się,
+czemu nie zrobiłeś tego wcześniej.
+05:36 Technologia jest wtedy najlepsza,
+gdy przybliża nas do ludzi.
+05:40 Audio Native to sposób,
+aby Twój przekaz dotarł do każdego,
+05:45 nawet gdy nie ma czasu czytać.
+05:48 Bo głos jest drzwiami do duszy.
+05:51 Eleven Labs Studio świetnie sprawdza się
+przy tworzeniu generatywnych podcastów.
+05:56 Od pomysłu do publikacji.
+05:58 Bez potrzeby użycia mikrofonu.
+06:00 Masz temat na podcast?
+06:02 Wskakujesz do wirtualnego studia,
+wprowadzasz swój skrypt,
+06:07 wybierasz głosy
+i Twój podcast jest gotowy do odsłuchu.
+06:12 A jeśli chcesz dodać intro,
+podkład muzyczny,
+06:15 efekty dźwiękowe,
+dżingiel czy inne przejście,
+06:18 wszystko to zrobisz w studio
+w ramach jednego projektu.
+06:22 Możesz wczytać własne pliki audio,
+np. ulubioną muzykę tła,
+06:27 lub skorzystać z narzędzi Eleven Labs
+do generowania efektów dźwiękowych.
+06:31 Wystarczy wpisać tekstową sugestię,
+a studio stworzy potrzebny odgłos.
+06:37 Co więcej,
+studio ma także dostępny model Eleven Music,
+06:41 generator muzyki,
+który pozwala tworzyć od podstaw
+06:45 oryginalne podkłady muzyczne
+do Twoich projektów audio.
+06:49 Dzięki temu możesz w pełni samodzielnie
+wykreować cały pejzaż dźwiękowy.
+06:54 Od głosów postaci,
+przez efekty, aż po muzykę,
+06:58 bez opuszczania platformy kreatywnej Studio.
+07:01 Studio oferuje szereg zaawansowanych funkcji,
+07:05 które naprawdę robią różnicę w jakości
+i wygodzie produkcji audio.
+07:09 Najważniejsze z nich to,
+w jednym widoku wygenerujesz naraz
+07:13 kilka wersji tej samej kwestii dialogowej,
+by porównać interpretację i wybrać najlepszą.
+07:18 Nie musisz pobierać wielu plików
+i żonglować folderami.
+07:22 Wszystko odsłuchujesz na bieżąco w studio.
+07:25 Wielogłosowość,
+czyli każda postać może mówić innym głosem.
+07:30 W jednym projekcie możesz przypisać
+różne głosy do różnych ról lub narratorów.
+07:35 Studio obsługuje nieograniczoną liczbę głosów,
+07:39 co pozwala tworzyć
+w pełni obsadzone słuchowiska czy dialogi.
+07:43 Co więcej, nowy model Eleven Labs V3
+07:47 umożliwia nawet dynamiczne dialogi
+wielu postaci w jednym pliku,
+07:51 z realistycznymi przerwami
+i nakładającymi się kwestiami.
+07:55 Dzięki najnowszemu modelowi głosowemu Eleven V3
+07:59 masz możliwość
+precyzyjnego sterowania tempem, akcentem
+08:02 i emocjonalnym wydźwiękiem
+nawet pojedynczych słów.
+08:07 Ta funkcja to prawdziwy przełom,
+08:09 pozwalający kształtować
+brzmienie narracji z kinową precyzją.
+08:14 Chcesz, żeby tekst zabrzmiał dokładnie tak,
+jak go sobie wyobrażasz w głowie?
+08:18 Actor Mode pozwala użyć
+nagrania wzorcowego jako modelu dla AI.
+08:23 Wystarczy, że zaznaczysz fragment skryptu
+08:26 i nagrasz siebie mówiącego ten tekst
+lub wgrasz wcześniej nagrany plik audio,
+08:32 a studio automatycznie zaadaptuje styl Twojej mowy
+08:36 do generowanego głosu lektora.
+08:38 AI naśladuje Twoją intonację, tempo i emocje,
+08:42 ale wypowiada tekst głosem wybranego narratora.
+08:45 To jak reżyserowanie samego siebie.
+08:48 Mówisz próbkę,
+a głos wiernie oddaje Twój performance.
+08:52 Studio wspiera pracę w zespole
+poprzez współdzielone projekty,
+08:57 tak zwane workspaces.
+08:59 Możesz zaprosić do projektu inne osoby,
+09:02 np. redaktora, tłumacza czy
+członka zespołu kreatywnego
+09:07 i wspólnie edytować
+oraz odsłuchiwać zmiany w czasie rzeczywistym.
+09:12 Wszystkie zasoby, takie jak
+głosy, skrypty, całe audio, są współdzielone.
+09:17 Taka funkcjonalność upraszcza komunikację
+i zarządzanie produkcją audio
+09:22 w firmach i zespołach,
+bo wszyscy pracują w jednej platformie,
+09:26 bez wysyłania setek plików mailem.
+09:30 Ale nie samym audio człowiek żyje.
+09:33 Studio obsługuje import video.
+09:36 Bez wychodzenia z platformy możesz
+idealnie synchronizować narrację z obrazem.
+09:41 Dynamiczne napisy, captions,
+dodajesz jednym kliknięciem.
+09:45 To nie tylko zwiększa dostępność treści,
+09:48 ale także znacząco
+podbija ich zasięg w social mediach.
+09:52 A co jeśli w Twoim materiale
+wkradło się przejęzyczenie lub drobny błąd?
+09:57 Wystarczy wrzucić plik wideo,
+10:00 podmienić fragment tekstu
+i wygenerować nową kwestię.
+10:04 Głos perfekcyjnie wpasuje się
+w barwę i rytm nagrania,
+10:08 bez konieczności ponownego nagrywania całej sceny.
+10:12 Jak praktycznie wykorzystać
+możliwości Eleven Labs Studio?
+10:16 Oto kilka inspirujących przykładów
+z różnych dziedzin.
+10:19 Jeśli wydajesz książki lub e-booki,
+10:22 łatwo rozszerzysz ofertę o audiobooki.
+10:25 Wyobraź sobie premierę powieści
+jednocześnie po polsku, angielsku i hiszpańsku
+10:31 z zachowaniem spójnego klimatu narracji.
+10:34 Studio pozwoli Ci wykorzystać ten sam styl głosu
+do wszystkich wersji językowych,
+10:40 dzięki czemu audiobooki
+oddadzą charakter oryginału niezależnie od języka.
+10:46 A co jeśli pracujesz w marketingu?
+10:48 Przekształć nudną prezentację produktu
+w porywającą opowieść dźwiękową.
+10:53 Za pomocą wielogłosowości i efektów
+stworzysz na przykład mini słuchowisko reklamowe.
+10:59 Głos narratora przedstawi historię marki.
+11:03 Postaci dodadzą dialogi,
+a tło muzyczne zbuduje emocje.
+11:08 Taka angażująca forma content marketingu
+wciągnie klienta jak dobry serial
+11:13 i wyróżni Twoją komunikację na tle konkurencji.
+11:16 A może właśnie szukasz pracy?
+11:19 Lub chcesz uatrakcyjnić proces rekrutacji?
+11:22 Dodaj do swojego CV element audio.
+11:24 Wygeneruj przy pomocy Eleven Labs Studio
+11:27 krótkie nagranie, w którym osobiście opowiadasz
+o sobie i swoich osiągnięciach.
+11:32 Taki audio biogram,
+np. udostępniony przez link lub kod QR w CV,
+11:39 pozwoli rekruterowi dosłownie
+usłyszeć Twój głos i osobowość,
+11:44 jeszcze zanim zaprosi Cię na rozmowę.
+11:46 To świeże podejście może pozytywnie zaskoczyć
+i zaciekawić pracodawcę.
+11:52 Eleven Labs Studio
+to mentalna zmiana w myśleniu o treści.
+11:56 To swoiste centrum kreatywności.
+11:58 Tworzysz dla ucha, nie dla oka.
+12:01 Tworzysz głosem, nie tylko słowem.
+12:03 Tworzysz sam,
+ale brzmisz jak zespół ekspertów.
+12:07 To twój system audio storytellingu,
+gotowy do pracy.
+12:11 Bez czekania, bez studia nagraniowego,
+bez kosztów produkcji, bez kompromisów.
+12:17 Z narratorem, postaciami,
+efektami dźwiękowymi i muzyką.

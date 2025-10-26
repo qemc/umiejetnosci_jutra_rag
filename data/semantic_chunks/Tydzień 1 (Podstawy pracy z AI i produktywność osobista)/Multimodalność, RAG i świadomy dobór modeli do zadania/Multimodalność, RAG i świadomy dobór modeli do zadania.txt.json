@@ -1,0 +1,983 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Multimodalność, RAG i świadomy dobór modeli do zadania",
+    "video_name": "Multimodalność, RAG i świadomy dobór modeli do zadania.txt",
+    "chunks_number": 13,
+    "segments_source_count": 164
+  },
+  "chunking_config": {
+    "initial_segments": 164,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 93.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:33",
+      "text": "Chciałbym zaprosić was do świata, w którym sztuczna inteligencja przestaje być definicją, a staje się realnym codziennym narzędziem pracy. Wielu z was już wie, czym jest generatywne AI i jak prowadzić z nią skuteczną rozmowę. Ale wiedzieć to jedno, a świadomie używać to zupełnie inna historia. Właśnie dlatego zagłębimy się teraz w kilka istotnych, bardziej zaawansowanych zagadnień związanych z generatywną AI i podstawowymi narzędziami, które już poznaliście. Podczas tego spotkania powiem Wam, czym należy kierować się przy doborze modelu oraz czym różnią się te między sobą na przykładzie Gemini Flash oraz Pro. Czym jest multimodalność w modelach, co oznacza skrót RAG i co się za nim kryje oraz jaki ma to związek z narzędziem Notebook LM, czym są modele otwarte oraz kiedy mogą się one nam przydać. Wyobraźcie sobie, że wchodzicie do bujnego gąszczu porośniętego różnymi gatunkami roślin. Ten gąszcz to cały wszechświat danych nieustrukturyzowanych, takich jak tekst, obrazy czy dźwięki. Waszym celem jest przekształcić go w uporządkowany ogród, czyli produkt prac, który zaspokoi Wasze konkretne potrzeby. Aby to zrobić, musicie sięgnąć po odpowiednie narzędzia. W świecie technologii tymi narzędziami są modele uczenia maszynowego. Z angielskiego machine learning, a w skrócie ML.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 15.0,
+          "text": "Chciałbym zaprosić was do świata, w którym sztuczna inteligencja przestaje być definicją, a staje się realnym codziennym narzędziem pracy."
+        },
+        {
+          "start_seconds": 15.0,
+          "end_seconds": 21.0,
+          "text": "Wielu z was już wie, czym jest generatywne AI i jak prowadzić z nią skuteczną rozmowę."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 26.0,
+          "text": "Ale wiedzieć to jedno, a świadomie używać to zupełnie inna historia."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 37.0,
+          "text": "Właśnie dlatego zagłębimy się teraz w kilka istotnych, bardziej zaawansowanych zagadnień związanych z generatywną AI i podstawowymi narzędziami, które już poznaliście."
+        },
+        {
+          "start_seconds": 37.0,
+          "end_seconds": 48.0,
+          "text": "Podczas tego spotkania powiem Wam, czym należy kierować się przy doborze modelu oraz czym różnią się te między sobą na przykładzie Gemini Flash oraz Pro."
+        },
+        {
+          "start_seconds": 48.0,
+          "end_seconds": 64.0,
+          "text": "Czym jest multimodalność w modelach, co oznacza skrót RAG i co się za nim kryje oraz jaki ma to związek z narzędziem Notebook LM, czym są modele otwarte oraz kiedy mogą się one nam przydać."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 69.0,
+          "text": "Wyobraźcie sobie, że wchodzicie do bujnego gąszczu porośniętego różnymi gatunkami roślin."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 75.0,
+          "text": "Ten gąszcz to cały wszechświat danych nieustrukturyzowanych, takich jak tekst, obrazy czy dźwięki."
+        },
+        {
+          "start_seconds": 75.0,
+          "end_seconds": 83.0,
+          "text": "Waszym celem jest przekształcić go w uporządkowany ogród, czyli produkt prac, który zaspokoi Wasze konkretne potrzeby."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 87.0,
+          "text": "Aby to zrobić, musicie sięgnąć po odpowiednie narzędzia."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 90.0,
+          "text": "W świecie technologii tymi narzędziami są modele uczenia maszynowego."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 93.0,
+          "text": "Z angielskiego machine learning, a w skrócie ML."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 93.0,
+      "end_seconds": 180.0,
+      "start_time": "00:01:33",
+      "end_time": "00:03:00",
+      "text": "To cała skrzynka z narzędziami, a my dziś skupimy się na dwóch najpotężniejszych. LLM-ach, czyli dużych modelach językowych oraz LMM-ach, czyli dużych modelach multimodalnych. Czy do precyzyjnego przycięcia setek metrów żywopłotu potrzebujecie potężnej piły spalinowej? Sięgniecie po lekkie, szybkie i wydajne nożyce akumulatorowe. A czy tymi samymi nożycami spróbujecie ściąć potężny dąb? Oczywiście, że nie. Do tego potrzebujecie specjalistycznego, ciężkiego sprzętu o ogromnej mocy. Każde z tych narzędzi służy do pracy w ogrodzie, ale użycie niewłaściwego do wybranego zadania prowadzi do frustracji, straty czasu oraz pieniędzy. Każde z nich jest mistrzem swojej własnej kategorii. Podobnie jest z modelami uczenia maszynowego. Moim zadaniem jest sprawić, byście po tym spotkaniu stali się ich świadomymi użytkownikami. Zanim wybierzemy do pracy konkretny model, musimy zrozumieć, w jaki sposób sztuczna inteligencja w ogóle postrzega świat i problemy, które przedstawiamy. Absolutnie każdy model machine learning, w tym także LLM-y, na poziomie kodu są formułą matematyczną. Naturalną konsekwencją jest to, że modele uczenia maszynowego są w stanie zrozumieć wyłącznie liczby. Co to znaczy?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 99.0,
+          "text": "To cała skrzynka z narzędziami, a my dziś skupimy się na dwóch najpotężniejszych."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 107.0,
+          "text": "LLM-ach, czyli dużych modelach językowych oraz LMM-ach, czyli dużych modelach multimodalnych."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 114.0,
+          "text": "Czy do precyzyjnego przycięcia setek metrów żywopłotu potrzebujecie potężnej piły spalinowej?"
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 119.0,
+          "text": "Sięgniecie po lekkie, szybkie i wydajne nożyce akumulatorowe."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 124.0,
+          "text": "A czy tymi samymi nożycami spróbujecie ściąć potężny dąb?"
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 125.0,
+          "text": "Oczywiście, że nie."
+        },
+        {
+          "start_seconds": 125.0,
+          "end_seconds": 130.0,
+          "text": "Do tego potrzebujecie specjalistycznego, ciężkiego sprzętu o ogromnej mocy."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 141.0,
+          "text": "Każde z tych narzędzi służy do pracy w ogrodzie, ale użycie niewłaściwego do wybranego zadania prowadzi do frustracji, straty czasu oraz pieniędzy."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 144.0,
+          "text": "Każde z nich jest mistrzem swojej własnej kategorii."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 147.0,
+          "text": "Podobnie jest z modelami uczenia maszynowego."
+        },
+        {
+          "start_seconds": 147.0,
+          "end_seconds": 157.0,
+          "text": "Moim zadaniem jest sprawić, byście po tym spotkaniu stali się ich świadomymi użytkownikami."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 167.0,
+          "text": "Zanim wybierzemy do pracy konkretny model, musimy zrozumieć, w jaki sposób sztuczna inteligencja w ogóle postrzega świat i problemy, które przedstawiamy."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 173.0,
+          "text": "Absolutnie każdy model machine learning, w tym także LLM-y, na poziomie kodu są formułą matematyczną."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 179.0,
+          "text": "Naturalną konsekwencją jest to, że modele uczenia maszynowego są w stanie zrozumieć wyłącznie liczby."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 180.0,
+          "text": "Co to znaczy?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 180.0,
+      "end_seconds": 268.0,
+      "start_time": "00:03:00",
+      "end_time": "00:04:28",
+      "text": "Kiedy my wprowadzamy tekst, obraz lub zapis dźwięku, specjalne mechanizmy wewnątrz AI działają jak błyskawiczny tłumacz. Automatycznie i za kulisami przekładają nasze słowa, obrazy, na jedyną formę, którą model potrafi analizować – na liczby. Nie musisz jednak nic zmieniać w sposobie, w jaki piszesz. Cała magia tłumaczenia na liczby staje się sama. Kluczem jest tu pojęcie multimodalności. Brzmi skomplikowanie, ale to dosyć proste. Chodzi tylko o to, w ile kanałów tłumaczenia tego rodzaju danych na reprezentację liczbową wyposażony został model. Co ważne, multimodalność działa w dwie strony. Może mieć ona miejsce na wejściu do modelu, czyli na tzw. inpucie oraz na wyjściu z niego, czyli na tzw. outpucie. Multimodalność na wejściu to kluczowa cecha, która pozwala modelowi uczenia maszynowego na rozumienie świata w sposób bardziej zbliżony do ludzkiego. Zamiast ograniczać się do tekstu, modele te potrafią przetwarzać różnorodne dane jednocześnie, takie jak obrazy, dźwięk, wideo czy kod. Wyobraź sobie, że jesteś specjalistą do spraw marketingu i widzisz nagły, niepokojący spadek odwiedzin na stronie własnego sklepu. Zamiast spędzać godziny na samodzielnej analizie, otwierasz swojego asystenta AI, po czym dodajesz zrzut ekranu z Google Analytics pokazujący ten spadek, czyli obraz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 188.0,
+          "text": "Kiedy my wprowadzamy tekst, obraz lub zapis dźwięku, specjalne mechanizmy wewnątrz AI działają jak błyskawiczny tłumacz."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 196.0,
+          "text": "Automatycznie i za kulisami przekładają nasze słowa, obrazy, na jedyną formę, którą model potrafi analizować – na liczby."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 200.0,
+          "text": "Nie musisz jednak nic zmieniać w sposobie, w jaki piszesz."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 205.0,
+          "text": "Cała magia tłumaczenia na liczby staje się sama."
+        },
+        {
+          "start_seconds": 205.0,
+          "end_seconds": 208.0,
+          "text": "Kluczem jest tu pojęcie multimodalności."
+        },
+        {
+          "start_seconds": 208.0,
+          "end_seconds": 211.0,
+          "text": "Brzmi skomplikowanie, ale to dosyć proste."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 218.0,
+          "text": "Chodzi tylko o to, w ile kanałów tłumaczenia tego rodzaju danych na reprezentację liczbową wyposażony został model."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 221.0,
+          "text": "Co ważne, multimodalność działa w dwie strony."
+        },
+        {
+          "start_seconds": 221.0,
+          "end_seconds": 230.0,
+          "text": "Może mieć ona miejsce na wejściu do modelu, czyli na tzw. inpucie oraz na wyjściu z niego, czyli na tzw. outpucie."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 238.0,
+          "text": "Multimodalność na wejściu to kluczowa cecha, która pozwala modelowi uczenia maszynowego na rozumienie świata w sposób bardziej zbliżony do ludzkiego."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 248.0,
+          "text": "Zamiast ograniczać się do tekstu, modele te potrafią przetwarzać różnorodne dane jednocześnie, takie jak obrazy, dźwięk, wideo czy kod."
+        },
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 256.0,
+          "text": "Wyobraź sobie, że jesteś specjalistą do spraw marketingu i widzisz nagły, niepokojący spadek odwiedzin na stronie własnego sklepu."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 268.0,
+          "text": "Zamiast spędzać godziny na samodzielnej analizie, otwierasz swojego asystenta AI, po czym dodajesz zrzut ekranu z Google Analytics pokazujący ten spadek, czyli obraz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 268.0,
+      "end_seconds": 348.0,
+      "start_time": "00:04:28",
+      "end_time": "00:05:48",
+      "text": "Dołączasz raport ostatniej kampanii w PDF, czyli tekst. Załączasz dodatkowy kontekst w formie krótkiej głosówki, którą chwilę wcześniej nagrałeś, czyli dźwięk. A na koniec wprowadzasz krótkie polecenie – przeanalizuj spadek ruchu na stronie, wskaż przyczyny i rekomendacje. Właśnie użyłeś trzech różnych typów danych naraz. Model połączył informacje z obrazu, tekstu i dźwięku, by dać Ci kompleksową odpowiedź. To jest właśnie siła multimodalności na wejściu. Multimodalność na wyjściu to z kolei zdolność modelu do odpowiadania nie tylko tekstem, ale także i generowania treści w postaci np. dźwięku lub obrazu. Po przetworzeniu zapytania model może stworzyć nie tylko pisemny raport, ale także wykres, kod programistyczny, a nawet prezentację wideo. Jest to niezwykle przydatne, gdyż pozwala na rozwiązanie wielu problemów, których nie da się rozwiązać za pomocą samego tekstu. Jak może wyglądać to w praktyce? Załóżmy, że prowadzisz lokalną kawiarnię i chcesz wypromować na Instagramie nowy sezonowy napój – jesienne cappuccino. Dysponujesz wyłącznie kilkoma zdjęciami zrobionymi telefonem oraz żadnymi umiejętnościami w obszarze montażu wideo.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 268.0,
+          "end_seconds": 274.0,
+          "text": "Dołączasz raport ostatniej kampanii w PDF, czyli tekst."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 281.0,
+          "text": "Załączasz dodatkowy kontekst w formie krótkiej głosówki, którą chwilę wcześniej nagrałeś, czyli dźwięk."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 290.0,
+          "text": "A na koniec wprowadzasz krótkie polecenie – przeanalizuj spadek ruchu na stronie, wskaż przyczyny i rekomendacje."
+        },
+        {
+          "start_seconds": 290.0,
+          "end_seconds": 293.0,
+          "text": "Właśnie użyłeś trzech różnych typów danych naraz."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 299.0,
+          "text": "Model połączył informacje z obrazu, tekstu i dźwięku, by dać Ci kompleksową odpowiedź."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 303.0,
+          "text": "To jest właśnie siła multimodalności na wejściu."
+        },
+        {
+          "start_seconds": 303.0,
+          "end_seconds": 313.0,
+          "text": "Multimodalność na wyjściu to z kolei zdolność modelu do odpowiadania nie tylko tekstem, ale także i generowania treści w postaci np. dźwięku lub obrazu."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 323.0,
+          "text": "Po przetworzeniu zapytania model może stworzyć nie tylko pisemny raport, ale także wykres, kod programistyczny, a nawet prezentację wideo."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 330.0,
+          "text": "Jest to niezwykle przydatne, gdyż pozwala na rozwiązanie wielu problemów, których nie da się rozwiązać za pomocą samego tekstu."
+        },
+        {
+          "start_seconds": 330.0,
+          "end_seconds": 332.0,
+          "text": "Jak może wyglądać to w praktyce?"
+        },
+        {
+          "start_seconds": 332.0,
+          "end_seconds": 341.0,
+          "text": "Załóżmy, że prowadzisz lokalną kawiarnię i chcesz wypromować na Instagramie nowy sezonowy napój – jesienne cappuccino."
+        },
+        {
+          "start_seconds": 341.0,
+          "end_seconds": 348.0,
+          "text": "Dysponujesz wyłącznie kilkoma zdjęciami zrobionymi telefonem oraz żadnymi umiejętnościami w obszarze montażu wideo."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 348.0,
+      "end_seconds": 437.0,
+      "start_time": "00:05:48",
+      "end_time": "00:07:17",
+      "text": "Zamiast uczyć się obsługi skomplikowanych programów, dajesz modelowi jedno proste polecenie - stwórz film na podstawie załączonych zdjęć. Po chwili w odpowiedzi otrzymujesz nie tekst, a plik wideo, który możesz wykorzystać w swoich social mediach. Tak działa multimodalność na wyjściu. W ten sposób działają nowoczesne modele takie jak Gemini od Google, GPT od OpenAI czy Claude od Anthropic. Potrafią połączyć informacje z różnych źródeł, by uzyskać pełen obraz sytuacji. W praktyce oznacza to, że możecie wysyłać modelowi zdjęcie wykresu sprzedaży i zapytać głosowo – powiedz mi jakie widzisz trendy na tym wykresie oraz przygotuj mi tekstową analizę na maila. Model zobaczy obraz, usłyszy polecenie dźwiękowe i wygeneruje tekst. To jest właśnie rewolucja multimodalności. Skoro wiemy już, jakie zmysły są nam potrzebne, skupmy się na najpopularniejszej modalności, czyli tekście. Tu również stajemy przed wyborem, jakiego specjalistę zatrudnić. Omówimy to na przykładzie rodziny modeli Gemini – Pro oraz Flash. To nie jest wybór między modelem lepszym i gorszym. To wybór między dwoma typami ekspertów zoptymalizowanymi do zupełnie innych celów. Gemini Flash to zespół energicznych, zwinnych ogrodników sezonowych. Są mistrzami w zadaniach, które wymagają szybkości i skali.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 348.0,
+          "end_seconds": 359.0,
+          "text": "Zamiast uczyć się obsługi skomplikowanych programów, dajesz modelowi jedno proste polecenie - stwórz film na podstawie załączonych zdjęć."
+        },
+        {
+          "start_seconds": 359.0,
+          "end_seconds": 366.0,
+          "text": "Po chwili w odpowiedzi otrzymujesz nie tekst, a plik wideo, który możesz wykorzystać w swoich social mediach."
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 369.0,
+          "text": "Tak działa multimodalność na wyjściu."
+        },
+        {
+          "start_seconds": 369.0,
+          "end_seconds": 377.0,
+          "text": "W ten sposób działają nowoczesne modele takie jak Gemini od Google, GPT od OpenAI czy Claude od Anthropic."
+        },
+        {
+          "start_seconds": 377.0,
+          "end_seconds": 383.0,
+          "text": "Potrafią połączyć informacje z różnych źródeł, by uzyskać pełen obraz sytuacji."
+        },
+        {
+          "start_seconds": 383.0,
+          "end_seconds": 394.0,
+          "text": "W praktyce oznacza to, że możecie wysyłać modelowi zdjęcie wykresu sprzedaży i zapytać głosowo – powiedz mi jakie widzisz trendy na tym wykresie oraz przygotuj mi tekstową analizę na maila."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 398.0,
+          "text": "Model zobaczy obraz, usłyszy polecenie dźwiękowe i wygeneruje tekst."
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 402.0,
+          "text": "To jest właśnie rewolucja multimodalności."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 410.0,
+          "text": "Skoro wiemy już, jakie zmysły są nam potrzebne, skupmy się na najpopularniejszej modalności, czyli tekście."
+        },
+        {
+          "start_seconds": 410.0,
+          "end_seconds": 414.0,
+          "text": "Tu również stajemy przed wyborem, jakiego specjalistę zatrudnić."
+        },
+        {
+          "start_seconds": 414.0,
+          "end_seconds": 420.0,
+          "text": "Omówimy to na przykładzie rodziny modeli Gemini – Pro oraz Flash."
+        },
+        {
+          "start_seconds": 420.0,
+          "end_seconds": 424.0,
+          "text": "To nie jest wybór między modelem lepszym i gorszym."
+        },
+        {
+          "start_seconds": 424.0,
+          "end_seconds": 429.0,
+          "text": "To wybór między dwoma typami ekspertów zoptymalizowanymi do zupełnie innych celów."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 434.0,
+          "text": "Gemini Flash to zespół energicznych, zwinnych ogrodników sezonowych."
+        },
+        {
+          "start_seconds": 434.0,
+          "end_seconds": 437.0,
+          "text": "Są mistrzami w zadaniach, które wymagają szybkości i skali."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 437.0,
+      "end_seconds": 526.0,
+      "start_time": "00:07:17",
+      "end_time": "00:08:46",
+      "text": "W mgnieniu oka potrafią skosić ogromny trawnik czy przyciąć setki metrów żywopłotu. Są niezastąpieni do masowych, powtarzalnych prac, gdzie liczy się szybkość i wydajność. Użyjemy go do chatbota obsługującego klientów na stronie internetowej, do kategoryzacji tysięcy maili, czy do tworzenia szybkich podsumowań artykułów. Z kolei Gemini Pro to doświadczony architekt krajobrazu. Nie wzywamy go do koszenia trawy. Angażujemy go do zadań unikalnych, wymagających głębokiej wiedzy, kreatywności i strategicznego planowania. Użyjemy go, gdy potrzebujemy stworzyć rozbudowaną strategię biznesową, napisać scenariusz filmu, czy wygenerować złożony kod do naszej aplikacji. Jak więc wybrać? Zadajcie sobie cztery proste pytania. Po pierwsze, jak złożone jest moje zadanie? Piszę krótkiego maila? Wybiorę Flasha. Piszę analizę porównawczą pięciu raportów finansowych? Po drugie, jak ważna jest szybkość odpowiedzi? Potrzebuję tłumaczenia w czasie rzeczywistym na czacie z moim klientem? Flash będzie tu kluczowy. Przygotowuję draft strategii na przyszły kwartał? Tu kilka sekund oczekiwania na odpowiedź od Pro nie ma żadnego znaczenia. Po trzecie, czy potrzebuję kreatywności i niuansów? Chcę wyciągnąć z tekstu listę nazw własnych? To zadanie dla Flasha.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 437.0,
+          "end_seconds": 443.0,
+          "text": "W mgnieniu oka potrafią skosić ogromny trawnik czy przyciąć setki metrów żywopłotu."
+        },
+        {
+          "start_seconds": 443.0,
+          "end_seconds": 450.0,
+          "text": "Są niezastąpieni do masowych, powtarzalnych prac, gdzie liczy się szybkość i wydajność."
+        },
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 462.0,
+          "text": "Użyjemy go do chatbota obsługującego klientów na stronie internetowej, do kategoryzacji tysięcy maili, czy do tworzenia szybkich podsumowań artykułów."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 465.0,
+          "text": "Z kolei Gemini Pro to doświadczony architekt krajobrazu."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 467.0,
+          "text": "Nie wzywamy go do koszenia trawy."
+        },
+        {
+          "start_seconds": 467.0,
+          "end_seconds": 475.0,
+          "text": "Angażujemy go do zadań unikalnych, wymagających głębokiej wiedzy, kreatywności i strategicznego planowania."
+        },
+        {
+          "start_seconds": 475.0,
+          "end_seconds": 484.0,
+          "text": "Użyjemy go, gdy potrzebujemy stworzyć rozbudowaną strategię biznesową, napisać scenariusz filmu, czy wygenerować złożony kod do naszej aplikacji."
+        },
+        {
+          "start_seconds": 484.0,
+          "end_seconds": 486.0,
+          "text": "Jak więc wybrać?"
+        },
+        {
+          "start_seconds": 486.0,
+          "end_seconds": 489.0,
+          "text": "Zadajcie sobie cztery proste pytania."
+        },
+        {
+          "start_seconds": 489.0,
+          "end_seconds": 492.0,
+          "text": "Po pierwsze, jak złożone jest moje zadanie?"
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 495.0,
+          "text": "Piszę krótkiego maila? Wybiorę Flasha."
+        },
+        {
+          "start_seconds": 495.0,
+          "end_seconds": 501.0,
+          "text": "Piszę analizę porównawczą pięciu raportów finansowych?"
+        },
+        {
+          "start_seconds": 501.0,
+          "end_seconds": 504.0,
+          "text": "Po drugie, jak ważna jest szybkość odpowiedzi?"
+        },
+        {
+          "start_seconds": 504.0,
+          "end_seconds": 508.0,
+          "text": "Potrzebuję tłumaczenia w czasie rzeczywistym na czacie z moim klientem?"
+        },
+        {
+          "start_seconds": 508.0,
+          "end_seconds": 510.0,
+          "text": "Flash będzie tu kluczowy."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 512.0,
+          "text": "Przygotowuję draft strategii na przyszły kwartał?"
+        },
+        {
+          "start_seconds": 512.0,
+          "end_seconds": 517.0,
+          "text": "Tu kilka sekund oczekiwania na odpowiedź od Pro nie ma żadnego znaczenia."
+        },
+        {
+          "start_seconds": 517.0,
+          "end_seconds": 521.0,
+          "text": "Po trzecie, czy potrzebuję kreatywności i niuansów?"
+        },
+        {
+          "start_seconds": 521.0,
+          "end_seconds": 524.0,
+          "text": "Chcę wyciągnąć z tekstu listę nazw własnych?"
+        },
+        {
+          "start_seconds": 524.0,
+          "end_seconds": 526.0,
+          "text": "To zadanie dla Flasha."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 526.0,
+      "end_seconds": 613.0,
+      "start_time": "00:08:46",
+      "end_time": "00:10:13",
+      "text": "Chcę zaproponować 10 chwytliwych haseł reklamowych? Tu kreatywność i głębia pro będą niezastąpione. I na koniec ciekawostka, bo czwarte pytanie może brzmieć: \"jaki jest mój budżet?\". Choć może nas to nie dotyczyć, jeśli korzystamy z podstawowych narzędzi AI, jak Gemini w wersji aplikacji przeglądarkowej, warto wiedzieć o tym, że formuła rozliczenia wykorzystania dużych modeli językowych w celach komercyjnych może zakładać opłatę za liczbę oraz wielkość zapytań. Gdy wywołujemy LLM-y w ilościach hurtowych poprzez API, czyli Application Programming Interface, możemy preferować tańszy model Gemini Flash. Pamiętajcie też, że ten świat nie stoi w miejscu. Modele podobnie jak nasze narzędzia ogrodnicze, stale ewoluują. Dla przykładu nowsze generacje modeli Gemini zyskały względem swoich poprzedników takie super moce, jak znaczna poprawa jakości kodowania, czy też znacznie lepsze zdolności wnioskowania na podstawie bardzo dużej ilości informacji. Tutaj dobrym przewodnikiem po mocnych stronach wybranych modeli jest platforma benchmarkingowa LM Arena. Tam znajdziecie informacje, który z modeli jest mocniejszy w twórczości kreatywnej, który w zadaniach matematycznych, a który w obsłudze naprawdę długich zapytań. Historycznie też wyposażenie modeli właśnie w funkcję multimodalności było tą zmianą, która wyniosła je na zupełnie nowy poziom.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 526.0,
+          "end_seconds": 530.0,
+          "text": "Chcę zaproponować 10 chwytliwych haseł reklamowych?"
+        },
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 533.0,
+          "text": "Tu kreatywność i głębia pro będą niezastąpione."
+        },
+        {
+          "start_seconds": 533.0,
+          "end_seconds": 539.0,
+          "text": "I na koniec ciekawostka, bo czwarte pytanie może brzmieć: \"jaki jest mój budżet?\"."
+        },
+        {
+          "start_seconds": 539.0,
+          "end_seconds": 557.0,
+          "text": "Choć może nas to nie dotyczyć, jeśli korzystamy z podstawowych narzędzi AI, jak Gemini w wersji aplikacji przeglądarkowej, warto wiedzieć o tym, że formuła rozliczenia wykorzystania dużych modeli językowych w celach komercyjnych może zakładać opłatę za liczbę oraz wielkość zapytań."
+        },
+        {
+          "start_seconds": 557.0,
+          "end_seconds": 567.0,
+          "text": "Gdy wywołujemy LLM-y w ilościach hurtowych poprzez API, czyli Application Programming Interface, możemy preferować tańszy model Gemini Flash."
+        },
+        {
+          "start_seconds": 567.0,
+          "end_seconds": 570.0,
+          "text": "Pamiętajcie też, że ten świat nie stoi w miejscu."
+        },
+        {
+          "start_seconds": 570.0,
+          "end_seconds": 573.0,
+          "text": "Modele podobnie jak nasze narzędzia ogrodnicze, stale ewoluują."
+        },
+        {
+          "start_seconds": 573.0,
+          "end_seconds": 587.0,
+          "text": "Dla przykładu nowsze generacje modeli Gemini zyskały względem swoich poprzedników takie super moce, jak znaczna poprawa jakości kodowania, czy też znacznie lepsze zdolności wnioskowania na podstawie bardzo dużej ilości informacji."
+        },
+        {
+          "start_seconds": 587.0,
+          "end_seconds": 595.0,
+          "text": "Tutaj dobrym przewodnikiem po mocnych stronach wybranych modeli jest platforma benchmarkingowa LM Arena."
+        },
+        {
+          "start_seconds": 595.0,
+          "end_seconds": 605.0,
+          "text": "Tam znajdziecie informacje, który z modeli jest mocniejszy w twórczości kreatywnej, który w zadaniach matematycznych, a który w obsłudze naprawdę długich zapytań."
+        },
+        {
+          "start_seconds": 605.0,
+          "end_seconds": 613.0,
+          "text": "Historycznie też wyposażenie modeli właśnie w funkcję multimodalności było tą zmianą, która wyniosła je na zupełnie nowy poziom."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 613.0,
+      "end_seconds": 698.0,
+      "start_time": "00:10:13",
+      "end_time": "00:11:38",
+      "text": "Mamy już naszego specjalistę, ale jest pewien problem. Nawet najlepszy architekt krajobrazu na świecie nie zna detali związanych ze specyfiką naszego ogrodu. Jego wiedza jest ogromna, ale ogólna. Co zrobić, by model odpowiadał w oparciu o nasze wewnętrzne, często poufne dane i przy tym nie wymyślał informacji? Tu na scenę wkracza technologia RAG, czyli Retrieval-Augmented Generation. Nazwa jest skomplikowana, ale sama koncepcja jest genialna w swojej prostocie. Sercem problemu jest fundamentalne ograniczenie modeli LLM. Ich wiedza, choć ogromna, jest statyczna i odizolowana od prywatnych, specyficznych danych. Gdy model nie zna odpowiedzi, ale jest wytrenowany, by ją generować, wymyśla najbardziej prawdopodobną wersję. To właśnie jest znane Wam już zjawisko halucynacji. Technologia RAG rozwiązuje ten problem wprowadzając prosty, dwuetapowy proces. Zanim LLM wygeneruje odpowiedź, system RAG w pierwszym kroku błyskawicznie przeszukuje wskazaną bazę wiedzy, np. wewnętrzne regulaminy firmy czy dokumentację techniczną i odnajduje fragmenty najbardziej pasujące do zadanego pytania. Dopiero w drugim kroku te odnalezione fragmenty są dołączane do oryginalnego zapytania i razem przekazywane do modelu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 613.0,
+          "end_seconds": 617.0,
+          "text": "Mamy już naszego specjalistę, ale jest pewien problem."
+        },
+        {
+          "start_seconds": 617.0,
+          "end_seconds": 623.0,
+          "text": "Nawet najlepszy architekt krajobrazu na świecie nie zna detali związanych ze specyfiką naszego ogrodu."
+        },
+        {
+          "start_seconds": 623.0,
+          "end_seconds": 626.0,
+          "text": "Jego wiedza jest ogromna, ale ogólna."
+        },
+        {
+          "start_seconds": 626.0,
+          "end_seconds": 635.0,
+          "text": "Co zrobić, by model odpowiadał w oparciu o nasze wewnętrzne, często poufne dane i przy tym nie wymyślał informacji?"
+        },
+        {
+          "start_seconds": 635.0,
+          "end_seconds": 640.0,
+          "text": "Tu na scenę wkracza technologia RAG, czyli Retrieval-Augmented Generation."
+        },
+        {
+          "start_seconds": 640.0,
+          "end_seconds": 645.0,
+          "text": "Nazwa jest skomplikowana, ale sama koncepcja jest genialna w swojej prostocie."
+        },
+        {
+          "start_seconds": 645.0,
+          "end_seconds": 650.0,
+          "text": "Sercem problemu jest fundamentalne ograniczenie modeli LLM."
+        },
+        {
+          "start_seconds": 650.0,
+          "end_seconds": 656.0,
+          "text": "Ich wiedza, choć ogromna, jest statyczna i odizolowana od prywatnych, specyficznych danych."
+        },
+        {
+          "start_seconds": 656.0,
+          "end_seconds": 664.0,
+          "text": "Gdy model nie zna odpowiedzi, ale jest wytrenowany, by ją generować, wymyśla najbardziej prawdopodobną wersję."
+        },
+        {
+          "start_seconds": 664.0,
+          "end_seconds": 668.0,
+          "text": "To właśnie jest znane Wam już zjawisko halucynacji."
+        },
+        {
+          "start_seconds": 668.0,
+          "end_seconds": 673.0,
+          "text": "Technologia RAG rozwiązuje ten problem wprowadzając prosty, dwuetapowy proces."
+        },
+        {
+          "start_seconds": 673.0,
+          "end_seconds": 690.0,
+          "text": "Zanim LLM wygeneruje odpowiedź, system RAG w pierwszym kroku błyskawicznie przeszukuje wskazaną bazę wiedzy, np. wewnętrzne regulaminy firmy czy dokumentację techniczną i odnajduje fragmenty najbardziej pasujące do zadanego pytania."
+        },
+        {
+          "start_seconds": 690.0,
+          "end_seconds": 698.0,
+          "text": "Dopiero w drugim kroku te odnalezione fragmenty są dołączane do oryginalnego zapytania i razem przekazywane do modelu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 698.0,
+      "end_seconds": 788.0,
+      "start_time": "00:11:38",
+      "end_time": "00:13:08",
+      "text": "To tak jakby podać naszemu architektowi krajobrazu konkretną mapę z instalacjami i powiedzieć bazuj tylko na tym, zamiast pozwolić mu na projektowanie z pamięci. W rezultacie zamiast teoretycznej i oderwanej od rzeczywistości propozycji otrzymujemy odpowiedź precyzyjnie osadzoną w faktach, które sami dostarczyliśmy. Przykładem rozwiązania technologicznego, które w swoim działaniu bazuje na obu tych krokach jest notebook LM. To właśnie wykorzystanie koncepcji RAG sprawia, że poruszanie się po ogromnych wolumenach dokumentów jest łatwiejsze niż kiedykolwiek wcześniej. Ale jak dokładnie RAG znajduje ten właściwy dokument w ułamku sekundy? Magia dzieje się za kulisami i opiera się na matematyce. Kluczowym procesem jest tutaj tak zwana wektoryzacja. Każdy fragment tekstu z naszej firmowej biblioteki jest zamieniany na liczbową reprezentację, czyli wektor, która opisuje jego znaczenie. Wszystkie te wektory, zwane embeddingami, trafiają do specjalnej, zoptymalizowanej bazy danych. Kiedy zadajesz pytanie, ono również jest zamieniane na taki wektor. System RAG nie szuka wtedy kluczowych słów, ale wektorów o najbardziej zbliżonej wartości, czyli fragmentów charakteryzujących się największym podobieństwem do Twojego zapytania. To właśnie ta matematyczna bliskość wektorów pozwala tak precyzyjnie odnaleźć idealny kontekst dla Twojej odpowiedzi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 698.0,
+          "end_seconds": 709.0,
+          "text": "To tak jakby podać naszemu architektowi krajobrazu konkretną mapę z instalacjami i powiedzieć bazuj tylko na tym, zamiast pozwolić mu na projektowanie z pamięci."
+        },
+        {
+          "start_seconds": 709.0,
+          "end_seconds": 723.0,
+          "text": "W rezultacie zamiast teoretycznej i oderwanej od rzeczywistości propozycji otrzymujemy odpowiedź precyzyjnie osadzoną w faktach, które sami dostarczyliśmy."
+        },
+        {
+          "start_seconds": 723.0,
+          "end_seconds": 730.0,
+          "text": "Przykładem rozwiązania technologicznego, które w swoim działaniu bazuje na obu tych krokach jest notebook LM."
+        },
+        {
+          "start_seconds": 730.0,
+          "end_seconds": 740.0,
+          "text": "To właśnie wykorzystanie koncepcji RAG sprawia, że poruszanie się po ogromnych wolumenach dokumentów jest łatwiejsze niż kiedykolwiek wcześniej."
+        },
+        {
+          "start_seconds": 740.0,
+          "end_seconds": 744.0,
+          "text": "Ale jak dokładnie RAG znajduje ten właściwy dokument w ułamku sekundy?"
+        },
+        {
+          "start_seconds": 744.0,
+          "end_seconds": 747.0,
+          "text": "Magia dzieje się za kulisami i opiera się na matematyce."
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 751.0,
+          "text": "Kluczowym procesem jest tutaj tak zwana wektoryzacja."
+        },
+        {
+          "start_seconds": 751.0,
+          "end_seconds": 760.0,
+          "text": "Każdy fragment tekstu z naszej firmowej biblioteki jest zamieniany na liczbową reprezentację, czyli wektor, która opisuje jego znaczenie."
+        },
+        {
+          "start_seconds": 760.0,
+          "end_seconds": 766.0,
+          "text": "Wszystkie te wektory, zwane embeddingami, trafiają do specjalnej, zoptymalizowanej bazy danych."
+        },
+        {
+          "start_seconds": 766.0,
+          "end_seconds": 770.0,
+          "text": "Kiedy zadajesz pytanie, ono również jest zamieniane na taki wektor."
+        },
+        {
+          "start_seconds": 770.0,
+          "end_seconds": 781.0,
+          "text": "System RAG nie szuka wtedy kluczowych słów, ale wektorów o najbardziej zbliżonej wartości, czyli fragmentów charakteryzujących się największym podobieństwem do Twojego zapytania."
+        },
+        {
+          "start_seconds": 781.0,
+          "end_seconds": 788.0,
+          "text": "To właśnie ta matematyczna bliskość wektorów pozwala tak precyzyjnie odnaleźć idealny kontekst dla Twojej odpowiedzi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 788.0,
+      "end_seconds": 875.0,
+      "start_time": "00:13:08",
+      "end_time": "00:14:35",
+      "text": "Odpowiedź, którą otrzymujemy jest nie tylko precyzyjna i zgodna z naszymi wewnętrznymi zasadami. Jest też wiarygodna, bo model może podać źródło, czyli link do dokumentu na podstawie którego odpowiedział. Ten zabieg z kolei nazywamy groundingiem. RAG buduje zaufanie i pozwala bezpiecznie podłączyć AI do krwiobiegu informacyjnego naszej organizacji. Potęga RAG tkwi w odnajdywaniu i przetwarzaniu informacji mających pokrycie w określonym przez nas uniwersum dokumentów. Jego logika działania polega bowiem na zaindeksowaniu, czyli skatalogowaniu za pomocą wektorów, danych w dokumentach źródłowych oraz na doborze do odpowiedzi tych fragmentów, które charakteryzują się maksymalnym podobieństwem semantycznym do treści naszego zapytania. Tym samym otrzymujemy narzędzie, które pozwala nam na ograniczenie lub nawet eliminację zjawiska halucynacji. Dochodzimy wreszcie do ostatniego, niemal filozoficznego pytania. Czy chcemy jeść w restauracji z gwiazdką Michelin, czy wolimy gotować sami, korzystając z przepisu od mistrza kuchni? To jest właśnie różnica między modelami zamkniętymi i otwartymi. Modele zamknięte, takie jak Gemini Pro, to właśnie ta restauracja. Płacimy za gotową usługę na najwyższym poziomie. Otrzymujemy perfekcyjne danie, a jego receptura jest pilnie strzeżonym sekretem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 788.0,
+          "end_seconds": 794.0,
+          "text": "Odpowiedź, którą otrzymujemy jest nie tylko precyzyjna i zgodna z naszymi wewnętrznymi zasadami."
+        },
+        {
+          "start_seconds": 794.0,
+          "end_seconds": 800.0,
+          "text": "Jest też wiarygodna, bo model może podać źródło, czyli link do dokumentu na podstawie którego odpowiedział."
+        },
+        {
+          "start_seconds": 800.0,
+          "end_seconds": 803.0,
+          "text": "Ten zabieg z kolei nazywamy groundingiem."
+        },
+        {
+          "start_seconds": 803.0,
+          "end_seconds": 810.0,
+          "text": "RAG buduje zaufanie i pozwala bezpiecznie podłączyć AI do krwiobiegu informacyjnego naszej organizacji."
+        },
+        {
+          "start_seconds": 810.0,
+          "end_seconds": 817.0,
+          "text": "Potęga RAG tkwi w odnajdywaniu i przetwarzaniu informacji mających pokrycie w określonym przez nas uniwersum dokumentów."
+        },
+        {
+          "start_seconds": 817.0,
+          "end_seconds": 835.0,
+          "text": "Jego logika działania polega bowiem na zaindeksowaniu, czyli skatalogowaniu za pomocą wektorów, danych w dokumentach źródłowych oraz na doborze do odpowiedzi tych fragmentów, które charakteryzują się maksymalnym podobieństwem semantycznym do treści naszego zapytania."
+        },
+        {
+          "start_seconds": 835.0,
+          "end_seconds": 843.0,
+          "text": "Tym samym otrzymujemy narzędzie, które pozwala nam na ograniczenie lub nawet eliminację zjawiska halucynacji."
+        },
+        {
+          "start_seconds": 843.0,
+          "end_seconds": 848.0,
+          "text": "Dochodzimy wreszcie do ostatniego, niemal filozoficznego pytania."
+        },
+        {
+          "start_seconds": 848.0,
+          "end_seconds": 856.0,
+          "text": "Czy chcemy jeść w restauracji z gwiazdką Michelin, czy wolimy gotować sami, korzystając z przepisu od mistrza kuchni?"
+        },
+        {
+          "start_seconds": 856.0,
+          "end_seconds": 861.0,
+          "text": "To jest właśnie różnica między modelami zamkniętymi i otwartymi."
+        },
+        {
+          "start_seconds": 861.0,
+          "end_seconds": 866.0,
+          "text": "Modele zamknięte, takie jak Gemini Pro, to właśnie ta restauracja."
+        },
+        {
+          "start_seconds": 866.0,
+          "end_seconds": 869.0,
+          "text": "Płacimy za gotową usługę na najwyższym poziomie."
+        },
+        {
+          "start_seconds": 869.0,
+          "end_seconds": 875.0,
+          "text": "Otrzymujemy perfekcyjne danie, a jego receptura jest pilnie strzeżonym sekretem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 875.0,
+      "end_seconds": 954.0,
+      "start_time": "00:14:35",
+      "end_time": "00:15:54",
+      "text": "Płacimy za wygodę, bezpieczeństwo i wysoki poziom gwarantowany przez dostawcę usługi. Modele otwarte, takie jak Gemma od Google, Lama od Mety, czy Mistral od Mistral AI, to scenariusz, w którym ten sam mistrz kuchni publikuje swój przepis na blogu. Daje nam to wolność i elastyczność. Możemy odtworzyć danie jeden do jednego, ale możemy też poeksperymentować, dodać własne sekretne składniki, czyli dostroić model na naszych niszowych danych. Wymaga to od nas więcej pracy, ale daje pełną kontrolę nad procesem. Kluczowe różnice między modelami zamkniętymi i otwartymi leżą w ich architekturze oraz dostępie do kodu i danych. Modele zamknięte, takie jak Gemini Pro, są udostępniane wyłącznie jako usługa, na przykład w ramach serwisu dostępnego na stronie geminigogogle.com. Oznacza to, że użytkownik wysyła zapytanie do serwera dostawcy, w tym przypadku Google, i otrzymuje odpowiedź bez wglądu w wewnętrzne działanie samego modelu. W przypadku modeli otwartych, takich jak Gemma, Lama czy Mistral, udostępniana jest architektura modelu, np. liczba warstw, funkcje aktywacji oraz wagi.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 875.0,
+          "end_seconds": 881.0,
+          "text": "Płacimy za wygodę, bezpieczeństwo i wysoki poziom gwarantowany przez dostawcę usługi."
+        },
+        {
+          "start_seconds": 881.0,
+          "end_seconds": 894.0,
+          "text": "Modele otwarte, takie jak Gemma od Google, Lama od Mety, czy Mistral od Mistral AI, to scenariusz, w którym ten sam mistrz kuchni publikuje swój przepis na blogu."
+        },
+        {
+          "start_seconds": 894.0,
+          "end_seconds": 896.0,
+          "text": "Daje nam to wolność i elastyczność."
+        },
+        {
+          "start_seconds": 896.0,
+          "end_seconds": 908.0,
+          "text": "Możemy odtworzyć danie jeden do jednego, ale możemy też poeksperymentować, dodać własne sekretne składniki, czyli dostroić model na naszych niszowych danych."
+        },
+        {
+          "start_seconds": 908.0,
+          "end_seconds": 913.0,
+          "text": "Wymaga to od nas więcej pracy, ale daje pełną kontrolę nad procesem."
+        },
+        {
+          "start_seconds": 913.0,
+          "end_seconds": 921.0,
+          "text": "Kluczowe różnice między modelami zamkniętymi i otwartymi leżą w ich architekturze oraz dostępie do kodu i danych."
+        },
+        {
+          "start_seconds": 921.0,
+          "end_seconds": 931.0,
+          "text": "Modele zamknięte, takie jak Gemini Pro, są udostępniane wyłącznie jako usługa, na przykład w ramach serwisu dostępnego na stronie geminigogogle.com."
+        },
+        {
+          "start_seconds": 931.0,
+          "end_seconds": 943.0,
+          "text": "Oznacza to, że użytkownik wysyła zapytanie do serwera dostawcy, w tym przypadku Google, i otrzymuje odpowiedź bez wglądu w wewnętrzne działanie samego modelu."
+        },
+        {
+          "start_seconds": 943.0,
+          "end_seconds": 954.0,
+          "text": "W przypadku modeli otwartych, takich jak Gemma, Lama czy Mistral, udostępniana jest architektura modelu, np. liczba warstw, funkcje aktywacji oraz wagi."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 954.0,
+      "end_seconds": 1042.0,
+      "start_time": "00:15:54",
+      "end_time": "00:17:22",
+      "text": "Pozwala to użytkownikom na lokalne uruchomienie modelu na własnej infrastrukturze, dostosowywanie go za pomocą własnych danych, tzw. fine tuning, a nawet wprowadzenie modyfikacji w architekturę, co prowadzi do tworzenia całkowicie spersonalizowanych rozwiązań. Wy też możecie sięgnąć po otwarty kod modelu Gemma na repozytorium Hugging Face. Oba podejścia są kluczowe. Modele zamknięte napędzają innowacje, a otwarte ją demokratyzują i pozwalają na głęboką personalizację. Mam nadzieję, że po naszym spotkaniu czujecie, jak rozwija się w Was nowa technologiczna intuicja. Ta intuicja podpowie Wam, kiedy potrzebujecie modelu, który widzi i słyszy, tu mam na myśli multimodalność, poczujecie, kiedy wystarczy zwinny Flash, a kiedy musicie wezwać Pro. Będziecie wiedzieć, że możecie zasilić swoje rozwiązanie dostępem do firmowej biblioteki za pomocą RAG i wreszcie świadomie zdecydujecie pomiędzy wygodą modeli zamkniętych, a elastycznością tych otwartych. Ale to nie koniec, rozwój sztucznej inteligencji wciąż trwa. Obecnie na znaczeniu zyskują usługi towarzyszące, które pozwalają korzystać z modeli mądrzej, a w przypadku rozwiązań komercyjnych też i taniej.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 954.0,
+          "end_seconds": 974.0,
+          "text": "Pozwala to użytkownikom na lokalne uruchomienie modelu na własnej infrastrukturze, dostosowywanie go za pomocą własnych danych, tzw. fine tuning, a nawet wprowadzenie modyfikacji w architekturę, co prowadzi do tworzenia całkowicie spersonalizowanych rozwiązań."
+        },
+        {
+          "start_seconds": 974.0,
+          "end_seconds": 979.0,
+          "text": "Wy też możecie sięgnąć po otwarty kod modelu Gemma na repozytorium Hugging Face."
+        },
+        {
+          "start_seconds": 979.0,
+          "end_seconds": 981.0,
+          "text": "Oba podejścia są kluczowe."
+        },
+        {
+          "start_seconds": 981.0,
+          "end_seconds": 991.0,
+          "text": "Modele zamknięte napędzają innowacje, a otwarte ją demokratyzują i pozwalają na głęboką personalizację."
+        },
+        {
+          "start_seconds": 991.0,
+          "end_seconds": 998.0,
+          "text": "Mam nadzieję, że po naszym spotkaniu czujecie, jak rozwija się w Was nowa technologiczna intuicja."
+        },
+        {
+          "start_seconds": 998.0,
+          "end_seconds": 1012.0,
+          "text": "Ta intuicja podpowie Wam, kiedy potrzebujecie modelu, który widzi i słyszy, tu mam na myśli multimodalność, poczujecie, kiedy wystarczy zwinny Flash, a kiedy musicie wezwać Pro."
+        },
+        {
+          "start_seconds": 1012.0,
+          "end_seconds": 1028.0,
+          "text": "Będziecie wiedzieć, że możecie zasilić swoje rozwiązanie dostępem do firmowej biblioteki za pomocą RAG i wreszcie świadomie zdecydujecie pomiędzy wygodą modeli zamkniętych, a elastycznością tych otwartych."
+        },
+        {
+          "start_seconds": 1028.0,
+          "end_seconds": 1032.0,
+          "text": "Ale to nie koniec, rozwój sztucznej inteligencji wciąż trwa."
+        },
+        {
+          "start_seconds": 1032.0,
+          "end_seconds": 1042.0,
+          "text": "Obecnie na znaczeniu zyskują usługi towarzyszące, które pozwalają korzystać z modeli mądrzej, a w przypadku rozwiązań komercyjnych też i taniej."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1042.0,
+      "end_seconds": 1089.0,
+      "start_time": "00:17:22",
+      "end_time": "00:18:09",
+      "text": "Pojawia się context caching, czyli pamięć podręczna modeli, czy model optimizer – inteligentny dyspozytor, który sam decyduje, czy wysyłać zadanie do Flasha, czy do Pro. Na horyzoncie zaś widać już kolejny krok. Są nim agenty AI. To już nie tylko narzędzia. To autonomiczni asystenci, którzy potrafią samodzielnie zaplanować i wykonać wieloetapowe zadania. Wyobraźcie sobie, że piszecie jedno polecenie. Zorganizuj moją podróż służbową do Londynu na przyszły tydzień. A agent sam znajduje i rezerwuje lot oraz hotel, dodaje spotkania do kalendarza i wysyła potwierdzenia na maila. Ale to przed nami. Więcej dowiecie się o tym już w kolejnych tygodniach programu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1042.0,
+          "end_seconds": 1055.0,
+          "text": "Pojawia się context caching, czyli pamięć podręczna modeli, czy model optimizer – inteligentny dyspozytor, który sam decyduje, czy wysyłać zadanie do Flasha, czy do Pro."
+        },
+        {
+          "start_seconds": 1055.0,
+          "end_seconds": 1057.0,
+          "text": "Na horyzoncie zaś widać już kolejny krok."
+        },
+        {
+          "start_seconds": 1057.0,
+          "end_seconds": 1059.0,
+          "text": "Są nim agenty AI."
+        },
+        {
+          "start_seconds": 1059.0,
+          "end_seconds": 1061.0,
+          "text": "To już nie tylko narzędzia."
+        },
+        {
+          "start_seconds": 1061.0,
+          "end_seconds": 1068.0,
+          "text": "To autonomiczni asystenci, którzy potrafią samodzielnie zaplanować i wykonać wieloetapowe zadania."
+        },
+        {
+          "start_seconds": 1068.0,
+          "end_seconds": 1071.0,
+          "text": "Wyobraźcie sobie, że piszecie jedno polecenie."
+        },
+        {
+          "start_seconds": 1071.0,
+          "end_seconds": 1074.0,
+          "text": "Zorganizuj moją podróż służbową do Londynu na przyszły tydzień."
+        },
+        {
+          "start_seconds": 1074.0,
+          "end_seconds": 1082.0,
+          "text": "A agent sam znajduje i rezerwuje lot oraz hotel, dodaje spotkania do kalendarza i wysyła potwierdzenia na maila."
+        },
+        {
+          "start_seconds": 1082.0,
+          "end_seconds": 1084.0,
+          "text": "Ale to przed nami."
+        },
+        {
+          "start_seconds": 1084.0,
+          "end_seconds": 1089.0,
+          "text": "Więcej dowiecie się o tym już w kolejnych tygodniach programu."
+        }
+      ]
+    }
+  ]
+}

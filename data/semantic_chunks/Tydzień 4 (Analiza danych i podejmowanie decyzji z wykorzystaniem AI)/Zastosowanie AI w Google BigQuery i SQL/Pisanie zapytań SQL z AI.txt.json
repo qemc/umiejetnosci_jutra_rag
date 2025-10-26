@@ -1,0 +1,477 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Zastosowanie AI w Google BigQuery i SQL",
+    "video_name": "Pisanie zapytań SQL z AI.txt",
+    "chunks_number": 7,
+    "segments_source_count": 76
+  },
+  "chunking_config": {
+    "initial_segments": 76,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 96.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:36",
+      "text": "Cześć, witam Cię w kolejnej lekcji, w której chciałbym Ci pokazać, jak możesz skorzystać z pomocy AI, w tym przypadku Gemini, do pisania zapytań SQL i wyciągania danych z Twojej bazy danych w BigQuery. Przejdźmy w takim razie od razu do konkretów i pierwszego przykładu. Mamy tabelę zamówień w naszym sklepie internetowym, tabela orders. Mamy tu informację oczywiście o ID zamówienia i również statusie tego zamówienia i wiemy, że część naszych zamówień może być na przykład anulowana, część może być może nieopłacona, a część jest faktycznie zrealizowana. Chciałbym w takim razie zobaczyć, jaki procent moich wszystkich zamówień, jak dużo moich zamówień jest zamówieniami anulowanymi, a ile mam zamówień takich, które zostały faktycznie dostarczone do moich klientów. Wchodząc w tabelę BigQuery, tak jak w tym przypadku, widzę, jaki jest schemat tej tabeli. Jestem w tabeli orders, widzę schemat tej tabeli, no i w podglądzie danych widzę, że właśnie status może zawierać na przykład informację, że zamówienie zostało anulowane. Ale jakie inne statusy w tej tabeli się znajdują? Ta tabela ma bardzo dużo wierszy, ponieważ ma 125 tysięcy, ponad 125 tysięcy wierszy. Nie będę przeglądał wszystkich wierszy i wypisywał sobie na kartce, żeby sprawdzić, jakie poszczególne statusy zamówień tutaj mogą się znaleźć, jakie mam tutaj takie unikalne wartości. No a w schemacie danych nie mam tego opisanego, bo mam tylko pokazane, jakie są nagłówki w tej całej mojej tabeli.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 18.0,
+          "text": "Cześć, witam Cię w kolejnej lekcji, w której chciałbym Ci pokazać, jak możesz skorzystać z pomocy AI, w tym przypadku Gemini, do pisania zapytań SQL i wyciągania danych z Twojej bazy danych w BigQuery."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 22.0,
+          "text": "Przejdźmy w takim razie od razu do konkretów i pierwszego przykładu."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 26.0,
+          "text": "Mamy tabelę zamówień w naszym sklepie internetowym, tabela orders."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 40.0,
+          "text": "Mamy tu informację oczywiście o ID zamówienia i również statusie tego zamówienia i wiemy, że część naszych zamówień może być na przykład anulowana, część może być może nieopłacona, a część jest faktycznie zrealizowana."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 53.0,
+          "text": "Chciałbym w takim razie zobaczyć, jaki procent moich wszystkich zamówień, jak dużo moich zamówień jest zamówieniami anulowanymi, a ile mam zamówień takich, które zostały faktycznie dostarczone do moich klientów."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 59.0,
+          "text": "Wchodząc w tabelę BigQuery, tak jak w tym przypadku, widzę, jaki jest schemat tej tabeli."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 69.0,
+          "text": "Jestem w tabeli orders, widzę schemat tej tabeli, no i w podglądzie danych widzę, że właśnie status może zawierać na przykład informację, że zamówienie zostało anulowane."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 72.0,
+          "text": "Ale jakie inne statusy w tej tabeli się znajdują?"
+        },
+        {
+          "start_seconds": 72.0,
+          "end_seconds": 79.0,
+          "text": "Ta tabela ma bardzo dużo wierszy, ponieważ ma 125 tysięcy, ponad 125 tysięcy wierszy."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 89.0,
+          "text": "Nie będę przeglądał wszystkich wierszy i wypisywał sobie na kartce, żeby sprawdzić, jakie poszczególne statusy zamówień tutaj mogą się znaleźć, jakie mam tutaj takie unikalne wartości."
+        },
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 96.0,
+          "text": "No a w schemacie danych nie mam tego opisanego, bo mam tylko pokazane, jakie są nagłówki w tej całej mojej tabeli."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 96.0,
+      "end_seconds": 185.0,
+      "start_time": "00:01:36",
+      "end_time": "00:03:05",
+      "text": "Wykorzystam więc teraz AI po to, żeby otrzymać tutaj zapytanie, które wskaże mi właśnie, jakie są unikalne wartości bezpośrednio w tej tabeli, po to, żeby później móc wykonać kolejne zapytanie, które pokaże mi, ile mam konkretnie jakich zamówień. Przejdźmy więc w takim razie do Gemini'a i na początek zapytajmy go o właśnie zapytanie SQL, które pokaże mi te unikalne wartości z pola status. W tym przypadku dobrze jest zasilić mój prompt danymi, żeby pokazać mu jaki jest schemat tych danych. Napisałem taki prompt – to jest schemat danych mojej tabeli w Google BigQuery. Pomóż mi napisać zapytanie SQL, które wskaże mi jakie unikalne wartości mogą znajdować się w polu status. Dodatkowo piszę tutaj coś takiego – nazwa mojej tabeli to… i teraz chciałbym podać, jaka jest tutaj nazwa mojej tabeli. A konkretnie będę miał te informacje tutaj ze szczegółów mojej tabeli. A dlaczego jest to istotne? Ponieważ będzie to wykorzystane właśnie do tutaj query. Bo jak widzisz, właśnie tutaj jak będę robił query, to będę odnosił się do tej konkretnej tabeli. Czyli wklejam to po to, żeby zostało to od razu uwzględnione w zapytaniu SQL. OK, mam zapytanie SQL. Jak widzisz, nie jest zbyt skomplikowane.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 96.0,
+          "end_seconds": 112.0,
+          "text": "Wykorzystam więc teraz AI po to, żeby otrzymać tutaj zapytanie, które wskaże mi właśnie, jakie są unikalne wartości bezpośrednio w tej tabeli, po to, żeby później móc wykonać kolejne zapytanie, które pokaże mi, ile mam konkretnie jakich zamówień."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 122.0,
+          "text": "Przejdźmy więc w takim razie do Gemini'a i na początek zapytajmy go o właśnie zapytanie SQL, które pokaże mi te unikalne wartości z pola status."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 132.0,
+          "text": "W tym przypadku dobrze jest zasilić mój prompt danymi, żeby pokazać mu jaki jest schemat tych danych."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 137.0,
+          "text": "Napisałem taki prompt – to jest schemat danych mojej tabeli w Google BigQuery."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 143.0,
+          "text": "Pomóż mi napisać zapytanie SQL, które wskaże mi jakie unikalne wartości mogą znajdować się w polu status."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 152.0,
+          "text": "Dodatkowo piszę tutaj coś takiego – nazwa mojej tabeli to… i teraz chciałbym podać, jaka jest tutaj nazwa mojej tabeli."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 157.0,
+          "text": "A konkretnie będę miał te informacje tutaj ze szczegółów mojej tabeli."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 158.0,
+          "text": "A dlaczego jest to istotne?"
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 163.0,
+          "text": "Ponieważ będzie to wykorzystane właśnie do tutaj query."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 169.0,
+          "text": "Bo jak widzisz, właśnie tutaj jak będę robił query, to będę odnosił się do tej konkretnej tabeli."
+        },
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 180.0,
+          "text": "Czyli wklejam to po to, żeby zostało to od razu uwzględnione w zapytaniu SQL."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 182.0,
+          "text": "OK, mam zapytanie SQL."
+        },
+        {
+          "start_seconds": 182.0,
+          "end_seconds": 185.0,
+          "text": "Jak widzisz, nie jest zbyt skomplikowane."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 185.0,
+      "end_seconds": 275.0,
+      "start_time": "00:03:05",
+      "end_time": "00:04:35",
+      "text": "Select distinct z konkretnej kolumny i z konkretnej tabeli. Przechodzę więc do mojego konta BigQuery. Robię nowe zapytanie. I wklejam to co dostałem jako odpowiedź w Gemini. Na samym dole widzę taką zieloną strzałkę, że wszystko jest OK i ile danych przeprocesuje mi to zapytanie. Dlaczego jest to istotne? Ponieważ procesowanie danych powyżej pewnej ilości będzie wiązało się z pewnymi kosztami. Ale spokojnie, przez to mamy te 300 dolarów na samym początku po to, żeby móc bezproblemowo na tych danych się bawić, a w ogóle pierwszy terabajt przepracowanych danych jest chyba, z tego co pamiętam, za darmo, więc myślę, że przy takiej tabeli, takiej wielkości danych, nie musimy się tym przejmować. Jak wszystko jest ok, na zielono, klikam tu przycisk RUN i za chwilę otrzymam rezultat, o tutaj właśnie, poniżej w mojej tabeli. I widzę, że mam produkty, które mogą być anulowane, mogą być tutaj dostarczone, zwrócone albo w czasie procesowania, albo zamówienie jest już skompletowane i jest gotowe do wysyłki. To teraz chciałbym dowiedzieć się, ile mam tych poszczególnych zamówień. Mogę więc teraz przekazać te dane do bezpośrednio tu Gemini, dalej w naszej konwersacji prosząc go o to, żeby teraz pomógł mi napisać zapytanie SQL, które wskaże mi, ile mam konkretnych zamówień właśnie w konkretnym statusie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 190.0,
+          "text": "Select distinct z konkretnej kolumny i z konkretnej tabeli."
+        },
+        {
+          "start_seconds": 190.0,
+          "end_seconds": 196.0,
+          "text": "Przechodzę więc do mojego konta BigQuery."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 199.0,
+          "text": "Robię nowe zapytanie."
+        },
+        {
+          "start_seconds": 199.0,
+          "end_seconds": 203.0,
+          "text": "I wklejam to co dostałem jako odpowiedź w Gemini."
+        },
+        {
+          "start_seconds": 203.0,
+          "end_seconds": 210.0,
+          "text": "Na samym dole widzę taką zieloną strzałkę, że wszystko jest OK i ile danych przeprocesuje mi to zapytanie."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 212.0,
+          "text": "Dlaczego jest to istotne?"
+        },
+        {
+          "start_seconds": 212.0,
+          "end_seconds": 218.0,
+          "text": "Ponieważ procesowanie danych powyżej pewnej ilości będzie wiązało się z pewnymi kosztami."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 232.0,
+          "text": "Ale spokojnie, przez to mamy te 300 dolarów na samym początku po to, żeby móc bezproblemowo na tych danych się bawić, a w ogóle pierwszy terabajt przepracowanych danych jest chyba, z tego co pamiętam, za darmo, więc myślę, że przy takiej tabeli, takiej wielkości danych, nie musimy się tym przejmować."
+        },
+        {
+          "start_seconds": 232.0,
+          "end_seconds": 243.0,
+          "text": "Jak wszystko jest ok, na zielono, klikam tu przycisk RUN i za chwilę otrzymam rezultat, o tutaj właśnie, poniżej w mojej tabeli."
+        },
+        {
+          "start_seconds": 243.0,
+          "end_seconds": 256.0,
+          "text": "I widzę, że mam produkty, które mogą być anulowane, mogą być tutaj dostarczone, zwrócone albo w czasie procesowania, albo zamówienie jest już skompletowane i jest gotowe do wysyłki."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 259.0,
+          "text": "To teraz chciałbym dowiedzieć się, ile mam tych poszczególnych zamówień."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 275.0,
+          "text": "Mogę więc teraz przekazać te dane do bezpośrednio tu Gemini, dalej w naszej konwersacji prosząc go o to, żeby teraz pomógł mi napisać zapytanie SQL, które wskaże mi, ile mam konkretnych zamówień właśnie w konkretnym statusie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 275.0,
+      "end_seconds": 352.0,
+      "start_time": "00:04:35",
+      "end_time": "00:05:52",
+      "text": "Napisałem taki prompt, oto wynik, który otrzymałem. Wkleiłem to, co skopiowałem sobie z tej tabeli i teraz proszę go o to, aby pomógł mi napisać SQL do tej samej bazy, abym mógł dowiedzieć się, ile jest zamówień dla każdego statusu. Dostałem wynik SQL-a, kopiuję go, przechodzę do mojego BigQuery, zaznaczam wszystko, co tu jest, kasuję, wklejam to, co otrzymałem, widzę, że wszystko jest OK, przeprocesuje 2 MB, nie ma problemu, klikam RUN i od razu dostałem tutaj wynik. Mam listę, mam status zamówienia i liczbę zamówień w konkretnym statusie. I tak właśnie mogę w ten sposób, przekazując dane o mojej tabeli w BigQuery, prosić AI o pomoc w pisaniu konkretnego zapytania SQL. Ale być może chciałbym jednak wejść w ten świat SQL-a trochę głębiej i dowiedzieć się, jak właściwie tworzyć takie zapytania i co one oznaczają. Nie ma z tym problemu. Zobaczcie, jak dostałem wynik danego zapytania, to od razu Gemini wytłumaczył mi, jak działa to zapytanie. Czyli wytłumaczył mi poszczególne elementy tego zapytania, co one oznaczają i dlaczego zostały w ten sposób tutaj wstawione.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 277.0,
+          "text": "Napisałem taki prompt, oto wynik, który otrzymałem."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 288.0,
+          "text": "Wkleiłem to, co skopiowałem sobie z tej tabeli i teraz proszę go o to, aby pomógł mi napisać SQL do tej samej bazy, abym mógł dowiedzieć się, ile jest zamówień dla każdego statusu."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 305.0,
+          "text": "Dostałem wynik SQL-a, kopiuję go, przechodzę do mojego BigQuery, zaznaczam wszystko, co tu jest, kasuję, wklejam to, co otrzymałem, widzę, że wszystko jest OK, przeprocesuje 2 MB, nie ma problemu, klikam RUN i od razu dostałem tutaj wynik."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 313.0,
+          "text": "Mam listę, mam status zamówienia i liczbę zamówień w konkretnym statusie."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 324.0,
+          "text": "I tak właśnie mogę w ten sposób, przekazując dane o mojej tabeli w BigQuery, prosić AI o pomoc w pisaniu konkretnego zapytania SQL."
+        },
+        {
+          "start_seconds": 324.0,
+          "end_seconds": 334.0,
+          "text": "Ale być może chciałbym jednak wejść w ten świat SQL-a trochę głębiej i dowiedzieć się, jak właściwie tworzyć takie zapytania i co one oznaczają."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 336.0,
+          "text": "Nie ma z tym problemu."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 343.0,
+          "text": "Zobaczcie, jak dostałem wynik danego zapytania, to od razu Gemini wytłumaczył mi, jak działa to zapytanie."
+        },
+        {
+          "start_seconds": 343.0,
+          "end_seconds": 352.0,
+          "text": "Czyli wytłumaczył mi poszczególne elementy tego zapytania, co one oznaczają i dlaczego zostały w ten sposób tutaj wstawione."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 352.0,
+      "end_seconds": 438.0,
+      "start_time": "00:05:52",
+      "end_time": "00:07:18",
+      "text": "Więc dzięki temu nie tylko mogę od razu otrzymać wynik, ale również mogę uczyć się tego, jak ten SQL działa, po to, żeby później mieć większą wiedzę w tworzeniu takich zapytań, być może nawet samodzielnie pisać takie zapytania. Albo tutaj razem z pomocą AI budować już większe zapytania, które wymagają też wiedzy, trochę tego jak te dane są poukładane i jak te dane możemy wyciągać, ale do tego tę podstawę trzeba mieć, czyli właśnie korzystamy z tego wyjaśnienia, jak działają konkretne zapytania. Ale możemy też poprosić AI o przygotowanie nam takiego planu edukacyjnego, który pokaże nam, jak te poszczególne elementy takich zapytań SQL działają. W tym celu otwieram sobie nowy czat tutaj z Gemini'em i powiedzmy właśnie wybieram tabelę, na której chciałbym pracować. Wyobraźmy sobie, że wezmę właśnie tabelę zamówień i mam moją tabelę klientów, tak? I teraz skopiuję tę tabelę, schemat tej tabeli i przekażę ją do Gemini'a i poproszę, żeby na podstawie tej tabeli przygotował mi plan działania, który pomoże nauczyć mi podstaw SQL. Jak wygląda przygotowany prompt? To jest schemat mojej tabeli w Google BigQuery. Nie mam doświadczenia w SQL, ale chciałem się go nauczyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 352.0,
+          "end_seconds": 366.0,
+          "text": "Więc dzięki temu nie tylko mogę od razu otrzymać wynik, ale również mogę uczyć się tego, jak ten SQL działa, po to, żeby później mieć większą wiedzę w tworzeniu takich zapytań, być może nawet samodzielnie pisać takie zapytania."
+        },
+        {
+          "start_seconds": 366.0,
+          "end_seconds": 384.0,
+          "text": "Albo tutaj razem z pomocą AI budować już większe zapytania, które wymagają też wiedzy, trochę tego jak te dane są poukładane i jak te dane możemy wyciągać, ale do tego tę podstawę trzeba mieć, czyli właśnie korzystamy z tego wyjaśnienia, jak działają konkretne zapytania."
+        },
+        {
+          "start_seconds": 384.0,
+          "end_seconds": 396.0,
+          "text": "Ale możemy też poprosić AI o przygotowanie nam takiego planu edukacyjnego, który pokaże nam, jak te poszczególne elementy takich zapytań SQL działają."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 406.0,
+          "text": "W tym celu otwieram sobie nowy czat tutaj z Gemini'em i powiedzmy właśnie wybieram tabelę, na której chciałbym pracować."
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 415.0,
+          "text": "Wyobraźmy sobie, że wezmę właśnie tabelę zamówień i mam moją tabelę klientów, tak?"
+        },
+        {
+          "start_seconds": 415.0,
+          "end_seconds": 432.0,
+          "text": "I teraz skopiuję tę tabelę, schemat tej tabeli i przekażę ją do Gemini'a i poproszę, żeby na podstawie tej tabeli przygotował mi plan działania, który pomoże nauczyć mi podstaw SQL."
+        },
+        {
+          "start_seconds": 432.0,
+          "end_seconds": 433.0,
+          "text": "Jak wygląda przygotowany prompt?"
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 436.0,
+          "text": "To jest schemat mojej tabeli w Google BigQuery."
+        },
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 438.0,
+          "text": "Nie mam doświadczenia w SQL, ale chciałem się go nauczyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 438.0,
+      "end_seconds": 524.0,
+      "start_time": "00:07:18",
+      "end_time": "00:08:44",
+      "text": "Przygotuj mi proszę plan nauki na podstawie tych danych, abym mógł zrozumieć i nauczyć się korzystać z poszczególnych elementów zapytania SQL. I co ważne, plan przygotuj tak, abym mógł poszczególne etapy kopiować i zaczynać od nich nowe konwersacje, kiedy będę miał czas na naukę. Chodzi o to, żebym nie miał nauki cały czas w jednej konwersacji, ale po prostu miał plan, gdzie ja sobie przekopiuję konkretne elementy, etapy tej nauki i później po prostu mogę kontynuować to w innych konwersacjach. Zobaczmy, jaki plan nauki otrzymam od Gemini'a. Okej, dostałem tu właśnie plan nauki krok po kroku. Najpierw mam etap pierwszy, podstawy, jak rozmawiać z bazą danych i tutaj właśnie dostałem od razu skopiuj i wklej ten tekst, aby rozpocząć etap pierwszy. Później mam sortowanie i zaawansowane filtrowanie. Później mam agregacje danych, pracę z różnymi typami danych i magia danych geograficznych. No to zobaczmy sobie ten pierwszy etap. To mogę sobie skopiować i zapisać do na przykład jakichś dokumentów, no i później właśnie mam to napisane, co mam skopiować i wkleić do nowej konwersacji, aby zacząć taką naukę. Czyli wklejam to, co otrzymałem i zobaczmy, jaka byłaby ta pierwsza lekcja nauki SQL-a razem z AI. No i mam właśnie tutaj na początek informacje o wybieraniu wszystkich danych z tabeli. Jest wyjaśnione, o co chodzi w takim zapytaniu. Później wybieranie określonych kolumn. Później filtrowanie danych za pomocą takiej funkcji WHERE.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 438.0,
+          "end_seconds": 444.0,
+          "text": "Przygotuj mi proszę plan nauki na podstawie tych danych, abym mógł zrozumieć i nauczyć się korzystać z poszczególnych elementów zapytania SQL."
+        },
+        {
+          "start_seconds": 444.0,
+          "end_seconds": 452.0,
+          "text": "I co ważne, plan przygotuj tak, abym mógł poszczególne etapy kopiować i zaczynać od nich nowe konwersacje, kiedy będę miał czas na naukę."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 466.0,
+          "text": "Chodzi o to, żebym nie miał nauki cały czas w jednej konwersacji, ale po prostu miał plan, gdzie ja sobie przekopiuję konkretne elementy, etapy tej nauki i później po prostu mogę kontynuować to w innych konwersacjach."
+        },
+        {
+          "start_seconds": 466.0,
+          "end_seconds": 470.0,
+          "text": "Zobaczmy, jaki plan nauki otrzymam od Gemini'a."
+        },
+        {
+          "start_seconds": 470.0,
+          "end_seconds": 472.0,
+          "text": "Okej, dostałem tu właśnie plan nauki krok po kroku."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 481.0,
+          "text": "Najpierw mam etap pierwszy, podstawy, jak rozmawiać z bazą danych i tutaj właśnie dostałem od razu skopiuj i wklej ten tekst, aby rozpocząć etap pierwszy."
+        },
+        {
+          "start_seconds": 481.0,
+          "end_seconds": 484.0,
+          "text": "Później mam sortowanie i zaawansowane filtrowanie."
+        },
+        {
+          "start_seconds": 484.0,
+          "end_seconds": 490.0,
+          "text": "Później mam agregacje danych, pracę z różnymi typami danych i magia danych geograficznych."
+        },
+        {
+          "start_seconds": 490.0,
+          "end_seconds": 492.0,
+          "text": "No to zobaczmy sobie ten pierwszy etap."
+        },
+        {
+          "start_seconds": 492.0,
+          "end_seconds": 503.0,
+          "text": "To mogę sobie skopiować i zapisać do na przykład jakichś dokumentów, no i później właśnie mam to napisane, co mam skopiować i wkleić do nowej konwersacji, aby zacząć taką naukę."
+        },
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 513.0,
+          "text": "Czyli wklejam to, co otrzymałem i zobaczmy, jaka byłaby ta pierwsza lekcja nauki SQL-a razem z AI."
+        },
+        {
+          "start_seconds": 513.0,
+          "end_seconds": 517.0,
+          "text": "No i mam właśnie tutaj na początek informacje o wybieraniu wszystkich danych z tabeli."
+        },
+        {
+          "start_seconds": 517.0,
+          "end_seconds": 519.0,
+          "text": "Jest wyjaśnione, o co chodzi w takim zapytaniu."
+        },
+        {
+          "start_seconds": 519.0,
+          "end_seconds": 521.0,
+          "text": "Później wybieranie określonych kolumn."
+        },
+        {
+          "start_seconds": 521.0,
+          "end_seconds": 524.0,
+          "text": "Później filtrowanie danych za pomocą takiej funkcji WHERE."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 524.0,
+      "end_seconds": 576.0,
+      "start_time": "00:08:44",
+      "end_time": "00:09:36",
+      "text": "No i ograniczenie liczby wyników za pomocą LIMIT, łączenie wszystkiego w jedno zapytanie. Czyli dostałem dokładną instrukcję, wyjaśniającą krok po kroku, jak mogę poznawać te konkretne zapytania, po to, żeby później lepiej rozumieć kod, który wygeneruje mi AI albo nawet samodzielnie takie zapytanie SQL pisać. I tak właśnie możemy wykorzystać AI w Gemini czy jakikolwiek inny model, do pomocy w tworzeniu zapytań SQL czy w ogóle w nauce SQL. Mam nadzieję, że to było dla Ciebie inspirujące. Mam nadzieję, że Cię to nie przestraszyło i pokazało, że tak naprawdę nie jest to nic skomplikowanego, zwłaszcza kiedy mamy tutaj dostępnego takiego asystenta do pomocy. Ale trzeba pamiętać, że w samym BigQuery również mamy rozwiązania AI, z których możemy skorzystać. Poznajemy je w takim razie w następnej lekcji.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 524.0,
+          "end_seconds": 529.0,
+          "text": "No i ograniczenie liczby wyników za pomocą LIMIT, łączenie wszystkiego w jedno zapytanie."
+        },
+        {
+          "start_seconds": 529.0,
+          "end_seconds": 543.0,
+          "text": "Czyli dostałem dokładną instrukcję, wyjaśniającą krok po kroku, jak mogę poznawać te konkretne zapytania, po to, żeby później lepiej rozumieć kod, który wygeneruje mi AI albo nawet samodzielnie takie zapytanie SQL pisać."
+        },
+        {
+          "start_seconds": 543.0,
+          "end_seconds": 553.0,
+          "text": "I tak właśnie możemy wykorzystać AI w Gemini czy jakikolwiek inny model, do pomocy w tworzeniu zapytań SQL czy w ogóle w nauce SQL."
+        },
+        {
+          "start_seconds": 553.0,
+          "end_seconds": 555.0,
+          "text": "Mam nadzieję, że to było dla Ciebie inspirujące."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 565.0,
+          "text": "Mam nadzieję, że Cię to nie przestraszyło i pokazało, że tak naprawdę nie jest to nic skomplikowanego, zwłaszcza kiedy mamy tutaj dostępnego takiego asystenta do pomocy."
+        },
+        {
+          "start_seconds": 565.0,
+          "end_seconds": 571.0,
+          "text": "Ale trzeba pamiętać, że w samym BigQuery również mamy rozwiązania AI, z których możemy skorzystać."
+        },
+        {
+          "start_seconds": 571.0,
+          "end_seconds": 576.0,
+          "text": "Poznajemy je w takim razie w następnej lekcji."
+        }
+      ]
+    }
+  ]
+}

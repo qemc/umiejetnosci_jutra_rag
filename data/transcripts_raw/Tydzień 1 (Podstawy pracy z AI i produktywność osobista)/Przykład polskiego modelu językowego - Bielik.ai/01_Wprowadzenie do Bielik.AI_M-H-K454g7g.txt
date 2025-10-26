@@ -1,0 +1,220 @@
+00:06 Cześć, nazywam się Sebastian Kondracki
+00:08 i jestem współtwórcą
+i założycielem projektu Bielik AI.
+00:12 Tworzymy polskie modele,
+lokalne modele językowe
+00:16 i właśnie dziś
+chciałbym trochę o takich modelach opowiedzieć.
+00:19 Na tej lekcji dowiemy się przede wszystkim
+o samym modelu i projekcie Bielik.
+00:25 Później poopowiadam o małych modelach językowych,
+00:29 tak zwanych SLM-ach
+i jak je uruchomić lokalnie.
+00:33 Następnie,
+kiedy mamy już model uruchomiony lokalnie,
+00:37 fajnie by było przyjrzeć się
+konfiguracjom tego modelu,
+00:40 czyli zajmiemy się
+systemowym promptem, temperaturą,
+00:43 no i wygenerujemy kilka fajnych przykładów.
+00:47 Mam nadzieję, że znacie model językowy Bielik.
+00:50 Natomiast nie wiem,
+czy znacie cały projekt Bielik AI,
+00:54 bo model to tylko wierzchołek góry lodowej.
+00:57 Budujemy cały ekosystem AI.
+00:59 Więc zacznijmy
+od pierwszego elementu, to jest dane.
+01:02 Zbieramy i ewidencjonujemy polskie dane po to,
+01:06 żebyście mogli też
+trenować własne modele lub dostrajać.
+01:10 Drugim bardzo ważnym elementem
+są testy i benchmarki.
+01:14 W naszej społeczności
+nie tylko właśnie tworzymy modele i dane,
+01:19 ale przede wszystkim
+testujemy modele językowe do różnych zadań.
+01:23 Modele otwarte lokalne,
+ale też zamknięte.
+01:27 Żebyście mogli do swoich przypadków użycia,
+01:30 do swoich projektów
+wybrać najlepszy model do danego zadania.
+01:34 No i ostatnim elementem są narzędzia.
+01:37 Na przykład tworzymy narzędzia
+do etykietowania danych.
+01:40 Na przykład zdjęć,
+które związane są bardzo mocno z Polską.
+01:44 I to jest właśnie element, który powoduje,
+że mamy cały ekosystem narzędzi.
+01:50 Ale dziś będziemy mówić tylko o modelu Bielik AI
+01:54 i w ogóle modelach lokalnych,
+jak je uruchamiać, jak je używać.
+01:58 Jednak najważniejszym celem
+naszej organizacji czy też projektu,
+02:03 jest promocja i rozwój
+w obszarze sztucznej inteligencji.
+02:08 No i trochę, bym powiedział, zbawiania świata,
+02:11 to znaczy pokazywania
+naszej lokalnej kultury i tradycji,
+02:15 właśnie za pomocą sztucznej inteligencji.
+02:17 Ale zajmijmy się dzisiaj
+głównym bohaterem naszej lekcji,
+02:21 to jest modelami małymi, czyli SLM.
+02:24 Modele SLM są to modele,
+które możemy uruchomić lokalnie.
+02:29 Stąd właśnie liczba parametrów,
+która jest w okolicy 10 miliardów.
+02:34 Parametry to taka pojemność silnika
+modeli językowych.
+02:39 Oczywiście czym więcej, tym lepiej.
+02:41 Ale w 11 miliardach parametrów,
+10 miliardach parametrów,
+02:45 można naprawdę zbudować dużą moc modelu,
+02:49 przy czym cały czas
+będziemy mogli uruchomić taki model lokalnie.
+02:53 Główna charakterystyka takich modeli
+to jest ten pierwszy element –
+02:57 uruchomienie na własnej infrastrukturze.
+03:00 Drugie, że możemy je dostroić do własnych danych
+i możemy uzyskać całkowicie nowy model.
+03:08 No i oczywiście
+duży element podnoszenia kompetencji,
+03:12 ponieważ taki model możemy lokalnie
+uruchomić nawet podczas podróży pociągiem
+03:16 i ćwiczyć, bawić się
+i podnosić swoje kompetencje.
+03:20 No i oczywiście dochodzi do tego koszty,
+ponieważ nie musimy płacić za tokeny,
+03:25 tylko jedynie co, musimy dać
+naszą infrastrukturę i energooszczędność.
+03:29 Jak możecie się domyśleć,
+właśnie Bielik jest małym modelem językowym.
+03:33 Ma 11 miliardów parametrów, więc świetnie
+uruchomimy go na własnej infrastrukturze.
+03:37 Inne przykłady to jest Plum.
+03:39 też model,
+który stworzony został w Polsce.
+03:42 Głównie do użycia w obszarze,
+w sektorze publicznym.
+03:46 Mamy też modele,
+na przykład Google Gemma.
+03:48 Ten model jest bardzo ciekawy,
+ponieważ on ma trochę więcej parametrów,
+03:52 ale ma możliwość także analizy zdjęć,
+czyli jest już modelem multimodalnym.
+03:58 No dobra,
+spróbujmy zatem uruchomić naszego Bielika.
+04:01 Jednak pamiętajcie, przed uruchomieniem lokalnym
+04:04 warto go sprawdzić w chmurze
+i zobaczyć, do jakich zadań on się nadaje.
+04:10 Bo małe modele językowe
+nie nadają się do każdych zadań.
+04:14 Zadania, które są związane
+z wiedzą, z encyklopediami,
+04:18 nie są dobre dla małych modeli językowych,
+04:22 ponieważ w tych 11 miliardach parametrów
+one nie były w stanie zapamiętać całej wiedzy.
+04:27 Takie zadania wtedy warto przekazać
+dużym modelom językowym, najczęściej zamkniętym,
+04:33 które mają ogromną wiedzę
+i mogą bardzo ładnie nią operować.
+04:38 No dobrze, spójrzmy zatem,
+do jakich zadań nadaje się Bielik.
+04:43 Pierwsze co,
+wchodzimy na stronę chat.bielik.ai.
+04:47 Musimy się zalogować, ale całe szczęście
+logujemy się jakimkolwiek kontem ogólnodostępnym
+04:54 z mediów społecznościowych,
+czy też na przykład z infrastruktury Google,
+04:58 na przykład adresem Gmail.
+05:00 Po zalogowaniu
+mamy takie typowe funkcje dla czatów.
+05:04 Oczywiście możemy zacząć naszą konwersację
+05:06 wklejając tu prompta
+albo tworząc go całkowicie od podstaw
+05:10 lub zaczynając rozmowę.
+05:12 Jeśli będziemy chcieli rozpocząć nowy czat,
+możemy skorzystać z przycisku nowy czat
+05:16 i cały czas po prawej stronie będzie nam
+pokazywać się historia naszych konwersacji.
+05:22 Zacznijmy od takiego najprostszego przykładu,
+żeby chociaż zobaczyć, czy model Bielik działa.
+05:29 Więc zadajemy proste pytanie.
+05:33 Cześć, jak uważasz, czy warto
+podnosić swoje kompetencje w obszarze AI?
+05:40 Zauważmy,
+Bielik nam bardzo szybko odpowiedział.
+05:43 Jeśli wam się podoba ta odpowiedź,
+to proponuję skorzystać z kciuka w górę lub w dół.
+05:48 Pamiętajmy, że to jest otwarty projekt
+i na waszej opinii możemy polepszać Bielika.
+05:55 Więc jeśli wam się podobało
+05:56 i ta odpowiedź jest zgodna
+z waszym oczekiwaniem, z waszym promptem,
+06:00 naciskamy kciuk do góry, piszemy swoją opinię,
+06:03 no i nasza społeczność na tej podstawie
+może wyciągać wnioski w nowych wersjach systemu.
+06:10 Ale spróbujmy właśnie trochę popracować
+na takim bardziej skomplikowanym przykładzie.
+06:16 Wyobraźmy sobie,
+że prowadzimy jakiś mały sklep.
+06:21 Sklep z produktami regionalnymi
+06:23 albo sklep z rzeczami,
+które dostajemy z hurtowni
+06:29 i te opisy są bardzo, bym powiedział,
+takie lakoniczne, bardzo techniczne,
+06:34 a chcielibyśmy właśnie generować dobre opisy.
+06:37 I właśnie w takich obszarach małe modele językowe,
+które możemy uruchomić lokalnie
+06:43 i możemy przesłać do takiego małego
+modelu językowego setki tysięcy produktów
+06:49 i wytworzyć właśnie te opisy,
+06:51 jest właśnie czymś,
+co małe modele językowe są specjalistami,
+06:56 a z drugiej strony
+nie płacimy za te ogromne liczby tekstów,
+07:02 które przesyłamy do dużych modeli zamkniętych.
+07:06 Więc tworzymy sobie prompta.
+07:12 Oczywiście zaczynamy od nowy czat.
+07:19 Wygeneruj konwersyjny opis produktu internetowego
+na podstawie podanych cech.
+07:24 Właśnie to jest ten kontekst,
+czyli przekażemy zaraz cechy produktu,
+07:29 do którego Bielik wygeneruje nam opis.
+07:32 Ale jednak, ponieważ jesteśmy
+np. producentem lokalnych produktów,
+07:37 i tu akurat będzie ser,
+ser koryciński,
+07:41 więc uwzględniając lokalne tradycje
+i aspekty zdrowego stylu życia,
+07:44 tekst powinien
+być napisany w formie ciągłego opisu,
+07:48 bez tytułów, śród tytułów
+i dodatkowego formatowania,
+07:51 gotowy do bezpośredniego użycia.
+07:53 No i teraz wystarczy wkleić ten nasz opis,
+07:56 bardzo techniczny, jeśli myśmy rzeczywiście
+te produkty samodzielnie realizowali,
+08:03 albo jeśli na przykład
+z jakiejś hurtowni lokalnej otrzymaliśmy ten opis,
+08:09 więc wklejamy sobie taki bardzo techniczny tekst
+i zobaczymy, co Bielik nam wygeneruje.
+08:19 Bielik wygenerował:
+„ser koryciński z czosnkiem polskim,
+08:23 to wyjątkowy produkt, który łączy w sobie
+08:25 bogactwo lokalnych tradycji
+z korzyściami zdrowego stylu życia.
+08:27 Ręcznie wyrabiany według podlaskiej receptury”.
+08:30 I tu można zauważyć, że właśnie potrafi on
+tą wiedzę lokalną wykorzystać.
+08:35 Nie będę czytał całego opisu.
+08:37 Proponuję, żeby każdy zrobił taki test
+na stronie chat.bielik.ai.
+08:45 Ale jak widzimy, bardzo dobrze model lokalny
+08:49 potrafi generować
+polskie opisy według naszego promptu
+08:53 i to, co pokazuje,
+czyli ta piaskownica Bielika,
+08:57 umożliwia nam przetestowanie
+jego najważniejszych możliwości
+09:01 i zdecydowanie się później
+do uruchomienia lokalnego.

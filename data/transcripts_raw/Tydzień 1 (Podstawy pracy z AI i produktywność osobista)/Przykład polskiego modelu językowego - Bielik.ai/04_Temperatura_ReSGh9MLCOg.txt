@@ -1,0 +1,59 @@
+00:06 Jak przeanalizujecie sobie odpowiedź,
+którą wygenerował nam teraz Bielik,
+00:10 zauważycie, że czasami on
+00:13 realizuje pewne zadania trochę bardziej odważnie,
+dobiera słowa takie bardziej odważne,
+00:19 czasami da jakiś slogan,
+00:21 który bym powiedział
+jest taki bardzo mocno konwersyjny,
+00:25 więc ta odwaga to jest właśnie element,
+że temperatura była domyślna 0.8.
+00:34 Czym zatem jest temperatura?
+00:36 Temperatura jest parametrem kontrolującym,
+00:39 jak bardzo model
+jest odważny w wyborze danego słownictwa.
+00:45 Więc jeśli temperatura jest niska,
+w okolicach 0-0.2, to powoduje,
+00:51 że on dobiera bardzo standardowe zestawy słów.
+00:54 Jeślibyśmy go poprosili np. o opis jesieni,
+00:58 to wtedy by używał pewnie
+spadających liści, jabłek, opisów kasztanów.
+01:05 Kiedy zwiększylibyśmy temperaturę,
+to wtedy byłby bardziej odważny
+01:10 i wybierałby słowa, które nie są oczywiste.
+01:13 Czyli np. jesień pachnąca bursztynowym kolorem
+01:17 albo coś,
+co rzadko występuje w zbiorach trenujących.
+01:21 Czasami się mówi,
+że temperatura jest kreatywnością modelu.
+01:26 Nie do końca,
+ale czasami teksty kreatywne są bardzo odważne
+01:31 i to połączenie jest właśnie takie trafne.
+01:34 Spróbujmy zatem w praktyce, jak możemy
+za pomocą LM Studio zmienić taką temperaturę.
+01:41 W prawej stronie ekranu,
+tam gdzie wpisywaliśmy prompt systemowy,
+01:47 czyli teraz jesteśmy w zakładce „kontekst”,
+mamy jeszcze drugą zakładkę „model”
+01:53 i tam możemy właśnie za pomocą suwaka
+zmniejszyć tę temperaturę.
+01:58 Była ona, tak jak powiedziałem,
+domyślnie ustawiona na 0,8.
+02:06 Teraz zmieniamy ją na wartość całkowicie 0.
+02:11 Możemy usunąć naszą ostatnią odpowiedź
+02:15 i spróbować poprosić duży model językowy,
+02:19 żeby jeszcze raz wygenerował opis.
+02:32 Zauważcie, że ten opis
+właśnie nie ma teraz śródtytułów.
+02:37 Bardzo on przypomina nam
+taką kartę produktów w sklepie,
+02:41 więc jest nazwa produktu,
+później jest opis, składniki.
+02:45 Też ten tekst jest dużo krótszy i bym powiedział,
+jest taki bardzo mocno zbliżony
+02:51 do takich tradycyjnych tekstów
+w sklepach internetowych.
+02:56 Więc my poprosiliśmy go,
+żeby nasz model był mniej odważny
+03:00 i jak widać,
+tak on właśnie zrealizował to zadanie.

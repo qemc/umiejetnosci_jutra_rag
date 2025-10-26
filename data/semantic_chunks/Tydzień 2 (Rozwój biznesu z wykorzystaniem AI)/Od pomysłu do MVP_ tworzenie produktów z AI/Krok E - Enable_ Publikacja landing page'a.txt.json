@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Krok E - Enable_ Publikacja landing page'a.txt",
+    "chunks_number": 6,
+    "segments_source_count": 69
+  },
+  "chunking_config": {
+    "initial_segments": 69,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:32",
+      "text": "Przeszliśmy przez planowanie, budowanie, integrację i testowanie. Czas na ostatni, najbardziej ekscytujący krok naszego frameworka. Pokażemy nasze dzieło światu. Opublikowanie naszej strony w Loveable jest niezwykle proste. Najpierw możemy ją udostępnić na darmowej subdomenie Loveable App za pomocą jednego kliknięcia. I jest to świetne rozwiązanie do szybkich testów i wewnętrznych prezentacji dla znajomych czy współpracowników. W tym celu klikamy przycisk w prawym górnym rogu Publish. Rozwijamy i klikamy Publish. Lovable informuje nas, że nasza aplikacja jest gotowa. Przygotował nam adres, który też możemy zmodyfikować później. Klikamy copy link i gotowe. Mockup naszej strony jest gotowy. Możemy go udostępnić znajomym. Każdy może teraz wejść i przetestować, zostawić maila na stronie. Widzimy też od razu, że strona cały czas wymaga kilku poprawek, które możemy później zaimplementować. Widzimy na przykład, że tutaj przycisk jest na biało. Prawdopodobnie chcielibyśmy zmienić tło przycisku, aby był lepiej widoczny.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 10.0,
+          "text": "Przeszliśmy przez planowanie, budowanie, integrację i testowanie."
+        },
+        {
+          "start_seconds": 10.0,
+          "end_seconds": 13.0,
+          "text": "Czas na ostatni, najbardziej ekscytujący krok naszego frameworka."
+        },
+        {
+          "start_seconds": 13.0,
+          "end_seconds": 16.0,
+          "text": "Pokażemy nasze dzieło światu."
+        },
+        {
+          "start_seconds": 16.0,
+          "end_seconds": 19.0,
+          "text": "Opublikowanie naszej strony w Loveable jest niezwykle proste."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 25.0,
+          "text": "Najpierw możemy ją udostępnić na darmowej subdomenie Loveable App za pomocą jednego kliknięcia."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 32.0,
+          "text": "I jest to świetne rozwiązanie do szybkich testów i wewnętrznych prezentacji dla znajomych czy współpracowników."
+        },
+        {
+          "start_seconds": 32.0,
+          "end_seconds": 36.0,
+          "text": "W tym celu klikamy przycisk w prawym górnym rogu Publish."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 44.0,
+          "text": "Rozwijamy i klikamy Publish."
+        },
+        {
+          "start_seconds": 44.0,
+          "end_seconds": 50.0,
+          "text": "Lovable informuje nas, że nasza aplikacja jest gotowa."
+        },
+        {
+          "start_seconds": 50.0,
+          "end_seconds": 55.0,
+          "text": "Przygotował nam adres, który też możemy zmodyfikować później."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 66.0,
+          "text": "Klikamy copy link i gotowe."
+        },
+        {
+          "start_seconds": 66.0,
+          "end_seconds": 69.0,
+          "text": "Mockup naszej strony jest gotowy."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 71.0,
+          "text": "Możemy go udostępnić znajomym."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 76.0,
+          "text": "Każdy może teraz wejść i przetestować, zostawić maila na stronie."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 85.0,
+          "text": "Widzimy też od razu, że strona cały czas wymaga kilku poprawek, które możemy później zaimplementować."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 88.0,
+          "text": "Widzimy na przykład, że tutaj przycisk jest na biało."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 92.0,
+          "text": "Prawdopodobnie chcielibyśmy zmienić tło przycisku, aby był lepiej widoczny."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 179.0,
+      "start_time": "00:01:32",
+      "end_time": "00:02:59",
+      "text": "Nasza aplikacja jest już online i dostępna dla każdego, kto ma link. Ale prawdziwa siła tkwi w możliwości użycia własnej domeny. I mamy tutaj dwie opcje. Pokażę Wam pierwszą z nich, która jest prawdopodobnie najprostsza, czyli zakup nowej domeny bezpośrednio przez Lovable. W tym celu klikamy Publish, wybieramy Custom Domains. Lovable oferuje nam kupienie domeny. Klikamy Buy Domain. Sprawdzamy jej dostępność. Niestety, domena aicariercoach.com jest zajęta, ale mamy opcję zakupu innych domen. Cały proces jest banalnie prosty, wygląda jak w klasycznym e-commerce. Klikamy dodanie do koszyka, wybieramy tylko domenę, wybieramy na ile chcemy ją przedłużyć i wybieramy sposób płatności – kartą kredytową lub PayPal.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 97.0,
+          "text": "Nasza aplikacja jest już online i dostępna dla każdego, kto ma link."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 101.0,
+          "text": "Ale prawdziwa siła tkwi w możliwości użycia własnej domeny."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 103.0,
+          "text": "I mamy tutaj dwie opcje."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 111.0,
+          "text": "Pokażę Wam pierwszą z nich, która jest prawdopodobnie najprostsza, czyli zakup nowej domeny bezpośrednio przez Lovable."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 120.0,
+          "text": "W tym celu klikamy Publish, wybieramy Custom Domains."
+        },
+        {
+          "start_seconds": 120.0,
+          "end_seconds": 124.0,
+          "text": "Lovable oferuje nam kupienie domeny."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 137.0,
+          "text": "Klikamy Buy Domain."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 143.0,
+          "text": "Sprawdzamy jej dostępność."
+        },
+        {
+          "start_seconds": 143.0,
+          "end_seconds": 153.0,
+          "text": "Niestety, domena aicariercoach.com jest zajęta, ale mamy opcję zakupu innych domen."
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 159.0,
+          "text": "Cały proces jest banalnie prosty, wygląda jak w klasycznym e-commerce."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 179.0,
+          "text": "Klikamy dodanie do koszyka, wybieramy tylko domenę, wybieramy na ile chcemy ją przedłużyć i wybieramy sposób płatności – kartą kredytową lub PayPal."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 179.0,
+      "end_seconds": 264.0,
+      "start_time": "00:02:59",
+      "end_time": "00:04:24",
+      "text": "Po zakupie domena zostanie automatycznie skonfigurowana, o nic nie musicie się martwić. Nawet jeśli są jakieś problemy, napiszecie do supportu i na pewno rozwiążą Wam ten problem. Druga opcja to automatycznie podpięcie istniejącej domeny. Jeśli macie domenę u popularnego dostawcy jak GoDaddy, Loveable sam wykryje, gdzie jest zarejestrowana domena i przeprowadzi Was przez prosty proces autoryzacji, który automatycznie skonfiguruje wszystko za Was. W tym celu zamiast kupowania domeny klikam Connect Domain i wpisuję moją domenę. Na potrzeby tego kursu kupiłem domenę aicareercoach.net i zarejestrowałem ją w GoDaddy. Lovable, używając Entry, automatycznie rozpoznał, gdzie zarejestrowana jest domena i wystarczy, że tylko kliknę autoryzację. Klikając autoryzację daję przyzwolenie na to, żeby GoDaddy sam podpiął moją domenę. Ostatni krok to GoDaddy i Entry, czyli rozwiązanie, które pośredniczy w łączeniu domeny.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 184.0,
+          "text": "Po zakupie domena zostanie automatycznie skonfigurowana, o nic nie musicie się martwić."
+        },
+        {
+          "start_seconds": 184.0,
+          "end_seconds": 191.0,
+          "text": "Nawet jeśli są jakieś problemy, napiszecie do supportu i na pewno rozwiążą Wam ten problem."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 194.0,
+          "text": "Druga opcja to automatycznie podpięcie istniejącej domeny."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 207.0,
+          "text": "Jeśli macie domenę u popularnego dostawcy jak GoDaddy, Loveable sam wykryje, gdzie jest zarejestrowana domena i przeprowadzi Was przez prosty proces autoryzacji, który automatycznie skonfiguruje wszystko za Was."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 224.0,
+          "text": "W tym celu zamiast kupowania domeny klikam Connect Domain i wpisuję moją domenę."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 237.0,
+          "text": "Na potrzeby tego kursu kupiłem domenę aicareercoach.net i zarejestrowałem ją w GoDaddy."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 246.0,
+          "text": "Lovable, używając Entry, automatycznie rozpoznał, gdzie zarejestrowana jest domena i wystarczy, że tylko kliknę autoryzację."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 255.0,
+          "text": "Klikając autoryzację daję przyzwolenie na to, żeby GoDaddy sam podpiął moją domenę."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 264.0,
+          "text": "Ostatni krok to GoDaddy i Entry, czyli rozwiązanie, które pośredniczy w łączeniu domeny."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 264.0,
+      "end_seconds": 353.0,
+      "start_time": "00:04:24",
+      "end_time": "00:05:53",
+      "text": "Pyta się, czy podłączyć naszą domenę i czy zmodyfikować tzw. rekordy DNS. Klikam Connect i gotowe. Nasza domena została skonfigurowana. Propagacja domeny może zająć do kilku godzin, więc nie przejmujcie się, jeśli domena nie jest od razu dostępna, nawet czasem do 48 godzin, ale zazwyczaj nie powinno to trwać tak długo. Możecie śledzić status Waszej domeny w Lovable i w oknie domeny. Tu wyświetla się taka mała kropeczka informująca nas, że domena jest konfigurowana. Kiedy kropeczka zapali się na zielono, oznacza to, że domena jest podpięta i nasza aplikacja jest dostępna już pod tą domeną. Sprawdźmy w takim razie, czy nasza nowa domena działa i czy faktycznie przekierowuje na naszą stronę. W tym celu wpisujemy aicareercoach.net i gotowe. Strona działa, wyświetla nam się cała jej zawartość. Możemy sprawdzić, czy faktycznie zapisują się maile. Tak, wszystko działa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 264.0,
+          "end_seconds": 270.0,
+          "text": "Pyta się, czy podłączyć naszą domenę i czy zmodyfikować tzw. rekordy DNS."
+        },
+        {
+          "start_seconds": 270.0,
+          "end_seconds": 277.0,
+          "text": "Klikam Connect i gotowe."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 280.0,
+          "text": "Nasza domena została skonfigurowana."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 294.0,
+          "text": "Propagacja domeny może zająć do kilku godzin, więc nie przejmujcie się, jeśli domena nie jest od razu dostępna, nawet czasem do 48 godzin, ale zazwyczaj nie powinno to trwać tak długo."
+        },
+        {
+          "start_seconds": 294.0,
+          "end_seconds": 301.0,
+          "text": "Możecie śledzić status Waszej domeny w Lovable i w oknie domeny."
+        },
+        {
+          "start_seconds": 301.0,
+          "end_seconds": 309.0,
+          "text": "Tu wyświetla się taka mała kropeczka informująca nas, że domena jest konfigurowana."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 318.0,
+          "text": "Kiedy kropeczka zapali się na zielono, oznacza to, że domena jest podpięta i nasza aplikacja jest dostępna już pod tą domeną."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 325.0,
+          "text": "Sprawdźmy w takim razie, czy nasza nowa domena działa i czy faktycznie przekierowuje na naszą stronę."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 331.0,
+          "text": "W tym celu wpisujemy aicareercoach.net i gotowe."
+        },
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 336.0,
+          "text": "Strona działa, wyświetla nam się cała jej zawartość."
+        },
+        {
+          "start_seconds": 336.0,
+          "end_seconds": 351.0,
+          "text": "Możemy sprawdzić, czy faktycznie zapisują się maile."
+        },
+        {
+          "start_seconds": 351.0,
+          "end_seconds": 353.0,
+          "text": "Tak, wszystko działa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 353.0,
+      "end_seconds": 436.0,
+      "start_time": "00:05:53",
+      "end_time": "00:07:16",
+      "text": "Do Supabase spływają maile. Możemy uznać, że mamy gotowe. Ale co jeśli Wasz dostawca domeny nie jest wspierany automatycznie? Na przykład używacie jakiegoś lokalnego dostawcy? Wtedy wybieramy opcję ręcznej konfiguracji i nie martwcie się, to tylko z pozoru wygląda na skomplikowane. Lovable daje nam dokładną instrukcję. Musimy dodać tylko dwa rekordy do ustawień DNS naszej domeny. Wystarczy się zalogować do panelu waszego dostawcy, znaleźć sekcję zarządzania DNS i dodać dokładnie dwa wpisy, które podał nam Lovable. Jeden typu A i jeden typu CNAME. Wiem, że to wydaje się skomplikowane. Kopiujemy te zawartości i wklejamy. Ale chcę zostawić was z bardzo ważną uwagą. Interfejsy takich narzędzi jak dostawcy domenę czy Lovable, lubią się zmieniać. Więc jeśli za pół roku ten proces będzie wyglądał trochę inaczej, nie panikujcie – wystarczy, że otworzycie Perplexity lub inny model językowy z dostępem do Internetu i zapytacie – jak podpiąć domenę z – i tu nazwa naszego dostawcy domen, do aplikacji w Loveable. Z pewnością otrzymacie najnowszą, aktualną instrukcję krok po kroku i nie ma co panikować.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 356.0,
+          "text": "Do Supabase spływają maile."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 359.0,
+          "text": "Możemy uznać, że mamy gotowe."
+        },
+        {
+          "start_seconds": 359.0,
+          "end_seconds": 364.0,
+          "text": "Ale co jeśli Wasz dostawca domeny nie jest wspierany automatycznie?"
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 368.0,
+          "text": "Na przykład używacie jakiegoś lokalnego dostawcy?"
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 374.0,
+          "text": "Wtedy wybieramy opcję ręcznej konfiguracji i nie martwcie się, to tylko z pozoru wygląda na skomplikowane."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 376.0,
+          "text": "Lovable daje nam dokładną instrukcję."
+        },
+        {
+          "start_seconds": 376.0,
+          "end_seconds": 381.0,
+          "text": "Musimy dodać tylko dwa rekordy do ustawień DNS naszej domeny."
+        },
+        {
+          "start_seconds": 381.0,
+          "end_seconds": 391.0,
+          "text": "Wystarczy się zalogować do panelu waszego dostawcy, znaleźć sekcję zarządzania DNS i dodać dokładnie dwa wpisy, które podał nam Lovable."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 394.0,
+          "text": "Jeden typu A i jeden typu CNAME."
+        },
+        {
+          "start_seconds": 394.0,
+          "end_seconds": 397.0,
+          "text": "Wiem, że to wydaje się skomplikowane."
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 400.0,
+          "text": "Kopiujemy te zawartości i wklejamy."
+        },
+        {
+          "start_seconds": 400.0,
+          "end_seconds": 403.0,
+          "text": "Ale chcę zostawić was z bardzo ważną uwagą."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 411.0,
+          "text": "Interfejsy takich narzędzi jak dostawcy domenę czy Lovable, lubią się zmieniać."
+        },
+        {
+          "start_seconds": 411.0,
+          "end_seconds": 430.0,
+          "text": "Więc jeśli za pół roku ten proces będzie wyglądał trochę inaczej, nie panikujcie – wystarczy, że otworzycie Perplexity lub inny model językowy z dostępem do Internetu i zapytacie – jak podpiąć domenę z – i tu nazwa naszego dostawcy domen, do aplikacji w Loveable."
+        },
+        {
+          "start_seconds": 430.0,
+          "end_seconds": 436.0,
+          "text": "Z pewnością otrzymacie najnowszą, aktualną instrukcję krok po kroku i nie ma co panikować."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 436.0,
+      "end_seconds": 470.0,
+      "start_time": "00:07:16",
+      "end_time": "00:07:50",
+      "text": "Po dodaniu rekordów DNS lub automatycznym spięciu domeny i odczekaniu kilku minut do kilku godzin na ich propagację w Internecie, nasza strona będzie działać pod nowym adresem. Mamy nowy profesjonalny adres i tym samym na tym kończymy pracę z frameworkiem FRAME. Przeszliśmy całą drogę od pomysłu, przez budowę, integrację, aż po testy i publikację. Macie teraz kompletny, działający i gotowy do pokazania światu landing page. Ale to oczywiście nie koniec możliwości, jakie dają nam te narzędzia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 448.0,
+          "text": "Po dodaniu rekordów DNS lub automatycznym spięciu domeny i odczekaniu kilku minut do kilku godzin na ich propagację w Internecie, nasza strona będzie działać pod nowym adresem."
+        },
+        {
+          "start_seconds": 448.0,
+          "end_seconds": 455.0,
+          "text": "Mamy nowy profesjonalny adres i tym samym na tym kończymy pracę z frameworkiem FRAME."
+        },
+        {
+          "start_seconds": 455.0,
+          "end_seconds": 461.0,
+          "text": "Przeszliśmy całą drogę od pomysłu, przez budowę, integrację, aż po testy i publikację."
+        },
+        {
+          "start_seconds": 461.0,
+          "end_seconds": 465.0,
+          "text": "Macie teraz kompletny, działający i gotowy do pokazania światu landing page."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 470.0,
+          "text": "Ale to oczywiście nie koniec możliwości, jakie dają nam te narzędzia."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+00:06 Podsumujmy, czego dziś dokonaliśmy.
+00:08 W ciągu tej lekcji przeszliśmy niesamowitą drogę.
+00:12 Zaczęliśmy od zera, a teraz mamy działający,
+wielostronicowy prototyp aplikacji AI.
+00:18 Nauczyliście się, jak za pomocą frameworku FRAME
+zbudować kompletny landing page,
+00:23 a potem wykorzystując te same zasady stworzyliście
+zaawansowane interaktywne narzędzia jak kalkulator
+00:29 i w pełni funkcjonalny chatbot oparty o Gemini.
+00:32 Najważniejsze jest to, że bariera wejścia
+00:35 do stworzenia produktów
+cyfrowych i opartych o LLM-y,
+00:40 myślę, że została właśnie
+nie tyle zburzona, co obniżona.
+00:45 Widzieliście na własne oczy, że język angielski
+00:48 faktycznie staje się
+nowym językiem prototypowania.
+00:52 Musimy jednak być realistami.
+00:54 To, co zbudowaliśmy,
+to fantastyczny prototyp.
+00:56 Może nawet potężny MVP.
+00:59 Ale to dopiero początek drogi
+do pełnoprawnego produktu.
+01:03 Czego tutaj brakuje?
+01:04 Brakuje wielu małych,
+ale kluczowych detali.
+01:07 Na przykład po zapisaniu się na listę beta
+01:09 użytkownik powinien otrzymać
+automatycznego maila z potwierdzeniem.
+01:13 Albo byłoby to mile widziane.
+01:15 Nasz chatbot jest prosty.
+01:17 Nie ma jeszcze pamięci długoterminowej
+ani możliwości logowania
+01:21 i zapisywania historii rozmów
+dla konkretnego użytkownika.
+01:25 Nie zintegrowaliśmy też oczywiście płatności,
+01:27 analityki ani zaawansowanego systemu
+do zarządzania użytkownikami.
+01:32 Pamiętajcie, że w realnym świecie
+developmentu właśnie takie detale,
+01:36 a także intensywne testowanie, wyłapywanie błędów
+01:39 i ciągłe poprawki
+stanowią często ponad połowę całej pracy.
+01:43 Narzędzia takie jak Lovable
+dają nam niesamowitą przewagę na starcie,
+01:47 ale droga do gotowego produktu skalowalnego,
+01:51 wciąż wymaga pracy i uwagi.
+01:53 Mimo to chcę, żebyście wyszli z tej lekcji
+z jednym ważnym przekonaniem.
+01:58 Takim manifestem na dziś byłoby –
+już nigdy więcej nie powiem,
+02:03 nie umiem, bo nie jestem
+programistą, programistką.
+02:06 Teraz macie narzędzia i wiedzę,
+02:09 żeby swoje pomysły
+błyskawicznie zamieniać w działające prototypy,
+02:13 testować je z prawdziwymi użytkownikami
+02:15 i podejmować decyzje w oparciu o dane,
+a nie tylko przeczucia.
+02:20 I to jest wasza nowa supermoc.

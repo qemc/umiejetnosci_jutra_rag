@@ -1,0 +1,594 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Fundamenty pracy z generatywną AI",
+    "video_name": "Czym jest generatywna AI_ Kluczowe pojęcia i Twoja rola.txt",
+    "chunks_number": 9,
+    "segments_source_count": 95
+  },
+  "chunking_config": {
+    "initial_segments": 95,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 84.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:24",
+      "text": "To może nie takie oczywiste, ale nikt z nas nie urodził się z umiejętnością korzystania z komputera. Każdy miał ten moment, kiedy po raz pierwszy posadzony przed klawiaturą i ekranem musiał odpalić komputer, stworzyć pierwszy folder, a potem, właściwie nie wiedząc kiedy, grał w skomplikowane gry, pisał pracę dyplomową i z komputerem już się nie rozstawał. I tak jak każdy z nas był w stanie nauczyć się obsługi komputera, tak samo możemy, a nawet powinniśmy nauczyć się obsługi generatywnej sztucznej inteligencji. W tej lekcji opowiem Wam, jak działa generatywna sztuczna inteligencja, jak korzystać z niej skutecznie w pięciu krokach, jak korzystać z niej lepiej niż inni, czyli jak używać jej na poziomie zaawansowanym. I gdybym miał podsumować wszystko, co powinniście wiedzieć po tej lekcji w jednym zdaniu, to brzmiałoby ono tak: GEN AI wykorzystuje modele językowe, tzw. LLM-y, które używają różnych technik uczenia maszynowego inspirowanych sposobem działania ludzkiego mózgu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 14.0,
+          "text": "To może nie takie oczywiste, ale nikt z nas nie urodził się z umiejętnością korzystania z komputera."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 33.0,
+          "text": "Każdy miał ten moment, kiedy po raz pierwszy posadzony przed klawiaturą i ekranem musiał odpalić komputer, stworzyć pierwszy folder, a potem, właściwie nie wiedząc kiedy, grał w skomplikowane gry, pisał pracę dyplomową i z komputerem już się nie rozstawał."
+        },
+        {
+          "start_seconds": 33.0,
+          "end_seconds": 46.0,
+          "text": "I tak jak każdy z nas był w stanie nauczyć się obsługi komputera, tak samo możemy, a nawet powinniśmy nauczyć się obsługi generatywnej sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 62.0,
+          "text": "W tej lekcji opowiem Wam, jak działa generatywna sztuczna inteligencja, jak korzystać z niej skutecznie w pięciu krokach, jak korzystać z niej lepiej niż inni, czyli jak używać jej na poziomie zaawansowanym."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 84.0,
+          "text": "I gdybym miał podsumować wszystko, co powinniście wiedzieć po tej lekcji w jednym zdaniu, to brzmiałoby ono tak: GEN AI wykorzystuje modele językowe, tzw. LLM-y, które używają różnych technik uczenia maszynowego inspirowanych sposobem działania ludzkiego mózgu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 84.0,
+      "end_seconds": 168.0,
+      "start_time": "00:01:24",
+      "end_time": "00:02:48",
+      "text": "Odpowiednio zadając pytania, tzw. prompty, jesteśmy w stanie przejąć kontrolę nad tymi modelami, niczym pilot nad samolotem i wykorzystać wiedzę zapisaną w modelu w trakcie jego trenowania oraz jego generatywne zdolności, do uzyskania odpowiedzi na nasze pytania. Nasza rola jest tutaj kluczowa. To my będziemy konstruować pytania w sposób, który pozwoli modelowi rozpoznać, co się za tym pytaniem kryje. Tak zwany kontekst pytania. Na koniec będziemy musieli zweryfikować, czy odpowiedź jest merytorycznie poprawna, bowiem tego typu modele są stworzone do generowania i generują nawet wtedy, kiedy nie są pewne odpowiedzi. I mówimy wtedy o ryzyku halucynacji. Prawda, że proste? Przeróbmy to na spokojnie. Zacznijmy od Gen AI. Skrótowca od Generative Artificial Intelligence, a po polsku generatywnej sztucznej inteligencji. GEN AI to rodzaj sztucznej inteligencji, która generuje nowe treści, np. teksty, obrazy lub inne multimedia.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 107.0,
+          "text": "Odpowiednio zadając pytania, tzw. prompty, jesteśmy w stanie przejąć kontrolę nad tymi modelami, niczym pilot nad samolotem i wykorzystać wiedzę zapisaną w modelu w trakcie jego trenowania oraz jego generatywne zdolności, do uzyskania odpowiedzi na nasze pytania."
+        },
+        {
+          "start_seconds": 107.0,
+          "end_seconds": 110.0,
+          "text": "Nasza rola jest tutaj kluczowa."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 119.0,
+          "text": "To my będziemy konstruować pytania w sposób, który pozwoli modelowi rozpoznać, co się za tym pytaniem kryje."
+        },
+        {
+          "start_seconds": 119.0,
+          "end_seconds": 122.0,
+          "text": "Tak zwany kontekst pytania."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 138.0,
+          "text": "Na koniec będziemy musieli zweryfikować, czy odpowiedź jest merytorycznie poprawna, bowiem tego typu modele są stworzone do generowania i generują nawet wtedy, kiedy nie są pewne odpowiedzi."
+        },
+        {
+          "start_seconds": 138.0,
+          "end_seconds": 142.0,
+          "text": "I mówimy wtedy o ryzyku halucynacji."
+        },
+        {
+          "start_seconds": 142.0,
+          "end_seconds": 144.0,
+          "text": "Prawda, że proste?"
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 146.0,
+          "text": "Przeróbmy to na spokojnie."
+        },
+        {
+          "start_seconds": 146.0,
+          "end_seconds": 148.0,
+          "text": "Zacznijmy od Gen AI."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 157.0,
+          "text": "Skrótowca od Generative Artificial Intelligence, a po polsku generatywnej sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 168.0,
+          "text": "GEN AI to rodzaj sztucznej inteligencji, która generuje nowe treści, np. teksty, obrazy lub inne multimedia."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 168.0,
+      "end_seconds": 248.0,
+      "start_time": "00:02:48",
+      "end_time": "00:04:08",
+      "text": "Gen AI wykorzystuje LLM, czyli Large Language Models, a po polsku duże modele językowe. To rodzaj sztucznej inteligencji, trenowanej na dużej ilości tekstu, co sprawia, że może rozpoznawać pewne wzorce i zależności pomiędzy słowami i pojęciami, a także wyrażeniami w języku naturalnym. Czyli w takim języku, jakim posługujemy się na co dzień w rozmowach między sobą. Może nie tylko rozpoznawać, o co nam chodzi, ale też dostarczać odpowiedzi. Co konkretnie potrafią LLM? Potrafią podsumowywać złożone i długie teksty, rozwiązywać problemy, tłumaczyć na różne języki, edytować teksty, generować pomysły lub klasyfikować treści. Modele Gen AI dają lepsze odpowiedzi, jeśli posiadamy umiejętność z zakresu tzw. prompt engineeringu. Prompt engineering polega na opracowaniu jak najlepszych podpowiedzi dla modelu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 168.0,
+          "end_seconds": 177.0,
+          "text": "Gen AI wykorzystuje LLM, czyli Large Language Models, a po polsku duże modele językowe."
+        },
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 194.0,
+          "text": "To rodzaj sztucznej inteligencji, trenowanej na dużej ilości tekstu, co sprawia, że może rozpoznawać pewne wzorce i zależności pomiędzy słowami i pojęciami, a także wyrażeniami w języku naturalnym."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 202.0,
+          "text": "Czyli w takim języku, jakim posługujemy się na co dzień w rozmowach między sobą."
+        },
+        {
+          "start_seconds": 202.0,
+          "end_seconds": 210.0,
+          "text": "Może nie tylko rozpoznawać, o co nam chodzi, ale też dostarczać odpowiedzi."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 213.0,
+          "text": "Co konkretnie potrafią LLM?"
+        },
+        {
+          "start_seconds": 213.0,
+          "end_seconds": 230.0,
+          "text": "Potrafią podsumowywać złożone i długie teksty, rozwiązywać problemy, tłumaczyć na różne języki, edytować teksty, generować pomysły lub klasyfikować treści."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 242.0,
+          "text": "Modele Gen AI dają lepsze odpowiedzi, jeśli posiadamy umiejętność z zakresu tzw. prompt engineeringu."
+        },
+        {
+          "start_seconds": 242.0,
+          "end_seconds": 248.0,
+          "text": "Prompt engineering polega na opracowaniu jak najlepszych podpowiedzi dla modelu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 248.0,
+      "end_seconds": 335.0,
+      "start_time": "00:04:08",
+      "end_time": "00:05:35",
+      "text": "Chodzi o to, żeby ten nasz AI asystent po prostu otrzymywał jasne, konkretne polecenia i kontekst. Parę promptów przed chwilą widzieliście. Popraw, przetłumacz maila, popraw tekst. To proste prompty. Da się lepiej, ale to za chwilę. Sztuczna inteligencja, czyli AI, to najszersze pojęcie. Jedną z metod AI jest uczenie maszynowe, czyli tworzenie programów uczących się na danych. A LLM to program, który nauczony jest na ogromnych ilościach tekstu, a do tego sam generuje tekst, przez co jest przykładem tzw. generatywnej sztucznej inteligencji. Aby uzyskiwać i ulepszać odpowiedzi od Gen AI stosujemy prompt engineering. Na czym polega nasza rola w tym procesie? Człowiek jest niezbędny do promptowania, weryfikowania odpowiedzi od AI i na koniec to on będzie wykorzystywać otrzymane odpowiedzi. Takie podejście pozwala na uniknięcie potencjalnych negatywnych skutków halucynacji, przez co wyniki generowane przez AI mają szansę być bardziej dokładne i trafne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 248.0,
+          "end_seconds": 259.0,
+          "text": "Chodzi o to, żeby ten nasz AI asystent po prostu otrzymywał jasne, konkretne polecenia i kontekst."
+        },
+        {
+          "start_seconds": 259.0,
+          "end_seconds": 261.0,
+          "text": "Parę promptów przed chwilą widzieliście."
+        },
+        {
+          "start_seconds": 261.0,
+          "end_seconds": 266.0,
+          "text": "Popraw, przetłumacz maila, popraw tekst."
+        },
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 267.0,
+          "text": "To proste prompty."
+        },
+        {
+          "start_seconds": 267.0,
+          "end_seconds": 273.0,
+          "text": "Da się lepiej, ale to za chwilę."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 277.0,
+          "text": "Sztuczna inteligencja, czyli AI, to najszersze pojęcie."
+        },
+        {
+          "start_seconds": 277.0,
+          "end_seconds": 285.0,
+          "text": "Jedną z metod AI jest uczenie maszynowe, czyli tworzenie programów uczących się na danych."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 299.0,
+          "text": "A LLM to program, który nauczony jest na ogromnych ilościach tekstu, a do tego sam generuje tekst, przez co jest przykładem tzw. generatywnej sztucznej inteligencji."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 306.0,
+          "text": "Aby uzyskiwać i ulepszać odpowiedzi od Gen AI stosujemy prompt engineering."
+        },
+        {
+          "start_seconds": 306.0,
+          "end_seconds": 310.0,
+          "text": "Na czym polega nasza rola w tym procesie?"
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 320.0,
+          "text": "Człowiek jest niezbędny do promptowania, weryfikowania odpowiedzi od AI i na koniec to on będzie wykorzystywać otrzymane odpowiedzi."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 335.0,
+          "text": "Takie podejście pozwala na uniknięcie potencjalnych negatywnych skutków halucynacji, przez co wyniki generowane przez AI mają szansę być bardziej dokładne i trafne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 335.0,
+      "end_seconds": 416.0,
+      "start_time": "00:05:35",
+      "end_time": "00:06:56",
+      "text": "Wspomniane halucynacje mogą zdarzyć się każdemu. Również Gen AI czasami podaje nieprawdziwe, niedokładne wyniki. Może to być spowodowane nieprecyzyjnym promptem albo faktem, że model nie posiada wiedzy na dany temat, ale jego generatywna natura sprawia, że zawsze próbuje odpowiedzieć na zadany prompt. Dlatego każda odpowiedź od Gen AI powinna być weryfikowana przez człowieka. Tak jak komputer, gen AI potrzebuje człowieka. Ale też człowiek, tak jak uczy się obsługi komputera, tak samo potrzebuje nauczyć się obsługi Gen AI. Wiecie już, jak działają duże modele językowe. Czas przekuć teorię w praktykę. Dobry promt zawiera opis zadania, kontekst problemu i przykład rozwiązania zbliżonego zadania. Tak zwane przykłady. Dobrze by było, gdybyś podszedł krytycznie do każdej odpowiedzi i jeśli nie jest ona wystarczająco dokładna lub satysfakcjonująca, spróbował zadać pytanie jeszcze raz.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 335.0,
+          "end_seconds": 339.0,
+          "text": "Wspomniane halucynacje mogą zdarzyć się każdemu."
+        },
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 345.0,
+          "text": "Również Gen AI czasami podaje nieprawdziwe, niedokładne wyniki."
+        },
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 362.0,
+          "text": "Może to być spowodowane nieprecyzyjnym promptem albo faktem, że model nie posiada wiedzy na dany temat, ale jego generatywna natura sprawia, że zawsze próbuje odpowiedzieć na zadany prompt."
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 370.0,
+          "text": "Dlatego każda odpowiedź od Gen AI powinna być weryfikowana przez człowieka."
+        },
+        {
+          "start_seconds": 370.0,
+          "end_seconds": 374.0,
+          "text": "Tak jak komputer, gen AI potrzebuje człowieka."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 385.0,
+          "text": "Ale też człowiek, tak jak uczy się obsługi komputera, tak samo potrzebuje nauczyć się obsługi Gen AI."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 389.0,
+          "text": "Wiecie już, jak działają duże modele językowe."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 392.0,
+          "text": "Czas przekuć teorię w praktykę."
+        },
+        {
+          "start_seconds": 392.0,
+          "end_seconds": 402.0,
+          "text": "Dobry promt zawiera opis zadania, kontekst problemu i przykład rozwiązania zbliżonego zadania."
+        },
+        {
+          "start_seconds": 402.0,
+          "end_seconds": 404.0,
+          "text": "Tak zwane przykłady."
+        },
+        {
+          "start_seconds": 404.0,
+          "end_seconds": 416.0,
+          "text": "Dobrze by było, gdybyś podszedł krytycznie do każdej odpowiedzi i jeśli nie jest ona wystarczająco dokładna lub satysfakcjonująca, spróbował zadać pytanie jeszcze raz."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 416.0,
+      "end_seconds": 505.0,
+      "start_time": "00:06:56",
+      "end_time": "00:08:25",
+      "text": "Ale zanim to zrobisz, zastanów się, czego tej odpowiedzi brakuje i zmodyfikuj swoje zapytanie tak, żeby model wiedział, że na tych zagadnieniach powinien się skupić. Zobaczmy różnicę między dobrze i źle napisanym promptem. Przed nami niezwykle skomplikowane i trudne zadanie, które gdybyśmy chcieli wykonać sami, mogłoby oznaczać noce i dnie wyrywania sobie włosów z głowy. Czyli co kupić na prezent dla 10-letniej siostrzenicy. Użyjemy jednak do tego Gemini. Podaj mi kilka pomysłów na prezent poniżej 100 zł. Jak widzicie, brakuje kontekstu, więc model poda różne pomysły dla osób z różnymi zainteresowaniami, dorosłych i dzieci. Trochę zbyt szeroko, prawda? Spróbujmy z innym promptem. Podaj mi cztery pomysły na prezent urodzinowy dla dziesięcioletniej dziewczynki, która lubi kolor fioletowy i jest fanką koni i jednorożców. Mój budżet to 100 zł. Zobaczcie, że tutaj podaliśmy już kontekst. Prezent jest dla dziewczynki, której obiektem zainteresowania są konie i jednorożce. W tym obszarze Gemini wygenerował nam mnóstwo pomysłów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 416.0,
+          "end_seconds": 429.0,
+          "text": "Ale zanim to zrobisz, zastanów się, czego tej odpowiedzi brakuje i zmodyfikuj swoje zapytanie tak, żeby model wiedział, że na tych zagadnieniach powinien się skupić."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 434.0,
+          "text": "Zobaczmy różnicę między dobrze i źle napisanym promptem."
+        },
+        {
+          "start_seconds": 434.0,
+          "end_seconds": 446.0,
+          "text": "Przed nami niezwykle skomplikowane i trudne zadanie, które gdybyśmy chcieli wykonać sami, mogłoby oznaczać noce i dnie wyrywania sobie włosów z głowy."
+        },
+        {
+          "start_seconds": 446.0,
+          "end_seconds": 450.0,
+          "text": "Czyli co kupić na prezent dla 10-letniej siostrzenicy."
+        },
+        {
+          "start_seconds": 450.0,
+          "end_seconds": 453.0,
+          "text": "Użyjemy jednak do tego Gemini."
+        },
+        {
+          "start_seconds": 453.0,
+          "end_seconds": 458.0,
+          "text": "Podaj mi kilka pomysłów na prezent poniżej 100 zł."
+        },
+        {
+          "start_seconds": 458.0,
+          "end_seconds": 468.0,
+          "text": "Jak widzicie, brakuje kontekstu, więc model poda różne pomysły dla osób z różnymi zainteresowaniami, dorosłych i dzieci."
+        },
+        {
+          "start_seconds": 468.0,
+          "end_seconds": 471.0,
+          "text": "Trochę zbyt szeroko, prawda?"
+        },
+        {
+          "start_seconds": 471.0,
+          "end_seconds": 473.0,
+          "text": "Spróbujmy z innym promptem."
+        },
+        {
+          "start_seconds": 473.0,
+          "end_seconds": 487.0,
+          "text": "Podaj mi cztery pomysły na prezent urodzinowy dla dziesięcioletniej dziewczynki, która lubi kolor fioletowy i jest fanką koni i jednorożców."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 490.0,
+          "text": "Mój budżet to 100 zł."
+        },
+        {
+          "start_seconds": 490.0,
+          "end_seconds": 493.0,
+          "text": "Zobaczcie, że tutaj podaliśmy już kontekst."
+        },
+        {
+          "start_seconds": 493.0,
+          "end_seconds": 500.0,
+          "text": "Prezent jest dla dziewczynki, której obiektem zainteresowania są konie i jednorożce."
+        },
+        {
+          "start_seconds": 500.0,
+          "end_seconds": 505.0,
+          "text": "W tym obszarze Gemini wygenerował nam mnóstwo pomysłów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 505.0,
+      "end_seconds": 594.0,
+      "start_time": "00:08:25",
+      "end_time": "00:09:54",
+      "text": "Od zabawek po książki. Mamy w czym wybierać. Zauważcie, że model wskazał również konkretne miejsca, gdzie możecie kupić dany prezent. Chwila i zrobione. No dobrze, ale może się zdarzyć, że AI nie poda nam od razu odpowiedzi, która nam pasuje. W końcu nie zna naszej siostrzenicy. W takiej sytuacji zamiast porzucić to wszystko, wystarczy zapytać ponownie. Podać więcej przykładów, dodatkowy kontekst. Inaczej mówiąc, iterować prompty. Bo promptowanie to ciągła rozmowa z modelem. Gdy z kimś rozmawiacie, naturalne są zatrzymania, przerywniki, dopowiadanie czy strumień myśli. Podobnie jest z promptowaniem. Czasem będziecie musieli zacząć od nowa lub wrócić do bardzo podstawowej wersji promptu. To też jest w porządku. Na co zwrócić uwagę przy ocenie odpowiedzi i tego, w którą stronę warto pokierować rozmową, czy też zmienić kolejny prompt. W ocenie pomocne mogą być następujące pytania. Czy wynik jest dokładny? Czy wynik zawiera wystarczające informacje? Czy wynik jest związany z moim projektem lub zadaniem?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 505.0,
+          "end_seconds": 508.0,
+          "text": "Od zabawek po książki."
+        },
+        {
+          "start_seconds": 508.0,
+          "end_seconds": 510.0,
+          "text": "Mamy w czym wybierać."
+        },
+        {
+          "start_seconds": 510.0,
+          "end_seconds": 516.0,
+          "text": "Zauważcie, że model wskazał również konkretne miejsca, gdzie możecie kupić dany prezent."
+        },
+        {
+          "start_seconds": 516.0,
+          "end_seconds": 518.0,
+          "text": "Chwila i zrobione."
+        },
+        {
+          "start_seconds": 518.0,
+          "end_seconds": 524.0,
+          "text": "No dobrze, ale może się zdarzyć, że AI nie poda nam od razu odpowiedzi, która nam pasuje."
+        },
+        {
+          "start_seconds": 524.0,
+          "end_seconds": 528.0,
+          "text": "W końcu nie zna naszej siostrzenicy."
+        },
+        {
+          "start_seconds": 528.0,
+          "end_seconds": 533.0,
+          "text": "W takiej sytuacji zamiast porzucić to wszystko, wystarczy zapytać ponownie."
+        },
+        {
+          "start_seconds": 533.0,
+          "end_seconds": 537.0,
+          "text": "Podać więcej przykładów, dodatkowy kontekst."
+        },
+        {
+          "start_seconds": 537.0,
+          "end_seconds": 541.0,
+          "text": "Inaczej mówiąc, iterować prompty."
+        },
+        {
+          "start_seconds": 541.0,
+          "end_seconds": 545.0,
+          "text": "Bo promptowanie to ciągła rozmowa z modelem."
+        },
+        {
+          "start_seconds": 545.0,
+          "end_seconds": 552.0,
+          "text": "Gdy z kimś rozmawiacie, naturalne są zatrzymania, przerywniki, dopowiadanie czy strumień myśli."
+        },
+        {
+          "start_seconds": 552.0,
+          "end_seconds": 556.0,
+          "text": "Podobnie jest z promptowaniem."
+        },
+        {
+          "start_seconds": 556.0,
+          "end_seconds": 562.0,
+          "text": "Czasem będziecie musieli zacząć od nowa lub wrócić do bardzo podstawowej wersji promptu."
+        },
+        {
+          "start_seconds": 562.0,
+          "end_seconds": 565.0,
+          "text": "To też jest w porządku."
+        },
+        {
+          "start_seconds": 565.0,
+          "end_seconds": 576.0,
+          "text": "Na co zwrócić uwagę przy ocenie odpowiedzi i tego, w którą stronę warto pokierować rozmową, czy też zmienić kolejny prompt."
+        },
+        {
+          "start_seconds": 576.0,
+          "end_seconds": 580.0,
+          "text": "W ocenie pomocne mogą być następujące pytania."
+        },
+        {
+          "start_seconds": 580.0,
+          "end_seconds": 583.0,
+          "text": "Czy wynik jest dokładny?"
+        },
+        {
+          "start_seconds": 583.0,
+          "end_seconds": 588.0,
+          "text": "Czy wynik zawiera wystarczające informacje?"
+        },
+        {
+          "start_seconds": 588.0,
+          "end_seconds": 594.0,
+          "text": "Czy wynik jest związany z moim projektem lub zadaniem?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 594.0,
+      "end_seconds": 677.0,
+      "start_time": "00:09:54",
+      "end_time": "00:11:17",
+      "text": "W końcu, czy uzyskuję spójny wynik, zadając wielokrotnie to samo pytanie? Jeśli podczas oceny wyników zauważysz jakiekolwiek problemy, modyfikowanie początkowego promptu może często pomóc w ich rozwiązaniu i uzyskaniu dużo lepszego rezultatu. Tak jak podczas gry komputerowej, rzadko przechodzi się ją za pierwszym razem. Warto się nie poddawać i próbować aż do skutku. Oczywiście tak jak w grze można też grać na kodach i znacząco ułatwić sobie pracę. W tym przypadku nasze kody to w pełni legalne i skuteczne metody promptowania. Pierwszą z nich jest few shot prompting. Co to jest? Otóż słowa shot czasem używamy jako synonim słowa przykład. Zatem few shot prompting to promptowanie na podstawie kilku przykładów rozwiązania zbliżonego problemu. Analogicznie zero shot prompting to promptowanie bez użycia przykładów. Natomiast one shot prompting jest użyciem podpowiedzi z jednym przykładem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 594.0,
+          "end_seconds": 601.0,
+          "text": "W końcu, czy uzyskuję spójny wynik, zadając wielokrotnie to samo pytanie?"
+        },
+        {
+          "start_seconds": 601.0,
+          "end_seconds": 616.0,
+          "text": "Jeśli podczas oceny wyników zauważysz jakiekolwiek problemy, modyfikowanie początkowego promptu może często pomóc w ich rozwiązaniu i uzyskaniu dużo lepszego rezultatu."
+        },
+        {
+          "start_seconds": 616.0,
+          "end_seconds": 622.0,
+          "text": "Tak jak podczas gry komputerowej, rzadko przechodzi się ją za pierwszym razem."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 626.0,
+          "text": "Warto się nie poddawać i próbować aż do skutku."
+        },
+        {
+          "start_seconds": 626.0,
+          "end_seconds": 633.0,
+          "text": "Oczywiście tak jak w grze można też grać na kodach i znacząco ułatwić sobie pracę."
+        },
+        {
+          "start_seconds": 633.0,
+          "end_seconds": 640.0,
+          "text": "W tym przypadku nasze kody to w pełni legalne i skuteczne metody promptowania."
+        },
+        {
+          "start_seconds": 640.0,
+          "end_seconds": 643.0,
+          "text": "Pierwszą z nich jest few shot prompting."
+        },
+        {
+          "start_seconds": 643.0,
+          "end_seconds": 645.0,
+          "text": "Co to jest?"
+        },
+        {
+          "start_seconds": 645.0,
+          "end_seconds": 652.0,
+          "text": "Otóż słowa shot czasem używamy jako synonim słowa przykład."
+        },
+        {
+          "start_seconds": 652.0,
+          "end_seconds": 661.0,
+          "text": "Zatem few shot prompting to promptowanie na podstawie kilku przykładów rozwiązania zbliżonego problemu."
+        },
+        {
+          "start_seconds": 661.0,
+          "end_seconds": 669.0,
+          "text": "Analogicznie zero shot prompting to promptowanie bez użycia przykładów."
+        },
+        {
+          "start_seconds": 669.0,
+          "end_seconds": 677.0,
+          "text": "Natomiast one shot prompting jest użyciem podpowiedzi z jednym przykładem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 677.0,
+      "end_seconds": 709.0,
+      "start_time": "00:11:17",
+      "end_time": "00:11:49",
+      "text": "Promptowanie bez użycia przykładów jest ok, gdy szukasz prostych odpowiedzi na zadane pytanie. Jednak gdy szukasz konkretnego wyniku lub jeśli chcesz, żeby model lepiej rozumiał twój tok myślenia, zastosuj one shot lub few shot prompting i podpowiedz modelowi, jak ty byś odpowiedział na podobne pytanie. Zwróćcie uwagę, że zapewnienie kontekstu i przykładów może znacząco poprawić wyniki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 677.0,
+          "end_seconds": 685.0,
+          "text": "Promptowanie bez użycia przykładów jest ok, gdy szukasz prostych odpowiedzi na zadane pytanie."
+        },
+        {
+          "start_seconds": 685.0,
+          "end_seconds": 704.0,
+          "text": "Jednak gdy szukasz konkretnego wyniku lub jeśli chcesz, żeby model lepiej rozumiał twój tok myślenia, zastosuj one shot lub few shot prompting i podpowiedz modelowi, jak ty byś odpowiedział na podobne pytanie."
+        },
+        {
+          "start_seconds": 704.0,
+          "end_seconds": 709.0,
+          "text": "Zwróćcie uwagę, że zapewnienie kontekstu i przykładów może znacząco poprawić wyniki."
+        }
+      ]
+    }
+  ]
+}

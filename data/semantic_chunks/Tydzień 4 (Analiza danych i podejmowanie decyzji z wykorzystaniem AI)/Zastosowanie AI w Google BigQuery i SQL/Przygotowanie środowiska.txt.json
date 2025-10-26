@@ -1,0 +1,351 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Zastosowanie AI w Google BigQuery i SQL",
+    "video_name": "Przygotowanie środowiska.txt",
+    "chunks_number": 6,
+    "segments_source_count": 53
+  },
+  "chunking_config": {
+    "initial_segments": 53,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "Witam cię w kolejnej lekcji. Skoro tutaj jesteś, to znaczy, że temat SQL i BigQuery na tyle cię zainteresował, żeby kontynuować zagłębianie się w ten temat. Bardzo się z tego cieszę, bo jest to realna szansa na rozwój twojego biznesu. Zanim jednak przejdziemy do poznawania tego, jak AI może nam pomóc w SQL-u i bezpośrednio w BigQuery, jakie mamy tutaj dostępne rozwiązania, na samym początku musimy przygotować nasze środowisko pracy, czyli założyć nasze konto Google Cloud. Jeżeli przechodziłeś, czy przychodziłaś lekcję związaną z data warehouse'em, czyli budowaniem hurtowni danych, to prawdopodobnie masz to już za sobą i masz swoje konto Google Cloud. Jeżeli nie, przejdźmy ten proces razem wspólnie. W tym celu musimy przejść na stronę cloud.google.com i po prawej stronie na górze kliknąć przycisk Start Free. To, co może Cię zdziwić, to że mimo że jest napisane Start Free, to przy zakładaniu konta trzeba podać swoje dane rozliczeniowe. Jest to niezbędne do tego, żeby móc aktywować swoje konto Google Cloud i móc nawet korzystać z Google BigQuery, nawet w tej formie darmowej. Ale spokojnie, na samym początku nie będziesz ponosić żadnych kosztów i faktycznie korzystanie z Google Cloud jest darmowe. Zwłaszcza, że jak widzisz to, co jest napisane po prawej stronie, otrzymujesz na początek nawet 300 dolarów kredytów do wykorzystania, więc nawet jak zaczniesz korzystać z płatnych możliwości, jakie daje Google Cloud, to na samym początku nie obciąży to Twojego konta bankowego, z czego bardzo się cieszę, bo daje nam to możliwość faktycznie poznania głębiej tej platformy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 7.0,
+          "text": "Witam cię w kolejnej lekcji."
+        },
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 14.0,
+          "text": "Skoro tutaj jesteś, to znaczy, że temat SQL i BigQuery na tyle cię zainteresował, żeby kontynuować zagłębianie się w ten temat."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 19.0,
+          "text": "Bardzo się z tego cieszę, bo jest to realna szansa na rozwój twojego biznesu."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 34.0,
+          "text": "Zanim jednak przejdziemy do poznawania tego, jak AI może nam pomóc w SQL-u i bezpośrednio w BigQuery, jakie mamy tutaj dostępne rozwiązania, na samym początku musimy przygotować nasze środowisko pracy, czyli założyć nasze konto Google Cloud."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 43.0,
+          "text": "Jeżeli przechodziłeś, czy przychodziłaś lekcję związaną z data warehouse'em, czyli budowaniem hurtowni danych, to prawdopodobnie masz to już za sobą i masz swoje konto Google Cloud."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 46.0,
+          "text": "Jeżeli nie, przejdźmy ten proces razem wspólnie."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 53.0,
+          "text": "W tym celu musimy przejść na stronę cloud.google.com i po prawej stronie na górze kliknąć przycisk Start Free."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 59.0,
+          "text": "To, co może Cię zdziwić, to że mimo że jest napisane Start Free, to przy zakładaniu konta trzeba podać swoje dane rozliczeniowe."
+        },
+        {
+          "start_seconds": 59.0,
+          "end_seconds": 67.0,
+          "text": "Jest to niezbędne do tego, żeby móc aktywować swoje konto Google Cloud i móc nawet korzystać z Google BigQuery, nawet w tej formie darmowej."
+        },
+        {
+          "start_seconds": 67.0,
+          "end_seconds": 73.0,
+          "text": "Ale spokojnie, na samym początku nie będziesz ponosić żadnych kosztów i faktycznie korzystanie z Google Cloud jest darmowe."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 94.0,
+          "text": "Zwłaszcza, że jak widzisz to, co jest napisane po prawej stronie, otrzymujesz na początek nawet 300 dolarów kredytów do wykorzystania, więc nawet jak zaczniesz korzystać z płatnych możliwości, jakie daje Google Cloud, to na samym początku nie obciąży to Twojego konta bankowego, z czego bardzo się cieszę, bo daje nam to możliwość faktycznie poznania głębiej tej platformy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 183.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:03",
+      "text": "Po tym jak założymy nasze konto i nasz projekt, możemy faktycznie już przejść do naszej konsoli i zagłębić się w panel Google BigQuery. W tym celu wchodzimy znowu na stronę cloud.google.com i po prawej stronie klikamy CONSOLE, żeby przejść właśnie do naszej konsoli. Od razu Cię uprzedzę o jeszcze jednej rzeczy. Google Cloud jest niesamowicie rozbudowanym narzędziem, stworzonym dla programistów, stworzonym dla osób zarządzających całą architekturą serwisów internetowych, narzędziem bardzo, bardzo zaawansowanym. Na szczęście nie musisz korzystać z tych wszystkich i uczyć się tych wszystkich opcji, które tutaj się znajdują. Ten interfejs zawiera bardzo wiele elementów, które mogą przyciągać Twoją uwagę, które mogą Cię rozpraszać, ale spokojnie, ja postaram się pokazać Ci, na czym powinieneś, powinnaś się skupić i co jest tutaj najistotniejszego w kontekście właśnie wykorzystania danych i analizy później naszych informacji za pomocą Google BigQuery. Po zalogowaniu się do naszej konsoli, pierwsze co widzimy to widok naszego projektu i możliwość przejścia do różnych rozwiązań czy narzędzi, które wchodzą w skład Google Cloud. To, co nas interesuje, to Google BigQuery, czyli nasza baza danych. W tym celu najlepiej skorzystać z wyszukiwarki, która jest na górze i tutaj po prostu wpisać właśnie BigQuery i dzięki temu przejść bezpośrednio do naszego konta. Jak widzisz, znowu jest tu bardzo wiele informacji, bardzo dużo się dzieje, ale spokojnie, na szczęście nie wszystko nas interesuje. Skupmy się na tym, co jest najistotniejsze.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 103.0,
+          "text": "Po tym jak założymy nasze konto i nasz projekt, możemy faktycznie już przejść do naszej konsoli i zagłębić się w panel Google BigQuery."
+        },
+        {
+          "start_seconds": 103.0,
+          "end_seconds": 110.0,
+          "text": "W tym celu wchodzimy znowu na stronę cloud.google.com i po prawej stronie klikamy CONSOLE, żeby przejść właśnie do naszej konsoli."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 113.0,
+          "text": "Od razu Cię uprzedzę o jeszcze jednej rzeczy."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 127.0,
+          "text": "Google Cloud jest niesamowicie rozbudowanym narzędziem, stworzonym dla programistów, stworzonym dla osób zarządzających całą architekturą serwisów internetowych, narzędziem bardzo, bardzo zaawansowanym."
+        },
+        {
+          "start_seconds": 127.0,
+          "end_seconds": 132.0,
+          "text": "Na szczęście nie musisz korzystać z tych wszystkich i uczyć się tych wszystkich opcji, które tutaj się znajdują."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 151.0,
+          "text": "Ten interfejs zawiera bardzo wiele elementów, które mogą przyciągać Twoją uwagę, które mogą Cię rozpraszać, ale spokojnie, ja postaram się pokazać Ci, na czym powinieneś, powinnaś się skupić i co jest tutaj najistotniejszego w kontekście właśnie wykorzystania danych i analizy później naszych informacji za pomocą Google BigQuery."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 160.0,
+          "text": "Po zalogowaniu się do naszej konsoli, pierwsze co widzimy to widok naszego projektu i możliwość przejścia do różnych rozwiązań czy narzędzi, które wchodzą w skład Google Cloud."
+        },
+        {
+          "start_seconds": 160.0,
+          "end_seconds": 163.0,
+          "text": "To, co nas interesuje, to Google BigQuery, czyli nasza baza danych."
+        },
+        {
+          "start_seconds": 163.0,
+          "end_seconds": 174.0,
+          "text": "W tym celu najlepiej skorzystać z wyszukiwarki, która jest na górze i tutaj po prostu wpisać właśnie BigQuery i dzięki temu przejść bezpośrednio do naszego konta."
+        },
+        {
+          "start_seconds": 174.0,
+          "end_seconds": 181.0,
+          "text": "Jak widzisz, znowu jest tu bardzo wiele informacji, bardzo dużo się dzieje, ale spokojnie, na szczęście nie wszystko nas interesuje."
+        },
+        {
+          "start_seconds": 181.0,
+          "end_seconds": 183.0,
+          "text": "Skupmy się na tym, co jest najistotniejsze."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 183.0,
+      "end_seconds": 272.0,
+      "start_time": "00:03:03",
+      "end_time": "00:04:32",
+      "text": "Przede wszystkim schowajmy sobie ten panel po lewej stronie, bo jest on niepotrzebny, żeby nam nie przeszkadzał i zwróćmy uwagę na to, co jest tutaj w tej chwili po lewej stronie, czyli eksploratorze, bo tutaj widzimy projekty, w których przechowujemy dane. Na przykład mamy tutaj projekt, który jest nazwany tak jak projekt, w którym aktualnie jestem, no i tutaj na przykład mam dane z mojej hurtowni danych, tutaj pobrane do systemu. Ale jeżeli nie mam żadnych danych teraz przesyłanych tutaj na moje konto Google BigQuery, to spokojnie. Dalej mogę testować to rozwiązanie za pomocą publicznych baz danych. Jak rozwinę sobie to BigQuery Public Data, to widzę wszystkie publiczne bazy danych, do których mam dostęp. Jest tu bardzo wiele różnych dziwnych danych, na przykład dane o przestępczości w Stanach Zjednoczonych, albo dane o skutkach COVID-u, albo dane o kryptowalutach. Bardzo wiele takich publicznych baz danych, na których możemy uczyć się na przykład korzystania z SQL i wyciągania informacji. To, co nas powinno tu interesować, na czym będziemy tutaj testować rozwiązania BigQuery, to są takie testowe dane sklepu internetowego, które również znajdują się w tej publicznej bazie danych. Jeżeli nie widzisz czegoś takiego jak BigQuery Public Data, to znaczy, że nie masz jakby włączonej tej opcji i najłatwiej ją włączyć przechodząc bezpośrednio do wyszukiwarki i wpisując BigQuery public dataset.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 183.0,
+          "end_seconds": 197.0,
+          "text": "Przede wszystkim schowajmy sobie ten panel po lewej stronie, bo jest on niepotrzebny, żeby nam nie przeszkadzał i zwróćmy uwagę na to, co jest tutaj w tej chwili po lewej stronie, czyli eksploratorze, bo tutaj widzimy projekty, w których przechowujemy dane."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 207.0,
+          "text": "Na przykład mamy tutaj projekt, który jest nazwany tak jak projekt, w którym aktualnie jestem, no i tutaj na przykład mam dane z mojej hurtowni danych, tutaj pobrane do systemu."
+        },
+        {
+          "start_seconds": 207.0,
+          "end_seconds": 215.0,
+          "text": "Ale jeżeli nie mam żadnych danych teraz przesyłanych tutaj na moje konto Google BigQuery, to spokojnie."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 219.0,
+          "text": "Dalej mogę testować to rozwiązanie za pomocą publicznych baz danych."
+        },
+        {
+          "start_seconds": 219.0,
+          "end_seconds": 225.0,
+          "text": "Jak rozwinę sobie to BigQuery Public Data, to widzę wszystkie publiczne bazy danych, do których mam dostęp."
+        },
+        {
+          "start_seconds": 225.0,
+          "end_seconds": 237.0,
+          "text": "Jest tu bardzo wiele różnych dziwnych danych, na przykład dane o przestępczości w Stanach Zjednoczonych, albo dane o skutkach COVID-u, albo dane o kryptowalutach."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 244.0,
+          "text": "Bardzo wiele takich publicznych baz danych, na których możemy uczyć się na przykład korzystania z SQL i wyciągania informacji."
+        },
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 256.0,
+          "text": "To, co nas powinno tu interesować, na czym będziemy tutaj testować rozwiązania BigQuery, to są takie testowe dane sklepu internetowego, które również znajdują się w tej publicznej bazie danych."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 272.0,
+          "text": "Jeżeli nie widzisz czegoś takiego jak BigQuery Public Data, to znaczy, że nie masz jakby włączonej tej opcji i najłatwiej ją włączyć przechodząc bezpośrednio do wyszukiwarki i wpisując BigQuery public dataset."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 272.0,
+      "end_seconds": 356.0,
+      "start_time": "00:04:32",
+      "end_time": "00:05:56",
+      "text": "Szukamy linku, który nazywa się BigQuery public dataset, otwieramy go i tutaj możemy przejść do datasetów w Cloud. Jesteśmy teraz na stronie Marketplace'u i tu widzimy właśnie wszystkie publiczne bazy danych, które możemy dodać do naszego konta Google BigQuery. To, co nas interesuje, to dane e-commerce'owe, konkretnie theLook eCommerce, czyli wpisujemy w wyszukiwarce theLook albo po prostu eCommerce, klikamy na właśnie publiczną dataset i klikamy view dataset. I dzięki temu mamy już dostęp do tego datasetu, a oprócz tego otrzymaliśmy dostęp do wszystkich innych publicznych tutaj danych. I teraz, jak już mamy włączony konkretny dataset, tutaj jak go widzimy, to możemy go rozwinąć i zobaczyć co wchodzi w jego skład. I widzimy tutaj różne tabele, które są zbierane właśnie w tym datasecie. Mamy tabele danych o użytkownikach, mamy tabele danych o produktach czy zamówieniach. I na przykład jak przejdziemy sobie do tabeli do danych o użytkownikach, to widzimy tutaj na samym początku, jak tutaj została otwarta ta tabela, najpierw schemat danych. I tutaj widzimy, jakie pola wchodzą w skład tej tabeli. Dalej mamy coś takiego jak szczegóły tabeli, czyli informacje o wielkości tabeli, kiedy została utworzona, ID tej tabeli, czasami się to przydaje, i coś, co też jest istotne, czyli preview, i tu mogę po prostu podejrzeć dane, które znajdują się w tej tabeli.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 272.0,
+          "end_seconds": 281.0,
+          "text": "Szukamy linku, który nazywa się BigQuery public dataset, otwieramy go i tutaj możemy przejść do datasetów w Cloud."
+        },
+        {
+          "start_seconds": 281.0,
+          "end_seconds": 289.0,
+          "text": "Jesteśmy teraz na stronie Marketplace'u i tu widzimy właśnie wszystkie publiczne bazy danych, które możemy dodać do naszego konta Google BigQuery."
+        },
+        {
+          "start_seconds": 289.0,
+          "end_seconds": 302.0,
+          "text": "To, co nas interesuje, to dane e-commerce'owe, konkretnie theLook eCommerce, czyli wpisujemy w wyszukiwarce theLook albo po prostu eCommerce, klikamy na właśnie publiczną dataset i klikamy view dataset."
+        },
+        {
+          "start_seconds": 302.0,
+          "end_seconds": 309.0,
+          "text": "I dzięki temu mamy już dostęp do tego datasetu, a oprócz tego otrzymaliśmy dostęp do wszystkich innych publicznych tutaj danych."
+        },
+        {
+          "start_seconds": 309.0,
+          "end_seconds": 318.0,
+          "text": "I teraz, jak już mamy włączony konkretny dataset, tutaj jak go widzimy, to możemy go rozwinąć i zobaczyć co wchodzi w jego skład."
+        },
+        {
+          "start_seconds": 318.0,
+          "end_seconds": 323.0,
+          "text": "I widzimy tutaj różne tabele, które są zbierane właśnie w tym datasecie."
+        },
+        {
+          "start_seconds": 323.0,
+          "end_seconds": 329.0,
+          "text": "Mamy tabele danych o użytkownikach, mamy tabele danych o produktach czy zamówieniach."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 339.0,
+          "text": "I na przykład jak przejdziemy sobie do tabeli do danych o użytkownikach, to widzimy tutaj na samym początku, jak tutaj została otwarta ta tabela, najpierw schemat danych."
+        },
+        {
+          "start_seconds": 339.0,
+          "end_seconds": 342.0,
+          "text": "I tutaj widzimy, jakie pola wchodzą w skład tej tabeli."
+        },
+        {
+          "start_seconds": 342.0,
+          "end_seconds": 356.0,
+          "text": "Dalej mamy coś takiego jak szczegóły tabeli, czyli informacje o wielkości tabeli, kiedy została utworzona, ID tej tabeli, czasami się to przydaje, i coś, co też jest istotne, czyli preview, i tu mogę po prostu podejrzeć dane, które znajdują się w tej tabeli."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 356.0,
+      "end_seconds": 443.0,
+      "start_time": "00:05:56",
+      "end_time": "00:07:23",
+      "text": "No i widzę, że ta tabela zawiera całkiem sporo wierszy, tutaj mam to napisane tutaj na dole, a na samym środku oczywiście mogę zobaczyć zawartość tej tabeli. No i widzę, że mamy ID użytkownika, imię, nazwisko, adres e-mail, wiek itd., itd., wszystkie tutaj moje dane o moich użytkownikach. A na przykład w tabeli orders, ta tabela jest trochę mniejsza, tu mam schemat tej tabeli, ale jak przejdę do zakładki preview, to mogę zobaczyć właśnie wszystkie informacje o tutaj moich zamówieniach, czyli mam informacje o ID zamówienia, ID użytkownika, który dane zamówienie zrobił, statusie danych zamówień, czy zostały np. anulowane czy nie, kiedy zostało to zamówienie złożone i jaka była właśnie np. tutaj ilość produktów, które zostały zakupione w danym zamówieniu. Z kolei w order items mam jeszcze inne dane, bo tutaj mam ID danego zamówienia, ID użytkownika, ID produktu i informacje o produkcie, w tym również cenę tego produktu. Czyli jak widzicie, każda tabela zawiera trochę inne dane. I teraz właśnie korzystając z zapytań SQL, czyli tworząc tutaj nowe zapytanie, klikając tutaj właśnie QUERY, mogę odpytać tę bazę danych o jakieś konkretne informacje, które z danej tabeli chciałbym wyciągnąć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 364.0,
+          "text": "No i widzę, że ta tabela zawiera całkiem sporo wierszy, tutaj mam to napisane tutaj na dole, a na samym środku oczywiście mogę zobaczyć zawartość tej tabeli."
+        },
+        {
+          "start_seconds": 364.0,
+          "end_seconds": 374.0,
+          "text": "No i widzę, że mamy ID użytkownika, imię, nazwisko, adres e-mail, wiek itd., itd., wszystkie tutaj moje dane o moich użytkownikach."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 411.0,
+          "text": "A na przykład w tabeli orders, ta tabela jest trochę mniejsza, tu mam schemat tej tabeli, ale jak przejdę do zakładki preview, to mogę zobaczyć właśnie wszystkie informacje o tutaj moich zamówieniach, czyli mam informacje o ID zamówienia, ID użytkownika, który dane zamówienie zrobił, statusie danych zamówień, czy zostały np. anulowane czy nie, kiedy zostało to zamówienie złożone i jaka była właśnie np. tutaj ilość produktów, które zostały zakupione w danym zamówieniu."
+        },
+        {
+          "start_seconds": 411.0,
+          "end_seconds": 426.0,
+          "text": "Z kolei w order items mam jeszcze inne dane, bo tutaj mam ID danego zamówienia, ID użytkownika, ID produktu i informacje o produkcie, w tym również cenę tego produktu."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 428.0,
+          "text": "Czyli jak widzicie, każda tabela zawiera trochę inne dane."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 443.0,
+          "text": "I teraz właśnie korzystając z zapytań SQL, czyli tworząc tutaj nowe zapytanie, klikając tutaj właśnie QUERY, mogę odpytać tę bazę danych o jakieś konkretne informacje, które z danej tabeli chciałbym wyciągnąć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 443.0,
+      "end_seconds": 512.0,
+      "start_time": "00:07:23",
+      "end_time": "00:08:32",
+      "text": "I po tym jak wykonam takie zapytanie, to na dole tutaj otrzymam wynik tego zapytania, również w postaci tabelarycznej, ale będę mógł tą tabelę sobie wyeksportować, czy to do arkuszy, czy właśnie do wizualizacji w Looker Studio albo zapisać jako właśnie zupełnie oddzielną taką tabelkę bezpośrednio w moim projekcie, żeby później z tego skorzystać i mieć te dane tutaj na stałe zapisane. Podsumowując, właśnie w ten sposób mamy gotowe środowisko do testowania i do nauki nie tylko SQL-a, ale również tego, jak AI może nam pomóc w wyciąganiu danych, jakie potrzebujemy. Czyli założyliśmy konto na Google Cloudzie, gdzie podpięliśmy naszą kartę i stworzyliśmy nasz nowy projekt rozliczeniowy. Przeszliśmy do zakładki Google BigQuery i później w Marketplace dodaliśmy tutaj publiczną bazę danych, a konkretnie skorzystamy sobie z bazy danych e-commerce'owej theLook, która zawiera kilka tabel, które pomogą nam tutaj w nauce korzystania ze SQL'a na praktycznym przykładzie e-commerce'owym. Zapraszam do następnej lekcji. W tej zobaczymy już konkretnie, jak AI pomoże nam w pisaniu SQL-a.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 443.0,
+          "end_seconds": 466.0,
+          "text": "I po tym jak wykonam takie zapytanie, to na dole tutaj otrzymam wynik tego zapytania, również w postaci tabelarycznej, ale będę mógł tą tabelę sobie wyeksportować, czy to do arkuszy, czy właśnie do wizualizacji w Looker Studio albo zapisać jako właśnie zupełnie oddzielną taką tabelkę bezpośrednio w moim projekcie, żeby później z tego skorzystać i mieć te dane tutaj na stałe zapisane."
+        },
+        {
+          "start_seconds": 466.0,
+          "end_seconds": 478.0,
+          "text": "Podsumowując, właśnie w ten sposób mamy gotowe środowisko do testowania i do nauki nie tylko SQL-a, ale również tego, jak AI może nam pomóc w wyciąganiu danych, jakie potrzebujemy."
+        },
+        {
+          "start_seconds": 478.0,
+          "end_seconds": 485.0,
+          "text": "Czyli założyliśmy konto na Google Cloudzie, gdzie podpięliśmy naszą kartę i stworzyliśmy nasz nowy projekt rozliczeniowy."
+        },
+        {
+          "start_seconds": 485.0,
+          "end_seconds": 505.0,
+          "text": "Przeszliśmy do zakładki Google BigQuery i później w Marketplace dodaliśmy tutaj publiczną bazę danych, a konkretnie skorzystamy sobie z bazy danych e-commerce'owej theLook, która zawiera kilka tabel, które pomogą nam tutaj w nauce korzystania ze SQL'a na praktycznym przykładzie e-commerce'owym."
+        },
+        {
+          "start_seconds": 505.0,
+          "end_seconds": 507.0,
+          "text": "Zapraszam do następnej lekcji."
+        },
+        {
+          "start_seconds": 507.0,
+          "end_seconds": 512.0,
+          "text": "W tej zobaczymy już konkretnie, jak AI pomoże nam w pisaniu SQL-a."
+        }
+      ]
+    }
+  ]
+}

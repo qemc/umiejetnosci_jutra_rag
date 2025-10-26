@@ -1,0 +1,130 @@
+00:05 Cześć wszystkim.
+00:07 Nazywam się Michał Kaczan
+i pracuję w Google jako customer engineer
+00:10 w obszarze data analitycs i AI.
+00:12 Dzięki wielkie, Damian,
+za świetne wprowadzenie.
+00:15 Rozumiemy już kluczową różnicę.
+00:16 Automatyzacja to autopilot
+wykonujący sztywną listę kroków,
+00:21 a agent AI to kapitan,
+który samodzielnie dąży do celu.
+00:24 Wiemy też, że jego system działania
+opiera się na pętli agentowej –
+00:28 planowaniu, działaniu i obserwacji.
+00:31 Teraz pora zobaczyć,
+jak ci cyfrowi kapitanowie działają w praktyce.
+00:35 Przyjrzymy się czterem flagowym projektom Google,
+00:38 które pokazują, jak ta technologia
+będzie zmieniać naszą pracę i codzienne życie.
+00:43 Zacznijmy od Julesa.
+00:44 Nie dajesz mu polecenia,
+napisz funkcję, ale wyznaczasz cel.
+00:48 Na przykład, dodaj do naszej aplikacji
+funkcjonalność logowania przez konto Google.
+00:52 To tylko prosty przykład.
+00:54 W praktyce cele
+mogą być znacznie bardziej złożone,
+00:56 jak przeprowadzenie
+migracji baz danych użytkowników do nowej wersji
+01:00 z zachowaniem pełnej integralności danych.
+01:02 Albo optymalizacja zapytań do bazy w celu
+przyspieszenia ładowania panelu klienta o 50%.
+01:09 Wtedy Jules rozpoczyna pracę,
+01:11 planuje, pisze kod, a po każdym etapie
+uruchamia testy i jeśli coś nie działa,
+01:16 sam próbuje to naprawić.
+01:17 To autonomiczny inżynier,
+który rozumie cel i dąży do jego realizacji.
+01:21 W ramach ciekawostki mogę dodać,
+01:23 że zanim kod stworzony przez Julesa
+trafi do człowieka,
+01:26 wewnętrzny mechanizm AI,
+zwany krytykiem,
+01:28 ocenia jego pracę
+pod kątem błędów i efektywności.
+01:32 Drugi przykład to Deep Research Agent.
+01:34 Wyobraźcie sobie, że w Waszej firmie
+musicie podjąć strategiczną decyzję.
+01:38 Zamiast zadawać abstrakcyjne pytania,
+01:40 możecie zlecić agentowi przygotowania
+analizy pod konkretny cel biznesowy.
+01:45 Na przykład przeprowadź analizę porównawczą
+01:47 rynku pojazdów elektrycznych w Europie
+01:50 z uwzględnieniem
+trendów konsumenckich i barier regulacyjnych.
+01:53 Agent metodycznie dzieli problem na mniejsze,
+01:56 przeszukuje setki źródeł,
+01:57 syntezuje informacje, szuka wzorców,
+a na końcu generuje spójny raport.
+02:02 Zobacz, jak agent Deep Research
+szuka informacji na temat agentów AI.
+02:07 Przejdźmy do środowiska,
+w którym większość z nas spędza długie godziny,
+02:10 czyli przeglądarki internetowej.
+02:12 Tu działa projekt Mariner –
+02:14 agent AI,
+który automatyzuje złożone zadania online.
+02:17 Dajemy mu cel, np. znajdź mi ofertę pracy
+dla analityka danych w Warszawie.
+02:22 Albo zbierz dane o cenach pięciu produktów
+u trzech największych konkurentów.
+02:28 Jego działanie opiera się na trzech krokach.
+02:30 Zobacz, zaplanuj i działaj.
+02:33 Agent widzi stronę, jak człowiek,
+tworzy plan i wykonuje go krok po kroku.
+02:37 Mariner posiada funkcję naucz i powtórz.
+02:39 Możemy nagrać,
+jak wykonujemy jakieś zadanie,
+02:42 a agent nauczy się tego procesu
+02:44 i będzie potrafił
+go samodzielnie powtórzyć w przyszłości.
+02:47 Przykład, który teraz widzicie,
+02:49 to Mariner wyszkujący oferty pracy
+dla specjalistów AI w Krakowie.
+02:54 Na koniec projekt Astra.
+02:56 Kluczem do zrozumienia Astry
+nie jest patrzenie na jego poszczególne funkcje,
+03:00 ale na to,
+jak płynnie i w czasie rzeczywistym je łączy,
+03:03 stając się prawdziwym partnerem.
+03:04 Co to oznacza w praktyce?
+03:06 Prawdziwa świadomość kontekstu,
+03:08 czyli wyobraźcie sobie,
+że patrzycie na diagram techniczny
+03:11 i pytacie na głos, co robi ta funkcja,
+03:14 a agent jednocześnie widząc kod
+i słysząc wasze pytanie,
+03:17 od razu tłumaczy jej działanie.
+03:19 Kolejnym elementem jest proaktywna pamięć.
+03:21 Zamiast pytać:
+„hej Google, gdzie są moje okulary?”,
+03:24 po prostu rozglądacie się po pokoju,
+03:26 a agent pamiętając, co wcześniej widział,
+03:28 podpowiada,
+zostawiłeś na stole przy kanapie.
+03:31 Rewolucją jest brak opóźnienia
+i naturalność tej interakcji.
+03:35 Astra ma być partnerem do rozmowy,
+który rozumie świat w tym samym tempie, co my.
+03:40 Jeśli chcecie zobaczyć,
+jak to wygląda w praktyce,
+03:43 koniecznie obejrzyjcie
+oficjalne demo z prezentacji Google I/O.
+03:46 To naprawdę robi wrażenie i pokazuje,
+na czym polega ten efekt wow.
+03:50 Zobaczyliśmy dziś całą flotę agentów.
+03:52 Od specjalistów,
+Julesa i Deep Research,
+03:55 przez stratega w sieci, Marinera,
+03:57 aż po wizję uniwersalnego partnera AI, Astra.
+04:01 Pytanie nie brzmi,
+czy jakiś proces waszej pracy może przejąć agent.
+04:05 Pytanie brzmi,
+który będzie pierwszy?
+04:08 A o tym, w jaki sposób sami
+będziecie mogli budować takich agentów,
+04:11 opowiemy w kolejnej części kursu,
+04:13 gdzie przyjrzymy się
+Agent Development Kit, czyli ADK.
+04:17 Dziękuję bardzo.

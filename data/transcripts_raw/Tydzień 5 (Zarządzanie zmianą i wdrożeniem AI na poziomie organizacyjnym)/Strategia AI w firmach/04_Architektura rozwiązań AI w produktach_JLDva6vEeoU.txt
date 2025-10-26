@@ -1,0 +1,374 @@
+00:05 Kiedy słyszymy o AI w produktach cyfrowych,
+często wyobrażamy sobie coś magicznego.
+00:10 Czarną skrzynkę, która w jakiś tajemniczy sposób
+wie, czego chcemy.
+00:15 Ale rzeczywistość jest znacznie ciekawsza.
+00:17 Dzisiaj zajrzymy pod maskę
+typowych integracji AI
+00:20 i zobaczymy, jak to naprawdę działa.
+00:23 To zrozumienie jest kluczowe z kilku powodów.
+00:26 Po pierwsze, jako product managerowie,
+tak jak ja, czy decydenci biznesowi,
+00:30 musimy wiedzieć,
+co jest realnie możliwe z dzisiejszą technologią.
+00:34 Czasem słyszę od klientów,
+chcemy AI jak w Netflixie,
+00:38 ale czy na pewno potrzebujecie
+całego tego skomplikowanego systemu?
+00:42 Może wystarczy znacznie prostsze rozwiązanie?
+00:46 Po drugie, znajomość
+podstawowej architektury rozwiązań AI
+00:49 pozwala nam odejmować lepsze decyzje biznesowe.
+00:52 Kiedy wiemy,
+jak to działa pod maską,
+00:54 łatwiej jest oszacować koszty,
+zaplanować rozwój produktu i,
+00:58 co najważniejsze, wybrać rozwiązanie
+odpowiednie do skali naszego biznesu.
+01:02 I wreszcie, to zrozumienie
+pomaga nam uniknąć typowych pułapek.
+01:06 Widziałem wiele projektów, gdzie firmy próbowały
+zaimplementować zbyt skomplikowane rozwiązania,
+01:11 nie rozumiejąc, że podobne efekty
+można osiągnąć znacznie prostszymi metodami.
+01:15 Przyjrzymy się dzisiaj trzem
+typowym architekturom AI w produktach cyfrowych.
+01:18 Zobaczymy systemy rekomendacyjne,
+które wszyscy znamy ze sklepów internetowych.
+01:23 Przeanalizujemy,
+jak działają aplikacje oparte o modele językowe,
+01:26 takie jak ChatGPT i wreszcie spojrzymy na systemy
+wspomagające pracę agentów obsługi klienta.
+01:32 Co ciekawe, mimo że każde
+z tych zastosowań wydaje się zupełnie inne,
+01:36 wszystkie dzielą
+pewne wspólne elementy architektoniczne.
+01:39 To trochę jak z samochodami.
+01:41 Czy to miejskie auto, czy luksusowa limuzyna,
+podstawowe zasady działania są podobne.
+01:46 Różnica leży w szczegółach implementacji
+01:49 i stopniu zaawansowania
+poszczególnych komponentów.
+01:53 Zacznijmy od systemów rekomendacyjnych,
+01:56 bo to prawdopodobnie najczęściej
+spotykane zastosowanie AI w produktach cyfrowych.
+02:01 Spójrzmy na ten diagram.
+02:02 Może wyglądać prosto,
+ale kryje się za nim sporo ciekawej logiki.
+02:06 Wyobraźcie sobie
+typowy sklep internetowy z butami.
+02:09 Użytkownik wchodzi na stronę
+i zaczyna przeglądać produkty.
+02:13 Każda jego interakcja,
+kliknięcie w produkt, przewiniecie strony,
+02:17 dodanie do koszyka,
+jest zapisywana w bazie danych.
+02:20 System zbiera informacje
+nie tylko o tym, co kupiliśmy,
+02:24 ale też czym się interesowaliśmy,
+jak długo oglądaliśmy dany produkt,
+02:28 w jakiej kolejności przeglądaliśmy rzecz.
+02:31 Przyjrzyjmy się bliżej,
+jak naprawdę działa system rekomendacyjny.
+02:34 Na diagramie widzimy uproszczony schemat,
+02:37 ale pod spodem
+kryje się kilka istotnych elementów,
+02:39 które warto zrozumieć,
+planując takie rozwiązanie.
+02:42 Pierwsza rzecz to zbieranie danych.
+02:44 Nasz system musi śledzić dwa rodzaje informacji.
+02:46 Bezpośrednie akcje użytkownika,
+co kliknął, co kupił, co dodał do koszyka.
+02:51 Informacje kontekstowe,
+jak długo patrzył na produkt,
+02:54 o jakiej porze dnia robi zakupy,
+z jakiego urządzenia korzysta.
+02:58 Te wszystkie dane muszą być
+gdzieś przechowywane i przetwarzane.
+03:01 Mówimy o setkach lub tysiącach
+interakcji dziennie dla każdego użytkownika.
+03:07 Dlatego potrzebujemy przynajmniej bazy danych
+do przechowywania historii ich zachowań,
+03:12 systemu, który przetwarza te dane na bieżąco,
+03:16 miejsca do przechowywania
+już wyliczonych rekomendacji.
+03:20 Sam model rekomendacyjny
+zazwyczaj składa się z kilku części.
+03:24 Jedna część szuka podobnych użytkowników.
+03:26 Jeśli ktoś kupuje podobne rzeczy jak Ty,
+pewnie spodoba Ci się to,
+03:30 co on ostatnio kupił.
+03:32 Druga analizuje same produkty.
+03:34 Jeśli oglądasz czarne szpilki,
+pokażemy Ci pasującą czarną torebkę.
+03:39 Trzecia decyduje,
+co i kiedy pokazać.
+03:42 Może w piątek wieczorem lepiej zadziałają
+inne rekomendacje niż w poniedziałek rano.
+03:47 To wszystko musi działać szybko.
+03:49 Nikt nie będzie czekał
+5 sekund na załadowanie strony.
+03:52 Dlatego większość rekomendacji
+jest przeliczana z wyprzedzeniem,
+03:56 a system tylko wybiera
+odpowiednie w danym momencie.
+03:59 Co ciekawe, wiele firm popełnia ten sam błąd.
+04:02 Próbują od razu zbudować
+zaawansowany system jak Netflix czy Amazon.
+04:07 A prawda jest taka,
+że można zacząć od prostszych rozwiązań.
+04:11 Pokazywanie produktów często kupowanych razem,
+04:14 rekomendowanie rzeczy
+popularnych w danej kategorii
+04:17 czy sugerowanie podobnych produktów
+na podstawie cech jak kolor czy styl.
+04:22 Dopiero gdy te podstawowe mechanizmy
+04:24 działają dobrze
+i mamy wystarczająco dużo danych,
+04:28 warto pomyśleć
+o bardziej zaawansowanych rozwiązaniach.
+04:31 Ale prawdziwa magia dzieje się
+w sposobie prezentacji tych rekomendacji.
+04:35 System nie tylko wybiera,
+co pokazać, ale też kiedy i jak.
+04:39 Może np. zauważyć,
+04:40 że konkretny użytkownik chętnie reaguje
+04:43 na rekomendacje pokazywane
+na dole strony produktowej niż w mailingu.
+04:47 Albo że lepiej odpowiada na sugestie w stylu
+inni kupili również niż specjalnie dla Ciebie.
+04:52 Teraz przyjrzyjmy się
+kolejnemu typowi architektury AI.
+04:55 Systemowi wspomagającemu
+pracę agentów obsługi klienta.
+04:58 To ciekawy przykład, bo pokazuje jak AI
+może wspierać ludzi zamiast ich zastępować.
+05:03 Na diagramie widzimy przepływ,
+05:05 który zaczyna się
+od użytkownika zgłaszającego problem.
+05:08 Może to być kwestia rezerwacji,
+reklamacja czy pytanie o produkt.
+05:12 Te informacje wraz z danymi użytkowniku,
+jego historią zakupów,
+05:17 poprzednimi interakcjami,
+trafiają do aplikacji.
+05:20 Aplikacja przekazuje te dane do modelu AI,
+który analizuje pod kilkoma kątami.
+05:25 Po pierwsze ocenia sentyment użytkownika,
+05:27 czy jest denerwowany,
+zadowolony czy neutralny.
+05:30 Następnie analizuje kontekst sprawy,
+05:33 czy to pilne,
+jakie są potencjalne implikacje.
+05:36 Następnie sprawdza
+podobne przypadki z przeszłości,
+05:40 jak były rozwiązywane i z jakim skutkiem.
+05:43 To, co otrzymuje agent obsługi,
+to nie samo zgłoszenie,
+05:47 ale cały pakiet przydatnych informacji.
+05:49 Sugerowane rozwiązania
+bazujące na podobnych przypadkach,
+05:52 proponowana kwota rekompensaty,
+jeśli sytuacja tego wymaga,
+05:56 rekomendowane miejsca do relokacji
+w przypadku problemów z rezerwacją,
+06:01 wskazówki dotyczące tone of voice w odpowiedzi.
+06:05 Kluczowe jest to,
+że system nie podejmuje decyzji,
+06:08 a automatycznie dostarcza rekomendacje,
+06:10 ale to człowiek decyduje,
+czy i jak z nich skorzystać.
+06:13 To jak mądry asystent, który przygotował
+całe potrzebne zaplecze informacyjne,
+06:17 ale ostateczną decyzję
+zostawia doświadczonemu agentowi.
+06:22 Taka architektura ma kilka istotnych zalet.
+06:24 Przyspiesza pracę agentów,
+nie muszą sami szukać wszystkich informacji.
+06:29 Zapewnia spójność obsługi.
+06:31 Podobne przypadki obejmują podobne rekomendacje.
+06:34 Pozwala na ciągłe uczenie się systemu.
+06:37 Każda decyzja za agenta zasila bazę wiedzy
+i wreszcie redukuje stres agentów,
+06:42 mają wsparcie w podejmowaniu trudnych decyzji.
+06:45 To świetny przykład tego, jak AI
+może być wykorzystane nie do zastąpienia ludzi,
+06:49 ale do uczynienia ich pracy
+bardziej efektywną i satysfakcjonującą.
+06:53 A teraz aplikacja,
+która pomaga nauczycielom w tworzeniu kursów.
+06:56 To świetny przykład tego, jak można wykorzystać
+możliwości modeli językowych w praktyczny sposób.
+07:02 Na diagramie widzimy pozornie prosty przepływ,
+ale diabeł tkwi w szczegółach.
+07:06 Zacznijmy od początku.
+07:07 Nauczyciel wchodzi do aplikacji
+i wypełnia formularz.
+07:10 Ale nie jest to zwykły formularz.
+07:12 Zbiera on kluczowe informacje
+potrzebne do stworzenia dobrego kursu.
+07:15 Temat kursu,
+poziom zaawansowania uczniów,
+07:19 przewidywany czas trwania,
+cele edukacyjne, które chcemy osiągnąć,
+07:22 styl nauczania, który preferujemy.
+07:24 Aplikacja bierze te informacje i,
+to jest kluczowy moment,
+07:28 przekształca je
+w przemyślany prompt dla Chat GPT.
+07:32 To nie jest
+proste przekazanie tekstu użytkownika.
+07:35 Aplikacja dodaje szereg istotnych elementów.
+07:37 Zasady pedagogiczne,
+sprawdzone struktury lekcji,
+07:41 wymagania dotyczące formatowania materiałów,
+ograniczenia czasowe dla poszczególnych modułów.
+07:46 Można powiedzieć,
+że aplikacja działa jak doświadczony metodyk,
+07:49 który wie, jakie pytania zadać AI,
+07:51 żeby otrzymać
+naprawdę użyteczny materiał edukacyjny.
+07:55 Chat GPT generuje strukturę kursu,
+ale to znowu nie koniec procesu.
+07:59 Aplikacja analizuje otrzymaną odpowiedź,
+sprawdza, czy spełnia wszystkie założenia,
+08:04 formatuje ją w czytelny sposób
+i prezentuje nauczycielowi.
+08:08 Co ciekawe,
+cały ten system uczy się z czasem.
+08:12 Może zauważyć,
+że pewne typy promptów generują lepsze rezultaty,
+08:15 że określone struktury kursu
+są częściej wykorzystywane,
+08:18 że niektórzy nauczyciele
+preferują konkretny styl materiałów.
+08:22 To pokazuje kluczową rzecz
+w projektowaniu aplikacji opartych o Chat GPT.
+08:27 Sam model językowy to tylko część rozwiązania.
+08:30 Równie ważna jest warstwa pośrednia,
+08:33 która wie,
+jak efektywnie komunikować się z modelem
+08:36 i jak przekształcić
+surowe dane w użyteczny produkt końcowy.
+08:39 To, co widzicie na ekranie,
+to nie jest zwykłe zapytanie do Chata GPT.
+08:44 To precyzyjnie skonstruowana instrukcja
+w poprzedniej aplikacji,
+08:47 która musi spełnić dwa główne cele.
+08:49 Po pierwsze, musi zapewnić
+wysoką jakość i przewidywalność wyników.
+08:54 Nie możemy sobie pozwolić na to,
+aby AI raz generowało świetny plan kursu,
+08:58 a innym razem coś kompletnie nieprzydatnego.
+09:00 To dlatego prompt jest tak rozbudowany
+i zawiera tak szczegółowe instrukcje.
+09:04 Po drugie,
+i to jest często pomijane przez początkujących,
+09:07 musi generować
+odpowiedzi w ściśle określonym formacie.
+09:11 Czemu to takie ważne?
+09:12 Bo te odpowiedzi będą później
+przetwarzane automatycznie przez naszą aplikację.
+09:17 To trochę jak z formularzem podatkowym.
+09:19 Nie możesz wpisać danych, gdzie chcesz.
+09:22 Muszą być w odpowiednich polach,
+żeby system je zrozumiał.
+09:25 Spójrzcie na strukturę tego promptu.
+09:27 Mamy tu precyzyjnie zdefiniowane pola wejściowe.
+09:30 Target input criteria,
+topic input criteria itd.
+09:35 Każde z nich zostanie zastąpione
+rzeczywistymi danymi z formularza.
+09:39 Ale co ważniejsze,
+prompt zawiera też dokładne instrukcje,
+09:43 jak te dane mają być przetworzone
+i w jakim formacie mają wrócić do aplikacji.
+09:46 To jest właśnie ten moment,
+gdzie sztuka tworzenia aplikacji AI
+09:50 spotyka się z inżynierią oprogramowania.
+09:52 Możesz mieć najlepszy model AI na świecie,
+09:54 ale jeśli nie potrafisz
+precyzyjnie kontrolować jego wyjścia
+09:58 i efektywnie integrować go z resztą aplikacji,
+końcowy produkt nie będzie użyteczny.
+10:03 Do tego właśnie dobrze zaprojektowany prompt
+to nie tylko lista życzeń czy instrukcji,
+10:07 to precyzyjny interfejs
+między światem swobodnej generacji AI,
+10:11 a uporządkowanym światem aplikacji biznesowej.
+10:14 Tutaj widzicie świetny przykład tego,
+jak może ewoluować architektura AI w produkcie.
+10:19 To o czym wcześniej mówiliśmy,
+prosty system promptowania Chat GPT
+10:23 może być rozbudowany
+o znacznie bardziej zaawansowane funkcje.
+10:27 Spójrzcie na ten diagram.
+10:29 Widzimy tu coś, co nazywamy RAG,
+Retrieval Augmented Generation.
+10:33 To skomplikowana nazwa na coś bardzo praktycznego.
+10:36 System, który przed generowaniem odpowiedzi
+sprawdza własną bazę wiedzy.
+10:40 W tym przypadku bazę sprawdzonych
+metod nauczania i materiałów edukacyjnych.
+10:44 To trochę jak różnica między nauczycielem,
+który zna tylko podstawowy program,
+10:49 a takim, który ma dostęp
+do całej biblioteki materiałów
+10:52 i doświadczeń innych pedagogów.
+10:54 Model AI nie opiera się
+już tylko na swojej wrodzonej wiedzy,
+10:58 ale aktywnie korzysta
+z konkretnych, sprawdzonych materiałów.
+11:01 Co więcej,
+system nie działa w próżni.
+11:03 Zbiera dane o tym,
+jak uczniowie radzą sobie z materiałem,
+11:06 jakie podejścia działają najlepiej,
+gdzie pojawiają się problemy.
+11:09 Te informacje są wykorzystywane
+do ciągłego doskonalenia generowanych treści.
+11:15 To pokazuje ważną zasadę w rozwoju produktów AI.
+11:17 Możesz zacząć od prostego rozwiązania,
+11:20 ale architektura powinna być zaprojektowana
+z myślą o przyszłej rozbudowie.
+11:25 Czasem prosta integracja z Chatem GPT
+11:27 to dopiero pierwszy krok w budowie
+znacznie bardziej zaawansowanego ekosystemu.
+11:33 Podsumujmy teraz,
+jak w praktyce działa AI w produktach cyfrowych.
+11:37 Ten diagram pokazuje uniwersalny cykl,
+który występuje w prawie każdym rozwiązaniu AI,
+11:42 niezależnie czy mówimy o systemie rekomendacji,
+Chatbocie czy asystencie dla obsługi klienta.
+11:47 Wszystko zaczyna się od użytkownika,
+który wchodzi w interakcję z interfejsem produktu.
+11:51 Może to być przeglądanie produktu,
+zadawanie pytań czy zgłaszanie problemu.
+11:55 Każda taka interakcja jest cennym źródłem danych.
+11:58 Te dane trafiają do bazy danych.
+12:00 To nasz magazyn wiedzy o zachowaniach,
+preferencjach i potrzebach użytkowników.
+12:05 Ale same dane to za mało.
+12:07 Potrzebujemy czegoś,
+co przekształci je w użyteczne informacje.
+12:10 I tu wkracza model AI.
+12:12 Analizuje zebrane dane
+i na ich podstawie podpowiada,
+12:15 jak dostosować interfejs
+dla konkretnego użytkownika.
+12:19 Może to być lista rekomendowanych produktów,
+12:22 spersonalizowana odpowiedź na pytanie
+czy sugestia dla agenta obsługi klienta.
+12:27 Co najważniejsze,
+to nie jest proces jednostronny.
+12:30 System nieustannie się uczy.
+12:32 Każda nowa interakcja zasila bazę danych,
+12:35 pozwalając modelowi AI coraz lepiej rozumieć
+i przewidywać potrzeby użytkowników.
+12:40 To właśnie dlatego
+mówimy o uczących się produktach.
+12:43 Z każdą interakcją stają się trochę mądrzejsze
+i lepiej dopasowane do potrzeb użytkowników.
+12:50 Niezależnie od konkretnego zastosowania,
+12:52 ten podstawowy cykl zbierania danych, analizy
+i dostosowywania interfejsu, pozostaje ten sam.

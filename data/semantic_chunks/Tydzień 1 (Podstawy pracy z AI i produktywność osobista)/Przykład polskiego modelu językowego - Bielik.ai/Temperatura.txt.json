@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Przykład polskiego modelu językowego - Bielik.ai",
+    "video_name": "Temperatura.txt",
+    "chunks_number": 2,
+    "segments_source_count": 18
+  },
+  "chunking_config": {
+    "initial_segments": 18,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "Jak przeanalizujecie sobie odpowiedź, którą wygenerował nam teraz Bielik, zauważycie, że czasami on realizuje pewne zadania trochę bardziej odważnie, dobiera słowa takie bardziej odważne, czasami da jakiś slogan, który bym powiedział jest taki bardzo mocno konwersyjny, więc ta odwaga to jest właśnie element, że temperatura była domyślna 0.8. Czym zatem jest temperatura? Temperatura jest parametrem kontrolującym, jak bardzo model jest odważny w wyborze danego słownictwa. Więc jeśli temperatura jest niska, w okolicach 0-0.2, to powoduje, że on dobiera bardzo standardowe zestawy słów. Jeślibyśmy go poprosili np. o opis jesieni, to wtedy by używał pewnie spadających liści, jabłek, opisów kasztanów. Kiedy zwiększylibyśmy temperaturę, to wtedy byłby bardziej odważny i wybierałby słowa, które nie są oczywiste. Czyli np. jesień pachnąca bursztynowym kolorem albo coś, co rzadko występuje w zbiorach trenujących. Czasami się mówi, że temperatura jest kreatywnością modelu. Nie do końca, ale czasami teksty kreatywne są bardzo odważne i to połączenie jest właśnie takie trafne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 34.0,
+          "text": "Jak przeanalizujecie sobie odpowiedź, którą wygenerował nam teraz Bielik, zauważycie, że czasami on realizuje pewne zadania trochę bardziej odważnie, dobiera słowa takie bardziej odważne, czasami da jakiś slogan, który bym powiedział jest taki bardzo mocno konwersyjny, więc ta odwaga to jest właśnie element, że temperatura była domyślna 0.8."
+        },
+        {
+          "start_seconds": 34.0,
+          "end_seconds": 36.0,
+          "text": "Czym zatem jest temperatura?"
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 45.0,
+          "text": "Temperatura jest parametrem kontrolującym, jak bardzo model jest odważny w wyborze danego słownictwa."
+        },
+        {
+          "start_seconds": 45.0,
+          "end_seconds": 54.0,
+          "text": "Więc jeśli temperatura jest niska, w okolicach 0-0.2, to powoduje, że on dobiera bardzo standardowe zestawy słów."
+        },
+        {
+          "start_seconds": 54.0,
+          "end_seconds": 65.0,
+          "text": "Jeślibyśmy go poprosili np. o opis jesieni, to wtedy by używał pewnie spadających liści, jabłek, opisów kasztanów."
+        },
+        {
+          "start_seconds": 65.0,
+          "end_seconds": 73.0,
+          "text": "Kiedy zwiększylibyśmy temperaturę, to wtedy byłby bardziej odważny i wybierałby słowa, które nie są oczywiste."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 81.0,
+          "text": "Czyli np. jesień pachnąca bursztynowym kolorem albo coś, co rzadko występuje w zbiorach trenujących."
+        },
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 86.0,
+          "text": "Czasami się mówi, że temperatura jest kreatywnością modelu."
+        },
+        {
+          "start_seconds": 86.0,
+          "end_seconds": 94.0,
+          "text": "Nie do końca, ale czasami teksty kreatywne są bardzo odważne i to połączenie jest właśnie takie trafne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:34",
+      "end_time": "00:03:01",
+      "text": "Spróbujmy zatem w praktyce, jak możemy za pomocą LM Studio zmienić taką temperaturę. W prawej stronie ekranu, tam gdzie wpisywaliśmy prompt systemowy, czyli teraz jesteśmy w zakładce „kontekst”, mamy jeszcze drugą zakładkę „model” i tam możemy właśnie za pomocą suwaka zmniejszyć tę temperaturę. Była ona, tak jak powiedziałem, domyślnie ustawiona na 0,8. Teraz zmieniamy ją na wartość całkowicie 0. Możemy usunąć naszą ostatnią odpowiedź i spróbować poprosić duży model językowy, żeby jeszcze raz wygenerował opis. Zauważcie, że ten opis właśnie nie ma teraz śródtytułów. Bardzo on przypomina nam taką kartę produktów w sklepie, więc jest nazwa produktu, później jest opis, składniki. Też ten tekst jest dużo krótszy i bym powiedział, jest taki bardzo mocno zbliżony do takich tradycyjnych tekstów w sklepach internetowych. Więc my poprosiliśmy go, żeby nasz model był mniej odważny i jak widać, tak on właśnie zrealizował to zadanie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 101.0,
+          "text": "Spróbujmy zatem w praktyce, jak możemy za pomocą LM Studio zmienić taką temperaturę."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 118.0,
+          "text": "W prawej stronie ekranu, tam gdzie wpisywaliśmy prompt systemowy, czyli teraz jesteśmy w zakładce „kontekst”, mamy jeszcze drugą zakładkę „model” i tam możemy właśnie za pomocą suwaka zmniejszyć tę temperaturę."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 126.0,
+          "text": "Była ona, tak jak powiedziałem, domyślnie ustawiona na 0,8."
+        },
+        {
+          "start_seconds": 126.0,
+          "end_seconds": 131.0,
+          "text": "Teraz zmieniamy ją na wartość całkowicie 0."
+        },
+        {
+          "start_seconds": 131.0,
+          "end_seconds": 152.0,
+          "text": "Możemy usunąć naszą ostatnią odpowiedź i spróbować poprosić duży model językowy, żeby jeszcze raz wygenerował opis."
+        },
+        {
+          "start_seconds": 152.0,
+          "end_seconds": 157.0,
+          "text": "Zauważcie, że ten opis właśnie nie ma teraz śródtytułów."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 165.0,
+          "text": "Bardzo on przypomina nam taką kartę produktów w sklepie, więc jest nazwa produktu, później jest opis, składniki."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 176.0,
+          "text": "Też ten tekst jest dużo krótszy i bym powiedział, jest taki bardzo mocno zbliżony do takich tradycyjnych tekstów w sklepach internetowych."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 181.0,
+          "text": "Więc my poprosiliśmy go, żeby nasz model był mniej odważny i jak widać, tak on właśnie zrealizował to zadanie."
+        }
+      ]
+    }
+  ]
+}

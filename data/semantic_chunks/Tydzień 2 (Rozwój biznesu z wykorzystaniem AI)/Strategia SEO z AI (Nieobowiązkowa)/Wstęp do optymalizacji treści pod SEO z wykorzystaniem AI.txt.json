@@ -1,0 +1,1382 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Strategia SEO z AI (Nieobowiązkowa)",
+    "video_name": "Wstęp do optymalizacji treści pod SEO z wykorzystaniem AI.txt",
+    "chunks_number": 22,
+    "segments_source_count": 224
+  },
+  "chunking_config": {
+    "initial_segments": 224,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 88.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:28",
+      "text": "Cześć, bardzo miło mi Was tu widzieć. Będziemy dzisiaj rozmawiali o czymś, co jest bardzo bliskie mojemu sercu, czyli zastosowaniu AI w SEO, w pozycjonowaniu, w działaniach organicznych, które mają na celu to, żebyśmy jak najwyżej pojawiali się w Google. Ale żeby pojawiać się wyżej w Google, trzeba po prostu sobie na to zasłużyć. Jak najlepiej dostosowując treści pod użytkownika. Właśnie na tym dzisiaj skupię się, opowiadając Wam, jak wykorzystać te świetne narzędzia, jakie dysponują ogromną ilością danych i możliwościami kreowania dla nas pewnych treści, właśnie po to, aby otrzymać efekt końcowy w postaci widoczności, która przekłada się na ruch na naszej stronie, który znowu ten ruch przekłada się na sprzedaż. Na pewno najbardziej nam zależy na tym ostatnim, więc cała ta linia optymalizacji musi być spójna. Ja nazywam się Krzysiek Marzec, SEO zajmuję się od 2005 roku i widziałem już różne rewolucje, ale wydaje mi się, że największe możliwości i takie największe zmiany i potężne narzędzia, które trafiają w ręce specjalistów SEO, właśnie obserwujemy teraz i masz szansę być na bieżąco z nimi, masz szansę rozwiązywać pewne problemy, które wcześniej zajmowały nam wiele godzin pracy, momentalnie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "Cześć, bardzo miło mi Was tu widzieć."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 22.0,
+          "text": "Będziemy dzisiaj rozmawiali o czymś, co jest bardzo bliskie mojemu sercu, czyli zastosowaniu AI w SEO, w pozycjonowaniu, w działaniach organicznych, które mają na celu to, żebyśmy jak najwyżej pojawiali się w Google."
+        },
+        {
+          "start_seconds": 22.0,
+          "end_seconds": 28.0,
+          "text": "Ale żeby pojawiać się wyżej w Google, trzeba po prostu sobie na to zasłużyć."
+        },
+        {
+          "start_seconds": 28.0,
+          "end_seconds": 31.0,
+          "text": "Jak najlepiej dostosowując treści pod użytkownika."
+        },
+        {
+          "start_seconds": 31.0,
+          "end_seconds": 55.0,
+          "text": "Właśnie na tym dzisiaj skupię się, opowiadając Wam, jak wykorzystać te świetne narzędzia, jakie dysponują ogromną ilością danych i możliwościami kreowania dla nas pewnych treści, właśnie po to, aby otrzymać efekt końcowy w postaci widoczności, która przekłada się na ruch na naszej stronie, który znowu ten ruch przekłada się na sprzedaż."
+        },
+        {
+          "start_seconds": 55.0,
+          "end_seconds": 62.0,
+          "text": "Na pewno najbardziej nam zależy na tym ostatnim, więc cała ta linia optymalizacji musi być spójna."
+        },
+        {
+          "start_seconds": 62.0,
+          "end_seconds": 88.0,
+          "text": "Ja nazywam się Krzysiek Marzec, SEO zajmuję się od 2005 roku i widziałem już różne rewolucje, ale wydaje mi się, że największe możliwości i takie największe zmiany i potężne narzędzia, które trafiają w ręce specjalistów SEO, właśnie obserwujemy teraz i masz szansę być na bieżąco z nimi, masz szansę rozwiązywać pewne problemy, które wcześniej zajmowały nam wiele godzin pracy, momentalnie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 88.0,
+      "end_seconds": 176.0,
+      "start_time": "00:01:28",
+      "end_time": "00:02:56",
+      "text": "Masz szansę zastosować automatyzacje, które pozwolą Ci się skupić na rzeczach, na które może wcześniej nie było czasu. Jednym z takich problemów jest to, jak chcemy przygotować treści dla użytkownika. Bardzo często czytając jakieś poradniki na temat pozycjonowania, dowiesz się, że treść to jeden z bardzo ważnych elementów całego procesu pozycjonowania, ale te opisy są dosyć ogólne. Dowiesz się na przykład, że trzeba tworzyć dobre treści pod użytkowników. Dzisiaj zadamy sobie pytanie, co to właściwie znaczy? Co to jest dobra treść dla użytkownika? Myślę, że łatwo pomyśleć, żeby postawić się w takiej sytuacji tego użytkownika. Ja niedawno musiałem dokonać wielu zakupów prezentów i często nie wiedziałem nic na temat danego produktu, który był wymarzonym produktem dla innej osoby. Aby nie popełnić błędów, szukam informacji na temat tego produktu. Zastanawiam się oczywiście też nad różnymi rzeczami. Czy to dotrze na czas? Czy to jest na pewno dobry produkt dla danej grupy wiekowej? Czy ta gra jest na pewno okej dla dwunastolatka? I poszukuję takich informacji. Teraz wyobraź sobie, że wpisujesz słowo kluczowe w Google, dostajesz stronę internetową i tam jest tylko produkt. Jest jego opis, nie ma tych informacji, szukasz informacji o tzw. PEGI, czyli dla kogo jest ta gra, dostajesz ogólną informację 16+.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 97.0,
+          "text": "Masz szansę zastosować automatyzacje, które pozwolą Ci się skupić na rzeczach, na które może wcześniej nie było czasu."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 101.0,
+          "text": "Jednym z takich problemów jest to, jak chcemy przygotować treści dla użytkownika."
+        },
+        {
+          "start_seconds": 101.0,
+          "end_seconds": 114.0,
+          "text": "Bardzo często czytając jakieś poradniki na temat pozycjonowania, dowiesz się, że treść to jeden z bardzo ważnych elementów całego procesu pozycjonowania, ale te opisy są dosyć ogólne."
+        },
+        {
+          "start_seconds": 114.0,
+          "end_seconds": 118.0,
+          "text": "Dowiesz się na przykład, że trzeba tworzyć dobre treści pod użytkowników."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 122.0,
+          "text": "Dzisiaj zadamy sobie pytanie, co to właściwie znaczy?"
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 124.0,
+          "text": "Co to jest dobra treść dla użytkownika?"
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 130.0,
+          "text": "Myślę, że łatwo pomyśleć, żeby postawić się w takiej sytuacji tego użytkownika."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 141.0,
+          "text": "Ja niedawno musiałem dokonać wielu zakupów prezentów i często nie wiedziałem nic na temat danego produktu, który był wymarzonym produktem dla innej osoby."
+        },
+        {
+          "start_seconds": 141.0,
+          "end_seconds": 145.0,
+          "text": "Aby nie popełnić błędów, szukam informacji na temat tego produktu."
+        },
+        {
+          "start_seconds": 145.0,
+          "end_seconds": 148.0,
+          "text": "Zastanawiam się oczywiście też nad różnymi rzeczami."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 150.0,
+          "text": "Czy to dotrze na czas?"
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 153.0,
+          "text": "Czy to jest na pewno dobry produkt dla danej grupy wiekowej?"
+        },
+        {
+          "start_seconds": 153.0,
+          "end_seconds": 156.0,
+          "text": "Czy ta gra jest na pewno okej dla dwunastolatka?"
+        },
+        {
+          "start_seconds": 156.0,
+          "end_seconds": 159.0,
+          "text": "I poszukuję takich informacji."
+        },
+        {
+          "start_seconds": 159.0,
+          "end_seconds": 166.0,
+          "text": "Teraz wyobraź sobie, że wpisujesz słowo kluczowe w Google, dostajesz stronę internetową i tam jest tylko produkt."
+        },
+        {
+          "start_seconds": 166.0,
+          "end_seconds": 176.0,
+          "text": "Jest jego opis, nie ma tych informacji, szukasz informacji o tzw. PEGI, czyli dla kogo jest ta gra, dostajesz ogólną informację 16+."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 176.0,
+      "end_seconds": 262.0,
+      "start_time": "00:02:56",
+      "end_time": "00:04:22",
+      "text": "Skończy się płaczem dziecka, bo to jednak nie dla niego. A może jest tam opcja, która pozwoli na obniżenie tych wymagań wiekowych. Być może chodzi o mikrotransakcje, które da się wyłączyć. A być może chodzi o to, że jest tam przemoc, na którą takie dziecko nie powinno być w ogóle wystawione. Masz dodatkowe pytania. I teraz pytanie, czy ten opis danej gry, który jest w sklepie internetowym, był wystarczającym poradnikiem? Pewnie pójdziesz dalej. Będziesz chciała, chciał sprawdzić opis tej gry na YouTube, jakieś recenzje. Być może inny rodzic wypowie się, czy ta gra jest odpowiednia dla dziecka. I to jest nasze poszukiwanie. My teraz chcemy trochę skrócić tę podróż dla użytkownika i od razu powitać go na naszej stronie jak najlepszą treścią. Taką, która, i tu uwaga, rozwiązuje po prostu jego czy jej problem. Ale żeby od tego zacząć, my musimy w ogóle mieć te treści, bo możesz zadać sobie pytanie, czy treści, które posiadasz, Google w ogóle widzi? Ten proces odkrywania treści przez Google nazywamy crawlowaniem i indeksowaniem. Crawlowanie to po prostu przemierzanie przez roboty Google'a Internetu, znajdowanie stron i właśnie pojawia się pewna decyzja, czy wrzucamy to do bazy danych, którą mogą przeglądać użytkownicy, czyli indeksujemy te wyniki, czy jednak dana strona na to nie zasługuje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 179.0,
+          "text": "Skończy się płaczem dziecka, bo to jednak nie dla niego."
+        },
+        {
+          "start_seconds": 179.0,
+          "end_seconds": 185.0,
+          "text": "A może jest tam opcja, która pozwoli na obniżenie tych wymagań wiekowych."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 188.0,
+          "text": "Być może chodzi o mikrotransakcje, które da się wyłączyć."
+        },
+        {
+          "start_seconds": 188.0,
+          "end_seconds": 194.0,
+          "text": "A być może chodzi o to, że jest tam przemoc, na którą takie dziecko nie powinno być w ogóle wystawione."
+        },
+        {
+          "start_seconds": 194.0,
+          "end_seconds": 196.0,
+          "text": "Masz dodatkowe pytania."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 204.0,
+          "text": "I teraz pytanie, czy ten opis danej gry, który jest w sklepie internetowym, był wystarczającym poradnikiem?"
+        },
+        {
+          "start_seconds": 204.0,
+          "end_seconds": 206.0,
+          "text": "Pewnie pójdziesz dalej."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 211.0,
+          "text": "Będziesz chciała, chciał sprawdzić opis tej gry na YouTube, jakieś recenzje."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 215.0,
+          "text": "Być może inny rodzic wypowie się, czy ta gra jest odpowiednia dla dziecka."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 217.0,
+          "text": "I to jest nasze poszukiwanie."
+        },
+        {
+          "start_seconds": 217.0,
+          "end_seconds": 224.0,
+          "text": "My teraz chcemy trochę skrócić tę podróż dla użytkownika i od razu powitać go na naszej stronie jak najlepszą treścią."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 231.0,
+          "text": "Taką, która, i tu uwaga, rozwiązuje po prostu jego czy jej problem."
+        },
+        {
+          "start_seconds": 231.0,
+          "end_seconds": 240.0,
+          "text": "Ale żeby od tego zacząć, my musimy w ogóle mieć te treści, bo możesz zadać sobie pytanie, czy treści, które posiadasz, Google w ogóle widzi?"
+        },
+        {
+          "start_seconds": 240.0,
+          "end_seconds": 245.0,
+          "text": "Ten proces odkrywania treści przez Google nazywamy crawlowaniem i indeksowaniem."
+        },
+        {
+          "start_seconds": 245.0,
+          "end_seconds": 262.0,
+          "text": "Crawlowanie to po prostu przemierzanie przez roboty Google'a Internetu, znajdowanie stron i właśnie pojawia się pewna decyzja, czy wrzucamy to do bazy danych, którą mogą przeglądać użytkownicy, czyli indeksujemy te wyniki, czy jednak dana strona na to nie zasługuje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 262.0,
+      "end_seconds": 347.0,
+      "start_time": "00:04:22",
+      "end_time": "00:05:47",
+      "text": "Powodów braku indeksacji może być bardzo dużo, ale właśnie jednym z najważniejszych powodów jest coś, co mówi o jakości tej treści. Czy ona coś faktycznie wnosi do tego indeksu Google'a, do tej bazy danych, czy ona będzie później pomagała użytkownikom. Google ma wiele sposobów w swoim algorytmie, żeby oceniać przydatność tej treści i wiemy np. o tym, że nawet w reklamach Google Ads mamy taki składnik wyniku jakości, który nam podpowiada, czy dana strona, jako strona docelowa w kampanii, w reklamie, jest dobra pod kątem jakości dla naszych użytkowników. Idąc dalej tym tropem, możemy pomyśleć, ok, ale ja nawet nie wiem, na jaki temat pisać treść. Mam kategorie, mam produkty. Czego właściwie jeszcze ode mnie wymaga Google? No właśnie niczego. Ale możesz zyskać znacznie więcej ruchu i widoczności, stosując pewne drobne zabiegi SEO, czyli tworząc treści poradnikowe, tworząc treści, które oprócz tego, że mają coś pokazać, dany produkt, tak jak jest to w kategorii sklepu, czy na przykład w jakimś opisie i to dotyczy wszystkich stron, bo przecież na stronie B2B też jest opisana dana usługa, musimy pomyśleć o krok dalej. Jak nasz użytkownik może poszukiwać naszych produktów? Co wpisuje w Google? Może nie tylko nazwę tego produktu, na przykład system CRM, ale ma jakiś problem, na przykład jak zarządzać przychodzącymi leadami?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 271.0,
+          "text": "Powodów braku indeksacji może być bardzo dużo, ale właśnie jednym z najważniejszych powodów jest coś, co mówi o jakości tej treści."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 278.0,
+          "text": "Czy ona coś faktycznie wnosi do tego indeksu Google'a, do tej bazy danych, czy ona będzie później pomagała użytkownikom."
+        },
+        {
+          "start_seconds": 278.0,
+          "end_seconds": 297.0,
+          "text": "Google ma wiele sposobów w swoim algorytmie, żeby oceniać przydatność tej treści i wiemy np. o tym, że nawet w reklamach Google Ads mamy taki składnik wyniku jakości, który nam podpowiada, czy dana strona, jako strona docelowa w kampanii, w reklamie, jest dobra pod kątem jakości dla naszych użytkowników."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 303.0,
+          "text": "Idąc dalej tym tropem, możemy pomyśleć, ok, ale ja nawet nie wiem, na jaki temat pisać treść."
+        },
+        {
+          "start_seconds": 303.0,
+          "end_seconds": 305.0,
+          "text": "Mam kategorie, mam produkty."
+        },
+        {
+          "start_seconds": 305.0,
+          "end_seconds": 308.0,
+          "text": "Czego właściwie jeszcze ode mnie wymaga Google?"
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 310.0,
+          "text": "No właśnie niczego."
+        },
+        {
+          "start_seconds": 310.0,
+          "end_seconds": 334.0,
+          "text": "Ale możesz zyskać znacznie więcej ruchu i widoczności, stosując pewne drobne zabiegi SEO, czyli tworząc treści poradnikowe, tworząc treści, które oprócz tego, że mają coś pokazać, dany produkt, tak jak jest to w kategorii sklepu, czy na przykład w jakimś opisie i to dotyczy wszystkich stron, bo przecież na stronie B2B też jest opisana dana usługa, musimy pomyśleć o krok dalej."
+        },
+        {
+          "start_seconds": 334.0,
+          "end_seconds": 337.0,
+          "text": "Jak nasz użytkownik może poszukiwać naszych produktów?"
+        },
+        {
+          "start_seconds": 337.0,
+          "end_seconds": 338.0,
+          "text": "Co wpisuje w Google?"
+        },
+        {
+          "start_seconds": 338.0,
+          "end_seconds": 347.0,
+          "text": "Może nie tylko nazwę tego produktu, na przykład system CRM, ale ma jakiś problem, na przykład jak zarządzać przychodzącymi leadami?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 347.0,
+      "end_seconds": 436.0,
+      "start_time": "00:05:47",
+      "end_time": "00:07:16",
+      "text": "Albo jak monitorować jakość wykonywanej pracy przez moich pracowników? Czy jak zarządzać kontaktami w mojej firmie? I na te wszystkie pytania odpowiedzią jest konkretny system CRM. Gdybym stworzył stronę i powiedział – cześć, mam system CRM do sprzedaży, działa tak – to nie osiągnę takiego samego efektu, kiedy opiszę te wszystkie funkcje i uwaga, odpowiem na pytania moich użytkowników. Zobaczmy ten prosty przykład. Tu w Google wpisałem słowo samochód rodzinny, a później dodałem takie polecenie „site:” i podałem jedną z wielu domen, które znalazłem w Internecie. W ten sposób szukam słowa samochód rodzinny, tylko i wyłącznie w obrębie tej domeny. Zobaczmy, czy Toyota jest producentem, który ma w swojej ofercie samochody rodzinne? Czy ten konkretny dealer samochodów pod adresem toyotakraków.pl, odpowiedział w swojej treści idealnie na to zapotrzebowanie? No niestety nie do końca. Słowa w różnym kontekście pojawiają się na tej stronie, ale ten sposób wyszukiwania pokazuje, że nie ma tam jednej konkretnej oferty, jednego konkretnego miejsca, które odpowiadałoby nam, tak, tu jest strona, na której znajdziesz samochody rodzinne. Wpiszmy to słowo po prostu w Google i zobaczmy, czego może spodziewać się użytkownik. W ten sposób zbadamy coś, co jeszcze do nas zaraz wróci, czyli pewną intencję wyszukiwania – zaraz to wyjaśnię.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 347.0,
+          "end_seconds": 353.0,
+          "text": "Albo jak monitorować jakość wykonywanej pracy przez moich pracowników?"
+        },
+        {
+          "start_seconds": 353.0,
+          "end_seconds": 357.0,
+          "text": "Czy jak zarządzać kontaktami w mojej firmie?"
+        },
+        {
+          "start_seconds": 357.0,
+          "end_seconds": 362.0,
+          "text": "I na te wszystkie pytania odpowiedzią jest konkretny system CRM."
+        },
+        {
+          "start_seconds": 362.0,
+          "end_seconds": 374.0,
+          "text": "Gdybym stworzył stronę i powiedział – cześć, mam system CRM do sprzedaży, działa tak – to nie osiągnę takiego samego efektu, kiedy opiszę te wszystkie funkcje i uwaga, odpowiem na pytania moich użytkowników."
+        },
+        {
+          "start_seconds": 374.0,
+          "end_seconds": 375.0,
+          "text": "Zobaczmy ten prosty przykład."
+        },
+        {
+          "start_seconds": 375.0,
+          "end_seconds": 385.0,
+          "text": "Tu w Google wpisałem słowo samochód rodzinny, a później dodałem takie polecenie „site:” i podałem jedną z wielu domen, które znalazłem w Internecie."
+        },
+        {
+          "start_seconds": 385.0,
+          "end_seconds": 391.0,
+          "text": "W ten sposób szukam słowa samochód rodzinny, tylko i wyłącznie w obrębie tej domeny."
+        },
+        {
+          "start_seconds": 391.0,
+          "end_seconds": 398.0,
+          "text": "Zobaczmy, czy Toyota jest producentem, który ma w swojej ofercie samochody rodzinne?"
+        },
+        {
+          "start_seconds": 398.0,
+          "end_seconds": 406.0,
+          "text": "Czy ten konkretny dealer samochodów pod adresem toyotakraków.pl, odpowiedział w swojej treści idealnie na to zapotrzebowanie?"
+        },
+        {
+          "start_seconds": 406.0,
+          "end_seconds": 408.0,
+          "text": "No niestety nie do końca."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 425.0,
+          "text": "Słowa w różnym kontekście pojawiają się na tej stronie, ale ten sposób wyszukiwania pokazuje, że nie ma tam jednej konkretnej oferty, jednego konkretnego miejsca, które odpowiadałoby nam, tak, tu jest strona, na której znajdziesz samochody rodzinne."
+        },
+        {
+          "start_seconds": 425.0,
+          "end_seconds": 429.0,
+          "text": "Wpiszmy to słowo po prostu w Google i zobaczmy, czego może spodziewać się użytkownik."
+        },
+        {
+          "start_seconds": 429.0,
+          "end_seconds": 436.0,
+          "text": "W ten sposób zbadamy coś, co jeszcze do nas zaraz wróci, czyli pewną intencję wyszukiwania – zaraz to wyjaśnię."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 436.0,
+      "end_seconds": 506.0,
+      "start_time": "00:07:16",
+      "end_time": "00:08:26",
+      "text": "Zobaczmy, jest tu poradnik, 10 modeli na lata. To bardzo ważne, bo w przypadku posiadania rodziny, większej rodziny, będziemy bardzo ekonomicznie patrzyli na wiele aspektów naszego życia. Ranking, samochód dla rodziny, najciekawsze propozycje. Czyli mam poradniki, które nam mówią, że mogę coś porównać, mogę coś wybrać i dostarczają mi informacji na ten temat i właściwie dają mi do myślenia, co ja powinienem w tych samochodach do siebie porównywać, co powinienem analizować i odpowiadają na wiele pytań, których jeszcze nie zdążyłem zadać. To jest super ważne, bo w tym momencie Google wyświetlając takie wyniki wyszukiwania ma ogromną ilość danych na podstawie wcześniejszych interakcji użytkowników z wynikami wyszukiwania i wie, czego szukaliśmy. Można by bardzo, bardzo uprościć algorytm, który ma setki różnych zasad, parametrów i różnych funkcji, którymi możemy wpływać na to, kto jest wyżej, niżej, ale najważniejsze jest to, że koniec końców pojawiają się tutaj treści, które były wybierane przez użytkowników i uwaga, w pewien sposób były pomocne.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 436.0,
+          "end_seconds": 440.0,
+          "text": "Zobaczmy, jest tu poradnik, 10 modeli na lata."
+        },
+        {
+          "start_seconds": 440.0,
+          "end_seconds": 448.0,
+          "text": "To bardzo ważne, bo w przypadku posiadania rodziny, większej rodziny, będziemy bardzo ekonomicznie patrzyli na wiele aspektów naszego życia."
+        },
+        {
+          "start_seconds": 448.0,
+          "end_seconds": 452.0,
+          "text": "Ranking, samochód dla rodziny, najciekawsze propozycje."
+        },
+        {
+          "start_seconds": 452.0,
+          "end_seconds": 471.0,
+          "text": "Czyli mam poradniki, które nam mówią, że mogę coś porównać, mogę coś wybrać i dostarczają mi informacji na ten temat i właściwie dają mi do myślenia, co ja powinienem w tych samochodach do siebie porównywać, co powinienem analizować i odpowiadają na wiele pytań, których jeszcze nie zdążyłem zadać."
+        },
+        {
+          "start_seconds": 471.0,
+          "end_seconds": 486.0,
+          "text": "To jest super ważne, bo w tym momencie Google wyświetlając takie wyniki wyszukiwania ma ogromną ilość danych na podstawie wcześniejszych interakcji użytkowników z wynikami wyszukiwania i wie, czego szukaliśmy."
+        },
+        {
+          "start_seconds": 486.0,
+          "end_seconds": 506.0,
+          "text": "Można by bardzo, bardzo uprościć algorytm, który ma setki różnych zasad, parametrów i różnych funkcji, którymi możemy wpływać na to, kto jest wyżej, niżej, ale najważniejsze jest to, że koniec końców pojawiają się tutaj treści, które były wybierane przez użytkowników i uwaga, w pewien sposób były pomocne."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 506.0,
+      "end_seconds": 587.0,
+      "start_time": "00:08:26",
+      "end_time": "00:09:47",
+      "text": "Czyli jeśli Google pokazuje mi, że coś tak ma wyglądać, wyniki wyszukiwania na samochód rodzinny, powinien być takim poradnikiem, to jest to dla mnie bardzo duża podpowiedź, że teraz na mojej stronie powinienem stworzyć taką podstronę, która również na te problemy, pytania, czy nawet niezadane pytania użytkowników odpowiada. Czyli pomaga mi wybrać samochód rodzinny. To jest ogromny problem i teraz już możesz zatrzymać się w tym nagraniu i zadać sobie pytanie, na jak dużo słów kluczowych, tematów, zagadnień, problemów, twoja strona nie odpowiada. I za każdym razem, nawet jeśli poświęcasz temu mnóstwo energii i czasu, prawdopodobnie znajdziesz dodatkowe słowa kluczowe, które mogą na pewnym etapie lejka sprzedażowego twoje usługi, produkty sprzedawać. Bo jeśli patrzymy nawet na prostą rzecz, jaką jest zabawka, to nie tylko jej nazwa czy zastosowanie, zabawka dla dziecka, może być słowem kluczowym, które będzie to sprzedawało. Wrócimy do tego jeszcze za chwilę. Zwróć uwagę również na pytania, które pojawiają się w wynikach wyszukiwania Google. Te pytania nam się bardzo przydadzą. Te pytania również tu powstają w oparciu o AI. To nie jest takie AI, do którego jesteśmy przyzwyczajeni. Zaraz będziemy pracować z Gemini.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 527.0,
+          "text": "Czyli jeśli Google pokazuje mi, że coś tak ma wyglądać, wyniki wyszukiwania na samochód rodzinny, powinien być takim poradnikiem, to jest to dla mnie bardzo duża podpowiedź, że teraz na mojej stronie powinienem stworzyć taką podstronę, która również na te problemy, pytania, czy nawet niezadane pytania użytkowników odpowiada."
+        },
+        {
+          "start_seconds": 527.0,
+          "end_seconds": 530.0,
+          "text": "Czyli pomaga mi wybrać samochód rodzinny."
+        },
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 542.0,
+          "text": "To jest ogromny problem i teraz już możesz zatrzymać się w tym nagraniu i zadać sobie pytanie, na jak dużo słów kluczowych, tematów, zagadnień, problemów, twoja strona nie odpowiada."
+        },
+        {
+          "start_seconds": 542.0,
+          "end_seconds": 557.0,
+          "text": "I za każdym razem, nawet jeśli poświęcasz temu mnóstwo energii i czasu, prawdopodobnie znajdziesz dodatkowe słowa kluczowe, które mogą na pewnym etapie lejka sprzedażowego twoje usługi, produkty sprzedawać."
+        },
+        {
+          "start_seconds": 557.0,
+          "end_seconds": 568.0,
+          "text": "Bo jeśli patrzymy nawet na prostą rzecz, jaką jest zabawka, to nie tylko jej nazwa czy zastosowanie, zabawka dla dziecka, może być słowem kluczowym, które będzie to sprzedawało."
+        },
+        {
+          "start_seconds": 568.0,
+          "end_seconds": 570.0,
+          "text": "Wrócimy do tego jeszcze za chwilę."
+        },
+        {
+          "start_seconds": 570.0,
+          "end_seconds": 575.0,
+          "text": "Zwróć uwagę również na pytania, które pojawiają się w wynikach wyszukiwania Google."
+        },
+        {
+          "start_seconds": 575.0,
+          "end_seconds": 577.0,
+          "text": "Te pytania nam się bardzo przydadzą."
+        },
+        {
+          "start_seconds": 577.0,
+          "end_seconds": 581.0,
+          "text": "Te pytania również tu powstają w oparciu o AI."
+        },
+        {
+          "start_seconds": 581.0,
+          "end_seconds": 584.0,
+          "text": "To nie jest takie AI, do którego jesteśmy przyzwyczajeni."
+        },
+        {
+          "start_seconds": 584.0,
+          "end_seconds": 587.0,
+          "text": "Zaraz będziemy pracować z Gemini."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 587.0,
+      "end_seconds": 669.0,
+      "start_time": "00:09:47",
+      "end_time": "00:11:09",
+      "text": "Natomiast są to konkretne pytania, które zostały wygenerowane na podstawie analizy ogromnej ilości danych, big data i uczenia się maszynowego, ponieważ Google stara się rozumieć pytania, które zadajemy do niego, widzi ich popularność, stara się dopasować znaczenie i łączyć te pytania w pewne powiązania między sobą, bo widać, że tutaj spytałem o konkretną rzecz, o auto rodzinne i wszystkie powiązane pytania są na ten temat i uwaga, jest to dla nas ogromna podpowiedź na przyszłość, ponieważ być może w Twoim poradniku powinieneś zaadresować właśnie te pytania. Ponieważ to są najlepiej powiązane pytania z tym, co się dzieje w Google. Ale spokojnie, mamy do tego świetne narzędzia i zaraz do nich przejdziemy. Zobaczmy pierwszy przykład. Przejdźmy do pierwszego narzędzia. Jest to planer słów kluczowych. Jest dostępny dla Ciebie za darmo w kampaniach Google Ads. Wystarczy wejść do zakładki narzędzia, a następnie planowanie i tam wybrać planer słów kluczowych. Weźmy tę pierwszą opcję, która pozwoli mi na to, aby zbadać potencjał, czyli miesięczną liczbę wyszukiwań dla konkretnego słowa kluczowego i uwaga, ta pierwsza opcja również podpowiada inne powiązane słowa kluczowe. Ja wrzuciłem słowo „prezent dla sześciolatka”. Zauważ, że to świetne słowo kluczowe dla reklamowania produktów, które są zabawkami.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 587.0,
+          "end_seconds": 623.0,
+          "text": "Natomiast są to konkretne pytania, które zostały wygenerowane na podstawie analizy ogromnej ilości danych, big data i uczenia się maszynowego, ponieważ Google stara się rozumieć pytania, które zadajemy do niego, widzi ich popularność, stara się dopasować znaczenie i łączyć te pytania w pewne powiązania między sobą, bo widać, że tutaj spytałem o konkretną rzecz, o auto rodzinne i wszystkie powiązane pytania są na ten temat i uwaga, jest to dla nas ogromna podpowiedź na przyszłość, ponieważ być może w Twoim poradniku powinieneś zaadresować właśnie te pytania."
+        },
+        {
+          "start_seconds": 623.0,
+          "end_seconds": 626.0,
+          "text": "Ponieważ to są najlepiej powiązane pytania z tym, co się dzieje w Google."
+        },
+        {
+          "start_seconds": 626.0,
+          "end_seconds": 631.0,
+          "text": "Ale spokojnie, mamy do tego świetne narzędzia i zaraz do nich przejdziemy."
+        },
+        {
+          "start_seconds": 631.0,
+          "end_seconds": 633.0,
+          "text": "Zobaczmy pierwszy przykład."
+        },
+        {
+          "start_seconds": 633.0,
+          "end_seconds": 635.0,
+          "text": "Przejdźmy do pierwszego narzędzia."
+        },
+        {
+          "start_seconds": 635.0,
+          "end_seconds": 637.0,
+          "text": "Jest to planer słów kluczowych."
+        },
+        {
+          "start_seconds": 637.0,
+          "end_seconds": 641.0,
+          "text": "Jest dostępny dla Ciebie za darmo w kampaniach Google Ads."
+        },
+        {
+          "start_seconds": 641.0,
+          "end_seconds": 647.0,
+          "text": "Wystarczy wejść do zakładki narzędzia, a następnie planowanie i tam wybrać planer słów kluczowych."
+        },
+        {
+          "start_seconds": 647.0,
+          "end_seconds": 660.0,
+          "text": "Weźmy tę pierwszą opcję, która pozwoli mi na to, aby zbadać potencjał, czyli miesięczną liczbę wyszukiwań dla konkretnego słowa kluczowego i uwaga, ta pierwsza opcja również podpowiada inne powiązane słowa kluczowe."
+        },
+        {
+          "start_seconds": 660.0,
+          "end_seconds": 663.0,
+          "text": "Ja wrzuciłem słowo „prezent dla sześciolatka”."
+        },
+        {
+          "start_seconds": 663.0,
+          "end_seconds": 669.0,
+          "text": "Zauważ, że to świetne słowo kluczowe dla reklamowania produktów, które są zabawkami."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 669.0,
+      "end_seconds": 741.0,
+      "start_time": "00:11:09",
+      "end_time": "00:12:21",
+      "text": "Czyli mieliśmy zabawkę, dla nich słowem kluczowym byłaby nazwa, czy nazwa kategorii typu puzzle, a mamy tu jeszcze dodatkową kategorię, która uwaga, już w sobie zawiera pewien haczyk, czyli jest odpowiedzią na rozwiązanie problemu konkretnego użytkownika, który szuka typowego prezentu dla sześciolatka. I tutaj zobaczymy nie tylko ten potencjał miesięczny, ale dane z, uwaga, czterech ostatnich lat, w postaci wykresów, które odpowiadają na to, jak wyglądają trendy. Możemy zobaczyć trendy indywidualnych słów kluczowych i nauczyć się, jak ta analiza może nam pomóc w nasyceniu naszej strony konkretnymi, kolejnymi słowami kluczowymi. Zwróć uwagę na to, że niektóre słowa mają tyle samo wyszukiwań, ponieważ system rozdziela je może na dwa wiersze, ale traktuje je jako jedno słowo, czyli prezent dla sześciolatka, prezent dla sześciolatki. Ta liczba tutaj będzie się zgadzała, będzie taka sama. Zabierzmy się teraz za nasz konkretny plan, naszą strategię. Po pierwsze, mamy do zbudowania treści w oparciu o konkretne słowo kluczowe. Dzięki temu te nasze działania są skazane na sukces. Dlaczego skazane na sukces?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 669.0,
+          "end_seconds": 689.0,
+          "text": "Czyli mieliśmy zabawkę, dla nich słowem kluczowym byłaby nazwa, czy nazwa kategorii typu puzzle, a mamy tu jeszcze dodatkową kategorię, która uwaga, już w sobie zawiera pewien haczyk, czyli jest odpowiedzią na rozwiązanie problemu konkretnego użytkownika, który szuka typowego prezentu dla sześciolatka."
+        },
+        {
+          "start_seconds": 689.0,
+          "end_seconds": 699.0,
+          "text": "I tutaj zobaczymy nie tylko ten potencjał miesięczny, ale dane z, uwaga, czterech ostatnich lat, w postaci wykresów, które odpowiadają na to, jak wyglądają trendy."
+        },
+        {
+          "start_seconds": 699.0,
+          "end_seconds": 711.0,
+          "text": "Możemy zobaczyć trendy indywidualnych słów kluczowych i nauczyć się, jak ta analiza może nam pomóc w nasyceniu naszej strony konkretnymi, kolejnymi słowami kluczowymi."
+        },
+        {
+          "start_seconds": 711.0,
+          "end_seconds": 724.0,
+          "text": "Zwróć uwagę na to, że niektóre słowa mają tyle samo wyszukiwań, ponieważ system rozdziela je może na dwa wiersze, ale traktuje je jako jedno słowo, czyli prezent dla sześciolatka, prezent dla sześciolatki."
+        },
+        {
+          "start_seconds": 724.0,
+          "end_seconds": 727.0,
+          "text": "Ta liczba tutaj będzie się zgadzała, będzie taka sama."
+        },
+        {
+          "start_seconds": 727.0,
+          "end_seconds": 731.0,
+          "text": "Zabierzmy się teraz za nasz konkretny plan, naszą strategię."
+        },
+        {
+          "start_seconds": 731.0,
+          "end_seconds": 736.0,
+          "text": "Po pierwsze, mamy do zbudowania treści w oparciu o konkretne słowo kluczowe."
+        },
+        {
+          "start_seconds": 736.0,
+          "end_seconds": 740.0,
+          "text": "Dzięki temu te nasze działania są skazane na sukces."
+        },
+        {
+          "start_seconds": 740.0,
+          "end_seconds": 741.0,
+          "text": "Dlaczego skazane na sukces?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 741.0,
+      "end_seconds": 829.0,
+      "start_time": "00:12:21",
+      "end_time": "00:13:49",
+      "text": "Ponieważ będziemy mieli sytuację, w której odpowiadamy na coś, co jest wyszukiwane i w miarę rośnięcia naszych pozycji, zwiększania się widoczności, faktycznie ktoś będzie tego poszukiwał, czyli może to znaleźć, może wykorzystać nasz poradnik do zakupu, jeżeli dobrze to zrobimy, ale nie będzie sytuacji, w której nikt danego słowa kluczowego nie szuka. Musimy mieć bardzo jasny cel biznesowy, czyli trzeba zawsze pamiętać, że treści, które tworzymy, tworzymy po to, żeby coś sprzedać, pokazać, rozwiązać problem, ale doprowadzić do sytuacji, która jest dla nas ważna biznesowo i zastanowić się na koniec, czy gdzieś nie popełniliśmy błędu w tym balansie w pisaniu pod algorytmy, pisaniu pod użytkownika versus nasz cel biznesowy. Zawsze musi być to spójne. Najlepiej, gdyby kompromis obejmował wszystkie trzy cele. Nasycenie słowami kluczowymi, potem ten użytkownik ma rozwiązany problem, a my mamy szansę na to, żeby coś sprzedać. Uwaga, potem podniesiemy jakość tego wszystkiego pod Google nasyceniem słowami kluczowymi, zabierzemy się za to w specjalnym narzędziu, które nam bardzo w tym pomoże i wyczerpiemy tematykę pod kątem odpowiedzi na intencje. Będziemy chcieli nasycić naszą stronę docelową, jak najbardziej odpowiedziami na pytania i rozwiązując problemy użytkownika. Na koniec zrobimy jeszcze jeden trik – poszukamy niż i pomysłów na treści.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 741.0,
+          "end_seconds": 764.0,
+          "text": "Ponieważ będziemy mieli sytuację, w której odpowiadamy na coś, co jest wyszukiwane i w miarę rośnięcia naszych pozycji, zwiększania się widoczności, faktycznie ktoś będzie tego poszukiwał, czyli może to znaleźć, może wykorzystać nasz poradnik do zakupu, jeżeli dobrze to zrobimy, ale nie będzie sytuacji, w której nikt danego słowa kluczowego nie szuka."
+        },
+        {
+          "start_seconds": 764.0,
+          "end_seconds": 786.0,
+          "text": "Musimy mieć bardzo jasny cel biznesowy, czyli trzeba zawsze pamiętać, że treści, które tworzymy, tworzymy po to, żeby coś sprzedać, pokazać, rozwiązać problem, ale doprowadzić do sytuacji, która jest dla nas ważna biznesowo i zastanowić się na koniec, czy gdzieś nie popełniliśmy błędu w tym balansie w pisaniu pod algorytmy, pisaniu pod użytkownika versus nasz cel biznesowy."
+        },
+        {
+          "start_seconds": 786.0,
+          "end_seconds": 789.0,
+          "text": "Zawsze musi być to spójne."
+        },
+        {
+          "start_seconds": 789.0,
+          "end_seconds": 792.0,
+          "text": "Najlepiej, gdyby kompromis obejmował wszystkie trzy cele."
+        },
+        {
+          "start_seconds": 792.0,
+          "end_seconds": 800.0,
+          "text": "Nasycenie słowami kluczowymi, potem ten użytkownik ma rozwiązany problem, a my mamy szansę na to, żeby coś sprzedać."
+        },
+        {
+          "start_seconds": 800.0,
+          "end_seconds": 816.0,
+          "text": "Uwaga, potem podniesiemy jakość tego wszystkiego pod Google nasyceniem słowami kluczowymi, zabierzemy się za to w specjalnym narzędziu, które nam bardzo w tym pomoże i wyczerpiemy tematykę pod kątem odpowiedzi na intencje."
+        },
+        {
+          "start_seconds": 816.0,
+          "end_seconds": 824.0,
+          "text": "Będziemy chcieli nasycić naszą stronę docelową, jak najbardziej odpowiedziami na pytania i rozwiązując problemy użytkownika."
+        },
+        {
+          "start_seconds": 824.0,
+          "end_seconds": 829.0,
+          "text": "Na koniec zrobimy jeszcze jeden trik – poszukamy niż i pomysłów na treści."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 829.0,
+      "end_seconds": 903.0,
+      "start_time": "00:13:49",
+      "end_time": "00:15:03",
+      "text": "Bo tu łatwo znaleźliśmy kategorię prezent dla sześciolatka. Możemy ją przeskalować na inny wiek dziecka. Natomiast możemy się zastanowić, czy jakiejś treści brakuje na naszej stronie, jakie treści będą akurat teraz na czasie i uwaga, co wpisują właściwie w Google użytkownicy, żeby znaleźć moje produkty? Poszukamy odpowiedzi na te pytania. Doskonałą pomocą w napisaniu poradnika może okazać się narzędzie Gemini. Ja poprosiłem Gemini o przygotowanie poradnika, gdzie opisałem, co chcę osiągnąć i podałem już trzy produkty, które mam w sprzedaży. System wygeneruje dla mnie cały, kompletny poradnik. Bardzo często mógłbym powiedzieć na tym etapie, że można to już opublikować na stronie. Ale uwaga, zawsze jako użytkownik końcowy i osoba odpowiedzialna za swoje usługi i asortyment, sprawdź to, co wygenerował Gemini. Sprawdź, czy jest to zgodne z prawdą, jest to zgodne z opisami i uwaga, możesz to śmiało ulepszać. Gemini może mieć bardzo dużo informacji na temat danych produktów, ale ty jako ich sprzedawca możesz zawsze rozwijać to, co pojawia się w odpowiedzi na twoje zapytanie, na twój prompt. Istnieje jednak jeszcze więcej sposobów na to, aby ulepszyć te dane.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 829.0,
+          "end_seconds": 833.0,
+          "text": "Bo tu łatwo znaleźliśmy kategorię prezent dla sześciolatka."
+        },
+        {
+          "start_seconds": 833.0,
+          "end_seconds": 836.0,
+          "text": "Możemy ją przeskalować na inny wiek dziecka."
+        },
+        {
+          "start_seconds": 836.0,
+          "end_seconds": 849.0,
+          "text": "Natomiast możemy się zastanowić, czy jakiejś treści brakuje na naszej stronie, jakie treści będą akurat teraz na czasie i uwaga, co wpisują właściwie w Google użytkownicy, żeby znaleźć moje produkty?"
+        },
+        {
+          "start_seconds": 849.0,
+          "end_seconds": 851.0,
+          "text": "Poszukamy odpowiedzi na te pytania."
+        },
+        {
+          "start_seconds": 851.0,
+          "end_seconds": 855.0,
+          "text": "Doskonałą pomocą w napisaniu poradnika może okazać się narzędzie Gemini."
+        },
+        {
+          "start_seconds": 855.0,
+          "end_seconds": 865.0,
+          "text": "Ja poprosiłem Gemini o przygotowanie poradnika, gdzie opisałem, co chcę osiągnąć i podałem już trzy produkty, które mam w sprzedaży."
+        },
+        {
+          "start_seconds": 865.0,
+          "end_seconds": 868.0,
+          "text": "System wygeneruje dla mnie cały, kompletny poradnik."
+        },
+        {
+          "start_seconds": 868.0,
+          "end_seconds": 873.0,
+          "text": "Bardzo często mógłbym powiedzieć na tym etapie, że można to już opublikować na stronie."
+        },
+        {
+          "start_seconds": 873.0,
+          "end_seconds": 882.0,
+          "text": "Ale uwaga, zawsze jako użytkownik końcowy i osoba odpowiedzialna za swoje usługi i asortyment, sprawdź to, co wygenerował Gemini."
+        },
+        {
+          "start_seconds": 882.0,
+          "end_seconds": 888.0,
+          "text": "Sprawdź, czy jest to zgodne z prawdą, jest to zgodne z opisami i uwaga, możesz to śmiało ulepszać."
+        },
+        {
+          "start_seconds": 888.0,
+          "end_seconds": 900.0,
+          "text": "Gemini może mieć bardzo dużo informacji na temat danych produktów, ale ty jako ich sprzedawca możesz zawsze rozwijać to, co pojawia się w odpowiedzi na twoje zapytanie, na twój prompt."
+        },
+        {
+          "start_seconds": 900.0,
+          "end_seconds": 903.0,
+          "text": "Istnieje jednak jeszcze więcej sposobów na to, aby ulepszyć te dane."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 903.0,
+      "end_seconds": 985.0,
+      "start_time": "00:15:03",
+      "end_time": "00:16:25",
+      "text": "Zobacz tutaj, narzędzie Google Analytics 4 posiada raport, szczegółowe dane demograficzne, w którym oprócz tego, z jakiego kraju pochodzą użytkownicy, którzy odwiedzali twoją stronę, możesz dowiedzieć się o przedziałach wiekowych i również innych elementach, ale zauważ, widać dokładnie przy dobrej konfiguracji, kto w twoim sklepie kupuje i kto kupuje najczęściej. W jakim przedziale wiekowym, czy zaraz zmieńmy to płeć, czy zainteresowania na koniec, mamy najlepszy wynik, współczynnik konwersji, czyli stosunek, ile osób odwiedziło mój sklep, moją stronę, kliknęło z reklamy, do tego ile osób faktycznie domknęło transakcję, czy wypełniło formularz kontaktowy, wysłało do mnie maila, jeżeli takie coś mierzę. I tu mogę nauczyć się czegoś, co jest dla mnie super ważne, czyli jaka jest moja persona, która kupuje u mnie najczęściej. Dzięki temu dostosuję mój poradnik do właśnie tej persony, mówiąc jej językiem. Zapytanie może wyglądać na bardzo proste, bo piszę tę personę, która wypada najlepiej lub te persony, które wypadają najlepiej właśnie do Gemini i poproszę o przepisanie całego artykułu pod te konkretne osoby. Zauważ, że może zmienić się tutaj bardzo dużo lub bardzo mało.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 903.0,
+          "end_seconds": 927.0,
+          "text": "Zobacz tutaj, narzędzie Google Analytics 4 posiada raport, szczegółowe dane demograficzne, w którym oprócz tego, z jakiego kraju pochodzą użytkownicy, którzy odwiedzali twoją stronę, możesz dowiedzieć się o przedziałach wiekowych i również innych elementach, ale zauważ, widać dokładnie przy dobrej konfiguracji, kto w twoim sklepie kupuje i kto kupuje najczęściej."
+        },
+        {
+          "start_seconds": 927.0,
+          "end_seconds": 951.0,
+          "text": "W jakim przedziale wiekowym, czy zaraz zmieńmy to płeć, czy zainteresowania na koniec, mamy najlepszy wynik, współczynnik konwersji, czyli stosunek, ile osób odwiedziło mój sklep, moją stronę, kliknęło z reklamy, do tego ile osób faktycznie domknęło transakcję, czy wypełniło formularz kontaktowy, wysłało do mnie maila, jeżeli takie coś mierzę."
+        },
+        {
+          "start_seconds": 951.0,
+          "end_seconds": 959.0,
+          "text": "I tu mogę nauczyć się czegoś, co jest dla mnie super ważne, czyli jaka jest moja persona, która kupuje u mnie najczęściej."
+        },
+        {
+          "start_seconds": 959.0,
+          "end_seconds": 966.0,
+          "text": "Dzięki temu dostosuję mój poradnik do właśnie tej persony, mówiąc jej językiem."
+        },
+        {
+          "start_seconds": 966.0,
+          "end_seconds": 980.0,
+          "text": "Zapytanie może wyglądać na bardzo proste, bo piszę tę personę, która wypada najlepiej lub te persony, które wypadają najlepiej właśnie do Gemini i poproszę o przepisanie całego artykułu pod te konkretne osoby."
+        },
+        {
+          "start_seconds": 980.0,
+          "end_seconds": 985.0,
+          "text": "Zauważ, że może zmienić się tutaj bardzo dużo lub bardzo mało."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 985.0,
+      "end_seconds": 1069.0,
+      "start_time": "00:16:25",
+      "end_time": "00:17:49",
+      "text": "Może okazać się, że uzupełniono o inne produkty mój opis, że teraz odbiorca będzie dostawał inne cechy produktów, bardziej podkreślone, bardziej wyeksponowane dla niego, niej, bo może lepiej działają. I pamiętaj, że zawsze możesz prosić Gemini o przepisanie tego artykułu w jakiś inny sposób, prosić o kolejne warianty. Pamiętaj o drobnych pułapkach, na które możesz się natknąć. Nigdy nie zakładaj z góry, jaka jest persona, jaki jest odbiorca twojego przekazu i nie ograniczaj też tego przekazu za bardzo, bo być może twoja najlepsza persona stanowi tylko pewien procent użytkowników, oczywiście konwertuje najlepiej, ale jest to tylko 10-20% wszystkich twoich odbiorców. Google już przy wprowadzeniu kierowania reklam pod konkretne zainteresowania bardzo mocno podkreślał w raportach, że to nie tylko np. osoby posiadające dzieci kupują artykuły dla dzieci. Zastanów się nad tym, żeby pisać to również dla innych osób, które może mają znacznie większy problem przy wyborze prezentu dla swojego wnuka czy na przykład siostrzeńca, niż rodzice, którzy doskonale wiedzą, co swojemu dziecku mogą kupić. Zauważ, że mimo że mówimy tylko o treści, nie padły jeszcze żadne znaczniki, słowa kluczowe, cały czas jesteśmy w obrębie optymalizacji pod SEO.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 985.0,
+          "end_seconds": 1000.0,
+          "text": "Może okazać się, że uzupełniono o inne produkty mój opis, że teraz odbiorca będzie dostawał inne cechy produktów, bardziej podkreślone, bardziej wyeksponowane dla niego, niej, bo może lepiej działają."
+        },
+        {
+          "start_seconds": 1000.0,
+          "end_seconds": 1008.0,
+          "text": "I pamiętaj, że zawsze możesz prosić Gemini o przepisanie tego artykułu w jakiś inny sposób, prosić o kolejne warianty."
+        },
+        {
+          "start_seconds": 1008.0,
+          "end_seconds": 1011.0,
+          "text": "Pamiętaj o drobnych pułapkach, na które możesz się natknąć."
+        },
+        {
+          "start_seconds": 1011.0,
+          "end_seconds": 1030.0,
+          "text": "Nigdy nie zakładaj z góry, jaka jest persona, jaki jest odbiorca twojego przekazu i nie ograniczaj też tego przekazu za bardzo, bo być może twoja najlepsza persona stanowi tylko pewien procent użytkowników, oczywiście konwertuje najlepiej, ale jest to tylko 10-20% wszystkich twoich odbiorców."
+        },
+        {
+          "start_seconds": 1030.0,
+          "end_seconds": 1043.0,
+          "text": "Google już przy wprowadzeniu kierowania reklam pod konkretne zainteresowania bardzo mocno podkreślał w raportach, że to nie tylko np. osoby posiadające dzieci kupują artykuły dla dzieci."
+        },
+        {
+          "start_seconds": 1043.0,
+          "end_seconds": 1060.0,
+          "text": "Zastanów się nad tym, żeby pisać to również dla innych osób, które może mają znacznie większy problem przy wyborze prezentu dla swojego wnuka czy na przykład siostrzeńca, niż rodzice, którzy doskonale wiedzą, co swojemu dziecku mogą kupić."
+        },
+        {
+          "start_seconds": 1060.0,
+          "end_seconds": 1069.0,
+          "text": "Zauważ, że mimo że mówimy tylko o treści, nie padły jeszcze żadne znaczniki, słowa kluczowe, cały czas jesteśmy w obrębie optymalizacji pod SEO."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1069.0,
+      "end_seconds": 1159.0,
+      "start_time": "00:17:49",
+      "end_time": "00:19:19",
+      "text": "Ponieważ tworząc lepszy poradnik, lepiej docierając z treścią do użytkownika końcowego, cały czas zwiększasz jego jakość. Przejdźmy do narzędzia już typowo pod SEO, to również narzędzia oparte o AI, Contadu, które pozwoli mi stworzyć specjalny zestaw treści pod kątem danych słów kluczowych. Podałem tutaj słowo samochód rodzinny i wkleiłem konkretny, przygotowany wcześniej przez Gemini, poradnik na ten temat. Zobacz po prawej stronie, co już się okazało od razu. System Contadu analizuje wyniki wyszukiwania w Google, analizuje swoją bazę danych i stara się zrozumieć, jakie słowa kluczowe powinny pojawić się w tym artykule i być powiązane właśnie z moją główną tematyką, tutaj samochodem rodzinnym. Mogę ustanowić sobie tytuł artykułu, uwaga, pod SEO jest on niesamowicie ważny, ale nie tylko tworzę go na podstawie podpowiedzi, które zostały wygenerowane wcześniej przez AI, ale również system pozwala mi tutaj podglądać po prawej stronie, jak wyglądają już teraz najlepsze wyniki wyszukiwania w samym Google. Dzięki temu tworzę treści, które wpisują się w to, co już teraz pomaga użytkownikom i mogę to zrobić po prostu lepiej. Mogę zobaczyć, czego brakuje mojej konkurencji albo podglądnąć, że jednak konkurencja świetnie się niektórymi rzeczami wyróżnia. W moim tytule jest liczba pięć osób.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1069.0,
+          "end_seconds": 1078.0,
+          "text": "Ponieważ tworząc lepszy poradnik, lepiej docierając z treścią do użytkownika końcowego, cały czas zwiększasz jego jakość."
+        },
+        {
+          "start_seconds": 1078.0,
+          "end_seconds": 1090.0,
+          "text": "Przejdźmy do narzędzia już typowo pod SEO, to również narzędzia oparte o AI, Contadu, które pozwoli mi stworzyć specjalny zestaw treści pod kątem danych słów kluczowych."
+        },
+        {
+          "start_seconds": 1090.0,
+          "end_seconds": 1098.0,
+          "text": "Podałem tutaj słowo samochód rodzinny i wkleiłem konkretny, przygotowany wcześniej przez Gemini, poradnik na ten temat."
+        },
+        {
+          "start_seconds": 1098.0,
+          "end_seconds": 1102.0,
+          "text": "Zobacz po prawej stronie, co już się okazało od razu."
+        },
+        {
+          "start_seconds": 1102.0,
+          "end_seconds": 1120.0,
+          "text": "System Contadu analizuje wyniki wyszukiwania w Google, analizuje swoją bazę danych i stara się zrozumieć, jakie słowa kluczowe powinny pojawić się w tym artykule i być powiązane właśnie z moją główną tematyką, tutaj samochodem rodzinnym."
+        },
+        {
+          "start_seconds": 1120.0,
+          "end_seconds": 1140.0,
+          "text": "Mogę ustanowić sobie tytuł artykułu, uwaga, pod SEO jest on niesamowicie ważny, ale nie tylko tworzę go na podstawie podpowiedzi, które zostały wygenerowane wcześniej przez AI, ale również system pozwala mi tutaj podglądać po prawej stronie, jak wyglądają już teraz najlepsze wyniki wyszukiwania w samym Google."
+        },
+        {
+          "start_seconds": 1140.0,
+          "end_seconds": 1148.0,
+          "text": "Dzięki temu tworzę treści, które wpisują się w to, co już teraz pomaga użytkownikom i mogę to zrobić po prostu lepiej."
+        },
+        {
+          "start_seconds": 1148.0,
+          "end_seconds": 1155.0,
+          "text": "Mogę zobaczyć, czego brakuje mojej konkurencji albo podglądnąć, że jednak konkurencja świetnie się niektórymi rzeczami wyróżnia."
+        },
+        {
+          "start_seconds": 1155.0,
+          "end_seconds": 1159.0,
+          "text": "W moim tytule jest liczba pięć osób."
+        }
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "start_seconds": 1159.0,
+      "end_seconds": 1238.0,
+      "start_time": "00:19:19",
+      "end_time": "00:20:38",
+      "text": "W innych tytułach są liczby, które ciągną wynik w górę, na przykład top 10 i ciągną wynik w dół. Ranking 2022 jest już mocno nieaktualny. Mogę zrobić mój ranking, opisując go 2025. Uwaga, pod spodem jest opis description, jest szalenie ważny pod kątem tego, jak wyglądam w wynikach wyszukiwania z moim wynikiem. Ten opis będę pisał nie pod kątem nasycenia samymi słowami kluczowymi, to można też robić, ponieważ one będą się po prostu pogrubiać, ale będę pisał bardziej pod kątem reklamowym, po kątem zachęcenia użytkownika do kliknięcia właśnie w mój wynik. I tutaj również warto podglądać, jak robi to moja bezpośrednia konkurencja. Tu w poradniku zobaczę po prawej stronie mnóstwo słów kluczowych, których mi brakuje. Powinienem teraz ten poradnik poprawić pod kątem nagłówków. Nagłówki będą odpowiednią strukturą, która będzie pokazywała Google, co w tym artykule jest najważniejsze. Podtytuły – używam do nich nagłówka H2. Tytuł znajduje się w nagłówku H1. Kolejny rodzaj podtytułów może być w nagłówku H3. Po prawej stronie analizując słowa kluczowe, powinienem teraz po pierwsze zrozumieć, co w tym opisie musi być poruszone, żeby odpowiedzieć na intencje użytkownika.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1159.0,
+          "end_seconds": 1165.0,
+          "text": "W innych tytułach są liczby, które ciągną wynik w górę, na przykład top 10 i ciągną wynik w dół."
+        },
+        {
+          "start_seconds": 1165.0,
+          "end_seconds": 1169.0,
+          "text": "Ranking 2022 jest już mocno nieaktualny."
+        },
+        {
+          "start_seconds": 1169.0,
+          "end_seconds": 1173.0,
+          "text": "Mogę zrobić mój ranking, opisując go 2025."
+        },
+        {
+          "start_seconds": 1173.0,
+          "end_seconds": 1182.0,
+          "text": "Uwaga, pod spodem jest opis description, jest szalenie ważny pod kątem tego, jak wyglądam w wynikach wyszukiwania z moim wynikiem."
+        },
+        {
+          "start_seconds": 1182.0,
+          "end_seconds": 1197.0,
+          "text": "Ten opis będę pisał nie pod kątem nasycenia samymi słowami kluczowymi, to można też robić, ponieważ one będą się po prostu pogrubiać, ale będę pisał bardziej pod kątem reklamowym, po kątem zachęcenia użytkownika do kliknięcia właśnie w mój wynik."
+        },
+        {
+          "start_seconds": 1197.0,
+          "end_seconds": 1203.0,
+          "text": "I tutaj również warto podglądać, jak robi to moja bezpośrednia konkurencja."
+        },
+        {
+          "start_seconds": 1203.0,
+          "end_seconds": 1208.0,
+          "text": "Tu w poradniku zobaczę po prawej stronie mnóstwo słów kluczowych, których mi brakuje."
+        },
+        {
+          "start_seconds": 1208.0,
+          "end_seconds": 1212.0,
+          "text": "Powinienem teraz ten poradnik poprawić pod kątem nagłówków."
+        },
+        {
+          "start_seconds": 1212.0,
+          "end_seconds": 1220.0,
+          "text": "Nagłówki będą odpowiednią strukturą, która będzie pokazywała Google, co w tym artykule jest najważniejsze."
+        },
+        {
+          "start_seconds": 1220.0,
+          "end_seconds": 1223.0,
+          "text": "Podtytuły – używam do nich nagłówka H2."
+        },
+        {
+          "start_seconds": 1223.0,
+          "end_seconds": 1225.0,
+          "text": "Tytuł znajduje się w nagłówku H1."
+        },
+        {
+          "start_seconds": 1225.0,
+          "end_seconds": 1229.0,
+          "text": "Kolejny rodzaj podtytułów może być w nagłówku H3."
+        },
+        {
+          "start_seconds": 1229.0,
+          "end_seconds": 1238.0,
+          "text": "Po prawej stronie analizując słowa kluczowe, powinienem teraz po pierwsze zrozumieć, co w tym opisie musi być poruszone, żeby odpowiedzieć na intencje użytkownika."
+        }
+      ]
+    },
+    {
+      "chunk_index": 16,
+      "start_seconds": 1238.0,
+      "end_seconds": 1325.0,
+      "start_time": "00:20:38",
+      "end_time": "00:22:05",
+      "text": "Na przykład rozmiary bagażnika, bezpieczeństwo tego samochodu, czy przestrzeń albo ekonomiczność jazdy, ale również bardzo, bardzo ważne jest to, żeby zrozumieć, że te słowa powinny być po prostu użyte w moim opisie. Powinienem dopisywać pewne sekcje treści, które będą rozszerzały ten artykuł. Oczywiście mogę skorzystać w tym celu znowu z Gemini i w tym celu wrócić i zadać pytanie – Cześć, napisz ten poradnik jeszcze raz, ale dodatkowo uwzględnij słowa kluczowe takie jak – i tutaj kopiuję listę słów kluczowych, które uważam, że powinny rozszerzyć kontekst mojego poradnika. Z ulepszaniem mamy wiele sztuczek. Chcę Ci pokazać kilka z nich. Jedną z nich jest krytyk. Bardzo lubię, kiedy tworzę jakieś odpowiedzi w Gemini, zapytać go o to, żeby skrytykował moją odpowiedź i na tej podstawie staram się trochę ulepszyć mój przekaz, właśnie tak, żeby nikt mi nic nie mógł zarzucić. Czyli mogę uzupełnić pewien kontekst, którego brakuje, pewne dane, opisać do czego się odnoszę, dodać przypisy, po prostu mój cały poradnik jeszcze bardziej ulepszyć, aby nie narazić się na niepotrzebną krytykę, ale również jeszcze lepiej rozwiązywać problemy. Nadal jesteśmy w obszarze tego SEO, które najbardziej pomaga użytkownikom. Co jeszcze możemy zrobić z naszym poradnikiem? Zdecydowanie możemy go ulepszyć.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1238.0,
+          "end_seconds": 1253.0,
+          "text": "Na przykład rozmiary bagażnika, bezpieczeństwo tego samochodu, czy przestrzeń albo ekonomiczność jazdy, ale również bardzo, bardzo ważne jest to, żeby zrozumieć, że te słowa powinny być po prostu użyte w moim opisie."
+        },
+        {
+          "start_seconds": 1253.0,
+          "end_seconds": 1259.0,
+          "text": "Powinienem dopisywać pewne sekcje treści, które będą rozszerzały ten artykuł."
+        },
+        {
+          "start_seconds": 1259.0,
+          "end_seconds": 1279.0,
+          "text": "Oczywiście mogę skorzystać w tym celu znowu z Gemini i w tym celu wrócić i zadać pytanie – Cześć, napisz ten poradnik jeszcze raz, ale dodatkowo uwzględnij słowa kluczowe takie jak – i tutaj kopiuję listę słów kluczowych, które uważam, że powinny rozszerzyć kontekst mojego poradnika."
+        },
+        {
+          "start_seconds": 1279.0,
+          "end_seconds": 1281.0,
+          "text": "Z ulepszaniem mamy wiele sztuczek."
+        },
+        {
+          "start_seconds": 1281.0,
+          "end_seconds": 1283.0,
+          "text": "Chcę Ci pokazać kilka z nich."
+        },
+        {
+          "start_seconds": 1283.0,
+          "end_seconds": 1284.0,
+          "text": "Jedną z nich jest krytyk."
+        },
+        {
+          "start_seconds": 1284.0,
+          "end_seconds": 1300.0,
+          "text": "Bardzo lubię, kiedy tworzę jakieś odpowiedzi w Gemini, zapytać go o to, żeby skrytykował moją odpowiedź i na tej podstawie staram się trochę ulepszyć mój przekaz, właśnie tak, żeby nikt mi nic nie mógł zarzucić."
+        },
+        {
+          "start_seconds": 1300.0,
+          "end_seconds": 1316.0,
+          "text": "Czyli mogę uzupełnić pewien kontekst, którego brakuje, pewne dane, opisać do czego się odnoszę, dodać przypisy, po prostu mój cały poradnik jeszcze bardziej ulepszyć, aby nie narazić się na niepotrzebną krytykę, ale również jeszcze lepiej rozwiązywać problemy."
+        },
+        {
+          "start_seconds": 1316.0,
+          "end_seconds": 1322.0,
+          "text": "Nadal jesteśmy w obszarze tego SEO, które najbardziej pomaga użytkownikom."
+        },
+        {
+          "start_seconds": 1322.0,
+          "end_seconds": 1324.0,
+          "text": "Co jeszcze możemy zrobić z naszym poradnikiem?"
+        },
+        {
+          "start_seconds": 1324.0,
+          "end_seconds": 1325.0,
+          "text": "Zdecydowanie możemy go ulepszyć."
+        }
+      ]
+    },
+    {
+      "chunk_index": 17,
+      "start_seconds": 1325.0,
+      "end_seconds": 1406.0,
+      "start_time": "00:22:05",
+      "end_time": "00:23:26",
+      "text": "Po pierwsze, jako kontekst swojej wypowiedzi możesz dodać teksty swojej konkurencji na dany temat z wyników wyszukiwania Google, które powinny być uwzględnione również w Twoim poradniku. Wyobraź sobie, że piszesz poradnik na temat samochodu rodzinnego i dodajesz jako kontekst do Gemini właśnie artykuły, które przeczytałeś i uważasz, że są bardzo dobre. Dzięki temu Twój artykuł będzie jeszcze lepszy, zawiera więcej słów kluczowych i będzie zawierał więcej odpowiedzi na pytania użytkowników. Drugą sprawą jest content recycling. Nie musimy pisać wszystkiego od nowa. Prawdopodobnie jesteś teraz w sytuacji, w której już masz jakieś opisy, oferty, poradniki. Zastanów się, co by było, gdybyś przekleiła, przekleił te teksty do Gemini i pracowalibyśmy nad nimi od zera, czyli krytyka, nasycenie słowami kluczowymi, dopisanie odpowiednich akapitów, zapytanie nawet Gemini o to, czy dany artykuł jest na czasie i co mogło się zmienić od jego publikacji, co powinniśmy również uzupełnić. Albo wprost mogę spytać – tworzę content recycling, chcę odświeżyć ten artykuł, zaproponuj 2-3 akapity, które powinienem dodać w odpowiednich miejscach, aby rozszerzyć ten artykuł pod mojego użytkownika końcowego, któremu chcę sprzedać – i tu opisuję daną usługę, mój konkretny cel.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1325.0,
+          "end_seconds": 1336.0,
+          "text": "Po pierwsze, jako kontekst swojej wypowiedzi możesz dodać teksty swojej konkurencji na dany temat z wyników wyszukiwania Google, które powinny być uwzględnione również w Twoim poradniku."
+        },
+        {
+          "start_seconds": 1336.0,
+          "end_seconds": 1346.0,
+          "text": "Wyobraź sobie, że piszesz poradnik na temat samochodu rodzinnego i dodajesz jako kontekst do Gemini właśnie artykuły, które przeczytałeś i uważasz, że są bardzo dobre."
+        },
+        {
+          "start_seconds": 1346.0,
+          "end_seconds": 1355.0,
+          "text": "Dzięki temu Twój artykuł będzie jeszcze lepszy, zawiera więcej słów kluczowych i będzie zawierał więcej odpowiedzi na pytania użytkowników."
+        },
+        {
+          "start_seconds": 1355.0,
+          "end_seconds": 1358.0,
+          "text": "Drugą sprawą jest content recycling."
+        },
+        {
+          "start_seconds": 1358.0,
+          "end_seconds": 1361.0,
+          "text": "Nie musimy pisać wszystkiego od nowa."
+        },
+        {
+          "start_seconds": 1361.0,
+          "end_seconds": 1366.0,
+          "text": "Prawdopodobnie jesteś teraz w sytuacji, w której już masz jakieś opisy, oferty, poradniki."
+        },
+        {
+          "start_seconds": 1366.0,
+          "end_seconds": 1388.0,
+          "text": "Zastanów się, co by było, gdybyś przekleiła, przekleił te teksty do Gemini i pracowalibyśmy nad nimi od zera, czyli krytyka, nasycenie słowami kluczowymi, dopisanie odpowiednich akapitów, zapytanie nawet Gemini o to, czy dany artykuł jest na czasie i co mogło się zmienić od jego publikacji, co powinniśmy również uzupełnić."
+        },
+        {
+          "start_seconds": 1388.0,
+          "end_seconds": 1406.0,
+          "text": "Albo wprost mogę spytać – tworzę content recycling, chcę odświeżyć ten artykuł, zaproponuj 2-3 akapity, które powinienem dodać w odpowiednich miejscach, aby rozszerzyć ten artykuł pod mojego użytkownika końcowego, któremu chcę sprzedać – i tu opisuję daną usługę, mój konkretny cel."
+        }
+      ]
+    },
+    {
+      "chunk_index": 18,
+      "start_seconds": 1406.0,
+      "end_seconds": 1488.0,
+      "start_time": "00:23:26",
+      "end_time": "00:24:48",
+      "text": "Dzięki temu twoje wcześniej po prostu pisane przez copywritera artykuły, które coś opisywały, zmienią się w tą sprzedażową maszynkę. I na koniec. Jeśli chcesz, żeby Gemini lepiej odpowiadał na pytania, które uważasz, że tylko ty dobrze możesz udzielić na nie odpowiedzi, to zrób coś odwrotnego. Jeśli chcesz, żeby ktoś opublikował wywiad z tobą, to musisz odpowiedzieć na pytania w wywiadzie. Ale jeśli chcesz wygenerować taki wywiad, możesz zapytać Gemini – hej, zadaj mi pytanie, na które muszę odpowiedzieć, aby wygenerować właśnie taki wywiad. I bardzo często robię to w tych zapytaniach, w których wiem, że mam jakąś wiedzę, której niekoniecznie system może mieć do niej dostęp, albo nie było jej w Internecie, albo mam trochę inne podejście do tej wiedzy, niż jest typowe podejście w Internecie. Chcę napisać poradnik na dany temat. Na jakie pytania muszę Ci jeszcze dodatkowo odpowiedzieć, żebyś mógł napisać idealny poradnik, ale właśnie z mojej perspektywy? Zobacz, że Gemini zada Ci konkretne pytania, udzielisz na nie odpowiedzi, ten poradnik stanie się automatycznie lepszy dla użytkownika końcowego. Pamiętaj, że Gemini będzie służył świetnie do inspiracji. Ja pytam AI bardzo często o to, co od razu mi nie wpada do głowy. Na przykład nisze.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1406.0,
+          "end_seconds": 1416.0,
+          "text": "Dzięki temu twoje wcześniej po prostu pisane przez copywritera artykuły, które coś opisywały, zmienią się w tą sprzedażową maszynkę."
+        },
+        {
+          "start_seconds": 1416.0,
+          "end_seconds": 1417.0,
+          "text": "I na koniec."
+        },
+        {
+          "start_seconds": 1417.0,
+          "end_seconds": 1427.0,
+          "text": "Jeśli chcesz, żeby Gemini lepiej odpowiadał na pytania, które uważasz, że tylko ty dobrze możesz udzielić na nie odpowiedzi, to zrób coś odwrotnego."
+        },
+        {
+          "start_seconds": 1427.0,
+          "end_seconds": 1433.0,
+          "text": "Jeśli chcesz, żeby ktoś opublikował wywiad z tobą, to musisz odpowiedzieć na pytania w wywiadzie."
+        },
+        {
+          "start_seconds": 1433.0,
+          "end_seconds": 1442.0,
+          "text": "Ale jeśli chcesz wygenerować taki wywiad, możesz zapytać Gemini – hej, zadaj mi pytanie, na które muszę odpowiedzieć, aby wygenerować właśnie taki wywiad."
+        },
+        {
+          "start_seconds": 1442.0,
+          "end_seconds": 1459.0,
+          "text": "I bardzo często robię to w tych zapytaniach, w których wiem, że mam jakąś wiedzę, której niekoniecznie system może mieć do niej dostęp, albo nie było jej w Internecie, albo mam trochę inne podejście do tej wiedzy, niż jest typowe podejście w Internecie."
+        },
+        {
+          "start_seconds": 1459.0,
+          "end_seconds": 1461.0,
+          "text": "Chcę napisać poradnik na dany temat."
+        },
+        {
+          "start_seconds": 1461.0,
+          "end_seconds": 1469.0,
+          "text": "Na jakie pytania muszę Ci jeszcze dodatkowo odpowiedzieć, żebyś mógł napisać idealny poradnik, ale właśnie z mojej perspektywy?"
+        },
+        {
+          "start_seconds": 1469.0,
+          "end_seconds": 1478.0,
+          "text": "Zobacz, że Gemini zada Ci konkretne pytania, udzielisz na nie odpowiedzi, ten poradnik stanie się automatycznie lepszy dla użytkownika końcowego."
+        },
+        {
+          "start_seconds": 1478.0,
+          "end_seconds": 1482.0,
+          "text": "Pamiętaj, że Gemini będzie służył świetnie do inspiracji."
+        },
+        {
+          "start_seconds": 1482.0,
+          "end_seconds": 1487.0,
+          "text": "Ja pytam AI bardzo często o to, co od razu mi nie wpada do głowy."
+        },
+        {
+          "start_seconds": 1487.0,
+          "end_seconds": 1488.0,
+          "text": "Na przykład nisze."
+        }
+      ]
+    },
+    {
+      "chunk_index": 19,
+      "start_seconds": 1488.0,
+      "end_seconds": 1576.0,
+      "start_time": "00:24:48",
+      "end_time": "00:26:16",
+      "text": "Nisze są o tyle dobre w pozycjonowaniu, że musimy szukać słów kluczowych, które po pierwsze są niebanalne, po drugie sprzedają, a po trzecie konkurencja na te słowa jest niska. To znaczy, że słowo typu zabawki będzie tak obłożone przez inne sklepy, że będzie niesamowicie trudne do zdobycia, a jest też na tyle ogólne, że może w ogóle nie sprzedawać. Spróbuj zapytać Gemini o niszę w Twojej branży i poszukać takich słów kluczowych, w których nagle okazuje się, że tylko kilka stron w ogóle jest przygotowanych z odpowiedzią na ten temat. Zauważ, że większość tych tekstów powstała przed erą AI i ty możesz zrobić je znacznie lepiej za pomocą Gemini i np. Contadu. Innym aspektem jest czas. Warto zastanowić się, które produkty mogą nagle wystrzelić i być dużo bardziej popularne. Gemini ma pewne możliwości przewidzenia tego i podpowiada nam różne rzeczy, na które możemy się przygotować. Nie tylko w SEO, ale właśnie z naszą stroną główną, z naszymi newsletterami, z naszymi kampaniami. I tu mamy bardzo dużo możliwości, a podpowiem Ci również, że powrót do planera słów kluczowych może być świetnym pomysłem w tym kontekście. Ponieważ ta druga opcja, która pozwala nam poznać liczbę wyszukiwań i prognozy, pozwoli mi przeanalizować konkretne słowa kluczowe, na które trendy mogą się zmieniać bardzo mocno w konkretnych miesiącach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1488.0,
+          "end_seconds": 1499.0,
+          "text": "Nisze są o tyle dobre w pozycjonowaniu, że musimy szukać słów kluczowych, które po pierwsze są niebanalne, po drugie sprzedają, a po trzecie konkurencja na te słowa jest niska."
+        },
+        {
+          "start_seconds": 1499.0,
+          "end_seconds": 1510.0,
+          "text": "To znaczy, że słowo typu zabawki będzie tak obłożone przez inne sklepy, że będzie niesamowicie trudne do zdobycia, a jest też na tyle ogólne, że może w ogóle nie sprzedawać."
+        },
+        {
+          "start_seconds": 1510.0,
+          "end_seconds": 1521.0,
+          "text": "Spróbuj zapytać Gemini o niszę w Twojej branży i poszukać takich słów kluczowych, w których nagle okazuje się, że tylko kilka stron w ogóle jest przygotowanych z odpowiedzią na ten temat."
+        },
+        {
+          "start_seconds": 1521.0,
+          "end_seconds": 1531.0,
+          "text": "Zauważ, że większość tych tekstów powstała przed erą AI i ty możesz zrobić je znacznie lepiej za pomocą Gemini i np. Contadu."
+        },
+        {
+          "start_seconds": 1531.0,
+          "end_seconds": 1534.0,
+          "text": "Innym aspektem jest czas."
+        },
+        {
+          "start_seconds": 1534.0,
+          "end_seconds": 1541.0,
+          "text": "Warto zastanowić się, które produkty mogą nagle wystrzelić i być dużo bardziej popularne."
+        },
+        {
+          "start_seconds": 1541.0,
+          "end_seconds": 1547.0,
+          "text": "Gemini ma pewne możliwości przewidzenia tego i podpowiada nam różne rzeczy, na które możemy się przygotować."
+        },
+        {
+          "start_seconds": 1547.0,
+          "end_seconds": 1553.0,
+          "text": "Nie tylko w SEO, ale właśnie z naszą stroną główną, z naszymi newsletterami, z naszymi kampaniami."
+        },
+        {
+          "start_seconds": 1553.0,
+          "end_seconds": 1562.0,
+          "text": "I tu mamy bardzo dużo możliwości, a podpowiem Ci również, że powrót do planera słów kluczowych może być świetnym pomysłem w tym kontekście."
+        },
+        {
+          "start_seconds": 1562.0,
+          "end_seconds": 1576.0,
+          "text": "Ponieważ ta druga opcja, która pozwala nam poznać liczbę wyszukiwań i prognozy, pozwoli mi przeanalizować konkretne słowa kluczowe, na które trendy mogą się zmieniać bardzo mocno w konkretnych miesiącach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 20,
+      "start_seconds": 1576.0,
+      "end_seconds": 1659.0,
+      "start_time": "00:26:16",
+      "end_time": "00:27:39",
+      "text": "Odkrywamy, kiedy najbardziej popularne są żakiety, czy systemy ERP mają lepszą lub gorszą popularność w danych miesiącach i możemy do tego zastosować pewien prosty trik. Pobieramy dane o tych konkretnych prognozach, ja pobieram te dane do Arkusza Google i za pomocą tego prostego eksportu mam dane i ogromną tabelkę z podziałem wyszukiwań dla moich słów kluczowych na konkretne miesiące. Teraz tą samą tabelkę możesz przekleić i opisać do Gemini, kiedy masz do przeanalizowania setki słów kluczowych. Można również zrobić bardzo proste porównanie konkretnych kolumn, ale ja bardzo lubię dodawać te słowa kluczowe i dane o ich wyszukiwaniu właśnie do Gemini, po to, aby podpowiadał mi – Cześć. Jest wrzesień, jakie powinienem przyjąć cele, jeśli chodzi o tworzenie nowych treści, co może być dużo bardziej popularne w listopadzie? I widzisz, jest mnóstwo aspektów, przez które prosta treść może być ulepszana. Być może nie jest dla ciebie oczywiste od razu, że jest to optymalizacja pod SEO. Przecież nie padało za dużo H1, title czy jakichś przekierowań 301. Ale uwaga, to jest to, co w SEO działa najmocniej i najlepiej, a w powiązaniu z AI możemy wyjść naprawdę na dużo wyższy poziom, niż gdyby to tworzył tylko i wyłącznie człowiek.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1576.0,
+          "end_seconds": 1588.0,
+          "text": "Odkrywamy, kiedy najbardziej popularne są żakiety, czy systemy ERP mają lepszą lub gorszą popularność w danych miesiącach i możemy do tego zastosować pewien prosty trik."
+        },
+        {
+          "start_seconds": 1588.0,
+          "end_seconds": 1604.0,
+          "text": "Pobieramy dane o tych konkretnych prognozach, ja pobieram te dane do Arkusza Google i za pomocą tego prostego eksportu mam dane i ogromną tabelkę z podziałem wyszukiwań dla moich słów kluczowych na konkretne miesiące."
+        },
+        {
+          "start_seconds": 1604.0,
+          "end_seconds": 1612.0,
+          "text": "Teraz tą samą tabelkę możesz przekleić i opisać do Gemini, kiedy masz do przeanalizowania setki słów kluczowych."
+        },
+        {
+          "start_seconds": 1612.0,
+          "end_seconds": 1634.0,
+          "text": "Można również zrobić bardzo proste porównanie konkretnych kolumn, ale ja bardzo lubię dodawać te słowa kluczowe i dane o ich wyszukiwaniu właśnie do Gemini, po to, aby podpowiadał mi – Cześć. Jest wrzesień, jakie powinienem przyjąć cele, jeśli chodzi o tworzenie nowych treści, co może być dużo bardziej popularne w listopadzie?"
+        },
+        {
+          "start_seconds": 1634.0,
+          "end_seconds": 1639.0,
+          "text": "I widzisz, jest mnóstwo aspektów, przez które prosta treść może być ulepszana."
+        },
+        {
+          "start_seconds": 1639.0,
+          "end_seconds": 1644.0,
+          "text": "Być może nie jest dla ciebie oczywiste od razu, że jest to optymalizacja pod SEO."
+        },
+        {
+          "start_seconds": 1644.0,
+          "end_seconds": 1648.0,
+          "text": "Przecież nie padało za dużo H1, title czy jakichś przekierowań 301."
+        },
+        {
+          "start_seconds": 1648.0,
+          "end_seconds": 1659.0,
+          "text": "Ale uwaga, to jest to, co w SEO działa najmocniej i najlepiej, a w powiązaniu z AI możemy wyjść naprawdę na dużo wyższy poziom, niż gdyby to tworzył tylko i wyłącznie człowiek."
+        }
+      ]
+    },
+    {
+      "chunk_index": 21,
+      "start_seconds": 1659.0,
+      "end_seconds": 1742.0,
+      "start_time": "00:27:39",
+      "end_time": "00:29:02",
+      "text": "Nie tylko inspiracje, ale również konkretne wykonanie tej treści, oczywiście ze sprawdzeniem i weryfikacją faktów, będzie nam automatyzowało i znacznie przyspieszało pracę. Na takich działaniach potrafię oszczędzać wiele, wiele godzin. Ale to nie tylko sama oszczędność czasu. Nie potrafiłbym w wielu kategoriach i branżach stworzyć tak dobrych poradników, jakie już po pierwszym zapytaniu do Gemini system generuje dla mnie automatycznie. Dlatego przejdźmy jeszcze raz przez całą naszą strategię. Po pierwsze znaj swoje słowa kluczowe. Oprzyj wszystko o dobre założenia, po to, żeby treść, którą tworzysz, była skazana na sukces. Taka wstępna treść, którą wygenerujemy, będzie dobrym początkiem, nigdy na niej nie kończ. Przepuść ją przez analizę, nadaj pewien kontekst. Możemy stworzyć personę, musimy sprawdzić, co jest w wynikach wyszukiwania. Dobrym trikiem będzie również przeklejenie tego, co znaleźliśmy, skopiowanie z wyników wyszukiwania tytułów i opisów i na przykład zapytanie Gemini – ulepsz mój poradnik i napisz mi tytuł i opis do niego, tak aby wyróżniał się na tle innych wyników wyszukiwania. Jak widzisz, tych kontekstów jest naprawdę dużo i nie tylko krytyk czy persona może być czymś dla nas dobrym. I właśnie ostatnia faza, faza krytyki, zawsze na końcu sprawdzam.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1659.0,
+          "end_seconds": 1670.0,
+          "text": "Nie tylko inspiracje, ale również konkretne wykonanie tej treści, oczywiście ze sprawdzeniem i weryfikacją faktów, będzie nam automatyzowało i znacznie przyspieszało pracę."
+        },
+        {
+          "start_seconds": 1670.0,
+          "end_seconds": 1674.0,
+          "text": "Na takich działaniach potrafię oszczędzać wiele, wiele godzin."
+        },
+        {
+          "start_seconds": 1674.0,
+          "end_seconds": 1677.0,
+          "text": "Ale to nie tylko sama oszczędność czasu."
+        },
+        {
+          "start_seconds": 1677.0,
+          "end_seconds": 1688.0,
+          "text": "Nie potrafiłbym w wielu kategoriach i branżach stworzyć tak dobrych poradników, jakie już po pierwszym zapytaniu do Gemini system generuje dla mnie automatycznie."
+        },
+        {
+          "start_seconds": 1688.0,
+          "end_seconds": 1691.0,
+          "text": "Dlatego przejdźmy jeszcze raz przez całą naszą strategię."
+        },
+        {
+          "start_seconds": 1691.0,
+          "end_seconds": 1694.0,
+          "text": "Po pierwsze znaj swoje słowa kluczowe."
+        },
+        {
+          "start_seconds": 1694.0,
+          "end_seconds": 1701.0,
+          "text": "Oprzyj wszystko o dobre założenia, po to, żeby treść, którą tworzysz, była skazana na sukces."
+        },
+        {
+          "start_seconds": 1701.0,
+          "end_seconds": 1706.0,
+          "text": "Taka wstępna treść, którą wygenerujemy, będzie dobrym początkiem, nigdy na niej nie kończ."
+        },
+        {
+          "start_seconds": 1706.0,
+          "end_seconds": 1710.0,
+          "text": "Przepuść ją przez analizę, nadaj pewien kontekst."
+        },
+        {
+          "start_seconds": 1710.0,
+          "end_seconds": 1714.0,
+          "text": "Możemy stworzyć personę, musimy sprawdzić, co jest w wynikach wyszukiwania."
+        },
+        {
+          "start_seconds": 1714.0,
+          "end_seconds": 1731.0,
+          "text": "Dobrym trikiem będzie również przeklejenie tego, co znaleźliśmy, skopiowanie z wyników wyszukiwania tytułów i opisów i na przykład zapytanie Gemini – ulepsz mój poradnik i napisz mi tytuł i opis do niego, tak aby wyróżniał się na tle innych wyników wyszukiwania."
+        },
+        {
+          "start_seconds": 1731.0,
+          "end_seconds": 1737.0,
+          "text": "Jak widzisz, tych kontekstów jest naprawdę dużo i nie tylko krytyk czy persona może być czymś dla nas dobrym."
+        },
+        {
+          "start_seconds": 1737.0,
+          "end_seconds": 1742.0,
+          "text": "I właśnie ostatnia faza, faza krytyki, zawsze na końcu sprawdzam."
+        }
+      ]
+    },
+    {
+      "chunk_index": 22,
+      "start_seconds": 1742.0,
+      "end_seconds": 1820.0,
+      "start_time": "00:29:02",
+      "end_time": "00:30:20",
+      "text": "I tutaj to jest cała faza krytyki, więc nie jedno zapytanie, skrytykuj mój artykuł i go popraw, ale również pytanie, jak mogę go ulepszyć i również poszukiwanie pewnych błędów, które są typowe dla AI, takich jak wróżenie z fusów, czyli na przykład coś może nie być prawdą, może się nie zgadzać, zawsze na koniec, przed publikacją artykułu. Szczególnie jeżeli są to ważne tematyki typu tematyka medyczna, czy jakieś poradniki życiowe, sprawdź, czy nie ma tam jakiegoś uproszczenia, czy nie ma tam jakiegoś pominięcia pewnego faktu, które może okazać się wprowadzeniem użytkownika w błąd. Pamiętaj, rozwiązujemy problemy użytkowników w tym dobrym kierunku, nie chcemy ich wprowadzać w błąd. To wszystko, co przygotowałem w tej lekcji. Mam nadzieję, że już teraz masz mnóstwo pomysłów, jak wykorzystać swoje treści i pamiętaj, już teraz masz na stronie pewne treści. Zacznij od nich. Content recycling może być na samym początku bardziej czasochłonny, ale tak jak z każdą automatyzacją, zaczynając od tego, dojdziesz do takich rozwiązań, które pozwolą Ci bardzo szybko wykorzystać Twoje obecne zasoby do tego, aby już szybko zwiększać widoczność. Potem planuj, działaj i przeskocz swoją konkurencję w wynikach wyszukiwania Google.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1742.0,
+          "end_seconds": 1763.0,
+          "text": "I tutaj to jest cała faza krytyki, więc nie jedno zapytanie, skrytykuj mój artykuł i go popraw, ale również pytanie, jak mogę go ulepszyć i również poszukiwanie pewnych błędów, które są typowe dla AI, takich jak wróżenie z fusów, czyli na przykład coś może nie być prawdą, może się nie zgadzać, zawsze na koniec, przed publikacją artykułu."
+        },
+        {
+          "start_seconds": 1763.0,
+          "end_seconds": 1779.0,
+          "text": "Szczególnie jeżeli są to ważne tematyki typu tematyka medyczna, czy jakieś poradniki życiowe, sprawdź, czy nie ma tam jakiegoś uproszczenia, czy nie ma tam jakiegoś pominięcia pewnego faktu, które może okazać się wprowadzeniem użytkownika w błąd."
+        },
+        {
+          "start_seconds": 1779.0,
+          "end_seconds": 1785.0,
+          "text": "Pamiętaj, rozwiązujemy problemy użytkowników w tym dobrym kierunku, nie chcemy ich wprowadzać w błąd."
+        },
+        {
+          "start_seconds": 1785.0,
+          "end_seconds": 1788.0,
+          "text": "To wszystko, co przygotowałem w tej lekcji."
+        },
+        {
+          "start_seconds": 1788.0,
+          "end_seconds": 1796.0,
+          "text": "Mam nadzieję, że już teraz masz mnóstwo pomysłów, jak wykorzystać swoje treści i pamiętaj, już teraz masz na stronie pewne treści."
+        },
+        {
+          "start_seconds": 1796.0,
+          "end_seconds": 1797.0,
+          "text": "Zacznij od nich."
+        },
+        {
+          "start_seconds": 1797.0,
+          "end_seconds": 1815.0,
+          "text": "Content recycling może być na samym początku bardziej czasochłonny, ale tak jak z każdą automatyzacją, zaczynając od tego, dojdziesz do takich rozwiązań, które pozwolą Ci bardzo szybko wykorzystać Twoje obecne zasoby do tego, aby już szybko zwiększać widoczność."
+        },
+        {
+          "start_seconds": 1815.0,
+          "end_seconds": 1820.0,
+          "text": "Potem planuj, działaj i przeskocz swoją konkurencję w wynikach wyszukiwania Google."
+        }
+      ]
+    }
+  ]
+}

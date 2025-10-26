@@ -1,0 +1,425 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Fundamenty pracy z generatywną AI",
+    "video_name": "Interfejs i personalizacja narzędzia.txt",
+    "chunks_number": 5,
+    "segments_source_count": 70
+  },
+  "chunking_config": {
+    "initial_segments": 70,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 91.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:31",
+      "text": "Poznaliście już teoretyczne podstawy generatywnej AI i promptowania. Teraz przechodzimy do praktyki. - Zanim jednak zaczniemy, ważna informacja organizacyjna. Ta lekcja ma charakter podstawowy. Skupimy się w niej na wprowadzeniu do interfejsu chatbotów AI i ich podstawowych funkcji. - Jeśli w tej materii czujecie się już pewnie, wiecie jak pracować z tymi narzędziami i personalizować ich ustawienia, śmiało przejdźcie do kolejnych, bardziej zaawansowanych lekcji. Ale jeśli jednak chcecie usystematyzować swoją wiedzę lub dopiero zaczynacie swoją przygodę z AI, jesteście w idealnym miejscu. - Wspólnie z Cezarym będziemy pracować na przykładzie Gemini, ale pamiętajcie, że zasady są uniwersalne. Niezależnie od tego, czy używacie ChatGPT, Claude czy innego narzędzia, ich logika działania jest bardzo podobna. - No więc zaczniemy od interfejsu czatu. - To, co widzicie, jest naszym centrum dowodzenia. Na dole mamy pole do wpisywania poleceń, czyli promptów. Powyżej znajduje się okno, w którym już za moment będzie się toczyć cała nasza rozmowa z AI. Po lewej stronie zaś mamy panel z historią wszystkich naszych dotychczasowych rozmów. I ta historia po kilku dniach potrafi się mocno zapełnić. Co z tym zrobić?",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 11.0,
+          "text": "Poznaliście już teoretyczne podstawy generatywnej AI i promptowania."
+        },
+        {
+          "start_seconds": 11.0,
+          "end_seconds": 14.0,
+          "text": "Teraz przechodzimy do praktyki."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 18.0,
+          "text": "- Zanim jednak zaczniemy, ważna informacja organizacyjna."
+        },
+        {
+          "start_seconds": 18.0,
+          "end_seconds": 20.0,
+          "text": "Ta lekcja ma charakter podstawowy."
+        },
+        {
+          "start_seconds": 20.0,
+          "end_seconds": 25.0,
+          "text": "Skupimy się w niej na wprowadzeniu do interfejsu chatbotów AI i ich podstawowych funkcji."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 38.0,
+          "text": "- Jeśli w tej materii czujecie się już pewnie, wiecie jak pracować z tymi narzędziami i personalizować ich ustawienia, śmiało przejdźcie do kolejnych, bardziej zaawansowanych lekcji."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 46.0,
+          "text": "Ale jeśli jednak chcecie usystematyzować swoją wiedzę lub dopiero zaczynacie swoją przygodę z AI, jesteście w idealnym miejscu."
+        },
+        {
+          "start_seconds": 46.0,
+          "end_seconds": 53.0,
+          "text": "- Wspólnie z Cezarym będziemy pracować na przykładzie Gemini, ale pamiętajcie, że zasady są uniwersalne."
+        },
+        {
+          "start_seconds": 53.0,
+          "end_seconds": 61.0,
+          "text": "Niezależnie od tego, czy używacie ChatGPT, Claude czy innego narzędzia, ich logika działania jest bardzo podobna."
+        },
+        {
+          "start_seconds": 61.0,
+          "end_seconds": 64.0,
+          "text": "- No więc zaczniemy od interfejsu czatu."
+        },
+        {
+          "start_seconds": 64.0,
+          "end_seconds": 69.0,
+          "text": "- To, co widzicie, jest naszym centrum dowodzenia."
+        },
+        {
+          "start_seconds": 69.0,
+          "end_seconds": 73.0,
+          "text": "Na dole mamy pole do wpisywania poleceń, czyli promptów."
+        },
+        {
+          "start_seconds": 73.0,
+          "end_seconds": 79.0,
+          "text": "Powyżej znajduje się okno, w którym już za moment będzie się toczyć cała nasza rozmowa z AI."
+        },
+        {
+          "start_seconds": 79.0,
+          "end_seconds": 85.0,
+          "text": "Po lewej stronie zaś mamy panel z historią wszystkich naszych dotychczasowych rozmów."
+        },
+        {
+          "start_seconds": 85.0,
+          "end_seconds": 90.0,
+          "text": "I ta historia po kilku dniach potrafi się mocno zapełnić."
+        },
+        {
+          "start_seconds": 90.0,
+          "end_seconds": 91.0,
+          "text": "Co z tym zrobić?"
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 91.0,
+      "end_seconds": 177.0,
+      "start_time": "00:01:31",
+      "end_time": "00:02:57",
+      "text": "- Te ważniejsze konwersacje możemy przypiąć na górze listy, żeby mieć je zawsze pod ręką. Jak widzicie w menu, możemy też edytować ich nazwy dla łatwiejszej organizacji w przyszłości. Ja osobiście często z tego korzystam. Gdy robi nam się już naprawdę dużo konwersacji, wtedy niezbędna staje się wyszukiwarka. W przypadku ChatGPT możecie natomiast porządkować swoje czaty, ale też pliki czy instrukcje w tak zwanych projektach. - No dobrze, czyli wiemy już, gdzie prowadzić i jak porządkować nasze rozmowy. Porozmawiajmy teraz o silniku, który za tym wszystkim stoi. A czy zawsze rozmawiamy z tym samym modelem AI? - Nie zawsze. Mamy wybór i warto go znać. Zazwyczaj możemy przełączać się między co najmniej dwoma modelami. W Gemini, jak widzicie klikając w lewym górnym rogu, jest to model Flash… - Czyli sprinter do prostych i szybkich zadań, jak przekształcenie notatek ze spotkania w przejrzystą listę zadań. - Oraz model Pro… - Czyli analityk do bardziej złożonych problemów, jak na przykład stworzenie strategii marketingowej na kolejny rok. - Co ważne, mocniejszy model Pro jest dostępny również w wersji bezpłatnej, choć może mieć pewne ograniczenia w liczbie zapytań. - Przy wyborze modelu możecie też zobaczyć oznaczenia np. 2,5. To oznaczenia wersji modelu. Im wyższa liczba, tym nowsza wersja. - I to już jest pewien standard rynkowy.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 91.0,
+          "end_seconds": 97.0,
+          "text": "- Te ważniejsze konwersacje możemy przypiąć na górze listy, żeby mieć je zawsze pod ręką."
+        },
+        {
+          "start_seconds": 97.0,
+          "end_seconds": 102.0,
+          "text": "Jak widzicie w menu, możemy też edytować ich nazwy dla łatwiejszej organizacji w przyszłości."
+        },
+        {
+          "start_seconds": 102.0,
+          "end_seconds": 104.0,
+          "text": "Ja osobiście często z tego korzystam."
+        },
+        {
+          "start_seconds": 104.0,
+          "end_seconds": 110.0,
+          "text": "Gdy robi nam się już naprawdę dużo konwersacji, wtedy niezbędna staje się wyszukiwarka."
+        },
+        {
+          "start_seconds": 110.0,
+          "end_seconds": 118.0,
+          "text": "W przypadku ChatGPT możecie natomiast porządkować swoje czaty, ale też pliki czy instrukcje w tak zwanych projektach."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 124.0,
+          "text": "- No dobrze, czyli wiemy już, gdzie prowadzić i jak porządkować nasze rozmowy."
+        },
+        {
+          "start_seconds": 124.0,
+          "end_seconds": 128.0,
+          "text": "Porozmawiajmy teraz o silniku, który za tym wszystkim stoi."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 132.0,
+          "text": "A czy zawsze rozmawiamy z tym samym modelem AI?"
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 133.0,
+          "text": "- Nie zawsze."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 135.0,
+          "text": "Mamy wybór i warto go znać."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 139.0,
+          "text": "Zazwyczaj możemy przełączać się między co najmniej dwoma modelami."
+        },
+        {
+          "start_seconds": 139.0,
+          "end_seconds": 150.0,
+          "text": "W Gemini, jak widzicie klikając w lewym górnym rogu, jest to model Flash… - Czyli sprinter do prostych i szybkich zadań, jak przekształcenie notatek ze spotkania w przejrzystą listę zadań."
+        },
+        {
+          "start_seconds": 150.0,
+          "end_seconds": 158.0,
+          "text": "- Oraz model Pro… - Czyli analityk do bardziej złożonych problemów, jak na przykład stworzenie strategii marketingowej na kolejny rok."
+        },
+        {
+          "start_seconds": 158.0,
+          "end_seconds": 165.0,
+          "text": "- Co ważne, mocniejszy model Pro jest dostępny również w wersji bezpłatnej, choć może mieć pewne ograniczenia w liczbie zapytań."
+        },
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 170.0,
+          "text": "- Przy wyborze modelu możecie też zobaczyć oznaczenia np. 2,5."
+        },
+        {
+          "start_seconds": 170.0,
+          "end_seconds": 172.0,
+          "text": "To oznaczenia wersji modelu."
+        },
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 175.0,
+          "text": "Im wyższa liczba, tym nowsza wersja."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 177.0,
+          "text": "- I to już jest pewien standard rynkowy."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 177.0,
+      "end_seconds": 263.0,
+      "start_time": "00:02:57",
+      "end_time": "00:04:23",
+      "text": "Zarówno Claude, jak i ChatGPT również oferują użytkownikom podobny wybór między szybszym, podstawowym modelem, a tym mocniejszym, bardziej analitycznym. - A co jeśli chcemy, żeby model odpowiadał nam zawsze w konkretnym tonie? Albo pamiętał ważne dla nas informacje, bez potrzeby przypominania mu o tym za każdym razem w nowym czacie? - Jedną z opcji jest dodanie informacji o sobie, swoich preferencjach i oczekiwaniach względem AI, w ustawieniach narzędzia. W Gemini możecie to zrobić w sekcji „zapisane informacje”. W ChatGPT w sekcji „dostosuj chatbota”. Dodawanie kontekstu narzędziom AI, aby lepiej rozumiało nasze potrzeby, to właśnie jedna z tych rzeczy, które zmieniają amatorskie użycie w profesjonalne. W tej sekcji możemy wpisać np. informacje o stanowisku, jestem menadżerem marketingu w startupie technologicznym lub zarządzam trzyosobowym zespołem sprzedaży firmy produkcyjnej z sektora MŚP. - Ja często skupiam się w instrukcjach dla AI na stylu komunikacji. Dodałbym np. informację, zwracaj się do mnie zwięźle i profesjonalnie. Albo gdy tworzysz podsumowania, zawsze używaj wypunktowań. - A jedna z moich ostatnich aktualizacji dotyczyła zainteresowań i prowadzonych projektów. Pisałem – interesuję się produktywnością osobistą oraz w wolnym czasie prowadzę kanał na YouTubie poświęcony tematyce AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 177.0,
+          "end_seconds": 186.0,
+          "text": "Zarówno Claude, jak i ChatGPT również oferują użytkownikom podobny wybór między szybszym, podstawowym modelem, a tym mocniejszym, bardziej analitycznym."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 191.0,
+          "text": "- A co jeśli chcemy, żeby model odpowiadał nam zawsze w konkretnym tonie?"
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 198.0,
+          "text": "Albo pamiętał ważne dla nas informacje, bez potrzeby przypominania mu o tym za każdym razem w nowym czacie?"
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 206.0,
+          "text": "- Jedną z opcji jest dodanie informacji o sobie, swoich preferencjach i oczekiwaniach względem AI, w ustawieniach narzędzia."
+        },
+        {
+          "start_seconds": 206.0,
+          "end_seconds": 211.0,
+          "text": "W Gemini możecie to zrobić w sekcji „zapisane informacje”."
+        },
+        {
+          "start_seconds": 211.0,
+          "end_seconds": 214.0,
+          "text": "W ChatGPT w sekcji „dostosuj chatbota”."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 224.0,
+          "text": "Dodawanie kontekstu narzędziom AI, aby lepiej rozumiało nasze potrzeby, to właśnie jedna z tych rzeczy, które zmieniają amatorskie użycie w profesjonalne."
+        },
+        {
+          "start_seconds": 224.0,
+          "end_seconds": 237.0,
+          "text": "W tej sekcji możemy wpisać np. informacje o stanowisku, jestem menadżerem marketingu w startupie technologicznym lub zarządzam trzyosobowym zespołem sprzedaży firmy produkcyjnej z sektora MŚP."
+        },
+        {
+          "start_seconds": 237.0,
+          "end_seconds": 241.0,
+          "text": "- Ja często skupiam się w instrukcjach dla AI na stylu komunikacji."
+        },
+        {
+          "start_seconds": 241.0,
+          "end_seconds": 246.0,
+          "text": "Dodałbym np. informację, zwracaj się do mnie zwięźle i profesjonalnie."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 250.0,
+          "text": "Albo gdy tworzysz podsumowania, zawsze używaj wypunktowań."
+        },
+        {
+          "start_seconds": 250.0,
+          "end_seconds": 255.0,
+          "text": "- A jedna z moich ostatnich aktualizacji dotyczyła zainteresowań i prowadzonych projektów."
+        },
+        {
+          "start_seconds": 255.0,
+          "end_seconds": 263.0,
+          "text": "Pisałem – interesuję się produktywnością osobistą oraz w wolnym czasie prowadzę kanał na YouTubie poświęcony tematyce AI."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 263.0,
+      "end_seconds": 342.0,
+      "start_time": "00:04:23",
+      "end_time": "00:05:42",
+      "text": "- Dzięki zapisanym informacjom, każda odpowiedź modelu będzie dopasowana do tych wytycznych. To może zaoszczędzić Wam sporo czasu. - Okej, czyli model może zapamiętać kluczowe dla nas informacje, a co z dostarczaniem mu konkretnych materiałów do pracy, na przykład raportu, który mamy przeanalizować, albo zdjęcia, które chcemy opisać? - Możecie to zrobić dzięki funkcji „Dodaj pliki” na dole okna czatu. Zazwyczaj możecie dołączać do rozmowy pliki z własnego urządzenia, jak np. PDF-y, obrazki, filmy czy po prostu screenshoty oraz dokumenty z dysku Google. Może się to jednak różnić w zależności od posiadanej subskrypcji narzędzia. - Dzięki temu możemy zadać bardzo konkretne pytania. Na przykład podsumuj mi ten raport w pięciu punktach. Albo opisz co widzisz na tym zdjęciu i wyciągnij tekst ze slajdów. To podstawowa metoda dodawania kontekstu do zadania. - Taki prosty przykład, do którego ja odnoszę się bardzo często w trakcie prowadzonych szkoleń z AI dla firm, dotyczy skutecznej komunikacji w biznesie. Wrzucamy do Gemini np. wybrany PDF opisujący sposoby na poprawę umiejętności komunikacji, z prośbą o wyciągnięcie najważniejszych wniosków w prosty i przystępny sposób.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 263.0,
+          "end_seconds": 269.0,
+          "text": "- Dzięki zapisanym informacjom, każda odpowiedź modelu będzie dopasowana do tych wytycznych."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 271.0,
+          "text": "To może zaoszczędzić Wam sporo czasu."
+        },
+        {
+          "start_seconds": 271.0,
+          "end_seconds": 283.0,
+          "text": "- Okej, czyli model może zapamiętać kluczowe dla nas informacje, a co z dostarczaniem mu konkretnych materiałów do pracy, na przykład raportu, który mamy przeanalizować, albo zdjęcia, które chcemy opisać?"
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 287.0,
+          "text": "- Możecie to zrobić dzięki funkcji „Dodaj pliki” na dole okna czatu."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 299.0,
+          "text": "Zazwyczaj możecie dołączać do rozmowy pliki z własnego urządzenia, jak np. PDF-y, obrazki, filmy czy po prostu screenshoty oraz dokumenty z dysku Google."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 304.0,
+          "text": "Może się to jednak różnić w zależności od posiadanej subskrypcji narzędzia."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 307.0,
+          "text": "- Dzięki temu możemy zadać bardzo konkretne pytania."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 311.0,
+          "text": "Na przykład podsumuj mi ten raport w pięciu punktach."
+        },
+        {
+          "start_seconds": 311.0,
+          "end_seconds": 315.0,
+          "text": "Albo opisz co widzisz na tym zdjęciu i wyciągnij tekst ze slajdów."
+        },
+        {
+          "start_seconds": 315.0,
+          "end_seconds": 319.0,
+          "text": "To podstawowa metoda dodawania kontekstu do zadania."
+        },
+        {
+          "start_seconds": 319.0,
+          "end_seconds": 329.0,
+          "text": "- Taki prosty przykład, do którego ja odnoszę się bardzo często w trakcie prowadzonych szkoleń z AI dla firm, dotyczy skutecznej komunikacji w biznesie."
+        },
+        {
+          "start_seconds": 329.0,
+          "end_seconds": 342.0,
+          "text": "Wrzucamy do Gemini np. wybrany PDF opisujący sposoby na poprawę umiejętności komunikacji, z prośbą o wyciągnięcie najważniejszych wniosków w prosty i przystępny sposób."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 342.0,
+      "end_seconds": 420.0,
+      "start_time": "00:05:42",
+      "end_time": "00:07:00",
+      "text": "Następnie dodajemy ofertę wybranego produktu firmy z promptem: „W oparciu o wskazane wnioski zaproponuj konkretne rekomendacje, jak skutecznie zaprezentować załączoną ofertę, podczas pierwszego spotkania z potencjalnym klientem”. - W ten sposób możemy wykorzystać dowolne źródła do zdobycia praktycznych wskazówek, dla zadania, które przed nami. - No dobrze, opanowaliśmy interfejs. Czas na kolejne use case'y. - Zróbmy sobie może taką szybką rozgrzewkę, abyście sami poczuli możliwości chatbotów AI. Przetestujcie teraz wybrane przez Was narzędzie AI. Poproście, żeby np. napisało tekst krótkiej, zabawnej piosenki urodzinowej, dla kogoś Wam bliskiego lub z kim współpracujecie. - Albo żeby podało Wam przepis na smaczne, tradycyjne danie kuchni polskiej lub plan trzydniowej wycieczki do Krakowa lub innego wybranego przez Was miasta, dla dwóch osób, z propozycją pięciu darmowych atrakcji. - Albo przygotowało agendę na spotkanie dotyczące planu marketingowego na kolejny kwartał. I tutaj koniecznie dodajcie dodatkowy kontekst o waszej firmie. - To świetny sposób, żeby zobaczyć kreatywność i wszechstronność modeli AI.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 342.0,
+          "end_seconds": 358.0,
+          "text": "Następnie dodajemy ofertę wybranego produktu firmy z promptem: „W oparciu o wskazane wnioski zaproponuj konkretne rekomendacje, jak skutecznie zaprezentować załączoną ofertę, podczas pierwszego spotkania z potencjalnym klientem”."
+        },
+        {
+          "start_seconds": 358.0,
+          "end_seconds": 365.0,
+          "text": "- W ten sposób możemy wykorzystać dowolne źródła do zdobycia praktycznych wskazówek, dla zadania, które przed nami."
+        },
+        {
+          "start_seconds": 365.0,
+          "end_seconds": 368.0,
+          "text": "- No dobrze, opanowaliśmy interfejs."
+        },
+        {
+          "start_seconds": 368.0,
+          "end_seconds": 371.0,
+          "text": "Czas na kolejne use case'y."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 376.0,
+          "text": "- Zróbmy sobie może taką szybką rozgrzewkę, abyście sami poczuli możliwości chatbotów AI."
+        },
+        {
+          "start_seconds": 376.0,
+          "end_seconds": 380.0,
+          "text": "Przetestujcie teraz wybrane przez Was narzędzie AI."
+        },
+        {
+          "start_seconds": 380.0,
+          "end_seconds": 389.0,
+          "text": "Poproście, żeby np. napisało tekst krótkiej, zabawnej piosenki urodzinowej, dla kogoś Wam bliskiego lub z kim współpracujecie."
+        },
+        {
+          "start_seconds": 389.0,
+          "end_seconds": 403.0,
+          "text": "- Albo żeby podało Wam przepis na smaczne, tradycyjne danie kuchni polskiej lub plan trzydniowej wycieczki do Krakowa lub innego wybranego przez Was miasta, dla dwóch osób, z propozycją pięciu darmowych atrakcji."
+        },
+        {
+          "start_seconds": 403.0,
+          "end_seconds": 410.0,
+          "text": "- Albo przygotowało agendę na spotkanie dotyczące planu marketingowego na kolejny kwartał."
+        },
+        {
+          "start_seconds": 410.0,
+          "end_seconds": 415.0,
+          "text": "I tutaj koniecznie dodajcie dodatkowy kontekst o waszej firmie."
+        },
+        {
+          "start_seconds": 415.0,
+          "end_seconds": 420.0,
+          "text": "- To świetny sposób, żeby zobaczyć kreatywność i wszechstronność modeli AI."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+00:05 Cześć.
+00:06 Witaj w module dotyczącym
+pisania tekstów za pomocą AI.
+00:10 Ja nazywam się Paweł Tkaczyk
+i jestem strategiem marki.
+00:13 Autorem książek o marce,
+storytellingu i grywalizacji.
+00:16 Bardzo mocno wierzę,
+że dobra marka to świetnie opowiedziana historia.
+00:19 Dlatego nie tylko pomagam
+moim klientom budować silne marki,
+00:23 ale także uczę copywriterów
+lepszego pisania o markach i produktach,
+00:27 także z użyciem AI.
+00:29 Ten moduł będzie łączył ze sobą trzy nurty.
+00:32 Po pierwsze porozmawiamy sobie
+o tradycyjnych modelach copywriterskich.
+00:36 Poznasz klasyczne narzędzia,
+takie jak AIDA czy PAS,
+00:39 ale sięgniemy też
+po bardziej zaawansowane struktury.
+00:43 Druga rzecz, którą się zajmiemy,
+to będzie struktura promptowania,
+00:46 bo prompty też trzeba umieć pisać.
+00:49 Będziemy budować od prostych promptów,
+00:52 typu zero-shot,
+przez bardziej zaawansowane modele,
+00:55 takie jak Delta,
+a skończymy na interaktywnych promptach.
+00:58 Po trzecie w końcu obie te rzeczy
+zestawimy z realnym marketingiem.
+01:03 Użyjemy AI do tworzenia opisów produktów,
+01:06 case studies
+czy wpisów na media społecznościowe.
+01:09 A całość zbudujemy wokół trzech etapów pisania,
+które każdy z nas musi przejść,
+01:16 żeby robić dobrą robotę.
+01:18 Zatem zacznijmy
+od wprowadzenia trzech etapów pisania.
+01:22 Jestem pewien,
+że ta historia zdarzyła się także i tobie.
+01:25 Termin oddania pracy na uczelnię
+zbliża się wielkimi krokami.
+01:29 Masz zatem wielki plan wzięcia się do pracy.
+01:32 Jest sobotni poranek,
+mieszkanie jest już wysprzątane,
+01:35 a seriale obejrzane.
+01:37 Siadasz zatem przed komputerem
+z mocnym postanowieniem
+01:41 dobrnięcia przynajmniej do połowy pracy.
+01:43 Otwierasz Worda i zaczynasz.
+01:46 Dwie godziny później
+masz już wybrany perfekcyjny font.
+01:51 Kolejne dwie godziny spędzasz na wybieraniu
+01:54 najbardziej doskonałych marginesów,
+jakie istnieją,
+01:56 a ilość napisanego tekstu wynosi zero.
+02:00 Możesz zwalić na ADHD,
+ale to pójście na łatwiznę.
+02:04 Wina, wbrew temu co usiłują Ci wmówić
+różnego rodzaju coachowie,
+02:08 nie leży w Tobie,
+ale w nieodpowiednim doborze narzędzi.
+02:12 Proces pisania można z punktu widzenia
+Twojego mózgu podzielić na trzy etapy,
+02:18 a Word czy jakikolwiek
+inny klasyczny edytor tekstu,
+02:21 jest odpowiedni dopiero do trzeciego etapu.
+02:24 Co zatem robimy wcześniej?
+02:26 Słynna blokada pisarska
+to nie jest kwestia braku pomysłu.
+02:30 Nie jest przecież tak, że kiedy siadasz
+przed komputerem i gapisz się w pusty ekran,
+02:34 w Twojej głowie nie ma pomysłów.
+02:36 Powiedziałbym, że jest nawet odwrotnie.
+02:38 Tych pomysłów jest zbyt wiele.
+02:40 Wiesz, co jest problemem?
+02:42 Klawiatura komputera.
+02:43 Klawiatura jest narzędziem, które inżynierowie
+określiliby mianem single input stream,
+02:48 czyli urządzenie
+pojedynczego strumienia wprowadzania.
+02:52 Używanie klawiatury czy też długopisu,
+jeśli chcesz po prostu pisać linijki tekstu,
+02:56 wymaga, by twój strumień myśli
+był już uporządkowany.
+03:00 Tymczasem tak nie jest.
+03:02 Nasz mózg działa na zasadzie luźnych skojarzeń,
+przetwarza równolegle mnóstwo wątków.
+03:07 Praca, którą musisz na początku wykonać,
+to właśnie poskromienie tego chaosu.
+03:12 Najpierw w głowie,
+a potem za pomocą zewnętrznych narzędzi.
+03:15 Jak sobie z tym radzić?
+03:17 Po pierwsze, nie zaczynaj pisania
+od otwarcia komputera i edytora tekstu.
+03:21 Część koncepcyjna
+polega na luźnych skojarzeniach.
+03:25 Migający kursor,
+który wymaga pojedynczego strumienia myśli,
+03:28 tylko potęguje Twój stres.
+03:30 Kartka, ołówek, luźne szkice –
+to są Twoi przyjaciele.
+03:34 Luźne szkice dużo lepiej oddają
+naturalny styl pracy Twojego mózgu.
+03:39 Istnieją techniki ideacji,
+03:41 uporządkowanie chaosu w Twojej głowie
+03:44 i użyjemy AI do pomocy,
+bo w tym akurat jest świetny.
+03:48 Zanim tam pójdziemy,
+słowo o efekcie końcowym.
+03:51 Efektem tego etapu jest plan tekstu.
+03:55 Wygenerowane przez Ciebie czy AI pomysły,
+trzeba będzie podzielić na te przydatne
+04:00 i te, które wylądują w koszu.
+04:02 Jedziemy?
+04:04 Aha, w czasie tego kursu
+będziemy pracować na dwóch przykładach.
+04:08 Chciałem, żeby wszystko, co mówię,
+natychmiast znajdowało praktyczne zastosowanie.
+04:12 Dlaczego dwa przykłady?
+04:13 Dlatego, że jeden to jest fizyczny produkt.
+04:16 Drewniane zabawki dla dzieci,
+ręcznie robione, sprzedawane w sklepie online.
+04:20 Drugi to usługa, trener personalny.
+04:23 Będzie Ci łatwiej zrozumieć
+i zastosować to, o czym rozmawiamy,
+04:26 kiedy zobaczysz,
+jak od razu stosujemy to w praktyce.
+04:30 SCAMPER.
+04:32 SCAMPER to jedna z najbardziej
+praktycznych technik kreatywnego myślenia.
+04:36 To akronim od słów,
+po pierwsze substitute, czyli zastąp,
+04:40 combine – połącz,
+adapt – dostosuj, modify – zmień,
+04:44 put to another use – zastosuj inaczej,
+eliminate – usuń,
+04:47 reverse, rearrange – odwróć albo przestaw.
+04:50 Każde z tych pytań działa jak soczewka.
+04:53 Patrzysz na swój produkt,
+usługę czy problem z innej strony
+04:56 i znajdujesz nowe możliwości.
+04:59 Możesz zastosować SCAMPER
+do myślenia o swoim produkcie czy usłudze.
+05:04 Wtedy pytania będą wyglądały mniej więcej tak.
+05:07 Substitute –
+co jeśli zamiast drewna,
+05:09 w przypadku drewnianych klocków,
+użyję częściowo tkaniny?
+05:12 Może zabawki będą miękkie
+i bezpieczniejsze dla młodszych dzieci?
+05:16 Combine.
+05:17 Połączenie klocków z puzzlami.
+05:19 Klocki, które składają się w jakiś obrazek.
+05:22 Adapt.
+Wzorowanie się na popularnych bajkach.
+05:26 Zestaw figurek z własnej wersji
+Królewny Śnieżki, czy coś takiego.
+05:29 Porozmawiaj z prawnikami,
+zanim to zrobisz, dobrze?
+05:32 Modify.
+Powiększenie skali.
+05:34 Ogromne klocki podłogowe do zabawy na dywanie.
+05:37 Put to other use.
+Zabawka jako element dekoracyjny w pokoju dziecka.
+05:42 Eliminate.
+Usunięcie farby.
+05:45 Naturalne drewno jest dużo bardziej eco.
+05:47 Reverse – odwrócenie.
+Dzieci tworzą zabawkę dla rodziców,
+05:51 na przykład zestaw do wspólnego budowania
+jakiejś ramki na zdjęcia itd.
+05:55 Dla trenera osobistego
+zestaw pytań mógłby być taki.
+05:59 Substitute.
+Zamiast klasycznego treningu siłowego,
+06:02 zajęcia w formie grywalizacji,
+zdobywania jakichś punktów, poziomów itd.
+06:06 Combine. Połączenie treningu z gotowaniem
+i program ćwicz i jedz zdrowo w pakiecie.
+06:11 Adapt.
+Przenieść schematy ze sportów drużynowych,
+06:15 czyli miniliga,
+jakiś fitness dla klientów.
+06:17 Modify.
+Trening 15-minutowy dla zabieganych.
+06:20 Mikrosesje fitness.
+06:22 Put to other use.
+Ćwiczenia jako narzędzie integracji w firmach.
+06:27 Team building na siłowni – super pomysł.
+06:29 Eliminate.
+Usunięcie sprzętu.
+06:32 Trening tylko z ciężarem własnego ciała.
+06:34 Reverse.
+Zamiast klient przychodzi do trenera,
+06:37 trener idzie do klienta.
+06:39 Fitness w Twoim biurze albo fitness w Twoim domu.
+06:41 Możesz użyć techniki SCAMPER
+do dopracowania swojej USP,
+06:46 czyli unikalnej propozycji sprzedaży,
+06:49 jeśli czujesz,
+że za mało wyróżniasz się na rynku.
+06:52 Albo możesz jej użyć
+do wymyślenia nowego produktu,
+06:55 jeśli chcesz poszerzyć działalność.
+06:57 Ale chcę cię namówić do czegoś większego.
+07:01 Chcę cię namówić do tego,
+żeby użyć ich do wygenerowania całego marketingu.
+07:06 Przykładowy prompt do AI
+dla producenta zabawek może brzmieć:
+07:09 Jesteś ekspertem od kreatywnego marketingu.
+07:12 Zastosuj technikę SCAMPER do drewnianych klocków
+dla dzieci w wieku 3 do 6 lat.
+07:18 Podaj co najmniej dwa pomysły
+dla każdej litery akronimu i wyjaśnij,
+07:23 jak mogłyby zwiększyć atrakcyjność produktu.
+07:25 Dla trenera personalnego
+taki prompt może wyglądać tak:
+07:29 Jako konsultant kreatywności w branży fitness,
+07:32 użyj SCAMPER,
+aby stworzyć nowe formy oferty treningowej.
+07:36 Zastosuj każdy krok.
+07:38 Substitute, combine, adapt, modify,
+put to other use, eliminate, reverse
+07:41 i podaj przykłady pomysłów dopasowanych
+do osób pracujących w korporacji,
+07:47 bo to jest sposób na przykład na zawężenie rynku.
+07:50 I teraz uważaj, nadchodzi bomba.
+07:52 Zamiast wrzucać w SCAMPER
+produkt do wygenerowania swojej USP,
+07:56 możesz wrzucić tam cały swój marketing.
+07:59 Bo umówmy się, w większości małych i średnich firm
+08:02 marketing jest robiony sztampowo.
+08:05 Strona internetowa,
+profil na Instagramie i to wszystko.
+08:08 Spróbuj czegoś takiego.
+08:11 Jesteś ekspertem od kreatywnego marketingu.
+08:14 Zastosuj technikę SCAMPER
+do działań marketingowych w…
+08:18 No i tutaj wstawiasz swoją branżę,
+czyli np. sprzedaż ręcznie robionych zabawek.
+08:22 Dla każdej litery akronimu
+podaj 2-3 konkretne pomysły.
+08:27 Substitute – zastąp jakie elementy komunikacji,
+kanałów, grup docelowych lub formatów
+08:33 można zastąpić, by przyciągnąć uwagę.
+08:35 Combine – jakie kanały,
+treści lub wydarzenia można połączyć,
+08:39 by powstała ciekawsza kampania marketingowa.
+08:42 Adapt – jak dostosować sprawdzone strategie
+z innych branż i trendów lub platform.
+08:49 Modify – co można przeskalować,
+uprościć albo podkręcić, żeby wyróżnić marketing.
+08:55 Put to other use – jak inaczej
+można wykorzystać istniejące treści,
+08:59 narzędzia lub społeczność.
+09:01 Eliminate – co można odciąć
+z działań marketingowych,
+09:04 aby uprościć przekaz i zwiększyć jego siłę?
+09:07 Reverse, rearrange –
+jak można odwrócić kolejność działań,
+09:11 zmienić narrację lub rolę klienta,
+by kampania była bardziej angażująca?
+09:16 Na koniec zaproponuj
+jedną spójną kampanię marketingową,
+09:20 bazując na najlepszych pomysłach
+z powyższej analizy.
+09:24 Do roboty!
+09:25 A my widzimy się w kolejnej lekcji.

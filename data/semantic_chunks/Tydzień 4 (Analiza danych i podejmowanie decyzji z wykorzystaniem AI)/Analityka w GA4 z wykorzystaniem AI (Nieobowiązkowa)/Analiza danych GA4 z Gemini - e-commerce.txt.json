@@ -1,0 +1,427 @@
+{
+  "metadata": {
+    "week": "Tydzień 4 (Analiza danych i podejmowanie decyzji z wykorzystaniem AI)",
+    "lesson": "Analityka w GA4 z wykorzystaniem AI (Nieobowiązkowa)",
+    "video_name": "Analiza danych GA4 z Gemini - e-commerce.txt",
+    "chunks_number": 7,
+    "segments_source_count": 66
+  },
+  "chunking_config": {
+    "initial_segments": 66,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 81.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:21",
+      "text": "Witam Cię w kolejnej lekcji, w której pokazuję Ci, jak wykorzystać AI w Google Analytics 4. Do tej pory powiedziałem Ci, że AI może być Twoim takim prywatnym ekspertem w korzystaniu z interfejsu. Zobaczyliśmy też, w jakich analizach możemy wykorzystać sztuczną inteligencję w przypadku treści na naszej stronie. Teraz przejdźmy do dużego działu związanego z Google Analytics 4, czyli danymi e-commerce i zobaczmy, jak tutaj możemy skorzystać właśnie z pomocy AI. Na samym początku chciałem Ci pokazać taki prosty przykład, ale który może przyspieszyć trochę naszą pracę. AI, czy tutaj model, z którego korzystamy, może pomóc nam w takim szybkim przeliczeniu danych i pokazaniu tego, co potrzebujemy, nawet jeżeli nie mamy gotowych metryk i nie mamy czasu na przykład na ich tworzenie, czy to bezpośrednio w Google Analytics 4, czy pobieraniu raportu do Excela i tam tworzeniu formuły i przeliczaniu tych informacji. Zobacz, jesteśmy w raporcie zakupów e-commerce i mamy tu informacje np. o kupionych produktach. Mamy informacje, ile razy dany produkt był wyświetlony, ile razy dany produkt był dodany do koszyka i ile razy był kupiony. Jednak, żeby lepiej porównać te dane między sobą, powinniśmy mieć współczynniki.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 12.0,
+          "text": "Witam Cię w kolejnej lekcji, w której pokazuję Ci, jak wykorzystać AI w Google Analytics 4."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 19.0,
+          "text": "Do tej pory powiedziałem Ci, że AI może być Twoim takim prywatnym ekspertem w korzystaniu z interfejsu."
+        },
+        {
+          "start_seconds": 19.0,
+          "end_seconds": 25.0,
+          "text": "Zobaczyliśmy też, w jakich analizach możemy wykorzystać sztuczną inteligencję w przypadku treści na naszej stronie."
+        },
+        {
+          "start_seconds": 25.0,
+          "end_seconds": 36.0,
+          "text": "Teraz przejdźmy do dużego działu związanego z Google Analytics 4, czyli danymi e-commerce i zobaczmy, jak tutaj możemy skorzystać właśnie z pomocy AI."
+        },
+        {
+          "start_seconds": 36.0,
+          "end_seconds": 42.0,
+          "text": "Na samym początku chciałem Ci pokazać taki prosty przykład, ale który może przyspieszyć trochę naszą pracę."
+        },
+        {
+          "start_seconds": 42.0,
+          "end_seconds": 63.0,
+          "text": "AI, czy tutaj model, z którego korzystamy, może pomóc nam w takim szybkim przeliczeniu danych i pokazaniu tego, co potrzebujemy, nawet jeżeli nie mamy gotowych metryk i nie mamy czasu na przykład na ich tworzenie, czy to bezpośrednio w Google Analytics 4, czy pobieraniu raportu do Excela i tam tworzeniu formuły i przeliczaniu tych informacji."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 71.0,
+          "text": "Zobacz, jesteśmy w raporcie zakupów e-commerce i mamy tu informacje np. o kupionych produktach."
+        },
+        {
+          "start_seconds": 71.0,
+          "end_seconds": 76.0,
+          "text": "Mamy informacje, ile razy dany produkt był wyświetlony, ile razy dany produkt był dodany do koszyka i ile razy był kupiony."
+        },
+        {
+          "start_seconds": 76.0,
+          "end_seconds": 81.0,
+          "text": "Jednak, żeby lepiej porównać te dane między sobą, powinniśmy mieć współczynniki."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 81.0,
+      "end_seconds": 165.0,
+      "start_time": "00:01:21",
+      "end_time": "00:02:45",
+      "text": "Powinniśmy mieć możliwość zobaczenia, jaki jest procent tutaj dodania do koszyka versus wyświetlenia produktu i procent kupienia do tych dodanych do koszyka. Dzięki temu dużo łatwiej będzie nam zlokalizować czy zobaczyć produkty, które są takimi gwiazdami, na przykład często są oglądane, ale mało dodawane do koszyka, albo takie, które są naszymi, nazwijmy to dojnymi krowami, które są bardzo często kupowane, ale z jednej strony na przykład może mało promowane, bo mało razy wyświetlane i tam powinniśmy podkręcić, bardziej je pokazać na naszej stronie internetowej. I tak jak powiedziałem, oczywiście możemy pobrać ten raport, możemy sobie to przeliczyć tworząc nowe kolumny obliczeniowe w Arkuszach Kalkulacyjnych, ale możemy też skorzystać z pomocy AI. W tym celu oczywiście mogę pobrać ten raport i wysłać też do przeliczenia, żeby mi to AI przeliczyło, zwłaszcza jeżeli nie wiem, z jakich formuł skorzystać, ale jeżeli interesuje mnie mniejszy zakres informacji, to mogę po prostu zrobić screena z tego, co mi się mieści na ekranie, przejść bezpośrednio tutaj do Gemini'a i wpisać odpowiedni prompt tutaj, który obliczy dla mnie te informacje. Ten prompt będzie teraz bardziej rozbudowany od tych promptów, z których korzystaliśmy do tej pory, ponieważ oczywiście na początku znowu jest kontekst i mówię, jakie informacje przekazuję i jakie jest zadanie. Chodzi o identyfikację produktów chętniej oglądanych, ale rzadko kupowanych. Produkty z dużą liczbą wyświetleń, ale niską liczbą kupionych produktów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 81.0,
+          "end_seconds": 113.0,
+          "text": "Powinniśmy mieć możliwość zobaczenia, jaki jest procent tutaj dodania do koszyka versus wyświetlenia produktu i procent kupienia do tych dodanych do koszyka. Dzięki temu dużo łatwiej będzie nam zlokalizować czy zobaczyć produkty, które są takimi gwiazdami, na przykład często są oglądane, ale mało dodawane do koszyka, albo takie, które są naszymi, nazwijmy to dojnymi krowami, które są bardzo często kupowane, ale z jednej strony na przykład może mało promowane, bo mało razy wyświetlane i tam powinniśmy podkręcić, bardziej je pokazać na naszej stronie internetowej."
+        },
+        {
+          "start_seconds": 113.0,
+          "end_seconds": 122.0,
+          "text": "I tak jak powiedziałem, oczywiście możemy pobrać ten raport, możemy sobie to przeliczyć tworząc nowe kolumny obliczeniowe w Arkuszach Kalkulacyjnych, ale możemy też skorzystać z pomocy AI."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 148.0,
+          "text": "W tym celu oczywiście mogę pobrać ten raport i wysłać też do przeliczenia, żeby mi to AI przeliczyło, zwłaszcza jeżeli nie wiem, z jakich formuł skorzystać, ale jeżeli interesuje mnie mniejszy zakres informacji, to mogę po prostu zrobić screena z tego, co mi się mieści na ekranie, przejść bezpośrednio tutaj do Gemini'a i wpisać odpowiedni prompt tutaj, który obliczy dla mnie te informacje."
+        },
+        {
+          "start_seconds": 148.0,
+          "end_seconds": 157.0,
+          "text": "Ten prompt będzie teraz bardziej rozbudowany od tych promptów, z których korzystaliśmy do tej pory, ponieważ oczywiście na początku znowu jest kontekst i mówię, jakie informacje przekazuję i jakie jest zadanie."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 161.0,
+          "text": "Chodzi o identyfikację produktów chętniej oglądanych, ale rzadko kupowanych."
+        },
+        {
+          "start_seconds": 161.0,
+          "end_seconds": 165.0,
+          "text": "Produkty z dużą liczbą wyświetleń, ale niską liczbą kupionych produktów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 165.0,
+      "end_seconds": 244.0,
+      "start_time": "00:02:45",
+      "end_time": "00:04:04",
+      "text": "Dodatkowo, proszę go o obliczenie właśnie tych wspomnianych wcześniej współczynników, przedstawienie wyników w formie tabeli, która jest zbudowana w ten konkretny sposób. Więc cały dokładny prompt, który tłumaczy, co i jak potrzebuję. No i publikując coś takiego zaraz otrzymam wyniki. Po chwili otrzymałem wynik, gdzie mam informację o produktach o niskiej skuteczności sprzedaży. Poniższa tabela przedstawia produkty z najniższym współczynnikiem zakupów w stosunku do ich wyświetleń. To właśnie one wymagają uwagi w pierwszej kolejności. Czyli widzę tutaj, AI wskazał mi produkty o tutaj wielu wyświetleniach, ale bardzo małej ilości zakupów, jaki jest też współczynnik kupionych do wyświetlonych, czyli od razu mam wynik, którymi produktami powinienem się zająć w pierwszej kolejności. Mam również przedstawione wnioski tutaj i rekomendacje działania. Czyli nie tylko dostałem wynik w postaci raportu i gotowych liczb, które mogę sobie samodzielnie przeanalizować, ale Gemini od razu wykonał tą analizę za mnie i przedstawiał mi rekomendacje. W związku z tym mam od razu gotowe, gotową instrukcję działania, z której mogę skorzystać, co również znacznie przyspiesza moją pracę. A to nie jedyna rzecz, do której możemy wykorzystać Gemini w związku z danymi e-commerce, które mamy w Google Analytics 4.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 165.0,
+          "end_seconds": 175.0,
+          "text": "Dodatkowo, proszę go o obliczenie właśnie tych wspomnianych wcześniej współczynników, przedstawienie wyników w formie tabeli, która jest zbudowana w ten konkretny sposób."
+        },
+        {
+          "start_seconds": 175.0,
+          "end_seconds": 180.0,
+          "text": "Więc cały dokładny prompt, który tłumaczy, co i jak potrzebuję."
+        },
+        {
+          "start_seconds": 180.0,
+          "end_seconds": 185.0,
+          "text": "No i publikując coś takiego zaraz otrzymam wyniki."
+        },
+        {
+          "start_seconds": 185.0,
+          "end_seconds": 191.0,
+          "text": "Po chwili otrzymałem wynik, gdzie mam informację o produktach o niskiej skuteczności sprzedaży."
+        },
+        {
+          "start_seconds": 191.0,
+          "end_seconds": 196.0,
+          "text": "Poniższa tabela przedstawia produkty z najniższym współczynnikiem zakupów w stosunku do ich wyświetleń."
+        },
+        {
+          "start_seconds": 196.0,
+          "end_seconds": 198.0,
+          "text": "To właśnie one wymagają uwagi w pierwszej kolejności."
+        },
+        {
+          "start_seconds": 198.0,
+          "end_seconds": 214.0,
+          "text": "Czyli widzę tutaj, AI wskazał mi produkty o tutaj wielu wyświetleniach, ale bardzo małej ilości zakupów, jaki jest też współczynnik kupionych do wyświetlonych, czyli od razu mam wynik, którymi produktami powinienem się zająć w pierwszej kolejności."
+        },
+        {
+          "start_seconds": 214.0,
+          "end_seconds": 218.0,
+          "text": "Mam również przedstawione wnioski tutaj i rekomendacje działania."
+        },
+        {
+          "start_seconds": 218.0,
+          "end_seconds": 229.0,
+          "text": "Czyli nie tylko dostałem wynik w postaci raportu i gotowych liczb, które mogę sobie samodzielnie przeanalizować, ale Gemini od razu wykonał tą analizę za mnie i przedstawiał mi rekomendacje."
+        },
+        {
+          "start_seconds": 229.0,
+          "end_seconds": 238.0,
+          "text": "W związku z tym mam od razu gotowe, gotową instrukcję działania, z której mogę skorzystać, co również znacznie przyspiesza moją pracę."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 244.0,
+          "text": "A to nie jedyna rzecz, do której możemy wykorzystać Gemini w związku z danymi e-commerce, które mamy w Google Analytics 4."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 244.0,
+      "end_seconds": 331.0,
+      "start_time": "00:04:04",
+      "end_time": "00:05:31",
+      "text": "Kolejnym przykładem, do którego możemy wykorzystać Gemini w przypadku analizy danych e-commerce, to na przykład sprawdzenie, czy istnieje korelacja pomiędzy ilością wyświetleń produktów, a tym, że użytkownicy go często kupują albo nie kupują. Być może ja dużo inwestuję w wyświetlenie jakiegoś produktu, w promocję, a ta korelacja sprzedaży jest niska. A może w innych produktach ta korelacja jest wysoka i powinniśmy tam więcej ruchu napędzać, bo to będzie korelowało z większą sprzedażą. W tym celu napisałem taki krótki, prosty prompt na początku, dający oczywiście kontekst, czyli jesteś analitykiem e-commerce. I co przekazuję, czyli dane z Google Analytics 4 i co te dane zawierają. A tak naprawdę znowu zrobiłem screen w moich wyników, z raportu Google Analytics. No i jakie jest jego zadanie? Analiza korelacji dla każdego produktu, oblicz korelacje pomiędzy liczbą wyświetleń, a liczbą sprzedanych produktów. Wskaż, które produkty mają wysoką korelację, a te, które odstają od tej korelacji. No i zobaczmy, jaki wynik tutaj dostanę i jakie rekomendacje i analizy od AI. I po chwili dostałem wynik. Mamy analizę korelacji, mamy produkty, które się wyróżniają, czyli konwertują znacznie lepiej niż sugerowałaby to liczba ich wyświetleń i stanowią one największą szansę na szybkie zwiększenie przychodów. Mam tu wskazane produkty z tej nawet krótkiej listy i opisane rekomendacje. Mam produkty zgodne z trendem, czyli ich sprzedaż jest przewidywalna i zgodna z ogólnym trendem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 244.0,
+          "end_seconds": 256.0,
+          "text": "Kolejnym przykładem, do którego możemy wykorzystać Gemini w przypadku analizy danych e-commerce, to na przykład sprawdzenie, czy istnieje korelacja pomiędzy ilością wyświetleń produktów, a tym, że użytkownicy go często kupują albo nie kupują."
+        },
+        {
+          "start_seconds": 256.0,
+          "end_seconds": 262.0,
+          "text": "Być może ja dużo inwestuję w wyświetlenie jakiegoś produktu, w promocję, a ta korelacja sprzedaży jest niska."
+        },
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 269.0,
+          "text": "A może w innych produktach ta korelacja jest wysoka i powinniśmy tam więcej ruchu napędzać, bo to będzie korelowało z większą sprzedażą."
+        },
+        {
+          "start_seconds": 269.0,
+          "end_seconds": 275.0,
+          "text": "W tym celu napisałem taki krótki, prosty prompt na początku, dający oczywiście kontekst, czyli jesteś analitykiem e-commerce."
+        },
+        {
+          "start_seconds": 275.0,
+          "end_seconds": 279.0,
+          "text": "I co przekazuję, czyli dane z Google Analytics 4 i co te dane zawierają."
+        },
+        {
+          "start_seconds": 279.0,
+          "end_seconds": 285.0,
+          "text": "A tak naprawdę znowu zrobiłem screen w moich wyników, z raportu Google Analytics."
+        },
+        {
+          "start_seconds": 285.0,
+          "end_seconds": 287.0,
+          "text": "No i jakie jest jego zadanie?"
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 293.0,
+          "text": "Analiza korelacji dla każdego produktu, oblicz korelacje pomiędzy liczbą wyświetleń, a liczbą sprzedanych produktów."
+        },
+        {
+          "start_seconds": 293.0,
+          "end_seconds": 299.0,
+          "text": "Wskaż, które produkty mają wysoką korelację, a te, które odstają od tej korelacji."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 307.0,
+          "text": "No i zobaczmy, jaki wynik tutaj dostanę i jakie rekomendacje i analizy od AI."
+        },
+        {
+          "start_seconds": 307.0,
+          "end_seconds": 308.0,
+          "text": "I po chwili dostałem wynik."
+        },
+        {
+          "start_seconds": 308.0,
+          "end_seconds": 320.0,
+          "text": "Mamy analizę korelacji, mamy produkty, które się wyróżniają, czyli konwertują znacznie lepiej niż sugerowałaby to liczba ich wyświetleń i stanowią one największą szansę na szybkie zwiększenie przychodów."
+        },
+        {
+          "start_seconds": 320.0,
+          "end_seconds": 325.0,
+          "text": "Mam tu wskazane produkty z tej nawet krótkiej listy i opisane rekomendacje."
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 331.0,
+          "text": "Mam produkty zgodne z trendem, czyli ich sprzedaż jest przewidywalna i zgodna z ogólnym trendem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 331.0,
+      "end_seconds": 421.0,
+      "start_time": "00:05:31",
+      "end_time": "00:07:01",
+      "text": "I mam produkty, które są poniżej tej linii trendu, czyli generują wyświetlenia, ale nie przekładają się na sprzedaż i też rekomendacje, bo należy zbadać przyczynę tej niższej konwersji i dlaczego one są takie popularne, a nie są kupowane. Czyli znowu dostałem od razu wnioski, raport i gotowe akcje, które mogę podjąć na podstawie po prostu zwykłego jednego wycinka mojego raportu. Oczywiście mogę przesłać mu więcej danych, czyli pobrać dane do CSV-ki z mojego konta Google Analytics i zaimportować je tutaj, żeby system miał więcej danych, nie tylko ten jeden wycinek kilku produktów, które mu teraz przykładowo przekazałem. Zobaczmy jeszcze jeden przykład tego, jak możemy przeanalizować skuteczność naszych produktów, ale przez pryzmat kampanii marketingowej. Mam przygotowany taki prompt, mianowicie znowu jest kontekst, znowu jest cel i dane, jakie przekazuję, a konkretnie tym razem chcę przekazać raport, który zawiera liczbę wyświetleń produktów, dodania do koszyka zakupów, ale bezpośrednio z ruchu, tylko z ruchu Google Ads. Jakie jest zadanie? Identyfikacja produktów do intensywniejszej reklamy i tutaj proszę go o zidentyfikowanie produktów, które mają wysoki współczynnik zakupów do wyświetleń oraz generują wysoki przychód. Te produkty są dobrze dopasowane do działań reklamowych i warto je promować bardziej intensywnie. Proszę go o identyfikację produktów do ograniczenia reklamy i tutaj jaki mam warunek i proszę go o to, żeby przedstawił mi wyniki w dwóch grupach.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 331.0,
+          "end_seconds": 345.0,
+          "text": "I mam produkty, które są poniżej tej linii trendu, czyli generują wyświetlenia, ale nie przekładają się na sprzedaż i też rekomendacje, bo należy zbadać przyczynę tej niższej konwersji i dlaczego one są takie popularne, a nie są kupowane."
+        },
+        {
+          "start_seconds": 345.0,
+          "end_seconds": 355.0,
+          "text": "Czyli znowu dostałem od razu wnioski, raport i gotowe akcje, które mogę podjąć na podstawie po prostu zwykłego jednego wycinka mojego raportu."
+        },
+        {
+          "start_seconds": 355.0,
+          "end_seconds": 371.0,
+          "text": "Oczywiście mogę przesłać mu więcej danych, czyli pobrać dane do CSV-ki z mojego konta Google Analytics i zaimportować je tutaj, żeby system miał więcej danych, nie tylko ten jeden wycinek kilku produktów, które mu teraz przykładowo przekazałem."
+        },
+        {
+          "start_seconds": 371.0,
+          "end_seconds": 379.0,
+          "text": "Zobaczmy jeszcze jeden przykład tego, jak możemy przeanalizować skuteczność naszych produktów, ale przez pryzmat kampanii marketingowej."
+        },
+        {
+          "start_seconds": 379.0,
+          "end_seconds": 396.0,
+          "text": "Mam przygotowany taki prompt, mianowicie znowu jest kontekst, znowu jest cel i dane, jakie przekazuję, a konkretnie tym razem chcę przekazać raport, który zawiera liczbę wyświetleń produktów, dodania do koszyka zakupów, ale bezpośrednio z ruchu, tylko z ruchu Google Ads."
+        },
+        {
+          "start_seconds": 396.0,
+          "end_seconds": 397.0,
+          "text": "Jakie jest zadanie?"
+        },
+        {
+          "start_seconds": 397.0,
+          "end_seconds": 408.0,
+          "text": "Identyfikacja produktów do intensywniejszej reklamy i tutaj proszę go o zidentyfikowanie produktów, które mają wysoki współczynnik zakupów do wyświetleń oraz generują wysoki przychód."
+        },
+        {
+          "start_seconds": 408.0,
+          "end_seconds": 413.0,
+          "text": "Te produkty są dobrze dopasowane do działań reklamowych i warto je promować bardziej intensywnie."
+        },
+        {
+          "start_seconds": 413.0,
+          "end_seconds": 421.0,
+          "text": "Proszę go o identyfikację produktów do ograniczenia reklamy i tutaj jaki mam warunek i proszę go o to, żeby przedstawił mi wyniki w dwóch grupach."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 421.0,
+      "end_seconds": 503.0,
+      "start_time": "00:07:01",
+      "end_time": "00:08:23",
+      "text": "Produkty, które warto bardziej promować i produkty, które warto bardziej ograniczyć. Dodatkowo wnioski i rekomendacje. Proszę go, żeby podał mi wnioski dla każdej grupy i zaproponował działania optymalizacyjne. Żeby przygotować mu takie dane, wchodzę do zakładki raport sprzedaży i tutaj wystarczy, że dodam dodatkowy wymiar. W tym przypadku wymiar sesja źródło medium, żeby wiedzieć skąd ci użytkownicy tutaj przyszli i dokonali zakupu konkretnego produktu, czy tam dodania do koszyka i w ogóle wszystkich czynności z produktem i tylko tutaj muszę wykonać filtr i przefiltrować wyłącznie dane z Google CPC. Oczywiście mógłbym tutaj sobie te dane troszeczkę zwiększyć, tą ilość tych danych i na przykład wybiorę sobie taki zrzut ekranu zawierający więcej informacji niż poprzednio, żeby AI miał na podstawie jakich danych tutaj pracować. I zobaczmy zaraz, jakie wyniki otrzymam. I co tutaj Gemini mi dał w odpowiedzi? Przede wszystkim najpierw dostałem tutaj wyjaśnienie tego, jakie działania będzie podejmował, czyli brakowało mu jednej ważnej informacji, a mianowicie współczynnika konwersji, który wyliczył sobie na podstawie liczby zakupów i liczby wyświetleń produktów. No i tutaj już bezpośrednio na mojej stronie, ale z ruchu Google Ads.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 421.0,
+          "end_seconds": 426.0,
+          "text": "Produkty, które warto bardziej promować i produkty, które warto bardziej ograniczyć."
+        },
+        {
+          "start_seconds": 426.0,
+          "end_seconds": 428.0,
+          "text": "Dodatkowo wnioski i rekomendacje."
+        },
+        {
+          "start_seconds": 428.0,
+          "end_seconds": 433.0,
+          "text": "Proszę go, żeby podał mi wnioski dla każdej grupy i zaproponował działania optymalizacyjne."
+        },
+        {
+          "start_seconds": 433.0,
+          "end_seconds": 443.0,
+          "text": "Żeby przygotować mu takie dane, wchodzę do zakładki raport sprzedaży i tutaj wystarczy, że dodam dodatkowy wymiar."
+        },
+        {
+          "start_seconds": 443.0,
+          "end_seconds": 465.0,
+          "text": "W tym przypadku wymiar sesja źródło medium, żeby wiedzieć skąd ci użytkownicy tutaj przyszli i dokonali zakupu konkretnego produktu, czy tam dodania do koszyka i w ogóle wszystkich czynności z produktem i tylko tutaj muszę wykonać filtr i przefiltrować wyłącznie dane z Google CPC."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 482.0,
+          "text": "Oczywiście mógłbym tutaj sobie te dane troszeczkę zwiększyć, tą ilość tych danych i na przykład wybiorę sobie taki zrzut ekranu zawierający więcej informacji niż poprzednio, żeby AI miał na podstawie jakich danych tutaj pracować."
+        },
+        {
+          "start_seconds": 482.0,
+          "end_seconds": 484.0,
+          "text": "I zobaczmy zaraz, jakie wyniki otrzymam."
+        },
+        {
+          "start_seconds": 484.0,
+          "end_seconds": 486.0,
+          "text": "I co tutaj Gemini mi dał w odpowiedzi?"
+        },
+        {
+          "start_seconds": 486.0,
+          "end_seconds": 499.0,
+          "text": "Przede wszystkim najpierw dostałem tutaj wyjaśnienie tego, jakie działania będzie podejmował, czyli brakowało mu jednej ważnej informacji, a mianowicie współczynnika konwersji, który wyliczył sobie na podstawie liczby zakupów i liczby wyświetleń produktów."
+        },
+        {
+          "start_seconds": 499.0,
+          "end_seconds": 503.0,
+          "text": "No i tutaj już bezpośrednio na mojej stronie, ale z ruchu Google Ads."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 503.0,
+      "end_seconds": 565.0,
+      "start_time": "00:08:23",
+      "end_time": "00:09:25",
+      "text": "No i mam tutaj analizę skuteczności produktów w kampaniach, produkty, które warto bardziej promować, które mają wysoki ten współczynnik konwersji i uzasadnienie takiego, a nie innego wyboru i dodatkowe wnioski dla tej grupy. Dostałem również informacje o produktach, których promocję warto ograniczyć i też uzasadnienie i wnioski. Więc dokładnie to, czego potrzebowałem. I na podstawie teraz takiej krótkiej analizy mogę usiąść do moich kampanii Google Ads i zastanowić się, jak te rekomendacje wdrożyć bezpośrednio w moich kampaniach. Podsumowując, to właśnie były trzy przykłady tego, jak możemy wykorzystać pomoc AI w analizie naszych danych e-commerce'owych, ale oczywiście mam nadzieję, że to była tylko inspiracja, ponieważ sky is the limit i śmiało możesz dalej eksplorować tutaj to, jakie dane i jakie wnioski może dla Ciebie wyciągać AI, po prostu odpowiednio dopasowując prompt do tego, co potrzebujesz wyciągnąć. I czasami też dalej prowadzić konwersacje na podstawie tutaj otrzymanych odpowiedzi. Mam nadzieję, że to Ci się przyda, ale to jeszcze nie koniec tego, jak AI może nam pomóc w analizie danych w Google Analytics 4.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 503.0,
+          "end_seconds": 514.0,
+          "text": "No i mam tutaj analizę skuteczności produktów w kampaniach, produkty, które warto bardziej promować, które mają wysoki ten współczynnik konwersji i uzasadnienie takiego, a nie innego wyboru i dodatkowe wnioski dla tej grupy."
+        },
+        {
+          "start_seconds": 514.0,
+          "end_seconds": 521.0,
+          "text": "Dostałem również informacje o produktach, których promocję warto ograniczyć i też uzasadnienie i wnioski."
+        },
+        {
+          "start_seconds": 521.0,
+          "end_seconds": 523.0,
+          "text": "Więc dokładnie to, czego potrzebowałem."
+        },
+        {
+          "start_seconds": 523.0,
+          "end_seconds": 530.0,
+          "text": "I na podstawie teraz takiej krótkiej analizy mogę usiąść do moich kampanii Google Ads i zastanowić się, jak te rekomendacje wdrożyć bezpośrednio w moich kampaniach."
+        },
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 555.0,
+          "text": "Podsumowując, to właśnie były trzy przykłady tego, jak możemy wykorzystać pomoc AI w analizie naszych danych e-commerce'owych, ale oczywiście mam nadzieję, że to była tylko inspiracja, ponieważ sky is the limit i śmiało możesz dalej eksplorować tutaj to, jakie dane i jakie wnioski może dla Ciebie wyciągać AI, po prostu odpowiednio dopasowując prompt do tego, co potrzebujesz wyciągnąć."
+        },
+        {
+          "start_seconds": 555.0,
+          "end_seconds": 560.0,
+          "text": "I czasami też dalej prowadzić konwersacje na podstawie tutaj otrzymanych odpowiedzi."
+        },
+        {
+          "start_seconds": 560.0,
+          "end_seconds": 565.0,
+          "text": "Mam nadzieję, że to Ci się przyda, ale to jeszcze nie koniec tego, jak AI może nam pomóc w analizie danych w Google Analytics 4."
+        }
+      ]
+    }
+  ]
+}

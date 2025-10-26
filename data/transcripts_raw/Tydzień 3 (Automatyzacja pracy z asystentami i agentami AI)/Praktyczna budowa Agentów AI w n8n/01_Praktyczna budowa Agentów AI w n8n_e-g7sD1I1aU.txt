@@ -1,0 +1,823 @@
+00:06 Cześć, nazywam się Daniel
+i będę chciał dzisiaj opowiedzieć Ci,
+00:09 jak budować narzędzia wykorzystujące agentów AI
+00:12 do automatyzacji procesów biznesowych.
+00:15 Zaczynajmy.
+00:16 Czym jest platforma N8N?
+00:18 Najłatwiej będzie,
+jak pokażę Ci stronę internetową N8N.
+00:21 W wyszukiwarkę internetową wpisuję n8n.io.
+00:27 N8N to elastyczne narzędzie do automatyzacji,
+00:30 które pozwala łączyć ze sobą
+różne aplikacje i usługi,
+00:35 by wykonywały powtarzalne zadania za Ciebie,
+w pełni automatycznie.
+00:39 Za pomocą N8N możesz tworzyć przepływy prac,
+tak zwane workflow,
+00:44 które są ciągami kroków realizującymi
+konkretne procesy czynności bez Twojej ingerencji.
+00:50 Również przy wykorzystaniu agentów AI.
+00:53 Przykład?
+00:54 Jeżeli zbudujemy odpowiedni przepływ prac w N8N,
+00:57 możemy po otrzymaniu e-mail z fakturą
+01:00 automatycznie pobrać załącznik,
+zapisać go na Google Drive,
+01:04 odczytać dane z dokumentu
+i zaktualizować arkusz kalkulacyjny.
+01:07 A to wszystko bez ręcznej ingerencji.
+01:10 Raz zbudowany przepływ prac
+może być wykorzystywany wiele razy.
+01:14 Jak korzystać z N8N?
+01:16 N8N posiada dwa tryby prac.
+01:19 Pierwszy typ prac to praca w chmurze,
+to znaczy usługi N8N Cloud,
+01:24 gdzie infrastrukturą, aktualizacjami
+i bezpieczeństwem zajmuje się dostawca.
+01:29 Oraz lokalnie możesz zainstalować
+platformę N8N na swoim komputerze lub serwerze.
+01:36 Pamiętaj, N8N jest rozwiązaniem typu open source.
+01:40 Ikonką w prawym górnym rogu GitHub
+możesz przejść do repozytorium z kodem źródłowym,
+01:45 podejrzeć go, pobrać
+i zainstalować na swojej lokalnej maszynie.
+01:49 W ramach tego modułu będę wykorzystywał
+darmową 14-dniową wersję platformy chmurowej.
+01:55 Z czym możemy połączyć N8N?
+01:58 Wspomniałem już,
+że N8N łączy się z różnymi aplikacjami i usługami,
+02:03 tworząc przepływy prac.
+02:06 N8N obsługuje ponad tysiąc gotowych integracji,
+02:09 które obejmują
+najpopularniejsze narzędzia używane w biznesie,
+02:13 od poczty e-mail przez arkusz kalkulacyjny,
+bazy danych, systemy CRM, platformy AI
+02:18 czy narzędzia wykorzystywane przez programistów.
+02:21 Ale pamiętaj, nie musisz być programistą,
+żeby zbudować pełen przepływ prac.
+02:25 Wystarczy,
+że wybierzesz z listy potrzebne aplikacje,
+02:28 połączysz je do swojego konta
+i N8N zajmie się całą resztą.
+02:33 Co więcej,
+jeśli dana usługa nie ma dedykowanego węzła,
+02:37 możesz użyć uniwersalnego protokołu HTTP request.
+02:41 Uwaga, użyłem pojęcia węzeł.
+02:43 Będę go bardzo często dzisiaj wykorzystywał
+do budowy przepływów prac.
+02:47 Z jakimi aplikacjami
+02:48 platforma N8N może się integrować?
+02:50 E-mail i komunikacja –
+na przykład Gmail i Outlook.
+02:53 Pliki i chmura – Google Drive, Dropbox.
+02:56 Bazy danych i arkusze -
+02:58 Google Sheets, MySQL, PostgreSQL
+03:01 CRM i sprzedaż - Pipedrive, Salesforce.
+03:04 Marketing - na przykład Facebook Ads.
+03:07 Płatności i finanse - Stripe, PayPal.
+03:09 AI i przetwarzanie danych -
+OpenAI, Gemini
+03:13 oraz cała gama narzędzi programistycznych,
+GitHub, GitLab, Bitbucket.
+03:18 Czy to jedyne rozwiązanie na rynku?
+03:20 Na rynku znajdziesz
+wiele narzędzi do automatyzacji.
+03:23 Od bardzo prostych
+po zaawansowane platformy dla dużych firm.
+03:26 Jedną z alternatyw jest platforma Make.
+03:29 Make to również bardzo potężne narzędzie
+z wizualnym edytorem,
+03:33 które pozwala tworzyć
+złożone automatyzacje z setkami integracji.
+03:37 Dlaczego ja wykorzystuję N8N?
+03:40 Przede wszystkim elastyczność.
+03:42 Możesz używać platformy w chmurze lub
+jeżeli jest taki kontekst projektowy, lokalnie.
+03:46 Bezpieczeństwo.
+03:47 N8N obsługuje ponad 1000 aplikacji
+i pozwala na komunikację z dowolnym API.
+03:53 Szybkie prototypowanie.
+03:54 Nie musisz od razu przechodzić na płatne plany,
+by zbudować realnie działające przepływy prac.
+04:00 No i społeczność.
+04:01 N8N to projekt open source,
+04:03 wspierany przez dużą
+społeczność twórców i użytkowników.
+04:06 Przejdźmy do interfejsu N8N.
+04:09 Jeżeli nigdy nie korzystałeś z tej platformy,
+04:12 kliknij przycisk GET STARTED
+w prawym górnym rogu.
+04:16 Na tej podstronie zobaczysz
+formularz rejestracyjny do platformy.
+04:19 Jeżeli uzupełnisz wszystkie pola,
+04:21 będziesz mógł rozpocząć
+swój 14-dniowy okres próbny.
+04:24 W moim przypadku
+ja już mam konto na platformie N8N,
+04:28 a więc wystarczy,
+że kliknę przycisk SIGN IN.
+04:32 Po uruchomieniu platformy N8N
+widzisz swoją stronę główną
+04:36 z listą wszystkich swoich przepływów prac -
+WORKFLOW.
+04:40 Po lewej stronie masz dostępny panel sterujący.
+04:42 Na początek proponuję
+załóżmy swój pierwszy projekt.
+04:46 Ważną informacją jest,
+że wszystkie przepływy, poświadczenia,
+04:50 egzekucje przepływów oraz ustawienia,
+04:53 możesz przygotowywać
+na poziomie właśnie tego projektu.
+04:56 W ramach jednego projektu wszystkie przepływy
+będą korzystały ze wspólnych zasobów.
+05:02 Najwięcej czasu dzisiaj spędzimy
+w edytorze N8N, w tak zwanej canvie N8N.
+05:08 Jeżeli klikniesz CREATE WORKFLOW,
+05:11 przenosisz się
+do serca całego narzędzia, edytora.
+05:14 Po lewej stronie edytora
+dostępny jest panel boczny,
+05:17 takie centrum sterowania.
+05:19 Na samej górze jest przycisk OVERVIEW,
+05:22 który w dowolnym momencie
+przenosi Cię z powrotem na stronę główną.
+05:26 Poniżej znajdziesz dostęp
+do szablonów, ustawień, poświadczeń, integracji
+05:31 i zakładki z informacjami o wykonanych workflow.
+05:34 Na górze ekranu jest pasek narzędzi,
+w którym możesz nadawać
+05:38 nazwę swojego przepływu prac, włączać tagi,
+05:45 włączać, wyłączać przepływ,
+05:47 zapisywać go oraz podejrzeć historię wersji.
+05:50 Centralną część zajmuje canvas,
+05:53 płótno, na którym będziesz budował swój proces.
+05:57 Tu ustawiasz węzły, nody,
+łączysz je strzałkami
+06:01 i ustalasz, co ma się dziać po kolei.
+06:03 Węzły to takie klocki Twojej automatyzacji.
+06:06 Węzły stanowią podstawowe elementy workflow.
+06:09 Każdy ma swoją rolę.
+06:11 Może pobierać dane,
+przetwarzać je, wysyłać dalej.
+06:14 Dzielimy je na takie cztery główne grupy.
+06:17 Trigger nodes to są węzły,
+które uruchamiają cały przepływ,
+06:21 reagują na zdarzenie,
+np. e-mail, plik w chmurze, harmonogram.
+06:27 To są action nodes,
+które pracują z zewnętrznymi aplikacjami,
+06:31 na przykład pobierają,
+edytują i wysyłają dane, wywołują zdarzenia.
+06:36 Core nodes to są uniwersalne funkcje,
+logika, harmonogram czy wywołanie jakiegoś API.
+06:42 Oraz ostatnia grupa to cluster nodes.
+06:44 To są grupy węzłów,
+które współpracują ze sobą,
+06:48 w szczególności właśnie
+w przepływach związanych z agentami AI.
+06:52 Jak je znaleźć i dodać?
+06:54 Po prawej stronie interfejsu edytora
+jest panel węzłów,
+06:57 katalog wszystkich dostępnych elementów.
+06:59 Otwórz go klikając przyciskiem plus na płótnie,
+przy istniejącym węźle lub wciskając przycisk tab.
+07:06 Możesz wyszukać węzeł po nazwie,
+przejrzeć kategorie takie jak trigger,
+07:11 data transformation czy AI.
+07:13 Aby go wybrać,
+przyciągnij na płótno lub kliknij,
+07:17 a pojawi się
+bezpośrednio po aktualnie zaznaczonym węźle.
+07:21 Potem wystarczy połączyć je strzałkami
+w odpowiedniej kolejności i gotowe.
+07:25 Proces zaczyna nabierać kształtu.
+07:27 Kiedy najedziesz kursorem na węzeł,
+na płótnie pojawi się mały zestaw ikonek.
+07:32 To taki mini pulpit sterowania
+dla jednego z elementów.
+07:35 Są tam execute step,
+07:39 pozwala uruchamiać tylko ten węzeł,
+żeby sprawdzić jak działa,
+07:42 bez konieczności uruchomienia całego przepływu.
+07:45 Deactivate, activate,
+włącza lub wyłącza węzeł,
+07:49 jeżeli go już tymczasowo nie potrzebujesz.
+07:51 Oraz Delete usuwa węzeł z płótna na stałe.
+07:54 Obok znajdziesz też ikonkę z trzema kropkami.
+07:57 To menu kontekstowe.
+07:59 Kryje dodatkowe opcje,
+które zależą od typu węzła,
+08:02 np. duplikowanie, edycję ustawień,
+czy szybki podgląd danych,
+08:06 które przechodzą przez dany węzeł.
+08:08 Dzięki temu możesz w kilka sekund
+przetestować fragment automatyzacji,
+08:13 wyłączyć coś lub na próbę włączyć
+albo od razu poprawić konfigurację,
+08:17 bez przechodzenia przez cały przepływ prac.
+08:19 Samo ustawianie węzłów to dopiero połowa drogi.
+08:23 Żeby mogły działać, muszą mieć dostęp
+do aplikacji i usług zewnętrznych,
+08:27 z którymi chcesz się zintegrować.
+08:29 W N8N robi się to poprzez poświadczenia,
+tak zwane credentials.
+08:33 Jak tworzyć poświadczenia credentials?
+08:37 Aby N8N mogło wykonywać
+akcje w zewnętrznych usługach,
+08:41 na przykład pobrać pliki z Google Drive,
+czy zapisać dane w Google Sheets,
+08:46 musisz najpierw autoryzować połączenie,
+czyli dodać poświadczenie, tak zwany credential.
+08:51 Dzięki nim, poświadczeniom, platforma
+zyskuje dostęp do Twoich kont w aplikacjach
+08:56 i może wykonywać operacje w Twoim imieniu,
+08:59 bez konieczności każdorazowego logowania się.
+09:03 Jak się dodaje poświadczenia w platformie N8N?
+09:07 Wejdź w zakładkę CREDENTIALS w panelu pośrodku.
+09:12 Kliknij NEW CREDENTIAL
+i wybierz usługę, z którą chcesz się połączyć,
+09:17 na przykład Google Drive.
+09:19 W zależności od typu połączenia podasz API Key,
+09:23 dane logowania
+lub wykonasz autoryzację przez przeglądarkę.
+09:28 Pamiętaj, jeżeli napotkałeś problem z integracją,
+09:32 z którąkolwiek usług,
+możesz zawsze sprawdzić dokumentację tego API,
+09:36 która została przygotowana przez N8N.
+09:38 Tutaj dla przykładu zobaczmy dokumentację
+dla OAuth2, wykorzystywane przez usługi Google.
+09:46 Dla usług Google, np. Drive, Gmail,
+09:50 potrzebujesz konfiguracji projektu
+w Google Cloud Console
+09:54 i włączenia odpowiednich API.
+09:55 Pokażę Ci teraz krok po kroku, jak to zrobić.
+09:58 Przede wszystkim należy przejść
+do serwisu cloud.google.com
+10:07 i zalogować się na twoje konto Google.
+10:12 W prawym górnym rogu,
+jeżeli jesteś już zalogowany/zalogowana,
+10:17 znajdziesz przycisk CONSOLE.
+10:19 Użyjmy go.
+10:22 OK.
+10:25 Na górze po lewej stronie wybieramy ikonkę
+z opcją NEW PROJECT, nowy projekt.
+10:35 Projektowi należy nadać nazwę.
+10:37 Ja nazwę N8N Google.
+10:42 I następnie kliknąć CREATE – utwórz.
+10:58 Po krótkiej chwili
+oczekiwania na załadowanie projektu,
+11:01 należy upewnić się,
+że nowo utworzony projekt jest właśnie wybrany.
+11:05 Następnie w menu nawigacyjnym po lewej stronie
+11:09 należy przejść do APIs and Services,
+interfejsy API i usługi,
+11:13 i wybrać Enabled APIs and Services,
+włączone interfejsy API i usługi.
+11:18 W górnej części strony
+należy kliknąć Enabled API and Services,
+11:23 włącz interfejsy API i usługi.
+11:26 I teraz w wyszukiwarce należy wyszukać
+i włączyć wymagane interfejsy API.
+11:33 W przypadku pierwszego przykładu,
+o którym będę zaraz opowiadał,
+11:36 należy wybrać Google Drive API
+11:56 oraz Google Sheets API.
+12:12 Następnie przejdź ponownie
+do zakładki API & Services.
+12:16 Tym razem do zakładki OAuth CONSENT SCREEN.
+Ekran zgody OAuth.
+12:23 Należy kliknąć GET STARTED, rozpocznij.
+12:27 W części App Information
+podajemy dowolną nazwę aplikacji
+12:32 i adres e-mail użyty przy zakładaniu konta.
+12:38 W części Audience
+należy wybrać opcję External, zewnętrzny.
+12:42 Będziemy chcieli łączyć się
+z zewnętrznymi usługami.
+12:46 W części Contact Information
+ponownie podajemy adres e-mail.
+12:59 Następnie możemy kliknąć CREATE OAUTH CLIENT.
+13:02 Przycisk po prawej stronie.
+13:04 Teraz uzupełniamy dane.
+13:06 W pierwszym polu wybieramy WEB APPLICATION.
+13:09 Pole AUTHORIZE REDIRECT URLs
+należy uzyskać ze strony N8N.
+13:15 Można stworzyć dowolny węzeł Google
+13:18 i w jego zakładce, klikając ikonkę z ołówkiem
+13:24 obok CREDENTIAL TO CONNECT WITH,
+13:26 znajduje się potrzebny link
+w sekcji OAUTH REDIRECT URL.
+13:35 Przeklejam link i klikam CREATE.
+13:40 Z wyskakującego okienka
+kopiujemy Client ID i Client Secret.
+13:44 Pamiętaj, że są to dane poufne,
+których nie powinieneś udostępniać osobom trzecim.
+13:51 Skopiowane dane przeklejam do okienka,
+13:55 skąd uzyskałem przed chwilą OAUTH REDIRECT KEY URL
+na platformie N8n.
+14:03 Pamiętaj, w niektórych przypadkach integracji
+14:06 przydatne jest, żebyś dodał swój adres e-mail
+do grupy testowej w ramach konsoli Google.
+14:12 W poprzednich krokach pokazałem Ci,
+jak dodać poświadczenia Google.
+14:17 To niezbędny etap, by N8n mogło komunikować się
+14:21 z usługami takimi jak
+Google Drive, Google Sheets czy Gmail.
+14:25 Przykład integracji, którą pokazałem,
+opiera się na Google Cloud,
+14:28 ale schemat wygląda bardzo podobnie
+dla większości integracji zewnętrznych API.
+14:33 Niezależnie, czy chcesz połączyć
+Slacka, Dropboxa, Gemini czy dowolny inny system,
+14:39 zazwyczaj powinieneś
+zalogować się do zewnętrznej usługi, np. Google,
+14:45 włączyć odpowiednie API
+lub wygenerować klucz API Key OAuth,
+14:50 skopiować dane dostępowe i wkleić je
+do platformy N8n w zakładce Credentials.
+14:56 Dzięki temu N8n zyska autoryzowany dostęp
+i będzie mogło działać w Twoim imieniu,
+15:02 bez ręcznego logowania się za każdym razem.
+15:05 Pamiętaj, jeżeli napotkasz trudności
+przy konfiguracji Twojego zewnętrznego API,
+15:10 możesz zawsze skorzystać z dokumentacji N8N.
+15:13 Po dodaniu tych poświadczeń możemy zbudować
+pierwszy rzeczywisty proces automatyzacji.
+15:18 Przykład pierwszy – faktury.
+15:20 Na start chciałbym Ci pokazać,
+jak stworzyć Twój pierwszy przepływ prac,
+15:24 który możesz wykorzystywać do faktur.
+15:26 Krok po kroku, bez użycia modeli językowych,
+w pełni działający w darmowej wersji N8n.
+15:32 To świetna baza, żebyśmy zobaczyli,
+w jaki sposób działa cały mechanizm.
+15:36 Od czytania plików,
+przez przetwarzanie danych,
+15:40 aż po zapis wyników w Google Sheets.
+15:42 Przepływ prac, który stworzymy,
+15:44 jest automatyzacją dla osób
+prowadzących własną działalność gospodarczą,
+15:48 które chcą mieć
+pełną kontrolę nad swoimi fakturami
+15:51 i rozliczeniami podatku VAT.
+15:53 Dzięki niej możesz w dowolnym momencie sprawdzić,
+ile podatku masz do zapłaty lub zwrotu,
+15:58 bez konieczności ręcznego liczenia.
+16:01 Na końcu działania Workflow,
+16:03 otrzymasz gotowy arkusz Google Sheets
+z trzema zakładkami.
+16:07 Pierwsza zakładka sprzedaż.
+16:10 Tu znajdziesz wszystkie faktury sprzedażowe
+z wybranego okresu.
+16:13 2. Zakładka zakupy.
+16:15 To zakładka, która zawiera faktury kosztowe.
+16:18 Tak samo jak wcześniej, masz tam komponent danych
+potrzebnych do analizy kosztów i rozliczeń.
+16:23 Oraz trzecia zakładka to jest podsumowanie.
+16:27 To jest taki agregat
+wszystkich wcześniejszych informacji.
+16:29 Ta zakładka zawierać będzie podliczenie,
+ile łącznie wynosi VAT ze sprzedaży, ile zakupów
+16:34 i jaka jest ta różnica.
+16:36 Przykład, który omówię,
+bazuje na 200 fakturach,
+16:40 które nasza firma zgromadziła w ostatnim okresie.
+16:42 Są to zarówno faktury sprzedażowe,
+16:45 jak i faktury zakupowe,
+które umieściłem na Google Drive.
+16:49 OK, rozpocznijmy od utworzenia
+nowego przepływu prac.
+16:54 Otwieram nowy workflow i uzyskuję pulpit edytora.
+16:58 Do uruchomienia tego workflow
+wykorzystam najprostszy sposób uruchamiania,
+17:02 tak zwany ręczny trigger.
+17:04 Możemy ten przepływ uruchomić ręcznie,
+wtedy kiedy będziemy chcieli przetworzyć faktury.
+17:09 Na przykład na koniec miesiąca.
+17:13 W triggerze będę chciał zdefiniować dwa pola.
+17:19 Datę początkową – start date,
+oraz datę końcową – end date.
+17:26 Przyjmijmy, że to jest styczeń, luty, marzec.
+17:31 Przepływ prac przetworzy
+tylko faktury wystawione w tym okresie.
+17:35 Kolejnym krokiem
+jest przygotowanie arkusza wynikowego.
+17:38 Wykorzystane zostaną do tego następujące węzły:
+17:42 Google Sheets - CREATE SPREADSHEET.
+17:46 Utworzy nowy arkusz z trzema zakładkami.
+17:50 Domyślnie tworzony arkusz zawiera jedną zakładkę.
+17:53 Aby je dodać należy użyć przycisku ADD SHEET.
+17:58 Zwróć uwagę,
+żeby nazwy były parametryzowane zmiennymi,
+18:03 które zdefiniowaliśmy w triggerze.
+18:06 Nazwa pliku to faktury za okres,
+18:12 start date – end date.
+18:18 Dodaję trzy zakładki
+sprzedaż, zakupy i podsumowanie.
+18:34 Utworzony arkusz kalkulacyjny
+znajduje się w głównym folderze mojego dysku.
+18:40 Teraz będę chciał go
+przenieść do docelowego folderu.
+18:45 Folder możemy wskazać poprzez link URL
+18:49 lub wybranie z listy.
+18:51 Używam do tego funkcji MOVE FILE.
+18:56 Zwróć uwagę,
+że utworzony plik nie ma żadnych nagłówków.
+19:01 Abym je dodał,
+muszę użyć do tego funkcji EDIT FILES.
+19:06 Tworzenie pól.
+19:15 Niech to będą numer faktury,
+19:24 data faktury,
+19:29 sprzedawca,
+19:36 nabywca,
+19:43 kwoty.
+20:07 Mogę wprowadzić
+zmiany do mojego arkusza kalkulacyjnego,
+20:11 wykorzystując do tego węzeł Google Sheet
+i funkcję APPEND ROW IN SHEET,
+20:16 dodanie nagłówka do arkusza.
+20:55 Gdy używasz APPEND ROW
+na pustym arkuszu Google Sheets,
+20:59 który nie ma jeszcze
+zdefiniowanych żadnych kolumn,
+21:01 platforma N8N działa w specyficzny sposób.
+21:04 Zamiast zgłosić błąd,
+utworzy kolumny w arkuszu na podstawie danych,
+21:08 czyli nazwy nagłówku,
+które przekazałeś mu z węzła Edit Files.
+21:12 Następnie możesz dołączyć te same dane
+jako pierwszy wiersz do nowo utworzonych kolumn.
+21:17 To oznacza,
+że nagłówki pojawią się podwójnie.
+21:20 Raz jako rzeczywiste nazwy
+i raz jako pierwszy wiersz z danymi.
+21:24 To oznacza, że będziemy musieli
+użyć teraz funkcji usuń wiersz,
+21:33 właśnie ten pierwszy wiersz
+sztucznie wygenerowany.
+21:36 Funkcja DELETE ROWS OR COLUMNS FROM SHEET.
+21:45 Zwróć uwagę, że udało nam się
+zaktualizować nagłówki w pierwszym arkuszu,
+21:50 w pierwszej zakładce.
+21:51 Te same czynności
+będziemy musieli powtórzyć trzy razy,
+21:54 osobno dla każdej zakładki arkuszu.
+21:57 Sprzedaż, zakupy i podsumowanie.
+21:59 Zauważ, że każda z tych zakładek
+mogłaby mieć co do zasady inne nagłówki.
+22:05 W moim przypadku ja będę miał
+22:07 takie same nagłówki
+dla zakładki sprzedaż i zakupy,
+22:10 a w podsumowaniu będę miał trochę inny wariant.
+23:47 Do tej pory udało nam się stworzyć trigger,
+który uruchamia cały przepływ prac.
+23:51 Utworzyliśmy pusty plik Google Sheets.
+23:55 Przenieśliśmy go do odpowiedniego katalogu,
+w którym chcielibyśmy, żeby się znalazł.
+23:58 Oraz do każdej z zakładek
+dodaliśmy odpowiednie nagłówki,
+24:02 które będą w zakładkach.
+24:03 Teraz możemy przejść
+do pobierania faktur z Google Drive.
+24:08 Wykorzystuję do tego funkcję
+Search Files and Folders.
+24:13 Przeszukanie określonego folderu na Google Drive
+24:15 w poszukiwaniu dokumentów,
+na przykład moich faktur.
+24:19 W konfiguracji podany jest folder,
+który zawiera faktury.
+24:26 Okej, znaleźliśmy 200 dokumentów.
+24:29 To są właśnie wszystkie moje faktury.
+24:38 N8N znalazł tych 200 dokumentów.
+24:42 Teraz powinien pobrać je do swojej pamięci.
+24:45 Wykorzystuje do tego download file.
+24:48 Ta część przepływu, w zależności
+od Twojej liczby faktur, ich wielkości,
+24:53 może zająć od kilku,
+nawet do kilkunastu minut.
+25:00 Węzeł zakończył się sukcesem.
+25:04 Zauważmy, że pobraliśmy 200 dokumentów.
+25:08 Mamy je teraz już wgrane w pamięci.
+25:10 W następnym kroku
+wykorzystujemy węzeł EXTRACT FROM FILE,
+25:14 czyli uzyskanie informacji z dokumentów.
+25:17 Ja wykorzystam
+przekształcenie pliku PDF na dane tekstowe.
+25:46 Okej, ten węzeł zakończył się sukcesem.
+25:48 Zwróć uwagę, że teraz mamy
+już nie 200 faktur jako plików osobnych,
+25:54 ale 200 rekordów w tabeli.
+25:57 Zwróć uwagę, że treść tych faktur
+jest zaprezentowana jako blok tekstu.
+26:03 Nie wiemy jakie to są kwoty, widzimy je,
+natomiast one nie są powyciągane na zewnątrz.
+26:08 W tym momencie
+chciałbym wykorzystać dodatkowy węzeł.
+26:11 Węzeł, który w prosty sposób,
+korzystając z kodu JavaScript,
+26:16 wyciągnie kluczowe dane z tych faktur.
+26:18 Kod opiera się
+na prostych wyrażeniach regularnych,
+26:21 które szukają
+odpowiednich fraz w tekście dokumentu
+26:24 i zwracają te wartości.
+26:27 Taki kod jest łatwy do wygenerowania.
+26:29 Ja wygenerowałem go
+automatycznie za pomocą Gemini.
+26:33 Dla każdego pliku
+przetworzonego w przepływie prac,
+26:35 ten kod zwraca jeden obiekt
+z danymi faktury w formacie.
+26:39 INVOICE NUMBER, numer faktury.
+26:42 DATE, data.
+26:44 SELLER, sprzedawca.
+26:46 BUYER, nasza firma, akurat kupujący.
+26:50 INVOICE TYPE,
+to jest typ faktury,
+26:53 czy to jest zakupowa, czy sprzedażowa.
+26:55 TOTAL NETTO to jest kwota netto.
+TOTAL BRUTTO to jest kwota brutto faktury.
+27:00 Oraz TOTAL VAT to jest kwota podatku VAT.
+27:05 Kiedy mamy już przygotowane dane z faktur,
+kolejnym krokiem jest ich filtrowanie.
+27:10 W tym przypadku sprawdzamy,
+czy data wystawienia faktury
+27:13 mieści się w określonym zakresie,
+27:14 pomiędzy datą początkową a końcową,
+27:17 którą zdefiniowaliśmy w triggerze
+na początku przepływu pracy.
+27:20 Jeśli data jest poza tym zakresem,
+27:22 faktura jest pomijana
+i nie będzie dalej przetwarzana.
+27:25 Natomiast,
+jeżeli data mieści się w ustalonym przedziale,
+27:28 przechodzimy do kolejnych etapów automatyzacji.
+27:32 Wykorzystuję do tego funkcję if.
+27:35 Sprawdzam, czy faktura
+mieści się w zadanym zakresie.
+28:17 Zwróć uwagę,
+że z tego węzła wychodzą dwie strzałki.
+28:22 Ja wykorzystam tylko tę strzałkę,
+28:24 która określa faktury w tym przedziale.
+28:36 Następnie rozdzielamy faktury
+na sprzedażowe i zakupowe.
+28:41 Jeśli warunek wskazuje,
+że mamy do czynienia z fakturą sprzedażową,
+28:45 przechodzimy dalej.
+28:46 Dane z faktury zapisujemy
+w sekcji sprzedażowej arkusza
+28:50 za pomocą funkcji APPEND ROW.
+28:53 Funkcji, którą już kilka razy wykorzystywaliśmy.
+29:05 Uzupełniam wszystkie pola wymagane
+29:42 i mogę przejść do EXECUTE STEP.
+29:47 Następnie zwróć uwagę, że w arkuszu wynikowym
+mamy już zapisane faktury sprzedażowe.
+29:54 Teraz będziemy chcieli
+podsumować wartości sprzedażowe,
+29:58 a więc wykorzystujemy do tego węzeł SUMMARIZE.
+30:04 Ten węzeł umożliwi
+zsumowanie wszystkich wartości.
+30:13 Uzyskujemy tutaj sumy wartości.
+30:17 Zwróć uwagę,
+że te pola nie mają swoich nagłówków,
+30:21 a więc teraz użyję
+już wcześniej używanego węzła EDIT FILES,
+30:25 żeby ponownie przypisać dodatkowe informacje.
+30:28 Na przykład typ faktury albo wartości zsumowane.
+31:16 Zwróć uwagę, że z warunku, który filtrował nam
+faktury zakupowe i sprzedażowe,
+31:23 już obsłużyliśmy faktury sprzedażowe.
+31:26 Dla faktur zakupowych
+robimy dokładnie te same kroki,
+31:29 tylko dane trafią
+do zakładki ZAKUPY w naszym arkuszu.
+32:29 Okej, utworzyliśmy dwa osobne przepływy
+dla faktur sprzedażowych i zakupowych.
+32:35 Teraz należy je połączyć.
+32:37 Najpierw łączymy sumy sprzedaży i zakupów
+za pomocą węzła MERGE,
+32:41 żeby mieć komplet danych w jednym miejscu.
+32:49 Te dane już połączyliśmy
+i teraz możemy wykorzystać
+32:52 już kilka razy wykorzystywany węzeł APPEND ROW.
+32:57 Te dane będziemy chcieli wprowadzić
+do zakładki podsumowanie.
+33:53 OK, zwróć uwagę,
+że mamy już uzupełnione wszystkie zakładki.
+33:57 Sprzedażowa, zakupowa oraz podsumowanie.
+34:00 Powiedziałem, że będziemy chcieli policzyć różnicę
+między podatkiem VAT zakupowym i sprzedażowym.
+34:06 I teraz w kolejnym kroku
+właśnie wykonam takie proste obliczenie.
+34:10 Znowu wykorzystam do tego węzeł CODE
+i wykorzystam bardzo prosty kawałek kodu,
+34:15 który liczy różnicę między wartościami
+podatku sprzedażowego i zakupowego.
+34:30 Wynik działania tego kodu jestem w stanie teraz
+wprowadzić z powrotem do zakładki podsumowanie.
+35:07 Przygotowaliśmy pełen przepływ prac,
+35:09 który umożliwia
+wygenerowanie podsumowania podatku VAT
+35:12 dla faktur sprzedażowych i zakupowych.
+35:16 Zauważ, że możemy teraz zmienić w naszym triggerze
+datę początkową i końcową na inną
+35:23 i tym samym uzyskać
+podsumowanie tych faktur za inny okres.
+35:31 Powiedziałem Ci na początku,
+35:33 że raz utworzony przepływ
+może być wykorzystywany wiele razy.
+35:37 Właśnie ten przepływ, który stworzyliśmy,
+35:39 możemy teraz wykorzystywać
+w kolejnych okresach rozliczeniowych.
+35:42 W drugim przykładzie
+będziemy chcieli utworzyć agenta AI,
+35:45 który będzie na bieżąco obsługiwał skrzynkę,
+twoją skrzynkę e-mail,
+35:49 reagując w czasie rzeczywistym na nowe wiadomości.
+35:52 Co więcej, będzie podejmował decyzję,
+czy na daną wiadomość odpowiedzieć,
+35:57 a jeżeli tak, to w jaki sposób.
+36:00 Na początek mojego przepływu dodaję trigger Gmail,
+odbieranie wiadomości e-mail.
+36:08 Zwróć uwagę,
+że w tym triggerze możemy ustawić tryb odbioru.
+36:12 Ja ustawiam tryb Every Minute,
+36:14 to znaczy mój agent
+będzie sprawdzał skrzynkę e-mail co minutę.
+36:18 Praktycznie w czasie rzeczywistym
+reaguje na wiadomości od klientów.
+36:23 Możemy również dodać dodatkowe działanie,
+na przykład ustawić filtr.
+36:28 Sprawdzamy tylko wiadomości
+z określoną etykietą lub od konkretnego nadawcy.
+36:37 Po odebraniu wiadomości dodajemy węzeł AI Agent.
+36:41 Jest to typ węzła CLUSTER NODE,
+który będzie w sobie integrował kilka węzłów.
+36:48 Wybieram typ promptu ręczny
+36:51 i tutaj
+już przygotowany wcześniej prompt przeklejam.
+36:54 O promptach na pewno więcej się dowiesz
+w pozostałych modułach tego kursu.
+37:09 Teraz podpinam model językowy
+Google Gemini Chat Model
+37:18 i wybieram wersję.
+37:20 W różnych kontekstach będziemy mogli
+wybierać różne wersje modelu językowego.
+37:24 Ja akurat wybieram taki.
+37:28 Ta wersja radzi sobie świetnie
+z analizą tekstu i planowaniem działań.
+37:34 Zwróć uwagę, żeby wszystko działało,
+37:36 w zakładce CREDENTIALS
+tworzymy dodatkowe połączenie z Google Gemini API,
+37:40 wklejając API Key z Google AI Studio.
+37:49 Zauważ, że nasz agent AI
+posiada jedną strzałkę MEMORY.
+37:53 Powinienem dodać węzeł SIMPLE MEMORY.
+37:58 Jest to pamięć naszego agenta.
+38:00 I tutaj wprowadzam
+jako klucz pamięci wątek mailowy.
+38:11 Dzięki temu agent rozróżni rozmowy po tym numerze
+i nie gubi kontekstu.
+38:16 Już wcześniej wkleiłem prompt do agenta.
+38:19 To jest prompt,
+który definiuje jego sposób działania.
+38:23 Będzie polegał na dwóch etapach.
+38:26 To znaczy etap
+klasyfikacji wiadomości, zapytania, zamówienia,
+38:31 jakiś spam oraz etap działania.
+38:35 Jeżeli mamy zapytanie,
+to należy odpowiedzieć na to zapytanie,
+38:38 a jeżeli mamy zamówienie,
+należy odpowiedzieć na zamówienie
+38:42 i przekazać je do realizacji.
+38:45 Instrukcje dla agenta AI
+uzupełniłem już wcześniej.
+38:48 Zauważ, że w moim przypadku
+będę dysponował dwoma plikami.
+38:53 Plik z informacją o produktach
+38:56 oraz plik z informacją o pracownikach,
+którzy powinni realizować odpowiednie zapytania.
+39:05 W NODE AI AGENT wkleiłem prompt
+z określonym opisem, co agent powinien robić.
+39:11 Ten prompt dzieli się na takie dwa główne etapy.
+39:13 Etap pierwszy, klasyfikacja wiadomości.
+39:16 Zapytanie, to znaczy klient pyta o ofertę,
+dostępność lub kategorię produktów.
+39:21 Lub zamówienie.
+39:22 Klient chce kupić konkretny produkt.
+39:24 Może jeszcze trafić się nam jakiś spam,
+wiadomości tekstowe, automaty, newslettery,
+39:28 których nie chcemy przetwarzać.
+39:30 Jeśli to jest spam,
+to znaczy, że to jest koniec działania dla modelu.
+39:33 W drugim kroku, w zależności od tego,
+jak zaklasyfikowaliśmy wiadomość,
+39:38 agent będzie podejmował różne działania.
+39:40 Dla zapytań
+będzie rozpoznawał kategorię produktową,
+39:43 wywoływał odpowiedniego pracownika
+i pobierał dane o jego adresie e-mail,
+39:48 na który powinien być wygenerowane zapytanie.
+39:51 Oraz wygeneruje e-mail
+z podsumowaniem dla pracownika,
+39:54 treścią i adresem klienta.
+39:56 Ostatni krok, wyślę ten e-mail
+poprzez wykorzystanie funkcji send e-mail.
+40:00 Dla zamówień będziemy rozpoznawali produkt,
+40:04 wywoływali informacje o produkcie,
+jego dostępności, cenie i czasie dostawy.
+40:10 A jeśli produkt jest niedostępny,
+wygeneruje e-mail z przeprosinami
+40:14 i wyśle ten e-mail do klienta.
+40:16 Jeśli produkt jest dostępny,
+klient otrzyma informację o cenie
+40:20 i czasie oczekiwania.
+40:21 Zauważ, że węzeł z agentem AI
+posiada również strzałkę narzędzia.
+40:27 To są zasoby,
+którymi ten agent będzie mógł dysponować.
+40:30 Dodaję tutaj Google Sheets Tool,
+40:34 dodaję informacje o pracownikach.
+40:38 Ten node odpowiednio nazywam
+40:43 oraz wklejam opis,
+z którego mój agent AI będzie korzystał
+40:48 przy wykorzystywaniu tego narzędzia.
+40:54 Dodałem kategorię pracowników.
+40:56 Teraz to samo zrobię dla kategorii produktowych.
+41:22 Utworzyliśmy do tej pory przepływ prac.
+41:25 Przepływ prac,
+który reaguje na wiadomości e-mail,
+41:28 które przychodzą na naszą skrzynkę pocztową.
+41:30 Te wiadomości e-mail uruchamiają agenta AI.
+41:33 Agent AI ma do dyspozycji model językowy
+41:37 oraz dwie biblioteki – produktową i pracowników.
+41:41 Brakuje jeszcze jednego elementu,
+jednego narzędzia,
+41:44 to znaczy możliwości komunikacji
+tego agenta z zewnętrznym światem.
+41:48 Dodaję teraz również w sekcji narzędzia agenta AI
+41:53 rozwiązanie GMAIL - WYŚLIJ WIADOMOŚĆ.
+42:02 Zwróć uwagę, że na oknie, które się pojawiło,
+42:05 mogę znowu wkleić opis tego narzędzia,
+42:08 to znaczy w jaki sposób
+agent powinien z niego korzystać.
+42:11 A teraz zacznie się magia.
+42:13 Zauważ, że mogę zdefiniować,
+że to sam agent będzie podejmował decyzję,
+42:18 do kogo wysyła wiadomość e-mail,
+jaki jest jej temat oraz jaka jest jego treść.
+42:31 Okej, zbudowaliśmy pełen przepływ dla agenta AI.
+42:35 Jak to działa w praktyce?
+42:36 Wysyłam wiadomość z tytułem
+„Zamówienie na tonery”.
+42:44 Trigger Gmail wykrywa nową wiadomość
+i przesyła ją do agenta AI.
+42:50 Agent sprawdza dostępność produktu,
+42:52 informuje klienta
+i odpowiedniego pracownika.
+42:56 Analogicznie, jeżeli wyślemy zapytanie,
+agent rozpozna kategorię produktu
+43:00 i przekaże wiadomość
+do odpowiedniego pracownika.
+43:03 Jeśli wyślemy spam,
+workflow zakończy swoje działanie.
+43:07 Podsumowując, przeszliśmy razem
+przez cały proces pracy z platformą N8N.
+43:13 Od poznania interfejsu
+i poruszania się po edytorze,
+43:16 przez łączenie aplikacji
+i konfigurację połączeń credentials,
+43:19 aż po tworzenie
+i testowanie własnych przepływów prac,
+43:23 krok po kroku.
+43:25 Wiesz już, jak znaleźć i dodać węzły,
+43:29 jak łączyć różne aplikacje
+i usługi w jeden proces,
+43:32 jak uruchamiać i testować poszczególne elementy
+zanim zostaną uruchomione na żywo.
+43:37 Gotowe inspiracje i przykłady
+43:39 znajdziesz na oficjalnej stronie N8N
+w zakładce Workflows.
+43:43 To fajne miejsce,
+żeby zobaczyć, co już zbudowali inni
+43:46 i jak można to dostosować do własnych potrzeb.
+43:49 Na tym etapie
+najważniejsze jest eksperymentowanie.
+43:52 Im więcej będziesz próbować,
+tym szybciej nabierzesz wprawy.
+43:56 Już teraz niektóre węzły są Tobie dobrze znane,
+43:59 jak na przykład dodanie wiersza do Arkusza Google.
+44:02 Zmieniaj gotowe workflow,
+twórz własne scenariusze i sprawdzaj,
+44:06 co jeszcze można zautomatyzować
+w Twojej codziennej pracy.
+44:09 Pamiętaj jednak,
+żeby eksperymentować na środowisku testowym.
+44:13 Na przykład nie podpinaj
+listy mailingowej Twoich klientów
+44:17 do pierwszej wersji agenta AI, który budujesz.
+44:20 N8n to narzędzie, które pozwala
+przerzucić wiele żmudnych zadań na automaty,
+44:25 a Ty możesz skupić się na tym,
+co tak naprawdę najważniejsze.
+44:29 Dzięki.
+44:30 Trzymam kciuki za Twoje eksperymenty.

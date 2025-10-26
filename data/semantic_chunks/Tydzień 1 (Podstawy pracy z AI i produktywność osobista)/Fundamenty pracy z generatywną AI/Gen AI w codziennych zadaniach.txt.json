@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "week": "Tydzień 1 (Podstawy pracy z AI i produktywność osobista)",
+    "lesson": "Fundamenty pracy z generatywną AI",
+    "video_name": "Gen AI w codziennych zadaniach.txt",
+    "chunks_number": 4,
+    "segments_source_count": 21
+  },
+  "chunking_config": {
+    "initial_segments": 21,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 89.0,
+      "start_time": "00:00:00",
+      "end_time": "00:01:29",
+      "text": "[Muzyka] Teraz przejdźmy do bardziej życiowych przykładów. Wyobraźmy sobie, że musimy wysłać ważnego maila po angielsku, ale ani ja, ani Michał nie jesteśmy native speakerami. A bardzo nie chcę popełnić żadnego błędu. Wklejamy więc treść przygotowanego przez nas maila i prosimy o sprawdzenie gramatyki i interpunkcji. Możemy też pójść krok wstecz i poprosić o napisanie od zera profesjonalnego maila do kolegi z pracy z propozycją omówienia strategii marketingowej albo na przykład maila z reklamacją telefonu. >> Inny świetny przykład to analiza sentymentu. możemy wkleić skopiowane opinie na temat naszej firmy, na przykład w Google Maps i poprosić o ich przeanalizowanie, co chwalą, a na co narzekają klienci. Mając więcej czasu, moglibyśmy wyeksportować wręcz wszystkie opinie, na przykład z profilu firmy. >> Ale jeśli tak będzie nam szybciej, to możemy szybko nagrać nasz ekran, jak przewijamy opinę i wrzucić to jako załącznik do Gemini. Działajcie tak, jak wam wygodnie, korzystając z multimodalności narzędzi AI. Jest jeszcze jeden z podstawowych use caseów, czyli AI jako nasz osobisty cierpliwy nauczyciel. To też jedna z moich ulubionych funkcjonalności. Klikamy w dolnym pasku nauka ze wskazówkami i pytamy o to, co nas akurat interesuje.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 26.0,
+          "text": "[Muzyka] Teraz przejdźmy do bardziej życiowych przykładów. Wyobraźmy sobie, że musimy wysłać ważnego maila po angielsku, ale ani ja, ani Michał nie jesteśmy native speakerami. A bardzo nie chcę popełnić żadnego błędu. Wklejamy więc treść przygotowanego przez nas maila i prosimy o sprawdzenie gramatyki i interpunkcji."
+        },
+        {
+          "start_seconds": 26.0,
+          "end_seconds": 38.0,
+          "text": "Możemy też pójść krok wstecz i poprosić o napisanie od zera profesjonalnego maila do kolegi z pracy z propozycją omówienia strategii marketingowej albo na przykład maila z reklamacją telefonu."
+        },
+        {
+          "start_seconds": 38.0,
+          "end_seconds": 58.0,
+          "text": ">> Inny świetny przykład to analiza sentymentu. możemy wkleić skopiowane opinie na temat naszej firmy, na przykład w Google Maps i poprosić o ich przeanalizowanie, co chwalą, a na co narzekają klienci. Mając więcej czasu, moglibyśmy wyeksportować wręcz wszystkie opinie, na przykład z profilu firmy."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 89.0,
+          "text": ">> Ale jeśli tak będzie nam szybciej, to możemy szybko nagrać nasz ekran, jak przewijamy opinę i wrzucić to jako załącznik do Gemini. Działajcie tak, jak wam wygodnie, korzystając z multimodalności narzędzi AI. Jest jeszcze jeden z podstawowych use caseów, czyli AI jako nasz osobisty cierpliwy nauczyciel. To też jedna z moich ulubionych funkcjonalności. Klikamy w dolnym pasku nauka ze wskazówkami i pytamy o to, co nas akurat interesuje."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 89.0,
+      "end_seconds": 172.0,
+      "start_time": "00:01:29",
+      "end_time": "00:02:52",
+      "text": "Na przykład jeśli jesteśmy w temacie jaj, czym są sieci neuronowe. >> Model układa nam wtedy propozycje kilku tematów, które możemy omówić. Załóżmy, że z tych, które widzimy, interesuje nas jak wygląda proces uczenia się sieci neuronowych. >> I jak widzimy, model daje nam wytłumaczenie i od razu stara się zobrazować na czym to polega. >> Dodatkowo wciąga nas w dyskusję i zachęca do refleksji. To kluczowy element tej funkcjonalności, >> bo uczymy się przez introspekcję, przypominanie i próbę wyjaśnienia czegoś samodzielnie. To jest dokładnie to, co modest stara się tutaj zrobić. Zachęcić nas do przemyślenia zagadnienia i opisania tego, co zrozumieliśmy swoimi słowami. >> Wypróbujcie to teraz na wybranym przez was temacie. Być może coś nowego ostatnio przykuło waszą uwagę lub otrzymaliście pytanie, na które nie do końca znaliście odpowiedź. >> No to teraz wracamy do tematu promptowania. Wiele osób myśli, że każdy prąd musi być długim, skomplikowanym esejem. To nieprawda. Tak jest. Kiedy pytasz o proste rzeczy, krótki prąd jest w zupełności wystarczający. Polecenie takie jak na przykład: \"Podaj pięć rzeczy, które muszę wziąć na kemping nad jeziorem, zadziałają idealnie\". >> No ale sytuacja zmienia się, kiedy prosimy o coś bardziej specyficznego, co wymaga kontekstu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 89.0,
+          "end_seconds": 93.0,
+          "text": "Na przykład jeśli jesteśmy w temacie jaj, czym są sieci neuronowe."
+        },
+        {
+          "start_seconds": 93.0,
+          "end_seconds": 105.0,
+          "text": ">> Model układa nam wtedy propozycje kilku tematów, które możemy omówić. Załóżmy, że z tych, które widzimy, interesuje nas jak wygląda proces uczenia się sieci neuronowych."
+        },
+        {
+          "start_seconds": 105.0,
+          "end_seconds": 111.0,
+          "text": ">> I jak widzimy, model daje nam wytłumaczenie i od razu stara się zobrazować na czym to polega."
+        },
+        {
+          "start_seconds": 111.0,
+          "end_seconds": 133.0,
+          "text": ">> Dodatkowo wciąga nas w dyskusję i zachęca do refleksji. To kluczowy element tej funkcjonalności, >> bo uczymy się przez introspekcję, przypominanie i próbę wyjaśnienia czegoś samodzielnie. To jest dokładnie to, co modest stara się tutaj zrobić. Zachęcić nas do przemyślenia zagadnienia i opisania tego, co zrozumieliśmy swoimi słowami."
+        },
+        {
+          "start_seconds": 133.0,
+          "end_seconds": 144.0,
+          "text": ">> Wypróbujcie to teraz na wybranym przez was temacie. Być może coś nowego ostatnio przykuło waszą uwagę lub otrzymaliście pytanie, na które nie do końca znaliście odpowiedź."
+        },
+        {
+          "start_seconds": 144.0,
+          "end_seconds": 167.0,
+          "text": ">> No to teraz wracamy do tematu promptowania. Wiele osób myśli, że każdy prąd musi być długim, skomplikowanym esejem. To nieprawda. Tak jest. Kiedy pytasz o proste rzeczy, krótki prąd jest w zupełności wystarczający. Polecenie takie jak na przykład: \"Podaj pięć rzeczy, które muszę wziąć na kemping nad jeziorem, zadziałają idealnie\"."
+        },
+        {
+          "start_seconds": 167.0,
+          "end_seconds": 172.0,
+          "text": ">> No ale sytuacja zmienia się, kiedy prosimy o coś bardziej specyficznego, co wymaga kontekstu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 172.0,
+      "end_seconds": 247.0,
+      "start_time": "00:02:52",
+      "end_time": "00:04:07",
+      "text": ">> Z badań Google wynika, że średnia długość promptu jaki piszą użytkownicy, to około dziewięciu słów. Tymczasem optymalna długość dla bardziej złożonych zadań to bliżej 2021 słów. >> Czyli zasada jest prosta. Imsze polecenie, tym prostszy prąd. Im bardziej złożone zadanie, tym więcej kontekstu trzeba dodać i opisać na czym konkretnie nam zależy. >> Dokładnie tak. Na ten moment ważne jest, aby pamiętać, że praca z AI jest iteracyjna. Rzadko kiedy pierwsze zapytanie daje idealny rezultat i po drugie dobre wyniki pracy z AI wymagają od nas klarowności myślenia. Jakość twoich pomysłów i zrozumienie tego, czego chcesz liczy się bardziej niż zaawansowana konstrukcja prompta. >> A co jeśli chcemy sprawdzić jak modele doszły do swojej odpowiedzi lub w jaki sposób zinterpretowały nasze polecenia? Wości chatbotów AI możemy sprawdzić jak model dekoduje nasze polecenia, by zobaczyć proces rozumowania AI krok po kroku. Zobaczmy to na przykładzie, gdzie chcę, aby model pomógł mi zarządzić moim zadaniem na dzisiaj i ułożyć priorytety.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 172.0,
+          "end_seconds": 186.0,
+          "text": ">> Z badań Google wynika, że średnia długość promptu jaki piszą użytkownicy, to około dziewięciu słów. Tymczasem optymalna długość dla bardziej złożonych zadań to bliżej 2021 słów."
+        },
+        {
+          "start_seconds": 186.0,
+          "end_seconds": 197.0,
+          "text": ">> Czyli zasada jest prosta. Imsze polecenie, tym prostszy prąd. Im bardziej złożone zadanie, tym więcej kontekstu trzeba dodać i opisać na czym konkretnie nam zależy."
+        },
+        {
+          "start_seconds": 197.0,
+          "end_seconds": 222.0,
+          "text": ">> Dokładnie tak. Na ten moment ważne jest, aby pamiętać, że praca z AI jest iteracyjna. Rzadko kiedy pierwsze zapytanie daje idealny rezultat i po drugie dobre wyniki pracy z AI wymagają od nas klarowności myślenia. Jakość twoich pomysłów i zrozumienie tego, czego chcesz liczy się bardziej niż zaawansowana konstrukcja prompta."
+        },
+        {
+          "start_seconds": 222.0,
+          "end_seconds": 230.0,
+          "text": ">> A co jeśli chcemy sprawdzić jak modele doszły do swojej odpowiedzi lub w jaki sposób zinterpretowały nasze polecenia?"
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 247.0,
+          "text": "Wości chatbotów AI możemy sprawdzić jak model dekoduje nasze polecenia, by zobaczyć proces rozumowania AI krok po kroku. Zobaczmy to na przykładzie, gdzie chcę, aby model pomógł mi zarządzić moim zadaniem na dzisiaj i ułożyć priorytety."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 247.0,
+      "end_seconds": 293.0,
+      "start_time": "00:04:07",
+      "end_time": "00:04:53",
+      "text": ">> W Gemini przy korzystaniu z modelu Pro wystarczy, że klikniemy pokaż przebieg rozumowania. Możemy też skorzystać z techniki łańcucha myśli i poprosić AI na końcu naszego polecenia, aby rozpisało swój tok rozumowania i pokazało go właśnie krok po kroku. >> To nie tylko może zaspokoić ciekawość części z nas, ale pomaga też zrozumieć logikę modelu i lepiej formułować polecenia w przyszłości. >> Spróbujcie teraz zadać AI wybrany przez was prompt. Być może jakiś jeden z ostatnich w waszej historii czatów. Następnie zróbcie to samo, dodając na końcu prompta polecenie, aby pokazał przebieg rozumowania krok po kroku. Zobaczcie na własnym przykładzie jak to działa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 247.0,
+          "end_seconds": 265.0,
+          "text": ">> W Gemini przy korzystaniu z modelu Pro wystarczy, że klikniemy pokaż przebieg rozumowania. Możemy też skorzystać z techniki łańcucha myśli i poprosić AI na końcu naszego polecenia, aby rozpisało swój tok rozumowania i pokazało go właśnie krok po kroku."
+        },
+        {
+          "start_seconds": 265.0,
+          "end_seconds": 273.0,
+          "text": ">> To nie tylko może zaspokoić ciekawość części z nas, ale pomaga też zrozumieć logikę modelu i lepiej formułować polecenia w przyszłości."
+        },
+        {
+          "start_seconds": 273.0,
+          "end_seconds": 280.0,
+          "text": ">> Spróbujcie teraz zadać AI wybrany przez was prompt. Być może jakiś jeden z ostatnich w waszej historii czatów."
+        },
+        {
+          "start_seconds": 280.0,
+          "end_seconds": 288.0,
+          "text": "Następnie zróbcie to samo, dodając na końcu prompta polecenie, aby pokazał przebieg rozumowania krok po kroku."
+        },
+        {
+          "start_seconds": 288.0,
+          "end_seconds": 293.0,
+          "text": "Zobaczcie na własnym przykładzie jak to działa."
+        }
+      ]
+    }
+  ]
+}

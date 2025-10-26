@@ -1,0 +1,192 @@
+00:06 W ostatnim czasie
+pod różnymi postami o nowinkach w świecie AI,
+00:10 wychodzącymi niemal każdego dnia,
+widzę liczne komentarze
+00:15 "jak za tym nadążyć
+i co to tak naprawdę znaczy?".
+00:18 Szczerze, bardzo dobrze to rozumiem,
+szczególnie po ostatnich miesiącach pracy
+00:23 nad stworzeniem
+możliwie najlepszego programu nauczania
+00:27 w Umiejętnościach Jutra AI.
+00:29 Dlatego teraz, wspólnie z Cezarym,
+pokażemy Wam jeden z naszych sposobów,
+00:34 jak być na bieżąco w świecie,
+w którym jesteśmy przesyceni informacjami.
+00:39 - Dokładnie, zaczynamy.
+00:41 Aby być ekspertami w swojej branży
+musimy regularnie śledzić nowości.
+00:45 Co mówią eksperci,
+00:46 co pojawia się
+w analizach rynkowych czy w mediach.
+00:49 - To ogromna ilość informacji,
+a lista źródeł do przejrzenia,
+00:54 takich jak filmy na YouTube,
+podcasty czy artykuły, ciągle rośnie.
+01:00 Łatwo się w tym pogubić.
+01:01 - To prawda,
+a tym bardziej wyłapywać to, co naprawdę ważne.
+01:06 Co zrozumieć, co zapamiętać.
+01:08 Za dużo treści, a za mało czasu.
+01:11 - A co gdyby wszystkie te informacje,
+o których mówiliśmy,
+01:15 były podane w formie jednego,
+przejrzystego streszczenia
+01:19 albo angażującego podcastu?
+01:21 - Czyli możecie dodać do Notebooka linki
+do filmów, artykułów, newslettery czy raporty
+01:28 i wyciągać z nich to, co ważne.
+01:30 A gdy czegoś nie rozumiecie,
+możecie odpytywać źródła do skutku.
+01:35 - Na potrzeby demo zdecydowaliśmy się,
+że pokażemy ciekawe materiały,
+01:40 które pojawiły się w temacie AI
+na przestrzeni wakacji.
+01:44 Nazwaliśmy je „Wakacje w Technologii”.
+01:47 Ale oczywiście możecie takie podsumowanie robić
+01:50 w ujęciu dziennym, tygodniowym,
+dwutygodniowym, miesięcznym – jak potrzebujecie.
+01:56 Przygotowaliśmy sobie dedykowany notatnik.
+01:59 Odpalamy go i załączyliśmy w nim
+ostatni wywiad z CEO Google DeepMind,
+02:05 udziela ich dosyć rzadko,
+02:07 rozmowę z badaczem AI
+na temat potencjalnej świadomości modeli AI,
+02:12 przewodnik o tym,
+jak promptować modele wideo,
+02:15 bo VEO 3 w wakacje było dużym tematem
+02:18 oraz podsumowanie nowości AI
+z jednego z newsletterów.
+02:23 W skrócie to,
+co między innymi było na mojej i Michała liście
+02:27 do zapoznania się w ostatnim czasie.
+02:29 - Chcemy zrozumieć teraz najważniejsze wnioski,
+02:32 więc poprośmy Notebooka o analizę
+i syntezę najistotniejszych informacji.
+02:38 Dostajemy odpowiedź z podsumowaniem, ale co dalej?
+02:42 Na przykładzie z mojego podwórka
+poprosiłbym Notebooka o wyciągnięcie informacji,
+02:48 które mogą być wartościowe z perspektywy
+02:51 uczestników i uczestniczek
+programu Umiejętności Jutra.
+02:54 - I Notebook oferuje również
+świetną funkcję tworzenia mapy myśli,
+02:58 która może być bardzo pomocna
+w strukturyzacji wiedzy i jej wizualizacji.
+03:03 Zobaczmy, jak to działa.
+03:05 Klikamy mapę myśli.
+03:07 Jak widzimy, Notebook generuje
+graficzne przedstawienie głównych zagadnień
+03:12 i powiązań między nimi,
+co ułatwia zrozumienie całości tematu.
+03:16 A gdy klikniemy wybrane zagadnienie,
+Notebook rozwinie je w oknie czatu.
+03:21 - Jak jeszcze być na bieżąco z pomocą AI?
+03:24 - Ja osobiście mam pewien problem.
+03:26 Bardzo dużo korzystam z filmów na YouTube.
+03:29 Są to wywiady, instrukcje,
+podcasty oraz dyskusje branżowe,
+03:33 no ale niestety nie ma czasu,
+żeby to wszystko obejrzeć,
+03:36 a nawet jeśli to obejrzę albo część z tego,
+03:39 to gdzieś ta wiedza szybko ulatuje.
+03:41 I brakowało mi miejsca na zapisywanie wniosków.
+03:44 Przygotowałem więc sobie dedykowany notatnik,
+który nazwałem podsumowania YouTube.
+03:49 To moje miejsce do zarządzania tym,
+co mnie ciekawi na YouTube,
+03:54 co chciałbym obejrzeć, zrozumieć
+i jakie są wnioski z tych filmów.
+03:58 Jak to wygląda?
+03:59 Otwórzmy notatnik
+04:02 i do Notebooka
+wrzucamy na bieżąco lub na raz
+04:06 filmy, które są dla nas ciekawe.
+04:08 Następnie prosimy go o przekrojowe
+przeanalizowanie tematów poruszanych w filmach.
+04:14 Wykorzystam do tego ten sam prompt co poprzednio.
+04:18 Przeanalizuj załączone materiały
+04:20 i stwórz przekrojową syntezę
+z wartościowymi informacjami.
+04:24 Wyszczególnij obszary tematyczne
+oraz najciekawsze wnioski per obszar tematyczny.
+04:30 Widzimy odpowiedź
+i możemy ją zapisać do notatki,
+04:33 tylko dodajmy do niej datę
+dla utrzymania porządku.
+04:37 Idziemy dalej.
+04:38 To, w czym Notebook jest również niezły,
+04:41 to, jak już wiecie,
+wyłapanie wzorców i powiązań między źródłami.
+04:44 Sprawdźmy to, pytając,
+jak omawiane w źródłach tematy łączą się ze sobą,
+04:50 jakie wzorce się przenikają.
+04:52 Dla mnie osobiście to chyba najciekawsze,
+jak sprawnie Notebook łączy te źródła
+04:57 i podaje ich przenikające się myśli przewodnie.
+05:00 Zapisujemy to do notatki,
+tylko ponownie pamiętajmy o dodaniu daty.
+05:06 A jeśli pojawi się jakieś nowe wideo
+05:09 i chcę mieć syntezę
+tylko tego konkretnego materiału,
+05:12 odznaczam wszystkie poprzednie materiały
+i wybieram tylko to nowe wideo
+05:17 i proszę o podanie mi
+głównych wniosków z tego materiału.
+05:22 To jest coś, do czego w sumie chyba najczęściej,
+czasami kilka razy dziennie używam Notebooka.
+05:28 I tutaj ciekawostka.
+05:30 Jeśli chcecie lepiej zrozumieć wzorce w tym,
+05:33 co sprawia,
+że jesteście zainteresowani danymi tematami
+05:36 i chcecie lepiej poznać samych siebie,
+wypróbujcie następujący prompt.
+05:41 Co łączy tematy,
+które są tutaj wrzucone?
+05:44 Co może sprawiać, że jedna osoba
+jest nimi wszystkimi zainteresowana?
+05:50 - Na koniec pomyślcie,
+co, gdyby wszystkie informacje na wybrany temat,
+05:55 które docierają do Was każdego dnia,
+05:58 podsumować np. raz w tygodniu
+06:00 w formie jednego,
+piętnastominutowego podcastu?
+06:04 Mówię o tych wszystkich informacjach
+w newsletterach, do których jesteście zapisani,
+06:09 w filmach na YouTube,
+artykułach czy wpisach twórców,
+06:14 których śledzicie w mediach społecznościowych.
+06:17 - W instrukcji do generowania podcastu
+06:20 możecie wskazać dokładnie to,
+na czym prowadzący powinni się skupić.
+06:24 A co więcej,
+możecie wejść z nimi w interakcję
+06:27 i dopytywać o szczegóły.
+06:29 - Wypróbujcie to na własnym przykładzie.
+06:31 Stwórzcie swój notatnik z materiałami,
+z którymi chcielibyście się zapoznać.
+06:37 - Możecie pójść nawet nieco szerzej,
+06:39 dodając źródła,
+które wydają wam się sensowne,
+06:41 ale może nie mieliście w przyszłości czasu,
+by się z nimi zapoznać.
+06:44 Może były zbyt szczegółowe,
+06:46 a może nie odpowiadała wam po prostu ich forma
+albo były zbyt długie.
+06:51 - I zadawajcie pytania.
+06:53 Wskazówka?
+06:54 Poproście Notebooka,
+aby wcielił się w waszą rolę,
+06:58 dając mu dodatkowy kontekst, kim jesteście
+07:01 oraz jakich informacji
+i do czego możecie ich potrzebować.
+07:05 - I teraz zachęcamy Was
+do przetestowania takiego notatnika.
+07:09 Dajcie znać na Discordzie,
+jak jeszcze wykorzystujecie Notebooka
+07:13 lub inne narzędzia AI,
+07:15 do bycia na bieżąco w dzisiejszym,
+przesyconym informacjami świecie.
+07:18 Powodzenia!
+07:19 - I dzięki za uwagę.
+Do zobaczenia w kolejnej lekcji.

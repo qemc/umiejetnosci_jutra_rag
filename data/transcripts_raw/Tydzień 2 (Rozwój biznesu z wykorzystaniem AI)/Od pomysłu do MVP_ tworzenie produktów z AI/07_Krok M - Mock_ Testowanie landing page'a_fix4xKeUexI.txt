@@ -1,0 +1,77 @@
+00:06 Mamy już w pełni funkcjonalną stronę
+połączoną z profesjonalną bazą danych.
+00:10 Zanim jednak pokażemy ją światu,
+00:13 musimy się upewnić,
+że wszystko działa bez zarzutu.
+00:15 Przechodzimy do kroku M jak Mock,
+z naszego frameworku,
+00:19 czyli do testowania –
+jednej z najważniejszych części programowania.
+00:25 Tradycyjnie ktoś
+musiałby napisać scenariusze testowe
+00:28 i ręcznie je przeklikać,
+ale my możemy poprosić o to model językowy.
+00:33 Wiemy już,
+że działa zapisywanie maili,
+00:37 ale każde oprogramowanie, każda strona
+00:40 może mieć jeszcze szereg
+innych aspektów do przetestowania.
+00:45 W tym celu proszę model,
+00:48 żeby na bazie wiedzy o naszej aplikacji
+00:52 wygenerował kilka scenariuszy testowania.
+01:01 Świetnie, Loveable właśnie
+wcielił się w rolę testera
+01:05 i przygotował dla nas
+listę przypadków testowych.
+01:07 Zauważcie, że nie musieliśmy mu nic sugerować.
+01:10 Sam przeanalizował stworzoną aplikację
+01:13 i zaproponował, co warto sprawdzić,
+01:16 od podstawowej poprawnej ścieżki
+po potencjalne błędy.
+01:20 Na przykład w jednym ze scenariuszy zasugerował,
+01:24 żeby sprawdzić, co się stanie,
+01:26 kiedy użytkownik zapisze się dwa razy.
+01:29 Możemy to teraz przetestować.
+01:46 Świetnie.
+Akurat ten przypadek mamy zaadresowany.
+01:51 Supabase automatycznie rozpoznaje,
+01:53 czy użytkownicy mogą zapisać się dwa razy lub nie.
+01:57 To niezwykle cenne,
+bo wygenerowanie takiego scenariusza
+02:01 pozwala nam nie tylko sprawdzić
+główną funkcjonalność, jak zapis maila,
+02:06 ale też wyłapać tzw. warunki brzegowe,
+czyli sprawdzić co się stanie,
+02:10 gdy użytkownik zrobi coś nietypowego,
+o czym nie pomyśleliśmy.
+02:15 Można by go poprosić także o scenariusz
+dla urządzeń mobilnych czy różnych przeglądarek,
+02:19 czy aplikacja wyświetla się poprawnie, czy nie.
+02:22 My oczywiście nie będziemy teraz
+przechodzić przez wszystkie te przypadki,
+02:26 ale warto pamiętać, że testowanie i poprawki
+02:29 to często połowa całej pracy programistycznej
+i nie należy jej ignorować.
+02:34 Na potrzeby naszej lekcji
+testowaliśmy najważniejszy pierwszy scenariusz,
+02:39 czyli tak zwany happy path.
+02:41 Ścieżkę, którą przejdzie
+typowy zainteresowany użytkownik,
+02:45 ale musimy mieć na względzie,
+że bywają też inne ścieżki,
+02:49 kiedy ktoś np. ma złe intencje
+względem naszej strony
+02:53 i spróbuje w formularzu
+wkleić na przykład milion znaków.
+02:56 Podsumowując, nasz testowy adres e-mail
+poprawnie zapisał się w bazie danych,
+03:02 możemy wyeksportować te maile,
+możemy kontaktować się z użytkownikami.
+03:06 To oznacza,
+że nasza integracja działa,
+03:09 a kluczowa funkcjonalność strony jest gotowa.
+03:12 Krok M jak Mock
+możemy uznać za zakończony sukcesem.
+03:17 I teraz przejdźmy
+z czystym sumieniem do ostatniego etapu,
+03:21 czyli E jak Enable.

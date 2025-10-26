@@ -1,0 +1,81 @@
+00:05 Cześć, witam was bardzo serdecznie.
+00:08 Ja nazywam się Kamil Stanuch,
+a to jest lekcja, która mam nadzieję,
+00:12 zmieni wasze podejście
+do tworzenia produktów cyfrowych.
+00:15 Dzisiaj powiemy sobie głośno i wyraźnie –
+00:17 koniec z wiecznym planowaniem,
+czas na działanie.
+00:20 Ale zanim zagłębimy się w szczegóły,
+chcę Wam coś pokazać.
+00:24 Czy widzicie te strony?
+00:26 To nie są tylko makiety czy grafiki.
+00:28 To w pełni działające aplikacje i strony.
+00:32 Mamy tutaj elegancki landing page kawiarni,
+00:36 zrobiony w parę minut.
+00:37 W dalszej kolejności mamy landing page
+naszej aplikacji AI Career Coach,
+00:42 którą będziemy dzisiaj budować.
+00:44 Mamy również proste narzędzie
+w formie kalkulatora, jako lead magnet.
+00:49 I na końcu w pełni działający chatbot,
+00:53 nasz AI Career Coach,
+który podpięliśmy pod model językowy
+00:57 i możemy wysyłać go
+i pokazywać naszym pierwszym użytkownikom.
+01:02 Wszystkie te rzeczy powstały
+bez napisania przez nas ani jednej linijki kodu.
+01:08 W ciągu minut, a nie miesięcy.
+01:10 Dziś pokażę Wam,
+jak dokładnie możecie to zrobić sami.
+01:14 Abyście w pełni zrozumieli,
+jak wielka rewolucja dzieje się na naszych oczach,
+01:18 mam dla Was trzy kluczowe przesłania.
+01:21 Pierwsze, koniec z byciem tak zwanym Idea Guy.
+01:25 Spędziliście rok na cyzelowaniu slajdów
+pod swoją wymarzoną aplikację
+01:28 i kolejne 6 miesięcy
+na szukaniu CTO za udziały?
+01:33 To się kończy dzisiaj.
+01:35 Drugie przesłanie,
+stajecie się od dziś prototype managerami.
+01:39 Dzięki narzędziom, które dziś poznamy,
+nie musicie już ograniczać się
+01:43 do robienia tylko mockupów w Figmie
+01:45 czy pisania specyfikacji.
+01:46 Możecie samodzielnie zbudować
+własny działający prototyp.
+01:50 I trzecie, najważniejsze.
+01:52 Nie musicie znać Pythona,
+Javascriptu, CSSa, aby budować prototypy.
+01:58 Dzięki dużym modelom językowym,
+02:00 nowym językiem prototypowania
+jest język angielski.
+02:04 To jest prawdopodobnie jedyne narzędzie,
+którego będziecie dzisiaj potrzebować.
+02:09 Aby uporządkować ten proces
+i dać Wam konkretną road mapę,
+02:14 będziemy pracować w oparciu o bardzo prosty,
+pięcioetapowy framework,
+02:18 który nazwaliśmy Frame.
+02:20 F, jak najpierw formulate,
+02:22 czyli sformułujemy nasz pomysł
+i przygotujemy plan.
+02:26 Potem Render, czyli wyrenderujemy,
+a mówiąc prościej zbudujemy naszą stronę,
+02:32 używając modelu językowego.
+02:34 Następnie Attach,
+czyli podepniemy jej mózg,
+02:38 w naszym przypadku bazę danych do zbierania maili.
+02:41 Później Mock,
+czyli zasymulujemy testy,
+02:45 by upewnić się,
+że wszystko działa jak należy.
+02:48 I na koniec Enable,
+czyli opublikujemy nasz projekt dla świata,
+02:53 podpinając prawdziwą domenę.
+02:56 W tej lekcji
+przejdziemy przez cały ten proces krok po kroku,
+02:59 na przykładzie budowy
+profesjonalnego landing page'a.
+03:03 Jeśli jesteście gotowi, to zaczynamy rewolucję.

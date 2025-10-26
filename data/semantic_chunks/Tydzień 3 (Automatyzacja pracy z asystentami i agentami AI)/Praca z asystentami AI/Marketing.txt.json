@@ -1,0 +1,939 @@
+{
+  "metadata": {
+    "week": "Tydzień 3 (Automatyzacja pracy z asystentami i agentami AI)",
+    "lesson": "Praca z asystentami AI",
+    "video_name": "Marketing.txt",
+    "chunks_number": 14,
+    "segments_source_count": 153
+  },
+  "chunking_config": {
+    "initial_segments": 153,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 6.0,
+      "end_seconds": 94.0,
+      "start_time": "00:00:06",
+      "end_time": "00:01:34",
+      "text": "No dobrze, to przechodzimy do marketingu. I słuchajcie, póki mam was na świeżości, chciałbym żebyśmy skupili się właśnie na inżynierii kontekstu. Czymś, co uważam za absolutnie najważniejsze. Piszę o tym mniej więcej od co najmniej roku. I mam wrażenie, że cały czas jakoś nie przebiłem się jeszcze tak, jak bym chciał, więc jeśli miałbym wam powiedzieć o czymś, co jest absolutnie najważniejsze, to wysilcie tutaj się na maxa, bo to jest wiedza, która znacznie zwiększy jakość tego, co robicie ze sztuczną inteligencją. I jak widzicie, ja tu jestem już teraz w przestrzeni, która nazywa się Marketing OS, czyli nasz system, na którym pracujemy w agencji, której jestem właścicielem, jednej z największych agencji marketingowych w Polsce. I cały zespół stworzył sobie wiele różnego rodzaju asystentów. Tak wiele, że postarałem się sobie wyróżnić tych, z których sam korzystam najczęściej, w których naprawdę wierzę, po to, by bardzo szybko tworzyć właśnie treści, artykuły, scenariusze wystąpień, prezentacje, przeróżne, przeróżne rzeczy, czy też odbijać myśli strategicznie. I teraz, żeby ci wszyscy asystenci działali i żeby nie tworzyli rzeczy, które są słabe, to bardzo mocno tutaj zwróciłem uwagę na to, by zasilić ich odpowiednim kontekstem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 6.0,
+          "end_seconds": 8.0,
+          "text": "No dobrze, to przechodzimy do marketingu."
+        },
+        {
+          "start_seconds": 8.0,
+          "end_seconds": 14.0,
+          "text": "I słuchajcie, póki mam was na świeżości, chciałbym żebyśmy skupili się właśnie na inżynierii kontekstu."
+        },
+        {
+          "start_seconds": 14.0,
+          "end_seconds": 17.0,
+          "text": "Czymś, co uważam za absolutnie najważniejsze."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 21.0,
+          "text": "Piszę o tym mniej więcej od co najmniej roku."
+        },
+        {
+          "start_seconds": 21.0,
+          "end_seconds": 43.0,
+          "text": "I mam wrażenie, że cały czas jakoś nie przebiłem się jeszcze tak, jak bym chciał, więc jeśli miałbym wam powiedzieć o czymś, co jest absolutnie najważniejsze, to wysilcie tutaj się na maxa, bo to jest wiedza, która znacznie zwiększy jakość tego, co robicie ze sztuczną inteligencją."
+        },
+        {
+          "start_seconds": 43.0,
+          "end_seconds": 58.0,
+          "text": "I jak widzicie, ja tu jestem już teraz w przestrzeni, która nazywa się Marketing OS, czyli nasz system, na którym pracujemy w agencji, której jestem właścicielem, jednej z największych agencji marketingowych w Polsce."
+        },
+        {
+          "start_seconds": 58.0,
+          "end_seconds": 63.0,
+          "text": "I cały zespół stworzył sobie wiele różnego rodzaju asystentów."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 83.0,
+          "text": "Tak wiele, że postarałem się sobie wyróżnić tych, z których sam korzystam najczęściej, w których naprawdę wierzę, po to, by bardzo szybko tworzyć właśnie treści, artykuły, scenariusze wystąpień, prezentacje, przeróżne, przeróżne rzeczy, czy też odbijać myśli strategicznie."
+        },
+        {
+          "start_seconds": 83.0,
+          "end_seconds": 94.0,
+          "text": "I teraz, żeby ci wszyscy asystenci działali i żeby nie tworzyli rzeczy, które są słabe, to bardzo mocno tutaj zwróciłem uwagę na to, by zasilić ich odpowiednim kontekstem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 94.0,
+      "end_seconds": 169.0,
+      "start_time": "00:01:34",
+      "end_time": "00:02:49",
+      "text": "Czyli kiedy wchodzicie do swojego Gema w Gemini, to to jakie Google Docs tam podepniecie, to jakie pliki tam wrzucicie, to będzie w dużo większym stopniu decydować o jakości tego, co wam zwróci, niż to, czy użyjecie takiego czy innego prompta z Internetu. Ogólnie kolekcjonowanie tych promptów, które mają magicznie coś tam zrobić, typu jesteś tam konsultantem McKinsey, zrób mi tam, nie wiem, jakiś super research pod taki plan biznesowy, wymieniasz trzy cele i wychodzi coś nawet jakościowego. Przyznam szczerze, że to wszystko fajnie brzmi, ale rzadko kiedy jest tak bardzo użyteczne, ponieważ nie jest tak spersonalizowane, nie ma tych informacji o Was. Ja uważam, że kontekst jest tak ważny, że stworzyłem sobie asystenta do przeprowadzania wywiadu ze mną, po to, by wypełnić taką kartę projektu, którą później dołączam do takiego Gema, ponieważ to dzięki temu wszystkie te odpowiedzi są tak spersonalizowane. I to jest przykład właśnie po takim wywiadzie ze mną, który przeprowadził Herodotus na cześć greckiego historyka, który notabene trochę zmyślał, tak jak AI potrafi halucynować, więc jest to taka dosyć przewrotna, fajna uważam nazwa.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 94.0,
+          "end_seconds": 112.0,
+          "text": "Czyli kiedy wchodzicie do swojego Gema w Gemini, to to jakie Google Docs tam podepniecie, to jakie pliki tam wrzucicie, to będzie w dużo większym stopniu decydować o jakości tego, co wam zwróci, niż to, czy użyjecie takiego czy innego prompta z Internetu."
+        },
+        {
+          "start_seconds": 112.0,
+          "end_seconds": 129.0,
+          "text": "Ogólnie kolekcjonowanie tych promptów, które mają magicznie coś tam zrobić, typu jesteś tam konsultantem McKinsey, zrób mi tam, nie wiem, jakiś super research pod taki plan biznesowy, wymieniasz trzy cele i wychodzi coś nawet jakościowego."
+        },
+        {
+          "start_seconds": 129.0,
+          "end_seconds": 137.0,
+          "text": "Przyznam szczerze, że to wszystko fajnie brzmi, ale rzadko kiedy jest tak bardzo użyteczne, ponieważ nie jest tak spersonalizowane, nie ma tych informacji o Was."
+        },
+        {
+          "start_seconds": 137.0,
+          "end_seconds": 151.0,
+          "text": "Ja uważam, że kontekst jest tak ważny, że stworzyłem sobie asystenta do przeprowadzania wywiadu ze mną, po to, by wypełnić taką kartę projektu, którą później dołączam do takiego Gema, ponieważ to dzięki temu wszystkie te odpowiedzi są tak spersonalizowane."
+        },
+        {
+          "start_seconds": 151.0,
+          "end_seconds": 169.0,
+          "text": "I to jest przykład właśnie po takim wywiadzie ze mną, który przeprowadził Herodotus na cześć greckiego historyka, który notabene trochę zmyślał, tak jak AI potrafi halucynować, więc jest to taka dosyć przewrotna, fajna uważam nazwa."
+        }
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "start_seconds": 169.0,
+      "end_seconds": 251.0,
+      "start_time": "00:02:49",
+      "end_time": "00:04:11",
+      "text": "No i tu zwróćcie uwagę, że mamy fundamenty strategiczne, czyli jaka jest nazwa kampanii, którą chcę przeprowadzić, jaki jest cel biznesowy, problem rynkowy, rozwiązanie, propozycja wartości, przewagi konkurencyjne i tak naprawdę możecie sobie praktycznie wziąć ten szablon po to, by poprosić tylko AI, wysyłając wiadomość, nawet do takiego gołego Gemini, bez żadnych asystentów, bez żadnych Gemów, po to, żeby zadał wam pytania, które pozwolą wyłonić taką kartę projektu. Następnie grupa docelowa, idealny profil klienta, decydenci, charakterystyka i segmentacja tychże klientów, czyli de facto mini strategia marketingowa. Następnie główne rezultaty, mierzalne cele. Tu asystent sugeruje mi, że jeszcze powinienem uzupełnić niektóre informacje. Zespół projektowy, zasoby i interesariusze, czyli kto jest sponsorem projektu, project managerem, głównym wykonawcą, dostępne zasoby i kanały dystrybucji. Kluczowe ryzyka i ograniczenia, komunikacja i raportowanie. No i tyle. Sporo informacji, prawda? Dodam, że to nie jest jedyny kontekst, który załączam, by AI tworzyło fajne kampanie na mój temat. I tu chciałbym wam dać bardzo fajny, praktyczny protip, w jaki sposób zrobić to w przyspieszonym tempie.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 169.0,
+          "end_seconds": 200.0,
+          "text": "No i tu zwróćcie uwagę, że mamy fundamenty strategiczne, czyli jaka jest nazwa kampanii, którą chcę przeprowadzić, jaki jest cel biznesowy, problem rynkowy, rozwiązanie, propozycja wartości, przewagi konkurencyjne i tak naprawdę możecie sobie praktycznie wziąć ten szablon po to, by poprosić tylko AI, wysyłając wiadomość, nawet do takiego gołego Gemini, bez żadnych asystentów, bez żadnych Gemów, po to, żeby zadał wam pytania, które pozwolą wyłonić taką kartę projektu."
+        },
+        {
+          "start_seconds": 200.0,
+          "end_seconds": 210.0,
+          "text": "Następnie grupa docelowa, idealny profil klienta, decydenci, charakterystyka i segmentacja tychże klientów, czyli de facto mini strategia marketingowa."
+        },
+        {
+          "start_seconds": 210.0,
+          "end_seconds": 215.0,
+          "text": "Następnie główne rezultaty, mierzalne cele."
+        },
+        {
+          "start_seconds": 215.0,
+          "end_seconds": 220.0,
+          "text": "Tu asystent sugeruje mi, że jeszcze powinienem uzupełnić niektóre informacje."
+        },
+        {
+          "start_seconds": 220.0,
+          "end_seconds": 230.0,
+          "text": "Zespół projektowy, zasoby i interesariusze, czyli kto jest sponsorem projektu, project managerem, głównym wykonawcą, dostępne zasoby i kanały dystrybucji."
+        },
+        {
+          "start_seconds": 230.0,
+          "end_seconds": 236.0,
+          "text": "Kluczowe ryzyka i ograniczenia, komunikacja i raportowanie."
+        },
+        {
+          "start_seconds": 236.0,
+          "end_seconds": 238.0,
+          "text": "No i tyle."
+        },
+        {
+          "start_seconds": 238.0,
+          "end_seconds": 239.0,
+          "text": "Sporo informacji, prawda?"
+        },
+        {
+          "start_seconds": 239.0,
+          "end_seconds": 246.0,
+          "text": "Dodam, że to nie jest jedyny kontekst, który załączam, by AI tworzyło fajne kampanie na mój temat."
+        },
+        {
+          "start_seconds": 246.0,
+          "end_seconds": 251.0,
+          "text": "I tu chciałbym wam dać bardzo fajny, praktyczny protip, w jaki sposób zrobić to w przyspieszonym tempie."
+        }
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "start_seconds": 251.0,
+      "end_seconds": 340.0,
+      "start_time": "00:04:11",
+      "end_time": "00:05:40",
+      "text": "Mianowicie, po pierwsze, możecie wziąć sobie ten szablon i wkleić go, mówiąc sztucznej inteligencji, żeby pomogła wam go wyłonić, zadając wam pytania. Jak chcecie oszczędzić jeszcze więcej czasu, to wejdźcie na swoją stronę internetową. Dajmy na to, że wejdę na stronę internetową dowolnej firmy. Biorę sobie Command+A czy też Control+A, żeby zaznaczyć cały tekst strony, nawet nieobrobiony, łącznie z jakimiś komunikatami. I możecie sobie wkleić do swojego Gemini. I teraz zobaczcie, wchodzę sobie z tym tekstem ze strony. Mogę sobie poszukać w swoich plikach czy na swoim Google Drive jakieś informacje. Ja mam pitch decka akurat mojego startupu. Mam jakieś inne tutaj wstępne informacje. Wrzucam te informacje znalezione w Internecie, może to być deep research na własny temat, deep research na poziomie swojej własnej firmy. Zbieracie te wszystkie informacje, możecie szybko wywalić to, co jest niepoprawne i powiedzieć AI – to weź teraz ten szablon o moim projekcie, ta propozycja wartości, KPI i wszystko i zadaj mi brakujące pytania, żeby go uzupełnić, a poniżej masz surowe dane, które być może są częściowo nieaktualne, być może są częściowo nieprawdziwe, ale wykorzystaj je, żeby wypełnić ten szablon.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 251.0,
+          "end_seconds": 262.0,
+          "text": "Mianowicie, po pierwsze, możecie wziąć sobie ten szablon i wkleić go, mówiąc sztucznej inteligencji, żeby pomogła wam go wyłonić, zadając wam pytania."
+        },
+        {
+          "start_seconds": 262.0,
+          "end_seconds": 266.0,
+          "text": "Jak chcecie oszczędzić jeszcze więcej czasu, to wejdźcie na swoją stronę internetową."
+        },
+        {
+          "start_seconds": 266.0,
+          "end_seconds": 274.0,
+          "text": "Dajmy na to, że wejdę na stronę internetową dowolnej firmy."
+        },
+        {
+          "start_seconds": 274.0,
+          "end_seconds": 283.0,
+          "text": "Biorę sobie Command+A czy też Control+A, żeby zaznaczyć cały tekst strony, nawet nieobrobiony, łącznie z jakimiś komunikatami."
+        },
+        {
+          "start_seconds": 283.0,
+          "end_seconds": 287.0,
+          "text": "I możecie sobie wkleić do swojego Gemini."
+        },
+        {
+          "start_seconds": 287.0,
+          "end_seconds": 292.0,
+          "text": "I teraz zobaczcie, wchodzę sobie z tym tekstem ze strony."
+        },
+        {
+          "start_seconds": 292.0,
+          "end_seconds": 297.0,
+          "text": "Mogę sobie poszukać w swoich plikach czy na swoim Google Drive jakieś informacje."
+        },
+        {
+          "start_seconds": 297.0,
+          "end_seconds": 299.0,
+          "text": "Ja mam pitch decka akurat mojego startupu."
+        },
+        {
+          "start_seconds": 299.0,
+          "end_seconds": 304.0,
+          "text": "Mam jakieś inne tutaj wstępne informacje."
+        },
+        {
+          "start_seconds": 304.0,
+          "end_seconds": 313.0,
+          "text": "Wrzucam te informacje znalezione w Internecie, może to być deep research na własny temat, deep research na poziomie swojej własnej firmy."
+        },
+        {
+          "start_seconds": 313.0,
+          "end_seconds": 340.0,
+          "text": "Zbieracie te wszystkie informacje, możecie szybko wywalić to, co jest niepoprawne i powiedzieć AI – to weź teraz ten szablon o moim projekcie, ta propozycja wartości, KPI i wszystko i zadaj mi brakujące pytania, żeby go uzupełnić, a poniżej masz surowe dane, które być może są częściowo nieaktualne, być może są częściowo nieprawdziwe, ale wykorzystaj je, żeby wypełnić ten szablon."
+        }
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "start_seconds": 340.0,
+      "end_seconds": 422.0,
+      "start_time": "00:05:40",
+      "end_time": "00:07:02",
+      "text": "I w ten sposób stworzycie kawałek niesamowicie mięsistego kontekstu, który sprawi, że każda kolejna wiadomość, którą tworzycie, każdy post, każda strategia będzie dziesięć razy bardziej osadzona w waszym kontekście. A to, że AI sobie to wydestyluje do takiej karty projektu, usuwając duble informacji, czy dopytując was o informacje, które wydają się być na przykład sprzeczne w tym, co dostarczyliście, w jakichś strategiach, pitch deckach, innych takich, to sprawi, że będzie to bardziej skondensowane, dzięki czemu będziecie mogli wykorzystać, w uproszczeniu mówiąc, całą pamięć podręczną AI, po to, by generowały wam bardzo proste, bardzo jakościowe informacje. Czyli parafrazując najprościej, szablon do wypełnienia strategii, surowe informacje, prośba do AI, żeby zadało wam pytania, żeby uzupełnić te brakujące informacje i kończycie z uzupełnionym fajnym szablonem, który zapisujecie sobie jako plik tekstowy albo jako Google Doc, podpinacie na stałe do swojego Gema i już nigdy więcej w życiu nie dostaniecie nietrafionej wiadomości marketingowej. No dobrze, i co mogę zrobić np. z taką kartą projektu, którą sobie teraz starannie wydystylowałem.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 340.0,
+          "end_seconds": 356.0,
+          "text": "I w ten sposób stworzycie kawałek niesamowicie mięsistego kontekstu, który sprawi, że każda kolejna wiadomość, którą tworzycie, każdy post, każda strategia będzie dziesięć razy bardziej osadzona w waszym kontekście."
+        },
+        {
+          "start_seconds": 356.0,
+          "end_seconds": 387.0,
+          "text": "A to, że AI sobie to wydestyluje do takiej karty projektu, usuwając duble informacji, czy dopytując was o informacje, które wydają się być na przykład sprzeczne w tym, co dostarczyliście, w jakichś strategiach, pitch deckach, innych takich, to sprawi, że będzie to bardziej skondensowane, dzięki czemu będziecie mogli wykorzystać, w uproszczeniu mówiąc, całą pamięć podręczną AI, po to, by generowały wam bardzo proste, bardzo jakościowe informacje."
+        },
+        {
+          "start_seconds": 387.0,
+          "end_seconds": 415.0,
+          "text": "Czyli parafrazując najprościej, szablon do wypełnienia strategii, surowe informacje, prośba do AI, żeby zadało wam pytania, żeby uzupełnić te brakujące informacje i kończycie z uzupełnionym fajnym szablonem, który zapisujecie sobie jako plik tekstowy albo jako Google Doc, podpinacie na stałe do swojego Gema i już nigdy więcej w życiu nie dostaniecie nietrafionej wiadomości marketingowej."
+        },
+        {
+          "start_seconds": 415.0,
+          "end_seconds": 422.0,
+          "text": "No dobrze, i co mogę zrobić np. z taką kartą projektu, którą sobie teraz starannie wydystylowałem."
+        }
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "start_seconds": 422.0,
+      "end_seconds": 506.0,
+      "start_time": "00:07:02",
+      "end_time": "00:08:26",
+      "text": "To może być w ogóle świetny moment, żeby zapauzować i przygotować coś takiego, bo naprawdę jeszcze parę niespodzianek przed wami, a nie chciałbym, żeby wam to umknęło, bo jest to jedna z najbardziej wartościowych czynności, którą można zrobić. Możemy na przykład wygenerować sobie cały szkic harmonogramu treści na dany miesiąc, marketingowego, w zasadzie za jednym zamachem. I pokażę wam, w jaki sposób to zrobiłem, ale najpierw pokażę wam system prompt, czyli instrukcję mojego Gema, który to wygenerował. Zatem jest jasno określona rola. Tworzysz rozbudowane harmonogramy treści marketingowych, selekcją głównych assetów i tabelą publikacji, tak by były gotowe do użycia w generatorze treści. Generator treści to kolejny Gem, z którego zaraz będziemy korzystać. Tu jest jak ma się asystent przywitać, ponieważ ja chcę, żeby wszyscy u mnie w firmie wiedzieli jak korzystać z asystentów. W związku z tym każdy z nich ma taką powitalną wiadomość. Można do każdego gema, którego stworzyłem, wysłać wiadomość cześć i on powie, co można z nim zrobić. To jest dla mnie bardzo ważne w kontekście szerszego wdrożenia AI w organizacji. Zwróćcie uwagę jeszcze na zasady działania. Jest prośba o wykorzystanie kanałów, które są podane w całości, wszystkich z nich i korzystanie z tych, które ja podaję, bo z założenia na tym etapie ja mam ten opis projektu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 422.0,
+          "end_seconds": 434.0,
+          "text": "To może być w ogóle świetny moment, żeby zapauzować i przygotować coś takiego, bo naprawdę jeszcze parę niespodzianek przed wami, a nie chciałbym, żeby wam to umknęło, bo jest to jedna z najbardziej wartościowych czynności, którą można zrobić."
+        },
+        {
+          "start_seconds": 434.0,
+          "end_seconds": 441.0,
+          "text": "Możemy na przykład wygenerować sobie cały szkic harmonogramu treści na dany miesiąc, marketingowego, w zasadzie za jednym zamachem."
+        },
+        {
+          "start_seconds": 441.0,
+          "end_seconds": 449.0,
+          "text": "I pokażę wam, w jaki sposób to zrobiłem, ale najpierw pokażę wam system prompt, czyli instrukcję mojego Gema, który to wygenerował."
+        },
+        {
+          "start_seconds": 449.0,
+          "end_seconds": 451.0,
+          "text": "Zatem jest jasno określona rola."
+        },
+        {
+          "start_seconds": 451.0,
+          "end_seconds": 462.0,
+          "text": "Tworzysz rozbudowane harmonogramy treści marketingowych, selekcją głównych assetów i tabelą publikacji, tak by były gotowe do użycia w generatorze treści."
+        },
+        {
+          "start_seconds": 462.0,
+          "end_seconds": 465.0,
+          "text": "Generator treści to kolejny Gem, z którego zaraz będziemy korzystać."
+        },
+        {
+          "start_seconds": 465.0,
+          "end_seconds": 472.0,
+          "text": "Tu jest jak ma się asystent przywitać, ponieważ ja chcę, żeby wszyscy u mnie w firmie wiedzieli jak korzystać z asystentów."
+        },
+        {
+          "start_seconds": 472.0,
+          "end_seconds": 478.0,
+          "text": "W związku z tym każdy z nich ma taką powitalną wiadomość."
+        },
+        {
+          "start_seconds": 478.0,
+          "end_seconds": 487.0,
+          "text": "Można do każdego gema, którego stworzyłem, wysłać wiadomość cześć i on powie, co można z nim zrobić."
+        },
+        {
+          "start_seconds": 487.0,
+          "end_seconds": 491.0,
+          "text": "To jest dla mnie bardzo ważne w kontekście szerszego wdrożenia AI w organizacji."
+        },
+        {
+          "start_seconds": 491.0,
+          "end_seconds": 493.0,
+          "text": "Zwróćcie uwagę jeszcze na zasady działania."
+        },
+        {
+          "start_seconds": 493.0,
+          "end_seconds": 506.0,
+          "text": "Jest prośba o wykorzystanie kanałów, które są podane w całości, wszystkich z nich i korzystanie z tych, które ja podaję, bo z założenia na tym etapie ja mam ten opis projektu."
+        }
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "start_seconds": 506.0,
+      "end_seconds": 594.0,
+      "start_time": "00:08:26",
+      "end_time": "00:09:54",
+      "text": "Ja mam opis projektu, który pozwala mi właśnie wskazać, że to ma być tam na LinkedIn i YouTube, a innych kanałów na przykład nie mam, więc on wtedy tego nie proponuje, ponieważ jego rolą jest stworzenie harmonogramu, a nie doradzanie mi w tym, jak robić marketing. To też jest ważne. Każdy gem, którego tworzycie, przynajmniej na początku, powinien służyć do jednego zadania naraz. Dzięki temu będą dużo precyzyjniejsi, dużo łatwiej zobaczycie, jak on się sprawdza w tym waszym wycinku pracy. Główne assety kampanii, czyli krótki opis każdego i tabela micro contentu. Łatwiej będzie to pokazać w praktyce. Znowu, historia z życia, bo chodzi o to, żeby to było jak najbardziej życiowe. Skończył mi się Internet, bo zapomniałem przedłużyć kartę tutaj za granicą i byłem na siłowni. I zacząłem sobie na tej siłowni zrzucać przemyślenia, co ja będę chciał wygenerować. Czyli zacząłem pisać prompt nawet w trybie offline. I mówię, jaki jest mój cel. No i tym opisuję swój cel. Następnie pokazuję preteksty komunikacyjne w tym miesiącu, które zaczynają się właśnie od mojego wystąpienia tutaj, a kończą na zupełnie jakichś innych rzeczach. Potem opisuję, co mam przygotowane. Tu nie ma jakiegoś formatu. To wszystko jest na inteligencję. To wszystko jest na zdrowy rozsądek. Ja tu się nie zastanawiam, jak to strasznie napisać, żeby AI to zrozumiało. Więc zaufajcie sobie, że potraficie to zrobić.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 506.0,
+          "end_seconds": 522.0,
+          "text": "Ja mam opis projektu, który pozwala mi właśnie wskazać, że to ma być tam na LinkedIn i YouTube, a innych kanałów na przykład nie mam, więc on wtedy tego nie proponuje, ponieważ jego rolą jest stworzenie harmonogramu, a nie doradzanie mi w tym, jak robić marketing."
+        },
+        {
+          "start_seconds": 522.0,
+          "end_seconds": 523.0,
+          "text": "To też jest ważne."
+        },
+        {
+          "start_seconds": 523.0,
+          "end_seconds": 530.0,
+          "text": "Każdy gem, którego tworzycie, przynajmniej na początku, powinien służyć do jednego zadania naraz."
+        },
+        {
+          "start_seconds": 530.0,
+          "end_seconds": 537.0,
+          "text": "Dzięki temu będą dużo precyzyjniejsi, dużo łatwiej zobaczycie, jak on się sprawdza w tym waszym wycinku pracy."
+        },
+        {
+          "start_seconds": 537.0,
+          "end_seconds": 543.0,
+          "text": "Główne assety kampanii, czyli krótki opis każdego i tabela micro contentu."
+        },
+        {
+          "start_seconds": 543.0,
+          "end_seconds": 545.0,
+          "text": "Łatwiej będzie to pokazać w praktyce."
+        },
+        {
+          "start_seconds": 545.0,
+          "end_seconds": 550.0,
+          "text": "Znowu, historia z życia, bo chodzi o to, żeby to było jak najbardziej życiowe."
+        },
+        {
+          "start_seconds": 550.0,
+          "end_seconds": 556.0,
+          "text": "Skończył mi się Internet, bo zapomniałem przedłużyć kartę tutaj za granicą i byłem na siłowni."
+        },
+        {
+          "start_seconds": 556.0,
+          "end_seconds": 562.0,
+          "text": "I zacząłem sobie na tej siłowni zrzucać przemyślenia, co ja będę chciał wygenerować."
+        },
+        {
+          "start_seconds": 562.0,
+          "end_seconds": 564.0,
+          "text": "Czyli zacząłem pisać prompt nawet w trybie offline."
+        },
+        {
+          "start_seconds": 564.0,
+          "end_seconds": 566.0,
+          "text": "I mówię, jaki jest mój cel."
+        },
+        {
+          "start_seconds": 566.0,
+          "end_seconds": 569.0,
+          "text": "No i tym opisuję swój cel."
+        },
+        {
+          "start_seconds": 569.0,
+          "end_seconds": 579.0,
+          "text": "Następnie pokazuję preteksty komunikacyjne w tym miesiącu, które zaczynają się właśnie od mojego wystąpienia tutaj, a kończą na zupełnie jakichś innych rzeczach."
+        },
+        {
+          "start_seconds": 579.0,
+          "end_seconds": 582.0,
+          "text": "Potem opisuję, co mam przygotowane."
+        },
+        {
+          "start_seconds": 582.0,
+          "end_seconds": 584.0,
+          "text": "Tu nie ma jakiegoś formatu."
+        },
+        {
+          "start_seconds": 584.0,
+          "end_seconds": 586.0,
+          "text": "To wszystko jest na inteligencję."
+        },
+        {
+          "start_seconds": 586.0,
+          "end_seconds": 588.0,
+          "text": "To wszystko jest na zdrowy rozsądek."
+        },
+        {
+          "start_seconds": 588.0,
+          "end_seconds": 592.0,
+          "text": "Ja tu się nie zastanawiam, jak to strasznie napisać, żeby AI to zrozumiało."
+        },
+        {
+          "start_seconds": 592.0,
+          "end_seconds": 594.0,
+          "text": "Więc zaufajcie sobie, że potraficie to zrobić."
+        }
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "start_seconds": 594.0,
+      "end_seconds": 683.0,
+      "start_time": "00:09:54",
+      "end_time": "00:11:23",
+      "text": "No i zasoby wsparcia, czyli kto może mnie wesprzeć w tworzeniu czego, żeby to zostało uwzględnione. Opowiadam, że mam jakiś tam konkretny budżet, że rozważam jakąś tam dużą kampanię i tak dalej. I tu wklejam mu mnóstwo surowych przemyśleń, już wygenerowanych tam przy innych okazjach przez AI. Czyli to jest ten surowy kontekst, który powstał przy innych okazjach. Typu deep research, tekst ze strony internetowej, jakaś prezentacja tego typu rzeczy, więc zasiliłem go tym. No i zwróćcie uwagę, co on mi tutaj proponuje. Maraton z finishem sprinterskim, czyli połączenie celów ongoingowej komunikacji z jednorazowymi strzałami sprzedażowymi, ponieważ o to prosiłem sztuczną inteligencję. Wspomina mi jaki jest główny lead magnet, wokół którego ogniskujemy całą komunikację. Proponuje mi tutaj wykorzystanie video long form, które nawet nie wpisują się idealnie w tematykę, ale tam w notatkach poinformowałem, że nie mam czasu na nagrywanie nowych filmów i musimy ewentualnie wykorzystać te, jeśli pasują, bo i tak będą się pojawiać. No i teraz zobaczcie, ja zauważyłem, że AI trochę popłynął. Tam były jakieś moje notatki prywatne, w których ja się interesuję historią starożytną, używam jakichś tam metafor do różnego rodzaju sytuacji. No i on troszeczkę za bardzo się wczuł w klimat i zaczął mi proponować jakieś takie bardzo starożytne metafory do wpisów na LinkedIn. Więc ja napisałem wprost, że troszeczkę tutaj popłynąłeś i poprosiłem, zadaj mi mnóstwo pytań, z których potem skleimy taki harmonogram.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 594.0,
+          "end_seconds": 600.0,
+          "text": "No i zasoby wsparcia, czyli kto może mnie wesprzeć w tworzeniu czego, żeby to zostało uwzględnione."
+        },
+        {
+          "start_seconds": 600.0,
+          "end_seconds": 606.0,
+          "text": "Opowiadam, że mam jakiś tam konkretny budżet, że rozważam jakąś tam dużą kampanię i tak dalej."
+        },
+        {
+          "start_seconds": 606.0,
+          "end_seconds": 612.0,
+          "text": "I tu wklejam mu mnóstwo surowych przemyśleń, już wygenerowanych tam przy innych okazjach przez AI."
+        },
+        {
+          "start_seconds": 612.0,
+          "end_seconds": 617.0,
+          "text": "Czyli to jest ten surowy kontekst, który powstał przy innych okazjach."
+        },
+        {
+          "start_seconds": 617.0,
+          "end_seconds": 622.0,
+          "text": "Typu deep research, tekst ze strony internetowej, jakaś prezentacja tego typu rzeczy, więc zasiliłem go tym."
+        },
+        {
+          "start_seconds": 622.0,
+          "end_seconds": 624.0,
+          "text": "No i zwróćcie uwagę, co on mi tutaj proponuje."
+        },
+        {
+          "start_seconds": 624.0,
+          "end_seconds": 634.0,
+          "text": "Maraton z finishem sprinterskim, czyli połączenie celów ongoingowej komunikacji z jednorazowymi strzałami sprzedażowymi, ponieważ o to prosiłem sztuczną inteligencję."
+        },
+        {
+          "start_seconds": 634.0,
+          "end_seconds": 640.0,
+          "text": "Wspomina mi jaki jest główny lead magnet, wokół którego ogniskujemy całą komunikację."
+        },
+        {
+          "start_seconds": 640.0,
+          "end_seconds": 657.0,
+          "text": "Proponuje mi tutaj wykorzystanie video long form, które nawet nie wpisują się idealnie w tematykę, ale tam w notatkach poinformowałem, że nie mam czasu na nagrywanie nowych filmów i musimy ewentualnie wykorzystać te, jeśli pasują, bo i tak będą się pojawiać."
+        },
+        {
+          "start_seconds": 657.0,
+          "end_seconds": 661.0,
+          "text": "No i teraz zobaczcie, ja zauważyłem, że AI trochę popłynął."
+        },
+        {
+          "start_seconds": 661.0,
+          "end_seconds": 668.0,
+          "text": "Tam były jakieś moje notatki prywatne, w których ja się interesuję historią starożytną, używam jakichś tam metafor do różnego rodzaju sytuacji."
+        },
+        {
+          "start_seconds": 668.0,
+          "end_seconds": 674.0,
+          "text": "No i on troszeczkę za bardzo się wczuł w klimat i zaczął mi proponować jakieś takie bardzo starożytne metafory do wpisów na LinkedIn."
+        },
+        {
+          "start_seconds": 674.0,
+          "end_seconds": 683.0,
+          "text": "Więc ja napisałem wprost, że troszeczkę tutaj popłynąłeś i poprosiłem, zadaj mi mnóstwo pytań, z których potem skleimy taki harmonogram."
+        }
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "start_seconds": 683.0,
+      "end_seconds": 766.0,
+      "start_time": "00:11:23",
+      "end_time": "00:12:46",
+      "text": "I tu prośba o chwilę skupienia. Jesteśmy w tworzeniu harmonogramu. Daliśmy surowe dane, poinstruowaliśmy, jakie są cele kampanii, poprosiliśmy o konkretny harmonogram treści na miesiąc. I teraz, jeżeli chcemy, żeby AI dało nam jak najbardziej precyzyjną odpowiedź, to używamy bardzo często promptu – zadaj mi mnóstwo pytań albo dużo pytań, które pozwolą ci na przykład albo rozstrzygnąć jakiś dylemat, albo przygotować coś jakościowo, zgodnie z waszymi potrzebami. Będzie to lepsze niż przekazywanie po prostu surowych uwag. To AI zastanowi się, co warto pogłębić, żeby uzyskać cel, dojść do celu, który wy potrzebujecie. I w ten sposób ja dostaję sesję pytań strategicznych. Amunicja do ofensywy contentowej. Ofensywa to jedno z moich ulubionych sformułowań, więc tu widać właśnie, jak bardzo spersonalizowany staje się AI z odpowiednim kontekstem. No i tu jest szereg pytań, na które odpowiedziałem i na tej podstawie zostanie wypełniony harmonogram. Tu jak widać jest dłuższa głosówka, którą nagrałem i dostaję tabelę micro contentu. No i teraz zobaczcie, tu jest pewnego rodzaju format, który przyda mi się zaraz w kolejnym kroku.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 683.0,
+          "end_seconds": 686.0,
+          "text": "I tu prośba o chwilę skupienia."
+        },
+        {
+          "start_seconds": 686.0,
+          "end_seconds": 688.0,
+          "text": "Jesteśmy w tworzeniu harmonogramu."
+        },
+        {
+          "start_seconds": 688.0,
+          "end_seconds": 697.0,
+          "text": "Daliśmy surowe dane, poinstruowaliśmy, jakie są cele kampanii, poprosiliśmy o konkretny harmonogram treści na miesiąc."
+        },
+        {
+          "start_seconds": 697.0,
+          "end_seconds": 718.0,
+          "text": "I teraz, jeżeli chcemy, żeby AI dało nam jak najbardziej precyzyjną odpowiedź, to używamy bardzo często promptu – zadaj mi mnóstwo pytań albo dużo pytań, które pozwolą ci na przykład albo rozstrzygnąć jakiś dylemat, albo przygotować coś jakościowo, zgodnie z waszymi potrzebami."
+        },
+        {
+          "start_seconds": 718.0,
+          "end_seconds": 721.0,
+          "text": "Będzie to lepsze niż przekazywanie po prostu surowych uwag."
+        },
+        {
+          "start_seconds": 721.0,
+          "end_seconds": 731.0,
+          "text": "To AI zastanowi się, co warto pogłębić, żeby uzyskać cel, dojść do celu, który wy potrzebujecie."
+        },
+        {
+          "start_seconds": 731.0,
+          "end_seconds": 737.0,
+          "text": "I w ten sposób ja dostaję sesję pytań strategicznych."
+        },
+        {
+          "start_seconds": 737.0,
+          "end_seconds": 739.0,
+          "text": "Amunicja do ofensywy contentowej."
+        },
+        {
+          "start_seconds": 739.0,
+          "end_seconds": 747.0,
+          "text": "Ofensywa to jedno z moich ulubionych sformułowań, więc tu widać właśnie, jak bardzo spersonalizowany staje się AI z odpowiednim kontekstem."
+        },
+        {
+          "start_seconds": 747.0,
+          "end_seconds": 753.0,
+          "text": "No i tu jest szereg pytań, na które odpowiedziałem i na tej podstawie zostanie wypełniony harmonogram."
+        },
+        {
+          "start_seconds": 753.0,
+          "end_seconds": 760.0,
+          "text": "Tu jak widać jest dłuższa głosówka, którą nagrałem i dostaję tabelę micro contentu."
+        },
+        {
+          "start_seconds": 760.0,
+          "end_seconds": 766.0,
+          "text": "No i teraz zobaczcie, tu jest pewnego rodzaju format, który przyda mi się zaraz w kolejnym kroku."
+        }
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "start_seconds": 766.0,
+      "end_seconds": 848.0,
+      "start_time": "00:12:46",
+      "end_time": "00:14:08",
+      "text": "Ten format to z jednej strony temat wpisu i one są wzorowane na moich najlepszych treściach, czyli mocne, krótkie, emocjonalne otwarcia, żeby złapać uwagę odbiorcy, tak zwane hooki. Następnie rekomendacja kanału na podstawie opisu, który został przygotowany. Jak wykorzystuję, który kanał. Następnie cel i call to action, czyli tutaj jest celem zaangażowanie, bo też mówiłem, że świadomość i zaangażowanie są dla mnie ważne w tym miesiącu, żeby poszerzać grupę docelową. I wskazany budżet na promocję wpisu. Bardzo odważny zresztą. Nie wiem, czy się zastosuję do tej rekomendacji. No i tu jest propozycja właśnie bardzo konkretnego tego hooka i nawet takie rekomendacje. Zdefiniuj wroga, pasywność, miałkość, ponieważ znowu, nmówiłem o wykorzystywaniu modelu DeepThink i on jest dostępny w wersji Ultra Gemini, w której mogę wrzucić mu bardzo duże dylematy i włączam to sobie tryb DeepThink. On miele kilka, czasem kilkanaście minut, nawet zdarzało się, że dłużej i wykorzystuję maksimum mocy obliczeniowej, by rozwikłać najbardziej złożone zadania.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 766.0,
+          "end_seconds": 781.0,
+          "text": "Ten format to z jednej strony temat wpisu i one są wzorowane na moich najlepszych treściach, czyli mocne, krótkie, emocjonalne otwarcia, żeby złapać uwagę odbiorcy, tak zwane hooki."
+        },
+        {
+          "start_seconds": 781.0,
+          "end_seconds": 789.0,
+          "text": "Następnie rekomendacja kanału na podstawie opisu, który został przygotowany."
+        },
+        {
+          "start_seconds": 789.0,
+          "end_seconds": 792.0,
+          "text": "Jak wykorzystuję, który kanał."
+        },
+        {
+          "start_seconds": 792.0,
+          "end_seconds": 803.0,
+          "text": "Następnie cel i call to action, czyli tutaj jest celem zaangażowanie, bo też mówiłem, że świadomość i zaangażowanie są dla mnie ważne w tym miesiącu, żeby poszerzać grupę docelową."
+        },
+        {
+          "start_seconds": 803.0,
+          "end_seconds": 806.0,
+          "text": "I wskazany budżet na promocję wpisu."
+        },
+        {
+          "start_seconds": 806.0,
+          "end_seconds": 808.0,
+          "text": "Bardzo odważny zresztą."
+        },
+        {
+          "start_seconds": 808.0,
+          "end_seconds": 811.0,
+          "text": "Nie wiem, czy się zastosuję do tej rekomendacji."
+        },
+        {
+          "start_seconds": 811.0,
+          "end_seconds": 817.0,
+          "text": "No i tu jest propozycja właśnie bardzo konkretnego tego hooka i nawet takie rekomendacje."
+        },
+        {
+          "start_seconds": 817.0,
+          "end_seconds": 836.0,
+          "text": "Zdefiniuj wroga, pasywność, miałkość, ponieważ znowu, nmówiłem o wykorzystywaniu modelu DeepThink i on jest dostępny w wersji Ultra Gemini, w której mogę wrzucić mu bardzo duże dylematy i włączam to sobie tryb DeepThink."
+        },
+        {
+          "start_seconds": 836.0,
+          "end_seconds": 848.0,
+          "text": "On miele kilka, czasem kilkanaście minut, nawet zdarzało się, że dłużej i wykorzystuję maksimum mocy obliczeniowej, by rozwikłać najbardziej złożone zadania."
+        }
+      ]
+    },
+    {
+      "chunk_index": 11,
+      "start_seconds": 848.0,
+      "end_seconds": 938.0,
+      "start_time": "00:14:08",
+      "end_time": "00:15:38",
+      "text": "I to, co kiedyś zrobiłem, w sumie z tydzień temu, to wrzuciłem do AI wszystkie moje wpisy, pytając, dlaczego pozornie bardzo podobne wpisy, ponieważ mój sposób pisania nie zmienił się przez wiele lat, to jest wypracowana jakaś tam metoda, która mi się sprawdza, potrafię mieć takie różnice w zasięgu, zaangażowaniu innych. I niesamowicie trafnie ten AI model Gemini 2.5 Pro w trybie DeepThink zidentyfikował, że te wpisy, które budowały największe zainteresowanie, miały takiego podskórnego, podświadomego jakby wroga, że z czymś walczymy, że stajemy w kontrze do czegoś, są kontrariańskie. I tutaj stąd ja zasiliłem AI tą informacją, że ma mnie pilnować. Jest to właśnie w wiedzy o moich najlepszych wpisach. Tu widzicie podłączone moje wpisy, czyli do tego Gema są podpisane moje wpisy. Po prostu surowo wrzucone i komentarz, co jest najlepsze. No i tu dostaję bardzo fajne propozycje wpisów, oparte naprawdę na prawdziwych doświadczeniach, które opisałem, czyli znowu zasiliłem odpowiednim kontekstem. No bo zobaczcie, miesiąc bez żony prawie spalił mi korę przedczołową. No nie przeczytalibyście tego. Ja sam się uśmiechnąłem, jak przeczytałem ten tytuł. Jest to po prostu doświadczenie z miesiąca ciężkiej pracy w odosobnieniu. Czy też wasz framework do wdrażania AI, zanim zrobi to konkurencja. Bardzo konkretne rekomendacje do różnych formatów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 848.0,
+          "end_seconds": 868.0,
+          "text": "I to, co kiedyś zrobiłem, w sumie z tydzień temu, to wrzuciłem do AI wszystkie moje wpisy, pytając, dlaczego pozornie bardzo podobne wpisy, ponieważ mój sposób pisania nie zmienił się przez wiele lat, to jest wypracowana jakaś tam metoda, która mi się sprawdza, potrafię mieć takie różnice w zasięgu, zaangażowaniu innych."
+        },
+        {
+          "start_seconds": 868.0,
+          "end_seconds": 893.0,
+          "text": "I niesamowicie trafnie ten AI model Gemini 2.5 Pro w trybie DeepThink zidentyfikował, że te wpisy, które budowały największe zainteresowanie, miały takiego podskórnego, podświadomego jakby wroga, że z czymś walczymy, że stajemy w kontrze do czegoś, są kontrariańskie."
+        },
+        {
+          "start_seconds": 893.0,
+          "end_seconds": 898.0,
+          "text": "I tutaj stąd ja zasiliłem AI tą informacją, że ma mnie pilnować."
+        },
+        {
+          "start_seconds": 898.0,
+          "end_seconds": 901.0,
+          "text": "Jest to właśnie w wiedzy o moich najlepszych wpisach."
+        },
+        {
+          "start_seconds": 901.0,
+          "end_seconds": 906.0,
+          "text": "Tu widzicie podłączone moje wpisy, czyli do tego Gema są podpisane moje wpisy."
+        },
+        {
+          "start_seconds": 906.0,
+          "end_seconds": 910.0,
+          "text": "Po prostu surowo wrzucone i komentarz, co jest najlepsze."
+        },
+        {
+          "start_seconds": 910.0,
+          "end_seconds": 919.0,
+          "text": "No i tu dostaję bardzo fajne propozycje wpisów, oparte naprawdę na prawdziwych doświadczeniach, które opisałem, czyli znowu zasiliłem odpowiednim kontekstem."
+        },
+        {
+          "start_seconds": 919.0,
+          "end_seconds": 922.0,
+          "text": "No bo zobaczcie, miesiąc bez żony prawie spalił mi korę przedczołową."
+        },
+        {
+          "start_seconds": 922.0,
+          "end_seconds": 924.0,
+          "text": "No nie przeczytalibyście tego."
+        },
+        {
+          "start_seconds": 924.0,
+          "end_seconds": 927.0,
+          "text": "Ja sam się uśmiechnąłem, jak przeczytałem ten tytuł."
+        },
+        {
+          "start_seconds": 927.0,
+          "end_seconds": 932.0,
+          "text": "Jest to po prostu doświadczenie z miesiąca ciężkiej pracy w odosobnieniu."
+        },
+        {
+          "start_seconds": 932.0,
+          "end_seconds": 935.0,
+          "text": "Czy też wasz framework do wdrażania AI, zanim zrobi to konkurencja."
+        },
+        {
+          "start_seconds": 935.0,
+          "end_seconds": 938.0,
+          "text": "Bardzo konkretne rekomendacje do różnych formatów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 12,
+      "start_seconds": 938.0,
+      "end_seconds": 1021.0,
+      "start_time": "00:15:38",
+      "end_time": "00:17:01",
+      "text": "I teraz zobaczcie. Przejdziemy sobie teraz do tworzenia treści, w której wykorzystuję harmonogram, który powstał wcześniej w tej rozmowie i cały czas te same techniki promptowania. To są bardzo ważne techniki promptowania, najważniejsze, dlatego są tak wcześnie w tym materiale. No bo z jednej strony wykorzystuję kontekst, który wygrałem, z drugiej strony wypracowany przez AI harmonogram, czyli AI widzi jakąś tam taktyczną całość tego wszystkiego. Daję mu jasne wskazówki, połącz dwa pierwsze wpisy, o czym mniej więcej chcę, żeby ten wpis był. Czyli, że ludzie spekulowali, co to będzie, jak nie będzie w ogóle pracy. Teraz mówią, że to koniec AI i w ogóle praktycznie żadne wdrożenia nie są udane. A ja mówię, że jest pięć razy efektywność do odblokowania, bez żadnych bajerów i bez wszystkich tych filozoficznych dylematów i że ludzie z tym po prostu zamulają. I mówię, że potrzebujemy tutaj konkretów i zwróćcie uwagę na to – zadaj mi pytania, by przygotować głęboki draft takiej treści. Fajną strukturę tego wpisu, którą później sobie wygenerujemy. Wszystkie argumenty wspierające moją tezę. Rozpiszmy to sobie, żeby to było szczelne, żeby to nie było takie tylko buńczuczne, ale jednak potrzebne jest tam value i potrzebny jest tam konkret. Nawiązywałbym do stylu moich wpisów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 938.0,
+          "end_seconds": 940.0,
+          "text": "I teraz zobaczcie."
+        },
+        {
+          "start_seconds": 940.0,
+          "end_seconds": 949.0,
+          "text": "Przejdziemy sobie teraz do tworzenia treści, w której wykorzystuję harmonogram, który powstał wcześniej w tej rozmowie i cały czas te same techniki promptowania."
+        },
+        {
+          "start_seconds": 949.0,
+          "end_seconds": 954.0,
+          "text": "To są bardzo ważne techniki promptowania, najważniejsze, dlatego są tak wcześnie w tym materiale."
+        },
+        {
+          "start_seconds": 954.0,
+          "end_seconds": 963.0,
+          "text": "No bo z jednej strony wykorzystuję kontekst, który wygrałem, z drugiej strony wypracowany przez AI harmonogram, czyli AI widzi jakąś tam taktyczną całość tego wszystkiego."
+        },
+        {
+          "start_seconds": 963.0,
+          "end_seconds": 969.0,
+          "text": "Daję mu jasne wskazówki, połącz dwa pierwsze wpisy, o czym mniej więcej chcę, żeby ten wpis był."
+        },
+        {
+          "start_seconds": 969.0,
+          "end_seconds": 972.0,
+          "text": "Czyli, że ludzie spekulowali, co to będzie, jak nie będzie w ogóle pracy."
+        },
+        {
+          "start_seconds": 972.0,
+          "end_seconds": 977.0,
+          "text": "Teraz mówią, że to koniec AI i w ogóle praktycznie żadne wdrożenia nie są udane."
+        },
+        {
+          "start_seconds": 977.0,
+          "end_seconds": 986.0,
+          "text": "A ja mówię, że jest pięć razy efektywność do odblokowania, bez żadnych bajerów i bez wszystkich tych filozoficznych dylematów i że ludzie z tym po prostu zamulają."
+        },
+        {
+          "start_seconds": 986.0,
+          "end_seconds": 1000.0,
+          "text": "I mówię, że potrzebujemy tutaj konkretów i zwróćcie uwagę na to – zadaj mi pytania, by przygotować głęboki draft takiej treści."
+        },
+        {
+          "start_seconds": 1000.0,
+          "end_seconds": 1006.0,
+          "text": "Fajną strukturę tego wpisu, którą później sobie wygenerujemy."
+        },
+        {
+          "start_seconds": 1006.0,
+          "end_seconds": 1008.0,
+          "text": "Wszystkie argumenty wspierające moją tezę."
+        },
+        {
+          "start_seconds": 1008.0,
+          "end_seconds": 1019.0,
+          "text": "Rozpiszmy to sobie, żeby to było szczelne, żeby to nie było takie tylko buńczuczne, ale jednak potrzebne jest tam value i potrzebny jest tam konkret."
+        },
+        {
+          "start_seconds": 1019.0,
+          "end_seconds": 1021.0,
+          "text": "Nawiązywałbym do stylu moich wpisów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 13,
+      "start_seconds": 1021.0,
+      "end_seconds": 1108.0,
+      "start_time": "00:17:01",
+      "end_time": "00:18:28",
+      "text": "I to jest znowu prompt, który mówi – nie, masz tutaj jedno zdanie o wpisie i wygeneruj mi wpis, bo tak nie powstanie nic wartościowego. To jest znowu technika, w której dostarczam kontekst, mówię – dopytaj mnie o to, czego ci brakuje, żeby przygotować dokładną rozpiskę tego wpisu, ja na to spojrzę, powiem, co mi się podoba, co nie podoba i dopiero wtedy wygenerujesz go, nawiązując do stylu moich wpisów. No i teraz okej, za pierwszym razem to może być nawet dłuższe niż zwykłe napisanie tego wpisu, bo musicie przygotować tyle czasu, żeby ten system zaczął działać. Ale później… Później robicie to na spacerkach, bez problemu, szybko, sprawnie. No i ja informuję, czego mu brakuje, ale już mi proponuje jakiś tam konkretny draft, proponuje kilka propozycji hooków, struktura wpisu, trzy kroki do tego wpisu i ostatnie pytanie, proszę o amunicję. No i tu jest jakaś tam tura moich uwag. Jeszcze jedna uwaga. Jeszcze jakaś jedna kosmetyczna uwaga. Wszystko mi się podoba w tym wpisie. To jest w ogóle wpis, który dzisiaj pójdzie na mojego LinkedIn. Możecie sprawdzić, zajrzeć, bo jest to autentycznie coś, co mi się podoba, tylko nie podoba mi się hook. Więc mówię, daj mi 10 różnych huków. Też bardzo fajna technika dla marketerów.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1021.0,
+          "end_seconds": 1032.0,
+          "text": "I to jest znowu prompt, który mówi – nie, masz tutaj jedno zdanie o wpisie i wygeneruj mi wpis, bo tak nie powstanie nic wartościowego."
+        },
+        {
+          "start_seconds": 1032.0,
+          "end_seconds": 1049.0,
+          "text": "To jest znowu technika, w której dostarczam kontekst, mówię – dopytaj mnie o to, czego ci brakuje, żeby przygotować dokładną rozpiskę tego wpisu, ja na to spojrzę, powiem, co mi się podoba, co nie podoba i dopiero wtedy wygenerujesz go, nawiązując do stylu moich wpisów."
+        },
+        {
+          "start_seconds": 1049.0,
+          "end_seconds": 1058.0,
+          "text": "No i teraz okej, za pierwszym razem to może być nawet dłuższe niż zwykłe napisanie tego wpisu, bo musicie przygotować tyle czasu, żeby ten system zaczął działać."
+        },
+        {
+          "start_seconds": 1058.0,
+          "end_seconds": 1065.0,
+          "text": "Ale później… Później robicie to na spacerkach, bez problemu, szybko, sprawnie."
+        },
+        {
+          "start_seconds": 1065.0,
+          "end_seconds": 1081.0,
+          "text": "No i ja informuję, czego mu brakuje, ale już mi proponuje jakiś tam konkretny draft, proponuje kilka propozycji hooków, struktura wpisu, trzy kroki do tego wpisu i ostatnie pytanie, proszę o amunicję."
+        },
+        {
+          "start_seconds": 1081.0,
+          "end_seconds": 1083.0,
+          "text": "No i tu jest jakaś tam tura moich uwag."
+        },
+        {
+          "start_seconds": 1083.0,
+          "end_seconds": 1086.0,
+          "text": "Jeszcze jedna uwaga."
+        },
+        {
+          "start_seconds": 1086.0,
+          "end_seconds": 1090.0,
+          "text": "Jeszcze jakaś jedna kosmetyczna uwaga."
+        },
+        {
+          "start_seconds": 1090.0,
+          "end_seconds": 1093.0,
+          "text": "Wszystko mi się podoba w tym wpisie."
+        },
+        {
+          "start_seconds": 1093.0,
+          "end_seconds": 1096.0,
+          "text": "To jest w ogóle wpis, który dzisiaj pójdzie na mojego LinkedIn."
+        },
+        {
+          "start_seconds": 1096.0,
+          "end_seconds": 1104.0,
+          "text": "Możecie sprawdzić, zajrzeć, bo jest to autentycznie coś, co mi się podoba, tylko nie podoba mi się hook."
+        },
+        {
+          "start_seconds": 1104.0,
+          "end_seconds": 1106.0,
+          "text": "Więc mówię, daj mi 10 różnych huków."
+        },
+        {
+          "start_seconds": 1106.0,
+          "end_seconds": 1108.0,
+          "text": "Też bardzo fajna technika dla marketerów."
+        }
+      ]
+    },
+    {
+      "chunk_index": 14,
+      "start_seconds": 1108.0,
+      "end_seconds": 1181.0,
+      "start_time": "00:18:28",
+      "end_time": "00:19:41",
+      "text": "Podoba wam się cały wpis, ale brakuje wam na przykład, nie wiem, fajnego zakończenia, fajnego otwarcia. Weźcie sobie tylko ten fragment. Powiedzcie, to jest cały wpis. Zaproponuj mi do niego 10 fajnych otwarć. 10 fajnych zamknięć. To bardzo wam pomoże. No i tu jest 10 propozycji. Zatem w tej lekcji powiedzieliśmy sobie, jak ważny jest kontekst, w jaki sposób można w przyspieszonym trybie stworzyć jakościowy kontekst o waszej firmie, jak można wykorzystać AI do tworzenia harmonogramów całych treści, a także jak generować pojedyncze treści, nie oczekując, że treść powstanie w sekundę sama magicznie, tylko przygotowując system kolejnych elementów i ewentualnie wykorzystać pojedyncze szczegóły, żeby doszlifować z AI, kiedy jesteśmy zblokowani i w ten sposób powstają prawdziwe, jakościowe treści, które odzwierciedlają waszą inteligencję, waszą wiedzę, wasze przemyślenia, a wy po prostu nie spędzacie tyle czasu na żmudnej pracy przy wklepywaniu tego do tabelek, czy po prostu klepania tak zwanej wierszówki. Zatem ponownie jesteśmy odblokowani z naszymi możliwościami jako marki osobiste, jako firmy, a to jest tylko wierzchołek góry lodowej w marketingu, ale powoli będziemy przechodzić do kolejnego tematu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 1108.0,
+          "end_seconds": 1112.0,
+          "text": "Podoba wam się cały wpis, ale brakuje wam na przykład, nie wiem, fajnego zakończenia, fajnego otwarcia."
+        },
+        {
+          "start_seconds": 1112.0,
+          "end_seconds": 1114.0,
+          "text": "Weźcie sobie tylko ten fragment."
+        },
+        {
+          "start_seconds": 1114.0,
+          "end_seconds": 1116.0,
+          "text": "Powiedzcie, to jest cały wpis."
+        },
+        {
+          "start_seconds": 1116.0,
+          "end_seconds": 1118.0,
+          "text": "Zaproponuj mi do niego 10 fajnych otwarć."
+        },
+        {
+          "start_seconds": 1118.0,
+          "end_seconds": 1120.0,
+          "text": "10 fajnych zamknięć."
+        },
+        {
+          "start_seconds": 1120.0,
+          "end_seconds": 1121.0,
+          "text": "To bardzo wam pomoże."
+        },
+        {
+          "start_seconds": 1121.0,
+          "end_seconds": 1126.0,
+          "text": "No i tu jest 10 propozycji."
+        },
+        {
+          "start_seconds": 1126.0,
+          "end_seconds": 1176.0,
+          "text": "Zatem w tej lekcji powiedzieliśmy sobie, jak ważny jest kontekst, w jaki sposób można w przyspieszonym trybie stworzyć jakościowy kontekst o waszej firmie, jak można wykorzystać AI do tworzenia harmonogramów całych treści, a także jak generować pojedyncze treści, nie oczekując, że treść powstanie w sekundę sama magicznie, tylko przygotowując system kolejnych elementów i ewentualnie wykorzystać pojedyncze szczegóły, żeby doszlifować z AI, kiedy jesteśmy zblokowani i w ten sposób powstają prawdziwe, jakościowe treści, które odzwierciedlają waszą inteligencję, waszą wiedzę, wasze przemyślenia, a wy po prostu nie spędzacie tyle czasu na żmudnej pracy przy wklepywaniu tego do tabelek, czy po prostu klepania tak zwanej wierszówki."
+        },
+        {
+          "start_seconds": 1176.0,
+          "end_seconds": 1181.0,
+          "text": "Zatem ponownie jesteśmy odblokowani z naszymi możliwościami jako marki osobiste, jako firmy, a to jest tylko wierzchołek góry lodowej w marketingu, ale powoli będziemy przechodzić do kolejnego tematu."
+        }
+      ]
+    }
+  ]
+}

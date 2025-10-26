@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "week": "Tydzień 2 (Rozwój biznesu z wykorzystaniem AI)",
+    "lesson": "Od pomysłu do MVP_ tworzenie produktów z AI",
+    "video_name": "Rozgrzewka_ Lovable w akcji.txt",
+    "chunks_number": 2,
+    "segments_source_count": 28
+  },
+  "chunking_config": {
+    "initial_segments": 28,
+    "max_duration": 90,
+    "max_gap": 20,
+    "similarity_threshold": 0.88,
+    "merge_window": 2,
+    "embedding_model": "text-embedding-3-small",
+    "min_words_per_segment": 3
+  },
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "start_seconds": 7.0,
+      "end_seconds": 92.0,
+      "start_time": "00:00:07",
+      "end_time": "00:01:32",
+      "text": "To jest wasz nowy CTO, tylko że mówi po angielsku i nie chce udziałów w waszej firmie. Interfejs jest niezwykle prosty, przypomina ChatGPT, bo cała magia dzieje się w oknie czatu. To tutaj będziemy prowadzić rozmowę z AI, która będzie naszym deweloperem lub deweloperką. Zacznijmy od prostej rozgrzewki, żebyście poczuli moc tego narzędzia. Zbudujemy stronę dla fikcyjnej kawiarni. Wystarczy, że wpiszemy tu naszą pierwszą instrukcję, czyli stwórz prosty, elegancki landing page dla naszego sklepu z kawą o nazwie Aroma. Specjalnie podaję ten prompt w języku angielskim, ponieważ modele językowe najlepiej rozumieją angielski, ale możecie też spróbować po polsku. I proszę, AI w czasie rzeczywistym przeanalizowało nasze polecenie i zbudowało kompletną strukturę strony. Mamy tutaj sekcję główną, tak zwane hero, z pięknym zdjęciem w tle, nagłówkiem, a nawet przyciskami. Poniżej mamy już przygotowane też sekcje na historię, polecane produkty i lokalizację. Pamiętajcie, że to jest nasz fundament. I teraz najlepsze. Iteracja, czyli zmiany, które chcemy wprowadzić.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 7.0,
+          "end_seconds": 12.0,
+          "text": "To jest wasz nowy CTO, tylko że mówi po angielsku i nie chce udziałów w waszej firmie."
+        },
+        {
+          "start_seconds": 12.0,
+          "end_seconds": 17.0,
+          "text": "Interfejs jest niezwykle prosty, przypomina ChatGPT, bo cała magia dzieje się w oknie czatu."
+        },
+        {
+          "start_seconds": 17.0,
+          "end_seconds": 23.0,
+          "text": "To tutaj będziemy prowadzić rozmowę z AI, która będzie naszym deweloperem lub deweloperką."
+        },
+        {
+          "start_seconds": 23.0,
+          "end_seconds": 27.0,
+          "text": "Zacznijmy od prostej rozgrzewki, żebyście poczuli moc tego narzędzia."
+        },
+        {
+          "start_seconds": 27.0,
+          "end_seconds": 30.0,
+          "text": "Zbudujemy stronę dla fikcyjnej kawiarni."
+        },
+        {
+          "start_seconds": 30.0,
+          "end_seconds": 40.0,
+          "text": "Wystarczy, że wpiszemy tu naszą pierwszą instrukcję, czyli stwórz prosty, elegancki landing page dla naszego sklepu z kawą o nazwie Aroma."
+        },
+        {
+          "start_seconds": 40.0,
+          "end_seconds": 63.0,
+          "text": "Specjalnie podaję ten prompt w języku angielskim, ponieważ modele językowe najlepiej rozumieją angielski, ale możecie też spróbować po polsku."
+        },
+        {
+          "start_seconds": 63.0,
+          "end_seconds": 70.0,
+          "text": "I proszę, AI w czasie rzeczywistym przeanalizowało nasze polecenie i zbudowało kompletną strukturę strony."
+        },
+        {
+          "start_seconds": 70.0,
+          "end_seconds": 78.0,
+          "text": "Mamy tutaj sekcję główną, tak zwane hero, z pięknym zdjęciem w tle, nagłówkiem, a nawet przyciskami."
+        },
+        {
+          "start_seconds": 78.0,
+          "end_seconds": 84.0,
+          "text": "Poniżej mamy już przygotowane też sekcje na historię, polecane produkty i lokalizację."
+        },
+        {
+          "start_seconds": 84.0,
+          "end_seconds": 87.0,
+          "text": "Pamiętajcie, że to jest nasz fundament."
+        },
+        {
+          "start_seconds": 87.0,
+          "end_seconds": 88.0,
+          "text": "I teraz najlepsze."
+        },
+        {
+          "start_seconds": 88.0,
+          "end_seconds": 92.0,
+          "text": "Iteracja, czyli zmiany, które chcemy wprowadzić."
+        }
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "start_seconds": 92.0,
+      "end_seconds": 181.0,
+      "start_time": "00:01:32",
+      "end_time": "00:03:01",
+      "text": "Załóżmy, że chcę zmienić to zdjęcie w tle i chciałbym tutaj wkleić zdjęcie baristy. Podaję prompt z prośbą o zmianę, podmianę zdjęcia hero na baristę. Dobrze, jak widzicie obraz został podmieniony. Mamy tutaj latte art i baristę robiącego kawę. Prawie to o co prosiłem. W każdej chwili możemy to zmienić, możemy poprosić o dodatkową zmianę. Ale to nie wszystko. Możemy dodawać zupełnie nowe elementy. Na przykład w naszej stronie brakuje nam godzin otwarcia. W związku z tym proszę model, aby dodał kolejną sekcję z godzinami otwarcia według naszego uznania. Zobaczcie, model dodał nasze godziny. Możemy je też w każdej chwili zmienić, podmienić za pomocą jednego prompta. I zobaczcie też, że w niecałe dwie minuty mamy w pełni funkcjonalny, całkiem dobrze wyglądający szkielet strony, który powstał wyłącznie na bazie kilku prostych zdań po angielsku. To jest właśnie ta rozmowa, która zamienia słowa w kod. Mam nadzieję, że czujecie już potęgę tego narzędzia i teraz, gdy znamy podstawy, przejdziemy do naszego głównego projektu.",
+      "keywords": [],
+      "segments": [
+        {
+          "start_seconds": 92.0,
+          "end_seconds": 99.0,
+          "text": "Załóżmy, że chcę zmienić to zdjęcie w tle i chciałbym tutaj wkleić zdjęcie baristy."
+        },
+        {
+          "start_seconds": 99.0,
+          "end_seconds": 115.0,
+          "text": "Podaję prompt z prośbą o zmianę, podmianę zdjęcia hero na baristę."
+        },
+        {
+          "start_seconds": 115.0,
+          "end_seconds": 118.0,
+          "text": "Dobrze, jak widzicie obraz został podmieniony."
+        },
+        {
+          "start_seconds": 118.0,
+          "end_seconds": 122.0,
+          "text": "Mamy tutaj latte art i baristę robiącego kawę."
+        },
+        {
+          "start_seconds": 122.0,
+          "end_seconds": 123.0,
+          "text": "Prawie to o co prosiłem."
+        },
+        {
+          "start_seconds": 123.0,
+          "end_seconds": 128.0,
+          "text": "W każdej chwili możemy to zmienić, możemy poprosić o dodatkową zmianę."
+        },
+        {
+          "start_seconds": 128.0,
+          "end_seconds": 130.0,
+          "text": "Ale to nie wszystko."
+        },
+        {
+          "start_seconds": 130.0,
+          "end_seconds": 132.0,
+          "text": "Możemy dodawać zupełnie nowe elementy."
+        },
+        {
+          "start_seconds": 132.0,
+          "end_seconds": 135.0,
+          "text": "Na przykład w naszej stronie brakuje nam godzin otwarcia."
+        },
+        {
+          "start_seconds": 135.0,
+          "end_seconds": 154.0,
+          "text": "W związku z tym proszę model, aby dodał kolejną sekcję z godzinami otwarcia według naszego uznania."
+        },
+        {
+          "start_seconds": 154.0,
+          "end_seconds": 157.0,
+          "text": "Zobaczcie, model dodał nasze godziny."
+        },
+        {
+          "start_seconds": 157.0,
+          "end_seconds": 162.0,
+          "text": "Możemy je też w każdej chwili zmienić, podmienić za pomocą jednego prompta."
+        },
+        {
+          "start_seconds": 162.0,
+          "end_seconds": 173.0,
+          "text": "I zobaczcie też, że w niecałe dwie minuty mamy w pełni funkcjonalny, całkiem dobrze wyglądający szkielet strony, który powstał wyłącznie na bazie kilku prostych zdań po angielsku."
+        },
+        {
+          "start_seconds": 173.0,
+          "end_seconds": 176.0,
+          "text": "To jest właśnie ta rozmowa, która zamienia słowa w kod."
+        },
+        {
+          "start_seconds": 176.0,
+          "end_seconds": 181.0,
+          "text": "Mam nadzieję, że czujecie już potęgę tego narzędzia i teraz, gdy znamy podstawy, przejdziemy do naszego głównego projektu."
+        }
+      ]
+    }
+  ]
+}
